@@ -3,7 +3,7 @@ PN,47601
 SC,0001
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/9
+OL,1,D]G          P[IV[N VEDOT         G 1/11
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fpe klo 18.28           sivuilla 480,481
@@ -30,7 +30,7 @@ PN,47602
 SC,0002
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/9
+OL,1,D]G          P[IV[N VEDOT         G 2/11
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fpe klo 19.28           sivuilla 480,481
@@ -57,7 +57,7 @@ PN,47603
 SC,0003
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/9
+OL,1,D]G          P[IV[N VEDOT         G 3/11
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fla klo 02.28           sivuilla 480,481
@@ -72,8 +72,8 @@ OL,12,K
 OL,13,Fla klo 04.58
 OL,14,G22 Vegas - NY Islanders, J{{kiekko
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16,Fla klo 13.13
+OL,17,G13 K-Espoo N - HPK N, J{{kiekko
 OL,18,K
 OL,19,K
 OL,20,K
@@ -84,7 +84,7 @@ PN,47604
 SC,0004
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/9
+OL,1,D]G          P[IV[N VEDOT         G 4/11
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fpe klo 18.28                sivulla 482
@@ -111,7 +111,7 @@ PN,47605
 SC,0005
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/9
+OL,1,D]G          P[IV[N VEDOT         G 5/11
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fla klo 14.28                sivulla 482
@@ -125,20 +125,20 @@ OL,11,G 1 Liiga-Moniveto
 OL,12,G    Lukko - Ilves
 OL,13,G    HPK - HIFK
 OL,14,G    KalPa - Tappara
-OL,15,G    Sport - K{rp{t
-OL,16,K
-OL,17,K
-OL,18,K
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
+OL,23,BPelaaminen p{{ttyy pe 18.12. klo 21.45.
 PN,47606
 SC,0006
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/9
+OL,1,D]G          P[IV[N VEDOT         G 6/11
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fla klo 19.28                sivulla 482
@@ -165,7 +165,7 @@ PN,47607
 SC,0007
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/9
+OL,1,D]G          P[IV[N VEDOT         G 7/11
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fsu klo 15.58                sivulla 482
@@ -192,25 +192,25 @@ PN,47608
 SC,0008
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/9
+OL,1,D]G          P[IV[N VEDOT         G 8/11
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
 OL,5,G 5 Mestari
 OL,6,K
 OL,7,CSUPERTRIPLA           F     kertoimet
-OL,8,Fpe klo 14.45                sivulla 485
-OL,9,G 2 Yhdistetty, miehet, Ramsau
+OL,8,Fla klo 11.00                sivulla 485
+OL,9,G 1 Yhdistetty, naiset - Ramsau
 OL,10,G    Voittaja
 OL,11,G    2. sija
 OL,12,G    3. sija
 OL,13,K
-OL,14,CP[IV[N TRIO           F     kertoimet
-OL,15,Fpe klo 21.45                sivulla 487
-OL,16,G 4 Puoliaika/lopputulos
-OL,17,G    Lecce - Inter
-OL,18,G    Royal Antwerp - OH Leuven
-OL,19,G    West Bromwich - Sheffield U
+OL,14,Fla klo 14.15
+OL,15,G 4 M{kihyppy naiset - Engelberg
+OL,16,G    Voittaja
+OL,17,G    2. sija
+OL,18,G    3. sija
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -219,7 +219,34 @@ PN,47609
 SC,0009
 PS,C148
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 9/9
+OL,1,D]G          P[IV[N VEDOT         G 9/11
+OL,2,K
+OL,3,CP[IV[N TRIO           F     kertoimet
+OL,4,Fpe klo 21.45                sivulla 487
+OL,5,G 4 Puoliaika/lopputulos
+OL,6,G    Lecce - Inter
+OL,7,G    Royal Antwerp - OH Leuven
+OL,8,G    West Bromwich - Sheffield U
+OL,9,K
+OL,10,Fla klo 19.30
+OL,11,G 1 Puoliaika/lopputulos
+OL,12,G    Liverpool - Tottenham
+OL,13,G    Osasuna - Villarreal
+OL,14,G    RB Leipzig - Bor. Dortmund
+OL,15,K
+OL,16,Fla klo 21.45
+OL,17,G 2 Puoliaika/lopputulos
+OL,18,G    Roma - Juventus
+OL,19,G    Barcelona - Real Sociedad
+OL,20,G    FC Utrecht - SC Heerenveen
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47610
+SC,0010
+PS,C148
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G10/11
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fpe klo 18.30                sivulla 487
@@ -233,6 +260,33 @@ OL,11,G 5 Otteluiden maalim{{r{t
 OL,12,G    Minnesota - Anaheim
 OL,13,G    Colorado - Carolina
 OL,14,G    Vegas - NY Islanders
+OL,15,K
+OL,16,Fla klo 17.00
+OL,17,G 3 Otteluiden maalim{{r{t
+OL,18,G    Lukko - Ilves
+OL,19,G    [ss{t - K-Espoo
+OL,20,G    KalPa - Tappara
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47611
+SC,0011
+PS,C148
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G11/11
+OL,2,K
+OL,3,CP[IV[N TRIO           F     kertoimet
+OL,4,Fsu klo 15.00                sivulla 487
+OL,5,G 6 Otteluiden maalim{{r{t
+OL,6,G    Jokerit - SaiPa
+OL,7,G    Chicago - Ottawa
+OL,8,G    Boston - Philadelphia
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

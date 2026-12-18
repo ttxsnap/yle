@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G11 Liverpool - Bournemou     4-2  26,83
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G18 LA Charger - SF 49ers   21-31 193,65
@@ -57,7 +57,7 @@ PN,48803
 SC,0003
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 5 Nordsjaelland - KuPS      5-1
@@ -84,7 +84,7 @@ PN,48804
 SC,0004
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -111,7 +111,7 @@ PN,48805
 SC,0005
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Otteluiden maalim{{r{t
@@ -138,7 +138,7 @@ PN,48806
 SC,0006
 PS,C148
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/6
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 6 Otteluiden maalim{{r{t
@@ -158,6 +158,33 @@ OL,17,G   A: 3 3 maalia                 358.96
 OL,18,G   B: 4 4 maalia
 OL,19,G   C: 5 5 maalia
 OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48807
+SC,0007
+PS,C148
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 1 Yhdistetty, naiset, Ramsau
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 2 Brabec Alexa             164.89
+OL,9,G   2: 13 Geraghty-Moat Tara
+OL,10,G   3: 1 Hagen Ida-Marie
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 3 Hiihto, miehet 10km (v), Trondheim,
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   1: 14 Andersen Iver Tildhe   1249.71
+OL,18,G   2: 7 Hjelmeset Lars Agnar
+OL,19,G   3: 16 Muu 3. sija
+OL,20,G   Poissa: 12
 OL,21,K
 OL,22,K
 OL,23,K

@@ -2,27 +2,27 @@ DE,Yle TV1 HD
 PN,46700
 SC,0000
 PS,8140
-OL,1,D]GTURKU (05)           TILANNE 14:17:16
-OL,2,D]GL[HT\ 5
-OL,3,K
-OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
-OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
-OL,6, B1     G32,3       F7      3,1  -   6,8
-OL,7, B2     G20,2      F23      1,4  -   2,5
-OL,8, B3      G0,0       F1     17,7  -  42,0
-OL,9, B4      G7,3      F24      1,3  -   2,4
-OL,10, B5      G2,6      F59      1,1  -   1,4
-OL,11, B6      G2,2      F29      1,3  -   2,1
-OL,12, B7     G17,9       F9      2,5  -   5,5
-OL,13, B8     G17,9       F8      2,8  -   6,1
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,1,D]GTURKU (05)           TILANNE 18:02:38
+OL,2,D]GL[HT\ 1           L[HT\\N AIKAAF3GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B5- 7  G4,3  B1- 4  G81,5
+OL,5, B1- 7  G8,4  B1-10  G81,5
+OL,6, B7- 8  G8,9  B4- 8  G86,6
+OL,7, B1- 5 G11,6  B8-10  G86,6
+OL,8, B5- 8 G13,7  B1- 6  G92,3
+OL,9, B6- 7 G16,7  B2-10 G106,6
+OL,10, B7-10 G17,9  B2- 8 G138,5
+OL,11, B5- 6 G22,7  B6-10 G138,5
+OL,12, B4- 7 G24,7 B10-12 G138,5
+OL,13, B5-10 G25,1  B2- 4 G153,9
+OL,14, B2- 7 G28,8  B2- 6 G153,9
+OL,15, B2- 5 G33,8  B2-12 G153,9
+OL,16, B4- 5 G33,8  B4- 6 G153,9
+OL,17, B1- 8 G38,2  B8-12 G173,2
+OL,18, B7-12 G38,4  B4-10 G197,9
+OL,19, B6- 8 G51,1  B1-12 G230,9
+OL,20, B5-12 G51,3  B4-12 G461,9
+OL,21, B1- 2 G65,9  B6-12 G461,9
 OL,22,K
-OL,23, Voittaja:   186e          FSija:   160e
+OL,23,D]G        VAIHTO     1 649 e
 FL,3FF,3FF,3FF,3FF,3FF,3FF

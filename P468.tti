@@ -4,10 +4,10 @@ SC,0001
 PS,C148
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 18.12.    G 1/6
-OL,2,D]GTurku (05)            18:07 klo 14:19
+OL,2,D]GTurku (05)            18:07 klo 18:02
 OL,3,K
-OL,4,                G1. l{ht|A9
-OL,5,                G2. l{ht|A10
+OL,4,                G1. l{ht|A3,9,11
+OL,5,                G2. l{ht|A6,10
 OL,6,K
 OL,7,                G3. l{ht|A8
 OL,8,BT5-1           G4. l{ht|A1
@@ -16,7 +16,7 @@ OL,10,BT5-2           G5. l{ht|A
 OL,11,BT5-3           G6. l{ht|A
 OL,12,K
 OL,13,BT5-4FDuo-1CTro G7. l{ht|A
-OL,14,BT5-5FDuo-2     G8. l{ht|A
+OL,14,BT5-5FDuo-2     G8. l{ht|A3
 OL,15,K
 OL,16,                G9. l{ht|A
 OL,17,K
@@ -31,41 +31,14 @@ SC,0002
 PS,C148
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 18.12.    G 2/6
-OL,2,D]GDeauville (79)        17:03 klo 14:20
+OL,2,D]GDeauville (79)        17:03 klo 18:02
 OL,3,K
 OL,4, 1:A                 G5:A16,13
 OL,5, 2:A                 G6:A
 OL,6, 3:A                 G7:A11
 OL,7, 4:A                 G8:A5,13
 OL,8,K
-OL,9,D]GMeslay du Maine (76)  12:32 klo 14:20
-OL,10,K
-OL,11, 1:A7                G5:A
-OL,12, 2:A                 G6:A
-OL,13, 3:A4,12             G7:A
-OL,14, 4:A                 G8:A1
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46803
-SC,0003
-PS,C148
-CT,8,T
-OL,1,D]G         POISJ[[NNIT 18.12.    G 3/6
-OL,2,D]GCagnes-Sur-Mer (FR) (712:48 klo 14:20
-OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A8
-OL,8,K
-OL,9,D]GCabourg (78)          16:45 klo 14:20
+OL,9,D]GCabourg (78)          16:45 klo 18:02
 OL,10,K
 OL,11, 1:A                 G5:A
 OL,12, 2:A                 G6:A
@@ -80,12 +53,12 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46804
-SC,0004
+PN,46803
+SC,0003
 PS,C148
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 18.12.    G 4/6
-OL,2,D]GKalmar (51)           19:20 klo 14:18
+OL,1,D]G         POISJ[[NNIT 18.12.    G 3/6
+OL,2,D]GKalmar (51)           19:20 klo 18:02
 OL,3,K
 OL,4, 1:A                 G7:A
 OL,5, 2:A                 G8:A
@@ -94,12 +67,39 @@ OL,7, 4:A                G10:A
 OL,8, 5:A5               G11:A
 OL,9, 6:A
 OL,10,K
-OL,11,D]GRomme (55)            13:21 klo 14:18
+OL,11,D]GBoden (53)            19:30 klo 18:02
 OL,12,K
-OL,13, 1:A                 G5:A3,11
-OL,14, 2:A                 G6:A
-OL,15, 3:A                 G7:A12
-OL,16, 4:A                 G8:A3,8
+OL,13, 1:A6                G6:A
+OL,14, 2:A                 G7:A8
+OL,15, 3:A10,12            G8:A1
+OL,16, 4:A4                G9:A7
+OL,17, 5:A11
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46804
+SC,0004
+PS,C148
+CT,8,T
+OL,1,D]G         POISJ[[NNIT 18.12.    G 4/6
+OL,2,D]G]lborg (61)           16:45 klo 18:00
+OL,3,K
+OL,4, 1:A                 G5:A
+OL,5, 2:A                 G6:A
+OL,6, 3:A7                G7:A
+OL,7, 4:A                 G8:A
+OL,8,K
+OL,9,D]GUSA (58)              19:20 klo 18:00
+OL,10,K
+OL,11, 1:A5,10             G6:A
+OL,12, 2:A                 G7:A
+OL,13, 3:A2                G8:A
+OL,14, 4:A3                G9:A3
+OL,15, 5:A2,6,9,11
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -112,20 +112,20 @@ SC,0005
 PS,C148
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 18.12.    G 5/6
-OL,2,D]GBoden (53)            19:30 klo 14:18
+OL,2,D]GCagnes-Sur-Mer (FR) (712:48 klo 18:01
 OL,3,K
-OL,4, 1:A                 G6:A
-OL,5, 2:A                 G7:A
-OL,6, 3:A10               G8:A1
-OL,7, 4:A                 G9:A
-OL,8, 5:A11
-OL,9,K
-OL,10,D]G]lborg (61)           16:45 klo 14:18
-OL,11,K
-OL,12, 1:A                 G5:A
-OL,13, 2:A                 G6:A
-OL,14, 3:A7                G7:A
-OL,15, 4:A                 G8:A
+OL,4, 1:A                 G5:A
+OL,5, 2:A                 G6:A5
+OL,6, 3:A                 G7:A
+OL,7, 4:A8
+OL,8,K
+OL,9,D]GMeslay du Maine (76)  12:32 klo 18:01
+OL,10,K
+OL,11, 1:A7                G5:A
+OL,12, 2:A                 G6:A
+OL,13, 3:A4,12             G7:A
+OL,14, 4:A                 G8:A1
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -139,13 +139,13 @@ SC,0006
 PS,C148
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 18.12.    G 6/6
-OL,2,D]GUSA (58)              19:20 klo 14:18
+OL,2,D]GRomme (55)            13:21 klo 18:01
 OL,3,K
-OL,4, 1:A                 G6:A
-OL,5, 2:A                 G7:A
-OL,6, 3:A                 G8:A
-OL,7, 4:A                 G9:A
-OL,8, 5:A
+OL,4, 1:A                 G5:A3,11
+OL,5, 2:A                 G6:A
+OL,6, 3:A                 G7:A12
+OL,7, 4:A                 G8:A3,8
+OL,8,K
 OL,9,K
 OL,10,K
 OL,11,K

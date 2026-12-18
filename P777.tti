@@ -3,134 +3,107 @@ PN,77701
 SC,0001
 PS,C148
 CT,8,T
-OL,1,D]GRadio   G]                     D 1/5
+OL,1,D]GRadio   G]                     D 1/4
 OL,2,D]GVega    G]D    Fredag 18.12.
 OL,3,T#########^W############################
-OL,4, 13.13GVega Eftermiddag
-OL,5, 14.00GYle Nyheter
-OL,6, 14.03GVega Eftermiddag
-OL,7, 15.00GYle Nyheter
-OL,8, 15.03GVega Eftermiddag
-OL,9, 16.00GYle Nyheter och sport
-OL,10, 16.09GVega Eftermiddag
-OL,11, 17.00GYle Nyheter
-OL,12, 17.09GVega Eftermiddag
-OL,13, 18.00GYle Nyheter, v{der- och
-OL,14,      Gsj|rapport
-OL,15, 18.03GVega Eftermiddag
-OL,16, 19.00GYle Nyheter, v{der- och
-OL,17,      Gsj|rapport
-OL,18, 19.15GAftonandakt
-OL,19, 19.22GTong}van
-OL,20, 20.00GYle Nyheter
-OL,21, 20.03GTong}van
-OL,22, 21.00GYle Nyheter
+OL,4, 17.00GYle Nyheter
+OL,5, 17.09GVega Eftermiddag
+OL,6, 18.00GYle Nyheter, v{der- och
+OL,7,      Gsj|rapport
+OL,8, 18.03GVega Eftermiddag
+OL,9, 19.00GYle Nyheter, v{der- och
+OL,10,      Gsj|rapport
+OL,11, 19.15GAftonandakt
+OL,12, 19.22GTong}van
+OL,13, 20.00GYle Nyheter
+OL,14, 20.03GTong}van
+OL,15, 21.00GYle Nyheter
+OL,16, 21.03GTong}van
+OL,17, 22.00GYle Nyheter, v{der- och
+OL,18,      Gsj|rapport
+OL,19, 22.15GDansbandsfeber: Micke Ahlgrens
+OL,20,      Gg{star Dansbandsfeber
+OL,21,K
+OL,22,K
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
 PS,C148
 CT,8,T
-OL,1,D]GRadio   G]                     D 2/5
-OL,2,D]GVega    G]D    Fredag 18.12.
+OL,1,D]GRadio   G]                     D 2/4
+OL,2,D]GVega    G]D    L|rdag 19.12.
 OL,3,T#########^W############################
-OL,4, 21.03GTong}van
-OL,5, 22.00GYle Nyheter, v{der- och
-OL,6,      Gsj|rapport
-OL,7, 22.15GDansbandsfeber: Micke Ahlgrens
-OL,8,      Gg{star Dansbandsfeber
-OL,9,K
-OL,10,     B  L|rdag 19.12.B
-OL,11, 00.00GNattklassiskt
-OL,12, 06.03GLite klokare
-OL,13, 07.00GV{der- och sj|rapport
-OL,14, 07.03GVega Guld
-OL,15, 08.00GYle Nyheter
-OL,16, 08.05GKulturpodden: D{rf|r {r
-OL,17,      GFatherland }rets elegantaste
-OL,18,      Gfilmp{rla
-OL,19, 08.40GVega Musik
-OL,20, 09.00GYle Nyheter
-OL,21, 09.03GRimstuga
-OL,22, 10.00GYle Nyheter
+OL,4, 00.00GNattklassiskt
+OL,5, 06.03GLite klokare
+OL,6, 07.00GV{der- och sj|rapport
+OL,7, 07.03GVega Guld
+OL,8, 08.00GYle Nyheter
+OL,9, 08.05GKulturpodden: D{rf|r {r
+OL,10,      GFatherland }rets elegantaste
+OL,11,      Gfilmp{rla
+OL,12, 08.38GVega Musik
+OL,13, 09.00GYle Nyheter
+OL,14, 09.03GRimstuga
+OL,15, 10.00GYle Nyheter
+OL,16, 10.03GRimstuga
+OL,17, 11.00GYle Nyheter
+OL,18, 11.03GRimstuga
+OL,19, 12.00GYle Nyheter
+OL,20, 12.03GVega L|rdag
+OL,21, 12.45GV{der- och sj|rapport
+OL,22, 13.00GYle Nyheter
 OL,23,G]D    Nyheter 700
 PN,77703
 SC,0003
 PS,C148
 CT,8,T
-OL,1,D]GRadio   G]                     D 3/5
+OL,1,D]GRadio   G]                     D 3/4
 OL,2,D]GVega    G]D    L|rdag 19.12.
 OL,3,T#########^W############################
-OL,4, 10.03GRimstuga
-OL,5, 11.00GYle Nyheter
-OL,6, 11.03GRimstuga
-OL,7, 12.00GYle Nyheter
-OL,8, 12.03GVega L|rdag
-OL,9, 12.45GV{der- och sj|rapport
-OL,10, 13.00GYle Nyheter
-OL,11, 13.03GVega L|rdag
-OL,12, 14.00GYle Nyheter
-OL,13, 14.03GFritt Fram
-OL,14, 15.00GYle Nyheter
-OL,15, 15.03GVegatoppen
-OL,16, 16.00GYle Nyheter
-OL,17, 16.09GPolitiken
-OL,18, 16.45GVega Musik
-OL,19, 17.00GYle Nyheter
-OL,20, 17.05GNorrena & Frantz: "Pappa gav
-OL,21,      Gfamiljef|retaget }t brorsan i
-OL,22,      Gsmyg"
+OL,4, 13.03GVega L|rdag
+OL,5, 14.00GYle Nyheter
+OL,6, 14.03GFritt Fram
+OL,7, 15.00GYle Nyheter
+OL,8, 15.03GVegatoppen
+OL,9, 16.00GYle Nyheter
+OL,10, 16.09GPolitiken
+OL,11, 16.40GVega Musik
+OL,12, 17.00GYle Nyheter
+OL,13, 17.05GNorrena & Frantz: "Pappa gav
+OL,14,      Gfamiljef|retaget }t brorsan i
+OL,15,      Gsmyg"
+OL,16, 17.43GVega Musik
+OL,17, 17.58GEtt ord inf|r helgen
+OL,18, 18.00GYle Nyheter
+OL,19, 18.03GDansbandsfeber
+OL,20, 19.00GYle Nyheter, v{der- och
+OL,21,      Gsj|rapport
+OL,22, 19.15GDansbandsfeber
 OL,23,G]D    Nyheter 700
 PN,77704
 SC,0004
 PS,C148
 CT,8,T
-OL,1,D]GRadio   G]                     D 4/5
+OL,1,D]GRadio   G]                     D 4/4
 OL,2,D]GVega    G]D    L|rdag 19.12.
 OL,3,T#########^W############################
-OL,4, 17.43GVega Musik
-OL,5, 17.58GEtt ord inf|r helgen
-OL,6, 18.00GYle Nyheter
-OL,7, 18.03GDansbandsfeber
-OL,8, 19.00GYle Nyheter, v{der- och
+OL,4, 20.00GYle Nyheter
+OL,5, 20.03GVega Glitter
+OL,6, 21.00GYle Nyheter
+OL,7, 21.03GLux med DJ Bunuel
+OL,8, 22.00GYle Nyheter, v{der- och
 OL,9,      Gsj|rapport
-OL,10, 19.15GDansbandsfeber
-OL,11, 20.00GYle Nyheter
-OL,12, 20.03GVega Glitter
-OL,13, 21.00GYle Nyheter
-OL,14, 21.03GLux med DJ Bunuel
-OL,15, 22.00GYle Nyheter, v{der- och
-OL,16,      Gsj|rapport
-OL,17, 22.15GLux med DJ Bunuel
-OL,18,K
-OL,19,     B  S|ndag 20.12.B
-OL,20, 00.05GNattklassiskt
-OL,21, 06.04GNorsken, svensken og dansken:
-OL,22,      GR|da linjer
-OL,23,G]D    Nyheter 700
-PN,77705
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GRadio   G]                     D 5/5
-OL,2,D]GVega    G]D    S|ndag 20.12.
-OL,3,T#########^W############################
-OL,4, 07.00GV{der- och sj|rapport
-OL,5, 07.03GVega Velvet
-OL,6, 08.00GYle Nyheter
-OL,7, 08.05GKvanthopp - det du inte visste
-OL,8,      Gatt du ville veta
-OL,9, 08.35GVega Visor
-OL,10,K
+OL,10, 22.15GLux med DJ Bunuel
 OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,12,     B  S|ndag 20.12.B
+OL,13, 00.05GNattklassiskt
+OL,14, 06.04GNorsken, svensken og dansken:
+OL,15,      GR|da linjer
+OL,16, 07.00GV{der- och sj|rapport
+OL,17, 07.03GVega Velvet
+OL,18, 08.00GYle Nyheter
+OL,19, 08.05GKvanthopp - det du inte visste
+OL,20,      Gatt du ville veta
+OL,21, 08.35GVega Visor
 OL,22,K
 OL,23,G]D    Nyheter 700

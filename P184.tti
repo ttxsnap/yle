@@ -3,7 +3,7 @@ PN,18401
 SC,0001
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 1/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -30,7 +30,7 @@ PN,18402
 SC,0002
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 2/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18403
 SC,0003
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 3/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18404
 SC,0004
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 4/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18405
 SC,0005
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 5/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18406
 SC,0006
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 6/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18407
 SC,0007
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 7/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -178,39 +178,39 @@ OL,10, SAMPOSOIK  175,08 EUR 17 C+0,97  C+8,01
 OL,11, SAMPOSOSAD   1,14 EUR 17 C+0,97  C+4,03
 OL,12, SAMPOSOSAG   1,65 EUR 17 C+0,97  C+8,06
 OL,13, SAMPOSSAIG   1,73 EUR 17 C+0,97  C+8,37
-OL,14, SCEMERGROA  14,67 EUR 16 C+2,09  C+7,71
-OL,15, SCGLOGROWA  25,67 EUR 16 C+1,74  C+4,69
-OL,16, SCUSSLGROA  51,98 EUR 16 C+2,89  C+1,72
-OL,17, SEBEEURSC    5,60 EUR 14 F-0,12 C+24,01
-OL,18, SEBEMRKEXD 157,95 EUR 14 C+1,10 C+19,20
-OL,19, SEBEROPC     9,39 EUR 14 F-0,01 C+16,47
-OL,20, SEBEROPD     3,50 EUR 14 F-0,03 C+12,71
-OL,21, SEBETGLOI    2,13 USD 14 F-0,79  F-0,05
-OL,22, SEBEUREXPD 223,46 EUR 14 F-0,16G      -
-OL,23, SEBEUROSBF 121,81 SEK 15 F-0,61  C+6,96
+OL,14, SCEMERGROA  14,77 EUR 17 C+0,68  C+8,28
+OL,15, SCGLOGROWA  26,20 EUR 17 C+2,06  C+8,26
+OL,16, SCUSSLGROA  53,75 EUR 17 C+3,41  C+7,46
+OL,17, SEBEEURSC    5,42 EUR 16 F-3,21 C+19,08
+OL,18, SEBEMRKEXD 156,48 EUR 16 F-0,93 C+21,73
+OL,19, SEBEROPC     9,27 EUR 16 F-1,30 C+14,29
+OL,20, SEBEROPD     3,45 EUR 16 F-1,29 C+10,61
+OL,21, SEBETGLOI    2,12 USD 16 F-0,61  F-0,14
+OL,22, SEBEUREXPD 219,17 EUR 16 F-1,92G      -
+OL,23, SEBEUROSBF 122,82 SEK 17 C+0,83  C+9,37
 PN,18408
 SC,0008
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 8/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, SEBEURSCIC 168,99 EUR 14 C+0,11  C+4,18
-OL,6, SEBFINOPEI 149,90 EUR 14 C+1,05 C+14,17
-OL,7, SEBFISCAPC  1,14T EUR 14 C+1,53  F-6,86
-OL,8, SEBGLOCR     2,58 EUR 15 F-0,73 C+13,25
-OL,9, SEBMEDELSD 136,16 EUR 15 F-0,84G      -
-OL,10, SEBNAMESMA  5,48T SEK 15 F-1,13 C+20,06
-OL,11, SEBNORDENA  78,89 SEK 15 F-1,60 C+17,87
-OL,12, SEBNORSMCI 881,52 EUR 14 C+0,47  C+6,67
-OL,13, SEBOSTERJS  92,49 SEK 14 C+0,20 C+18,21
-OL,14, SEBSEMMARK   4,89 USD 14 C+0,20 C+14,00
-OL,15, SEBSGLOBAL   7,21 USD 14 F-0,92  F-8,63
-OL,16, SEBSNORAME  21,66 USD 15 F-1,73  C+1,69
-OL,17, SEBSNORDIC  20,20 EUR 14 C+0,28  C+6,36
-OL,18, SEBTEKNOL   13,19 USD 14 F-0,91  C+2,04
-OL,19, SEBUSAEXPG  35,56 USD 14 F-1,20G      -
+OL,5, SEBEURSCIC 167,17 EUR 16 F-1,08  C+4,21
+OL,6, SEBFINOPEI 146,94 EUR 16 F-1,98 C+11,66
+OL,7, SEBFISCAPC  1,13T EUR 16 F-1,62  F-8,06
+OL,8, SEBGLOCR     2,63 EUR 17 C+1,98 C+15,43
+OL,9, SEBMEDELSD 136,40 EUR 17 C+0,17G      -
+OL,10, SEBNAMESMA  5,59T SEK 17 C+1,99 C+22,73
+OL,11, SEBNORDENA  78,52 SEK 17 F-0,47 C+18,46
+OL,12, SEBNORSMCI 872,36 EUR 16 F-1,04  C+6,57
+OL,13, SEBOSTERJS  90,23 SEK 16 F-2,44 C+15,97
+OL,14, SEBSEMMARK   4,83 USD 16 F-1,39 C+15,49
+OL,15, SEBSGLOBAL   7,15 USD 16 F-0,92  F-9,36
+OL,16, SEBSNORAME  22,21 USD 17 C+2,55  C+5,03
+OL,17, SEBSNORDIC  19,87 EUR 16 F-1,63  C+5,42
+OL,18, SEBTEKNOL   13,39 USD 16 C+1,52  C+5,18
+OL,19, SEBUSAEXPG  35,60 USD 16 C+0,12G      -
 OL,20, SELGT26BRA  20,45 EUR 17 F-0,36 C+11,75
 OL,21, SELGT26BRB   7,79 EUR 17 F-0,36  C+8,27
 OL,22, SELHEX25    95,72 EUR 17 C+1,34 C+14,01
@@ -219,7 +219,7 @@ PN,18409
 SC,0009
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G 9/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -246,7 +246,7 @@ PN,18410
 SC,0010
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G10/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -273,7 +273,7 @@ PN,18411
 SC,0011
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G11/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -300,7 +300,7 @@ PN,18412
 SC,0012
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G12/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -327,7 +327,7 @@ PN,18413
 SC,0013
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G13/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -348,25 +348,25 @@ OL,18, TIKASV     144,86 EUR 17 C+1,39  C+3,57
 OL,19, TIKASVN    103,57 EUR 31 C+0,00G      -
 OL,20, TITKEHMARA 107,64 EUR 17 C+2,59 C+11,89
 OL,21, TITKEHMARN 119,24 EUR 31 C+0,00G      -
-OL,22, UBEUROPEQA 111,36 EUR 16 F-0,85  C+6,45
-OL,23, UBEUROPEQI 112,24 EUR 16 F-0,85  C+6,98
+OL,22, UBEUROPEQA 112,70 EUR 17 C+1,20  C+7,83
+OL,23, UBEUROPEQI 113,59 EUR 17 C+1,20  C+8,37
 PN,18414
 SC,0014
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G14/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, UBMAILA    134,15 EUR 16 C+0,41  C+5,45
-OL,6, UBMAILB    137,20 EUR 16 C+0,41  C+5,77
-OL,7, UBMAILC    140,56 EUR 16 C+0,42  C+5,98
-OL,8, UBMEGTREAA 111,74 EUR 16 C+3,36G      -
-OL,9, UBMEGTREAB 111,97 EUR 16 C+3,36G      -
-OL,10, UBMEGTREAI 112,17 EUR 16 C+3,36G      -
-OL,11, UBPAREITA  163,12 EUR 16 C+1,03 C+22,72
-OL,12, UBPAREITK  173,21 EUR 16 C+1,03 C+23,33
-OL,13, UBPAREITT  118,60 EUR 16 C+1,03 C+18,84
+OL,5, UBMAILA    137,87 EUR 17 C+2,77  C+8,91
+OL,6, UBMAILB    141,01 EUR 17 C+2,77  C+9,24
+OL,7, UBMAILC    144,46 EUR 17 C+2,78  C+9,46
+OL,8, UBMEGTREAA 115,87 EUR 17 C+3,69G      -
+OL,9, UBMEGTREAB 116,11 EUR 17 C+3,70G      -
+OL,10, UBMEGTREAI 116,31 EUR 17 C+3,70G      -
+OL,11, UBPAREITA  163,91 EUR 17 C+0,48 C+22,60
+OL,12, UBPAREITK  174,05 EUR 17 C+0,49 C+23,21
+OL,13, UBPAREITT  119,17 EUR 17 C+0,49 C+18,72
 OL,14, USSMALCOMB  46,86 USD 17 C+1,32 C+16,19
 OL,15, USSMCOMA   112,73 EUR 17 C+2,81  F-0,48
 OL,16, VANAGRUETA  17,42 USD 17 C+0,75G      -
@@ -381,7 +381,7 @@ PN,18415
 SC,0015
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G15/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -408,7 +408,7 @@ PN,18416
 SC,0016
 PS,C148
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 13:40
+OL,1,D]GRahastojen arvot 18.12. 17:40
 OL,2,D]FOsakerahastot O-Z             G16/16
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

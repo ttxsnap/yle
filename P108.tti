@@ -1,30 +1,54 @@
 DE,Yle TV1 HD
-PN,10800
-SC,0000
-PS,8140
-OL,1,D]GKOTIMAA         YLE  TORSTAI
+PN,10801
+SC,0001
+PS,C148
+CT,8,T
+OL,1,D]GKOTIMAA         YLE  PERJANTAI G 1/2
 OL,2,K
-OL,3,CMSupo varoittaa Ven{j{n urkinnasta
-OL,4,
+OL,3,CMKauneusklinikan toiminnalle stoppi
 OL,5,K
-OL,6,GVen{j{n erikoispalvelut ovat
-OL,7,Gyritt{neet kaapata suomalaisten
-OL,8,Gpikaviestitilej{, kertoo
-OL,9,Gsuojelupoliisi (supo).
+OL,6,GLupa- ja valvontavirasto LVV on
+OL,7,Gkielt{nyt toistaiseksi Medipol Oy:n
+OL,8,GCityklinikan palveluyksik|n k{yt|n
+OL,9,GHelsingiss{.
 OL,10,K
-OL,11,GUhka kohdistuu erityisesti Signal-
-OL,12,Gsovellusta k{ytt{viin valtionhallinnon
-OL,13,Gty|ntekij|ihin, jotka ty|skentelev{t
-OL,14,Gulko- ja turvallisuuspolitiikan
-OL,15,Galalla. Uhka kohdistuu my|s ulkomaista
-OL,16,Gtiedustelua kiinnostaviin yksityisen
-OL,17,Gsektorin toimijoihin.
+OL,11,GVirasto teki yll{tystarkastuksen
+OL,12,Gklinikan tiloihin ja havaitsi vakavia
+OL,13,Gpuutteita muun muassa l{{kehuollossa,
+OL,14,Ghygieniassa ja leikkaustoiminnassa.
+OL,15,K
+OL,16,GLVV:n mukaan potilasturvallisuus
+OL,17,Gvaarantui vakavasti. Potilaille on
+OL,18,Gtodenn{k|isesti annettu vanhentuneita
+OL,19,Gl{{kkeit{ ja infuusionesteit{.
+OL,20,K
+OL,21,GLVV on t{n{ vuonna keskeytt{nyt jo
+OL,22,Gviiden esteettisi{ palveluja
+OL,23,Gtarjoavan yksik|n toiminnan
+PN,10802
+SC,0002
+PS,C148
+CT,8,T
+OL,1,D]GKOTIMAA         YLE  PERJANTAI G 2/2
+OL,2,K
+OL,3,Gvastaavista syist{.
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
-OL,19,GTiedonhankinta suomalaisia toimijoita
-OL,20,Gkohtaan on lis{{ntynyt. Supon tiedossa
-OL,21,Gon useita tietojenkalastelu-
-OL,22,Gkampanjoita, joilla on yritetty
-OL,23,Gtunkeutua k{ytt{jien tileille.
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

@@ -3,35 +3,7 @@ PN,34801
 SC,0001
 PS,C148
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Sj5$Q]CYle Radio Suomi         Pe 18.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.02 Radio Suomi l{hell{si
-OL,5,GJuontajana Pasi Punkari.
-OL,6,A---------------------------------------
-OL,7,BKlo 14.02 Radio Suomi l{hell{si
-OL,8,GJuontajana Pasi Punkari.
-OL,9,A---------------------------------------
-OL,10,BKlo 15.02 Radio Suomi l{hell{si
-OL,11,GJuontajana Pasi Punkari.
-OL,12,A---------------------------------------
-OL,13,BKlo 16.09 Radio Suomen Alkuilta - Anna
-OL,14,BKer{nen
-OL,15,GKahden tunnin suorassa l{hetyksess{
-OL,16,Gnautitaan monipuolisesta musiikista,
-OL,17,Gajankohtaisista liikennetiedoista ja
-OL,18,Gp{iv{n puheenaiheista rennolla
-OL,19,Gotteella. Hypp{{ mukaan miss{ ja
-OL,20,Gmilloin vain - autossa, kotona tai
-OL,21,Gty|paikalla. L{het{ viesti studioon
-OL,22,GWhatsAppilla numeroon 040 1455 666.
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,26,@|DGNOh
-PN,34802
-SC,0002
-PS,C148
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
 OL,2,Sj5$Q]CYle Radio Suomi         Pe 18.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.07 Radio Suomen Alkuilta - Anna
@@ -55,11 +27,11 @@ OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
 OL,26,@sDGNOh
-PN,34803
-SC,0003
+PN,34802
+SC,0002
 PS,C148
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
 OL,2,Sj5$Q]CYle Radio Suomi         Pe 18.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 18.55 Puhelinlangat laulaa
@@ -81,6 +53,33 @@ OL,19,G0203-17600 (pvm/mpm). Tekstiviestill{
 OL,20,GRS (v{li) LANGAT toivelevyn nimi
 OL,21,Gnumeroon 16149 (0,40 e/viesti)
 OL,22,Fyle.fi/puhelinlangatlaulaaG
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,C148
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 18.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.07 Puhelinlangat laulaa jatkot
+OL,5,GMiia Krause
+OL,6,A---------------------------------------
+OL,7,BKlo 22.05 Club Millennium
+OL,8,GModernia nostalgiaa. Toimittajana on
+OL,9,GJuha Pulli. Diskoluuri on auki 24/7
+OL,10,Gnumerossa 044 421 6200 - biisitoiveet
+OL,11,G{{niviestill{ ja s{ken|ivill{
+OL,12,Gperusteluilla, kiitos!
+OL,13,A---------------------------------------
+OL,14,BKlo 23.02 Club Millennium
+OL,15,GModernia nostalgiaa. Toimittajana on
+OL,16,GJuha Pulli. Diskoluuri on auki 24/7
+OL,17,Gnumerossa 044 421 6200 - biisitoiveet
+OL,18,G{{niviestill{ ja s{ken|ivill{
+OL,19,Gperusteluilla, kiitos!
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
 PN,34804
 SC,0004

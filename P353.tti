@@ -1,90 +1,9 @@
 DE,Yle TV1 HD
 PN,35301
-SC,0001
-PS,C148
+SC,0000
+PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.05 Er{tulillaET
-OL,5,GEvolla kunnostetaan jahtitorni ja Onnin
-OL,6,Gmajalle rakentuu h{m{l{ist{ riukuaitaa.
-OL,7,GMets{st{j{t l{htev{t supijahtiin,
-OL,8,Ghiihtovaeltajat kaamosmaisemiin
-OL,9,GKorvatunturille. Joko Peltsin ja Jonin
-OL,10,Ghaave kalasaaliista toteutuu? (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 13.35 Tanskalainen maajussi
-OL,13,GOsa 4/11. Kurkkuja ja vihaisia hanhia.
-OL,14,GKurkkuja p{{see jo koemaistamaan.
-OL,15,GLapset saavat ehdottaa, mit{
-OL,16,Gseuraavaksi viljell{{n. Vihaiset hanhet
-OL,17,Gh{iritsev{t Kajsa-koiraa. T: DR, 2021.
-OL,18,A---------------------------------------
-OL,19,BKlo 14.05 Norja ilmasta n{htyn{
-OL,20,GKoe Norja ilmasta k{sin.
-OL,21,K
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35302
-SC,0002
-PS,C148
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.09 Norja ilmasta n{htyn{
-OL,5,GKoe Norja ilmasta k{sin.
-OL,6,A---------------------------------------
-OL,7,BKlo 14.15 Maailman kauneimmat
-OL,8,Bjunareitit
-OL,9,GKausi 2B, 10/11. Ruotsi. Reitti
-OL,10,Gmutkittelee Ruotsin keskiosien halki
-OL,11,GMoran asemalta \stersundin kautta
-OL,12,GJ{llivaaraan. (U)
-OL,13,A---------------------------------------
-OL,14,BKlo 15.00 Kauppakaupunkien aarteita
-OL,15,GKausi 4, 7/10. Tanskalaissarjassa
-OL,16,Gasiantuntijat tutustuvat vanhoihin
-OL,17,Gesineisiin. Mink{ arvoisia ovat pienet
-OL,18,GLego-autoa 50-luvulta? Mit{ tapahtuu
-OL,19,Ghinnalle, kun kaksi ostajaa havittelee
-OL,20,Gsamaa Kristian Zahrtmannin maalausta?
-OL,21,G(U)
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35303
-SC,0003
-PS,C148
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.00 Unelmakoti: dokumentti
-OL,5,GKausi 2. Avaruustalo Atlasvuorilla, osa
-OL,6,G2. Eco-dome alkaa jo muistuttaa taloa.
-OL,7,GKotitekoinen laser tekee Mickeen
-OL,8,Gvaikutuksen. Marlene harjoittelee
-OL,9,Garabiaa, ranskaa ja berberikieli{
-OL,10,Gtutustuakseen naapureihin.
-OL,11,A---------------------------------------
-OL,12,BKlo 16.30 Unelmakoti Sisiliassa -
-OL,13,Bvintagematka
-OL,14,G3/6. Marie on haaveillut jo vuosia
-OL,15,Gtapaamisesta ranskalaisen taiteilijan
-OL,16,GPascale Palunin kanssa. Siskokset
-OL,17,Gvierailevat taiteilijan satumaailmassa
-OL,18,GAvignonin keskustassa, ja visiitti
-OL,19,Gher{tt{{ suuria tunteita. Sen j{lkeen
-OL,20,Gmatka jatkuu Cannesin kautta Milanoon.
-OL,21,GMilanon vintagekaupoissa voi tehd{
-OL,22,Gl|yt|j{ ja l|yt{{ oman tyylins{.
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35304
-SC,0004
-PS,C148
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.46 Joulukalenteri: J{{t{v{
@@ -107,11 +26,40 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35305
-SC,0005
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35302
+SC,0001
 PS,C148
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.30 Unelmakoti Sisiliassa -
+OL,5,Bvintagematka
+OL,6,G3/6. Marie on haaveillut jo vuosia
+OL,7,Gtapaamisesta ranskalaisen taiteilijan
+OL,8,GPascale Palunin kanssa. Siskokset
+OL,9,Gvierailevat taiteilijan satumaailmassa
+OL,10,GAvignonin keskustassa, ja visiitti
+OL,11,Gher{tt{{ suuria tunteita. Sen j{lkeen
+OL,12,Gmatka jatkuu Cannesin kautta Milanoon.
+OL,13,GMilanon vintagekaupoissa voi tehd{
+OL,14,Gl|yt|j{ ja l|yt{{ oman tyylins{.
+OL,15,GMatkustaminen vaikuttaa ihmiseen, ja
+OL,16,Gnyt siskoksilla on vihdoin aikaa puhua
+OL,17,Gsiit{, mist{ he eiv{t muuten koskaan
+OL,18,Gpuhu. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0002
+PS,C148
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.46 Joulukalenteri: J{{t{v{

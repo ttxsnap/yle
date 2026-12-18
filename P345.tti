@@ -1,64 +1,8 @@
 DE,Yle TV1 HD
-PN,34501
-SC,0001
-PS,C148
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
-OL,2,Sj5$Q]CYle Radio 1             Pe 18.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.00 Politiikkaradio: Puheet
-OL,5,Bp{reiksi
-OL,6,GMik{ on p{iv{npolitiikan sana? Suomen
-OL,7,Gkielen dosentti Vesa Heikkinen ja
-OL,8,GPolitiikkaradion toimittaja Tapio
-OL,9,GPajunen analysoivat politiikan kielen
-OL,10,Gajankohtaisuuksia ja valitsevat
-OL,11,Gp{iv{npolitiikan sanan. Voit ehdottaa
-OL,12,Gp{iv{npolitiikan sanoja
-OL,13,Gverkkolomakkeella, s{hk|postitse, tai
-OL,14,GBluesky:ssa ja X:ss{ *tapiopajunen ja
-OL,15,G*tosentti. Puheet p{reiksi -ohjelmaa
-OL,16,Gesitet{{n Politiikkaradiossa
-OL,17,Gperjantaisin.
-OL,18,A---------------------------------------
-OL,19,BKlo 13.30 Yksi on hyv{{ seuraa
-OL,20,GWithers: Ain't no sunshine (Jose
-OL,21,GJames).
-OL,22,K
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,26,@vDKVP`wd@AP`
-PN,34502
-SC,0002
-PS,C148
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Sj5$Q]CYle Radio 1             Pe 18.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.35 Kirjani tarina: Jyrki
-OL,5,BKiiskinen - Kolme p{iv{{, kolme y|t{
-OL,6,GKolme p{iv{{, kolme y|t{ -romaani
-OL,7,Gk{sittelee vanhempien mallien
-OL,8,Gperiytymist{ lapsille sek{ pienten ett{
-OL,9,Gsuurten asioiden kautta.
-OL,10,K
-OL,11,GTarinan p{{henkil| Kain on luopumisen
-OL,12,Gja uuden alun v{liss{. [iti on kuollut,
-OL,13,Gvanha is{ tarvitsee huolenpitoa ja
-OL,14,Gvaimo odottaa esikoista. Ankara
-OL,15,Gkotikasvatus ja vaikea suhde omaan
-OL,16,Gis{{n mietitytt{v{t h{nt{, sill{ h{n
-OL,17,Gpelk{{ saman toistuvan kun h{nest{
-OL,18,Gitsest{{n tulee is{.
-OL,19,K
-OL,20,GOhjelman vieraana on kirjailija Jyrki
-OL,21,GKiiskinen ja toimittajana Jukka
-OL,22,GKuosmanen
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34503
-SC,0003
-PS,C148
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+PN,34500
+SC,0000
+PS,8140
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CYle Radio 1             Pe 18.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.00 Musiikkiaitio: Friday fashion
@@ -81,3 +25,6 @@ OL,20,G(Luomuduo).
 OL,21,K
 OL,22,GRodriguez: Bruca manigua (Ibrahim
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
