@@ -1,0 +1,80 @@
+DE,Yle TV1 HD
+PN,40201
+SC,0001
+PS,C148
+CT,8,T
+OL,1,VpppppppppppppppppppppppppppppppppG 1/3
+OL,2,D]MGS{{ maa-asemilla 18.12. klo 12LF1/3
+OL,4,V#######################################
+OL,5,CHelsinki     C  0C SWC 3CPILVIST[
+OL,6,GHki-Vantaa   G -1G  WG 4GPILVIST[
+OL,7,CTurku        C  2C SWC 3CPILVIST[
+OL,8,GMaarianhaminaG  2G  WG 2GUTUA
+OL,9,CPori         C  0C  SC 4CTIHKUSADETTA
+OL,10,GKankaanp{{   G -1G  SG 3GPILVIST[
+OL,11,CTampere      C -2C  SC 3CUTUA
+OL,12,GJokioinen    G -1G SWG 3GUTUA
+OL,13,CLahti        C -2C --C -CPILVIST[
+OL,14,GLappeenranta G -1G  WG 3GPILVIST[
+OL,15,CVarkaus      C  0C SWC 2CUTUA
+OL,16,GIlomantsi    G -3G SWG 1GHEIK.LUMIKUUR
+OL,17,CJoensuu      C -2C SWC 1CHEIK.LUMISAD
+OL,18,GKuopio       G  0G SWG 3GPILVIST[
+OL,19,CViitasaari   C -1C SWC 2CUTUA
+OL,20,GJyv{skyl{    G -1G SWG 3GUTUA
+OL,21,C[ht{ri       C -1C --C -CPILVIST[
+OL,22,GKauhava      G  0G SWG 5GPILVIST[
+OL,23,CVaasa        C  1C  SC 6CPILVIST[
+PN,40202
+SC,0002
+PS,C148
+CT,8,T
+OL,1,VpppppppppppppppppppppppppppppppppG 2/3
+OL,2,D]MGS{{ maa-asemilla 18.12. klo 12LF2/3
+OL,4,V#######################################
+OL,5,GYlivieska    G -1G  SG 4GUTUA
+OL,6,CKajaani      C -2C SWC 3CHEIK.LUMISAD
+OL,7,GOulu         G -1G SWG 2GUTUA
+OL,8,CPudasj{rvi   C -2C  SC 2CUTUA
+OL,9,GSuomussalmi  G -4G SWG 1GHEIK.LUMIKUUR
+OL,10,CKuusamo      C -5C SWC 4CHEIK.LUMIKUUR
+OL,11,GRovaniemi    G -4G SWG 1GPILVIST[
+OL,12,CPello        C -6C  SC 4CPILVIST[
+OL,13,GSalla        G -4G  SG 2GPILVIST[
+OL,14,CSodankyl{    C -5C  SC 2CHEIK.LUMIKUUR
+OL,15,GKittil{      G-10G --G 0GPILVIST[
+OL,16,CKilpisj{rvi  C-13C SEC 1CMELK.PILVIST[
+OL,17,GInari        G -4G SEG 3GPILVIST[
+OL,18,CUtsjoki      C -6C  SC 4CPILVIST[
+OL,19,K
+OL,20,F---------------------------------------
+OL,21,FS=etel{ N=pohjoinen W=l{nsi E=it{
+OL,22,FNE=koill. SE=kaakko SW=lounas NW=luode
+OL,23,K
+PN,40203
+SC,0003
+PS,C148
+CT,8,T
+OL,1,VpppppppppppppppppppppppppppppppppG 3/3
+OL,2,D]G   L{mp|tiloja ulkomailla 17.12.
+OL,3,F]D   Klo 14 Suomen aikaa          3/3
+OL,4,K
+OL,5,CAmsterdam    C  9G  GOslo         G -4
+OL,6,GAteena       G 14G  CPalma de MallC 16
+OL,7,CBelgrad      C 10G  GPariisi      G 10
+OL,8,GBerliini     G  9G  CPietari      C  4
+OL,9,CBryssel      C  9G  GPraha        G  2
+OL,10,GBudapest     G  2G  CReykjavik    C -2
+OL,11,CBukarest     C 10G  GRodos        G 17
+OL,12,GFrankfurt A  G  8G  CRooma        C 14
+OL,13,CIstanbul     C  8G  GTallinna     G  6
+OL,14,GK||penhamina G  6G  CTel Aviv     C 18
+OL,15,CLas Palmas   C 23G  GTokio        G  8
+OL,16,GLissabon     G 14G  CTromssa      C  2
+OL,17,CLontoo       C 10G  GTukholma     G  3
+OL,18,GMadrid       G 10G  CVarna        C  7
+OL,19,CMalaga       C 16G  GVarsova      G  4
+OL,20,GMoskova      G -1G  CVenetsia     C  9
+OL,21,CNew York     C  3G  GWien         G  2
+OL,22,GNizza        G 13G  CZ~rich       C  6
+OL,23,K

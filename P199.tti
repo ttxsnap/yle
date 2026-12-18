@@ -1,0 +1,109 @@
+DE,Yle TV1 HD
+PN,19901
+SC,0001
+PS,C148
+CT,8,T
+OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Vj5$C P{{hakemistojen kooste
+OL,3,V*/%C
+OL,4,C101CUUTISET        B112GVaaratiedotteet
+OL,5,B100GEtusivu   B    B175GP|rssisivut
+OL,6,B102GKotimaa   B     190GNews in English
+OL,7,B130GUlkomaat   B196-198EAakkosellinen
+OL,8,B160GTalous             Ehakemisto
+OL,9,K
+OL,10,C200 URHEILU    B298-299GMoottoriurheilu
+OL,11,B201GUrheilu-uutisetB460GRavit
+OL,12,B220GPalloilusarjat B470GVeikkaus
+OL,13,B670GEurojalkapallo B600GSuurtapahtumat
+OL,14,K
+OL,15,C500CALUEUUTISETE         B513GP-Pohjanm
+OL,16,B501GE-Karj.B507GKymenlaakB514GP-Savo
+OL,17,B502GE-Savo B508GLappi    B515GP{ij{t-H{
+OL,18,B503GH{me   B509GMeri-LappB516GHelsinki/
+OL,19,B504GKainuu B510GPirkanmaaB   GUusimaa
+OL,20,B505GK-Pohj.B511GPohjanmaaB517GSatakunta
+OL,21,B506GK-SuomiB512GP-KarjalaB518GVars-Suom
+OL,22,G   CUutiset saameksi:    B519GE-Pohjanm
+OL,23,F]D D520 pohjoissaami  521 inarinsaami
+PN,19902
+SC,0002
+PS,C148
+CT,8,T
+OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Vj5$C P{{hakemistojen kooste
+OL,3,V*/%C
+OL,4,C300COHJELMAT    C330CTEKSTITYSOPAS
+OL,5,B301GYle TV1     B337G[{nitekstitys
+OL,6,B302GYle TV2     B338GTekstinpeitto
+OL,7,B303GMTV3        B339GYle Klassinen
+OL,8,B304GNelonen     B340,345-346GYle Radio1
+OL,9,B305GYle Teema &     B341GYleX
+OL,10,G        Fem     B342,348GRadio Suomi
+OL,11,B306GAvaB307GLiv B    344GY|klassinen
+OL,12,B308GSubB309GJIM     B349GRadiossaEnyt
+OL,13,B310-312GYlen kanavatB371,389GYle Areena
+OL,14,G   Ehuomenna        B
+OL,15,B315-317GYlen kanavatC350COHJELMAOPAS
+OL,16,G   Eylihuomenna     FLis{{ ohjelmista
+OL,17,G                    B351-352GTV1
+OL,18,B320GTV:ss{Enyt      B353-354GTV2
+OL,19,B321GTV1Eviikko      B359-360GYle Teema
+OL,20,B322GTV2Gviikko      B       G  & Fem
+OL,21,B355GYle Urheilu     B356GAjankohtaiset
+OL,22,B365-373GNuntii Latini
+OL,23,F]D Aakkosellinen hakemisto 196-198 >>>
+PN,19903
+SC,0003
+PS,C148
+CT,8,T
+OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Vj5$C P{{hakemistojen kooste
+OL,3,V*/%C                B404GRannikkoasemat
+OL,4,C400CS[[ JA LIIKENNE B405G5 vrk:n s{{
+OL,5,B401GS{{tiedotus     B406GP{iv{n s{{
+OL,6,B402GMaa-asemat      B407G3 vrk:n s{{
+OL,7,B403GMeris{{         B408EUlkomaan s{{
+OL,8,B410GTies{{,tiety|t  B424GIlmanlaatu
+OL,9,B425-427GLennot: Hki,Tampere,Turku,Oulu
+OL,10,B428-429GLentos{{    B418GSiitep|lyt/UV
+OL,11,B460GRavit           B420GRinteet
+OL,12,G                    C470 VEIKKAUS
+OL,13,K
+OL,14,C500 ALUEUUTISET, TEKNIIKKA
+OL,15,B501-518GAlueuutiset
+OL,16,B550GKuulosivut      B580GTestisivu
+OL,17,B576GTeksti-TV-info  B584GYle-vero
+OL,18,B575CTeksti-tv- ja digi-tv-tietoa
+OL,19,B582,588GL{hetys-info,boxip{ivitys
+OL,20,B589GDigineuvonta    B590GRadioamat||rit
+OL,21,B591GDX-kuuntelijat  B592GAmmunnat
+OL,22,B599GTeksti-TV:n yhteystiedot
+OL,23,F]D Aakkosellinen hakemisto 196-198 >>>
+PN,19904
+SC,0004
+PS,C148
+CT,8,T
+OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Vj5$C P{{hakemistojen kooste
+OL,3,V*/%C
+OL,4,C700CTEXT-TV P] SVENSKA
+OL,5,B701GHuvudnyheter    B725GHuvudstadsreg.
+OL,6,B702GInrikes         B730GV{stnyland
+OL,7,B710GUtrikes         B735G]boland
+OL,8,B715GKultur och n|je B740G\sterbotten
+OL,9,B760GV{der           B745G\stnyland
+OL,10,B774-776GYleTeema&FemB786GTextning
+OL,11,B777GRadio Vega      B795GN|dhj{lpssida
+OL,12,B778GRadio X3M       B796GH|rselskadade
+OL,13,G                    B799BIndex
+OL,14,C800 VIIKKOMAKASIINIG
+OL,15,B801GViikkomakasiinin hakemisto
+OL,16,B802GVapaa-aikaG(lista,kirjat,ttv-taide)
+OL,17,B860GKansalaistaito   B858GEl{keturva
+OL,18,B861-862,870GKuluttajaB867GS{teilyturva
+OL,19,B868GPelastuspalvelu  B890GKalenteri
+OL,20,K                    E830GJoulukalenteri
+OL,21,B112GVaaratiedotteet  B866GVaaratiedote-
+OL,22,B599GTeksti-TV:n yhteystiedot       info
+OL,23,F]D  Aakkosellinen hakemisto s. 196-198

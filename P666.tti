@@ -1,0 +1,112 @@
+DE,Yle TV1 HD
+PN,66601
+SC,0001
+PS,C148
+CT,8,T
+OL,1,B]DEUROOPPA-LIIGA        D]G      G 1/4
+OL,2,K
+OL,3,FJuventus       6  5  1  0  20- 6   16
+OL,4,FLeverkusen     6  5  0  1  14- 1   15
+OL,5,FBenfica        6  5  0  1  19- 8   15
+OL,6,FBournemouth    6  5  0  1  15- 6   15
+OL,7,FFerencvaros    6  4  1  1  12- 5   13
+OL,8,FNEC Nijmegen   6  4  1  1  14-12   13
+OL,9,FSt.Gilloise    6  3  3  0  14- 6   12
+OL,10,FAZ Alkmaar     6  4  0  2  12- 6   12
+OL,11,BOlympiakos     6  3  2  1   7- 6   11
+OL,12,BHoffenheim     6  3  1  2  13- 8   10
+OL,13,BBesiktas       6  3  1  2  13-13   10
+OL,14,BSalzburg       6  3  1  2   6- 8   10
+OL,15,BCrystal P      6  2  3  1  13- 9    9
+OL,16,BMilan          6  3  0  3  11- 9    9
+OL,17,BAnderlecht     6  3  0  3  10- 8    9
+OL,18,BPlzen          6  3  0  3  10- 9    9
+OL,19,BRennes         6  2  3  1   7- 7    9
+OL,20,BLyon           6  2  3  1   8- 9    9
+OL,21,K
+OL,22,K
+OL,23,K
+PN,66602
+SC,0002
+PS,C148
+CT,8,T
+OL,1,B]DEUROOPPA-LIIGA        D]G      G 2/4
+OL,2,K
+OL,3,BCeltic         6  3  0  3  11-14    9
+OL,4,BReal Sociedad  6  2  2  2  13- 8    8
+OL,5,BLevski         6  2  2  2   7- 7    8
+OL,6,BSunderland     6  2  2  2   5- 8    8
+OL,7,BDinamo Zagreb  6  2  1  3   6- 8    7
+OL,8,BMarseille      6  2  1  3   4- 7    7
+OL,9,GTorreense      6  2  0  4  10-14    6
+OL,10,GNK Celje       6  1  3  2   6-10    6
+OL,11,GOmonia         6  2  0  4   9-14    6
+OL,12,GOFI Crete      6  2  0  4   7-13    6
+OL,13,GJagiellonia B  6  1  2  3   7-10    5
+OL,14,GLech Poznan    6  1  2  3   6-15    5
+OL,15,GSparta Praha   6  1  1  4   8-11    4
+OL,16,GCelta Vigo     6  1  1  4   6- 9    4
+OL,17,GSturm Graz     6  1  1  4   4-10    4
+OL,18,GLillestr|m     6  0  3  3   5-13    3
+OL,19,GHapoel B       6  0  1  5   3-15    1
+OL,20,GArarat A       6  0  0  6   6-19    0
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@zdDIo|
+PN,66603
+SC,0003
+PS,C148
+CT,8,T
+OL,1,B]DEUROOPPA-LIIGA        D]G      G 3/4
+OL,2,K
+OL,3,B21.01.
+OL,4, Olympiakos    - Hoffenheim   F19.45
+OL,5, Real Sociedad - Plzen        F19.45
+OL,6, Ferencvaros   - Juventus     F19.45
+OL,7, Sturm Graz    - OFI Crete    F19.45
+OL,8, Jagiellonia B - Lyon         F19.45
+OL,9, Besiktas      - St.Gilloise  F19.45
+OL,10, NEC Nijmegen  - Benfica      F19.45
+OL,11, Lillestr|m    - Bournemouth  F19.45
+OL,12, Ararat A      - NK Celje     F19.45
+OL,13, Leverkusen    - Salzburg     F22.00
+OL,14, AZ Alkmaar    - Dinamo ZagrebF22.00
+OL,15, Celtic        - Marseille    F22.00
+OL,16, Rennes        - Omonia       F22.00
+OL,17, Anderlecht    - Sunderland   F22.00
+OL,18, Lech Poznan   - Torreense    F22.00
+OL,19, Crystal P     - Sparta Praha F22.00
+OL,20, Hapoel B      - Celta Vigo   F22.00
+OL,21, Levski        - Milan        F22.00
+OL,22,K
+OL,23,K
+OL,26,@sdDIo|
+PN,66604
+SC,0004
+PS,C148
+CT,8,T
+OL,1,B]DEUROOPPA-LIIGA        D]G      G 4/4
+OL,2,K
+OL,3,B28.01.
+OL,4, Benfica       - AZ Alkmaar   F22.00
+OL,5, Juventus      - Real SociedadF22.00
+OL,6, Milan         - Ararat A     F22.00
+OL,7, Lyon          - Leverkusen   F22.00
+OL,8, Marseille     - Anderlecht   F22.00
+OL,9, Plzen         - Jagiellonia BF22.00
+OL,10, St.Gilloise   - Celtic       F22.00
+OL,11, Dinamo Zagreb - Sturm Graz   F22.00
+OL,12, Salzburg      - Crystal P    F22.00
+OL,13, Sparta Praha  - Rennes       F22.00
+OL,14, Bournemouth   - Hapoel B     F22.00
+OL,15, Sunderland    - Levski       F22.00
+OL,16, NK Celje      - NEC Nijmegen F22.00
+OL,17, Omonia        - Besiktas     F22.00
+OL,18, Celta Vigo    - Lillestr|m   F22.00
+OL,19, Hoffenheim    - Ferencvaros  F22.00
+OL,20, Torreense     - Olympiakos   F22.00
+OL,21, OFI Crete     - Lech Poznan  F22.00
+OL,22,K
+OL,23,K
+OL,26,@zdLYo|

@@ -1,0 +1,140 @@
+DE,Yle TV1 HD
+PN,66201
+SC,0001
+PS,C148
+CT,8,T
+OL,1,B]DMESTARIEN LIIGA       D]G      G 1/5
+OL,2,K
+OL,3,FReal Madrid    6  6  0  0  22-10   18
+OL,4,FBarcelona      6  5  0  1  20- 8   15
+OL,5,FPSG            6  4  2  0  23- 8   14
+OL,6,FComo           6  4  1  1  20- 6   13
+OL,7,FReal Betis     6  4  1  1  10- 6   13
+OL,8,FDortmund       6  4  1  1  10- 7   13
+OL,9,FLiverpool      6  4  0  2  18-12   12
+OL,10,FSporting CP    6  3  2  1  10- 6   11
+OL,11,BArsenal        6  3  2  1  11- 8   11
+OL,12,BAston Villa    6  3  1  2  13- 8   10
+OL,13,BMan City       6  3  1  2  15-11   10
+OL,14,BGalatasaray    6  3  1  2  12-12   10
+OL,15,BInter          6  3  0  3  11- 8    9
+OL,16,BFC Porto       6  3  0  3   9- 8    9
+OL,17,BClub Brugge    6  3  0  3  12-12    9
+OL,18,BVillarreal     6  3  0  3  13-16    9
+OL,19,BFenerbahce     6  2  3  1   9-13    9
+OL,20,BB. M~nchen     6  2  2  2  16-12    8
+OL,21,K
+OL,22,K
+OL,23,K
+PN,66202
+SC,0002
+PS,C148
+CT,8,T
+OL,1,B]DMESTARIEN LIIGA       D]G      G 2/5
+OL,2,K
+OL,3,BAtl Madrid     6  2  2  2   7- 6    8
+OL,4,BMan Utd        6  2  2  2  11-11    8
+OL,5,BShakhtar D     6  2  1  3   7- 5    7
+OL,6,BLASK           6  2  1  3  12-12    7
+OL,7,BVfB Stuttgart  6  2  1  3   7- 7    7
+OL,8,BViking         6  2  1  3  12-14    7
+OL,9,GNapoli         6  2  1  3  10-14    7
+OL,10,GRB Leipzig     6  2  1  3   9-13    7
+OL,11,GLille          6  2  1  3   7-11    7
+OL,12,GBod|/Glimt     6  2  1  3   5-13    7
+OL,13,GRoma           6  1  3  2  12-10    6
+OL,14,GLens           6  2  0  4   9-19    6
+OL,15,GPSV Eindhoven  6  1  2  3   5-10    5
+OL,16,GSlavia Praha   6  1  1  4  10-13    4
+OL,17,GAEK Ateena     6  1  1  4   8-15    4
+OL,18,GFeyenoord      6  1  0  5   6-15    3
+OL,19,GSabah          6  1  0  5   7-18    3
+OL,20,GSlovan B       6  0  0  6   1-22    0
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@tDBDo|
+PN,66203
+SC,0003
+PS,C148
+CT,8,T
+OL,1,B]DMESTARIEN LIIGA       D]G      G 3/5
+OL,2,K
+OL,3,B19.01.
+OL,4, Bod|/Glimt    - Atl Madrid   F19.45
+OL,5, Galatasaray   - Feyenoord    F19.45
+OL,6, Real Madrid   - LASK         F22.00
+OL,7, Inter         - Liverpool    F22.00
+OL,8, Aston Villa   - Dortmund     F22.00
+OL,9, FC Porto      - Slavia Praha F22.00
+OL,10, Lille         - Slovan B     F22.00
+OL,11, VfB Stuttgart - Club Brugge  F22.00
+OL,12, AEK Ateena    - Roma         F22.00
+OL,13,K
+OL,14,B20.01.
+OL,15, Fenerbahce    - Villarreal   F19.45
+OL,16, Sabah         - Napoli       F19.45
+OL,17, Sporting CP   - Barcelona    F22.00
+OL,18, Man Utd       - B. M~nchen   F22.00
+OL,19, Real Betis    - Arsenal      F22.00
+OL,20, RB Leipzig    - Shakhtar D   F22.00
+OL,21, Como          - PSG          F22.00
+OL,22, Lens          - Man City     F22.00
+OL,23, Viking        - PSV EindhovenF22.00
+OL,26,@lDBDo|
+PN,66204
+SC,0004
+PS,C148
+CT,8,T
+OL,1,B]DMESTARIEN LIIGA       D]G      G 4/5
+OL,2,K
+OL,3,B27.01.
+OL,4, PSG           - Galatasaray  F22.00
+OL,5, B. M~nchen    - Real Betis   F22.00
+OL,6, Liverpool     - Lens         F22.00
+OL,7, Man City      - Sporting CP  F22.00
+OL,8, Arsenal       - Sabah        F22.00
+OL,9, Barcelona     - Como         F22.00
+OL,10, Atl Madrid    - Fenerbahce   F22.00
+OL,11, Dortmund      - AEK Ateena   F22.00
+OL,12, Roma          - Lille        F22.00
+OL,13, Club Brugge   - Bod|/Glimt   F22.00
+OL,14, PSV Eindhoven - VfB StuttgartF22.00
+OL,15, Feyenoord     - RB Leipzig   F22.00
+OL,16, Napoli        - Viking       F22.00
+OL,17, Villarreal    - Man Utd      F22.00
+OL,18, Shakhtar D    - Real Madrid  F22.00
+OL,19, Slavia Praha  - Aston Villa  F22.00
+OL,20, Slovan B      - Inter        F22.00
+OL,21, LASK          - FC Porto     F22.00
+OL,22,K
+OL,23,K
+OL,26,@uDJTo|
+PN,66205
+SC,0005
+PS,C148
+CT,8,T
+OL,1,B]DMESTARIEN LIIGA       D]G      G 5/5
+OL,2,K
+OL,3,BMAALIP\RSSI
+OL,4,K
+OL,5,GKylian Mbapp`               RMA     8
+OL,6,FAnastasios Douvikas         COM     6
+OL,7,FErling Haaland              MCI     6
+OL,8,FLuis Su}rez                 SCP     6
+OL,9,FNicolo Tresoldi             CLB     6
+OL,10,GDonyell Malen               ROM     5
+OL,11,GRaphinha                    BAR     5
+OL,12,GSerhou Guirassy             BVB     5
+OL,13,FAleksey Batrakov            GAL     4
+OL,14,FBruno Fernandes             MUN     4
+OL,15,FErmedin Demirovic           VFB     4
+OL,16,FFabi}n                      PSG     4
+OL,17,FHarry Kane                  FCB     4
+OL,18,FOusmane Demb`l`             PSG     4
+OL,19,GAlexander Isak              LIV     3
+OL,20,GAlexis Mac Allister         LIV     3
+OL,21,GAnthony Gordon              BAR     3
+OL,22,GAntonio Nusa                RBL     3
+OL,23,GAyase Ueda                  LIL     3
+OL,26,@pDDHrpxdBErp

@@ -1,0 +1,194 @@
+DE,Yle TV1 HD
+PN,47401
+SC,0001
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 1/7
+OL,2,K
+OL,3,F         17.12.2026 KIERROS 51
+OL,4,K
+OL,5,BVoittonumerotFKunkkunumero
+OL,6,K
+OL,7,BP{iv{:
+OL,8,G 1, 2, 7, 8,15,22,26,30,40,41,
+OL,9,G43,54,55,F59G,60,61,62,67,69,70
+OL,10,K
+OL,11,BIlta:
+OL,12,G 4, 7,11,12,16,17,19,22,F30G,31,
+OL,13,G36,40,46,51,54,56,58,59,60,69
+OL,14,K
+OL,15,BMy|h{isilta:
+OL,16,G 9,13,18,24,25,26,27,F28G,32,34,
+OL,17,G39,40,41,42,44,46,54,56,59,68
+OL,18,K
+OL,19,B     Peliajat p{{ttyv{t joka p{iv{
+OL,20,B       klo 14.45, 20.45 ja 22.45
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+PN,47402
+SC,0002
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 2/7
+OL,2,K
+OL,3,F         16.12.2026 KIERROS 51
+OL,4,K
+OL,5,BVoittonumerotFKunkkunumero
+OL,6,K
+OL,7,BP{iv{:
+OL,8,G 4, 6,11,19,26,27,29,33,34,42,
+OL,9,G45,F46G,51,53,62,65,66,67,69,70
+OL,10,K
+OL,11,BIlta:
+OL,12,G 1, 3,12,14,19,F21G,23,24,28,34,
+OL,13,G36,46,51,52,56,57,60,61,63,66
+OL,14,K
+OL,15,BMy|h{isilta:
+OL,16,G 5, 6, 7,10,12,17,19,22,F25G,32,
+OL,17,G35,42,46,49,50,54,58,62,63,67
+OL,18,K
+OL,19,B     Peliajat p{{ttyv{t joka p{iv{
+OL,20,B       klo 14.45, 20.45 ja 22.45
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+PN,47403
+SC,0003
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 3/7
+OL,2,K
+OL,3,F         15.12.2026 KIERROS 51
+OL,4,K
+OL,5,BVoittonumerotFKunkkunumero
+OL,6,K
+OL,7,BP{iv{:
+OL,8,G 1, 3, 5,13,14,21,23,29,30,32,
+OL,9,G37,41,F43G,46,47,51,58,62,67,68
+OL,10,K
+OL,11,BIlta:
+OL,12,G 1, 2, 3, 7,12,21,26,30,31,F33G,
+OL,13,G37,39,41,42,46,50,51,52,59,70
+OL,14,K
+OL,15,BMy|h{isilta:
+OL,16,G 1,10,13,14,24,25,27,28,F30G,31,
+OL,17,G38,40,42,44,50,52,53,56,57,70
+OL,18,K
+OL,19,B     Peliajat p{{ttyv{t joka p{iv{
+OL,20,B       klo 14.45, 20.45 ja 22.45
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+PN,47404
+SC,0004
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 4/7
+OL,2,K
+OL,3,B     VOITTOKERTOIMET
+OL,4,K
+OL,5,B      Keno11
+OL,6,B 11G 1000000BKeno10
+OL,7,B 10G   25000 200000BKeno9
+OL,8,BO 9G     500   5000 50000BKeno8
+OL,9,BI 8G      50    200  1200 10000BKeno7
+OL,10,BK 7G       6     20    50   240  2400
+OL,11,BE 6G       2      4    10    20   100
+OL,12,BI 5G       1      1     2     3    10
+OL,13,BN 4G       -      -     -     1     1
+OL,14,B  0G       1      1
+OL,15,K
+OL,16,C  Voitto = panos x kerroin
+OL,17,K
+OL,18,GKunkin voittoluokan voittojen summa
+OL,19,Garvontaa kohden voi olla enint{{n
+OL,20,G2,5ME.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@|dBEOk
+PN,47405
+SC,0005
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 5/7
+OL,2,K
+OL,3,B     VOITTOKERTOIMET
+OL,4,K
+OL,5,BO    Keno6
+OL,6,BI 6G   420BKeno5
+OL,7,BK 5G    20   200BKeno4
+OL,8,BE 4G     3     9    32BKeno3
+OL,9,BI 3G     1     1     2    18BKeno2
+OL,10,BN 2G     -     -     1     1     7
+OL,11,K
+OL,12,C  Voitto = panos x kerroin
+OL,13,K
+OL,14,GKunkin voittoluokan voittojen summa
+OL,15,Garvontaa kohden voi olla enint{{n
+OL,16,G2,5ME.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@xdBEOk
+PN,47406
+SC,0006
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 6/7
+OL,2,K
+OL,3,B     KUNKKUKERTOIMET
+OL,4,K
+OL,5,B      Keno11
+OL,6,B 11G 3000000BKeno10
+OL,7,B 10G   50000 500000B Keno9
+OL,8,B  9G    1200  10000 150000BKeno8
+OL,9,BO 8G     100    500   3000 30000BKeno7
+OL,10,BI 7G      20     50    100   800  6000
+OL,11,BK 6G       4     10     20    60   300
+OL,12,BE 5G       3      4      6     6    30
+OL,13,BI 4G       2      2      2     4     6
+OL,14,BN 3G       2      2      2     2     2
+OL,15,B  2G       2      2      2     2     2
+OL,16,B  1G       5      4      4     6     6
+OL,17,K
+OL,18,C  Voitto = panos x kerroin
+OL,19,K
+OL,20,GKunkin voittoluokan voittojen summa
+OL,21,Garvontaa kohden voi olla enint. 3ME.
+OL,22,K
+OL,23,K
+OL,26,@}dQcOk
+PN,47407
+SC,0007
+PS,C148
+CT,8,T
+OL,1,D]G              KENO             G 7/7
+OL,2,K
+OL,3,B     KUNKKUKERTOIMET
+OL,4,K
+OL,5,B     Keno6
+OL,6,BO 6G  2000BKeno5
+OL,7,BI 5G    90   600BKeno4
+OL,8,BK 4G    10    34   200BKeno3
+OL,9,BE 3G     4     6    14   100BKeno2
+OL,10,BI 2G     2     4     6    10    50
+OL,11,BN 1G     6     6     6     6    10
+OL,12,K
+OL,13,C  Voitto = panos x kerroin
+OL,14,K
+OL,15,GKunkin voittoluokan voittojen summa
+OL,16,Garvontaa kohden voi olla enint{{n
+OL,17,G3ME.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ydACOk

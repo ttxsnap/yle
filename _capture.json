@@ -1,0 +1,23 @@
+{
+ "service": "Yle TV1 HD",
+ "pid": 49,
+ "pages": 504,
+ "subpages": 1867,
+ "hex_pages": [],
+ "saved": "2026-12-18T12:21:03+0000",
+ "header": {
+  "page": "100",
+  "raw": "100 YLE TEKSTI-TV 18.12.14:20:53"
+ },
+ "x26_pages": 516,
+ "rolling_pages": [
+  "100",
+  "341",
+  "504"
+ ],
+ "data_pages": {},
+ "dvr_overflows": 0,
+ "cn_db": 31.33,
+ "mhz": 290,
+ "kept_missing": {}
+}

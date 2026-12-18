@@ -1,0 +1,101 @@
+DE,Yle TV1 HD
+PN,58001
+SC,0001
+PS,C148
+CT,8,T
+OL,1,M    QXRXSXT UXVXWX G 1/4
+OL,3,G            YLEISRADIO Oy      Q A
+OL,4,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,5,W]   AMT[M[ ON TEKNIIKAN TESTISIVU
+OL,7,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,8,K
+OL,9,GPainaHpiilotekstiI-n{pp{int{
+OL,10,G                           RX `p
+OL,11,A] Bpunainen pohjav{ri \    RXh~||4
+OL,12,B] Dvihre{ pohjav{ri    \   RX*o//%
+OL,13,C] Ekeltainen pohjav{ri  \  RX jQ|4
+OL,14,D] Gsininen pohjav{ri     \ RX jQ/%
+OL,15,E] Bmagenta pohjav{ri   U \RX j||4
+OL,16,V] Asyaani pohjav{ri        \RX*///%
+OL,17,W] Dvalkoinen pohjav{ri      \R
+OL,18,K
+OL,19,H BVILKKUUI CEI VILKU
+OL,20,K
+OL,21,GABCD@EFGHIJKLMNOPQRSTUVWXY^Z][\
+OL,22,Gabcd`efghijklmnopqrstuvwxy~z}{|
+OL,23,G1234567890 !"#$%&'()*+=><?:-;/.,_
+PN,58002
+SC,0002
+PS,C148
+CT,8,T
+OL,1,G         TEKNIIKAN TESTISIVU     G 2/4
+OL,2,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,3,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,4,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,5,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,6,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,7,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,8,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,9,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,10,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,11,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,12,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,13,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,14,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,15,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,16,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,17,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,18,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,19,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,20,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,21,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,22,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+OL,23,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+PN,58003
+SC,0003
+PS,C148
+CT,8,T
+OL,1,D]G     Testisivu: uusia merkkej{ G 3/4
+OL,3,Gascii-merkkej{    *(/) '( )
+OL,4, erikoismerkkej{   SL <>     .   - #
+OL,5,          nuolia   < >v
+OL,6,            euro   E
+OL,8, uusia kirjaimia   siLlKTtHhLl
+OL,9,                     DddNn\|[{Oo
+OL,11, akuutti (acute)   ]}c@`IiLlNnOoSsUuYyZz
+OL,12, gravis (grave)    AaEeIiOoUu
+OL,14, aaltoviiva(caron) Aa  NnOo
+OL,15, treema (diaresis) EeIiYy
+OL,16, kaksoisakuutti    \|^~
+OL,26,@kdISP`TpmUPnVpnWPoXPpYp}ZP~[p~\PldISOR
+OL,26,AToQUoSVoUWo]XOXYoXZoh[OY\oY]o[^o^_oP`o_
+OL,26,BaOhboicojdokeOlfOpmdISOVTbnUbmVoWndISOk
+OL,26,CpdISo}TozUOtVO|WOxXovYo~ZOr[Oz\os]o{qdI
+OL,26,DSOvTO~UOqVoyWOyXOwYOZot[o|\op]ox^Ou_O}
+OL,26,EsdISr`TrpUrqXrdYrtZRf[Rv\Rg]Rw^rg_rw`ri
+OL,26,Farybrjcrzdrler|fRmgR}tdISq`TqpUqbVqrWqd
+OL,26,GXqtYqgZqw[qj\qzvdISt`TtpUtdVttWTgXTwYtg
+OL,26,HZtw[tj\tzwdISxbTxrUxdVxtWxlXx|xdIS}gT}w
+OL,26,IU}jV}z
+PN,58004
+SC,0004
+PS,C148
+CT,8,T
+OL,1,D]G     Testisivu: lis{{ merkkej{ G 4/4
+OL,3, sirkumfleksi  Aa  Ee    Ii  Oo  Uu
+OL,5, hattu (caron) CDELNRSTZcdelnrstz
+OL,7, lyhyysmerkki (breve)   Gg
+OL,9, pituusmerkki (makron)           u
+OL,11, sedilji (cedilla)  Cc e          Ss
+OL,13, h{nt{ (ogonek)     AaEe   u
+OL,15, alapuolinen pilkku Tt
+OL,17, yl{puolinen ympyr{ Uu
+OL,19, yl{puolinen piste  C GIZcegz
+OL,26,@kdGOs`PspQsaRsqSsbTsrUscVssWSdXStYsdZst
+OL,26,A[Se\Su]sg^sw_si`syasjbszcskds{eslfs|mdG
+OL,26,BOaP_bQbR_fS_gT_iUiV_jW_mXqY_rZr[_v
+OL,26,C\_w]_y^y__z`_}oDLXvcYvsZvj[vzqDLXu`Yup
+OL,26,DZub[ur\ud]ut^ug_uw`ujauzsDJT{aU{qV{bW{r
+OL,26,EX{cYrsZ{e[{u\[f][v^[g_[w`[ia[yb{ic{yuDJ
+OL,26,FT~`U~pV~bW~rX~dY~tZ~j[~zwDJT[jU[zyDJTzj
+OL,26,GUzz{DJTwaUwbVwcWwdXWmYwqZwr[ws\W}

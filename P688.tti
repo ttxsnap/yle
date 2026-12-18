@@ -1,0 +1,55 @@
+DE,Yle TV1 HD
+PN,68801
+SC,0001
+PS,C148
+CT,8,T
+OL,1,D]GRANSKAN LIIGA         A]G      G 1/2
+OL,2,K
+OL,3,GPSG             14 11  2  1  31-12   35
+OL,4,GMarseille       14  9  0  5  29-18   27
+OL,5,GParis FC        14  7  3  4  21-13   24
+OL,6,GLyon            14  7  2  5  20-15   23
+OL,7,GMonaco          14  6  5  3  21-18   23
+OL,8,GRennes          14  7  2  5  32-30   23
+OL,9,GLille           14  6  4  4  16-13   22
+OL,10,GLorient         14  6  4  4  14-11   22
+OL,11,GBrest           14  6  3  5  23-17   21
+OL,12,GLens            14  6  2  6  25-20   20
+OL,13,GNice            14  6  2  6  22-19   20
+OL,14,GToulouse        14  4  6  4  20-20   18
+OL,15,GLe Mans         14  3  6  5  17-24   15
+OL,16,GTroyes          14  4  2  8  13-24   14
+OL,17,GStrasbourg      14  4  1  9  21-27   13
+OL,18,BAuxerre         14  3  4  7  16-29   13
+OL,19,FAngers          14  3  2  9  13-30   11
+OL,20,FLe Havre        14  2  2 10  14-28    8
+OL,21,K
+OL,22,K
+OL,23,K
+PN,68802
+SC,0002
+PS,C148
+CT,8,T
+OL,1,D]GRANSKAN LIIGA         A]G      G 2/2
+OL,2,K
+OL,3,B02.01.
+OL,4, Brest         - Marseille    F18.00
+OL,5, Lorient       - Auxerre      F22.00
+OL,6, Monaco        - Nice         F22.00
+OL,7, Toulouse      - Angers       F22.00
+OL,8, Troyes        - Rennes       F22.00
+OL,9,K
+OL,10,B03.01.
+OL,11, Le Mans       - Lyon         F16.00
+OL,12, Lille         - Strasbourg   F18.15
+OL,13, Paris FC      - Le Havre     F18.15
+OL,14, Lens          - PSG          F21.45
+OL,15,K
+OL,16,B15.01.
+OL,17, Marseille     - Lille        F21.45
+OL,18,K
+OL,19,B16.01.
+OL,20, Angers        - PSG          F18.15
+OL,21, Auxerre       - Troyes       F21.45
+OL,22, Nice          - Le Havre     F21.45
+OL,23, Rennes        - Lens         F21.45
