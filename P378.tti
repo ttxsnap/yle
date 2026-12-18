@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,37801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
 OL,2,Qj5$A]GKATSOTUIMMAT / VKO 50 CTV1 G
@@ -28,7 +28,7 @@ OL,22,G10. MOT/ma                      341 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
 PN,37802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Qj5$A]GKATSOTUIMMAT / VKO 50 CTV2 G
@@ -55,7 +55,7 @@ OL,22,G10. Salibandyn MM-kilpailut:/su 294 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
 PN,37803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Qj5$A]GKATSOTUIMMAT / VKO 50 CMTV3 G
@@ -82,7 +82,7 @@ OL,22,G10. Urheiluextra/su             365 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
 PN,37804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Qj5$A]GKATSOTUIMMAT / VKO 50 CNELONEN G

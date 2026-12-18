@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,32401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]D          D]                 G G 1/2
 OL,2,G]DTV FINLANDD]G   Lauantai 19.12.
@@ -12,23 +12,23 @@ OL,6, 08.32GPikku Kakkonen: SeikkailukoneET
 OL,7, 08.53GJoulukalenteri: J{{t{v{ seikkailu
 OL,8,      G(S)ET
 OL,9, 09.30GMeid{n maamme - V}rt landBA
-OL,10, 10.00GYle Uutiset UusimaaETFA
-OL,11, 10.05GYle Uutiset Kaakkois-SuomiETFA
-OL,12, 10.10GYle Uutiset Lounais-SuomiETFA
-OL,13, 10.15GYle Uutiset H{meETFA
-OL,14, 10.20GYle Uutiset PirkanmaaETFA
+OL,10, 10.00GYle Uutiset UusimaaETBA
+OL,11, 10.04GYle Uutiset Kaakkois-SuomiETBA
+OL,12, 10.09GYle Uutiset Lounais-SuomiETBA
+OL,13, 10.14GYle Uutiset H{meETBA
+OL,14, 10.19GYle Uutiset PirkanmaaETBA
 OL,15, 10.25GYle Uutiset Keski-Suomi ja Etel{-
-OL,16,      GSavoETFA
-OL,17, 10.30GYle Uutiset It{-SuomiETFA
-OL,18, 10.35GYle Uutiset PohjanmaaETFA
-OL,19, 10.40GYle Uutiset Pohjois-SuomiETFA
-OL,20, 10.45GYle Uutiset LappiETFA
-OL,21, 10.50GYle OddasatBA
-OL,22, 10.54GOddasatFA
+OL,16,      GSavoETBA
+OL,17, 10.30GYle Uutiset It{-SuomiETBA
+OL,18, 10.35GYle Uutiset PohjanmaaETBA
+OL,19, 10.40GYle Uutiset Pohjois-SuomiETBA
+OL,20, 10.44GYle Uutiset LappiETBA
+OL,21, 10.49GYle OddasatBA
+OL,22, 10.54GOddasatBA
 OL,23,D]G    Lis{tietoja sivullaG326
 PN,32402
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]D          D]                 G G 2/2
 OL,2,G]DTV FINLANDD]G   Lauantai 19.12.
@@ -43,7 +43,7 @@ OL,10, 13.55GIlmakuvien SuomiETBA
 OL,11, 15.20GMuuttoET
 OL,12, 15.50GSuomiLOVEETBA
 OL,13, 17.05GPoliisiopiskelijatG(7)ETBA
-OL,14, 17.31GPuoli seitsem{n irtiETFA
+OL,14, 17.31GPuoli seitsem{n irtiETBA
 OL,15, 17.59G[l{ koske!G(12)ETBA
 OL,16, 18.30GYle Nyheter TV-nytt 19.30FA
 OL,17, 18.40GVarislintujen salatut el{m{tETBA

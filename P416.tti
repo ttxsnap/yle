@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,41601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 1/32
 OL,2,K
@@ -29,7 +29,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 2/32
 OL,2,K
@@ -57,7 +57,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 3/32
 OL,2,K
@@ -84,7 +84,7 @@ OL,22,GFintraffic Tieliikennekeskus
 OL,23,GPuh: 02002100
 PN,41604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 4/32
 OL,2,K
@@ -112,7 +112,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41605
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 5/32
 OL,2,K
@@ -139,7 +139,7 @@ OL,22,K
 OL,23,GFintraffic Tieliikennekeskus
 PN,41606
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 6/32
 OL,2,K
@@ -167,7 +167,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41607
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 7/32
 OL,2,K
@@ -195,7 +195,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41608
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 8/32
 OL,2,K
@@ -223,7 +223,7 @@ OL,23,K
 OL,26,@|dKWP`
 PN,41609
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 9/32
 OL,2,K
@@ -250,7 +250,7 @@ OL,22,K
 OL,23,GFintraffic Tieliikennekeskus
 PN,41610
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G10/32
 OL,2,K
@@ -278,7 +278,7 @@ OL,23,K
 OL,26,@}dKWP`
 PN,41611
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G11/32
 OL,2,K
@@ -305,7 +305,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41612
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G12/32
 OL,2,K
@@ -332,7 +332,7 @@ OL,22,GKiertotien maksimikuorma: 75 t
 OL,23,GTy|koneita liikenteen seassa
 PN,41613
 SC,0013
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G13/32
 OL,2,K
@@ -360,7 +360,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41614
 SC,0014
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G14/32
 OL,2,K
@@ -387,7 +387,7 @@ OL,22,GFintraffic Tieliikennekeskus
 OL,23,GPuh: 02002100
 PN,41615
 SC,0015
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G15/32
 OL,2,K
@@ -415,7 +415,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41616
 SC,0016
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G16/32
 OL,2,K
@@ -442,7 +442,7 @@ OL,22,K
 OL,23,GAjoneuvon maksimileveys: 7 m
 PN,41617
 SC,0017
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G17/32
 OL,2,K
@@ -470,7 +470,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41618
 SC,0018
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G18/32
 OL,2,K
@@ -497,7 +497,7 @@ OL,22,GTy|koneita liikenteen seassa
 OL,23,GNopeusrajoitus: 60 km/h
 PN,41619
 SC,0019
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G19/32
 OL,2,K
@@ -524,7 +524,7 @@ OL,22,G16:00
 OL,23,GKiertotie k{yt|ss{
 PN,41620
 SC,0020
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G20/32
 OL,2,K
@@ -551,7 +551,7 @@ OL,22,GKiertotie k{yt|ss{
 OL,23,GKiertotien mutkat ovat loivia
 PN,41621
 SC,0021
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G21/32
 OL,2,K
@@ -578,7 +578,7 @@ OL,22,K
 OL,23,GAjankohta: 13.07.2026 - 31.10.2027.
 PN,41622
 SC,0022
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G22/32
 OL,2,K
@@ -605,7 +605,7 @@ OL,22,GKevyen liikenteen v{yl{
 OL,23,Gsuljettu/kavennettu
 PN,41623
 SC,0023
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G23/32
 OL,2,K
@@ -632,7 +632,7 @@ OL,22,GTy|koneita liikenteen seassa
 OL,23,GNopeusrajoitus: 30 km/h
 PN,41624
 SC,0024
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G24/32
 OL,2,K
@@ -659,7 +659,7 @@ OL,22,GAjankohta: 17.11.2025 - 30.09.2028.
 OL,23,GTy|aika: ma-pe 06:00-22:00
 PN,41625
 SC,0025
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G25/32
 OL,2,K
@@ -687,7 +687,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41626
 SC,0026
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G26/32
 OL,2,K
@@ -715,7 +715,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41627
 SC,0027
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G27/32
 OL,2,K
@@ -742,7 +742,7 @@ OL,22,K
 OL,23,GFintraffic Tieliikennekeskus
 PN,41628
 SC,0028
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G28/32
 OL,2,K
@@ -770,7 +770,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41629
 SC,0029
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G29/32
 OL,2,K
@@ -797,7 +797,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41630
 SC,0030
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G30/32
 OL,2,K
@@ -825,7 +825,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41631
 SC,0031
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G31/32
 OL,2,K
@@ -853,7 +853,7 @@ OL,23,K
 OL,26,@xdKWP`
 PN,41632
 SC,0032
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 8 - 29    G32/32
 OL,2,K

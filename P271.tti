@@ -1,12 +1,13 @@
 DE,Yle TV1 HD
-PN,27100
-SC,0000
+PN,27101
+SC,0001
 PS,8140
-OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA
+CT,8,T
+OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 1/2
 OL,2,K
-OL,3,Bklo 18.30
-OL,4,K
-OL,5,GHonka         - Vilpas     F
+OL,3,GHonka         - Vilpas     B    89-102
+OL,4,B(26-26, 21-28, 14-21, 28-27)
+OL,5,K
 OL,6,K
 OL,7,K
 OL,8,K
@@ -25,6 +26,30 @@ OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 272
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,27102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/2
+OL,2,K
+OL,3,GHonka         - Vilpas     B    89-102
+OL,4,B(26-26, 21-28, 14-21, 28-27)
+OL,5,K
+OL,6,FPeltoniemi   23/6  Martin       22/3
+OL,7,FTuomi        20/3  Godfrey      20/3
+OL,8,FFaulkner     19/4  Aalto        18/5
+OL,9,K
+OL,10,GYleis|{: 894
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

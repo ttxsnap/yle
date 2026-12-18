@@ -3,27 +3,28 @@ PN,34900
 SC,0000
 PS,8140
 OL,1,G       CRadiot: Nyt ja seuraavaksi
-OL,2,G Suomi B18.02 Puhelinlangat laulaa
-OL,3,G        18.50 Meris{{
-OL,4,G        18.55 Puhelinlangat laulaa
-OL,5,G Radio B17.35 N{ist{ levyist{ en luovu:
-OL,6,G 1      18.35 Hartaita s{veli{
-OL,7,G        18.50 Iltahartaus
-OL,8,G YleX  B17.00 DJ Orion - 10h eeppinen j
-OL,9,G        21.00 DJ Orion - 10h eeppinen j
-OL,10,G        06.00 YleX Aamu: Parhaat palat
-OL,11,G Klass B14.00 P{iv{klassinen
-OL,12,G        18.30 Iltaklassinen
-OL,13,G Vega  B18.03 Vega Eftermiddag
-OL,14,G        19.00 Yle Nyheter, v{der- och s
-OL,15,G        19.15 Aftonandakt
-OL,16,G X3M   B17.00 X3M Kv{ll
-OL,17,G        19.00 X3M Throwback
-OL,18,G        20.00 Ted & Kaj
+OL,2,G Suomi B23.02 Club Millennium
+OL,3,G        00.00 Yle Uutiset
+OL,4,G        00.02 Y|radio - toiveiden y| -
+OL,5,G Radio B23.40 Y|klassinen
+OL,6,G 1      07.30 Kirjani tarina: Jyrki Kii
+OL,7,G        07.51 Yksi on hyv{{ seuraa
+OL,8,G YleX  B21.00 DJ Orion - 10h eeppinen j
+OL,9,G        06.00 YleX Aamu: Parhaat palat
+OL,10,G        10.00 Viki ja K|pi Show: Parhaa
+OL,11,G Klass B23.40 Y|klassinen
+OL,12,G        07.30 Aamuklassinen
+OL,13,G Vega  B22.15 Dansbandsfeber: Micke Ahl
+OL,14,G        00.00 Nattklassiskt
+OL,15,G        06.03 Lite klokare
+OL,16,G X3M   B23.00 Supernova
+OL,17,G        00.00 Nattklassiskt
+OL,18,G        06.00 X3M Mood
 OL,19,G Sami  B07.00 Yle S}mi idit - iideed -
 OL,20,G        07.30 Yle Oddasat S}pmi
-OL,21,G Mondo B18.00 ERR eesti keeles.
-OL,22,G        18.30 BBC in English.
+OL,21,G Mondo B22.00 BBC in English.
+OL,22,G        00.00 BBC in English.
 OL,23,G       ELis{{ radio-ohjelmista 339-350
+OL,24,
 OL,26,@{DJTrpYOyaOy|DJTOyUOy\rp
 FL,4FF,4FF,4FF,4FF,4FF,4FF

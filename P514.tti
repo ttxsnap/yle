@@ -1,9 +1,36 @@
 DE,Yle TV1 HD
 PN,51401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GPohjois-Savo        PERJANTAI  G 1/5
+OL,2,K
+OL,3,BAnalyysi: Suomessa saa tunnustamalla
+OL,4,Banteeksi jopa j{rjest{ytyneeseen
+OL,5,Brikollisryhm{{n kuulumisen
+OL,6,GVaikka Case Crookin p{{tekij{t
+OL,7,Ghuijasivat satoja vanhuksia ja veiv{t
+OL,8,Guhreiltaan yli 1,4 miljoonaa euroa, he
+OL,9,Gp{{sev{t suhteellisen pienill{
+OL,10,Grangaistuksilla.
+OL,11,FPohjois-Savon k{r{j{oikeus l{hetti
+OL,12,Fkansainv{lisille rikollisryhmille
+OL,13,Fvaarallisen viestin. Suomeen kannattaa
+OL,14,Ftulla tehtailemaan pankkihuijauksia.
+OL,15,GT{{ll{ voi hankkia yli miljoona euroa
+OL,16,Ghuijaamalla vanhuksia, ja rangaistuksen
+OL,17,Griski on vain pari vuotta vankeutta.
+OL,18,FRuotsalainen nainen ja mies saivat yli
+OL,19,Fkahden vuoden tuomiot t|rke{st{
+OL,20,Frahanpesusta ja t|rke{st{ petoksesta.
+OL,21,FTuomitut ovat p{{tekij|it{ laajassa
+OL,22,Ftalousrikosten kokonaisuudessa, jonka
+OL,23,Fpoliisi on nimennyt Case Crookiksi.
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        PERJANTAI  G 2/5
 OL,2,K
 OL,3,BH{t{keskuksen piti tarjota kaikille
 OL,4,Bopiskelijoille vakituinen virka -
@@ -27,11 +54,11 @@ OL,21,FKuukausi sitten kaikki muuttui.
 OL,22,K
 OL,23,K
 OL,26,@ldPaOh
-PN,51402
-SC,0002
-PS,C148
+PN,51403
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 2/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 3/5
 OL,2,K
 OL,3,BVideo n{ytt{{, miten pitk{n matkan
 OL,4,Byliajon uhri roikkui auton katolla -
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDRdOh
-PN,51403
-SC,0003
-PS,C148
+PN,51404
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 3/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKokenut rikostutkija selvitti suuren
 OL,4,Bpetosvyyhdin ja kritisoi nyt
@@ -83,11 +110,11 @@ OL,21,Fmaksimituomiot ovat suhteellisen pieni{
 OL,22,Fja rikoshy|ty suuri, se ruokkii
 OL,23,Fymp{rist|{ rikollisille.
 OL,26,@mDHPO]nDEJO]zd@AOh
-PN,51404
-SC,0004
-PS,C148
+PN,51405
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 4/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 5/5
 OL,2,K
 OL,3,BMies kuoli viisaudenhampaan poiston
 OL,4,Bj{lkeen Pohjois-Savossa - oikeus
@@ -111,30 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldLYOh
-PN,51405
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 5/5
-OL,2,K
-OL,3,BOsuuskauppa Pee{ss{n uudeksi
-OL,4,Btoimitusjohtajaksi valittiin Tiina
-OL,5,BTolvanen
-OL,6,GUusi toimitusjohtaja aloittaa tammikuun
-OL,7,Galussa.
-OL,8,FOsuuskauppa Pee{ss{n uusi
-OL,9,Ftoimitusjohtaja on Tiina Tolvanen. H{n
-OL,10,Fnousee toimitusjohtajaksi Pee{ss{n
-OL,11,Fhenkil|st|- ja talousjohtajan paikalta.
-OL,12,GPee{ss{n hallintoneuvosto p{{tti uuden
-OL,13,Gtoimitusjohtajan valinnasta torstaina
-OL,14,Giltap{iv{ll{. Uusi toimitusjohtaja
-OL,15,Gvalittiin S-ryhm{n sis{isess{ haussa.
-OL,16,FTolvanen on ty|skennellyt Pee{ss{n
-OL,17,Fjohtoryhm{ss{ vuodesta 2023 l{htien,
-OL,18,Fensin henkil|st|johtajana ja vuodesta
-OL,19,F2024 henkil|st|- ja talousjohtajana.
-OL,20,FH{n on toiminut my|s toimitusjohtajan
-OL,21,Fvarahenkil|n{.
-OL,22,K
-OL,23,K

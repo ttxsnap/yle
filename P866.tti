@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,86601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FVaaratiedote                   G 1/4
 OL,2, Viranomainen voi antaa vaaratiedotteen
@@ -27,7 +27,7 @@ OL,22, kotiseutualueelle, tiedote on annettava
 OL,23, my|s saamenkielell{.              F>>>
 PN,86602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FVaaratiedote                   G 2/4
 OL,3, Yleisradiolla sek{ kaupallisilla
@@ -49,7 +49,7 @@ OL,22,Fjulkaistaan sivulla 112.
 OL,23,D]G  H{t{tilanteen sattuessa s. 868 >>>
 PN,86603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FVarningsmeddelanden            G 3/4
 OL,3, Myndigheterna f}r utf{rda
@@ -72,7 +72,7 @@ OL,21, (Statsr}dets f|rordning 705/2013).
 OL,23,D]F                                 >>>
 PN,86604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FVarningsmeddelanden            G 4/4
 OL,3, Varningsmeddelanden utf{rdas alltid p}

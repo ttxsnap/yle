@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,56001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,K
 PN,56002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -55,7 +55,7 @@ OL,22,Kmy|s muuna sovittuna p{iv{n{.
 OL,23,K
 PN,56003
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,56004
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -109,7 +109,7 @@ OL,22,K
 OL,23,K
 PN,56005
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -136,7 +136,7 @@ OL,22,K
 OL,23,K
 PN,56006
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -163,7 +163,7 @@ OL,22,K
 OL,23,K
 PN,56007
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -190,7 +190,7 @@ OL,22,K
 OL,23,K
 PN,56008
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
@@ -217,7 +217,7 @@ OL,22,K                          AJATKUU ->
 OL,23,K
 PN,56009
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,K                                 G 9/10
 OL,2,EAsta Tikkanen
@@ -244,7 +244,7 @@ OL,22,K
 OL,23,K
 PN,56010
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T

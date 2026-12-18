@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
 OL,2,Rj5$GDIGITA: HD-VERKKO SUOMESSA
@@ -27,7 +27,7 @@ OL,22,B tehdasasetusten palauttamisen.
 OL,23,A]GC    Siirtym{ HD-kanaviin s. 585 >>>
 PN,58602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Rj5$CYleinen ohje kanavahaun tekemiseen
@@ -52,7 +52,7 @@ OL,21,Gk{ytt|ohjeen mukaisesti.
 OL,23,A]CMit{ HD-digiboksi maksaisi? 589/6 >>>
 PN,58603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Rj5$GDIGITA: HD-AJAN ANTENNIJ[RJESTELM[
@@ -79,7 +79,7 @@ OL,22,G tarkastamiseksi.
 OL,23,A]GC Onko laitteessa HD-valmius? s. 585
 PN,58604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Rj5$GDIGITA: HD-VERKON KATTAVUUS KASVOI

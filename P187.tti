@@ -1,9 +1,9 @@
 DE,Yle TV1 HD
 PN,18701
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  1/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -28,9 +28,9 @@ OL,22, ALTUULIB   102,15 EUR 30 C+5,35 F-19,48
 OL,23, ALTUULIC   104,76 EUR 30 C+5,59 F-19,03
 PN,18702
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  2/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -39,7 +39,7 @@ OL,6, ALTUULIS    1,03T SEK 30 F-0,95 F-20,28
 OL,7, ALXPAAIFB   52,60 EUR 16 C+0,00  C+2,10
 OL,8, ALXPAAIFI   52,95 EUR 16 C+0,00  C+2,40
 OL,9, BLACKHCFH  197,76 EUR 30 F-0,92  F-2,54
-OL,10, BNYDFPV10W   1,35 EUR 16 C+0,34G      -
+OL,10, BNYDFPV10W   1,34 EUR 17 F-0,44G      -
 OL,11, CAPNPIA     84,86 EUR 30 F-4,17  F-6,71
 OL,12, CAPNPIB     84,86 EUR 30 F-4,17  F-6,71
 OL,13, CAPNPIC     84,86 EUR 30 F-4,17  F-6,71
@@ -55,9 +55,9 @@ OL,22, EQLIIKE1T   81,51 EUR 30 F-0,22  F-7,88
 OL,23, EVLILLB    128,05 EUR 30 C+0,39  C+4,88
 PN,18703
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  3/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -82,9 +82,9 @@ OL,22, N1ALP15MAA  72,27 EUR 17 C+0,66  F-8,04
 OL,23, N1ALP7MAA  103,37 EUR 17 C+0,35  F-2,64
 PN,18704
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  4/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -94,9 +94,9 @@ OL,7, N1MULTIABP  12,40 EUR 17 C+0,50  F-4,32
 OL,8, N1STREFA    17,83 EUR 17 C+0,75  F-0,05
 OL,9, NBPRIEQAFE  14,40 EUR 31 C+4,67G      -
 OL,10, NBPRIEQAFU  14,81 USD 31 C+0,59G      -
-OL,11, NORALTSTNN  94,00 NOK 17 C+0,18G      -
-OL,12, NORALTSTRC   9,27 EUR 17 C+0,18G      -
-OL,13, NORALTSTSC  92,65 SEK 17 C+0,17G      -
+OL,11, NORALTSTNN  94,41 NOK 18 C+0,44G      -
+OL,12, NORALTSTRC   9,31 EUR 18 C+0,44G      -
+OL,13, NORALTSTSC  93,04 SEK 18 C+0,42G      -
 OL,14, NORDICPOP   94,58 EUR 30 C+1,51  F-2,39
 OL,15, NORDICPOPA 102,55 EUR 30 C+1,71  F-1,63
 OL,16, NORGLPRMKA  11,03 EUR 14 F-0,02  C+4,25
@@ -109,9 +109,9 @@ OL,22, OPALTPORTA 110,13 EUR 30 F-0,28  C+0,74
 OL,23, OPALTPORTB  86,20 EUR 30 F-0,28  F-3,30
 PN,18705
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  5/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -136,9 +136,9 @@ OL,22, SBPROPC     86,54 EUR 30 C+3,11  F-9,26
 OL,23, SEBLIPREQ  516,56 EUR 16 F-0,98  F-1,43
 PN,18706
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  6/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -163,9 +163,9 @@ OL,22, TAALALTB    99,95 EUR 17 F-0,10  C+2,57
 OL,23, TAALALTE   128,32 EUR 17 F-0,10  C+7,06
 PN,18707
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  7/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -190,9 +190,9 @@ OL,22, TTVAIHC    101,68 EUR 17 F-0,10  C+6,32
 OL,23, TTVAIHD    108,49 EUR 17 F-0,10  C+6,32
 PN,18708
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 17:40
+OL,1,D]GRahastojen arvot 18.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  8/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,31001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/3
 OL,2,A]CTV1     C]A    Lauantai 19.12.
@@ -16,28 +16,28 @@ OL,10,      GtarinaBA
 OL,11, 10.00GYle Uutiset 10.00ETFA
 OL,12, 10.04GSivistysmies - V{in| Voionmaa ja
 OL,13,      Gh{nen aikansaETBA
-OL,14, 11.00GYle Uutiset UusimaaETFA
-OL,15, 11.05GYle Uutiset Kaakkois-SuomiETFA
-OL,16, 11.10GYle Uutiset Lounais-SuomiETFA
-OL,17, 11.15GYle Uutiset H{meETFA
-OL,18, 11.20GYle Uutiset PirkanmaaETFA
+OL,14, 11.00GYle Uutiset UusimaaETBA
+OL,15, 11.04GYle Uutiset Kaakkois-SuomiETBA
+OL,16, 11.09GYle Uutiset Lounais-SuomiETBA
+OL,17, 11.14GYle Uutiset H{meETBA
+OL,18, 11.19GYle Uutiset PirkanmaaETBA
 OL,19, 11.25GYle Uutiset Keski-Suomi ja Etel{-
-OL,20,      GSavoETFA
-OL,21, 11.30GYle Uutiset It{-SuomiETFA
+OL,20,      GSavoETBA
+OL,21, 11.30GYle Uutiset It{-SuomiETBA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/3
 OL,2,A]CTV1     C]A    Lauantai 19.12.
 OL,3,Q#########^S############################
-OL,4, 11.35GYle Uutiset PohjanmaaETFA
-OL,5, 11.40GYle Uutiset Pohjois-SuomiETFA
-OL,6, 11.45GYle Uutiset LappiETFA
-OL,7, 11.50GYle OddasatBA
-OL,8, 11.54GOddasatFA
+OL,4, 11.35GYle Uutiset PohjanmaaETBA
+OL,5, 11.40GYle Uutiset Pohjois-SuomiETBA
+OL,6, 11.44GYle Uutiset LappiETBA
+OL,7, 11.49GYle OddasatBA
+OL,8, 11.54GOddasatBA
 OL,9, 12.05GRSO MusiikkitalossaG(S)FA
 OL,10, 12.45GKysy l{{k{rilt{ terveydest{FA
 OL,11, 13.45GUnohtumattomat - Muistikuoron
@@ -55,7 +55,7 @@ OL,22, 18.10GUrheiluruutuFA
 OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315
 PN,31003
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/3
 OL,2,A]CTV1     C]A    Lauantai 19.12.

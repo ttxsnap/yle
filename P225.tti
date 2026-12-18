@@ -1,82 +1,82 @@
 DE,Yle TV1 HD
 PN,22501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G   K-Vantaa- Pyry              G 1/3
-OL,2,R#######################################
-OL,3,BK-Vantaa
-OL,4,F     Auvinen / Selin
-OL,5,GGustafsson   Fagerstr|m   Tenhovuori
-OL,6,G     Forsblom     Kettunen
-OL,7,FKyt|vaara    Virtanen     Lemberg
-OL,8,F     Niemel{inen  Haakana
-OL,9,GR{s{nen      Henritius    Koskinen
-OL,10,G     Nyman        Willberg
-OL,11,FMenna        Laakso       Koivusaari
-OL,12,F     Karjalainen
-OL,13,K
-OL,14,BPyry
-OL,15,F      M{kel{ / Sepp{nen
-OL,16,GVirolainen   J{rvel{      Tiihonen
-OL,17,G     Bilgili      Haataja
-OL,18,FHietam{ki    Rantanen     Mikkonen
-OL,19,F     Hietanen     Selin
-OL,20,GM{ntym{ki    Lehtosaari   Nyppeli
-OL,21,G     Hietaniemi   Salmi
-OL,22,FKarjalainen  Kaihua       Saavola
-OL,23,F     Ylitalo
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  18.12. G 1/3
+OL,2,T#######################################
+OL,3, K-Vantaa- Pyry    Bja 3-2 (1-0,1-1,0-1)
+OL,4,K
+OL,5,B18.20B1-0 Menna (Niemel{inen,R{s{nen)
+OL,6,B21.27B2-0 R{s{nen (Haakana,Niemel{inen)
+OL,7,F30.27F2-1 Mikkonen (Haataja,Rantane) vt
+OL,8,F45.50F2-2 Saavola (Kaihua,Karjalainen)
+OL,9,E62.40B3-2 Henritius (Gustafsson,R{s) yv
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 582
+OL,12,BAuvinen            4+ 5+ 0 = 9
+OL,13,BSelin              0+ 0+ 5+ 1 = 6
+OL,14,FM{kel{             8+ 8+12+ 0 = 28
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G   Hermes  - TUTO Hoc          G 2/3
-OL,2,R#######################################
-OL,3,BHermes
-OL,4,F    Ahopelto / Saarinen
-OL,5,GTakala       Niinist|     M{ki
-OL,6,G     Tikkanen     Ahola
-OL,7,FHult         V{h{talo     Ekman
-OL,8,F     Cederberg    Heinonen
-OL,9,GPulli        Pennanen     Puikkonen
-OL,10,G     Lauri        Lehtinen
-OL,11,FKorsum{ki    Ulvila       Honkasalo
-OL,12,F     Vapola
-OL,13,K
-OL,14,BTUTO Hockey
-OL,15,F     Anttila / R{ikk{
-OL,16,GKarnaranta   V{lil{       Nordgren
-OL,17,G     Kiukas       Helppi
-OL,18,FKorhonen     Turunen      Markkula
-OL,19,F     Nummelin     Happonen
-OL,20,GRannikko     Huumo        Juhola
-OL,21,G     Vuorinen     Vuori
-OL,22,FLindholm     Lindholm     V{lil{
-OL,23,F     H{meenaho
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  18.12. G 2/3
+OL,2,T#######################################
+OL,3, Hermes  - TUTO HocB   2-4 (2-0,0-1,0-3)
+OL,4,K
+OL,5,B14.29B1-0 M{ki (V{h{talo) yv
+OL,6,B18.12B2-0 Puikkonen (Tikkanen,Ahola)
+OL,7,F33.54F2-1 Juhola (Huumo,Happonen) vt
+OL,8,F55.54F2-2 Happonen (Turunen,Korhone) yv
+OL,9,F57.17F2-3 Nordgren (Karnaranta,Kiuk) vt
+OL,10,F59.46F2-4 V{lil{ (Nordgren) tm
+OL,11,K
+OL,12,GMaalivahdit       Yleis|{: 711
+OL,13,BAhopelto           7+13+ 4 = 24
+OL,14,FAnttila           10+ 7+ 2 = 19
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G   IPK     - RoKi              G 3/3
-OL,2,R#######################################
-OL,3,BIPK
-OL,4,F    Vopravil / Kartano
-OL,5,GMykr{        Lausniemi    Virtanen
-OL,6,G     Mikkonen     Gr|nblom
-OL,7,FAhvenlampi   Huttu        Tolppola
-OL,8,F     Lepp{nen     Paqvalin
-OL,9,GSuhonen      Hattunen     Halonen
-OL,10,G     Junkkari     K{hk|nen
-OL,11,FCurri        Tohila       Mustonen
-OL,12,F     Nissinen
-OL,13,K
-OL,14,BRoKi
-OL,15,F  Parviainen / Hyypi{
-OL,16,GAlanko       Virtanen     Savolainen
-OL,17,G     Antikainen   Siira
-OL,18,FHeinonen     Ruusunen     Mikkola
-OL,19,F     Pralong      Kentt{maa
-OL,20,GVierimaa     Kaarela      Toivainen
-OL,21,G     Gr|nlund     L{ms{
-OL,22,FHeinonen     Puotiniemi   Lindroos
-OL,23,F     Hyyti{
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  18.12. G 3/3
+OL,2,T#######################################
+OL,3, IPK     - RoKi    B   6-0 (0-0,3-0,3-0)
+OL,4,K
+OL,5,B29.44B1-0 Mustonen (Mikkonen)
+OL,6,B30.11B2-0 Mykr{
+OL,7,B39.51B3-0 Curri (Hattunen,Lepp{nen)
+OL,8,B40.47B4-0 Tolppola (Ahvenlampi,Halo) yv
+OL,9,B47.38B5-0 Curri (Paqvalin,Tohila)
+OL,10,B52.26B6-0 Halonen (Suhonen,Hattunen)
+OL,11,K
+OL,12,GMaalivahdit       Yleis|{: 752
+OL,13,BVopravil           8+ 5+ 8 = 21
+OL,14,FParviainen         6+ 6+ 6 = 18
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

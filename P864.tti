@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,86401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/6
 OL,2,Vj5$C
@@ -27,7 +27,7 @@ OL,22,K
 OL,23,F]DOirearvio my|s netiss{: omaolo.fi
 PN,86402
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Vj5$C Soitto p{ivystyksen neuvontaan
@@ -54,7 +54,7 @@ OL,22,K
 OL,23,F]DViikkomakasiinin uusimmat s. 801 >>>
 PN,86403
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Vj5$C Hakeudu p{ivystykseen kun...
@@ -81,7 +81,7 @@ OL,22,F-Gpienen lapsen heikentynyt yleiskunto
 OL,23,F]DSoita 112,jos tarvitset ambulanssin >
 PN,86404
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Vj5$C Soita 112, kun ambulanssi tarpeen
@@ -108,7 +108,7 @@ OL,22,F-FmyrkytysB(Myrkytystietokeskus,ks.868)
 OL,23,F]D     H{t{numeroon soittaminen s. 868
 PN,86405
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Vj5$CMm. aivoinfarktissa valttina nopeus
@@ -135,7 +135,7 @@ OL,22,Galkamisesta. My|hemmin teho heikkenee,
 OL,23,F]Dmutta osa hy|tyy jopa 9 tuntiin asti.
 PN,86406
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Vj5$CKiireet|n hoito terveyskeskuksessa

@@ -1,9 +1,9 @@
 DE,Yle TV1 HD
 PN,47801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 6 KRS 51      G 1/3
+OL,1,D]G      Futisvakio 6 KRS 51      G 1/5
 OL,2,B        TULOKSET 16.12.2026
 OL,3,  1 Manchester C - Bradford C  B  5-0 1
 OL,4,  2 Bologna      - Palermo     B  1-1 X
@@ -29,9 +29,9 @@ OL,23,BMinivakio: G7 oikein     184,02 E (18)
 OL,26,@}dPaOk~dPaOkdPaOk
 PN,47802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 7 KRS 51      G 2/3
+OL,1,D]G      Futisvakio 7 KRS 51      G 2/5
 OL,2,B        TULOKSET 17.12.2026
 OL,3,  1 Liverpool    - Bournemouth B  4-2 1
 OL,4,  2 Crystal P    - Sunderland  B  1-0 1
@@ -57,9 +57,9 @@ OL,23,BMinivakio: G7 oikein      94,19 E (38)
 OL,26,@|dPaOk}dPaOkdPaOk
 PN,47803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 51      G 3/3
+OL,1,D]G      Futisvakio 8 KRS 51      G 3/5
 OL,2,B        TULOKSET 18.12.2026
 OL,3,  1 Nordsjaellan - KuPS        B  5-1 1
 OL,4,  2 Panathinaiko - Brighton    B  1-1 X
@@ -83,3 +83,58 @@ OL,21,G            11 oikein    26,50 E
 OL,22,G            10 oikein     2,18 E
 OL,23,BMinivakio: G7 oikein     19,93 E (178)
 OL,26,@|DP`Ok}DP`Ok~DP`OkDP`Ok
+PN,47804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G      L{tk{vakio 9 KRS 51      G 4/5
+OL,2,B        TULOKSET 18.12.2026
+OL,3,  1 Tappara      - KalPa       B  1-1 X
+OL,4,  2 HIFK         - Lukko       B  5-4 1
+OL,5,  3 JYP          - [ss{t       B  3-0 1
+OL,6,B--------------------------------------
+OL,7,  4 Jukurit      - Jokerit     B  4-5 2
+OL,8,  5 SaiPa        - HPK         B  4-0 1
+OL,9,  6 Pelicans     - TPS         B  2-1 1
+OL,10,B--------------------------------------
+OL,11,  7 IPK          - RoKi        B  6-0 1
+OL,12,  8 K-Vantaa     - Pyry        B  2-2 X
+OL,13,  9 Hermes       - TUTO Hockey B  2-4 2
+OL,14,B--------------------------------------
+OL,15, 10 JHT          - Virki{      B 10-2 1
+OL,16, 11 Haukat       - Laser HT    B  6-2 1
+OL,17, 12 Urho         - S-Kiekko    B  1-3 2
+OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,BVoitonjako:G12 oikein  1 257,11 E (7)
+OL,21,G            11 oikein     36,23 E
+OL,22,G            10 oikein      2,77 E
+OL,23,BMinivakio: G7 oikein      54,66 E (56)
+OL,26,@|dPaOk}dPaOk~dPaOkdPaOk
+PN,47805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G      Futisvakio 10 KRS 51     G 5/5
+OL,2,B        TULOKSET 18.12.2026
+OL,3,  1 Lecce        - Inter       B  1-5 2
+OL,4,  2 Bayern M~nch - Werder BremeB  2-0 1
+OL,5,  3 West Bromwic - Sheffield U B
+OL,6,B--------------------------------------
+OL,7,  4 Telstar      - Willem II   B  2-0 1
+OL,8,  5 Royal Antwer - OH Leuven   B  1-0 1
+OL,9,  6 Cambridge U  - Stevenage   B  1-0 1
+OL,10,B--------------------------------------
+OL,11,  7 Hellas Veron - Cremonese   B  2-2 X
+OL,12,  8 De Graafscha - HeraclesAlmeB  0-3 2
+OL,13,  9 FC Volendam  - FC Emmen    B  1-1 X
+OL,14,B--------------------------------------
+OL,15, 10 NAC Breda    - Roda JC     B  2-0 1
+OL,16, 11 MVV          - TOP Oss     B  1-6 2
+OL,17, 12 AFC Fylde    - Southend U  B
+OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

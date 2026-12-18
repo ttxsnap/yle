@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,38801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -24,7 +24,7 @@ OL,21,Gjoita ei esitet{ tv:ss{ tai radiossa.
 OL,23,F]DToiveohjelmia Yle Areenassa 389-394F]
 PN,38802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -48,7 +48,7 @@ OL,22,Gsek{ El{v{n Arkiston ohjelmia.
 OL,23,F]D                       yle.fi/areenaF
 PN,38803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -73,7 +73,7 @@ OL,22,GSuomi kotipaikaksi Omat tiedot -osiossa
 OL,23,F]DMiten Areenan saisi tv-ruudulle? 395
 PN,38804
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -98,7 +98,7 @@ OL,22,GMuut ohjelmat eiv{t ole ladattavissa.
 OL,23,F]DVideokuvan laatua voi s{{t{{ s. 387/4
 PN,38805
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -122,7 +122,7 @@ OL,22,G(kuten s{{ennusteet).
 OL,23,F]DToiveohjelmia Yle Areenassa 389-394F]
 PN,38806
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?
@@ -146,7 +146,7 @@ OL,22,Gsia nelj{ tuntia taaksep{in (ks.s.C387)
 OL,23,F]DAjansiirto-ominaisuus Areenassa 387/1
 PN,38807
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
 OL,2,Vj5$D]GYle Areenaan ensimm{ist{ kertaa?

@@ -1,65 +1,65 @@
 DE,Yle TV1 HD
 PN,48501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/8
-OL,2,FKertoimet 17.56, vaihto 8,60 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/15
+OL,2,FKertoimet 23.56, vaihto 135 E
 OL,3,BYhdistetty, naiset - Ramsau   Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Hagen   2 Brabec  4 Armbru   6.02
-OL,7,G 2. 1 Hagen   4 Armbru  2 Brabec   8.28
-OL,8,G 3. 1 Hagen   6 Malaci  4 Armbru  11.04
-OL,9,F 4. 1 Hagen   2 Brabec  3 Geragh  13.24
-OL,10,G 5. 1 Hagen   2 Brabec  5 Volavs  13.24
-OL,11,G 6. 1 Hagen   2 Brabec  8 Korhon  13.24
-OL,12,G 7. 1 Hagen   2 Brabec 10 Kasai   33.11
-OL,13,F 8. 1 Hagen   2 Brabec  6 Malaci  33.11
-OL,14,G 9. 1 Hagen   2 Brabec  7 Hagen   33.11
-OL,15,G10. 1 Hagen   4 Armbru 10 Kasai   33.11
-OL,16,G11. 1 Hagen   4 Armbru  3 Geragh  33.11
-OL,17,F12. 1 Hagen   4 Armbru  5 Volavs  33.11
-OL,18,G13. 1 Hagen   4 Armbru  6 Malaci  33.11
-OL,19,G14. 1 Hagen   4 Armbru  7 Hagen   33.11
-OL,20,G15. 1 Hagen   4 Armbru  8 Korhon  33.11
-OL,21,F16. 1 Hagen   5 Volavs 10 Kasai   33.11
-OL,22,G17. 1 Hagen   5 Volavs  2 Brabec  33.11
+OL,6,G 1. 1 Hagen   2 Brabec  4 Armbru   9.91
+OL,7,G 2. 1 Hagen   2 Brabec  3 Geragh  10.11
+OL,8,G 3. 1 Hagen   3 Geragh  4 Armbru  12.70
+OL,9,F 4. 1 Hagen   2 Brabec  5 Volavs  14.07
+OL,10,G 5. 1 Hagen   3 Geragh  2 Brabec  14.46
+OL,11,G 6. 1 Hagen   2 Brabec  6 Malaci  19.64
+OL,12,G 7. 1 Hagen   3 Geragh  5 Volavs  20.41
+OL,13,F 8. 2 Brabec  1 Hagen   3 Geragh  23.13
+OL,14,G 9. 2 Brabec  1 Hagen   4 Armbru  23.13
+OL,15,G10. 2 Brabec  3 Geragh  1 Hagen   32.53
+OL,16,G11. 2 Brabec  3 Geragh  4 Armbru  33.58
+OL,17,F12. 3 Geragh  2 Brabec  1 Hagen   33.58
+OL,18,G13. 1 Hagen   4 Armbru  2 Brabec  34.70
+OL,19,G14. 3 Geragh  1 Hagen   2 Brabec  35.90
+OL,20,G15. 3 Geragh  1 Hagen   4 Armbru  35.90
+OL,21,F16. 3 Geragh  2 Brabec  4 Armbru  35.90
+OL,22,G17. 1 Hagen   3 Geragh  6 Malaci  37.18
 OL,23,BPeliaika p{{ttyy la 19.12. klo 11.00
-OL,26,@jDO^Ok
+OL,26,@jdN]Ok
 PN,48502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/8
+OL,1,D]G         SUPERTRIPLA 1         G 2/15
 OL,2,K
-OL,3,G18. 1 Hagen   5 Volavs  3 Geragh  33.11
-OL,4,G19. 1 Hagen   5 Volavs  4 Armbru  33.11
-OL,5,F20. 1 Hagen   5 Volavs  6 Malaci  33.11
-OL,6,G21. 1 Hagen   5 Volavs  7 Hagen   33.11
-OL,7,G22. 1 Hagen   5 Volavs  8 Korhon  33.11
-OL,8,G23. 1 Hagen   8 Korhon 10 Kasai   33.11
-OL,9,F24. 1 Hagen   8 Korhon  2 Brabec  33.11
-OL,10,G25. 1 Hagen   8 Korhon  3 Geragh  33.11
-OL,11,G26. 1 Hagen   8 Korhon  4 Armbru  33.11
-OL,12,G27. 1 Hagen   8 Korhon  5 Volavs  33.11
-OL,13,F28. 1 Hagen   8 Korhon  6 Malaci  33.11
-OL,14,G29. 1 Hagen   8 Korhon  7 Hagen   33.11
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,3,G18. 1 Hagen   4 Armbru  6 Malaci  43.38
+OL,4,G19. 2 Brabec  1 Hagen   5 Volavs  43.38
+OL,5,F20. 1 Hagen   2 Brabec  8 Korhon  45.26
+OL,6,G21. 1 Hagen   4 Armbru  3 Geragh  47.32
+OL,7,G22. 1 Hagen   4 Armbru  5 Volavs  47.32
+OL,8,G23. 2 Brabec  1 Hagen   6 Malaci  47.32
+OL,9,F24. 1 Hagen   6 Malaci  2 Brabec  86.75
+OL,10,G25. 2 Brabec  4 Armbru  3 Geragh  94.64
+OL,11,G26. 1 Hagen   5 Volavs  2 Brabec 104.10
+OL,12,G27. 1 Hagen   5 Volavs  3 Geragh 104.10
+OL,13,F28. 1 Hagen   5 Volavs  4 Armbru 104.10
+OL,14,G29. 1 Hagen   5 Volavs  6 Malaci 104.10
+OL,15,G30. 2 Brabec  3 Geragh  5 Volavs 104.10
+OL,16,G31. 1 Hagen   6 Malaci  4 Armbru 130.13
+OL,17,F32. 2 Brabec  3 Geragh  6 Malaci 130.13
+OL,18,G33. 2 Brabec  4 Armbru  5 Volavs 130.13
+OL,19,G34. 2 Brabec  4 Armbru  6 Malaci 130.13
+OL,20,G35. 2 Brabec  4 Armbru  1 Hagen  148.72
+OL,21,F36. 1 Hagen   3 Geragh 16 Muu 3. 173.51
+OL,22,G37. 1 Hagen   4 Armbru  8 Korhon 173.51
+OL,23,G38. 2 Brabec  1 Hagen   8 Korhon 173.51
 PN,48503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/8
-OL,2,FKertoimet 17.56, vaihto 1713 E
+OL,1,D]G         SUPERTRIPLA 1         G 3/15
+OL,2,FKertoimet 23.56, vaihto 1713 E
 OL,3,BYhdistetty, naiset, Ramsau    Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -84,9 +84,9 @@ OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
 PN,48504
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 4/8
+OL,1,D]G         SUPERTRIPLA 1         G 4/15
 OL,2,K
 OL,3,G18. 1 Hagen   7 Armbru  3 Korhon  67.99
 OL,4,G19. 1 Hagen   3 Korhon  2 Brabec  74.52
@@ -111,10 +111,65 @@ OL,22,G37. 1 Hagen   2 Brabec  9 Purker 164.89
 OL,23,G38. 2 Brabec 13 Geragh  1 Hagen  164.89
 PN,48505
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 5/8
-OL,2,FKertoimet 17.56, vaihto 0,00 E
+OL,1,D]G         SUPERTRIPLA 2         G 5/15
+OL,2,FKertoimet 23.46, vaihto 2743 E
+OL,3,BYhdistetty, miehet, Ramsau    Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Retten  3 Ilves   7 Retten  16.01
+OL,7,G 2. 3 Ilves   1 Retten  7 Retten  22.83
+OL,8,G 3. 1 Retten  3 Ilves   2 Oftebr  23.89
+OL,9,F 4. 1 Retten  3 Ilves   4 Oftebr  24.05
+OL,10,G 5. 1 Retten  7 Retten  3 Ilves   26.37
+OL,11,G 6. 1 Retten  3 Ilves   5 Schmid  34.62
+OL,12,G 7. 1 Retten  3 Ilves  12 Stenze  44.37
+OL,13,F 8. 3 Ilves   1 Retten  4 Oftebr  45.42
+OL,14,G 9. 1 Retten  3 Ilves   6 Geiger  49.00
+OL,15,G10. 3 Ilves   1 Retten  2 Oftebr  49.34
+OL,16,G11. 3 Ilves   1 Retten  5 Schmid  50.53
+OL,17,F12. 3 Ilves   7 Retten  1 Retten  50.53
+OL,18,G13. 7 Retten  1 Retten  3 Ilves   56.93
+OL,19,G14. 7 Retten  3 Ilves   1 Retten  58.34
+OL,20,G15. 3 Ilves   1 Retten 12 Stenze  58.50
+OL,21,F16. 1 Retten  2 Oftebr  3 Ilves   59.16
+OL,22,G17. 1 Retten  2 Oftebr  4 Oftebr  59.32
+OL,23,C            KOHDE SULJETTU
+OL,26,@jDO^Ok
+PN,48506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 6/15
+OL,2,K
+OL,3,G18. 1 Retten  3 Ilves  16 Muu 3.  66.41
+OL,4,G19. 1 Retten  2 Oftebr  5 Schmid  68.57
+OL,5,F20. 1 Retten  7 Retten  2 Oftebr  72.33
+OL,6,G21. 1 Retten  4 Oftebr  3 Ilves   78.80
+OL,7,G22. 1 Retten  7 Retten  4 Oftebr  81.54
+OL,8,G23. 1 Retten  2 Oftebr  7 Retten  85.16
+OL,9,F24. 1 Retten  3 Ilves   8 Flatla  95.13
+OL,10,G25. 2 Oftebr  4 Oftebr  1 Retten  95.13
+OL,11,G26. 1 Retten  4 Oftebr  2 Oftebr  95.56
+OL,12,G27. 1 Retten  7 Retten  5 Schmid  97.33
+OL,13,F28. 3 Ilves   1 Retten 16 Muu 3. 100.57
+OL,14,G29. 1 Retten  2 Oftebr  6 Geiger 102.52
+OL,15,G30. 2 Oftebr  1 Retten  4 Oftebr 105.07
+OL,16,G31. 2 Oftebr  1 Retten  3 Ilves  112.34
+OL,17,F32. 1 Retten  5 Schmid  2 Oftebr 112.94
+OL,18,G33. 1 Retten  4 Oftebr  7 Retten 117.99
+OL,19,G34. 1 Retten  5 Schmid  3 Ilves  122.79
+OL,20,G35. 2 Oftebr  1 Retten  7 Retten 128.78
+OL,21,F36. 1 Retten  4 Oftebr  5 Schmid 129.57
+OL,22,G37. 3 Ilves   1 Retten  6 Geiger 129.57
+OL,23,G38. 1 Retten  7 Retten 12 Stenze 133.67
+PN,48507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 7/15
+OL,2,FKertoimet 23.46, vaihto 0,00 E
 OL,3,BYhdistetty, naiset - Ramsau   Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -137,12 +192,67 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48506
-SC,0006
-PS,C148
+PN,48508
+SC,0008
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 6/8
-OL,2,FKertoimet 17.56, vaihto 662 E
+OL,1,D]G         SUPERTRIPLA 3         G 8/15
+OL,2,FKertoimet 23.46, vaihto 126 E
+OL,3,BYhdistetty, miehet - Ramsau   Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Retten  4 Oftebr  3 Oftebr  14.03
+OL,7,G 2. 1 Retten  4 Oftebr  5 Retten  15.61
+OL,8,G 3. 1 Retten  4 Oftebr  2 Herola  15.87
+OL,9,F 4. 1 Retten  3 Oftebr  4 Oftebr  18.61
+OL,10,G 5. 1 Retten  3 Oftebr  5 Retten  18.61
+OL,11,G 6. 1 Retten  2 Herola  4 Oftebr  26.16
+OL,12,G 7. 1 Retten  3 Oftebr  2 Herola  30.25
+OL,13,F 8. 1 Retten  4 Oftebr  6 Skoglu  32.26
+OL,14,G 9. 1 Retten  2 Herola  3 Oftebr  38.72
+OL,15,G10. 4 Oftebr  2 Herola  1 Retten  38.72
+OL,16,G11. 1 Retten  4 Oftebr 14 Geiger  44.00
+OL,17,F12. 1 Retten  4 Oftebr  9 Ilves   44.00
+OL,18,G13. 1 Retten  3 Oftebr  6 Skoglu  48.39
+OL,19,G14. 4 Oftebr  1 Retten  2 Herola  48.39
+OL,20,G15. 4 Oftebr  1 Retten  3 Oftebr  48.39
+OL,21,F16. 1 Retten  5 Retten  3 Oftebr  50.94
+OL,22,G17. 1 Retten  3 Oftebr 14 Geiger  53.77
+OL,23,BPeliaika p{{ttyy la 19.12. klo 10.00
+OL,26,@jdN]Ok
+PN,48509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 9/15
+OL,2,K
+OL,3,G18. 1 Retten  5 Retten  4 Oftebr  56.93
+OL,4,G19. 1 Retten  4 Oftebr 10 Schmid  69.14
+OL,5,F20. 1 Retten  5 Retten  9 Ilves   69.14
+OL,6,G21. 4 Oftebr  1 Retten  5 Retten  74.45
+OL,7,G22. 4 Oftebr  2 Herola  3 Oftebr  74.45
+OL,8,G23. 4 Oftebr  3 Oftebr  1 Retten  74.45
+OL,9,F24. 1 Retten  2 Herola  5 Retten  80.66
+OL,10,G25. 1 Retten  9 Ilves   5 Retten  80.66
+OL,11,G26. 4 Oftebr  1 Retten  9 Ilves   80.66
+OL,12,G27. 1 Retten  3 Oftebr 10 Schmid  96.79
+OL,13,F28. 1 Retten  3 Oftebr  9 Ilves   96.79
+OL,14,G29. 4 Oftebr  3 Oftebr  2 Herola 107.54
+OL,15,G30. 1 Retten 14 Geiger  4 Oftebr 120.99
+OL,16,G31. 1 Retten  2 Herola 10 Schmid 120.99
+OL,17,F32. 1 Retten  2 Herola 14 Geiger 120.99
+OL,18,G33. 1 Retten  2 Herola  6 Skoglu 120.99
+OL,19,G34. 1 Retten  2 Herola  9 Ilves  120.99
+OL,20,G35. 2 Herola  1 Retten  4 Oftebr 120.99
+OL,21,F36. 1 Retten  5 Retten  2 Herola 138.27
+OL,22,G37. 3 Oftebr  1 Retten  2 Herola 138.27
+OL,23,G38. 3 Oftebr  1 Retten  4 Oftebr 138.27
+PN,48510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G10/15
+OL,2,FKertoimet 23.46, vaihto 662 E
 OL,3,BHiihto, miehet 10km (v), Trondheim, Ska
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -165,11 +275,11 @@ OL,21,F16. 1 Kruege  7 Hjelme 11 Vestad 118.54
 OL,22,G17. 2 Jensse 14 Anders  1 Kruege 121.37
 OL,23,C            KOHDE SULJETTU
 OL,26,@jdN]Ok
-PN,48507
-SC,0007
-PS,C148
+PN,48511
+SC,0011
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 7/8
+OL,1,D]G         SUPERTRIPLA 3         G11/15
 OL,2,K
 OL,3,G18. 1 Kruege 16 Muu 2. 16 Muu 3. 124.33
 OL,4,G19.16 Muu vo 16 Muu 2. 16 Muu 3. 127.44
@@ -192,31 +302,113 @@ OL,20,G35. 1 Kruege 15 Valnes  3 Moerk  196.05
 OL,21,F36.15 Valnes  1 Kruege  2 Jensse 196.05
 OL,22,G37. 2 Jensse  7 Hjelme 15 Valnes 196.05
 OL,23,G38. 1 Kruege  7 Hjelme 16 Muu 3. 203.90
-PN,48508
-SC,0008
-PS,C148
+PN,48512
+SC,0012
+PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 8/8
-OL,2,FKertoimet 17.56, vaihto 0,00 E
+OL,1,D]G         SUPERTRIPLA 4         G12/15
+OL,2,FKertoimet 23.46, vaihto 29 E
 OL,3,BM{kihyppy naiset - Engelberg  Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,K
-OL,7,F  Kertoimia ei ole saatavilla.
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,6,G 1. 2 Ito Yu  3 Strate  1 Maruya  11.32
+OL,7,G 2. 2 Ito Yu  3 Strate  4 Kvanda  14.15
+OL,8,G 3. 3 Strate  2 Ito Yu  1 Maruya  28.30
+OL,9,F 4. 1 Maruya  2 Ito Yu  4 Kvanda  37.73
+OL,10,G 5. 1 Maruya  3 Strate  2 Ito Yu  37.73
+OL,11,G 6. 1 Maruya  4 Kvanda  2 Ito Yu  37.73
+OL,12,G 7. 2 Ito Yu  4 Kvanda  1 Maruya  37.73
+OL,13,F 8. 3 Strate  1 Maruya  2 Ito Yu  37.73
+OL,14,G 9. 3 Strate  4 Kvanda  1 Maruya  37.73
+OL,15,G10. 3 Strate  4 Kvanda  2 Ito Yu  37.73
+OL,16,G11. 1 Maruya  2 Ito Yu 15 Prevc   56.60
+OL,17,F12. 1 Maruya  3 Strate  4 Kvanda  56.60
+OL,18,G13. 1 Maruya  4 Kvanda 15 Prevc   56.60
+OL,19,G14. 2 Ito Yu  1 Maruya  3 Strate  56.60
+OL,20,G15. 2 Ito Yu  1 Maruya  4 Kvanda  56.60
+OL,21,F16. 2 Ito Yu  3 Strate 11 Westma  56.60
+OL,22,G17. 2 Ito Yu  3 Strate 15 Prevc   56.60
 OL,23,BPeliaika p{{ttyy la 19.12. klo 14.15
-OL,26,@jDO^Ok
+OL,26,@jDN\Ok
+PN,48513
+SC,0013
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G13/15
+OL,2,K
+OL,3,G18. 2 Ito Yu  3 Strate  7 Stroem  56.60
+OL,4,G19. 2 Ito Yu  4 Kvanda  3 Strate  56.60
+OL,5,F20. 3 Strate  1 Maruya  4 Kvanda  56.60
+OL,6,G21. 3 Strate  2 Ito Yu  4 Kvanda  56.60
+OL,7,G22. 1 Maruya  2 Ito Yu 10 Hansen 113.19
+OL,8,G23. 1 Maruya  2 Ito Yu  3 Strate 113.19
+OL,9,F24. 1 Maruya  2 Ito Yu  5 Traase 113.19
+OL,10,G25. 1 Maruya  3 Strate 15 Prevc  113.19
+OL,11,G26. 1 Maruya  3 Strate  5 Traase 113.19
+OL,12,G27. 1 Maruya  4 Kvanda 10 Hansen 113.19
+OL,13,F28. 1 Maruya  4 Kvanda  3 Strate 113.19
+OL,14,G29. 1 Maruya  4 Kvanda  5 Traase 113.19
+OL,15,G30. 1 Maruya  5 Traase 10 Hansen 113.19
+OL,16,G31. 1 Maruya  5 Traase 15 Prevc  113.19
+OL,17,F32. 1 Maruya  5 Traase  2 Ito Yu 113.19
+OL,18,G33. 1 Maruya  5 Traase  4 Kvanda 113.19
+OL,19,G34.15 Prevc   2 Ito Yu  1 Maruya 113.19
+OL,20,G35.15 Prevc   2 Ito Yu 11 Westma 113.19
+OL,21,F36.15 Prevc   2 Ito Yu  3 Strate 113.19
+OL,22,G37.15 Prevc   2 Ito Yu  4 Kvanda 113.19
+OL,23,G38.15 Prevc   2 Ito Yu  7 Stroem 113.19
+PN,48514
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G14/15
+OL,2,FKertoimet 23.56, vaihto 59 E
+OL,3,BM{kihyppy miehet - Engelberg  Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Lindvi  3 Tomasi 12 Embach  26.68
+OL,7,G 2. 2 Nikaid  3 Tomasi 12 Embach  26.68
+OL,8,G 3. 1 Lindvi  2 Nikaid 12 Embach  28.35
+OL,9,F 4. 2 Nikaid  1 Lindvi 12 Embach  28.35
+OL,10,G 5. 2 Nikaid  1 Lindvi  3 Tomasi  41.23
+OL,11,G 6. 1 Lindvi  2 Nikaid 16 Muu 3.  50.39
+OL,12,G 7. 1 Lindvi  2 Nikaid  3 Tomasi  50.39
+OL,13,F 8. 2 Nikaid  3 Tomasi  1 Lindvi  50.39
+OL,14,G 9. 1 Lindvi  2 Nikaid  6 Kobaya  56.69
+OL,15,G10. 2 Nikaid  1 Lindvi  6 Kobaya  56.69
+OL,16,G11. 2 Nikaid  6 Kobaya  1 Lindvi  56.69
+OL,17,F12. 1 Lindvi 16 Muu 2. 16 Muu 3.  64.79
+OL,18,G13. 1 Lindvi  2 Nikaid 10 Langmo  64.79
+OL,19,G14. 1 Lindvi  3 Tomasi  2 Nikaid  64.79
+OL,20,G15. 1 Lindvi  5 Tschof  2 Nikaid  64.79
+OL,21,F16. 1 Lindvi  5 Tschof  9 Prevc   64.79
+OL,22,G17. 2 Nikaid  1 Lindvi 10 Langmo  64.79
+OL,23,BPeliaika p{{ttyy la 19.12. klo 17.00
+OL,26,@jDN\Ok
+PN,48515
+SC,0015
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G15/15
+OL,2,K
+OL,3,G18. 2 Nikaid  1 Lindvi 16 Muu 3.  64.79
+OL,4,G19. 2 Nikaid 16 Muu 2.  1 Lindvi  64.79
+OL,5,F20. 2 Nikaid 16 Muu 2. 16 Muu 3.  64.79
+OL,6,G21. 1 Lindvi  2 Nikaid  5 Tschof  75.59
+OL,7,G22. 1 Lindvi  2 Nikaid  9 Prevc   75.59
+OL,8,G23. 2 Nikaid  1 Lindvi  5 Tschof  75.59
+OL,9,F24. 2 Nikaid  1 Lindvi  9 Prevc   75.59
+OL,10,G25. 2 Nikaid 12 Embach  1 Lindvi  75.59
+OL,11,G26. 2 Nikaid 12 Embach  6 Kobaya  75.59
+OL,12,G27. 2 Nikaid 12 Embach  9 Prevc   75.59
+OL,13,F28. 6 Kobaya  2 Nikaid  1 Lindvi  75.59
+OL,14,G29. 1 Lindvi 16 Muu 2. 10 Langmo  90.71
+OL,15,G30. 1 Lindvi 16 Muu 2. 12 Embach  90.71
+OL,16,G31. 1 Lindvi 16 Muu 2.  2 Nikaid  90.71
+OL,17,F32. 1 Lindvi 16 Muu 2.  3 Tomasi  90.71
+OL,18,G33. 1 Lindvi  3 Tomasi 10 Langmo  90.71
+OL,19,G34. 1 Lindvi  3 Tomasi 16 Muu 3.  90.71
+OL,20,G35. 1 Lindvi  9 Prevc   2 Nikaid  90.71
+OL,21,F36. 1 Lindvi  9 Prevc   5 Tschof  90.71
+OL,22,G37. 2 Nikaid 16 Muu 2. 10 Langmo  90.71
+OL,23,G38. 2 Nikaid 16 Muu 2. 12 Embach  90.71

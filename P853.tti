@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,85301
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/4
 OL,2,Vj5$ F          F     Digitreenit
@@ -27,7 +27,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D    Digitreenit-hakemisto s. 851 >>>
 PN,85302
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Vj5$ CN{in luet QR-koodin k{nnyk{ll{
@@ -54,7 +54,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D           Kuluttajasivut s. 870 >>>
 PN,85303
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Vj5$ CN{in luet QR-koodin k{nnyk{ll{
@@ -81,7 +81,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]DQR-koodi ei ole aina turvallinen >>>
 PN,85304
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Vj5$ CQR-koodi ei ole aina turvallinen

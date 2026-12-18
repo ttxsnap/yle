@@ -1,9 +1,36 @@
 DE,Yle TV1 HD
 PN,51201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GPohjois-Karjala     PERJANTAI  G 1/5
+OL,2,K
+OL,3,BAnalyysi: Suomessa saa tunnustamalla
+OL,4,Banteeksi jopa j{rjest{ytyneeseen
+OL,5,Brikollisryhm{{n kuulumisen
+OL,6,GVaikka Case Crookin p{{tekij{t
+OL,7,Ghuijasivat satoja vanhuksia ja veiv{t
+OL,8,Guhreiltaan yli 1,4 miljoonaa euroa, he
+OL,9,Gp{{sev{t suhteellisen pienill{
+OL,10,Grangaistuksilla.
+OL,11,FPohjois-Savon k{r{j{oikeus l{hetti
+OL,12,Fkansainv{lisille rikollisryhmille
+OL,13,Fvaarallisen viestin. Suomeen kannattaa
+OL,14,Ftulla tehtailemaan pankkihuijauksia.
+OL,15,GT{{ll{ voi hankkia yli miljoona euroa
+OL,16,Ghuijaamalla vanhuksia, ja rangaistuksen
+OL,17,Griski on vain pari vuotta vankeutta.
+OL,18,FRuotsalainen nainen ja mies saivat yli
+OL,19,Fkahden vuoden tuomiot t|rke{st{
+OL,20,Frahanpesusta ja t|rke{st{ petoksesta.
+OL,21,FTuomitut ovat p{{tekij|it{ laajassa
+OL,22,Ftalousrikosten kokonaisuudessa, jonka
+OL,23,Fpoliisi on nimennyt Case Crookiksi.
+PN,51202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 2/5
 OL,2,K
 OL,3,BKokenut rikostutkija selvitti suuren
 OL,4,Bpetosvyyhdin ja kritisoi nyt
@@ -27,11 +54,11 @@ OL,21,Fmaksimituomiot ovat suhteellisen pieni{
 OL,22,Fja rikoshy|ty suuri, se ruokkii
 OL,23,Fymp{rist|{ rikollisille.
 OL,26,@mDHPO]nDEJO]zd@AOh
-PN,51202
-SC,0002
-PS,C148
+PN,51203
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 2/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BJoensuun kaupunki ja poliisi haluavat
 OL,4,Bpuuttua nuorten rasistiseen puheeseen
@@ -54,11 +81,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51203
-SC,0003
-PS,C148
+PN,51204
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BOnko pellillinen "laiskan piirakkaa"
 OL,4,Bkarjalanpiirakka? Asiantuntija Anni
@@ -82,11 +109,11 @@ OL,21,Gkarjalanpiirakkana.
 OL,22,K
 OL,23,K
 OL,26,@kDIRO]dO]
-PN,51204
-SC,0004
-PS,C148
+PN,51205
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     TORSTAI    G 4/5
+OL,1,D]GPohjois-Karjala     TORSTAI    G 5/5
 OL,2,K
 OL,3,BOpetus- ja kulttuuriministeri|lt{ 2,5
 OL,4,Bmiljoonaa euroa It{-Suomen
@@ -108,31 +135,4 @@ OL,19,Gvarautunut 7,5 miljoonan euron
 OL,20,Glis{rahoitukseen seuraavien vuosien
 OL,21,Gaikana.
 OL,22,K
-OL,23,K
-PN,51205
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GPohjois-Karjala     TORSTAI    G 5/5
-OL,2,K
-OL,3,BTeollisuuskyl{n vanhat j{ttivelat ovat
-OL,4,Btaloudellinen riski Lieksan kaupungille
-OL,5,GRaskaasti velkaantunut Lieksan
-OL,6,GTeollisuuskyl{ -yhti| fuusioitiin jo
-OL,7,Gvuosia sitten kaupungin vuokra-
-OL,8,Gasuntoyhti|n kanssa. Isot velat
-OL,9,Gpainavat uutta tyt{ryhti|t{.
-OL,10,FTeollisuuskyl{n vanhat velat pakottavat
-OL,11,FLieksan kaupungin tukemaan
-OL,12,Fkiinteist|yhti|t{{n.
-OL,13,GLieksan kaupungin Teollisuuskyl{-yhti|
-OL,14,Gja vuokrataloyhti| yhdistyiv{t vuonna
-OL,15,G2018. N{in syntyi uusi kaupungin
-OL,16,Gtyt{ryhti| Lieksan Kiinteist|t, jolle
-OL,17,Gsiirtyi Teollisuuskyl{n raskas
-OL,18,Gvelkakanta.
-OL,19,FKiinteist|yhti|ll{ on nyt velkaa 23,8
-OL,20,Fmiljoonaa euroa. Ensi vuoden
-OL,21,Ftalousarviossa liikevaihto on noin 8
-OL,22,Fmiljoonaa euroa.
 OL,23,K

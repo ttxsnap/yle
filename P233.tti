@@ -1,16 +1,16 @@
 DE,Yle TV1 HD
 PN,23301
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO  ] G AURORALIIGA     G 1/3
 OL,2,T#######################################
 OL,3,K
 OL,4,K
 OL,5, K-Espoo    23 22  0  1  0 117- 24  67
-OL,6, HIFK       23 17  3  0  3  84- 36  57
-OL,7,FKuortane   26 13  3  1  9  85- 62  46
-OL,8,FHPK        23 13  1  2  7  89- 63  43
+OL,6, HIFK       24 17  3  0  4  85- 41  57
+OL,7,FHPK        24 14  1  2  7  94- 64  46
+OL,8,FKuortane   26 13  3  1  9  85- 62  46
 OL,9,FIlves      20  9  1  2  8  58- 64  31
 OL,10,FTPS        23  6  0  2 15  48- 81  20
 OL,11,GPelicans   24  3  1  1 19  44-130  12
@@ -28,55 +28,55 @@ OL,22,K
 OL,23,K
 PN,23302
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO  ] G AURORALIIGA     G 2/3
 OL,2,T#######################################
-OL,3,B18.12.
-OL,4, HPK          - HIFK        F19.00
-OL,5,K
-OL,6,B19.12.
-OL,7, K-Espoo      - HPK         F13.15
-OL,8, TPS          - K{rp{t      F13.30
-OL,9, Pelicans     - Ilves       F16.00
-OL,10, HIFK         - Kuortane    F16.30
-OL,11,K
-OL,12,B20.12.
-OL,13, Pelicans     - TPS         F13.00
-OL,14, Ilves        - K{rp{t      F13.00
-OL,15, K-Espoo      - Kuortane    F13.15
+OL,3,B19.12.
+OL,4, K-Espoo      - HPK         F13.15
+OL,5, TPS          - K{rp{t      F13.30
+OL,6, Pelicans     - Ilves       F16.00
+OL,7, HIFK         - Kuortane    F16.30
+OL,8,K
+OL,9,B20.12.
+OL,10, Pelicans     - TPS         F13.00
+OL,11, Ilves        - K{rp{t      F13.00
+OL,12, K-Espoo      - Kuortane    F13.15
+OL,13,K
+OL,14,B8.1.
+OL,15, Ilves        - TPS         F18.15
 OL,16,K
-OL,17,B8.1.
-OL,18, Ilves        - TPS         F18.15
-OL,19,K
-OL,20,B9.1.
-OL,21, Ilves        - HIFK        F12.30
-OL,22, Pelicans     - HPK         F13.00
-OL,23, K{rp{t       - K-Espoo     F17.00
+OL,17,B9.1.
+OL,18, Ilves        - HIFK        F12.30
+OL,19, Pelicans     - HPK         F13.00
+OL,20, K{rp{t       - K-Espoo     F17.00
+OL,21,K
+OL,22,K
+OL,23,K
 PN,23303
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G  AURORALIIGA PISTEP\RSSI      G 3/3
 OL,2,                           Bot  m  s
 OL,3,GYenna Kolmonen         Kuo 23 17+24=41
 OL,4,FKiira Yrj{nen          K-E 22 20+18=38
 OL,5,GAbigail Byskata        Kuo 26 19+16=35
-OL,6,FPaige Mcguire          HPK 23 13+21=34
-OL,7,GKiti Seikkula          K-E 21 11+21=32
-OL,8,FErika Kankkunen        Kuo 26  9+22=31
-OL,9,GEmma Ekoluoma          Ilv 18 20+ 9=29
-OL,10,GEmmi Loponen           HPK 21 13+16=29
+OL,6,GPaige Mcguire          HPK 24 14+21=35
+OL,7,FKiti Seikkula          K-E 21 11+21=32
+OL,8,GErika Kankkunen        Kuo 26  9+22=31
+OL,9,FEmmi Loponen           HPK 22 13+17=30
+OL,10,GEmma Ekoluoma          Ilv 18 20+ 9=29
 OL,11,FAnni-Elina Montonen    K-E 23 11+16=27
-OL,12,GTinja-Mariia Haukij{rv K-E 20 13+12=25
-OL,13,FSenja Siivonen         Kuo 23 13+11=24
-OL,14,GEva Lamberg            HPK 22 13+10=23
-OL,15,GKaroliina Rantam{ki    K-E 23 10+13=23
-OL,16,FLisette T{ks           K-E 22  6+15=21
-OL,17,FHeta Seikkula          K-E 23  6+15=21
-OL,18,GAino Lehikoinen        IFK 21 10+10=20
-OL,19,GEmilia Varpula         Ilv 20  5+15=20
-OL,20,FHenni Virtanen         HPK 23 11+ 8=19
-OL,21,FIlona Palin            IFK 23  6+13=19
-OL,22,GEmma Lappalainen       IFK 21  8+10=18
+OL,12,GEva Lamberg            HPK 23 14+12=26
+OL,13,FTinja-Mariia Haukij{rv K-E 20 13+12=25
+OL,14,GSenja Siivonen         Kuo 23 13+11=24
+OL,15,FKaroliina Rantam{ki    K-E 23 10+13=23
+OL,16,GLisette T{ks           K-E 22  6+15=21
+OL,17,GHeta Seikkula          K-E 23  6+15=21
+OL,18,FHenni Virtanen         HPK 24 12+ 8=20
+OL,19,FAino Lehikoinen        IFK 22 10+10=20
+OL,20,FEmilia Varpula         Ilv 20  5+15=20
+OL,21,GEmma Lappalainen       IFK 22  8+11=19
+OL,22,GIlona Palin            IFK 24  6+13=19
 OL,23,K

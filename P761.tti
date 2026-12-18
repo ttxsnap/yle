@@ -1,38 +1,65 @@
 DE,Yle TV1 HD
 PN,76101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/2
+OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 18.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 18.12. kl. 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GV{dret {r molnigt och s{rskilt i s|der
-OL,7,Gallm{nt disigt eller dimmigt.
-OL,8,K
-OL,9,FUtsikterna fram till i morgon
-OL,10,Feftermiddag:G
+OL,7,Gallm{nt disigt eller dimmigt. I morgon
+OL,8,Geftermiddag drar in ett
+OL,9,Gnederb|rdsomr}de till v}rt land fr}n
+OL,10,Gsyd.
 OL,11,K
-OL,12,FI landets s|dra och mellersta delar
-OL,13,Fsamt i Norra \sterbotten och
-OL,14,FKajanaland:G
-OL,15,GMulet och mest uppeh}ll. Lokalt
-OL,16,Gm|jligen l{tt sn|fall eller underkylt
-OL,17,Gduggregn. I dag p} m}nga h}ll dis eller
-OL,18,Gdimma. Temperaturen {r +2...-5 grader.
-OL,19,GSvag eller m}ttlig vind omkring syd.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
 PN,76102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/2
+OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 18.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 18.12. kl. 22
+OL,4,WW +/o//!
+OL,5,K
+OL,6,FUtsikterna fram till i morgon kv{ll:G
+OL,7,K
+OL,8,FI landets s|dra och mellersta delar
+OL,9,Fsamt i Norra \sterbotten och
+OL,10,FKajanaland:G
+OL,11,GMulet och mest uppeh}ll. Till en b|rjan
+OL,12,Gocks} p} m}nga h}ll dis eller dimma.
+OL,13,GLokalt m|jligen l{tt sn|fall eller
+OL,14,Gduggregn som kan vara underkylt. I
+OL,15,Gmorgon eftermiddag i omr}dets s|dra del
+OL,16,Gs|derifr}n regn eller bl|tsn|, i kv{ll
+OL,17,Gocks} sn|fall. Temperaturen {r +3...-5
+OL,18,Ggrader. Svag eller m}ttlig vind omkring
+OL,19,Gsyd, p} dagen vind omkring sydost.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,76103
+SC,0003
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 3/3
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 18.12. kl. 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FI Lappland:G
@@ -41,11 +68,11 @@ OL,8,Gunderkylt duggregn. Lokalt dis eller
 OL,9,Gdimma. Temperaturen {r +1...-8 grader,
 OL,10,Gi norra Lappland lokalt -10...-20
 OL,11,Ggrader. Svag eller m}ttlig vind omkring
-OL,12,Gsyd.
-OL,13,K
-OL,14,CTrafikv{dret:G
-OL,15,GI hela landet r}der normalt v{glag.
-OL,16,K
+OL,12,Gsyd, p} dagen {r vinden frisk i norra
+OL,13,GLappland.
+OL,14,K
+OL,15,CTrafikv{dret:G
+OL,16,GI hela landet r}der normalt v{glag.
 OL,17,K
 OL,18,K
 OL,19,K

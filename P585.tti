@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
 OL,2,Qj5$C Siirtym{ pelk{st{{n HD-kanaviin
@@ -28,7 +28,7 @@ OL,22,Gmen sis{ltyminen laitteeseen myyj{lt{.
 OL,23,A]GCTeksti-tv netiss{:Fyle.fi/teksti-tv
 PN,58502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Qj5$C Mitk{ laitteet toimivat HD-aikana?
@@ -55,7 +55,7 @@ OL,22,Gkanssa ylt{{ vuoteen 2029 saakka.
 OL,23,A]GCOhjelmatekstityssivutF330 ja 450
 PN,58503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Qj5$C Varmista laitteen ominaisuudet
@@ -82,7 +82,7 @@ OL,22,BTeksti-tv netiss{:Fyle.fi/teksti-tv
 OL,23,A]CYleisohje kanavahaun tekemiseen 586
 PN,58504
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Qj5$C Millainen kaukos{{din uudessa on?

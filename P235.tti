@@ -1,111 +1,30 @@
 DE,Yle TV1 HD
-PN,23501
+PN,23500
 SC,0000
 PS,8140
-CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D18.12.  1/1
 OL,2,K
-OL,3, Ottawa         - Chicago        G20.00
-OL,4,K
-OL,5, NY Rangers     - Nashville      G02.00
-OL,6,K
-OL,7, Philadelphia   - Detroit        G02.00
-OL,8,K
-OL,9, Pittsburgh     - Seattle        G02.00
+OL,3, Ottawa         - Chicago      B    1-5
+OL,4,FBurakovsky    52FBertuzzi      15
+OL,5,                 FMoore         41
+OL,6,                 FLevshunov     51
+OL,7,                 B(Ter{v{inen)
+OL,8,                 FMoore         57
+OL,9,                 BTer{v{inen    59
 OL,10,K
-OL,11, Buffalo        - Montreal       G02.30
+OL,11, NY Rangers     - Nashville      G02.00
 OL,12,K
-OL,13, Minnesota      - Anaheim        G03.00
+OL,13, Philadelphia   - Detroit        G02.00
 OL,14,K
-OL,15, Colorado       - Carolina       G04.00
+OL,15, Pittsburgh     - Seattle        G02.00
 OL,16,K
-OL,17, Vegas          - NY Islanders   G05.00
+OL,17, Buffalo        - Montreal       G02.30
 OL,18,K
-OL,19,K
+OL,19, Minnesota      - Anaheim        G03.00
 OL,20,K
-OL,21,K
+OL,21, Colorado       - Carolina       G04.00
 OL,22,K
-OL,23,K
+OL,23, Vegas          - NY Islanders   G05.00
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,23502
-SC,0001
-PS,C148
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 1/3
-OL,2,K
-OL,3, Columbus       - Seattle      B ja 4-3
-OL,4,FBelluz         5FWinterton     15
-OL,5,FSillinger     29FWinterton     25
-OL,6,FWerenski      31BKakko         58
-OL,7,EKnies         63
-OL,8,K
-OL,9, Boston         - St. Louis    B    3-5
-OL,10,FKhusnutdinov  24FNeighbours     2
-OL,11,FGeekie        36FMcTavish       4
-OL,12,FKuraly        54FToropchenko    8
-OL,13,                 FJohnston      30
-OL,14,                 FMcTavish      32
-OL,15,K
-OL,16, Pittsburgh     - Los Angeles  B ja 2-3
-OL,17,FCalvert        5FKempe         12
-OL,18,FCrosby        14FFiala         52
-OL,19,                 EHaula         64
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23503
-SC,0002
-PS,C148
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 2/3
-OL,2,K
-OL,3, Washington     - Detroit      B    1-4
-OL,4,FKyrou         27FDeBrincat      1
-OL,5,                 FRaymond        3
-OL,6,                 FBrandsegg-Nyg 47
-OL,7,                 FKasper        56
-OL,8,K
-OL,9, Tampa Bay      - Calgary      B ja 4-3
-OL,10,FGuentzel      17FBacklund      23
-OL,11,FO'Reilly      51FPospisil      28
-OL,12,FCirelli       59FFarabee       38
-OL,13,EGirgensons    63
-OL,14,K
-OL,15, New Jersey     - Toronto      B    2-1
-OL,16,FHischier       3FMarchenko     59
-OL,17,FBrown         28
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23504
-SC,0003
-PS,C148
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 3/3
-OL,2,K
-OL,3, Edmonton       - Dallas       B    5-1
-OL,4,FDraisaitl      6FRobertson     43
-OL,5,FMichaels      16B(Heiskanen)
-OL,6,B(Kapanen)
-OL,7,FDraisaitl     20
-OL,8,FMcDavid       42
-OL,9,FMcDavid       56
-OL,10,K
-OL,11, Utah           - Carolina     B    1-0
-OL,12,FCooley        25
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

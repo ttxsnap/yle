@@ -1,91 +1,64 @@
 DE,Yle TV1 HD
 PN,34001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Perjantai 18.12.
 OL,3,S#######################################
-OL,4, 17.00GYle Uutiset ja s{{
-OL,5, 17.05GUutispodcast: Parhaat 2026:
-OL,6,      GIntia, seuraava supervalta?C>346
-OL,7, 17.30GYksi on hyv{{ seuraa
-OL,8, 17.35GN{ist{ levyist{ en luovu:
-OL,9,      Goopperalaulaja Johanna Lehesvuori
-OL,10,      C>346
-OL,11, 18.35GHartaita s{veli{C>346
-OL,12, 18.50GIltahartausC>346
-OL,13, 19.00GYle Uutiset ja s{{
-OL,14, 19.02GEuroradion konsertti-iltaC>346
-OL,15, 21.00GPolitiikkaradio: Puheet p{reiksi
-OL,16,      C>346
-OL,17, 21.29GAitiovieras: Balettitanssija
-OL,18,      GJohan Pakkanen on t{n{ syksyn{
-OL,19,      Gluonut kauhun tunnelmaa Draculana
-OL,20,      Gja j{nnityst{ P{hkin{ns{rkij{n
-OL,21,      GHiirikuninkaanaC>346
-OL,22,K
+OL,4, 22.48GTuuli Saksalan keidas: Y|llisi{
+OL,5,      Gtarinoita - Keitaalla soi
+OL,6,      Gjoulukuun parasta
+OL,7,      GmaailmanmusiikkiaC>346
+OL,8, 23.40GY|klassinen
+OL,9,K
+OL,10,     B  Lauantai 19.12.B
+OL,11, 07.30GKirjani tarina: Jyrki Kiiskinen -
+OL,12,      GKolme p{iv{{, kolme y|t{
+OL,13, 07.51GYksi on hyv{{ seuraa
+OL,14, 08.00GYle Uutiset ja s{{
+OL,15, 08.05GHartaita s{veli{
+OL,16, 08.25GAamuhartaus
+OL,17, 08.35GYksi on hyv{{ seuraa
+OL,18, 08.40GMaailman t{rkein pieni asia:
+OL,19,      GSelviytyj{t-ekspertti Tommi
+OL,20,      GManninen
+OL,21, 09.00GYle Uutiset
+OL,22, 09.04GMuistojen bulevardi
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@mdHQOh
 PN,34002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Perjantai 18.12.
-OL,3,S#######################################
-OL,4, 21.53GSari Valto: Toimiiko Let them -
-OL,5,      Gteoria?C>346
-OL,6, 22.48GTuuli Saksalan keidas: Y|llisi{
-OL,7,      Gtarinoita - Keitaalla soi
-OL,8,      Gjoulukuun parasta
-OL,9,      GmaailmanmusiikkiaC>346
-OL,10, 23.40GY|klassinen
-OL,11,K
-OL,12,     B  Lauantai 19.12.B
-OL,13, 07.30GKirjani tarina: Jyrki Kiiskinen -
-OL,14,      GKolme p{iv{{, kolme y|t{
-OL,15, 07.51GYksi on hyv{{ seuraa
-OL,16, 08.00GYle Uutiset ja s{{
-OL,17, 08.05GHartaita s{veli{
-OL,18, 08.25GAamuhartaus
-OL,19, 08.35GYksi on hyv{{ seuraa
-OL,20, 08.40GMaailman t{rkein pieni asia:
-OL,21,      GSelviytyj{t-ekspertti Tommi
-OL,22,      GManninen
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@odHQOh
-PN,34003
-SC,0003
-PS,C148
-CT,8,T
-OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
-OL,4, 09.00GYle Uutiset
-OL,5, 09.04GMuistojen bulevardi
-OL,6, 10.00GMaailmanpolitiikan arkip{iv{{
-OL,7, 10.25GUusiutuva tiede: Neandertal antoi
-OL,8,      Gnikotiinikoukun
-OL,9, 11.00GVirtasen taloushistoria:
-OL,10,      GPankkitoiminnan myllerryksen
-OL,11,      Gvuosikymmenet
-OL,12, 11.57GP{iv{n mietelause ja Turun
-OL,13,      Gtuomiokirkon kello ly| 12
-OL,14, 12.00GYle Uutiset ja s{{
-OL,15, 12.05GMaailma tarinoina: Eedenist{
-OL,16,      Git{{n versioi Kainin ja Abelin
-OL,17,      Gtarinaa
-OL,18, 13.00GN{ist{ levyist{ en luovu:
-OL,19,      Goopperalaulaja Johanna Lehesvuori
-OL,20, 13.55GYksi on hyv{{ seuraa
-OL,21, 14.00GKalle Haatanen: Suomen
-OL,22,      Gmaahanmuuton historiaa
+OL,4, 10.00GMaailmanpolitiikan arkip{iv{{
+OL,5, 10.25GUusiutuva tiede: Neandertal antoi
+OL,6,      Gnikotiinikoukun
+OL,7, 11.00GVirtasen taloushistoria:
+OL,8,      GPankkitoiminnan myllerryksen
+OL,9,      Gvuosikymmenet
+OL,10, 11.57GP{iv{n mietelause ja Turun
+OL,11,      Gtuomiokirkon kello ly| 12
+OL,12, 12.00GYle Uutiset ja s{{
+OL,13, 12.05GMaailma tarinoina: Eedenist{
+OL,14,      Git{{n versioi Kainin ja Abelin
+OL,15,      Gtarinaa
+OL,16, 13.00GN{ist{ levyist{ en luovu:
+OL,17,      Goopperalaulaja Johanna Lehesvuori
+OL,18, 13.55GYksi on hyv{{ seuraa
+OL,19, 14.00GKalle Haatanen: Suomen
+OL,20,      Gmaahanmuuton historiaa
+OL,21,K
+OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
-PS,C148
+PN,34003
+SC,0003
+PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
 OL,4, 14.55GYkk|skolumni: Sanotaan, ett{ ik{
@@ -109,11 +82,11 @@ OL,21, 17.53GYksi on hyv{{ seuraa
 OL,22, 18.01GIltahartaus
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@mDKVOh
-PN,34005
-SC,0005
-PS,C148
+PN,34004
+SC,0004
+PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
 OL,4, 18.10GLauantain toivotut levyt
@@ -137,3 +110,30 @@ OL,21, 07.57GRadio 1 soi
 OL,22, 08.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@qdCGOh
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Sunnuntai 20.12.
+OL,3,S#######################################
+OL,4, 08.05GNarrin aamulaulu - Muuan
+OL,5,      Gavioliittosopimus, verollepano,
+OL,6,      Geik{ sijaa majatalossa
+OL,7, 09.00GYle Uutiset
+OL,8, 09.03GAamusoitto
+OL,9, 09.56GTervetuloa jumalanpalvelukseen
+OL,10, 10.00GMuskarimessu Taulum{en kirkosta
+OL,11,      GJyv{skyl{st{
+OL,12, 11.00GMuistojen bulevardi
+OL,13, 12.00GYle Uutiset ja s{{
+OL,14, 12.05GEl{v{ historia: El{m{{ Habsburg-
+OL,15,      Gprinsessana - kaikkea muuta kuin
+OL,16,      Gsatumaista auvoa
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]  GGALis{tietoja sivuilla 344-348

@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,41501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 1/17
 OL,2,K
@@ -29,7 +29,7 @@ OL,23,K
 OL,26,@~DLXP`
 PN,41502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 2/17
 OL,2,K
@@ -57,7 +57,7 @@ OL,23,K
 OL,26,@~DLXP`
 PN,41503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 3/17
 OL,2,K
@@ -84,7 +84,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41504
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 4/17
 OL,2,K
@@ -111,7 +111,7 @@ OL,22,GKiertotie k{yt|ss{
 OL,23,GKiertotien mutkat ovat loivia
 PN,41505
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 5/17
 OL,2,K
@@ -139,7 +139,7 @@ OL,23,K
 OL,26,@|dKWP`
 PN,41506
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 6/17
 OL,2,K
@@ -166,7 +166,7 @@ OL,22,GTy|aika: ma-pe 07:00-18:00
 OL,23,K
 PN,41507
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 7/17
 OL,2,K
@@ -194,7 +194,7 @@ OL,23,K
 OL,26,@}dKWP`
 PN,41508
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 8/17
 OL,2,K
@@ -222,7 +222,7 @@ OL,23,K
 OL,26,@}dKWP`
 PN,41509
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 9/17
 OL,2,K
@@ -250,7 +250,7 @@ OL,23,K
 OL,26,@|DLXP`
 PN,41510
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G10/17
 OL,2,K
@@ -277,7 +277,7 @@ OL,22,K
 OL,23,K
 PN,41511
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G11/17
 OL,2,K
@@ -304,7 +304,7 @@ OL,22,GTy|koneita liikenteen seassa
 OL,23,GAjoneuvorajoitteet purettavissa
 PN,41512
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G12/17
 OL,2,K
@@ -331,7 +331,7 @@ OL,22,GTy|aika: ma-pe 06:00-22:00
 OL,23,K
 PN,41513
 SC,0013
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G13/17
 OL,2,K
@@ -359,7 +359,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41514
 SC,0014
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G14/17
 OL,2,K
@@ -386,7 +386,7 @@ OL,22,GTy|aika: ma-pe 07:00-20:00
 OL,23,K
 PN,41515
 SC,0015
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G15/17
 OL,2,K
@@ -413,7 +413,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41516
 SC,0016
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G16/17
 OL,2,K
@@ -440,7 +440,7 @@ OL,22,GAjankohta: 20.07.2026 - 31.05.2029.
 OL,23,GTy|aika: ma-su 00:00-23:59
 PN,41517
 SC,0017
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Valtatiet 1 - 7     G17/17
 OL,2,K

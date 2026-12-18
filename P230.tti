@@ -1,54 +1,54 @@
 DE,Yle TV1 HD
 PN,23001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO  ]G  U20 SM-SARJA   G 1/2
 OL,2,T#######################################
 OL,3, Pelicans   26 17  1  2  6  97- 59  55
-OL,4, HIFK       28 16  2  3  7  97- 68  55
-OL,5, K{rp{t     28 13  5  1  9 103- 79  50
-OL,6, Lukko      26 13  4  0  9  78- 64  47
-OL,7,FIlves      26 14  1  3  8  96- 86  47
-OL,8,FJukurit    28 12  3  4  9  90- 89  46
-OL,9,FTPS        26 11  3  5  7  78- 71  44
-OL,10,FHPK        26 12  1  5  8  96- 74  43
-OL,11,FJokerit    27 12  2  3 10  94- 79  43
-OL,12,FK-Espoo    27 13  1  2 11 102- 88  43
+OL,4, HIFK       29 16  2  3  8  99- 73  55
+OL,5, K{rp{t     29 13  5  1 10 104- 83  50
+OL,6, Lukko      27 14  4  0  9  80- 65  50
+OL,7,FTPS        27 12  3  5  7  84- 74  47
+OL,8,FIlves      27 14  1  3  9  97- 88  47
+OL,9,FHPK        27 13  1  5  8 103- 78  46
+OL,10,FJokerit    28 13  2  3 10  98- 80  46
+OL,11,FJukurit    28 12  3  4  9  90- 89  46
+OL,12,FK-Espoo    28 13  1  2 12 105- 92  43
 OL,13,FJYP        26 13  1  2 10  99- 86  43
-OL,14,FSport      26 10  4  2 10 104- 88  40
-OL,15,GSaiPa      25 11  2  2 10  92- 91  39
-OL,16,GTappara    27 11  0  4 12  77-100  37
-OL,17,GKalPa      26  6  5  2 13  74-102  30
-OL,18,G[ss{t      28  4  6  1 17  73-100  25
-OL,19,GKooKoo     26  5  3  2 16  56- 92  23
-OL,20,FRoKi       28  2  1  2 23  61-151  10
+OL,14,FSport      27 10  4  3 10 109- 94  41
+OL,15,GTappara    28 12  0  4 12  81-103  40
+OL,16,GSaiPa      26 11  2  2 11  96- 98  39
+OL,17,GKalPa      27  6  5  2 14  77-108  30
+OL,18,GKooKoo     27  6  3  2 16  61- 94  26
+OL,19,G[ss{t      28  4  6  1 17  73-100  25
+OL,20,FRoKi       29  2  2  2 23  67-156  12
 OL,21,K
 OL,22,BRunkosarjassa pelataan 44 kierrosta.
 OL,23,K
 PN,23002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO  ]G  U20 SM-SARJA   G 2/2
 OL,2,T#######################################
-OL,3,B18.12.
-OL,4, HPK          - SaiPa       F18.30
-OL,5, Jokerit      - K{rp{t      F19.00
-OL,6, K-Espoo      - Tappara     F19.10
-OL,7,K
-OL,8,B19.12.
-OL,9, [ss{t        - Lukko       F12.00
-OL,10, Jukurit      - TPS         F13.00
-OL,11, Jokerit      - KooKoo      F13.00
-OL,12, SaiPa        - Pelicans    F14.00
-OL,13, HIFK         - K{rp{t      F14.00
-OL,14, JYP          - RoKi        F15.30
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,3,B19.12.
+OL,4, [ss{t        - Lukko       F12.00
+OL,5, Jukurit      - TPS         F13.00
+OL,6, Jokerit      - KooKoo      F13.00
+OL,7, SaiPa        - Pelicans    F14.00
+OL,8, HIFK         - K{rp{t      F14.00
+OL,9, JYP          - RoKi        F15.30
+OL,10,K
+OL,11,B2.1.
+OL,12, Pelicans     - [ss{t       F12.00
+OL,13, Ilves        - HIFK        F13.00
+OL,14, Sport        - Lukko       F15.00
+OL,15, JYP          - Jukurit     F15.30
+OL,16, Tappara      - K-Espoo     F16.00
+OL,17, KooKoo       - KalPa       F16.00
+OL,18, SaiPa        - HPK         F17.00
+OL,19, TPS          - Jokerit     F17.00
 OL,20,K
 OL,21,K
 OL,22,K

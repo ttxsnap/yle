@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,M    QXRXSXT UXVXWX G 1/4
 OL,3,G            YLEISRADIO Oy      Q A
@@ -26,7 +26,7 @@ OL,22,Gabcd`efghijklmnopqrstuvwxy~z}{|
 OL,23,G1234567890 !"#$%&'()*+=><?:-;/.,_
 PN,58002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G         TEKNIIKAN TESTISIVU     G 2/4
 OL,2,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
@@ -53,7 +53,7 @@ OL,22,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
 OL,23,G^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
 PN,58003
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G     Testisivu: uusia merkkej{ G 3/4
 OL,3,Gascii-merkkej{    *(/) '( )
@@ -79,7 +79,7 @@ OL,26,HZtw[tj\tzwdISxbTxrUxdVxtWxlXx|xdIS}gT}w
 OL,26,IU}jV}z
 PN,58004
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G     Testisivu: lis{{ merkkej{ G 4/4
 OL,3, sirkumfleksi  Aa  Ee    Ii  Oo  Uu

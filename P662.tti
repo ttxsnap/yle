@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,66201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DMESTARIEN LIIGA       D]G      G 1/5
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,K
 PN,66202
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DMESTARIEN LIIGA       D]G      G 2/5
 OL,2,K
@@ -56,7 +56,7 @@ OL,23,K
 OL,26,@tDBDo|
 PN,66203
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DMESTARIEN LIIGA       D]G      G 3/5
 OL,2,K
@@ -84,7 +84,7 @@ OL,23, Viking        - PSV EindhovenF22.00
 OL,26,@lDBDo|
 PN,66204
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DMESTARIEN LIIGA       D]G      G 4/5
 OL,2,K
@@ -112,7 +112,7 @@ OL,23,K
 OL,26,@uDJTo|
 PN,66205
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DMESTARIEN LIIGA       D]G      G 5/5
 OL,2,K

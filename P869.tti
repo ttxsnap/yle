@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,86901
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/5
 OL,2,Vj5$C
@@ -27,7 +27,7 @@ OL,22,K
 OL,23,F]D CDKaikille kotivara 72 tunniksi >>>
 PN,86902
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Vj5$C Omavarautumisen tarkistuslista
@@ -54,7 +54,7 @@ OL,22,G* alkusammutusv{lineet     Cjatkuu >>>
 OL,23,F]D         Vaaratiedotteet sivulla 112
 PN,86903
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Vj5$C Puhelimeen 112 Suomi -sovellus
@@ -81,7 +81,7 @@ OL,22,G jopa verkkoyhteyden katkettua.
 OL,23,F]D   Tulipalon alkusammutustaitoja >>>
 PN,86904
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Vj5$C Osaatko tulipalon alkusammutuksen?
@@ -108,7 +108,7 @@ OL,22,Gvoi johtaa vaaralliseen s{hk|iskuun.
 OL,23,F]D   Sammutuspeite ja k{sisammutin >>>
 PN,86905
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Vj5$C K{sisammuttimen ja peitteen k{ytt|

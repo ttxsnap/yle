@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,52601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
 OL,2,Vj5$ C
@@ -23,7 +23,7 @@ OL,21, muuten aiheuttaa ahdistusta.
 OL,23,F]DTeksti-TV:n hakemisto s. 196-199 >>>
 PN,52602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
 OL,2,Vj5$CLapsille sopimattomat ohjelmat
@@ -46,7 +46,7 @@ OL,21, ett{ ohjelman haitallisuus on arvioitu.
 OL,23,F]  DTeksti-TV:n ohjelmaopas s. 350 >>>
 PN,52603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
 OL,2,Vj5$CLapsille sopimattomat ohjelmat

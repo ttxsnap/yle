@@ -1,9 +1,92 @@
 DE,Yle TV1 HD
 PN,51101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GPohjanmaa           PERJANTAI  G 1/5
+OL,2,K
+OL,3,BKaskisten raskas syksy ei p{{ttynyt
+OL,4,Bviel{k{{n - kaupunginjohtajan
+OL,5,Bh{irint{ep{ilyn k{sittely jatkuu ensi
+OL,6,Bvuonnakin
+OL,7,GElokuussa alkanut h{irint{asian
+OL,8,Gk{sittely on yh{ kesken.
+OL,9,GLuottamushenkil|johdossa syksy on
+OL,10,Gaiheuttanut monenlaista ep{luottamusta.
+OL,11,FKaskisten kaupunginhallitus p{{tti
+OL,12,Fmaanantaina, ett{ koko syksyn
+OL,13,Fpuheenaiheena ollut h{irint{tapaus
+OL,14,Fannetaan uudelleen selvitett{v{ksi
+OL,15,Fulkopuoliselle selvitt{j{lle. Asiaa
+OL,16,Fk{sitell{{n viel{ hallituksen
+OL,17,Fseuraavassa kokouksessa alkuvuodesta.
+OL,18,GKyse on kaupunginjohtaja Markku Lumioon
+OL,19,Gkohdistuneista h{irint{ep{ilyist{,
+OL,20,Gjotka t{m{ on kiist{nyt.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldEKOh
+PN,51102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjanmaa           PERJANTAI  G 2/5
+OL,2,K
+OL,3,BTarkastuskertomukset: Suojakaiteet
+OL,4,Bpuuttuivat ja valvonta petti, kun
+OL,5,Bty|ntekij{ kuoli ABB:n alueella
+OL,6,BVaasassa
+OL,7,GLupa- ja valvontaviraston
+OL,8,Gtarkastuskertomukset osoittavat
+OL,9,Gpuutteita sek{ rakennuttaja ABB:n ett{
+OL,10,Gp{{urakoitsijan toiminnassa.
+OL,11,FRakennusty|ntekij{ kuoli 27. lokakuuta
+OL,12,F2026 kattoremontin yhteydess{ ABB:n
+OL,13,FStr|mberg Parkin alueella Vaasassa. H{n
+OL,14,Foli p{{urakoitsijan palveluksessa ja
+OL,15,Fputosi noin 13 metrin matkan katon
+OL,16,Fulkoreunalta asfalttiin.
+OL,17,GLupa- ja valvontaviraston (LVV)
+OL,18,Gtarkastuskertomusten mukaan katolta
+OL,19,Gpuuttui putoamissuojaus, eik{ ABB tai
+OL,20,Gp{{urakoitsija valvonut, ett{ suojaus
+OL,21,Goli paikallaan.
+OL,22,K
+OL,23,K
+PN,51103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjanmaa           PERJANTAI  G 3/5
+OL,2,K
+OL,3,BI{k{s potkukelkkailija kiskoi itsens{
+OL,4,Byl|s j{ist{ Mustasaaressa - p{{si
+OL,5,Bturvaan saareen
+OL,6,GVanhempi henkil| putosi j{ihin
+OL,7,GRaippaluodossa Mustasaaressa
+OL,8,Gperjantaina. Pelastuslaitos saapui
+OL,9,Gkylmettyneen henkil|n avuksi noin 40
+OL,10,Gminuutissa.
+OL,11,FVanhempi henkil| putosi j{ihin
+OL,12,Fperjantaina alkuillasta Pohjanmaalla
+OL,13,FMustasaaressa. J{{t pettiv{t
+OL,14,Fpotkukelkalla yksin liikkell{ olleen
+OL,15,Fhenkil|n alta Raippaluodossa. H{n
+OL,16,Fonnistui vet{m{{n itsens{ takaisin
+OL,17,Fj{{lle ja p{{si l{heiselle Mj|sk{retin
+OL,18,Fsaarelle.
+OL,19,GVeteen joutunut henkil| soitti apua ja
+OL,20,Gpelastuslaitos saapui paikalle noin 40
+OL,21,Gminuutissa. Kylmettynyt potilas
+OL,22,Gkuljetettiin ambulanssilla
+OL,23,Gjatkohoitoon.
+OL,26,@ldM[Oh
+PN,51104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPohjanmaa           PERJANTAI  G 4/5
 OL,2,K
 OL,3,BMicrosoftin datakeskus nousee
 OL,4,BMustasaareen paikalle, jossa ennen oli
@@ -26,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51102
-SC,0002
-PS,C148
+PN,51105
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GPohjanmaa           PERJANTAI  G 2/5
+OL,1,D]GPohjanmaa           PERJANTAI  G 5/5
 OL,2,K
 OL,3,BKarfit haluavat palata Suomeen
 OL,4,Bvapaaehtoisesti
@@ -53,85 +136,3 @@ OL,20,Gl{hemp{n{ lapsiaan, osallistua
 OL,21,Gaktiivisesti n{it{ koskevien asioiden
 OL,22,Gk{sittelyyn sek{ olla fyysisesti l{sn{
 OL,23,Gitse{{n koskevassa oikeusprosessissa.
-PN,51103
-SC,0003
-PS,C148
-CT,8,T
-OL,1,D]GPohjanmaa           PERJANTAI  G 3/5
-OL,2,K
-OL,3,B\jbergetin laskettelukeskuksen
-OL,4,Bavausaikataulu auki Vaasassa -
-OL,5,Bl{mp|tilojen nousu pys{ytti lumetuksen
-OL,6,GRinteisiin on toistaiseksi saatu
-OL,7,Gtykitetty{ lunta vain kasoihin, ja
-OL,8,Gniit{ on tarkoitus levitt{{
-OL,9,Gtasaisemmin, kun lunta on kertynyt
-OL,10,Gtarpeeksi.
-OL,11,FVaasan \jbergetin laskettelukeskuksen
-OL,12,Fkauden avausajankohta on auki.
-OL,13,GVaasan liikuntapaikkap{{llik|n Jori
-OL,14,GL|fbackan mukaan \jbergetin lumetusty|t
-OL,15,Galkoivat viime viikon perjantaina
-OL,16,Gpakkasten my|t{, mutta ne keskeytyiv{t
-OL,17,Gjo tiistaina, kun l{mp|tila nousi
-OL,18,Gplussan puolelle.
-OL,19,F- Sit{ ei kyll{ osaa yht{{n sanoa
-OL,20,Fviel{, L|fbacka vastaa kysytt{ess{
-OL,21,Favausajankohdasta.
-OL,22,K
-OL,23,K
-OL,26,@lDO^Oh{d@AOh
-PN,51104
-SC,0004
-PS,C148
-CT,8,T
-OL,1,D]GPohjanmaa           PERJANTAI  G 4/5
-OL,2,K
-OL,3,BHietalahden uusi tekoj{{kentt{ avautuu
-OL,4,Bluistelijoille lauantaina Vaasassa
-OL,5,GKentt{ on tarkoitus pit{{
-OL,6,Gluistelijoiden k{yt|ss{ p{ivitt{in koko
-OL,7,Gtalven ajan, mik{li s{{olosuhteet sen
-OL,8,Gsallivat.
-OL,9,FHietalahden pes{pallostadionin uusi
-OL,10,Ftekoj{{kentt{ on tarkoitus avata
-OL,11,Fluistelijoille lauantaina 19.
-OL,12,Fjoulukuuta. Kent{n k{ytt| on
-OL,13,Fmaksutonta, ja se on tarkoitus pit{{
-OL,14,Fluistelijoiden k{yt|ss{ p{ivitt{in koko
-OL,15,Ftalven ajan, mik{li s{{olosuhteet sen
-OL,16,Fsallivat.
-OL,17,GKyseess{ on ensimm{inen kerta, kun
-OL,18,Gstadionilla k{ytet{{n tekoj{{t{ ja sen
-OL,19,Gvaatimaa kylm{laitteistoa, mik{ voi
-OL,20,Gvaikuttaa avausaikatauluun.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51105
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GPohjanmaa           TORSTAI    G 5/5
-OL,2,K
-OL,3,BKristiinankaupungin uusi
-OL,4,Bteollisuushanke tukee Kopp| Energian
-OL,5,Bvetyprojektia
-OL,6,GKarhusaaresta aiotaan vuokrata noin 15
-OL,7,Ghehtaaria Kopp| Energian suurimman
-OL,8,Gomistajan hallinnoimalle yritykselle.
-OL,9,GHankkeen sis{lt|{ ei viel{ paljasteta.
-OL,10,FKristiinankaupungin Karhusaareen on
-OL,11,Fperusteilla uusi energia- ja
-OL,12,Fteollisuushanke. Kaupunginjohtaja Mila
-OL,13,FSegervallin mukaan tuore projekti tukee
-OL,14,Fsaarelle valmisteilla olevaa Kopp|
-OL,15,FEnergian vetytehdashanketta. Juuri sen
-OL,16,Fenemp{{ hankkeesta ei viel{ paljasteta.
-OL,17,GKopp| Energia on ollut kaupungin
-OL,18,Guseasta hankkeesta l{himp{n{ lopullista
-OL,19,Ginvestointip{{t|st{. Yhti| on etsinyt
-OL,20,Gviel{ toimintaansa tarvittavaa
-OL,21,Ghiilidioksidia.
-OL,22,K
-OL,23,K

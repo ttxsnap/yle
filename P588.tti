@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,Rj5$GDIGITA TIEDOTTAA / ANTENNI-TV
@@ -28,7 +28,7 @@ OL,22,K Huom. hinnoittelutietoja s. 577
 OL,23,A]B        Antenni-tv-tietoa s.C575 >>>
 PN,58802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Rj5$GDIGITA TIEDOTTAA / ANTENNI-TV
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,A]B        Antenni-tv-tietoa s.C575 >>>
 PN,58803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Rj5$GDIGITA TIEDOTTAA / ANTENNI-TV
@@ -78,7 +78,7 @@ OL,20,GNelonen HD
 OL,22, OnniTV (Koti TV)
 PN,58804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Rj5$GDIGITA TIEDOTTAA / ANTENNI-TV
@@ -102,7 +102,7 @@ OL,21,K
 OL,22,K
 PN,58805
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Rj5$GDIGITA TIEDOTTAA / ANTENNI-TV

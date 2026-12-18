@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,41701
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 1/21
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,GTy|aika: ke-to 22:00-06:00
 OL,23,K
 PN,41702
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 2/21
 OL,2,K
@@ -55,7 +55,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41703
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 3/21
 OL,2,K
@@ -83,7 +83,7 @@ OL,23,K
 OL,26,@zDLXP`
 PN,41704
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 4/21
 OL,2,K
@@ -111,7 +111,7 @@ OL,23,GTiety|vaihe.
 OL,26,@}DLXP`
 PN,41705
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 5/21
 OL,2,K
@@ -139,7 +139,7 @@ OL,23,K
 OL,26,@}DLXP`
 PN,41706
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 6/21
 OL,2,K
@@ -166,7 +166,7 @@ OL,22,GAjankohta: 26.08.2026 - 30.04.2027.
 OL,23,GTy|aika: ma-la 09:00-15:00, 20:00-06:00
 PN,41707
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 7/21
 OL,2,K
@@ -193,7 +193,7 @@ OL,22,Gsuljettu Karhusaarensolmun kohdalla
 OL,23,K
 PN,41708
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 8/21
 OL,2,K
@@ -220,7 +220,7 @@ OL,22,GMatka, jolla nopeusrajoitus voimassa:
 OL,23,G900 m
 PN,41709
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G 9/21
 OL,2,K
@@ -247,7 +247,7 @@ OL,22,GFintraffic Tieliikennekeskus
 OL,23,GPuh: 02002100
 PN,41710
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G10/21
 OL,2,K
@@ -274,7 +274,7 @@ OL,22,GFintraffic Tieliikennekeskus
 OL,23,GPuh: 02002100
 PN,41711
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G11/21
 OL,2,K
@@ -301,7 +301,7 @@ OL,22,K
 OL,23,GAjankohta: 15.09.2026 - 31.03.2027.
 PN,41712
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G12/21
 OL,2,K
@@ -328,7 +328,7 @@ OL,22,K
 OL,23,GAjankohta: 15.09.2026 - 31.03.2027.
 PN,41713
 SC,0013
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G13/21
 OL,2,K
@@ -355,7 +355,7 @@ OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41714
 SC,0014
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G14/21
 OL,2,K
@@ -383,7 +383,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41715
 SC,0015
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G15/21
 OL,2,K
@@ -411,7 +411,7 @@ OL,23,K
 OL,26,@|dKWP`
 PN,41716
 SC,0016
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G16/21
 OL,2,K
@@ -439,7 +439,7 @@ OL,23,K
 OL,26,@~dKWP`
 PN,41717
 SC,0017
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G17/21
 OL,2,K
@@ -467,7 +467,7 @@ OL,23,K
 OL,26,@}dKWP`
 PN,41718
 SC,0018
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G18/21
 OL,2,K
@@ -494,7 +494,7 @@ OL,22,GTy|aika: ma-to 07:00-19:00
 OL,23,K
 PN,41719
 SC,0019
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G19/21
 OL,2,K
@@ -521,7 +521,7 @@ OL,22,GAjankohta: 07.09.2026 - 31.12.2026.
 OL,23,GTy|aika: ma-pe 07:00-19:00
 PN,41720
 SC,0020
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G20/21
 OL,2,K
@@ -549,7 +549,7 @@ OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
 PN,41721
 SC,0021
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G TIETY\T - Muut tiet           G21/21
 OL,2,K

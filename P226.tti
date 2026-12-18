@@ -1,21 +1,21 @@
 DE,Yle TV1 HD
 PN,22601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO  ] G     MESTIS      G 1/3
 OL,2,T#######################################
 OL,3,K
 OL,4,K
-OL,5, TUTO Hocke 24 11  6  3  4  92- 57  48
-OL,6, K-Vantaa   24 12  4  2  6  68- 58  46
-OL,7, IPK        25 11  4  3  7  75- 65  44
+OL,5, TUTO Hocke 25 12  6  3  4  96- 59  51
+OL,6, K-Vantaa   25 12  5  2  6  71- 60  48
+OL,7, IPK        26 12  4  3  7  81- 65  47
 OL,8, JoKP       26 12  1  4  9  82- 71  42
-OL,9,FPyry       26 10  3  2 11  78- 85  38
-OL,10,FRoKi       24  7  4  2 11  77- 70  31
+OL,9,FPyry       27 10  3  3 11  80- 88  39
+OL,10,FRoKi       25  7  4  2 12  77- 76  31
 OL,11,FKetter{    26  9  1  2 14  55- 77  31
 OL,12,FKeuPa HT   25  7  2  4 12  66- 87  29
-OL,13,GHermes     24  7  1  4 12  53- 76  27
+OL,13,GHermes     25  7  1  4 13  55- 80  27
 OL,14,K
 OL,15,K
 OL,16,K
@@ -28,55 +28,55 @@ OL,22,K
 OL,23,K
 PN,22602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO  ] G     MESTIS      G 2/3
 OL,2,T#######################################
-OL,3,B18.12.
-OL,4, K-Vantaa     - Pyry        F18.30
-OL,5, Hermes       - TUTO Hockey F18.30
-OL,6, IPK          - RoKi        F18.30
-OL,7,K
-OL,8,B19.12.
-OL,9, JoKP         - KeuPa HT    F17.00
-OL,10, K-Vantaa     - Ketter{     F17.00
-OL,11, Pyry         - Hermes      F17.00
-OL,12, RoKi         - TUTO Hockey F17.00
-OL,13,K
-OL,14,B29.12.
-OL,15, TUTO Hockey  - K-Vantaa    F18.30
-OL,16, Hermes       - RoKi        F18.30
-OL,17, JoKP         - IPK         F18.30
-OL,18, Ketter{      - Pyry        F18.30
-OL,19,K
+OL,3,B19.12.
+OL,4, JoKP         - KeuPa HT    F17.00
+OL,5, K-Vantaa     - Ketter{     F17.00
+OL,6, Pyry         - Hermes      F17.00
+OL,7, RoKi         - TUTO Hockey F17.00
+OL,8,K
+OL,9,B29.12.
+OL,10, TUTO Hockey  - K-Vantaa    F18.30
+OL,11, Hermes       - RoKi        F18.30
+OL,12, JoKP         - IPK         F18.30
+OL,13, Ketter{      - Pyry        F18.30
+OL,14,K
+OL,15,B30.12.
+OL,16, IPK          - JoKP        F18.30
+OL,17, RoKi         - Hermes      F18.30
+OL,18, Pyry         - KeuPa HT    F18.30
+OL,19, K-Vantaa     - TUTO Hockey F18.30
 OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,21,B5.1.
+OL,22, KeuPa HT     - TUTO Hockey F18.30
+OL,23, JoKP         - Ketter{     F18.30
 PN,22603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]G  MESTIS PISTEP\RSSI           G 3/3
 OL,2,                       Bot  m  s    +-
-OL,3,GValtteri Karnarant TUT 24  5+27=32  16
-OL,4,FJoni Virolainen    Pyr 26  7+21=28   1
+OL,3,GValtteri Karnarant TUT 25  5+28=33  18
+OL,4,FJoni Virolainen    Pyr 27  7+21=28   1
 OL,5,GHenry Karjalainen  JoK 26 10+17=27   8
 OL,6,FJani Taskula       JoK 26 13+13=26  14
-OL,7,GRoope Turunen      TUT 24 12+11=23  17
-OL,8,GSamu Markkula      TUT 20  5+18=23  17
-OL,9,FValtteri Savolaine RoK 24 13+ 9=22  -9
-OL,10,FTatu Kokkola       JoK 26  9+13=22   9
-OL,11,FTomi Alanko        RoK 23  8+14=22   2
-OL,12,FTuomas \rn         RoK 21  3+19=22   4
-OL,13,GEmil V{lil{        TUT 22 17+ 4=21  14
-OL,14,GJoona Korhonen     TUT 24  8+13=21  12
-OL,15,GEetu M{ki          Her 24  6+15=21  -6
-OL,16,FVenni Tolppola     IPK 25  6+14=20  14
-OL,17,GRon Gustafsson     K-V 24 10+ 9=19   2
-OL,18,GTuukka Hietam{ki   Pyr 26  9+10=19  -2
-OL,19,FJami Virtanen      IPK 25 13+ 5=18   4
-OL,20,FJoonas Lohisalo    JoK 24 12+ 6=18  -2
-OL,21,FArttu Lausniemi    IPK 25  8+10=18   5
-OL,22,FJulius Janhonen    JoK 25  8+10=18  -3
+OL,7,GRoope Turunen      TUT 25 12+12=24  16
+OL,8,FSamu Markkula      TUT 21  5+18=23  16
+OL,9,GEmil V{lil{        TUT 23 18+ 4=22  16
+OL,10,GValtteri Savolaine RoK 25 13+ 9=22 -11
+OL,11,GTatu Kokkola       JoK 26  9+13=22   9
+OL,12,GJoona Korhonen     TUT 25  8+14=22  11
+OL,13,GTomi Alanko        RoK 24  8+14=22   0
+OL,14,GEetu M{ki          Her 25  7+15=22  -7
+OL,15,GTuomas \rn         RoK 21  3+19=22   4
+OL,16,FVenni Tolppola     IPK 26  7+14=21  14
+OL,17,GRon Gustafsson     K-V 25 10+10=20   1
+OL,18,FTuukka Hietam{ki   Pyr 27  9+10=19  -2
+OL,19,FNiklas Nordgren    TUT 22  4+15=19   9
+OL,20,GJami Virtanen      IPK 26 13+ 5=18   5
+OL,21,GJoonas Lohisalo    JoK 24 12+ 6=18  -2
+OL,22,GArttu Lausniemi    IPK 26  8+10=18   6
 OL,23,K

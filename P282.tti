@@ -1,24 +1,24 @@
 DE,Yle TV1 HD
 PN,28201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]GSVEITSI (52 OTTELUA)  G]A      D 1/4
 OL,2,K
-OL,3,FZSC Lions   28 17  6  0  5 109- 68  63
-OL,4,FZug         25 17  1  3  4  93- 52  56
-OL,5,FBern        28 15  4  3  6  90- 74  56
-OL,6,FAmbri-P.    29 13  3  3 10  92- 87  48
-OL,7,FSCL Tigers  30 14  1  4 11 104- 83  48
-OL,8,FGeneve-S.   29 12  3  3 11  76- 90  45
-OL,9,BLausanne    29 10  5  2 12  85- 93  42
-OL,10,BLugano      29 12  1  3 13  86- 86  41
-OL,11,BAjoie       29  7  8  2 12  86- 95  39
-OL,12,BFribourg    27 10  2  3 12  81- 69  37
-OL,13,GRapperswil  29  7  2  6 14  75- 99  31
-OL,14,GDavos       28  8  2  2 16  65- 87  30
-OL,15,BKloten      29  8  2  2 17  67-101  30
-OL,16,BBiel        27  8  0  4 15  80-105  28
+OL,3,FZSC Lions   29 17  6  1  5 111- 71  64
+OL,4,FBern        29 15  5  3  6  93- 76  58
+OL,5,FZug         26 17  1  3  5  96- 56  56
+OL,6,FAmbri-P.    30 14  3  3 10  98- 91  51
+OL,7,FSCL Tigers  31 15  1  4 11 107- 84  51
+OL,8,FGeneve-S.   30 12  3  3 12  77- 92  45
+OL,9,BLugano      30 13  1  3 13  90- 89  44
+OL,10,BAjoie       30  8  8  2 12  93- 99  42
+OL,11,BLausanne    30 10  5  2 13  86- 96  42
+OL,12,BFribourg    28 11  2  3 12  83- 70  40
+OL,13,GRapperswil  30  8  2  6 14  77-100  34
+OL,14,GDavos       29  8  2  2 17  66- 89  30
+OL,15,BKloten      30  8  2  2 18  71-108  30
+OL,16,BBiel        28  8  0  4 16  84-111  28
 OL,17,K
 OL,18,K
 OL,19,K
@@ -28,34 +28,34 @@ OL,22,K
 OL,23,K
 PN,28202
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]GSVEITSIN J[[KIEKKO    G]A      D 2/4
 OL,2,K
-OL,3,B18.12.
-OL,4, Ajoie         - Kloten        F20.45
-OL,5, Biel          - Ambri-P.      F20.45
-OL,6, Fribourg      - Davos         F20.45
-OL,7, Rapperswil    - Geneve-S.     F20.45
-OL,8, Lugano        - Zug           F20.45
-OL,9, SCL Tigers    - Lausanne      F20.45
-OL,10, ZSC Lions     - Bern          F20.45
+OL,3,B19.12.
+OL,4, Ambri-P.      - ZSC Lions     F20.45
+OL,5, Bern          - Ajoie         F20.45
+OL,6, Davos         - Rapperswil    F20.45
+OL,7, Geneve-S.     - Fribourg      F20.45
+OL,8, Kloten        - Biel          F20.45
+OL,9, Lausanne      - Lugano        F20.45
+OL,10, Zug           - SCL Tigers    F20.45
 OL,11,K
-OL,12,B19.12.
-OL,13, Ambri-P.      - ZSC Lions     F20.45
-OL,14, Bern          - Ajoie         F20.45
-OL,15, Davos         - Rapperswil    F20.45
-OL,16, Geneve-S.     - Fribourg      F20.45
-OL,17, Kloten        - Biel          F20.45
-OL,18, Lausanne      - Lugano        F20.45
-OL,19, Zug           - SCL Tigers    F20.45
-OL,20,K
-OL,21,B21.12.
-OL,22, Fribourg      - SCL Tigers    F20.45
+OL,12,B21.12.
+OL,13, Fribourg      - SCL Tigers    F20.45
+OL,14,K
+OL,15,B22.12.
+OL,16, Davos         - Biel          F20.45
+OL,17, Ajoie         - Rapperswil    F20.45
+OL,18, Kloten        - ZSC Lions     F20.45
+OL,19, Lugano        - Ambri-P.      F20.45
+OL,20, Zug           - Bern          F20.45
+OL,21,K
+OL,22,K
 OL,23,K
 PN,28203
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]DSHL (52 OTTELUA)      D]G      G 3/4
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,28204
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]DSHL-J[[KIEKKO         D]G      G 4/4
 OL,2,K

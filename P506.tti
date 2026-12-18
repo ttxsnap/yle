@@ -1,9 +1,37 @@
 DE,Yle TV1 HD
 PN,50601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GKeski-Suomi         PERJANTAI  G 1/5
+OL,2,K
+OL,3,BSomessa kerrottiin totena, ett{ Alexa
+OL,4,Bliikkuu koulussa aseen kanssa - juoruja
+OL,5,Blevitt{neille ei syytteit{
+OL,6,GHuhupuheita levitt{neet opiskelijat
+OL,7,Geiv{t saaneet syytteit{. Oikeusoppineen
+OL,8,Gmielest{ olisi hyv{, ett{ vastaavat
+OL,9,Gtapaukset saisivat oikeusk{sittelyn.
+OL,10,FIlmoitus aseen kanssa oppilaitoksessa
+OL,11,Fliikkuvasta ihmisest{ k{ynnisti ison
+OL,12,Fpoliisioperaation Jyv{skyl{ss{
+OL,13,Felokuussa 2024.
+OL,14,GOpiskelijat suljettiin luokkiin ja
+OL,15,Gsosiaalinen media t{yttyi huhuista.
+OL,16,FTuolloin 23-vuotias oppilaitoksen
+OL,17,Fopiskelija Alexa leimattiin
+OL,18,Fsomeviesteiss{ kouluampujaksi. Tarinaa
+OL,19,Flevitettiin kuvien kera useilla
+OL,20,Falustoilla, kuten Telegramissa,
+OL,21,FSnapchatissa ja Jodelissa.
+OL,22,K
+OL,23,K
+OL,26,@ldO_Oh
+PN,50602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Suomi         PERJANTAI  G 2/5
 OL,2,K
 OL,3,BK{r{j{oikeus vangitsi miehen ep{iltyn{
 OL,4,Bt|rke{st{ huumausainerikoksesta -
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldPaOh
-PN,50602
-SC,0002
-PS,C148
+PN,50603
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         PERJANTAI  G 2/5
+OL,1,D]GKeski-Suomi         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BJ{ms{l{isnyrkkeilij{t harjoittelevat
 OL,4,Baskeettisissa olosuhteissa - "T{m{ on
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDN\Oh^O]mdKWO]
-PN,50603
-SC,0003
-PS,C148
+PN,50604
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         PERJANTAI  G 3/5
+OL,1,D]GKeski-Suomi         PERJANTAI  G 4/5
 OL,2,K
 OL,3,BSumiaisten suojellun Kuntalan kohtalo
 OL,4,Bsuututtaa asukkaita - kyl{l{iset
@@ -83,11 +111,11 @@ OL,21,FKaupunki arvioi, ett{ rakennuksen
 OL,22,Fperuskorjaus maksaisi 2,3 miljoonaa
 OL,23,Feuroa.
 OL,26,@ldJUOh
-PN,50604
-SC,0004
-PS,C148
+PN,50605
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         PERJANTAI  G 4/5
+OL,1,D]GKeski-Suomi         PERJANTAI  G 5/5
 OL,2,K
 OL,3,BJ{tehuolto on osin laittomassa tilassa
 OL,4,BJ{rviseudun j{telautakunnan alueella -
@@ -111,31 +139,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDSfOh
-PN,50605
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GKeski-Suomi         TORSTAI    G 5/5
-OL,2,K
-OL,3,BOppilaiden Wilma-tietoja katsellut
-OL,4,Bopettaja valitti potkuistaan - OAJ
-OL,5,Bihmettelee hallinto-oikeuden ratkaisua
-OL,6,GOpettajien ammattij{rjest| OAJ katsoo,
-OL,7,Gett{ yksitt{isen opettajan
-OL,8,Girtisanominen nosti esiin puutteet
-OL,9,Gopettajien ohjeistuksessa.
-OL,10,FOpetusalan ammattij{rjest| OAJ pit{{
-OL,11,Fvalitettavana H{meenlinnan hallinto-
-OL,12,Foikeuden p{{t|st{ hyl{t{ Muuramen
-OL,13,Fkunnan irtisanoman opettajan valitus.
-OL,14,GKeski-Suomessa sijaitseva Muuramen
-OL,15,Gkunta irtisanoi opettajan viime vuonna
-OL,16,GWilma-tietojen urkintaep{ilyn vuoksi.
-OL,17,GOpettaja valitti potkuistaan hallinto-
-OL,18,Goikeuteen.
-OL,19,FH{meenlinnan hallinto-oikeus hylk{si
-OL,20,Fvalituksen torstaina. Muuramen kunta
-OL,21,Fkertoi asiasta tiedotteella.
-OL,22,K
-OL,23,K
-OL,26,@lDO^Oh

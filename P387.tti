@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,38701
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
 OL,2,Vj5$D]GAjansiirto-ominaisuus Areenassa
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,F] DLis{{: yle.fi/aihe/areena/ohjeet
 PN,38702
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Vj5$D]GAjansiirto-ominaisuus Areenassa
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,F]D    Videokuvan laatua voi s{{t{{ >>>
 PN,38703
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Vj5$D]GAreenan selainpalvelun oma soitin
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,F]D                Lis{{: yle.fi/areenaF
 PN,38704
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Vj5$D]GVideokuvan laatua voi s{{t{{
@@ -109,7 +109,7 @@ OL,22,Gon julkaistu Areenaan t{ll{ laadulla.
 OL,23,F]DToiveohjelmia Yle Areenassa 389-394 F
 PN,38705
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Vj5$D]GUpotustoiminto usein mahdollista
@@ -136,7 +136,7 @@ OL,22,Gpitk{st{ ohjelmasta on helpompaa.
 OL,23,F]D>>> Ajansiirto-ominaisuus Areenassa
 PN,38706
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Vj5$D]GUusissa julkaisuissa uusi soitin

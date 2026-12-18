@@ -1,24 +1,24 @@
 DE,Yle TV1 HD
 PN,22801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO  ]G  SUOMI-SARJA    G 1/2
 OL,2,T#######################################
 OL,3,K
 OL,4,K
-OL,5, Haukat     22 13  2  3  4  81- 57  46
+OL,5, Haukat     23 14  2  3  4  87- 59  49
 OL,6, SaPKo      22 12  3  2  5  92- 57  44
-OL,7, LeKi       20 11  2  1  6  80- 55  38
-OL,8, JHT        20 11  2  1  6  80- 63  38
+OL,7, JHT        21 12  2  1  6  90- 65  41
+OL,8, LeKi       20 11  2  1  6  80- 55  38
 OL,9, MuIK Hocke 20 11  1  1  7  79- 57  36
 OL,10, Hunters    20 10  1  3  6  84- 66  35
 OL,11,FRiemu      19  9  2  2  6  70- 73  33
-OL,12,FUrho       22  9  2  1 10  80- 75  32
-OL,13,FLaser HT   21 10  1  0 10  77- 76  32
+OL,12,FUrho       23  9  2  1 11  81- 78  32
+OL,13,FLaser HT   22 10  1  0 11  79- 82  32
 OL,14,FRaahe-K    21  8  2  2  9  67- 71  30
-OL,15,GVirki{     20  6  3  3  8  70- 72  27
-OL,16,GS-Kiekko   24  8  0  3 13  77- 92  27
+OL,15,GS-Kiekko   25  9  0  3 13  80- 93  30
+OL,16,GVirki{     21  6  3  3  9  72- 82  27
 OL,17,GFPS        21  3  4  3 11  57- 89  20
 OL,18,GTitaanit   20  0  0  0 20  33-124   0
 OL,19,K
@@ -28,28 +28,28 @@ OL,22,K
 OL,23,K
 PN,22802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO  ]G  SUOMI-SARJA    G 2/2
 OL,2,T#######################################
-OL,3,B18.12.
-OL,4, JHT          - Virki{      F18.30
-OL,5, Haukat       - Laser HT    F18.50
-OL,6, Urho         - S-Kiekko    F19.00
-OL,7,K
-OL,8,B19.12.
-OL,9, Riemu        - Titaanit    F12.00
-OL,10, JHT          - Raahe-K     F15.00
-OL,11, Hunters      - LeKi        F16.00
-OL,12, SaPKo        - MuIK Hockey F17.00
-OL,13, FPS          - Laser HT    F17.00
-OL,14, Virki{       - Urho        F17.00
-OL,15,K
-OL,16,B20.12.
-OL,17, Hunters      - SaPKo       F16.00
-OL,18, Titaanit     - MuIK Hockey F16.00
-OL,19, Haukat       - Riemu       F16.20
-OL,20, LeKi         - Laser HT    F17.00
-OL,21,K
+OL,3,B19.12.
+OL,4, Riemu        - Titaanit    F12.00
+OL,5, JHT          - Raahe-K     F15.00
+OL,6, Hunters      - LeKi        F16.00
+OL,7, SaPKo        - MuIK Hockey F17.00
+OL,8, FPS          - Laser HT    F17.00
+OL,9, Virki{       - Urho        F17.00
+OL,10,K
+OL,11,B20.12.
+OL,12, Hunters      - SaPKo       F16.00
+OL,13, Titaanit     - MuIK Hockey F16.00
+OL,14, Haukat       - Riemu       F16.20
+OL,15, LeKi         - Laser HT    F17.00
+OL,16,K
+OL,17,B8.1.
+OL,18, SaPKo        - Raahe-K     F18.30
+OL,19, LeKi         - Urho        F18.30
+OL,20, Laser HT     - JHT         F18.30
+OL,21, Haukat       - Titaanit    F18.50
 OL,22,K
 OL,23,K

@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,28601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GSM-SARJA            G 1/6
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,K
 PN,28602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GSM-SARJA            G 2/6
 OL,2,K
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,K
 PN,28603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GYKK\SSARJA          G 3/6
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,28604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GYKK\SSARJA          G 4/6
 OL,2,K
@@ -109,7 +109,7 @@ OL,22,K
 OL,23,K
 PN,28605
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GYKK\SSARJA          G 5/6
 OL,2,K
@@ -124,19 +124,19 @@ OL,10,K
 OL,11,Bla 19.12.
 OL,12,GLukko        - VaPS         Fklo 13.00
 OL,13,GNSR          - NoU Ak       Fklo 13.30
-OL,14,Bsu 3.1.2027
-OL,15,GHelsinki     - Lukko        Fklo 17.00
-OL,16,Bma 4.1.2027
-OL,17,GNoU Ak       - VaPS         Fklo 19.30
-OL,18,Bke 6.1.2027
-OL,19,GNSR          - Helsinki     Fklo 19.00
+OL,14,Bla 2.1.2027
+OL,15,GVaPS         - NSR          Fklo 14.00
+OL,16,Bsu 3.1.2027
+OL,17,GHelsinki     - Lukko        Fklo 17.00
+OL,18,Bma 4.1.2027
+OL,19,GNoU Ak       - VaPS         Fklo 19.30
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
 PN,28606
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DRINGETTE ]GYKK\SSARJA          G 6/6
 OL,2,K
@@ -156,7 +156,7 @@ OL,15,K
 OL,16,BMaalivahdit
 OL,17,K
 OL,18,GKallio Emilia   Lukko     85.59 94,44%
-OL,19,GTuomanen EMMA   NSR      104.48 91,67%
+OL,19,GTuomanen Emma   NSR      104.48 91,67%
 OL,20,GLillvist Milja  NoU Ak   180.00 87,34%
 OL,21,K
 OL,22,K

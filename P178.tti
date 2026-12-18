@@ -1,177 +1,177 @@
 DE,Yle TV1 HD
 PN,17801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 1/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 1/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Afarak Group SE B17:03G    5864  C+0,00
-OL,5,  0,214   0,219   0,213    0,219   0,219
-OL,6, Alisa Bank      B17:26G    2474  C+3,10
+OL,4, Afarak Group SE B19:00G    5867  C+0,46
+OL,5,  0,214    0,22   0,213     0,22    0,22
+OL,6, Alisa Bank      B19:00G    2474  C+3,10
 OL,7, 0,0904   0,093  0,0904   0,0936   0,093
-OL,8, Apetit          B16:28G   17833  F-0,90
-OL,9,  11,00   11,20   11,00    11,20   11,00
-OL,10, Aspocomp Group  B17:34G    4770  F-0,33
-OL,11,   6,10    6,14    6,06     6,14    6,10
-OL,12, Biohit B        B17:37G   34010  F-1,14
-OL,13,   1,74   1,745   1,735    1,765    1,74
-OL,14, Boreo           B17:23G   25101  C+1,48
-OL,15,  26,40   27,30   26,30    27,80   27,40
-OL,16, Canatu          B17:41G  394499  F-5,10
-OL,17,   3,88    3,92    3,91    4,185    3,91
-OL,18, Componenta Corp.B17:41G  115428  F-1,06
-OL,19,   9,32    9,34    9,20     9,58    9,32
-OL,20, Consti          B17:42G   96049  F-0,22
-OL,21,   9,06    9,08    9,06     9,18    9,08
+OL,8, Apetit          B19:00G   27364  C+0,90
+OL,9,  11,10   11,20   11,00    11,20   11,20
+OL,10, Aspocomp Group  B19:00G    6599  C+0,98
+OL,11,   6,14    6,18    6,06     6,18    6,18
+OL,12, Biohit B        B19:00G   39207  F-0,57
+OL,13,   1,74    1,75   1,735    1,765    1,75
+OL,14, Boreo           B19:00G   25101  C+1,48
+OL,15,  26,40   27,50   26,30    27,80   27,40
+OL,16, Canatu          B19:00G  415425  F-4,13
+OL,17,  3,915   3,955   3,835    4,185    3,95
+OL,18, Componenta Corp.B19:00G  131577  F-0,42
+OL,19,   9,30    9,40    9,20     9,58    9,38
+OL,20, Consti          B19:00G  111541  F-0,44
+OL,21,   9,06    9,08    9,06     9,18    9,06
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 2/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 2/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Digitalist GroupB17:10G    4567  C+0,82
-OL,5,   1,22    1,23   1,225    1,295    1,23
-OL,6, Easor           B17:28G   37762  C+0,78
-OL,7,  0,385  0,3855   0,383     0,39   0,386
-OL,8, Eezy            B17:04G    3267  C+0,00
-OL,9,  0,123   0,124  0,1225    0,125   0,124
-OL,10, Elecster        B13:06G    1910  C+0,92
+OL,4, Digitalist GroupB19:00G    4578  C+0,41
+OL,5,   1,22    1,23    1,22    1,295   1,225
+OL,6, Easor           B19:00G   51639  C+0,65
+OL,7, 0,3855   0,386   0,383     0,39  0,3855
+OL,8, Eezy            B19:00G    5529  F-1,21
+OL,9,  0,122  0,1235  0,1225    0,125  0,1225
+OL,10, Elecster        B19:00G    1910  C+0,92
 OL,11,   2,18    2,20    2,20     2,28    2,20
-OL,12, Enersense Intl  B17:31G  103188  C+3,07
-OL,13,   2,66    2,69    2,62     2,74    2,69
-OL,14, Exel Composites B17:40G   85204  C+2,88
-OL,15,  15,95   16,05   15,60    16,05   16,05
-OL,16, Glaston         B17:14G   38293  C+1,05
-OL,17,  0,966    0,97    0,94    0,998   0,966
-OL,18, HKFoods         B17:41G  199575  C+1,26
-OL,19,  1,922   1,948   1,912    1,976   1,924
-OL,20, Honkarakenne B  B17:21G    6159  F-2,51
+OL,12, Enersense Intl  B19:00G  114909  C+2,30
+OL,13,   2,66    2,69    2,62     2,74    2,67
+OL,14, Exel Composites B19:00G  139592  C+2,88
+OL,15,  15,95   16,10   15,60    16,10   16,05
+OL,16, Glaston         B19:00G   44562  C+1,46
+OL,17,  0,966    0,97    0,94    0,998    0,97
+OL,18, HKFoods         B19:00G  220338  C+2,63
+OL,19,   1,94    1,95   1,912    1,976    1,95
+OL,20, Honkarakenne B  B19:00G    6159  F-2,51
 OL,21,   2,32    2,33    2,33     2,34    2,33
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 3/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 3/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Ilkka Oyj       B16:58G    8868  F-0,27
-OL,5,   3,73    3,76    3,73     3,76    3,73
-OL,6, Investors House B17:17G   31772  C+2,04
-OL,7,   2,48    2,52    2,44     2,50    2,50
-OL,8, Kamux           B17:20G   69728  C+1,30
-OL,9,  1,554    1,56   1,542    1,566   1,558
-OL,10, KeskisuomalainenB17:17G    5234  C+0,00
-OL,11,   8,14    8,34    8,12     8,34    8,14
-OL,12, Kesla A         B17:19G    4736  F-2,37
-OL,13,   3,28    3,41    3,30     3,45    3,30
-OL,14, KH Group        B17:38G   42836  C+5,57
+OL,4, Ilkka Oyj       B19:00G    8902  C+0,53
+OL,5,   3,73    3,76    3,73     3,76    3,76
+OL,6, Investors House B19:00G   31869  C+1,22
+OL,7,   2,48    2,52    2,44     2,50    2,48
+OL,8, Kamux           B19:00G   95415  C+0,91
+OL,9,  1,554    1,56   1,542    1,566   1,552
+OL,10, KeskisuomalainenB19:00G    6054  C+0,00
+OL,11,   8,14    8,36    8,12     8,34    8,14
+OL,12, Kesla A         B19:00G    4801  F-0,89
+OL,13,   3,25    3,30    3,30     3,45    3,35
+OL,14, KH Group        B19:00G   42950  C+5,57
 OL,15,   0,71    0,72   0,692    0,726    0,72
-OL,16, Kreate Group    B17:40G  350720  F-4,38
-OL,17,  30,50   30,70   30,40    32,50   30,60
-OL,18, Lamor           B17:39G    7654  F-1,47
-OL,19,   0,67    0,68    0,67     0,69    0,67
+OL,16, Kreate Group    B19:00G  467533  F-3,44
+OL,17,  30,70   30,90   30,40    32,50   30,90
+OL,18, Lamor           B19:00G    7789  F-0,29
+OL,19,   0,67   0,678    0,67     0,69   0,678
 OL,20, Lehto Group     B05.02G       -      F-
 OL,21,  0,031  0,0318       -        -       -
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 4/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 4/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Martela Ser. A  B17:02G   21211  C+0,00
-OL,5,   0,46   0,469    0,42     0,47    0,47
-OL,6, Nightingale HealB17:39G  375844  C+5,04
-OL,7,   1,84    1,87   1,735     1,90   1,875
-OL,8, Nurminen LogistiB17:21G   17247  F-0,72
-OL,9,  0,415   0,419   0,412    0,424   0,415
-OL,10, Optomed         B17:33G  109471  F-3,18
-OL,11,  1,518    1,53    1,51     1,59    1,52
-OL,12, Orthex          B17:38G   33189  C+2,06
-OL,13,   4,45    4,49    4,35     4,45    4,45
-OL,14, Ovaro KiinteistoB17:43G   34374  C+0,78
-OL,15,   2,54    2,58    2,52     2,60    2,58
-OL,16, Panostaja       B16:37G   23410  F-1,37
-OL,17,  0,356   0,364   0,353    0,374   0,359
-OL,18, QPR Software    B16:52G     111  F-1,43
-OL,19,  0,412   0,424   0,412    0,414   0,414
-OL,20, Rapala VMC      B17:35G  158450  C+2,43
-OL,21,  1,665    1,69    1,64     1,72   1,685
+OL,4, Martela Ser. A  B19:00G   21211  C+0,00
+OL,5,   0,46   0,468    0,42     0,47    0,47
+OL,6, Nightingale HealB19:00G  441097  C+1,40
+OL,7,   1,80    1,81   1,735     1,90    1,81
+OL,8, Nurminen LogistiB19:00G   18682  F-0,72
+OL,9,  0,416   0,419   0,412    0,424   0,415
+OL,10, Optomed         B19:00G  122504  F-2,04
+OL,11,  1,524    1,54    1,51     1,59   1,538
+OL,12, Orthex          B19:00G   35604  C+1,38
+OL,13,   4,39    4,44    4,35     4,46    4,42
+OL,14, Ovaro KiinteistoB19:00G   34374  C+0,78
+OL,15,   2,56    2,58    2,52     2,60    2,58
+OL,16, Panostaja       B19:00G   24637  C+0,00
+OL,17,  0,351   0,389   0,353    0,374   0,364
+OL,18, QPR Software    B19:00G     145  C+0,00
+OL,19,  0,412   0,436   0,412     0,42    0,42
+OL,20, Rapala VMC      B19:00G  173776  C+3,34
+OL,21,   1,66    1,70    1,64     1,72    1,70
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17805
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 5/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 5/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Raute A         B17:15G  158315  C+0,39
-OL,5,  12,80   12,85   12,60    12,90   12,90
-OL,6, Rebl Group      B12:42G      87  C+0,60
-OL,7,   0,83    0,84    0,84     0,85    0,84
-OL,8, Reka Industrial B17:21G   13426  C+0,28
-OL,9,   3,60    3,61    3,60     3,61    3,61
-OL,10, Robit           B17:11G   38817  C+0,46
+OL,4, Raute A         B19:00G  164280  F-0,39
+OL,5,  12,80   12,90   12,60    12,90   12,80
+OL,6, Rebl Group      B19:00G     144  C+1,80
+OL,7,   0,83    0,85    0,84     0,85    0,85
+OL,8, Reka Industrial B19:00G   16548  C+0,28
+OL,9,   3,61    3,63    3,60     3,61    3,61
+OL,10, Robit           B19:00G   44317  C+0,46
 OL,11,   1,10    1,11    1,07     1,12    1,10
-OL,12, Saga Furs C     B14:38G   12760  C+1,75
-OL,13,  14,35   14,65   14,30    14,55   14,55
-OL,14, Siili Solutions B17:36G   56035  C+0,39
-OL,15,   2,62    2,66    2,52     2,63    2,60
-OL,16, Sitowise Group  B17:13G   44360  F-0,30
-OL,17,   1,66    1,69    1,64     1,69    1,67
-OL,18, Solteq          B16:36G    4890  F-1,70
-OL,19,  0,231   0,234    0,23    0,236   0,231
-OL,20, Sotkamo Silver AB17:35G  277234  F-1,79
-OL,21,  0,246   0,247   0,245    0,253   0,247
+OL,12, Saga Furs C     B19:00G   14138  C+0,35
+OL,13,  14,35   14,65   14,30    14,55   14,35
+OL,14, Siili Solutions B19:00G   61421  C+1,54
+OL,15,   2,59    2,66    2,52     2,63    2,63
+OL,16, Sitowise Group  B19:00G   44485  F-0,90
+OL,17,   1,66    1,69    1,64     1,69    1,66
+OL,18, Solteq          B19:00G    9162  C+0,00
+OL,19,  0,234   0,235    0,23    0,236   0,235
+OL,20, Sotkamo Silver AB19:00G  884865  F-4,57
+OL,21, 0,2455  0,2475    0,24    0,253    0,24
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17806
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 6/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 6/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, SRV Yhtiot      B16:58G  135709  C+0,87
-OL,5,   6,90    6,98    6,88     7,08    6,92
-OL,6, SSH Com SecurityB17:29G  137773  C+5,07
-OL,7,   2,57    2,59   2,415    2,635    2,59
-OL,8, Suominen        B17:36G   13887  F-1,20
-OL,9,  0,405   0,417   0,404    0,418   0,413
-OL,10, Tecnotree       B16:50G   75970  F-2,81
-OL,11,   5,15    5,19    5,13     5,43    5,18
-OL,12, Teleste         B17:01G   20542  F-1,28
-OL,13,   3,06    3,10    3,09     3,16    3,09
-OL,14, Toivo Group NPV B17:32G    7712  C+0,76
-OL,15,  0,788   0,804   0,778     0,80    0,80
-OL,16, Trainers House  B15:40G     256  F-8,50
-OL,17,   1,83    1,88    1,83     1,83    1,83
-OL,18, Tulikivi A      B17:17G    2472  F-0,64
-OL,19,  0,462   0,467   0,457    0,467   0,467
-OL,20, Verkkokauppa.comB17:40G  190508  F-1,21
-OL,21,  3,255    3,28   3,235    3,335    3,26
+OL,4, SRV Yhtiot      B19:00G  140618  C+0,87
+OL,5,   6,88    6,96    6,88     7,08    6,92
+OL,6, SSH Com SecurityB19:00G  182896  C+6,69
+OL,7,  2,605    2,63   2,415     2,64    2,63
+OL,8, Suominen        B19:00G   15478  F-3,11
+OL,9,  0,404   0,405   0,404    0,418   0,405
+OL,10, Tecnotree       B19:00G  134542  F-5,63
+OL,11,   5,11    5,14    5,03     5,43    5,03
+OL,12, Teleste         B19:00G   21437  F-0,96
+OL,13,   3,05    3,10    3,05     3,16    3,10
+OL,14, Toivo Group NPV B19:00G    8192  F-0,25
+OL,15,  0,792   0,804   0,778     0,80   0,792
+OL,16, Trainers House  B19:00G    1216  F-2,50
+OL,17,   1,80    2,00    1,83     1,95    1,95
+OL,18, Tulikivi A      B19:00G    2472  F-0,64
+OL,19,  0,462   0,468   0,457    0,467   0,467
+OL,20, Verkkokauppa.comB19:00G  205528  C+0,00
+OL,21,  3,275   3,305   3,235    3,335    3,30
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17807
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 7/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 7/15
 OL,2,D]FOMXH Small Cap  AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Wetteri         B17:42G   48683 F-27,88
-OL,5,  0,062  0,0626  0,0544     0,09  0,0626
-OL,6, Wulff Group     B16:13G    5742  F-1,92
-OL,7,   4,08    4,35    4,09     4,33    4,09
+OL,4, Wetteri         B19:00G   53203 F-29,03
+OL,5, 0,0604   0,062  0,0544     0,09  0,0616
+OL,6, Wulff Group     B19:00G    5742  F-1,92
+OL,7,   4,08    4,34    4,09     4,33    4,09
 OL,8,K
 OL,9,K
 OL,10,K
@@ -187,16 +187,16 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17808
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:44  G 8/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 8/15
 OL,2,D]FPRE-LISTA       AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Raisio Oyj K    B17:16G   25255  C+0,00
-OL,5,   2,11    2,14    2,11     2,14    2,12
+OL,4, Raisio Oyj K    B19:00G   25255  C+0,00
+OL,5,   2,12    2,14    2,11     2,14    2,12
 OL,6,K
 OL,7,K
 OL,8,K
@@ -214,16 +214,16 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]F      OMXH 12 827,37  (C+0,72F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17809
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G 9/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G 9/15
 OL,2,D]FRUOTSALAISET    AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Ericsson(Lm)Tel B12:41G      19  C+1,58
-OL,5,  9,638   9,668   9,486    9,486   9,486
+OL,4, Ericsson(Lm)Tel B19:00G    3605  C+3,90
+OL,5,  9,462   9,734   9,486    9,724   9,702
 OL,6,K
 OL,7,K
 OL,8,K
@@ -241,158 +241,158 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17810
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G10/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G10/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Aallon Group    B17:15G    1225  C+1,64
-OL,5,   8,58    8,70    8,58     8,70    8,70
-OL,6, Admicom         B17:32G  265867  C+3,85
-OL,7,  26,65   27,15   26,00    27,00   27,00
-OL,8, Administer NPV  B15:50G    5518  C+1,96
+OL,4, Aallon Group    B19:00G    2840  F-0,70
+OL,5,   8,58    8,70    8,50     8,70    8,50
+OL,6, Admicom         B19:00G  351994  C+4,62
+OL,7,  27,00   27,25   26,00    27,25   27,20
+OL,8, Administer NPV  B19:00G    5518  C+1,96
 OL,9,   2,08    2,14    2,08     2,10    2,08
-OL,10, Aiforia TechnoloB17:31G   46022  F-0,14
-OL,11,  0,708   0,709   0,704    0,731   0,709
-OL,12, Alexandria GroupB11:22G    3682  F-0,40
+OL,10, Aiforia TechnoloB19:00G   53806  F-0,14
+OL,11,  0,707   0,709   0,704    0,731   0,709
+OL,12, Alexandria GroupB19:00G    4805  F-0,40
 OL,13,  12,15   12,35   12,10    12,35   12,35
-OL,14, Arvo SijoitusosuB15:10G   15560  C+0,56
-OL,15,  80,70   81,11   80,75    81,56   81,20
-OL,16, Asuntosalkku    B13:47G    4873  C+1,45
+OL,14, Arvo SijoitusosuB19:00G   16367  F-0,06
+OL,15,  80,69   81,19   80,70    81,56   80,70
+OL,16, Asuntosalkku    B19:00G    4873  C+1,45
 OL,17,  69,00   70,00   69,50    70,00   70,00
-OL,18, Betolar         B17:31G    9212  F-2,05
-OL,19,   0,76   0,768    0,76     0,78   0,764
-OL,20, Bioretec        B17:08G   20585  F-2,11
-OL,21, 0,0182  0,0184  0,0182   0,0194  0,0186
+OL,18, Betolar         B19:00G   25504  F-4,87
+OL,19,  0,742    0,77    0,74     0,78   0,742
+OL,20, Bioretec        B19:00G   23329  F-2,11
+OL,21, 0,0182  0,0186  0,0182   0,0194  0,0186
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17811
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G11/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G11/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Canatu          B17:34G  390003  F-4,85
-OL,5,   3,91    3,99    3,92    4,185    3,92
-OL,6, Cityvarasto NPV B16:22G  151686  C+0,36
-OL,7,  13,70   13,90   13,70    13,95   13,80
-OL,8, Detection TechnoB17:32G  518377  C+0,00
-OL,9,   7,22    7,30    7,20     7,36    7,30
-OL,10, Digital WorkforcB17:31G    4063  C+0,00
-OL,11,   2,33    2,34    2,34     2,35    2,34
-OL,12, Duell           B16:50G   27441  C+0,00
+OL,4, Canatu          B19:00G  415425  F-4,13
+OL,5,  3,915   3,955   3,835    4,185    3,95
+OL,6, Cityvarasto NPV B19:00G  152947  F-0,36
+OL,7,  13,65   13,70   13,70    13,95   13,70
+OL,8, Detection TechnoB19:00G  557351  F-0,82
+OL,9,   7,20    7,26    7,20     7,36    7,24
+OL,10, Digital WorkforcB19:00G    9632  C+1,28
+OL,11,   2,33    2,38    2,33     2,37    2,37
+OL,12, Duell           B19:00G   27441  C+0,00
 OL,13,   2,24    2,26    2,24     2,30    2,26
-OL,14, Eagle Filters   B15:29G     496  F-0,68
+OL,14, Eagle Filters   B19:00G     496  F-0,68
 OL,15,  0,058   0,059   0,058   0,0598   0,058
-OL,16, Ecoup           B16:45G    1525  F-1,16
-OL,17,   0,84    0,85   0,832     0,85    0,85
-OL,18, Faron PharmaceutB17:34G  613600  C+9,11
-OL,19,  0,327  0,3295   0,291   0,3295  0,3295
-OL,20, Foamit          B17:03G   16438  F-2,25
-OL,21,  0,782   0,786   0,778    0,788   0,782
+OL,16, Ecoup           B19:00G    1596  F-2,33
+OL,17,   0,84    0,85   0,832     0,85    0,84
+OL,18, Faron PharmaceutB19:00G  691682  C+6,62
+OL,19, 0,3215   0,327   0,291   0,3295   0,322
+OL,20, Foamit          B19:00G   20678  F-2,25
+OL,21,  0,782   0,784   0,778    0,788   0,782
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17812
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G12/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G12/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Fodelia NPV     B16:06G   26429  C+1,53
-OL,5,   3,96    4,04    3,93     4,04    3,98
-OL,6, Fondia          B17:20G   11426  C+1,02
-OL,7,   4,96    4,99    4,95     5,08    4,96
-OL,8, Herantis Pharma B17:33G  167391  C+4,17
-OL,9,   1,18    1,20   1,132     1,20    1,20
-OL,10, Inderes         B15:28G   11366  C+1,47
+OL,4, Fodelia NPV     B19:00G   28061  C+1,53
+OL,5,   3,96    4,00    3,93     4,04    3,98
+OL,6, Fondia          B19:00G   12317  C+1,63
+OL,7,   4,96    4,99    4,95     5,08    4,99
+OL,8, Herantis Pharma B19:00G  179083  C+1,74
+OL,9,  1,146   1,164   1,132     1,20   1,172
+OL,10, Inderes         B19:00G   11366  C+1,47
 OL,11,  16,95   17,20   16,95    17,20   17,20
-OL,12, KPY osk         B17:14G   46731  F-1,36
-OL,13,   2,92    2,94    2,90     2,95    2,91
-OL,14, Lapwall         B17:20G   50049  F-1,61
+OL,12, KPY osk         B19:00G   54968  C+0,00
+OL,13,   2,93    2,95    2,90     2,95    2,95
+OL,14, Lapwall         B19:00G   50089  F-1,61
 OL,15,   4,89    4,90    4,87     4,99    4,90
-OL,16, LeadDesk Oy     B17:21G   21220  C+0,53
-OL,17,   1,89   1,945    1,85     1,96    1,90
-OL,18, Lemonsoft       B15:46G    5995  F-0,21
-OL,19,   4,59    4,65    4,58     4,65    4,65
-OL,20, Loihde          B17:13G   27157  C+0,00
+OL,16, LeadDesk Oy     B19:00G   23129  C+2,65
+OL,17,  1,885    1,95    1,85     1,96    1,94
+OL,18, Lemonsoft       B19:00G    6188  F-1,50
+OL,19,   4,59    4,65    4,58     4,65    4,59
+OL,20, Loihde          B19:00G   27157  C+0,00
 OL,21,  13,70   13,80   13,60    13,90   13,70
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17813
 SC,0013
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G13/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G13/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Merus Power     B16:47G   17032  C+1,56
+OL,4, Merus Power     B19:00G   17065  C+1,56
 OL,5,   6,40    6,50    6,50     6,62    6,50
-OL,6, Modulight       B17:31G  171182  F-2,96
-OL,7,   2,60    2,62    2,55     2,73    2,62
-OL,8, Nanoform FinlandB17:33G  128594  F-1,56
-OL,9,  0,565   0,567   0,552     0,58   0,567
-OL,10, Netum Group NPV B15:30G    1218  F-1,49
-OL,11,  0,654    0,66   0,654     0,68    0,66
-OL,12, Nexstim         B17:16G   41211  C+1,01
-OL,13,   8,89    8,99    8,85     9,03    8,99
-OL,14, Nokian Panimo   B17:15G    1102  C+2,15
+OL,6, Modulight       B19:00G  195336  F-3,33
+OL,7,   2,57    2,60    2,55     2,73    2,61
+OL,8, Nanoform FinlandB19:00G  142106  F-3,13
+OL,9,  0,556    0,56   0,552     0,58   0,558
+OL,10, Netum Group NPV B19:00G    2633  C+1,49
+OL,11,  0,652   0,684   0,654     0,68    0,68
+OL,12, Nexstim         B19:00G   46363  C+0,00
+OL,13,   8,86    8,99    8,85     9,03    8,90
+OL,14, Nokian Panimo   B19:00G    1102  C+2,15
 OL,15,   2,32    2,38    2,31     2,38    2,38
-OL,16, Norrhydro Group B16:53G   20322  F-1,25
-OL,17,  1,185    1,20   1,185     1,20   1,185
-OL,18, Pallas AIR      B12:00G      14  C+0,00
+OL,16, Norrhydro Group B19:00G   21252  C+0,00
+OL,17,   1,19    1,20   1,185     1,20    1,20
+OL,18, Pallas AIR      B19:00G      14  C+0,00
 OL,19,    n/a     n/a    0,46     0,46    0,46
-OL,20, Solar Foods     B17:29G   45603  F-0,78
-OL,21,   5,02    5,06    4,95     5,10    5,06
+OL,20, Solar Foods     B19:00G   49277  F-0,78
+OL,21,   5,04    5,08    4,95     5,10    5,06
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17814
 SC,0014
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G14/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G14/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Solwers NPV     B14:09G    7166  C+0,25
+OL,4, Solwers NPV     B19:00G    7166  C+0,25
 OL,5,   0,80   0,828   0,796     0,83    0,80
-OL,6, Spinnova        B17:10G   13827  F-2,86
-OL,7,  0,406   0,408   0,408     0,42   0,408
-OL,8, Springvest NPV  B16:31G   14285  C+0,46
-OL,9,   8,70    8,72    8,68     8,74    8,72
-OL,10, Steady Energy   B17:10G    2875  C+4,98
-OL,11,   9,70    9,90    9,43     9,90    9,90
-OL,12, Summa Defence   B17:09G   59488  C+8,91
-OL,13,  0,096   0,099  0,0861   0,1178   0,099
-OL,14, Sunborn InternatB16:37G    1604  F-1,02
-OL,15, 0,0574  0,0586  0,0572   0,0588  0,0584
-OL,16, T-Drill         B17:34G   95078  C+6,39
-OL,17,   8,80    8,99    8,46     8,99    8,99
-OL,18, Tamtron Group NPB16:57G    9605  F-0,57
+OL,6, Spinnova        B19:00G   14938  F-2,86
+OL,7,  0,408    0,41   0,408     0,42   0,408
+OL,8, Springvest NPV  B19:00G   22308  C+0,46
+OL,9,   8,72    8,74    8,68     8,74    8,72
+OL,10, Steady Energy   B19:00G    3895  C+4,98
+OL,11,   9,68    9,90    9,43     9,90    9,90
+OL,12, Summa Defence   B19:00G   67744  F-0,55
+OL,13, 0,0926   0,098  0,0861   0,1178  0,0904
+OL,14, Sunborn InternatB19:00G    1654  F-0,34
+OL,15, 0,0572  0,0588  0,0572   0,0588  0,0588
+OL,16, T-Drill         B19:00G  101973  C+4,26
+OL,17,   8,80    8,97    8,46     8,99    8,81
+OL,18, Tamtron Group NPB19:00G    9605  F-0,57
 OL,19,   3,50    3,56    3,50     3,52    3,50
-OL,20, Tekova          B17:23G  103307  C+3,37
+OL,20, Tekova          B19:00G  104490  C+3,37
 OL,21,   1,07   1,075    1,05     1,08   1,075
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)
 PN,17815
 SC,0015
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 18.12. 17:34  G15/15
+OL,1,D]GHelsingin P|rssi 18.12. 18:35  G15/15
 OL,2,D]FFIRST NORTH     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Titanium        B17:34G   44934  C+0,66
-OL,5,   4,54    4,60    4,53     4,65    4,58
-OL,6, Varjo TechnologiB17:26G   11677  C+0,14
+OL,4, Titanium        B19:00G   58028  C+1,98
+OL,5,   4,55    4,60    4,53     4,65    4,64
+OL,6, Varjo TechnologiB19:00G   12769  C+0,14
 OL,7,  13,80   13,82   13,80    13,82   13,82
-OL,8, Viafin Service  B17:20G    6966  C+0,00
-OL,9,  20,70   20,90   20,30    21,00   20,90
-OL,10, Vincit Oyj      B17:05G   22144  C+2,54
-OL,11,  0,712    0,73   0,694    0,726   0,726
-OL,12, Witted Megacorp B17:19G    4031  C+1,39
+OL,8, Viafin Service  B19:00G    9714  C+0,00
+OL,9,  20,50   20,90   20,30    21,30   20,90
+OL,10, Vincit Oyj      B19:00G   22863  C+0,56
+OL,11,   0,71    0,73   0,694    0,726   0,712
+OL,12, Witted Megacorp B19:00G    4031  C+1,39
 OL,13,   1,42    1,46    1,44     1,46    1,46
 OL,14,K
 OL,15,K
@@ -403,4 +403,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]F      OMXH 12 808,18  (C+0,57F)
+OL,23,D]F      OMXH 12 857,71  (C+0,96F)

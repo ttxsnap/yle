@@ -1,18 +1,18 @@
 DE,Yle TV1 HD
 PN,27201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 1/4
 OL,2,K
 OL,3,GKipin{        15 11  4 1418-1333 22
 OL,4,GKTP-Basket    15 11  4 1373-1272 22
-OL,5,GKataja        15  9  6 1281-1199 18
-OL,6,GSeagulls      15  9  6 1279-1243 18
-OL,7,GVilpas        14  8  6 1209-1128 16
+OL,5,GSeagulls      15  9  6 1279-1243 18
+OL,6,GVilpas        15  9  6 1311-1217 18
+OL,7,GKataja        15  9  6 1281-1199 18
 OL,8,GKorihait      14  7  7 1244-1258 14
 OL,9,FKauhajoki     15  7  8 1277-1227 14
-OL,10,FHonka         15  7  8 1466-1546 14
+OL,10,FHonka         16  7  9 1555-1648 14
 OL,11,FLahti         15  6  9 1225-1260 12
 OL,12,FPyrint|       15  6  9 1234-1276 12
 OL,13,GKouvot        15  5 10 1299-1358 10
@@ -28,12 +28,12 @@ OL,22,K
 OL,23,K
 PN,27202
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/4
 OL,2,K
 OL,3,Bpe 18.12.
-OL,4,GHonka        - Vilpas       Fklo 18.30
+OL,4,GHonka        - Vilpas       B89-102
 OL,5,K
 OL,6,Bla 19.12.
 OL,7,GBisons       - Kouvot       Fklo 15.00
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,K
 PN,27203
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 3/4
 OL,2,K
@@ -67,8 +67,8 @@ OL,7,GStevie Strong             KAT    21.4
 OL,8,GDevin Tillis              UKI    20.8
 OL,9,GJalen McCoy               KIP    20.4
 OL,10,GDerrin Boyd               KIP    19.5
-OL,11,GSheldon Williams          KOU    19.0
-OL,12,GAlvar Peltoniemi          TAP    18.8
+OL,11,GAlvar Peltoniemi          TAP    19.1
+OL,12,GSheldon Williams          KOU    19.0
 OL,13,GAaron Johnson-Cash        KOU    18.2
 OL,14,GJamal West Jr.            PYR    17.7
 OL,15,GTristan Smith             KIP    17.7
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,27204
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 4/4
 OL,2,K

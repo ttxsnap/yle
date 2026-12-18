@@ -1,12 +1,13 @@
 DE,Yle TV1 HD
-PN,27300
-SC,0000
+PN,27301
+SC,0001
 PS,8140
-OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA
+CT,8,T
+OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 1/2
 OL,2,K
-OL,3,Bklo 20.15
-OL,4,K
-OL,5,GHBA           - EBT
+OL,3,GHBA           - EBT        B    91-63
+OL,4,B(21-16, 23-20, 32-13, 15-14)
+OL,5,K
 OL,6,K
 OL,7,K
 OL,8,K
@@ -25,6 +26,30 @@ OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 274
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,27302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 2/2
+OL,2,K
+OL,3,GHBA           - EBT        B    91-63
+OL,4,B(21-16, 23-20, 32-13, 15-14)
+OL,5,K
+OL,6,FNenonen      18/6  Melnikova    19/7
+OL,7,FLuukkanen    17/4  Salovaara    16/6
+OL,8,FMachol       13/11 Rinne        7/3
+OL,9,K
+OL,10,GYleis|{: 103
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

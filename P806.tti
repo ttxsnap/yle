@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,80601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/5
 OL,2,Vj5$CEMuseum of Teletext Art MUTA:
@@ -27,7 +27,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]DFirst Excursions in Teletext 805 >>>
 PN,80602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Vj5$ C
@@ -54,7 +54,7 @@ OL,22,Gelektronisen kirjallisuuden alustana.
 OL,23,F]DFirst Excursions in Teletext 805 >>>
 PN,80603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Vj5$ CFirst Excursions in Teletext
@@ -81,7 +81,7 @@ OL,22,Gnykyisess{ mediaymp{rist|ss{.
 OL,23,F]D          Arkistopikselit s. 807 >>>
 PN,80604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Vj5$ CFirst Excursions in Teletext
@@ -108,7 +108,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D          Ajatus p{iv{lle s. 895 >>>
 PN,80605
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Vj5$ CFirst Excursions in Teletext

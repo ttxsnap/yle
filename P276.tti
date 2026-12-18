@@ -1,22 +1,22 @@
 DE,Yle TV1 HD
 PN,27601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 1/8
 OL,2,K
-OL,3,GACO Basket    10 10  0  945-712  20
+OL,3,GACO Basket    11 11  0 1038-772  22
 OL,4,GKarkkila      10  8  2  868-752  16
-OL,5,GJBA           11  6  5  968-963  12
-OL,6,GKobrat        10  6  4  905-833  12
-OL,7,GHBA            9  5  4  736-680  10
-OL,8,GToPo          10  5  5  829-830  10
+OL,5,GKobrat        11  7  4 1013-935  14
+OL,6,GJBA           11  6  5  968-963  12
+OL,7,GHBA           10  5  5  796-773  10
+OL,8,GToPo          11  5  6  931-938  10
 OL,9,GHuima         11  4  7  928-977   8
 OL,10,GLrNMKY        10  4  6  799-872   8
 OL,11,FRaPy          10  4  6  762-837   8
 OL,12,FPantterit     10  4  6  768-823   8
-OL,13,FPyrint| A     10  3  7  722-832   6
-OL,14,GHNMKY          9  1  8  663-782   2
+OL,13,FPyrint| A     11  4  7  808-913   8
+OL,14,GHNMKY         10  1  9  744-868   2
 OL,15,K
 OL,16,FRunkosarjassa pelataan 22 kierrosta
 OL,17,K
@@ -28,14 +28,14 @@ OL,22,K
 OL,23,K
 PN,27602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 2/8
 OL,2,K
 OL,3,Bpe 18.12.
-OL,4,GHBA          - ACO Basket   Fklo 17.30
-OL,5,GHNMKY        - Pyrint| A    Fklo 18.00
-OL,6,GToPo         - Kobrat       Fklo 18.30
+OL,4,GHBA          - ACO Basket   B60-93
+OL,5,GHNMKY        - Pyrint| A    B81-86
+OL,6,GToPo         - Kobrat       B102-108
 OL,7,K
 OL,8,Bla 19.12.
 OL,9,GKarkkila     - JBA          Fklo 15.00
@@ -55,21 +55,21 @@ OL,22,K
 OL,23,K
 PN,27603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 3/8
 OL,2,K
 OL,3,GKTP           10  9  1  875-739  18
-OL,4,GPuHu           9  7  2  743-702  14
-OL,5,GUra Basket     9  7  2  861-708  14
+OL,4,GPuHu          10  8  2  836-773  16
+OL,5,GUra Basket    10  8  2  953-782  16
 OL,6,GBC Nokia      10  7  3  854-783  14
-OL,7,GTuNMKY         9  5  4  822-759  10
+OL,7,GTuNMKY        10  5  5  896-851  10
 OL,8,GPeU-Basket     9  5  4  757-715  10
 OL,9,GHonka II      10  4  6  813-836   8
-OL,10,GKB Academy     9  2  7  693-783   4
-OL,11,FHyPo           9  2  7  728-793   4
-OL,12,FRaiders        9  2  7  686-828   4
-OL,13,GPajulahti      9  1  8  674-860   2
+OL,10,GRaiders       10  3  7  779-888   6
+OL,11,FHyPo          10  2  8  799-886   4
+OL,12,FKB Academy     9  2  7  693-783   4
+OL,13,GPajulahti     10  1  9  734-953   2
 OL,14,K
 OL,15,FRunkosarjassa pelataan 20 kierrosta
 OL,16,K
@@ -82,14 +82,14 @@ OL,22,K
 OL,23,K
 PN,27604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 4/8
 OL,2,K
 OL,3,Bpe 18.12.
-OL,4,GUra Basket   - TuNMKY       Fklo 18.30
-OL,5,GRaiders      - Pajulahti    Fklo 19.00
-OL,6,GPuHu         - HyPo         Fklo 20.00
+OL,4,GUra Basket   - TuNMKY       B92-74
+OL,5,GRaiders      - Pajulahti    B93-60
+OL,6,GPuHu         - HyPo         B93-71
 OL,7,K
 OL,8,Bsu 20.12.
 OL,9,GPeU-Basket   - KB Academy   Fklo 17.00
@@ -109,22 +109,22 @@ OL,22,Bke 13.1.2027
 OL,23,GPajulahti    - Honka II     Fklo 18.30
 PN,27605
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 5/8
 OL,2,K
 OL,3,BLOHKO A
 OL,4,K
-OL,5,GPantterit     8  7  1  565-474  14
+OL,5,GPantterit     9  7  2  613-544  14
 OL,6,GEBT II        8  6  2  704-502  12
 OL,7,GToPo II       8  6  2  609-508  12
-OL,8,GLePy          8  5  3  520-509  10
-OL,9,GPuhuttaret    8  5  3  503-500  10
+OL,8,GPuhuttaret    9  6  3  573-548  12
+OL,9,GLePy          8  5  3  520-509  10
 OL,10,GPyrint| A     8  4  4  522-538   8
-OL,11,FHNMKY         8  3  5  540-571   6
+OL,11,FHNMKY         9  4  5  622-636   8
 OL,12,FHuima         8  2  6  480-618   4
 OL,13,GHonka II      8  2  6  511-522   4
-OL,14,GTuNMKY        8  0  8  442-654   0
+OL,14,GTuNMKY        9  0  9  507-736   0
 OL,15,K
 OL,16,FRunkosarjassa pelataan 18 kierrosta
 OL,17,K
@@ -136,15 +136,15 @@ OL,22,K
 OL,23,K
 PN,27606
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 6/8
 OL,2,K
 OL,3,BLOHKO A
 OL,4,K
 OL,5,Bpe 18.12.
-OL,6,GPuhuttaret   - Pantterit    Fklo 17.30
-OL,7,GTuNMKY       - HNMKY        Fklo 18.30
+OL,6,GPuhuttaret   - Pantterit    B70-48
+OL,7,GTuNMKY       - HNMKY        B65-82
 OL,8,K
 OL,9,Bsu 20.12.
 OL,10,GToPo II      - LePy         Fklo 13.00
@@ -163,7 +163,7 @@ OL,22,GPuhuttaret   - LePy         Fklo 17.00
 OL,23,K
 PN,27607
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 7/8
 OL,2,K
@@ -190,7 +190,7 @@ OL,22,K
 OL,23,K
 PN,27608
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 8/8
 OL,2,K

@@ -1,9 +1,37 @@
 DE,Yle TV1 HD
 PN,50801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GLappi               PERJANTAI  G 1/5
+OL,2,K
+OL,3,BLentoyhti| siirsi Kemin odottamat
+OL,4,Breittilennot Rovaniemelle -
+OL,5,Basiantuntija "Merkitt{v{ takaisku Meri-
+OL,6,BLapin matkailulle "
+OL,7,GMeri-Lappi ehti jo iloita ensimm{isest{
+OL,8,Gkansainv{lisest{ reittilentoyhteydest{.
+OL,9,GKauden kynnyksell{ kymmenest{ lennosta
+OL,10,Gkahdeksan siirrettiinkin Rovaniemelle.
+OL,11,FMeri-Lapin odottamia ulkomaan
+OL,12,Freittilentoja Belgian Brysselist{ ei
+OL,13,Flennet{k{{n kuluvana talvena.
+OL,14,GLentoyhti| Brussels Airlines vahvistaa,
+OL,15,Gett{ kymmenest{ lennosta kahdeksan on
+OL,16,Gsiirretty lennett{v{ksi Kemi-Tornion
+OL,17,Gsijasta Rovaniemen lentokent{lle.
+OL,18,F- P{{t|s tehtiin tiiviiss{ yhteisty|ss{
+OL,19,Fbelgialaisten matkanj{rjest{jien
+OL,20,Fkanssa, Joelle Neeb Brussels Airlinesin
+OL,21,Fviestinn{st{ kertoo.
+OL,22,K
+OL,23,K
+OL,26,@ldM[OhmDGNO]ndISO]zd@AOh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               PERJANTAI  G 2/5
 OL,2,K
 OL,3,BRovaniemen teatterin kausi pahasti
 OL,4,Bpakkasella - peruu suurtuotannon
@@ -27,11 +55,11 @@ OL,21,Folisi ollut teatterin mukaan mahdotonta
 OL,22,Fkattaa odotetulla katsojam{{r{ll{.
 OL,23,K
 OL,26,@lDFLOh
-PN,50802
-SC,0002
-PS,C148
+PN,50803
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 2/5
+OL,1,D]GLappi               PERJANTAI  G 3/5
 OL,2,K
 OL,3,BTuristien n{pistykset uusi ilmi|
 OL,4,BRovaniemell{ - kaikki tapaukset eiv{t
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDGNOh
-PN,50803
-SC,0003
-PS,C148
+PN,50804
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 3/5
+OL,1,D]GLappi               PERJANTAI  G 4/5
 OL,2,K
 OL,3,BLuulajan tehdasty|maa aiheuttaa
 OL,4,Bmystisi{ sairastumisia - nyt
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDLXOh
-PN,50804
-SC,0004
-PS,C148
+PN,50805
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 4/5
+OL,1,D]GLappi               TORSTAI    G 5/5
 OL,2,K
 OL,3,BOktomurskeen p|ly ei asiantuntijoiden
 OL,4,Bmukaan uhkaa autoilijan terveytt{,
@@ -110,31 +138,3 @@ OL,20,GT{st{ huolimatta he kaipaisivat
 OL,21,Glis{tutkimusta oktomurskep|lylle
 OL,22,Galtistumisesta.
 OL,23,K
-PN,50805
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GLappi               TORSTAI    G 5/5
-OL,2,K
-OL,3,BSuomen junakilpailutus tuo lis{{
-OL,4,Byll{tyksi{ matkustajille: yksi lippu ei
-OL,5,Behk{ en{{ riit{
-OL,6,GSuomen junaliikenteess{ tehd{{n isoja
-OL,7,Guudistuksia. L{hijunat tulevat
-OL,8,Gpohjoiseen, suoria yhteyksi{ katkeaa ja
-OL,9,Gyhdell{ lipulla matkustaminen voi
-OL,10,Gvaikeutua.
-OL,11,FSuomen junaliikenteen kilpailutus saa
-OL,12,Fyh{ erikoisempia piirteit{. Esimerkiksi
-OL,13,FHelsinki-Rovaniemi-v{lille voi jatkossa
-OL,14,Fjoutua ostamaan kaksi lippua.
-OL,15,GTilanteen taustalla ovat kilpailutus ja
-OL,16,Gsiihen liittyv{ lippuj{rjestelm{n
-OL,17,Guudistus.
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@udDIOh

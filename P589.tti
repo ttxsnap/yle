@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58901
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
 OL,2,Qj5$C Monta asiaa otettava huomioon
@@ -27,7 +27,7 @@ OL,22,CHuom.Kev{{st{ 2025 alkaen HD-siirtym{
 OL,23,A]C   vaatii laitteelta HD-valmiuden 585
 PN,58902
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Qj5$C Antennitalous vai kaapelitalous?
@@ -54,7 +54,7 @@ OL,22,K
 OL,23,A]CMit{ HD-digiboksi maksaisi? 589/6 >>>
 PN,58903
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Qj5$C Tekstitys ja maksukanavat
@@ -81,7 +81,7 @@ OL,22,Ghankittavan moduulin avulla.
 OL,23,A]C   Tietoa tekstityksist{ s. 330, 450
 PN,58904
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Qj5$CTeksti-tv digisovittimessa
@@ -108,7 +108,7 @@ OL,22,Cteksti-tv laitteen kohdalla tarkoittaa.
 OL,23,A]C  Huomioi hankinnassa HD-valmius! 585
 PN,58905
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Qj5$C DIGIBOKSIN KIELIASETUKSET
@@ -135,7 +135,7 @@ OL,22,Gk{ytt|ohjeisiin. Lis{{:Fwww.digita.fi
 OL,23,A]CDigineuvonta laitevalmistajiltaC>>>
 PN,58906
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Qj5$C Miten paljon HD-laite maksaa?

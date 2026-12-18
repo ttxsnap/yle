@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,58701
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,Rj5$CRadiol{hetys lakkaa kaapeliverkossa
@@ -24,7 +24,7 @@ OL,21, jakeluvelvollisuutta.
 OL,23,A]CRadio-ohjelmia netiss{: yle.fi/areena
 PN,58702
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Rj5$CLaajakaistateknologialle lis{tilaa
@@ -45,7 +45,7 @@ OL,21, useitaB>>>
 OL,23,A]CRadio-ohjelmia netiss{: yle.fi/areena
 PN,58703
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Rj5$CUusi tapa radiokanavien kuunteluun
@@ -66,7 +66,7 @@ OL,20,                                B>>>
 OL,23,A]CRadio-ohjelmia netiss{: yle.fi/areena
 PN,58704
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Rj5$COikeat taajuudet ja parempi {{ni
@@ -88,7 +88,7 @@ OL,22,E---------------------------------------
 OL,23,A]CRadio-ohjelmia netiss{: yle.fi/areena
 PN,58705
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R~}4Q,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Rj5$CFM-radio on my|s osa varautumista

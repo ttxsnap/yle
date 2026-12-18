@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,31101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 1/3
 OL,2,D]GTV2     G]D    Lauantai 19.12.
@@ -28,7 +28,7 @@ OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 2/3
 OL,2,D]GTV2     G]D    Lauantai 19.12.
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,G]DTV2 t{n{{nD302  ylihuomennaD316
 PN,31103
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 3/3
 OL,2,D]GTV2     G]D    Lauantai 19.12.

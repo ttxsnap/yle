@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,31701
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/3
 OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
@@ -28,7 +28,7 @@ OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31702
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   Sunnuntai 20.12.
@@ -50,12 +50,12 @@ OL,17, 19.26GStr|ms|n joulukalenteriFA
 OL,18, 19.30GYle Nyheter TV-nytt 19.30FA
 OL,19, 19.39GSportnyttFA
 OL,20, 19.48GSportlivBA
-OL,21, 20.00GP} sp}retFA
+OL,21, 20.00GP} sp}retBA
 OL,22, 21.00GIs{viikonloputG(7)BA
 OL,23,B]DTeema&Fem t{n{{nD305  huomennaD312
 PN,31703
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,C]AYle TeemaA]                    G 3/3
 OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
@@ -63,7 +63,7 @@ OL,3,S##########^Q###########################
 OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
 OL,5, 19.39GSportnyttFA
 OL,6, 19.48GSportlivBA
-OL,7, 20.00GP} sp}retFA
+OL,7, 20.00GP} sp}retBA
 OL,8, 21.00GIs{viikonloputG(7)BA
 OL,9, 21.46GValokuvaajan sielunmessuG(12)BA
 OL,10, 23.06GJoulukonsertti Eva Weel Skramin

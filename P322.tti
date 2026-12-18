@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,32201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 1/13
 OL,2,D]GTV2     G]D    Maanantai 21.12.
@@ -28,7 +28,7 @@ OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,32202
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 2/13
 OL,2,D]GTV2     G]D    Maanantai 21.12.
@@ -55,7 +55,7 @@ OL,22,      G(S)ETFA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32203
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 3/13
 OL,2,D]GTV2     G]D    Maanantai 21.12.
@@ -82,7 +82,7 @@ OL,22, 07.15GPikku Kakkonen
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32204
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 4/13
 OL,2,D]GTV2     G]D    Tiistai 22.12.
@@ -109,7 +109,7 @@ OL,22, 12.35GOsta, tuunaa ja myyBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32205
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 5/13
 OL,2,D]GTV2     G]D    Tiistai 22.12.
@@ -137,7 +137,7 @@ OL,23,D]G    TV-ohjelmien hakemisto s.G300
 OL,26,@nDFLo|
 PN,32206
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 6/13
 OL,2,D]GTV2     G]D    Tiistai 22.12.
@@ -164,7 +164,7 @@ OL,22, 07.35GKaisa ja OlliG(S)ETFA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32207
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 7/13
 OL,2,D]GTV2     G]D    Keskiviikko 23.12.
@@ -191,7 +191,7 @@ OL,22, 15.35GMetsolatG(S)ET
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32208
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 8/13
 OL,2,D]GTV2     G]D    Keskiviikko 23.12.
@@ -218,7 +218,7 @@ OL,22, 06.50GNimip{iv{onnittelu: 24.12.
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32209
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 9/13
 OL,2,D]GTV2     G]D    Torstai 24.12.
@@ -245,7 +245,7 @@ OL,22, 16.28GTonttuBA
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32210
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD10/13
 OL,2,D]GTV2     G]D    Torstai 24.12.
@@ -272,7 +272,7 @@ OL,22, 06.50GPikku Kakkonen
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32211
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD11/13
 OL,2,D]GTV2     G]D    Perjantai 25.12.
@@ -299,7 +299,7 @@ OL,22,      BA
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32212
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD12/13
 OL,2,D]GTV2     G]D    Perjantai 25.12.
@@ -326,7 +326,7 @@ OL,22, 19.20GAnna laulu lahjaksi: AvaruusET
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32213
 SC,0013
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]         G]                    DD13/13
 OL,2,D]GTV2     G]D    Perjantai 25.12.

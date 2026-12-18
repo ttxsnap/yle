@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,32101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/12
 OL,2,A]CTV1     C]A    Maanantai 21.12.
@@ -16,7 +16,7 @@ OL,10, 09.00GYle Uutiset 9.00ETFA
 OL,11, 09.05GKaipuu maalleBA
 OL,12, 09.25GAnna laulu lahjaksi: Jouluy|
 OL,13,      Gjuhlay|ET
-OL,14, 09.30GPuoli seitsem{n irtiETFA
+OL,14, 09.30GPuoli seitsem{n irtiETBA
 OL,15, 10.00GYle Uutiset 10.00ETFA
 OL,16, 10.05GLa Promesa - Salaisuuksien
 OL,17,      GkartanoG(7)BA
@@ -28,7 +28,7 @@ OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,32102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/12
 OL,2,A]CTV1     C]A    Maanantai 21.12.
@@ -55,7 +55,7 @@ OL,22, 20.29GYle Uutiset 20.30ETFA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32103
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/12
 OL,2,A]CTV1     C]A    Maanantai 21.12.
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32104
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 4/12
 OL,2,A]CTV1     C]A    Tiistai 22.12.
@@ -109,7 +109,7 @@ OL,22, 18.00GYle Uutiset 18.00ETFA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32105
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 5/12
 OL,2,A]CTV1     C]A    Tiistai 22.12.
@@ -136,7 +136,7 @@ OL,22, 09.00GYle Uutiset 9.00ETFA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32106
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 6/12
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
@@ -163,7 +163,7 @@ OL,22,      Gk|yh{n tarinaET
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32107
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 7/12
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
@@ -190,7 +190,7 @@ OL,22, 22.55GTytt|, joka n{ki joulupukinET
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32108
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 8/12
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
@@ -217,7 +217,7 @@ OL,22,      ETFA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32109
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 9/12
 OL,2,A]CTV1     C]A    Torstai 24.12.
@@ -244,7 +244,7 @@ OL,22,K
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32110
 SC,0010
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D10/12
 OL,2,A]CTV1     C]A    Torstai 24.12.
@@ -271,7 +271,7 @@ OL,22, 13.20GJoulukaupan mysteeritG(7)FA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32111
 SC,0011
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D11/12
 OL,2,A]CTV1     C]A    Perjantai 25.12.
@@ -298,7 +298,7 @@ OL,22,K
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32112
 SC,0012
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D12/12
 OL,2,A]CTV1     C]A    Perjantai 25.12.

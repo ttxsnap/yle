@@ -1,72 +1,17 @@
 DE,Yle TV1 HD
-PN,30101
-SC,0001
-PS,C148
-CT,8,T
-OL,1,A]         C]                   A D 1/2
+PN,30100
+SC,0000
+PS,8140
+OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Perjantai 18.12.
 OL,3,Q#########^S############################
-OL,4, 17.00GYle Uutiset 17.00ETBA
-OL,5, 17.07GRikoksen aakkosetG(12)BAC>351
-OL,6, 18.00GYle Uutiset 18.00ETFA
-OL,7, 18.21GYle Uutiset alueeltasi
-OL,8, 18.28GStr|ms|n joulukalenteriBAC>352
-OL,9, 18.30GPuoli seitsem{n irtiETFAC>352
-OL,10, 19.00GTaiderikosten tutkijatG(7)BAC>352
-OL,11, 19.46GAlias L|nnrotETBAC>352
-OL,12, 20.00GUnohtumattomat - Muistikuoron
-OL,13,      GmatkaG(S)ETBAC>352
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.55GUrheiluruutuFA
-OL,16, 21.05GSyvyyksien arvoitusBAC>352
-OL,17, 21.35GPerjantai-dokkari: Meit{ h{vett{{
-OL,18,      Gkerj{t{BAC>356
-OL,19, 21.45GYle UutisetETFA
-OL,20, 21.49GUrheiluruutuFA
-OL,21, 21.53GYle Uutiset Uutis-SuomiETFA
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30102
-SC,0002
-PS,C148
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Perjantai 18.12.
-OL,3,Q#########^S############################
-OL,4, 21.45GYle UutisetETFA
-OL,5, 21.49GUrheiluruutuFA
-OL,6, 21.53GYle Uutiset Uutis-SuomiETFA
-OL,7, 22.01GMuuttoETC>352
-OL,8, 22.30GTaru Sormusten herrasta:
-OL,9,      GMahtisormuksetG(12)BAC>352
-OL,10, 23.30GOddasatFA
-OL,11, 23.40GKuolema auringossaG(12)ETBAC>352
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
-PN,30103
-SC,0002
-PS,C148
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Perjantai 18.12.
-OL,3,Q#########^S############################
-OL,4, 21.49GUrheiluruutuFA
-OL,5, 21.53GYle Uutiset Uutis-SuomiETFA
-OL,6, 22.01GMuuttoETC>352
-OL,7, 22.30GTaru Sormusten herrasta:
-OL,8,      GMahtisormuksetG(12)BAC>352
-OL,9, 23.30GOddasatFA
-OL,10, 23.40GKuolema auringossaG(12)ETBAC>352
+OL,4, 22.30GTaru Sormusten herrasta:
+OL,5,      GMahtisormuksetG(12)BAC>352
+OL,6, 23.30GOddasatBA
+OL,7, 23.40GKuolema auringossaG(12)ETBAC>352
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
 OL,12,K
 OL,13,K
@@ -78,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

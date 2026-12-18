@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,89801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,Vj5$CFMedia&merkityksellisyys-tutkimus*
@@ -27,7 +27,7 @@ OL,22,Gon vajaa miljoona,B894 000.
 OL,23,F]D          Ajatus p{iv{lle s. 895 >>>
 PN,89802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Vj5$C Teksti-TV:ss{ jokaiselle jotakin
@@ -54,7 +54,7 @@ OL,22,Gtos, Fintraffic ja p|rssi.
 OL,23,F]D Aakkosellinen hakemisto 196-198 >>>
 PN,89803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Vj5$C Teksti-TV:st{ tuoretta tietoa
@@ -81,7 +81,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D          Ajatus p{iv{lle s. 895 >>>
 PN,89804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Vj5$ CTeksti-TV suodattaa tietotulvaa
@@ -108,7 +108,7 @@ OL,22,Gjolla on oma lokeronsa mediakent{ss{.
 OL,23,F]D   P{{hakemistojen kooste s. 199 >>>
 PN,89805
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Vj5$ CTeksti-TV:t{ tulevaisuudessakin

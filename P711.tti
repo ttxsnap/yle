@@ -1,36 +1,64 @@
 DE,Yle TV1 HD
 PN,71101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FUTRIKES       INDEXF700 FREDAG G 1/3
-OL,2,BUkraina angrep Kertjbron igen
-OL,3,GT}gtrafiken |ver bron {r inst{lld.
-OL,4,FUkrainska styrkor ska }terigen ha
-OL,5,Fangripit den ryska bron som f|rbinder
-OL,6,FRyssland med den ryskockuperade
-OL,7,FKrimhalv|n.
-OL,8,GDet h{r skriver den ukrainska tidningen
-OL,9,GKyiv Independent med h{nvisning till
-OL,10,Golika Telegramkanaler som drivs av
-OL,11,Gkrigsobservat|rer.
-OL,12,FDen lokala ledaren som Ryssland utn{mnt
-OL,13,Fsom ansvarig f|r omr}det, Sergej
-OL,14,FAksyonov, bekr{ftar enligt Kyiv
-OL,15,FIndependent att bron tr{ffats och att
-OL,16,Fman blivit tvungen att avbryta
-OL,17,Ftrafiken.
-OL,18,G[ven den lokala j{rnv{gsoperat|ren
-OL,19,Gmeddelade att pendelt}gstrafiken mellan
-OL,20,Gstaden Kertj p} Krimhalv|n och Taman i
-OL,21,GKrasnodar kraj i sydv{stra Ryssland
-OL,22,Gst}r stilla, utan att ange orsak.
+OL,2,BUSA: Vissa kubanska ledare har bett om
+OL,3,Bhj{lp att l{mna landet
+OL,4,GTrumpadministrationen har upprepade
+OL,5,Gg}nger h{vdat att det decennier gamla
+OL,6,Gkommunistiska systemets dagar p} Kuba
+OL,7,G{r r{knade.
+OL,8,FEn del personer som h|r till Kubas
+OL,9,Fkommunistiska styre har bett USA om
+OL,10,Fhj{lp att g} i exil, enligt nyhetsbyr}n
+OL,11,FAFP som h{nvisar till amerikanska
+OL,12,Fk{llor.
+OL,13,G- Medlemmar av regimen har v{nt sig
+OL,14,Gtill oss f|r att f} hj{lp med s{ker
+OL,15,Gutresa, s{ger en amerikansk
+OL,16,Gf|retr{dare, utan att g} in p}
+OL,17,Gdetaljer.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,D]F              svenska.yle.fi/utrikes
+OL,26,@ud@AOh
 PN,71102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]FUTRIKES       INDEXF700 FREDAG G 2/3
+OL,2,BUkraina angrep Kertjbron igen
+OL,3,GP} fredagskv{llen rapporterades att
+OL,4,Gbland annat Krimhalv|n drabbats av
+OL,5,Gstr|mavbrott. Det {r oklart om
+OL,6,Gukrainska angrepp ligger bakom
+OL,7,Gavbrottet.
+OL,8,FUkrainska styrkor uppgavs p} fredagen
+OL,9,Figen ha angripit den ryska bron som
+OL,10,Ff|rbinder Ryssland med den
+OL,11,Fryskockuperade Krimhalv|n.
+OL,12,GDet h{r skriver den ukrainska tidningen
+OL,13,GKyiv Independent med h{nvisning till
+OL,14,Golika Telegramkanaler som drivs av
+OL,15,Gkrigsobservat|rer.
+OL,16,FEnligt en av observat|rkanalerna ska
+OL,17,F|gonvittnen ha sett ett antal attacker
+OL,18,Fmot brons t}gr{ls. T}gr{lsen har varit
+OL,19,Fintakt trots att ett st|rre ukrainskt
+OL,20,Fangrepp tidigare under h|sten fick en
+OL,21,Fdel av bron att kollapsa.
+OL,22,K
+OL,23,D]F              svenska.yle.fi/utrikes
+PN,71103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]FUTRIKES       INDEXF700 FREDAG G 3/3
 OL,2,BRepublikansk ledamot: Trumps grepp om
 OL,3,Bpartiet {r slut
 OL,4,GNedr|stningen av Trumps veto mot det
@@ -52,31 +80,4 @@ OL,19,Gs{ger att man inte f|rst}r varf|r Trump
 OL,20,Glade sitt veto och att det var
 OL,21,Gsj{lvklart att man skulle r|sta mot
 OL,22,Gdet.
-OL,23,D]F              svenska.yle.fi/utrikes
-PN,71103
-SC,0003
-PS,C148
-CT,8,T
-OL,1,D]FUTRIKES       INDEXF700 FREDAG G 3/3
-OL,2,BUSA:s handelsminister grillades i flera
-OL,3,Btimmar i senatsf|rh|r kring
-OL,4,BNvidiah{rvan
-OL,5,GEn trotsig Howard Lutnick sk|t ansvaret
-OL,6,Gfr}n sig till andra inom
-OL,7,GTrumpadministrationen.
-OL,8,FHandelsministern Howard Lutnick
-OL,9,Fst{lldes inf|r en omfattande utfr}gning
-OL,10,Fav senaten om sin roll i skandalen
-OL,11,Fkring chiptillverkaren Nvidias aff{rer
-OL,12,Fmed Kina.
-OL,13,GM}let med f|rh|ret var att avg|ra om
-OL,14,GLutnick agerat korrekt i sin roll som
-OL,15,Gminister.
-OL,16,FF|rh|ret handlade inte prim{rt om att
-OL,17,Favg|ra om han beg}tt brott eller p}
-OL,18,Fn}got vis medvetet har hj{lpt till att
-OL,19,Fkringg} exportrestriktioner av chip
-OL,20,Ftill Kina.
-OL,21,K
-OL,22,K
 OL,23,D]F              svenska.yle.fi/utrikes

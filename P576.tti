@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,57601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R,$~}4,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,A]Rj5$  GTEKSTI-TV:N K[YTT\OHJEITA
@@ -26,7 +26,7 @@ OL,22, ilmestyy sivunumero.
 OL,23,A]C          S{{ ja liikenne s. 400 >>>
 PN,57602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R,$~}4,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,A]Rj5$  GTEKSTI-TV:N K[YTT\OHJEITA
@@ -48,7 +48,7 @@ OL,21, kolmisivuisen paketin toinen alasivu.
 OL,23,A]BCTeksti-TV:n yhteystiedot s. 599 >>>
 PN,57603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R,$~}4,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,A]Rj5$  GTEKSTI-TV:N K[YTT\OHJEITA
@@ -72,7 +72,7 @@ OL,22, halutessasi TV-ohjelman k{{nn|stekstin.
 OL,23,A]BG CTekstityksen hakemisto s. 330 >>>
 PN,57604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R,$~}4,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,A]Rj5$  GTEKSTI-TV:N K[YTT\OHJEITA
@@ -96,7 +96,7 @@ OL,21, ottimilla, joissa ei ole sivumuistia.
 OL,23,A]CViikkomakasiinin uusimmat s. 801 >>>
 PN,57605
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,R,$~}4,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,A]Rj5$  GTEKSTI-TV:N K[YTT\OHJEITA

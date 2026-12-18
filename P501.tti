@@ -1,9 +1,37 @@
 DE,Yle TV1 HD
 PN,50101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GEtel{-Karjala       PERJANTAI  G 1/5
+OL,2,K
+OL,3,BHaminaan ja Lappeenrantaan nousee uusia
+OL,4,Bkasarmeja taistelutavan muuttuessa -
+OL,5,B"Hotelli Hilton" puretaan Haminasta
+OL,6,GMaasotakoulun Haminan ja Lappeenrannan
+OL,7,Gvaruskuntiin rakennetaan uusia kasarmi-
+OL,8,Gja opetusrakennuksia. Muuttuva
+OL,9,Gtaistelutapa lis{{ erityisesti
+OL,10,Galiupseerien koulutusta.
+OL,11,FPuolustusvoimat lis{{ merkitt{v{sti
+OL,12,Fopetusta Haminassa ja Lappeenrannassa.
+OL,13,GErityisesti aliupseerien koulutus
+OL,14,Glis{{ntyy Lappeenrannassa, kun
+OL,15,Ghenkil|kunnalle aletaan opettaa
+OL,16,Guudenlaista taistelutapaa.
+OL,17,F- Sodank{ynnin muutos tarkoittaa
+OL,18,Ferityisesti johtajille koulutuksen
+OL,19,Fmuuttamista ja mukautumista
+OL,20,Ftulevaisuuden taistelukentt{{n, sanoo
+OL,21,FMaasotakoulun johtaja eversti Timo
+OL,22,FH{nninen.
+OL,23,K
+OL,26,@lDRdOhmd@AO]PO]yd@AOh
+PN,50102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 2/5
 OL,2,K
 OL,3,BSuperakkuja valmistava Skeleton
 OL,4,BTechnologies palkkaa yli sata
@@ -27,11 +55,11 @@ OL,21,Gja Varkaudessa sek{ Saksassa ett{
 OL,22,GVirossa.
 OL,23,K
 OL,26,@mDN\Ohnd@AO]LO]
-PN,50102
-SC,0002
-PS,C148
+PN,50103
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 2/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 3/5
 OL,2,K
 OL,3,BSavonlinnan ja Frankfurtin v{linen
 OL,4,Bsuora lentoyhteys saa
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mDLXOh
-PN,50103
-SC,0003
-PS,C148
+PN,50104
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 3/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKaksi alaik{isen tekem{{ puukotusta
 OL,4,BImatralla - "Johtuu varmaan huumeista
@@ -83,11 +111,11 @@ OL,21,Gnuorien keskuudessa paljon.
 OL,22,K
 OL,23,K
 OL,26,@ldEKOhMO]mDFLO]ydACPn
-PN,50104
-SC,0004
-PS,C148
+PN,50105
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 4/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 5/5
 OL,2,K
 OL,3,BHammashoitoa ei kohta ehk{ saakaan
 OL,4,Bkaikissa Etel{-Karjalan kunnissa -
@@ -111,31 +139,3 @@ OL,21,Gpalvelujen k{ytt|{ tietyill{ alueilla.
 OL,22,GT{llaisia voisivat juuri esimerkiksi
 OL,23,Golla hammashoidon palvelut.
 OL,26,@lDQbOh
-PN,50105
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 5/5
-OL,2,K
-OL,3,BPoliisi tutki, kuka kaatoi hirvitorneja
-OL,4,BLappeenrannassa - tekij{{ ei ole saatu
-OL,5,Bselville
-OL,6,GJoku kaatoi Lappeenrannan Haapaj{rvell{
-OL,7,Ghirvitorneja joulukuun alussa. Poliisi
-OL,8,Gon keskeytt{nyt esitutkinnan.
-OL,9,FKaakkois-Suomen poliisi on keskeytt{nyt
-OL,10,Fesitutkinnan tapauksesta, joka liittyy
-OL,11,FLappeenrannassa kaadettuihin
-OL,12,Fhirvitorneihin.
-OL,13,GHaapaj{rven mets{stysseuran alueelta
-OL,14,Gl|ytyi kaadettuja hirvitorneja
-OL,15,Gjoulukuun alussa. Ainakin kolme tornia
-OL,16,Gkaadettiin, kertoi seuran puheenjohtaja
-OL,17,GHannu Timperi Ylelle.
-OL,18,FSeura teki poliisille rikosilmoituksen
-OL,19,Fasiasta. Rikoskomisario Hanna Gr|ndahl
-OL,20,Fsanoo, ett{ Kaakkois-Suomen poliisi
-OL,21,Ftutki tapausta, mutta keskeytti
-OL,22,Ftutkinnan tapauksen tutkinnanjohtajan
-OL,23,Fp{{t|ksell{.
-OL,26,@ldHQOh

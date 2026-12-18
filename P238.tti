@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,23801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-PISTEP\RSSI       B]D      D 1/4
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,GLogan Cooley       UTA 33 18+20=38  - 5
 OL,23,GBeckett Sennecke   ANA 32 18+20=38  + 2
 PN,23802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-PISTEP\RSSI       B]D      D 2/4
 OL,2,K
@@ -55,7 +55,7 @@ OL,22,GKonsta Helenius    BUF 19  4+ 6=10  + 3
 OL,23,FNiko Mikkola       FLA 35  3+ 6=9   + 8
 PN,23803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-PISTEP\RSSI       B]D      D 3/4
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,23804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-MAALIVAHDIT       B]D      D 4/4
 OL,2,K

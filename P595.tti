@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,59501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 1/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -28,7 +28,7 @@ OL,22,Gsivuilla www.sral.fi.
 OL,23,K
 PN,59502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 2/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -55,7 +55,7 @@ OL,22,KLis{tietoa saat sral.fi -sivuilta.
 OL,23,K
 PN,59503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 3/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -82,7 +82,7 @@ OL,22,GTutustu vaihtoehtoihin www.sral.fi.
 OL,23,K
 PN,59504
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 4/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -109,7 +109,7 @@ OL,22,K
 OL,23,K
 PN,59505
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 5/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -136,7 +136,7 @@ OL,22,GIARU HF World Championship-kilpailu
 OL,23,Gpidet{{n 10.-11.7.2027.
 PN,59506
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 6/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -163,7 +163,7 @@ OL,22,Akunta.
 OL,23,K
 PN,59507
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 7/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -190,7 +190,7 @@ OL,22,K
 OL,23,GLis{{ kisoja contestcalender.com
 PN,59508
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G                                 G 8/9
 OL,2,D]G   R A D I O A M A T \ \ R I T
@@ -217,7 +217,7 @@ OL,22,G27.12. RAC Canada Winter Con,CW/puhe
 OL,23,G28.12. YOTA Contest, CW/SSB
 PN,59509
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,K                                 G 9/9
 OL,2,D]G   R A D I O A M A T \ \ R I T

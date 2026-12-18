@@ -1,70 +1,70 @@
 DE,Yle TV1 HD
 PN,23601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 1/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GUTA - CARG1-0
+OL,5,GOTT - CHIG1-5
 OL,6,K
-OL,7,GAho         CAR F -    0  2  -  16.51
-OL,8,K
-OL,9,GEDM - DALG5-1
-OL,10,K
-OL,11,GKapanen     EDM F0+1  +1  4  -  18.50
-OL,12,GHeiskanen   DAL F0+1  -2  -  -  26.53
-OL,13,GRantanen    DAL F -   -2  4  2  18.39
-OL,14,GLindell     DAL F -   -3  1  2  19.36
-OL,15,GHyry        DAL F -   +1  -  -  15.06
-OL,16,GHintz       DAL F -   -1  2  -  17.11
-OL,17,GKiviranta   DAL F -    0  -  -   9.55
-OL,18,K
-OL,19,GNJD - TORG2-1
-OL,20,K
-OL,21,GH{meenaho   NJD F -    0  -  -   8.45
-OL,22,K
+OL,7,GMatinpalo   OTT F -   +1  -  -  16.15
+OL,8,GTer{v{inen  CHI F1+1  +1  3  -  16.04
+OL,9,K
+OL,10,GUTA - CARG1-0
+OL,11,K
+OL,12,GAho         CAR F -    0  2  -  16.51
+OL,13,K
+OL,14,GEDM - DALG5-1
+OL,15,K
+OL,16,GKapanen     EDM F0+1  +1  4  -  18.50
+OL,17,GHeiskanen   DAL F0+1  -2  -  -  26.53
+OL,18,GRantanen    DAL F -   -2  4  2  18.39
+OL,19,GLindell     DAL F -   -3  1  2  19.36
+OL,20,GHyry        DAL F -   +1  -  -  15.06
+OL,21,GHintz       DAL F -   -1  2  -  17.11
+OL,22,GKiviranta   DAL F -    0  -  -   9.55
 OL,23,K
 PN,23602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 2/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCBJ - SEAG4-3 ja
+OL,5,GNJD - TORG2-1
 OL,6,K
-OL,7,GPyyhti{     CBJ F -    0  -  -  11.23
-OL,8,GKakko       SEA F1+0   0  4  -  16.00
-OL,9,K
-OL,10,GBOS - STLG3-5
-OL,11,K
-OL,12,GKaskim{ki   STL F -   -1  4  -  14.29
+OL,7,GH{meenaho   NJD F -    0  -  -   8.45
+OL,8,K
+OL,9,GCBJ - SEAG4-3 ja
+OL,10,K
+OL,11,GPyyhti{     CBJ F -    0  -  -  11.23
+OL,12,GKakko       SEA F1+0   0  4  -  16.00
 OL,13,K
-OL,14,GPIT - LAKG2-3 ja
+OL,14,GBOS - STLG3-5
 OL,15,K
-OL,16,GKoivunen    PIT F -   -1  -  -  11.40
-OL,17,GHaula       LAK F1+0   0  6  -  15.46
-OL,18,GArmia       LAK F -    0  2  7  11.46
+OL,16,GKaskim{ki   STL F -   -1  4  -  14.29
+OL,17,K
+OL,18,GPIT - LAKG2-3 ja
 OL,19,K
-OL,20,GWSH - DETG1-4
-OL,21,K
-OL,22,K
+OL,20,GKoivunen    PIT F -   -1  -  -  11.40
+OL,21,GHaula       LAK F1+0   0  6  -  15.46
+OL,22,GArmia       LAK F -    0  2  7  11.46
 OL,23,K
 PN,23603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 3/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GTBL - CGYG4-3 ja
+OL,5,GWSH - DETG1-4
 OL,6,K
 OL,7,K
-OL,8,K
+OL,8,GTBL - CGYG4-3 ja
 OL,9,K
 OL,10,K
 OL,11,K

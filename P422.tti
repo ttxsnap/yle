@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,42201
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 1/2
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,FLatuja aukiG2 km
 OL,23,K
 PN,42202
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 2/2
 OL,2,K
@@ -41,9 +41,9 @@ OL,8,FLatuja aukiG0 km
 OL,9,K
 OL,10,CRiihivuori
 OL,11,GRiihivuorentie 313, 40950 Muurame
-OL,12,Fp{ivitettyG11.12.
-OL,13,FRinteetG1
-OL,14,FHissitG1
+OL,12,Fp{ivitettyG19.12.
+OL,13,FRinteetG4
+OL,14,FHissitG3
 OL,15,FLatuja aukiG0 km
 OL,16,K
 OL,17,CTahko

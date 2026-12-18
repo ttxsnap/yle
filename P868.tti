@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,86801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/6
 OL,2,Vj5$C                  Fwww.112.fi
@@ -27,7 +27,7 @@ OL,22,FFG(normaalihintainen puhelu)
 OL,23,F]D   Information p} svenska s.D795 >>>
 PN,86802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Vj5$C H{t{numero 112 Suomessa
@@ -54,7 +54,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D   Information p} svenska s.D795 >>>
 PN,86803
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Vj5$C Vaaratilanteen ohjeet:
@@ -79,7 +79,7 @@ OL,22,B Gvaaraan matkalla.
 OL,23,F]D               H{t{numero onH112I>>>
 PN,86804
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Vj5$C Vaaratilanteen ohjeet: KAASUVAARA
@@ -103,7 +103,7 @@ OL,21,  Bsen l{pi.
 OL,23,F]D               H{t{numero onH112I>>>
 PN,86805
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Vj5$C Vaaratilanteen ohjeet:S[TEILYVAARA
@@ -129,7 +129,7 @@ OL,22,B  suojaavat radioaktiiviselta p|lylt{.
 OL,23,F]D   Information p} svenska s.D795 >>>
 PN,86806
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VV,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Vj5$C Vaaratilanteen ohjeet:S[TEILYVAARA

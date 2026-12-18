@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,56901
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
 OL,2,Qj5$ C
@@ -27,7 +27,7 @@ OL,22,Gja kanavalista on taas ajan tasalla.
 OL,23,A]C Digi-tv ja Teksti-TV-tietoa 575 >>>
 PN,56902
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
 OL,2,Qj5$ CUusi kanavahaku
@@ -54,7 +54,7 @@ OL,22,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,A]CHD-ajan digiboksin valinnasta s.585
 PN,56903
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
 OL,2,Qj5$ CUusi kanavahaku

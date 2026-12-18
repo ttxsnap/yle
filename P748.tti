@@ -1,8 +1,36 @@
 DE,Yle TV1 HD
-PN,74800
-SC,0000
+PN,74801
+SC,0001
 PS,8140
-OL,1,D]F\STNYLAND     INDEXF700 TISDAG   1/1
+CT,8,T
+OL,1,D]F\STNYLAND     INDEXF700 TISDAG G 1/2
+OL,2,BBorg} energi k|pte tomt i Stadshagen
+OL,3,Boch f|rs|ker f} ett datacenter dit
+OL,4,GBorg} Energi vill utnyttja spillv{rmen
+OL,5,Gfr}n ett datacenter f|r att g|ra
+OL,6,Gfj{rrv{rme. Datacentret skulle byggas i
+OL,7,GStadshagen. De f|rhandlar med ett
+OL,8,Gf|retag.
+OL,9,FM|jligheterna f|r ett datacenter i
+OL,10,FStadshagen i Borg} unders|ks som b{st.
+OL,11,FBorg} Energi skulle vilja anv{nda
+OL,12,Fspillv{rmen fr}n datacentret och g|ra
+OL,13,Fom den till fj{rrv{rme.
+OL,14,GI b|rjan av }ret k|pte Borg} Energi en
+OL,15,Gtomt i Stadshagen i Borg}. Tomten
+OL,16,Gligger p} ett strategiskt viktigt
+OL,17,Gst{lle. P} andra sidan v{gen finns
+OL,18,GBorg} Energis v{rmecentral och
+OL,19,Gv{rmen{tet g}r just f|rbi tomten.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]F            svenska.yle.fi/ostnyland
+PN,74802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]F\STNYLAND     INDEXF700 TISDAG G 2/2
 OL,2,BMopedbil och personbil frontalkrockade
 OL,3,Bi Borg}
 OL,4,GEn person f|rdes med helikopter till
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]F            svenska.yle.fi/ostnyland
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

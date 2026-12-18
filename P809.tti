@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,80901
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GSHAKKISIVUT                    G 1/8
 OL,2,K
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,K
 PN,80902
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GNopea shakki Vaasa             G 2/8
 OL,2,K
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,K
 PN,80903
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GItsen{isyysp{iv{ turnaus       G 3/8
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,80904
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GVKL-turnaus Turku              G 4/8
 OL,2,K
@@ -109,7 +109,7 @@ OL,22,K
 OL,23,K
 PN,80905
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GSM-liiga                       G 5/8
 OL,2,K
@@ -136,7 +136,7 @@ OL,22,K
 OL,23,K
 PN,80906
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GVKL-turnaus Helsinki           G 6/8
 OL,2,K
@@ -163,7 +163,7 @@ OL,22,K
 OL,23,K
 PN,80907
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GSM-liiga tilanne               G 7/8
 OL,2,K
@@ -190,7 +190,7 @@ OL,22,K
 OL,23,K
 PN,80908
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]  GSHAKKI - VIIKON PELI         G 8/8
 OL,2,K

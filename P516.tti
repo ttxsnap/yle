@@ -1,9 +1,37 @@
 DE,Yle TV1 HD
 PN,51601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GUusimaa             PERJANTAI  G 1/5
+OL,2,K
+OL,3,BPuoliper{vaunurekka ajautui ojaan
+OL,4,BVantaalla - onnettomuus haittaa
+OL,5,Bliikennett{ H{meenlinnanv{yl{ll{ ja
+OL,6,BKeh{ III:lla
+OL,7,GRekka suistui H{meenlinnanv{yl{n
+OL,8,Grampilta ojaan Vantaalla perjantai-
+OL,9,Giltana. Nostoty|t haittaavat
+OL,10,Gliikennett{ useita tunteja
+OL,11,FPuoliper{vaunuyhdistelm{ ajautui ulos
+OL,12,Frampista ojaan H{meenlinnanv{yl{ll{
+OL,13,FVantaalla perjantai-iltana. Rekka
+OL,14,Frys{hti suojakaiteen l{pi noin kolme
+OL,15,Fmetri{ syv{{n ojaan.
+OL,16,GOnnettomuus sulki jo aiemmmin yhden
+OL,17,Gajokaistan H{meenlinnanv{yl{ll{ etel{{n
+OL,18,Gp{in. Nostot|iden alkaessa my|s Keh{
+OL,19,GIII:lle etel{st{ johtava ramppi
+OL,20,Gsuljetaan kokonaan.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldEKOh
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             PERJANTAI  G 2/5
 OL,2,K
 OL,3,BKerrostaloasunnossa tulipalo
 OL,4,BHelsingiss{ - Mediat: kyseess{ Andy
@@ -27,11 +55,11 @@ OL,21,Fyl{puolella n{kyy savuvahinkoja, ja
 OL,22,Ftalon porrask{yt{v{ss{ haisee savu.
 OL,23,K
 OL,26,@ldFMOh
-PN,51602
-SC,0002
-PS,C148
+PN,51603
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 2/5
+OL,1,D]GUusimaa             PERJANTAI  G 3/5
 OL,2,K
 OL,3,BEsitutkinta Helsingin kaupungin
 OL,4,Btietosuojarikosjutussa valmistui:
@@ -54,11 +82,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51603
-SC,0003
-PS,C148
+PN,51604
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 3/5
+OL,1,D]GUusimaa             PERJANTAI  G 4/5
 OL,2,K
 OL,3,BLVV kielsi Helsingin keskustassa
 OL,4,Bsijaitsevan esteettisen klinikan
@@ -81,11 +109,11 @@ OL,20,FLVV teki 10. joulukuuta ennalta
 OL,21,Filmoittamatta tarkastuksen klinikan
 OL,22,Ftiloihin Aleksanterinkadulla ja kielsi
 OL,23,Fsuullisesti yksik|n k{yt|n.
-PN,51604
-SC,0004
-PS,C148
+PN,51605
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 4/5
+OL,1,D]GUusimaa             PERJANTAI  G 5/5
 OL,2,K
 OL,3,BMiehelle seitsem{n vuoden vankeustuomio
 OL,4,Blapsen t|rke{st{ seksuaalisesta
@@ -109,31 +137,3 @@ OL,21,Fvahingoittamaan h{nen kehityst{{n ja
 OL,22,Fsaanut h{net ryhtym{{n sellaisiin
 OL,23,Ftekoihin, oikeus perustelee.
 OL,26,@pdBEOh
-PN,51605
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 5/5
-OL,2,K
-OL,3,BPahoinpitelyj{ ja kostoa - Helsingin
-OL,4,Bpoliisin mukaan nuori voi joutua joukon
-OL,5,Bhakkaamaksi jopa tekaistujen syiden
-OL,6,Bvuoksi
-OL,7,GPoliisin mukaan erityisen
-OL,8,Ghuolestuttavaa on yksitt{isten
-OL,9,Gpahoinpitelyiden muuttuminen
-OL,10,Gkostonkierteeksi.
-OL,11,FPoliisi on huolestunut lasten tekemist{
-OL,12,Fpahoinpitelyist{ ja kostamisesta
-OL,13,FHelsingiss{.
-OL,14,GHelsingin poliisilla on tutkinnassa
-OL,15,Guseita tapauksia, joissa alle 15-
-OL,16,Gvuotiaat lapset ja nuoret ovat
-OL,17,Gk{ytt{neet joukolla v{kivaltaa toisiaan
-OL,18,Gkohtaan.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@kDMZOh

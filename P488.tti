@@ -1,9 +1,9 @@
 DE,Yle TV1 HD
 PN,48801
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G11 Liverpool - Bournemou     4-2  26,83
@@ -28,36 +28,63 @@ OL,22,G16 New Jersey - Toronto      2-1  35,78
 OL,23,G17 Edmonton - Dallas         5-1  65,49
 PN,48802
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G18 LA Charger - SF 49ers   21-31 193,65
 OL,5,G19 Utah - Carolina           1-0 268,29
 OL,6,G13 Sydney FC - Pert.Glor     2-1   8,05
-OL,7,K
-OL,8,CMONIVETO
-OL,9,G 2 Liverpool - Bournemou     4-2
-OL,10,G   Crystal P - Sunderlan     1-0
-OL,11,G   Napoli - Fiorentina       1-1
-OL,12,G   1. voittoluokka             4 480,31
-OL,13,K
-OL,14,G 3 Anaheim - Vancouver       4-2
-OL,15,G   Colorado - NY Islande     5-3
-OL,16,G   1. voittoluokka               272,53
-OL,17,K
-OL,18,G 4 Ilves - KooKoo            0-3
-OL,19,G   K{rp{t - K-Espoo          2-2
-OL,20,G   1. voittoluokka             1 921,29
+OL,7,G 1 Jukurit - Jokerit         4-5 106,48
+OL,8,G 2 SaiPa - HPK               4-0  46,35
+OL,9,G 3 HIFK - Lukko              5-4  85,35
+OL,10,G 4 Pelicans - TPS            2-1  23,07
+OL,11,G 5 JYP - [ss{t               3-0  32,20
+OL,12,G 6 Koovee N - Classic N      3-9  31,46
+OL,13,G 7 Indians - Oilers          4-6  25,83
+OL,14,G14 IPK - RoKi                6-0 103,16
+OL,15,G15 K-Vantaa - Pyry           2-2  11,70
+OL,16,G16 Honka - Vilpas         89-102 821,35
+OL,17,G23 Unkari N - Saksa N      25-29  83,00
+OL,18,G 8 WP 35 - HIFK              2-5  25,59
+OL,19,G 9 Tappara - KalPa           1-1  24,45
+OL,20,G10 Frosinone - Lazio         2-6 367,81
+OL,21,G11 Ottawa - Chicago          1-5 118,98
+OL,22,G12 Baye.M~nc - Werd.Brem     2-0   8,76
+OL,23,G24 Norja N - Ranska N      28-28 113,12
+PN,48803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/10
+OL,2,K
+OL,3,CTULOSVETO
+OL,4,G17 Lecce - Inter             1-5  20,94
+OL,5,K
+OL,6,CMONIVETO
+OL,7,G 2 Liverpool - Bournemou     4-2
+OL,8,G   Crystal P - Sunderlan     1-0
+OL,9,G   Napoli - Fiorentina       1-1
+OL,10,G   1. voittoluokka             4 480,31
+OL,11,K
+OL,12,G 3 Anaheim - Vancouver       4-2
+OL,13,G   Colorado - NY Islande     5-3
+OL,14,G   1. voittoluokka               272,53
+OL,15,K
+OL,16,G 4 Ilves - KooKoo            0-3
+OL,17,G   K{rp{t - K-Espoo          2-2
+OL,18,G   1. voittoluokka             1 921,29
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48803
-SC,0003
-PS,C148
+PN,48804
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/10
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 5 Nordsjaelland - KuPS      5-1
@@ -69,22 +96,22 @@ OL,9,G 6 Edmonton - Dallas         5-1
 OL,10,G   Utah - Carolina           1-0
 OL,11,G   1. voittoluokka            21 647,19
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,13,G 7 Tappara - KalPa           1-1
+OL,14,G   HIFK - Lukko              5-4
+OL,15,G   JYP - [ss{t               3-0
+OL,16,G   Jukurit - Jokerit         4-5
+OL,17,G   2. voittoluokka            70 136,97
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48804
-SC,0004
-PS,C148
+PN,48805
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/10
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -107,74 +134,101 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 3 Otteluiden maalim{{r{t
-OL,5,G   A: New Jersey - Toronto
-OL,6,G   B: Edmonton - Dallas
-OL,7,G   C: Utah - Carolina
-OL,8,G   A: 3 3 maalia                1345.34
-OL,9,G   B: 6 6 maalia
-OL,10,G   C: 1 0-1 maalia
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 5 Puoliaika/lopputulos
-OL,14,G   A: Crystal P - Sunderland
-OL,15,G   B: Liverpool - Bournemouth
-OL,16,G   C: Napoli - Fiorentina
-OL,17,G   A: 1 1/1                      239.63
-OL,18,G   B: 1 1/1
-OL,19,G   C: 8 2/X
-OL,20,G   Poissa: -
-OL,21,K
-OL,22,K
-OL,23,K
 PN,48806
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/10
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 6 Otteluiden maalim{{r{t
-OL,5,G   A: Anaheim - Vancouver
-OL,6,G   B: Colorado - NY Islanders
-OL,7,G   C: Vegas - San Jose
-OL,8,G   A: 6 6 maalia                 343.22
-OL,9,G   B: 8 8 maalia
-OL,10,G   C: 6 6 maalia
+OL,4,G 7 Otteluiden maalim{{r{t
+OL,5,G   A: HIFK - Lukko
+OL,6,G   B: SaiPa - HPK
+OL,7,G   C: Jukurit - Jokerit
+OL,8,G   A: 9 9 maalia                6998.15
+OL,9,G   B: 4 4 maalia
+OL,10,G   C: 9 9 maalia
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 1 Otteluiden maalim{{r{t
-OL,14,G   A: Ilves - KooKoo
-OL,15,G   B: K{rp{t - K-Espoo
-OL,16,G   C: Ketter{ - JoKP
-OL,17,G   A: 3 3 maalia                 358.96
-OL,18,G   B: 4 4 maalia
-OL,19,G   C: 5 5 maalia
+OL,13,G 3 Otteluiden maalim{{r{t
+OL,14,G   A: New Jersey - Toronto
+OL,15,G   B: Edmonton - Dallas
+OL,16,G   C: Utah - Carolina
+OL,17,G   A: 3 3 maalia                1345.34
+OL,18,G   B: 6 6 maalia
+OL,19,G   C: 1 0-1 maalia
 OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
 PN,48807
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/10
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 5 Puoliaika/lopputulos
+OL,5,G   A: Crystal P - Sunderland
+OL,6,G   B: Liverpool - Bournemouth
+OL,7,G   C: Napoli - Fiorentina
+OL,8,G   A: 1 1/1                      239.63
+OL,9,G   B: 1 1/1
+OL,10,G   C: 8 2/X
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 6 Otteluiden maalim{{r{t
+OL,14,G   A: Anaheim - Vancouver
+OL,15,G   B: Colorado - NY Islanders
+OL,16,G   C: Vegas - San Jose
+OL,17,G   A: 6 6 maalia                 343.22
+OL,18,G   B: 8 8 maalia
+OL,19,G   C: 6 6 maalia
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/10
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 1 Otteluiden maalim{{r{t
+OL,5,G   A: Ilves - KooKoo
+OL,6,G   B: K{rp{t - K-Espoo
+OL,7,G   C: Ketter{ - JoKP
+OL,8,G   A: 3 3 maalia                 358.96
+OL,9,G   B: 4 4 maalia
+OL,10,G   C: 5 5 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,CSUPERTRIPLA
+OL,14,G 1 Yhdistetty, naiset, Ramsau
+OL,15,G   1: Voittaja
+OL,16,G   2: 2. sija
+OL,17,G   3: 3. sija
+OL,18,G   1: 2 Brabec Alexa             164.89
+OL,19,G   2: 13 Geraghty-Moat Tara
+OL,20,G   3: 1 Hagen Ida-Marie
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/10
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 1 Yhdistetty, naiset, Ramsau
+OL,4,G 2 Yhdistetty, miehet, Ramsau
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   1: 2 Brabec Alexa             164.89
-OL,9,G   2: 13 Geraghty-Moat Tara
-OL,10,G   3: 1 Hagen Ida-Marie
+OL,8,G   1: 1 Rettenegger Stefan       959.98
+OL,9,G   2: 13 Herola Ilkka
+OL,10,G   3: 4 Oftebra Einar Luraas
 OL,11,G   Poissa: -
 OL,12,K
 OL,13,G 3 Hiihto, miehet 10km (v), Trondheim,
@@ -185,6 +239,33 @@ OL,17,G   1: 14 Andersen Iver Tildhe   1249.71
 OL,18,G   2: 7 Hjelmeset Lars Agnar
 OL,19,G   3: 16 Muu 3. sija
 OL,20,G   Poissa: 12
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48810
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G10/10
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 2 Yhdistetty, naiset - Ramsau
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   Poissa: -
+OL,9,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

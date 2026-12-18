@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,87401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/4
 OL,2,Vj5$ F          F
@@ -25,7 +25,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D Kuukauden kuluttajasivut s. 870 >>>
 PN,87402
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Vj5$ CBlack Friday -tarjous?
@@ -50,7 +50,7 @@ OL,22, palvelut, vaikkei n{in saisi tapahtua.
 OL,23,F]D            Kuluttajainfo s. 861 >>>
 PN,87403
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Vj5$ CBlack Friday -tarjous?
@@ -73,7 +73,7 @@ OL,22,Koikeus.                           B>>>
 OL,23,F]D          Digitreenit s. 851-857 >>>
 PN,87404
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Vj5$ C...vinkit Black Friday -ostoksille
@@ -94,4 +94,31 @@ OL,18, asiamiehelle valvontavihjeen.
 OL,20,BLis{{:Fwww.kkv.fi/ajankohtaista/
 OL,21,Ftiedotteet/black-friday-tarjous-ei-
 OL,22,Faina-ole-sita-milta-nayttaa
+OL,23,F]D L{hde: Kilpailu- ja kuluttajavirasto
+PN,87405
+SC,0004
+PS,8140
+CT,8,T
+OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Vj5$ CMatkanj{rjest{j{ peruu matkan?
+OL,3,V*/%
+OL,4,G     Matkan peruuntumisen tai keskey-
+OL,5,G     tymisen uhatessa seuraa matkan-
+OL,6,Gj{rjest{j{n ja viranomaisten tiedotusta
+OL,7,Gja ota tarvittaessa yhteytt{
+OL,8,Gmatkanj{rjest{j{{n.
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,BLis{{:Fwww.kkv.fiC->GKuluttaja-asiatC->
+OL,17,GMatkustaminen ja majoituksetC->
+OL,18,GLuonnonkatastrofit ja matkustajan
+OL,19,Goikeudet
+OL,20,K
+OL,21,K
+OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D L{hde: Kilpailu- ja kuluttajavirasto

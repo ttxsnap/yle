@@ -1,55 +1,82 @@
 DE,Yle TV1 HD
 PN,26501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 1/2
+OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 1/3
 OL,2,K
-OL,3,BKoovee
-OL,4,F        Viitanen / Hietanen
-OL,5,GMurtonen    Laine P     Mustakoski
-OL,6,G     Happonen    Vallenius
-OL,7,FMukkala A   Palmroth    Pukero
-OL,8,F     Koskinen E  Ranne
-OL,9,GHaapaniemi  Kuusisto    Tervala
-OL,10,G     Lehtola     Taitto
-OL,11,FM{ki-Lahna  Syrj{nen    V{rr{nkivi
-OL,12,K
-OL,13,K
-OL,14,BClassic
-OL,15,F           Tulla / Saarinen
-OL,16,GVilenius    Koski       Purhonen
-OL,17,G     Woivalin    Pitk{kangas
-OL,18,FMittentag   Gauffin-kau Manninen
-OL,19,F     Lahti       Kotam{ki
-OL,20,GKainulainen Koivum{ki   Sikala
-OL,21,G     Mikkola     Rinta-Jaska
-OL,22,FKattilakosk Syrj{       Siiril{
+OL,3,GKoovee  - Classic B   3-9 (1-2,1-3,1-4)
+OL,4,K
+OL,5,F 3:11 0-1 Mittentag (Lahti)
+OL,6,B18:34 1-1 Happonen (Murtonen)
+OL,7,F19:14 1-2 Mikkola (Kainulainen)
+OL,8,F26:58 1-3 Koski (Purhonen)
+OL,9,F29:33 1-4 Pitk{kangas (Koski)
+OL,10,B33:22 2-4 Laine P (Mustakoski)
+OL,11,F33:35 2-5 Purhonen (Gauffin-kauste)
+OL,12,F44:13 2-6 Lahti (Vilenius)
+OL,13,F46:44 2-7 Purhonen (Kotam{ki)
+OL,14,F47:29 2-8 Kainulainen (Koivum{ki)
+OL,15,F51:57 2-9 Koski (Manninen)
+OL,16,B52:45 3-9 Happonen (Murtonen)
+OL,17,K
+OL,18,GMaalivahdit       Yleis|{: 135
+OL,19,BViitanen             8+ 6+ 8 = 22
+OL,20,FTulla                1+ 4+ 3 =  8
+OL,21,K
+OL,22,K
 OL,23,K
 PN,26502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 2/2
+OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 2/3
 OL,2,K
-OL,3,BFBC Loisto
-OL,4,F           Torvi / Karasova
-OL,5,GPyk{l{inen  Kaisti      Falkman
-OL,6,G     Gr|nblom    Hedman
-OL,7,FLahti       K{rki       Honkuri
-OL,8,F     Vahlman     Virtanen
-OL,9,GIsom{ki     J{lk|       Lehtil{
-OL,10,G     Kangas      Stigell
-OL,11,FLindberg    Eko K
-OL,12,F     Kangas
-OL,13,K
-OL,14,BNorthern Stars
-OL,15,F        Marttila / Pleisch
-OL,16,GSormunen A  Rautanen    Huovinen
-OL,17,G     Lepp{nen    It{nen
-OL,18,FH{stbacka   Puolakka    Kekkonen
-OL,19,F     Kalevo      Vasama
-OL,20,GHiltunen    M{llinen    Nylund
-OL,21,G     Kahilampi   J{rn
-OL,22,FTarkka
-OL,23,F     Korhonen
+OL,3,GLoisto  - Stars  B   13-2 (4-1,5-1,4-0)
+OL,4,K
+OL,5,B 4:12 1-0 K{rki (Honkuri)
+OL,6,B 4:54 2-0 Lahti (Honkuri)
+OL,7,B 9:27 3-0 Honkuri (Lahti)
+OL,8,F12:37 3-1 Sormunen A (It{nen)
+OL,9,B14:37 4-1 Lahti (Honkuri)
+OL,10,B21:39 5-1 K{rki (Vahlman)
+OL,11,B30:19 6-1 Lahti (Virtanen)
+OL,12,B30:23 7-1 Isom{ki (J{lk|)
+OL,13,F33:51 7-2 Nylund (J{rn)
+OL,14,Gjatkuu..
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,26503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 3/3
+OL,2,K
+OL,3,B36:49 8-2 Lehtil{ (Isom{ki)
+OL,4,B38:36 9-2 Vahlman (Honkuri)
+OL,5,B44:32 10-2 Honkuri (K{rki)
+OL,6,B45:26 11-2 Oma maali
+OL,7,B46:01 12-2 Hedman (Kaisti)
+OL,8,B49:09 13-2 Gr|nblom (Falkman)
+OL,9,K
+OL,10,GMaalivahdit       Yleis|{: 48
+OL,11,BTorvi                6+ 4+ 7 = 17
+OL,12,FMarttila             0+ 6+ 8 = 14
+OL,13,FPleisch              5+ 5+ 0 = 10
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

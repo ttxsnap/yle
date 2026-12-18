@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,85401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/4
 OL,2,Vj5$ F          F     Digitreenit
@@ -27,7 +27,7 @@ OL,22,GKolme s{{nt|{ seuraavilla sivuilla.
 OL,23,F]D    Digitreenit-hakemisto s. 851 >>>
 PN,85402
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Vj5$ CN{in tunnistat huijausviestin
@@ -54,7 +54,7 @@ OL,22,Gn{et, pit{{k| tietoja p{ivitt{{.
 OL,23,F]D    Digitreenit-hakemisto s. 851 >>>
 PN,85403
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Vj5$ CN{in tunnistat huijausviestin
@@ -81,7 +81,7 @@ OL,22,Gollakseen totta, se on huijaus.
 OL,23,F]D           Kuluttajasivut s. 870 >>>
 PN,85404
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Vj5$ CN{in tunnistat huijausviestin

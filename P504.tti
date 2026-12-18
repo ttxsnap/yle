@@ -1,9 +1,36 @@
 DE,Yle TV1 HD
 PN,50401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GKainuu              PERJANTAI  G 1/5
+OL,2,K
+OL,3,BV{hemm{n v{ke{, v{hemm{n kaupallisuutta
+OL,4,GDupe-matkailu voi tuoda Kainuuseen
+OL,5,Gkansainv{lisi{ matkailijoita, jotka
+OL,6,Ghaluavat halvempia hintoja ja v{hemm{n
+OL,7,Gruuhkaa. Lappimaisuus voi joillekin
+OL,8,Griitt{{.
+OL,9,FPariisista Vuokattiin saapuneet
+OL,10,Franskalaismatkailijat Sandrine Nesil ja
+OL,11,FLionel Petrescu nauttivat talvisesta
+OL,12,Fulkoilusta m{ntypuiden keskell{.
+OL,13,FSuomalaisittain ei varsinaisesti olla
+OL,14,Fmets{ss{, vaan golfkent{n ymp{rist|ss{
+OL,15,Fl{hell{ kylpyl{hotelli Katinkultaa.
+OL,16,FT{m{ kuitenkin riitt{{ ranskalaisille.
+OL,17,GPetrescu kuvailee ensivaikutelmaa
+OL,18,GVuokatista rauhoittavaksi ja
+OL,19,Grentouttavaksi.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKainuu              PERJANTAI  G 2/5
 OL,2,K
 OL,3,BT|rke{st{ raiskauksesta vankeustuomio
 OL,4,BKajaanissa - uhri oli alaik{inen
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDFLOh
-PN,50402
-SC,0002
-PS,C148
+PN,50403
+SC,0003
+PS,8140
 CT,8,T
-OL,1,D]GKainuu              PERJANTAI  G 2/5
+OL,1,D]GKainuu              PERJANTAI  G 3/5
 OL,2,K
 OL,3,BTerrafamen laaja lupahakemus n{ht{vill{
 OL,4,B- mielipiteit{ voi j{tt{{ helmikuun
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ld@AOh
-PN,50403
-SC,0003
-PS,C148
+PN,50404
+SC,0004
+PS,8140
 CT,8,T
-OL,1,D]GKainuu              PERJANTAI  G 3/5
+OL,1,D]GKainuu              PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKainuun hyvinvointialue sai hakemansa
 OL,4,Blis{ajan - yli 17 miljoonan euron
@@ -83,11 +110,11 @@ OL,21,G2027, 4,3 miljoonaa euroa vuonna 2028
 OL,22,Gja 6,5 miljoonaa euroa vuonna 2029.
 OL,23,K
 OL,26,@lDEJOh
-PN,50404
-SC,0004
-PS,C148
+PN,50405
+SC,0005
+PS,8140
 CT,8,T
-OL,1,D]GKainuu              TORSTAI    G 4/5
+OL,1,D]GKainuu              TORSTAI    G 5/5
 OL,2,K
 OL,3,BOpetus- ja kulttuuriministeri|lt{ 2,5
 OL,4,Bmiljoonaa euroa It{-Suomen
@@ -108,32 +135,5 @@ OL,18,Gvalmistelua. Ministeri| on lis{ksi
 OL,19,Gvarautunut 7,5 miljoonan euron
 OL,20,Glis{rahoitukseen seuraavien vuosien
 OL,21,Gaikana.
-OL,22,K
-OL,23,K
-PN,50405
-SC,0005
-PS,C148
-CT,8,T
-OL,1,D]GKainuu              TORSTAI    G 5/5
-OL,2,K
-OL,3,BKuhmo tavoittelee matkailusta 25
-OL,4,Bmiljoonaa euroa
-OL,5,GKuhmon kaupunki haluaa olla
-OL,6,Gomaleimainen ja kansainv{lisesti
-OL,7,Gkiinnostava luonnon, kulttuurin ja
-OL,8,Ghiljaisuuden matkailukohde.
-OL,9,FKuhmon kaupunki haluaa kasvattaa
-OL,10,Fmatkailutulojaan tulevina vuosina.
-OL,11,GKaupunginvaltuusto hyv{ksyi eilen
-OL,12,Gkeskiviikkona Kuhmon
-OL,13,Gmatkailustrategian, jonka tavoitteena
-OL,14,Gon nostaa Kuhmon v{lit|n matkailutulo
-OL,15,G25 miljoonaan euroon vuoteen 2029
-OL,16,Gmenness{. Viime vuonna summa oli 16,6
-OL,17,Gmiljoonaa euroa.
-OL,18,FKuhmon kaupunki tavoittelee my|s lis{{
-OL,19,Fvuodepaikkoja. Niit{ on t{ll{ hetkell{
-OL,20,Fnoin 540, ja majoituskapasiteettia on
-OL,21,Ftarkoitus kasvattaa 800 vuodepaikkaan.
 OL,22,K
 OL,23,K

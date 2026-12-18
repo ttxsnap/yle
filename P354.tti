@@ -1,63 +1,38 @@
 DE,Yle TV1 HD
 PN,35401
-SC,0001
-PS,C148
+SC,0000
+PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.15 Joulukalenteri: J{{t{v{
-OL,5,BseikkailuB(S)ET
-OL,6,G18/24. Velje{ ei voi pakastaa.
-OL,7,GPelastusretki saa odottamattoman
-OL,8,Gk{{nteen. Kuvailutulkattu. (U)
-OL,9,A---------------------------------------
-OL,10,BKlo 19.30 Er{tulillaET
-OL,11,GEvolla Onnin majaa viimeistell{{n ja
-OL,12,Gjuontajat ottavat toisistaan mittaa
-OL,13,Gmets{taitoradalla. L{hdet{{n hauen
-OL,14,Gt{kypyyntiin ja umpihankihiihtoon.
-OL,15,GPeltsill{ ja Jonilla on totuuden hetki
-OL,16,Gtoteutuuko unelma Lapin herkusta? (U)
-OL,17,K
+OL,4,BKlo 22.55 Blockfest 2026: Sara BeeET
+OL,5,GSara Bee esiintyi viime elokuussa
+OL,6,GBlockfestiss{. Kotimaisen rap- ja pop-
+OL,7,Gmusiikin kirkkaimmaksi {{neksi nousseen
+OL,8,Gartistin algerialais-suomalaiset juuret
+OL,9,Gn{kyv{t vahvasti h{nen musiikissaan.
+OL,10,A---------------------------------------
+OL,11,BKlo 23.41 BelzebubsA(7)ET
+OL,12,GKausi 1, 12/13. Viimeinen ehtoollinen.
+OL,13,GSl|th,perhe ja b{ndi p{{sev{t
+OL,14,Gturvallisesti Norjaan. B{ndin
+OL,15,Gtulevaisuus n{ytt{{ hetken kirkkaalta,
+OL,16,Gkunnes joku l|yt{{ positiivisen
+OL,17,Graskaustestin.
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,26,@udACo|
+FL,4FF,4FF,4FF,4FF,4FF,4FF
 PN,35402
-SC,0002
-PS,C148
+SC,0001
+PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.00 Simon Reeve villiss{
-OL,5,Bluonnossa
-OL,6,GKausi 1, 4/4. Kalahari. Kalaharin
-OL,7,Gautiomaassa Simonilla on edess{
-OL,8,Gkilometrikaupalla pusikkoa ja p|lisev{{
-OL,9,Gmaata. T{m{ valtava er{maa etel{isess{
-OL,10,GAfrikassa on yksi maapallon
-OL,11,Gkesytt|mimmist{ paikoista. (U)
-OL,12,K
-OL,13,A---------------------------------------
-OL,14,BKlo 21.01 ParatiisiA(12)ET
-OL,15,GK3, 5/6. Isien synnit. Suomesta alkanut
-OL,16,Grikostutkinta muuttuu yh{
-OL,17,Gvaarallisemmaksi edetess{{n syvemm{lle
-OL,18,Gkohti Kanariansaarten alamaailman
-OL,19,Gkivikovaa ydint{. (2023)(U)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
-PS,C148
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.55 ParatiisiA(12)ET
@@ -80,11 +55,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
-PS,C148
+PN,35403
+SC,0002
+PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 18.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.41 BelzebubsA(7)ET

@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,81101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/9
 OL,2,Vj5$ Q<,0     j       (h  (   `0 4
@@ -28,7 +28,7 @@ OL,22,Q    o}||!S"bdaaa&
 OL,23,V|||||||||||||||]DVapaa-aika 802 >>>
 PN,81102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
 OL,2,Vj5$ C       KASVISBORSSI
@@ -55,7 +55,7 @@ OL,22,Ckanssa.
 OL,23,F]D Teksti-TV:n joulukalenterit 830 >>>
 PN,81103
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
 OL,2,Vj5$C  KAHDEN KASVIKSEN TERRIINI
@@ -76,7 +76,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F] DOhje jatkuu seuraavalla sivulla >>>
 PN,81104
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
 OL,2,Vj5$  CKAHDEN KASVIKSEN TERRIINI
@@ -103,7 +103,7 @@ OL,22,GTarjoa terriini kastikkeen kanssa.
 OL,23,F] D         Ajatus p{iv{lle s. 895 >>>
 PN,81105
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
 OL,2,Vj5$  C  SUKLAAKAKKU JOULUKSI
@@ -128,7 +128,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D  Yle Teeman ohjelmat s. 359-360 >>>
 PN,81106
 SC,0006
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
 OL,2,Vj5$C    SUKLAAKAKKU JOULUKSI
@@ -155,7 +155,7 @@ OL,22,Gsuklaan hieman kovettua ennen tarjoilua
 OL,23,F]D            Joulupikselit s. 830 >>>
 PN,81107
 SC,0007
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
 OL,2,Vj5$C    RANSKALAISET PIPARIT
@@ -180,7 +180,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F] DOhje jatkuu seuraavalla sivulla >>>
 PN,81108
 SC,0008
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
 OL,2,Vj5$C    RANSKALAISET PIPARIT
@@ -200,7 +200,7 @@ OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]DUudet ruokavihjeet keskiviikkoisin >>
 PN,81109
 SC,0009
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
 OL,2,Vj5$C        MALTAN RIISI

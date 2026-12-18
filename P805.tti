@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,80501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/23
 OL,2,Vj5$CEMuseum of Teletext Art MUTA:
@@ -28,7 +28,7 @@ OL,22,Gspecific teletext visuality.
 OL,23,F]D         Intro in Finnish s. 806 >>>
 PN,80502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1, EMuseum of Teletext Art:        GG 2/23
 OL,2, E1979 FIRST EXCURSIONS IN TELETEXT
@@ -53,7 +53,7 @@ OL,22,K
 OL,23,G OSLO 1979
 PN,80503
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,    EMuseum of Teletext Art:     GG 3/23
 OL,2,    E1979 FIRST EXCURSIONS IN TELETEXT
@@ -80,7 +80,7 @@ OL,22,GStep 3  The teletext format:
 OL,23,G       FFILL IT UP!
 PN,80504
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,K                                 G 4/23
 OL,2,K
@@ -107,7 +107,7 @@ OL,22,The point of teletext.  a.boman march
 OL,23,1979
 PN,80505
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,W<,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/23
 OL,2,W5                                    j
@@ -134,7 +134,7 @@ OL,22,W######################################
 OL,23,G Teletext - open medium? a.boman 1979
 PN,80506
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,W j5j5j5j5j5j5j5j5j5j5jG 6/23
 OL,2,W |h4|h4|h4|h4|h4|h4|h4|h4|h4|h4|h4|h4
@@ -160,7 +160,7 @@ OL,21,W j5j5j5j5j5j5j5j5j5j5j5j5
 OL,23,G Fill it up! boman march 1979
 PN,80507
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG 7/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT
@@ -187,7 +187,7 @@ OL,22,FSUNRISE IN THE GREEN
 OL,23,GMorten Juvet, 1979
 PN,80508
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q  ]       \                     G 8/23
 OL,2,W       Q     
@@ -212,7 +212,7 @@ OL,20,R                      Q
 OL,23,GTeletext figure. a.boman march 1979
 PN,80509
 SC,0009
-PS,C248
+PS,8240
 CT,8,T
 OL,1,K                                 G 9/23
 OL,2,QH          
@@ -239,7 +239,7 @@ OL,22,G  1/1 tel.gr.  "jeg".  p.broenn 1979
 OL,23,K
 PN,80510
 SC,0010
-PS,C248
+PS,8240
 CT,8,T
 OL,1,W5                                G10/23
 OL,2,W5                                    j
@@ -266,7 +266,7 @@ OL,22,Regressive self-reference in teletext.
 OL,23,a.boman 1979
 PN,80511
 SC,0011
-PS,C248
+PS,8240
 CT,8,T
 OL,1,GOde to the green spring          G11/23
 OL,2,R]                                     \
@@ -293,7 +293,7 @@ OL,22,R]                                     \
 OL,23,R] Gm.juvet 1979                       \
 PN,80512
 SC,0012
-PS,C248
+PS,8240
 CT,8,T
 OL,1,TG12/23
 OL,2,T5
@@ -320,7 +320,7 @@ OL,22,R//////////////////////////////////////%
 OL,23,Gregen p.broenn 1979
 PN,80513
 SC,0013
-PS,C248
+PS,8240
 CT,8,T
 OL,1,TG13/23
 OL,2,T]                                     \
@@ -347,7 +347,7 @@ OL,22,R
 OL,23,Gsunrise in the green. m.juvet 1979
 PN,80514
 SC,0014
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG14/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT
@@ -373,7 +373,7 @@ OL,22,K
 OL,23,K
 PN,80515
 SC,0015
-PS,C248
+PS,8240
 CT,8,T
 OL,1,HGWords for the Day  1:           G15/23
 OL,2,K
@@ -400,7 +400,7 @@ OL,22,K
 OL,23,K
 PN,80516
 SC,0016
-PS,C248
+PS,8240
 CT,8,T
 OL,1,G Words for the Day  2:           G16/23
 OL,2,K
@@ -427,7 +427,7 @@ OL,22,G march 79 boman
 OL,23,K
 PN,80517
 SC,0017
-PS,C248
+PS,8240
 CT,8,T
 OL,1,K                                GG17/23
 OL,2, FTELETEXT ESSAY REPORT: WHAT IS IT?
@@ -454,7 +454,7 @@ OL,22,  then he tried to answer why.
 OL,23,                       Ca. boman 1979
 PN,80518
 SC,0018
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG18/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT
@@ -480,7 +480,7 @@ OL,23,Fmediaculture.projects*gmail.com
 OL,26,@DKVP`
 PN,80519
 SC,0019
-PS,C248
+PS,8240
 CT,8,T
 OL,1,CECUMENEGComputer music Arild     G19/23
 OL,2, Boman 1969: IN PRINCIPIO CREAVIT DEUS
@@ -507,7 +507,7 @@ OL,22,BPlay green notes in a basic octave
 OL,23,APlay red notes in the octave above
 PN,80520
 SC,0020
-PS,C248
+PS,8240
 CT,8,T
 OL,1,K                                GG20/23
 OL,2,BEXCURSIONS IN TELETEXT - RESULTS
@@ -534,7 +534,7 @@ OL,22,    of using teletext as tool/medium
 OL,23,K   in research and art communication.
 PN,80521
 SC,0021
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG21/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT
@@ -559,7 +559,7 @@ OL,21,FMAI VAN INGEN             BARTISTS >>>
 OL,23,F]D N{yttelyn intro suomeksi s. 806 >>>
 PN,80522
 SC,0022
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG22/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT
@@ -584,7 +584,7 @@ OL,22,Galgorithms in art.
 OL,23,                                   B>>>
 PN,80523
 SC,0023
-PS,C248
+PS,8240
 CT,8,T
 OL,1,EMuseum of Teletext Art:         GG23/23
 OL,2,E1979 FIRST EXCURSIONS IN TELETEXT

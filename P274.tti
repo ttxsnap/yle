@@ -1,13 +1,13 @@
 DE,Yle TV1 HD
 PN,27401
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 1/4
 OL,2,K
-OL,3,GToPo          11  9  2  937-678  18
-OL,4,GHBA           10  9  1  888-651  18
-OL,5,GEBT           12  9  3  987-896  18
+OL,3,GHBA           11 10  1  979-714  20
+OL,4,GEBT           13  9  4 1050-987  18
+OL,5,GToPo          11  9  2  937-678  18
 OL,6,GBC Nokia      11  6  5  823-869  12
 OL,7,GKouvottaret   11  6  5  853-856  12
 OL,8,GPeKa          12  6  6  863-887  12
@@ -28,12 +28,12 @@ OL,22,K
 OL,23,K
 PN,27402
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 2/4
 OL,2,K
 OL,3,Bpe 18.12.
-OL,4,GHBA          - EBT          Fklo 20.15
+OL,4,GHBA          - EBT          B91-63
 OL,5,K
 OL,6,Bla 19.12.
 OL,7,GPyrint|      - BC Nokia     Fklo 14.00
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,K
 PN,27403
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 3/4
 OL,2,K
@@ -69,11 +69,11 @@ OL,9,GAnnika Aarrejoki          TOP    21.4
 OL,10,GShaiguel McGruder         HON    21.0
 OL,11,GAyana Emmanuel            KOU    20.7
 OL,12,GKelly Moten               KOU    20.2
-OL,13,GEmili Melnikova           EBT    16.8
+OL,13,GEmili Melnikova           EBT    16.9
 OL,14,GMagdalene Agyei           TOP    16.5
 OL,15,GKenisha Williams          PYR    15.6
 OL,16,GCierra Walker             NOK    14.1
-OL,17,GAluel Machol              HBA    13.8
+OL,17,GAluel Machol              HBA    13.7
 OL,18,GMelannie Daley            PEK    13.3
 OL,19,GAnna Gardziella           HBA    13.2
 OL,20,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,27404
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 4/4
 OL,2,K
@@ -94,7 +94,7 @@ OL,7,GKelly Moten               KOU    10.8
 OL,8,GSilja Viita               VIM    10.6
 OL,9,GHenriikka V{h{uski        KOU     9.1
 OL,10,GBrianna Scott             NOK     8.8
-OL,11,GAluel Machol              HBA     8.5
+OL,11,GAluel Machol              HBA     8.7
 OL,12,GMagdalene Agyei           TOP     8.2
 OL,13,GLauren Carter             NOK     8.0
 OL,14,GSaana Kujala              PYR     8.0
@@ -102,7 +102,7 @@ OL,15,GAyana Emmanuel            KOU     7.8
 OL,16,GAnna Gardziella           HBA     7.6
 OL,17,GNakia Cheatham            VIM     7.3
 OL,18,GMelanie Hoyt              VIM     7.3
-OL,19,GElli Salovaara            EBT     6.8
+OL,19,GElli Salovaara            EBT     6.7
 OL,20,K
 OL,21,K
 OL,22,K

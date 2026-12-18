@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,24001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 1/4
 OL,2,K
@@ -10,15 +10,15 @@ OL,4,K
 OL,5,GVeiter{       10  9  0  1  81-21  18
 OL,6,GJPS           10  7  0  3  46-39  14
 OL,7,GBotnia         8  5  1  2  46-22  11
-OL,8,GAkilles        8  4  1  3  25-21   9
-OL,9,GNaruker{       6  4  0  2  24-21   8
-OL,10,GHIFK           7  3  2  2  26-24   8
+OL,8,GHIFK           8  4  2  2  31-26  10
+OL,9,GAkilles        8  4  1  3  25-21   9
+OL,10,GNaruker{       6  4  0  2  24-21   8
 OL,11,GKampparit      9  2  1  6  40-50   5
-OL,12,GWP 35          8  1  1  6  24-52   3
+OL,12,GWP 35          9  1  1  7  26-57   3
 OL,13,GOLS           10  0  0 10  30-92   0
 OL,14,K
 OL,15,Bpe 18.12.
-OL,16,GWP 35        - HIFK         Fklo 19.00
+OL,16,GWP 35        - HIFK         B2-5
 OL,17,Bla 19.12.
 OL,18,GNaruker{     - OLS          Fklo 15.00
 OL,19,GBotnia       - Akilles      Fklo 15.00
@@ -28,11 +28,11 @@ OL,22,K
 OL,23,B         Otteluseuranta s. 239
 PN,24002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 2/4
 OL,2,K
-OL,3,BPISTEP\RSSI 13.12.
+OL,3,BPISTEP\RSSI 18.12.
 OL,4,K
 OL,5,GLiimatainen TeroFVeiter{  B 22+ 17= 39
 OL,6,GNissinen Niko   FVeiter{  B  9+ 11= 20
@@ -40,22 +40,22 @@ OL,7,GHuotelin Simo   FKampparitB  8+ 10= 18
 OL,8,GNevalainen Nico FJPS      B 11+  6= 17
 OL,9,GSepp{nen Aleksi FVeiter{  B  8+  9= 17
 OL,10,GValtanen Niklas FOLS      B 11+  5= 16
-OL,11,GLiimatainen KaroFKampparitB  8+  7= 15
-OL,12,GHyv{rinen Veeti FVeiter{  B  8+  7= 15
-OL,13,GKokko Oskari    FKampparitB 11+  3= 14
-OL,14,GKumpuoja Markus FBotnia   B  8+  6= 14
-OL,15,GSimpura Paavo   FVeiter{  B 12+  1= 13
-OL,16,GAlho Joonatan   FJPS      B  9+  4= 13
-OL,17,GKivenjuuri LauriFHIFK     B  7+  5= 12
-OL,18,G[ik{s Samppa    FOLS      B  6+  5= 11
-OL,19,K
-OL,20,K
+OL,11,GKivenjuuri LauriFHIFK     B 10+  5= 15
+OL,12,GLiimatainen KaroFKampparitB  8+  7= 15
+OL,13,GHyv{rinen Veeti FVeiter{  B  8+  7= 15
+OL,14,GKokko Oskari    FKampparitB 11+  3= 14
+OL,15,GKumpuoja Markus FBotnia   B  8+  6= 14
+OL,16,GSimpura Paavo   FVeiter{  B 12+  1= 13
+OL,17,GAlho Joonatan   FJPS      B  9+  4= 13
+OL,18,GOjanen Aku      FHIFK     B  5+  7= 12
+OL,19,G[ik{s Samppa    FOLS      B  6+  5= 11
+OL,20,GHolopainen Juho FWP 35    B 10+  0= 10
 OL,21,K
 OL,22,K
 OL,23,K
 PN,24003
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 3/4
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,K
 OL,23,K
 PN,24004
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 4/4
 OL,2,K

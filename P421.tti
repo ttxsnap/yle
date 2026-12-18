@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,42101
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 1/5
 OL,2,K
@@ -21,14 +21,14 @@ OL,15,FLatuja aukiG4 km
 OL,16,K
 OL,17,CLuosto
 OL,18,GOffpiste 4, 99555 Luosto
-OL,19,Fp{ivitettyG16.12.
-OL,20,FRinteetG1
-OL,21,FHissitG2
-OL,22,FLatuja aukiG64 km
+OL,19,Fp{ivitettyG18.12.
+OL,20,FRinteetG2
+OL,21,FHissitG3
+OL,22,FLatuja aukiG85 km
 OL,23,K
 PN,42102
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 2/5
 OL,2,K
@@ -55,7 +55,7 @@ OL,22,FLatuja aukiG14 km
 OL,23,K
 PN,42103
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 3/5
 OL,2,K
@@ -82,7 +82,7 @@ OL,22,FLatuja aukiG25 km
 OL,23,K
 PN,42104
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 4/5
 OL,2,K
@@ -109,7 +109,7 @@ OL,22,FLatuja aukiG6 km
 OL,23,K
 PN,42105
 SC,0005
-PS,C148
+PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 5/5
 OL,2,K

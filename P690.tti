@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,69001
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DHOLLANNIN LIIGA       A]G      G 1/2
 OL,2,K
@@ -19,37 +19,37 @@ OL,13,GGA Eagles       16  5  5  6  27-37   20
 OL,14,GCambuur         16  5  4  7  32-35   19
 OL,15,GFC Utrecht      16  5  3  8  28-44   18
 OL,16,GPEC Zwolle      16  4  5  7  17-28   17
-OL,17,GSparta R        15  3  4  8  24-39   13
-OL,18,BTelstar         16  2  5  9  21-34   11
+OL,17,GTelstar         17  3  5  9  23-34   14
+OL,18,BSparta R        15  3  4  8  24-39   13
 OL,19,FADO Den Haag    15  2  4  9  19-32   10
-OL,20,FWillem II       16  1  5 10  14-43    8
+OL,20,FWillem II       17  1  5 11  14-45    8
 OL,21,K
 OL,22,K
 OL,23,K
 PN,69002
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DHOLLANNIN LIIGA       A]G      G 2/2
 OL,2,K
-OL,3,B18.12.
-OL,4, Telstar       - Willem II    F21.00
-OL,5,K
-OL,6,B19.12.
-OL,7, Excelsior     - AZ Alkmaar   F17.30
-OL,8, Fortuna       - Sparta R     F19.45
-OL,9, FC Utrecht    - SC HeerenveenF22.00
-OL,10,K
-OL,11,B20.12.
-OL,12, NEC Nijmegen  - ADO Den Haag F13.15
-OL,13, Cambuur       - FC Groningen F15.30
-OL,14, Feyenoord     - FC Twente    F15.30
-OL,15, GA Eagles     - Ajax         F17.45
-OL,16, PSV Eindhoven - PEC Zwolle   F21.00
+OL,3,B19.12.
+OL,4, Excelsior     - AZ Alkmaar   F17.30
+OL,5, Fortuna       - Sparta R     F19.45
+OL,6, FC Utrecht    - SC HeerenveenF22.00
+OL,7,K
+OL,8,B20.12.
+OL,9, NEC Nijmegen  - ADO Den Haag F13.15
+OL,10, Cambuur       - FC Groningen F15.30
+OL,11, Feyenoord     - FC Twente    F15.30
+OL,12, GA Eagles     - Ajax         F17.45
+OL,13, PSV Eindhoven - PEC Zwolle   F21.00
+OL,14,K
+OL,15,B08.01.
+OL,16, FC Twente     - Fortuna      F21.00
 OL,17,K
-OL,18,B08.01.
-OL,19, FC Twente     - Fortuna      F21.00
-OL,20,K
-OL,21,B09.01.
-OL,22, Sparta R      - Excelsior    F17.30
-OL,23, PEC Zwolle    - FC Utrecht   F19.45
+OL,18,B09.01.
+OL,19, Sparta R      - Excelsior    F17.30
+OL,20, PEC Zwolle    - FC Utrecht   F19.45
+OL,21, Willem II     - Ajax         F21.00
+OL,22, AZ Alkmaar    - SC HeerenveenF22.00
+OL,23,K

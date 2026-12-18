@@ -1,7 +1,7 @@
 DE,Yle TV1 HD
 PN,31501
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/3
 OL,2,A]CTV1     C]A    Sunnuntai 20.12.
@@ -28,7 +28,7 @@ OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31502
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/3
 OL,2,A]CTV1     C]A    Sunnuntai 20.12.
@@ -55,7 +55,7 @@ OL,22,K
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,31503
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/3
 OL,2,A]CTV1     C]A    Sunnuntai 20.12.

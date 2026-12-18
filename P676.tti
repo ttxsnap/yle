@@ -1,18 +1,18 @@
 DE,Yle TV1 HD
 PN,67601
 SC,0001
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 1/4
 OL,2,K
 OL,3,BMiddlesbrough   21 12  6  3  40-24   42
 OL,4,BWolverhampton   21 12  6  3  37-21   42
-OL,5,FStoke           21 13  2  6  29-22   41
-OL,6,FWest Bromwich   21 11  6  4  32-20   39
+OL,5,FWest Bromwich   22 12  6  4  34-20   42
+OL,6,FStoke           21 13  2  6  29-22   41
 OL,7,FBirmingham      21 10  6  5  37-24   36
 OL,8,FSwansea         21 10  4  7  34-27   34
 OL,9,FSouthampton     21 10  6  5  37-25   32
-OL,10,FSheffield U     21  8  8  5  33-24   32
+OL,10,FSheffield U     22  8  8  6  33-26   32
 OL,11,GQPR             21  8  8  5  30-24   32
 OL,12,GWest Ham        21  8  7  6  42-28   31
 OL,13,GBolton          21  9  3  9  32-37   30
@@ -28,7 +28,7 @@ OL,22,K
 OL,23,K
 PN,67602
 SC,0002
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 2/4
 OL,2,K
@@ -55,25 +55,25 @@ OL,22,K
 OL,23,K
 PN,67603
 SC,0003
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 3/4
 OL,2,K
-OL,3,B18.12.
-OL,4, West Bromwich - Sheffield U  F22.00
-OL,5,K
-OL,6,B19.12.
-OL,7, Birmingham    - West Ham     F14.30
-OL,8, Bristol City  - Cardiff      F14.30
-OL,9, Millwall      - Charlton     F14.30
-OL,10, Swansea       - Preston      F14.30
-OL,11, Watford       - Bolton       F14.30
-OL,12, Burnley       - Stoke        F17.00
-OL,13, Derby         - Lincoln City F17.00
-OL,14, Middlesbrough - Portsmouth   F17.00
-OL,15, Norwich       - WolverhamptonF17.00
-OL,16, Southampton   - Blackburn    F17.00
-OL,17, Wrexham       - QPR          F17.00
+OL,3,B19.12.
+OL,4, Birmingham    - West Ham     F14.30
+OL,5, Bristol City  - Cardiff      F14.30
+OL,6, Millwall      - Charlton     F14.30
+OL,7, Swansea       - Preston      F14.30
+OL,8, Watford       - Bolton       F14.30
+OL,9, Burnley       - Stoke        F17.00
+OL,10, Derby         - Lincoln City F17.00
+OL,11, Middlesbrough - Portsmouth   F17.00
+OL,12, Norwich       - WolverhamptonF17.00
+OL,13, Southampton   - Blackburn    F17.00
+OL,14, Wrexham       - QPR          F17.00
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
@@ -82,11 +82,11 @@ OL,22,K
 OL,23,K
 PN,67604
 SC,0004
-PS,C148
+PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 4/4
 OL,2,K
-OL,3,BMAALIP\RSSI 13.12.
+OL,3,BMAALIP\RSSI 18.12.
 OL,4,K
 OL,5,GWill Lankshear              MID    16
 OL,6,FJack Moylan                 CAC    15
