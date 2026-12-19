@@ -1,23 +1,132 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         Pe 18.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Club Millennium
-OL,5,GModernia nostalgiaa. Toimittajana on
-OL,6,GJuha Pulli. Diskoluuri on auki 24/7
-OL,7,Gnumerossa 044 421 6200 - biisitoiveet
-OL,8,G{{niviestill{ ja s{ken|ivill{
-OL,9,Gperusteluilla, kiitos!
-OL,10,A---------------------------------------
-OL,11,BKlo 23.02 Club Millennium
-OL,12,GModernia nostalgiaa. Toimittajana on
-OL,13,GJuha Pulli. Diskoluuri on auki 24/7
-OL,14,Gnumerossa 044 421 6200 - biisitoiveet
-OL,15,G{{niviestill{ ja s{ken|ivill{
-OL,16,Gperusteluilla, kiitos!
+OL,4,BKlo 06.03 Valoon p{in
+OL,5,GKiireet|n ja lempe{ musiikkihetki
+OL,6,Gviikonloppuun. Juontajana on Markus
+OL,7,GTurunen.
+OL,8,A---------------------------------------
+OL,9,BKlo 07.03 Onnen s{vel
+OL,10,GIlahduta yst{v{{, rakasta tai l{heist{
+OL,11,Gl{hett{m{ll{ onnittelut Onnen s{vel -
+OL,12,Gohjelmaan. Juontajana on Paavo H{iki|.
+OL,13,Fyle.fi/onnensavelG
+OL,14,A---------------------------------------
+OL,15,BKlo 07.53 Onnen s{vel
+OL,16,GIlahduta yst{v{{, rakasta tai l{heist{
+OL,17,Gl{hett{m{ll{ onnittelut Onnen s{vel -
+OL,18,Gohjelmaan.Fyle.fi/onnensavelG
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 08.05 Onnen s{vel
+OL,5,GIlahduta yst{v{{, rakasta tai l{heist{
+OL,6,Gl{hett{m{ll{ onnittelut Onnen s{vel -
+OL,7,Gohjelmaan. Juontajana on Paavo H{iki|.
+OL,8,Fyle.fi/onnensavelG
+OL,9,A---------------------------------------
+OL,10,BKlo 10.03 Lauantaina
+OL,11,GReetta Arvila
+OL,12,A---------------------------------------
+OL,13,BKlo 11.02 Lauantaina
+OL,14,GReetta Arvila
+OL,15,A---------------------------------------
+OL,16,BKlo 13.02 Levylautakunta
+OL,17,GUusia joululauluja kuuntelemassa
+OL,18,Glaulajat Heidi Beth, Waltteri Torikka
+OL,19,Gja J:P. Lepp{luoto. Puheenjohtajana
+OL,20,GToni Laaksonen.
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.02 Radio Suomen Viikonloppu
+OL,5,GMiia Krause
+OL,6,A---------------------------------------
+OL,7,BKlo 15.02 Entisten nuorten s{vellahja
+OL,8,GJuontajana on Jyri Kataja-Rahko. ENS
+OL,9,G(v{li) oma toive tai haaste 16149 (0,40
+OL,10,Ge).Fyle.fi/ensG
+OL,11,A---------------------------------------
+OL,12,BKlo 16.10 Entisten nuorten s{vellahja
+OL,13,GJuontajana on Jyri Kataja-Rahko. ENS
+OL,14,G(v{li) oma toive tai haaste 16149 (0,40
+OL,15,Ge).Fyle.fi/ensG
+OL,16,A---------------------------------------
+OL,17,BKlo 18.02 Sekahaku - Jenna B}geberg
+OL,18,GRautaisannos tanssittavan
+OL,19,Giskelm{musiikin yst{ville.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.05 Toni Laaksosen
+OL,5,BLauantaitanssit
+OL,6,GT{ll{ tanssilattialla on tilaa
+OL,7,Gkaikille! Toni Laaksonen tarjoilee
+OL,8,Gkattauksen jalan alle menev{{
+OL,9,Gmenomusiikkia meilt{ ja maailmalta -
+OL,10,Gilman vuosirajotteita.
+OL,11,A---------------------------------------
+OL,12,BKlo 20.03 Toni Laaksosen
+OL,13,BLauantaitanssit
+OL,14,GT{ll{ tanssilattialla on tilaa
+OL,15,Gkaikille! Toni Laaksonen tarjoilee
+OL,16,Gkattauksen jalan alle menev{{
+OL,17,Gmenomusiikkia meilt{ ja maailmalta -
+OL,18,Gilman vuosirajotteita.
+OL,19,A---------------------------------------
+OL,20,BKlo 21.12 Radio Suomen Ilta
+OL,21,GHanna Kataja-Rahko
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.05 Menomesta
+OL,5,GSuomen p|yd{ll{tanssittavin radio-
+OL,6,Gohjelma. Juontajana on Anna Ker{nen.
+OL,7,A---------------------------------------
+OL,8,BKlo 23.02 Menomesta
+OL,9,GSuomen p|yd{ll{tanssittavin radio-
+OL,10,Gohjelma. Juontajana on Anna Ker{nen.
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +134,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,23 +1,78 @@
 DE,Yle TV1 HD
-PN,77600
-SC,0000
+PN,77601
+SC,0001
 PS,8140
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
-OL,2,Wj5$B]DYle Teema & Fem    Fredag 18.12.
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 22.50 F|rbannelsen KaneA(7)
-OL,5,GNorrmannen Ryan Wiik har beslutat att
-OL,6,Grevolutionera hela filmindustrin genom
-OL,7,Gatt skaffa en filmstudio och spela in
-OL,8,G18 filmer om }ret, men det f|rflutna
-OL,9,Ghotar hans dr|m. (Norge/Danmark/Finland
-OL,10,G2026) (R)
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,BKl. 19.00 Jul hos Mette Blomsterberg
+OL,5,G3/3. Denna g}ng bakar Mette en
+OL,6,Gk|rsb{rsostkaka och honungspepparkakor
+OL,7,Gsom man kan anv{nda som placeringskort
+OL,8,Gvid julbordet. Dessutom tillverkar hon
+OL,9,Gen vacker dekoration av {pplen och
+OL,10,Gmossa. (R)
+OL,11,A---------------------------------------
+OL,12,BKl. 20.00 Modeutmaningen
+OL,13,G5/6. Hur kan man |vertr{ffa sig sj{lv i
+OL,14,Gmodev{rlden? Sofia Ilmonen skapar
+OL,15,Gexklusivt mode med hj{lp av moduler.
+OL,16,GStilen har v{ckt dubier, men Sofia har
+OL,17,Ghittat ett eget uttryck med sin design
+OL,18,Goch n}tt en f|rtjust kundkrets.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 20.27 Modeutmaningen
+OL,5,G6/6. Slow fashion. Jonathan Ingberg
+OL,6,Gtalar om slow fashion och utmanar
+OL,7,Gsnabbmodet. I sin design anv{nder han
+OL,8,Gnaturmaterial. Det blir diskussion om
+OL,9,Ginhemskt arbete och produkternas pris,
+OL,10,Goch den inhemska kl{dbranschen.
+OL,11,A---------------------------------------
+OL,12,BKl. 21.00 Bio Klassiker: Ombytta roller
+OL,13,A(7)
+OL,14,GEn komedi om tv} stenrika br|der som
+OL,15,Gtvingar en b|rshaj p} Wall Street och
+OL,16,Gen slug gatubluffare att byta liv med
+OL,17,Gvarandra. S: Eddie Murphy, Dan Aykroyd,
+OL,18,GJamie Lee Curtis. R: John Landis.
+OL,19,G(Trading Places, USA 1983)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 22.51 Ny film: UnderdogA(7)
+OL,5,GEn experimentell dokument{r i
+OL,6,Gess{format om hundars och m{nniskors
+OL,7,Gliv ihop. Regi: Marjo Levlin (Finland
+OL,8,G2024)
+OL,9,A---------------------------------------
+OL,10,BKl. 23.25 Quincy Jones, musikman
+OL,11,GEtt personportr{tt av musikproducenten
+OL,12,GQuincy Jones, k{nd bl.a. som producent
+OL,13,Gf|r Michael Jacksons hitalbum. Den
+OL,14,Gm}ngsidige Jones b|rjade sin karri{r
+OL,15,Gsom jazzmusiker p} 50-talet och var
+OL,16,Gverksam {ven som filmkomposit|r. (R)
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,5 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

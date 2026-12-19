@@ -1,30 +1,82 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 18.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.30 Taru Sormusten herrasta:
-OL,5,BMahtisormuksetA(12)
-OL,6,GKausi 2, 6/8. Miss{ h{n on? Celebrimbor
-OL,7,Gjatkaa sormusten taontaa autuaan
-OL,8,Gtiet{m{tt|m{n{ ulkopuolisesta
-OL,9,Gmaailmasta. Muukalainen kadottaa
-OL,10,Gyst{v{ns{. Galadrielin henki on Adarin
-OL,11,Gk{siss{, millainen kohtalo h{nt{
-OL,12,Godottaa?
-OL,13,A---------------------------------------
-OL,14,BKlo 23.40 Kuolema auringossaA(12)ET
-OL,15,GSuomalainen nuori kuolee Espanjan
-OL,16,Gaurinkorannikolla huumeisiin ja is{
-OL,17,Gl{htee etsim{{n vastauksia tytt{rens{
-OL,18,Gkuolemaan. Helpottaako suru, jos
-OL,19,Gtapahtumista saa tiet{{ enemm{n? O:
-OL,20,GMarja Kurikka. (2019) (U)
+OL,4,BKlo 18.15 Juuret lumessa
+OL,5,G1/4. Kylm{kylv|n aika. Puutarhat
+OL,6,Guinuvat monimetrisen lumipeitteen alla,
+OL,7,Gmutta kes{n viljelyksi{ suunnitellaan
+OL,8,Gja valmistellaan jo. Lopulta
+OL,9,Gensimm{iset kev{tkukat nousevat ja
+OL,10,Gvehreys lis{{ntyy valon mukana.
+OL,11,A---------------------------------------
+OL,12,BKlo 18.44 Varislintujen salatut el{m{t
+OL,13,ET
+OL,14,GVarislintujen salatut el{m{t -
+OL,15,Gdokumentti kertoo {lykk{{st{ ja
+OL,16,Gsopeutumiskykyisest{ linturyhm{st{,
+OL,17,Gjonka el{m{ on paljon monimuotoisempaa
+OL,18,Gkuin arkinen ensivaikutelma antaa
+OL,19,Gymm{rt{{. Ohjaus: Petri Merta (Suomi
+OL,20,G2026)
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.33 BergeracA(12)
+OL,5,GKausi 2, 6/6. Ei en{{
+OL,6,Gsalaisuuksia. Ansassa ja
+OL,7,Gep{toivoisena Bergerac joutuu
+OL,8,Gneuvottelemaan henkens{ puolesta
+OL,9,Gsamalla kun kokoaa mieless{{n yhteen
+OL,10,Gtapahtumien kulkua. Mit{ on
+OL,11,Gtapahtumassa Nigelin ja Charlien
+OL,12,Gv{lill{?
+OL,13,A---------------------------------------
+OL,14,BKlo 21.00 El{m{ni BiisiET
+OL,15,GJazzista nautitaan erikoisjaksossa,
+OL,16,Gjossa tuttu El{m{ni Biisin -orkesteri
+OL,17,Gvaihtuu 14-henkiseen big bandiin!
+OL,18,GVieraina Aili Ikonen, Matti Nives,
+OL,19,GMatti Pikkuj{ms{, Sirpa K{hk|nen ja
+OL,20,GJukka Perko. Katja St}hl juontaa.
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.30 M/S RomanticA(12)ET
+OL,5,G4/4. Yritt{j{ l|yt{{ rakkauden laivan
+OL,6,Gspeed dating -leikist{. Risteilyis{nn{n
+OL,7,Gpinna katkeaa lopullisesti. Kaiken
+OL,8,Gkatkaisee s{hk|katkos, ja alus
+OL,9,Gajelehtii pime{n{, |isell{ merell{. KK:
+OL,10,GJani Volanen, Tommi Korpela. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 23.31 Roy GraceA(16)
+OL,13,GKausi 6, 3/4. Merkityksellinen el{m{.
+OL,14,GKaupungin vuokrataloilla tapetaan
+OL,15,Gnuorukainen. Toisaalla paljastuu raaka
+OL,16,Gry|st|sarja. Gracen tiimi jakaantuu
+OL,17,Gkahtia, ja hiljalleen juttujen v{lilt{
+OL,18,Gl|ytyy erikoinen yhteys.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

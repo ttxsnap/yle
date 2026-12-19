@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/3
-OL,2,A]CTV1     C]A    Sunnuntai 20.12.
+OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GVarislintujen salatut el{m{tETBA
-OL,5, 07.50GPerjantai-dokkari: Meit{ h{vett{{
-OL,6,      Gkerj{t{BA
-OL,7, 08.00GPrisma: Dinosaurusten j{ljill{
+OL,4, 07.00GHistoria: Amerikan vallankumous
+OL,5,      G(12)BA
+OL,6, 08.00GYle Uutiset 8.00ETFA
+OL,7, 08.05GPrisma: Dinosaurusten j{ljill{
 OL,8,      G(7)ETBA
-OL,9, 08.50GKoko Suomen viikkoFA
-OL,10, 09.10GFlinkkil{ & Kellom{kiBA
-OL,11, 10.00GJumalanpalvelusETFA
-OL,12, 11.05GLivet - suomenruotsalaisia
-OL,13,      GtarinoitaBA
-OL,14, 11.15GTuhkimotarinoita: Py|r{tuolista
-OL,15,      GhuipulleETBA
-OL,16, 12.05GTuntematon perillinenBA
-OL,17, 13.05GUnelmakotiBA
-OL,18, 14.05GAkuutti: Pakkomielle seksiinG(12)
-OL,19,      ETBA
-OL,20, 14.40GOuto historiaG(12)ETBA
-OL,21, 15.30GToivola - Land of HopeETBA
+OL,9, 08.54GHiljaa, hiljaaETBA
+OL,10, 09.00GYle Uutiset 9.00ETFA
+OL,11, 09.05GKaipuu maalleBA
+OL,12, 09.25GAnna laulu lahjaksi: Jouluy|
+OL,13,      Gjuhlay|ET
+OL,14, 09.30GPuoli seitsem{n irtiETBA
+OL,15, 10.00GYle Uutiset 10.00ETFA
+OL,16, 10.05GLa Promesa - Salaisuuksien
+OL,17,      GkartanoG(7)BA
+OL,18, 11.01GJumalanpalvelusETFA
+OL,19, 12.00GEgenlandETBA
+OL,20, 12.30GRikoksen aakkosetG(12)BA
+OL,21,K
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31502
@@ -31,44 +31,44 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/3
-OL,2,A]CTV1     C]A    Sunnuntai 20.12.
+OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 16.19GVillen keitti| 30 minuutissaETBA
-OL,5, 16.50GNovosti YleFA
-OL,6, 16.55GYle Uutiset viittomakielell{FA
-OL,7, 17.00GYle Uutiset 17.00ETFA
-OL,8, 17.10GPikkukaupungin poliisiG(12)BA
-OL,9, 17.56GStr|ms|n joulukalenteriFA
-OL,10, 18.00GYle Uutiset 18.00ETFA
-OL,11, 18.10GUrheiluruutuFA
-OL,12, 18.15GEr{nk{vij{tETBA
-OL,13, 18.45GFokusG(12)ETBA
-OL,14, 19.10GFokusG(12)ETBA
-OL,15, 19.40GTonttuBA
-OL,16, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,17, 20.29GYle Uutiset 20.30ETFA
-OL,18, 20.45GUrheiluruutuFA
-OL,19, 21.00GToive-elokuva: Akseli ja Elina
-OL,20,      G(12)ETBAC>358
-OL,21, 23.11GLinnamurhatG(12)BA
-OL,22,K
+OL,4, 13.25GNukkekauppias ja kaunis Lilith
+OL,5,      G(S)ETC>357
+OL,6, 14.35GViipurin henkiETBA
+OL,7, 15.00GKadonneet perij{tBA
+OL,8, 16.00GSuomen historian myytit:
+OL,9,      GTalvisotaET
+OL,10, 16.45GYle Uutiset selkosuomeksiFA
+OL,11, 16.50GNovosti YleFA
+OL,12, 16.55GYle Uutiset viittomakielell{FA
+OL,13, 17.00GYle Uutiset 17.00ETFA
+OL,14, 17.10GJoulukaupan mysteeritG(7)FA
+OL,15, 17.51GStr|ms|n joulukalenteriFA
+OL,16, 18.00GYle Uutiset 18.00ETFA
+OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,18, 18.30GPeltsin toinen luontoETBA
+OL,19, 19.00GVihdoinkin joulu Str|ms|ss{BA
+OL,20, 20.00GMuisti: Kuka keksi Afrikan T{hden
+OL,21,      ET
+OL,22, 20.29GYle Uutiset 20.30ETFA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,31503
 SC,0003
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/3
-OL,2,A]CTV1     C]A    Sunnuntai 20.12.
+OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 19.40GTonttuBA
-OL,5, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,6, 20.29GYle Uutiset 20.30ETFA
-OL,7, 20.45GUrheiluruutuFA
-OL,8, 21.00GToive-elokuva: Akseli ja Elina
-OL,9,      G(12)ETBAC>358
-OL,10, 23.11GLinnamurhatG(12)BA
-OL,11, 00.02GUlkolinja: Eurooppa valmistautuu
-OL,12,      GsotaanG(7)ETBA
+OL,4, 19.00GVihdoinkin joulu Str|ms|ss{BA
+OL,5, 20.00GMuisti: Kuka keksi Afrikan T{hden
+OL,6,      ET
+OL,7, 20.29GYle Uutiset 20.30ETFA
+OL,8, 20.55GUrheiluruutuFA
+OL,9, 21.00GA-studioETFA
+OL,10, 21.36GHulluus kyl{ss{ETBA
+OL,11, 23.10GLe bureau, vakoojaverkostoG(7)
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K

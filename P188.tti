@@ -3,27 +3,26 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|          18.12. klo 23.55
+OL,2,D]GP|rssis{hk|          19.12. klo 05.55
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
-OL,4,BHinta nytF2,51 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF3,36 snt/kWh
+OL,4,BHinta nytF2,39 snt/kWhB(sis. ALV:n)
+OL,5,BKeskihinta nytF2,36 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
-OL,7,G00F 11,81G12F  9,60G00F  2,70G12F  4,21
-OL,8,G01F 11,95G13F  7,94G01F  2,89G13F  3,96
-OL,9,G02F  9,09G14F  7,61G02F  2,38G14F  4,37
-OL,10,G03F  7,71G15F  8,40G03F  2,26G15F  5,53
-OL,11,G04F  7,69G16F  8,73G04F  2,13G16F  6,84
-OL,12,G05F  7,72G17F  8,16G05F  2,36G17F  7,71
-OL,13,G06F  8,79G18F  7,37G06F  2,39G18F  7,97
-OL,14,G07F 10,50G19F  6,73G07F  2,23G19F  7,77
-OL,15,G08F 11,68G20F  5,50G08F  2,51G20F  7,56
-OL,16,G09F 13,56G21F  3,91G09F  2,99G21F  7,58
-OL,17,G10F 11,43G22F  3,97G10F  3,37G22F  7,71
-OL,18,G11F 10,37G23F  3,36G11F  3,84G23F  7,85
+OL,7,G00F  2,70G12F  4,21G00F  7,58G12F   -
+OL,8,G01F  2,89G13F  3,96G01F   -  G13F   -
+OL,9,G02F  2,38G14F  4,37G02F   -  G14F   -
+OL,10,G03F  2,26G15F  5,53G03F   -  G15F   -
+OL,11,G04F  2,13G16F  6,84G04F   -  G16F   -
+OL,12,G05F  2,36G17F  7,71G05F   -  G17F   -
+OL,13,G06F  2,39G18F  7,97G06F   -  G18F   -
+OL,14,G07F  2,23G19F  7,77G07F   -  G19F   -
+OL,15,G08F  2,51G20F  7,56G08F   -  G20F   -
+OL,16,G09F  2,99G21F  7,58G09F   -  G21F   -
+OL,17,G10F  3,37G22F  7,71G10F   -  G22F   -
+OL,18,G11F  3,84G23F  7,85G11F   -  G23F   -
 OL,19,K
-OL,20,GKuluvan p{iv{n keskihintaF       8,48
-OL,21,GHuomisen keskihintaF             4,63
-OL,22,G7  vrk:n keskihintaF             13,81
-OL,23,G28 vrk:n keskihintaF             10,48
-OL,26,@
+OL,20,GKuluvan p{iv{n keskihintaF       4,63
+OL,21,GHuomisen keskihintaF                -
+OL,22,G7  vrk:n keskihintaF             13,54
+OL,23,G28 vrk:n keskihintaF             10,53
 FL,6FF,6FF,6FF,6FF,6FF,6FF

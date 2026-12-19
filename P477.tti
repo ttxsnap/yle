@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 1/10
+OL,1,D]G         VOITTAJAVETO 5        G 1/9
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/10
+OL,1,D]G         SUPERTRIPLA 1         G 2/9
 OL,2,K
 OL,3,BM     Yhdistetty, naiset - Ramsau
 OL,5,K
@@ -55,7 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/10
+OL,1,D]G         SUPERTRIPLA 3         G 3/9
 OL,2,K
 OL,3,BM     Yhdistetty, miehet - Ramsau
 OL,5,K
@@ -81,7 +81,7 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 4/10
+OL,1,D]G         SUPERTRIPLA 4         G 4/9
 OL,2,K
 OL,3,BM     M{kihyppy naiset - Engelberg
 OL,5,K
@@ -107,7 +107,7 @@ PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 5/10
+OL,1,D]G         SUPERTRIPLA 5         G 5/9
 OL,2,K
 OL,3,BM     M{kihyppy miehet - Engelberg
 OL,5,K
@@ -133,7 +133,7 @@ PN,47706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 6/10
+OL,1,D]G         P[IV[N TRIO 1         G 6/9
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -159,7 +159,7 @@ PN,47707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 7/10
+OL,1,D]G         P[IV[N TRIO 2         G 7/9
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -185,7 +185,7 @@ PN,47708
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 8/10
+OL,1,D]G         P[IV[N TRIO 3         G 8/9
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -211,33 +211,7 @@ PN,47709
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G 9/10
-OL,2,K
-OL,3,BM        Otteluiden maalim{{r{t
-OL,5,K
-OL,6,Bkilpailu 1: Minnesota - Anaheim
-OL,7,Bkilpailu 2: Colorado - Carolina
-OL,8,Bkilpailu 3: Vegas - NY Islanders
-OL,9,K
-OL,10,G 1 0-1 maalia
-OL,11,G 2 2 maalia
-OL,12,G 3 3 maalia
-OL,13,G 4 4 maalia
-OL,14,G 5 5 maalia
-OL,15,G 6 6 maalia
-OL,16,G 7 7 maalia
-OL,17,G 8 8 maalia
-OL,18,G 9 9 maalia
-OL,19,G10 10 maalia
-OL,20,G11 11 maalia
-OL,21,G12 12 maalia tai yli
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 19.12. klo 03.00.
-PN,47710
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G10/10
+OL,1,D]G         P[IV[N TRIO 6         G 9/9
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

@@ -1,23 +1,78 @@
 DE,Yle TV1 HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]AYle Teema & Fem         Pe 18.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,2,Qj5$S]AYle Teema & Fem         La 19.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.50 Morgan Kanen kirousA(7)
-OL,5,GNorjalainen Ryan Wiik on p{{tt{nyt
-OL,6,Gmullistaa koko elokuvateollisuuden
-OL,7,Ghankkimalla studion ja kuvaamalla 18
-OL,8,Gelokuvaa vuosittain, mutta menneisyys
-OL,9,Guhkaa h{nen unelmaansa.
-OL,10,G(Norja/Tanska/Suomi 2026) (U)
-OL,11,K
+OL,4,BKlo 19.00 Metten joulu
+OL,5,G3/3. T{n{{n Mette leipoo
+OL,6,Gkirsikkajuustokakun ja
+OL,7,Ghunajapiparkakkuja, joita voi k{ytt{{
+OL,8,Gjoulup|yd{ss{ paikkakortteina. Lis{ksi
+OL,9,Gvalmistetaan kauniita p|yt{koristeita
+OL,10,Gomenista ja sammalista. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 20.00 MuotihaasteET
+OL,13,G5/6. Miten ylitt{{ itsens{
+OL,14,Gmuotimaailmassa? Sofia Ilmonen luo
+OL,15,Ghuippumuotia moduuleilla. Tyyli on
+OL,16,Gher{tt{nyt ep{ilyksi{ onnistumisesta,
+OL,17,Gmutta Sofia on l|yt{nyt vaatteilleen
+OL,18,Gainutlaatuisen ilmeen ja ihastuneen
+OL,19,Gyleis|n.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,2,Qj5$S]AYle Teema & Fem         La 19.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.27 MuotihaasteET
+OL,5,G6/6. Slow Fashion. Jonathan Ingberg
+OL,6,Gpuhuu slow fashionista ja haastaa
+OL,7,Gpikamuodin rytmin. H{n k{ytt{{ ty|ss{{n
+OL,8,Gluonnonmateriaaleja. Jaksossa
+OL,9,Gk{sitell{{n kotimaisen ty|n ja tuotteen
+OL,10,Ghintaa ja pohditaan vaatetusalan
+OL,11,Gl{pimurtoa.
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,13,A---------------------------------------
+OL,14,BKlo 21.00 Kino Klassikko: Vaihtokaupat
+OL,15,A(7)
+OL,16,GKomediaklassikossa upporikkaat
+OL,17,Gveljekset pakottavat hyv{tapaisen
+OL,18,Gjohtajasukulaisensa ja velmun
+OL,19,Gkatuhuijarin vaihtamaan el{m{ns{. N:
+OL,20,GEddie Murphy, Dan Aykroyd, Jamie Lee
+OL,21,GCurtis. O: John Landis. (Trading
+OL,22,GPlaces, USA 1983)
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Qj5$S]AYle Teema & Fem         La 19.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.51 Uusi Kino: UnderdogA(7)ET
+OL,5,GKokeellinen esseemuotoinen dokumentti
+OL,6,Gkoirien ja ihmisten yhteiselosta.
+OL,7,GOhjaus Marjo Levlin (Suomi 2024)
+OL,8,A---------------------------------------
+OL,9,BKlo 23.25 Quincy Jones, musiikkimies
+OL,10,GHenkil|kuvadokumentti musiikkituottaja
+OL,11,GQuincy Jonesista, joka tunnetaan mm.
+OL,12,GMichael Jacksonin menestyslevyjen
+OL,13,Gtuottajana. Jones aloitti
+OL,14,Gjazzmuusikkona 50-luvulla ja
+OL,15,Gty|skenteli my|hemmin pitk{{n mm.
+OL,16,Gelokuvas{velt{j{n{. (U)
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,5 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

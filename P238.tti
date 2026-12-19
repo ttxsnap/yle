@@ -17,7 +17,7 @@ OL,11,GCutter Gauthier    ANA 35 29+13=42  - 3
 OL,12,GJason Robertson    DAL 33 18+24=42  +17
 OL,13,BMikko Rantanen     DAL 33 17+25=42  +12
 OL,14,GJack Eichel        VGK 35 13+29=42  - 5
-OL,15,FTim Stutzle        OTT 36 19+22=41  +11
+OL,15,FTim Stutzle        OTT 37 19+22=41  +10
 OL,16,FMark Scheifele     WPG 36 13+28=41  +12
 OL,17,GMatthew Tkachuk    FLA 33  8+32=40  + 2
 OL,18,FMatthew Boldy      MIN 36 16+23=39  +26
@@ -41,10 +41,10 @@ OL,8,FKaapo Kakko        SEA 33  7+15=22  + 1
 OL,9,GMiro Heiskanen     DAL 28  7+14=21  + 6
 OL,10,FAnton Lundell      FLA 34 10+ 8=18  - 4
 OL,11,FKasperi Kapanen    EDM 37  7+11=18    0
-OL,12,GMatias Maccelli    NYI 25  4+11=15  + 1
-OL,13,FArttu Hyry         DAL 33  7+ 6=13  + 2
-OL,14,FErik Haula         LAK 32  6+ 7=13  - 1
-OL,15,FTeuvo Ter{v{inen   CHI 30  5+ 8=13  - 6
+OL,12,GTeuvo Ter{v{inen   CHI 31  6+ 9=15  - 5
+OL,13,GMatias Maccelli    NYI 25  4+11=15  + 1
+OL,14,FArttu Hyry         DAL 33  7+ 6=13  + 2
+OL,15,FErik Haula         LAK 32  6+ 7=13  - 1
 OL,16,GJesperi Kotkaniemi CAR 25  5+ 7=12  + 9
 OL,17,FEetu Luostarinen   FLA 35  6+ 5=11  + 2
 OL,18,FJoel Armia         LAK 32  4+ 7=11  + 3
@@ -65,7 +65,7 @@ OL,5,FAleksanteri Kaskim STL 25  2+ 5=7   + 5
 OL,6,GRasmus Ristolainen PHI 20  3+ 3=6   + 4
 OL,7,GOlli M{{tt{        MIN 20  1+ 5=6   +11
 OL,8,FEsa Lindell        DAL 28  1+ 4=5   + 9
-OL,9,FNikolas Matinpalo  OTT 33  1+ 4=5   +10
+OL,9,FNikolas Matinpalo  OTT 34  1+ 4=5   +11
 OL,10,GJoel Kiviranta     DAL 25  3+ 1=4   + 2
 OL,11,GJuuso V{lim{ki     CAR 10  3+ 1=4   + 7
 OL,12,FMikael Pyyhti{     CBJ 11  1+ 2=3   + 2
@@ -88,7 +88,7 @@ OL,1,D]GNHL-MAALIVAHDIT       B]D      D 4/4
 OL,2,K
 OL,3,B                      BOT   T%   PMK
 OL,4,K
-OL,5,GLinus Ullmark      OTT 21  93,2  1,66
+OL,5,GLinus Ullmark      OTT 22  92,8  1,77
 OL,6,GMichael DiPietro   BOS 11  92,3  2,20
 OL,7,GJoel Hofer         STL 26  91,8  2,43
 OL,8,GIlya Sorokin       NYI 24  91,7  2,43

@@ -9,23 +9,23 @@ OL,3,BMETROPOLITAN-DIVISIOONA
 OL,4,K
 OL,5,FCarolina     34 23  3  3  5 138- 70  55
 OL,6,FNew Jersey   35 20  6  0  9 143- 98  52
-OL,7,FNY Rangers   35 17  1  2 15  99-108  38
+OL,7,FNY Rangers   36 17  1  2 16 100-113  38
 OL,8,GNY Islanders 34 11  4  7 12  98- 99  37
 OL,9,GWashington   32 16  2  0 14 116-107  36
-OL,10,GPhiladelphia 36 11  2  6 17  96-116  32
-OL,11,GColumbus     33  8  7  1 17  87-106  31
-OL,12,GPittsburgh   35  7  7  3 18 107-119  31
+OL,10,GPhiladelphia 37 12  2  6 17 101-118  34
+OL,11,GPittsburgh   36  7  8  3 18 112-123  33
+OL,12,GColumbus     33  8  7  1 17  87-106  31
 OL,13,K
 OL,14,BATLANTIN DIVISIOONA
 OL,15,K
 OL,16,FOttawa       37 19  3  5 10 117-102  49
 OL,17,FFlorida      35 17  3  5 10 115-101  45
 OL,18,FTampa Bay    34 16  3  4 11 108-104  42
-OL,19,GMontreal     35 12  5  6 12 101-104  40
+OL,19,GMontreal     36 12  5  7 12 104-108  41
 OL,20,GBoston       34 14  5  1 14 118-105  39
-OL,21,GBuffalo      34 11  5  5 13 108-113  37
+OL,21,GBuffalo      35 11  6  5 13 112-116  39
 OL,22,GToronto      36 10  2  6 18 104-119  30
-OL,23,GDetroit      34 10  2  5 17  89-106  29
+OL,23,GDetroit      35 10  2  5 18  91-111  29
 PN,23702
 SC,0002
 PS,8140
@@ -34,11 +34,11 @@ OL,1,D]GNHL/L[NSI (84 OTTELUA)B]D      D 2/3
 OL,2,K
 OL,3,BKESKINEN DIVISIOONA
 OL,4,K
-OL,5,FMinnesota    36 20  3  6  7 126- 92  52
+OL,5,FMinnesota    37 21  3  6  7 129- 94  54
 OL,6,FColorado     34 18  3  4  9 131- 94  46
 OL,7,FUtah         37 14  6  4 13 121-122  44
-OL,8,GDallas       33 14  6  2 11 101- 88  42
-OL,9,GNashville    34 13  4  7 10 110-105  41
+OL,8,GNashville    35 14  4  7 10 115-106  43
+OL,9,GDallas       33 14  6  2 11 101- 88  42
 OL,10,GSt. Louis    36 15  3  4 14 118-119  40
 OL,11,GWinnipeg     36 13  4  5 14 111-114  39
 OL,12,GChicago      35 10  3  2 20  88-133  28
@@ -47,9 +47,9 @@ OL,14,BTYYNENMEREN DIVISIOONA
 OL,15,K
 OL,16,FEdmonton     37 19  6  4  8 135-101  54
 OL,17,FVegas        35 16  3  8  8 122-107  46
-OL,18,FAnaheim      36 15  2  3 16 133-134  37
+OL,18,FAnaheim      37 15  2  3 17 135-137  37
 OL,19,GSan Jose     38  8  9  3 18 110-145  37
-OL,20,GSeattle      33 12  3  5 13 112-118  35
+OL,20,GSeattle      34 12  3  6 13 116-123  36
 OL,21,GCalgary      36 13  1  4 18  91-129  32
 OL,22,GLos Angeles  32  9  5  2 16  94-103  30
 OL,23,GVancouver    37  4  3  2 28  96-162  16
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
 OL,3,B19.12.
-OL,4, NY Rangers    - Nashville     F02.00
-OL,5, Philadelphia  - Detroit       F02.00
-OL,6, Pittsburgh    - Seattle       F02.00
-OL,7, Buffalo       - Montreal      F02.30
-OL,8, Minnesota     - Anaheim       F03.00
-OL,9, Colorado      - Carolina      F04.00
-OL,10, Vegas         - NY Islanders  F05.00
-OL,11, New Jersey    - Boston        F19.00
-OL,12, Florida       - Calgary       F20.00
-OL,13, Edmonton      - Utah          F22.30
-OL,14,K
-OL,15,B20.12.
-OL,16, Columbus      - Los Angeles   F02.00
-OL,17, Washington    - St. Louis     F02.00
-OL,18, Toronto       - Tampa Bay     F02.00
-OL,19, Minnesota     - Montreal      F02.00
-OL,20, Winnipeg      - Dallas        F02.00
-OL,21, Vancouver     - San Jose      F05.00
-OL,22, Chicago       - Ottawa        F15.00
-OL,23, Boston        - Philadelphia  F20.00
+OL,4, New Jersey    - Boston        F19.00
+OL,5, Florida       - Calgary       F20.00
+OL,6, Edmonton      - Utah          F22.30
+OL,7,K
+OL,8,B20.12.
+OL,9, Columbus      - Los Angeles   F02.00
+OL,10, Washington    - St. Louis     F02.00
+OL,11, Toronto       - Tampa Bay     F02.00
+OL,12, Minnesota     - Montreal      F02.00
+OL,13, Winnipeg      - Dallas        F02.00
+OL,14, Vancouver     - San Jose      F05.00
+OL,15, Chicago       - Ottawa        F15.00
+OL,16, Boston        - Philadelphia  F20.00
+OL,17,K
+OL,18,B21.12.
+OL,19, Detroit       - Tampa Bay     F00.00
+OL,20, Winnipeg      - Dallas        F00.00
+OL,21, Buffalo       - Los Angeles   F01.00
+OL,22, New Jersey    - Nashville     F02.00
+OL,23, NY Islanders  - NY Rangers    F02.00

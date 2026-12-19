@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B23.40 Kuolema auringossa (12)
-OL,3,G       07.00 Anne ja Anders Euroopassa
-OL,4,G       08.00 Yle Uutiset 8.00
-OL,5,G       08.05 Prisma: L{{kkeet|n hyvinvo
-OL,6,G TV2  B23.41 Belzebubs (12)
-OL,7,G       06.20 Meid{n maamme - V}rt land
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 19.12.
-OL,10,G TeemaB22.50 Morgan Kanen kirous (7)
-OL,11,G Fem   07.50 BUU-klubben
-OL,12,G       08.11 Lumiunelmia (7)
-OL,13,G       08.25 Kes{jumppaa Sofian kanssa
-OL,14,G MTV3 B23.05 Elokuva: Kuninkaan mies: M
-OL,15,G       01.30 Rikospaikka
-OL,16,G 4    B23.55 Erikoisjoukot
-OL,17,G       00.55 Uusi el{m{ Floridassa
-OL,18,G SUB  B23.00 Elokuva: H{jyt
-OL,19,G       01.00 Siskoni on noita
-OL,20,G Jim  B23.15 Kuppilat kuntoon, Gordon R
-OL,21,G       00.15 Alaskan j{{lentokentt{
-OL,22,G Ava  B23.35 Murha paratiisissa
-OL,23,G       00.30 The Revenge Club
+OL,2,G TV1  B07.00 Anne ja Anders Euroopassa
+OL,3,G       08.00 Yle Uutiset 8.00
+OL,4,G       08.05 Prisma: L{{kkeet|n hyvinvo
+OL,5,G       08.51 Egenlandin matkakohteet
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 19.12.
+OL,9,G       06.53 Pikku Kakkonen pienimmille
+OL,10,G TeemaB07.50 BUU-klubben
+OL,11,G Fem   08.11 Lumiunelmia (7)
+OL,12,G       08.25 Kes{jumppaa Sofian kanssa
+OL,13,G       08.46 Joulukonsertti Eva Weel Sk
+OL,14,G MTV3 B06.30 Muumilaakson tarinoita
+OL,15,G       06.55 Muumilaakson tarinoita
+OL,16,G 4    B06.00 Bing ja yst{v{t
+OL,17,G       06.15 Muumilaakson tarinoita
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.00 Ava, Riko ja Teo
+OL,20,G Jim  B09.00 Suomen huutokauppakeisari
+OL,21,G       10.00 Jaksa paremmin
+OL,22,G Ava  B03.20 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30800
-SC,0000
+PN,30801
+SC,0001
 PS,8140
-OL,1,F]G        B]                   D   1/1
-OL,2,F]DSUB     B]DD   Perjantai 18.12.
+CT,8,T
+OL,1,F]G        B]                   D D 1/2
+OL,2,F]DSUB     B]DD   Lauantai 19.12.
 OL,3,V#########^R############################
-OL,4,G18.40GThe Joulukalenteri
-OL,5,G19.00GSuurmestari UK
-OL,6,G20.00GPit{{k| olla huolissaan?
-OL,7,G21.00GElokuva: A Day to Die
-OL,8,G23.00GElokuva: H{jyt
-OL,9,G01.00GSiskoni on noita
-OL,10,G01.45GPit{{k| olla huolissaan?
-OL,11,G02.35GStadi vs. Lande
-OL,12,G03.20GStadi vs. Lande
-OL,13,K
-OL,14,K
+OL,4,G06.00GMTV s{{kamera
+OL,5,G07.00GAva, Riko ja Teo
+OL,6,G07.05GAva, Riko ja Teo
+OL,7,G07.15GMuumilaakson tarinoita
+OL,8,G07.40GMuumilaakson tarinoita
+OL,9,G08.05GLucky Luken uudet seikkailut
+OL,10,G08.30GSuurmestari
+OL,11,G09.25GSuurmestari
+OL,12,G10.15GPit{{k| olla huolissaan?
+OL,13,G11.05GJarkko Tammisen maailma
+OL,14,G11.30GT{m{ on t{m{
+OL,15,G12.25GJay Lenon autotalli
+OL,16,G13.15GLiikennepoliisit UK
+OL,17,G14.10GLiikennepoliisit UK
+OL,18,G15.05GJulkkisten tietotoimisto
+OL,19,G15.30GScore: Game Tour
+OL,20,G16.05GRace Across The World Suomi
+OL,21,G17.25GSuomalainen menestysresepti
+OL,22,G18.20GPilanp{iten
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,F]G        B]                   D D 2/2
+OL,2,F]DSUB     B]DD   Lauantai 19.12.
+OL,3,V#########^R############################
+OL,4,G18.35GThe Joulukalenteri
+OL,5,G18.55GBob's Burgers
+OL,6,G19.25GVinti|t Total Remix
+OL,7,G20.00GAlone - yksin er{maassa
+OL,8,G21.00GElokuva: Hudson Hawk - varkaista
+OL,9,G     Gp
+OL,10,G22.55GElokuva: Vendetta
+OL,11,G00.45GSiskoni on noita
+OL,12,G01.30GSanansaattajat
+OL,13,G02.15GPit{{k| olla huolissaan?
+OL,14,G03.05GStadi vs. Lande
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,F]D    TV-ohjelmien hakemisto s.D300

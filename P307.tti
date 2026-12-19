@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Perjantai 18.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Lauantai 19.12.
 OL,3,W#########^U############################
-OL,4,G18.10GVaatekaapin vallankumous
-OL,5,G19.10GAmazing Race Suomi
-OL,6,G20.55GTulossa: Elisa Viihde -
-OL,7,G     Galkuper{issarja Kylm{{n kadonneet
-OL,8,G21.00GTapahtui Vegasissa (12)
-OL,9,G23.05GTulossa: Syke
-OL,10,G23.10GRemppa vai muutto Uusi-Seelanti
-OL,11,G00.10GRemppa vai muutto Uusi-Seelanti
-OL,12,G01.10GPetolliset
-OL,13,G02.40GPetolliset
+OL,4,G09.00GHuvila & Huussi
+OL,5,G10.00GHuvila & Huussi
+OL,6,G11.00GMichelin-kokkien keitti|iss{
+OL,7,G12.00GMichelin-kokkien keitti|iss{
+OL,8,G13.00GAmisp{iv{kirjat
+OL,9,G13.30GAmisp{iv{kirjat
+OL,10,G14.00GVaatekaapin vallankumous
+OL,11,G15.00GKiinteist|veljekset: Kohti
+OL,12,G     Gunelmakotia
+OL,13,G16.00GKiinteist|veljekset: Kohti
+OL,14,G     Gunelmakotia
+OL,15,G17.00GRemppa vai muutto Uusi-Seelanti
+OL,16,G18.00GRemppa vai muutto Uusi-Seelanti
+OL,17,G19.00GHuvila & Huussi
+OL,18,G20.00GRemppa vai muutto Suomi
+OL,19,G21.00GTulossa: Syke
+OL,20,G21.05GVain el{m{{: Joulu
+OL,21,G22.35GSelviytyj{t Suomi
+OL,22,G00.40GVaatekaapin vallankumous
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Lauantai 19.12.
+OL,3,W#########^U############################
+OL,4,G18.00GRemppa vai muutto Uusi-Seelanti
+OL,5,G19.00GHuvila & Huussi
+OL,6,G20.00GRemppa vai muutto Suomi
+OL,7,G21.00GTulossa: Syke
+OL,8,G21.05GVain el{m{{: Joulu
+OL,9,G22.35GSelviytyj{t Suomi
+OL,10,G00.40GVaatekaapin vallankumous
+OL,11,G01.40GPetolliset
+OL,12,G03.10GRemppa vai muutto Uusi-Seelanti
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

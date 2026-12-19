@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,30600
+PN,30601
 SC,0000
 PS,8140
+CT,8,T
 OL,1,C]         D]                   F   1/1
 OL,2,C]DAva     D]F    Perjantai 18.12.
 OL,3,S#########^T############################
@@ -28,3 +29,57 @@ OL,23,C]    DTV-ohjelmien hakemisto s.D300
 OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30602
+SC,0001
+PS,8140
+CT,8,T
+OL,1,C]         D]                   F G 1/2
+OL,2,C]DAva     D]F    Lauantai 19.12.
+OL,3,S#########^T############################
+OL,4,G06.00GMTV Uutiset Live
+OL,5,G06.40GKotoisa
+OL,6,G07.30GKotoisa
+OL,7,G08.25GSalatut el{m{t
+OL,8,G08.45GSalatut el{m{t
+OL,9,G09.15GSalatut el{m{t
+OL,10,G09.40GSalatut el{m{t
+OL,11,G10.05GRakkaat Maajussit
+OL,12,G10.25GKartanoiden kunnostajat
+OL,13,G11.20GKartanoiden kunnostajat
+OL,14,G12.10GSuomalainen menestysresepti
+OL,15,G12.50GSuomalainen menestysresepti
+OL,16,G13.40GUnelma-asunto auringon alta
+OL,17,G14.35GUnelma-asunto auringon alta
+OL,18,G15.40GMurhaklubi ratkaisee
+OL,19,G16.40GSunnuntailounas
+OL,20,G17.10GSunnuntailounas
+OL,21,G17.35GRakkaat Maajussit
+OL,22,G18.20GMurhamysteeri merell{
+OL,23,C]    DTV-ohjelmien hakemisto s.D300
+PN,30603
+SC,0002
+PS,8140
+CT,8,T
+OL,1,C]         D]                   F G 2/2
+OL,2,C]DAva     D]F    Lauantai 19.12.
+OL,3,S#########^T############################
+OL,4,G18.20GMurhamysteeri merell{
+OL,5,G19.20GElokuva: Kirje jouluksi
+OL,6,G21.00GElokuva: Beck: Huone 302 (27)
+OL,7,G22.50GThe Revenge Club
+OL,8,G23.45GMurha paratiisissa
+OL,9,G00.40GThe British Airways Killer
+OL,10,G01.35GThe British Airways Killer
+OL,11,G02.30GHymy{!
+OL,12,G03.15GMTV Uutiset Live
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]    DTV-ohjelmien hakemisto s.D300

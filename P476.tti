@@ -3,88 +3,61 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/10
+OL,1,D]G          P[IV[N VEDOT         G 1/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 01.58           sivuilla 480,481
-OL,5,G19 NY Rangers - Nashville, J{{kiekko
+OL,4,Fla klo 13.13           sivuilla 480,481
+OL,5,G13 K-Espoo N - HPK N, J{{kiekko
 OL,6,K
-OL,7,Fla klo 02.28
-OL,8,G20 BOS Celtics - UTA Jazz, Koripallo
+OL,7,Fla klo 14.28
+OL,8,G14 Brentford - Newcastle U, Jalkapallo
 OL,9,K
-OL,10,Fla klo 03.58
-OL,11,G21 Colorado - Carolina, J{{kiekko
-OL,12,CBonusrahaa - 3 000 e lis{t{{n
-OL,13,Cjakosummaan.
-OL,14,K
-OL,15,K
-OL,16,Fla klo 04.58
-OL,17,G22 Vegas - NY Islanders, J{{kiekko
-OL,18,K
-OL,19,Fla klo 13.13
-OL,20,G13 K-Espoo N - HPK N, J{{kiekko
-OL,21,K
-OL,22,Fla klo 14.28
-OL,23,G14 Brentford - Newcastle U, Jalkapallo
+OL,10,Fla klo 14.58
+OL,11,G15 SSRA N - SB-Pro N, Salibandy
+OL,12,G16 Botnia - Akilles, J{{pallo
+OL,13,K
+OL,14,Fla klo 15.58
+OL,15,G17 SIF - HIFK, K{sipallo
+OL,16,K
+OL,17,Fla klo 16.58
+OL,18,G 1 [ss{t - K-Espoo, J{{kiekko
+OL,19,G 2 Sport - K{rp{t, J{{kiekko
+OL,20,G 3 HPK - HIFK, J{{kiekko
+OL,21,G 5 Lukko - Ilves, J{{kiekko
+OL,22,G 6 KooKoo - Pelicans, J{{kiekko
+OL,23,G 7 KalPa - Tappara, J{{kiekko
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/10
+OL,1,D]G          P[IV[N VEDOT         G 2/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 14.58           sivuilla 480,481
-OL,5,G15 SSRA N - SB-Pro N, Salibandy
-OL,6,G16 Botnia - Akilles, J{{pallo
-OL,7,K
-OL,8,Fla klo 15.58
-OL,9,G17 SIF - HIFK, K{sipallo
-OL,10,K
-OL,11,Fla klo 16.58
-OL,12,G 1 [ss{t - K-Espoo, J{{kiekko
-OL,13,G 2 Sport - K{rp{t, J{{kiekko
-OL,14,G 3 HPK - HIFK, J{{kiekko
-OL,15,G 5 Lukko - Ilves, J{{kiekko
-OL,16,G 6 KooKoo - Pelicans, J{{kiekko
-OL,17,G 7 KalPa - Tappara, J{{kiekko
+OL,4,Fla klo 18.58           sivuilla 480,481
+OL,5,G 8 New Jersey - Boston, J{{kiekko
+OL,6,K
+OL,7,Fla klo 19.28
+OL,8,G 9 Liverpool - Tottenham, Jalkapallo
+OL,9,K
+OL,10,Fla klo 19.58
+OL,11,G10 Florida - Calgary, J{{kiekko
+OL,12,K
+OL,13,Fla klo 21.43
+OL,14,G11 Roma - Juventus, Jalkapallo
+OL,15,K
+OL,16,Fla klo 21.58
+OL,17,G12 Barcelona - Real Sociedad, Jalkapall
 OL,18,K
-OL,19,Fla klo 18.58
-OL,20,G 8 New Jersey - Boston, J{{kiekko
+OL,19,Fsu klo 14.58
+OL,20,G 4 Jokerit - SaiPa, J{{kiekko
 OL,21,K
-OL,22,Fla klo 19.28
-OL,23,G 9 Liverpool - Tottenham, Jalkapallo
+OL,22,K
+OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/10
-OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 19.58           sivuilla 480,481
-OL,5,G10 Florida - Calgary, J{{kiekko
-OL,6,K
-OL,7,Fla klo 21.43
-OL,8,G11 Roma - Juventus, Jalkapallo
-OL,9,K
-OL,10,Fla klo 21.58
-OL,11,G12 Barcelona - Real Sociedad, Jalkapall
-OL,12,K
-OL,13,Fsu klo 14.58
-OL,14,G 4 Jokerit - SaiPa, J{{kiekko
-OL,15,K
-OL,16,CMONIVETO              F     kertoimet
-OL,17,Fla klo 02.58                sivulla 482
-OL,18,G 9 NHL-Moniveto
-OL,19,G    Minnesota - Anaheim
-OL,20,G    Colorado - Carolina
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/10
+OL,1,D]G          P[IV[N VEDOT         G 3/8
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fla klo 14.28                sivulla 482
@@ -107,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/10
+OL,1,D]G          P[IV[N VEDOT         G 4/8
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fla klo 19.28                sivulla 482
@@ -134,11 +107,11 @@ OL,20,G    Chicago - Ottawa
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47606
-SC,0006
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/10
+OL,1,D]G          P[IV[N VEDOT         G 5/8
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fsu klo 15.58                sivulla 482
@@ -161,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47607
-SC,0007
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/10
+OL,1,D]G          P[IV[N VEDOT         G 6/8
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -188,11 +161,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47608
-SC,0008
+PN,47607
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/10
+OL,1,D]G          P[IV[N VEDOT         G 7/8
 OL,2,K
 OL,3,CSUPERTRIPLA           F     kertoimet
 OL,4,Fla klo 10.00                sivulla 485
@@ -215,11 +188,11 @@ OL,20,G    Osasuna - Villarreal
 OL,21,G    RB Leipzig - Bor. Dortmund
 OL,22,K
 OL,23,K
-PN,47609
-SC,0009
+PN,47608
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 9/10
+OL,1,D]G          P[IV[N VEDOT         G 8/8
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fla klo 21.45                sivulla 487
@@ -228,44 +201,17 @@ OL,6,G    Roma - Juventus
 OL,7,G    Barcelona - Real Sociedad
 OL,8,G    FC Utrecht - SC Heerenveen
 OL,9,K
-OL,10,Fla klo 03.00
-OL,11,G 5 Otteluiden maalim{{r{t
-OL,12,G    Minnesota - Anaheim
-OL,13,G    Colorado - Carolina
-OL,14,G    Vegas - NY Islanders
+OL,10,Fla klo 17.00
+OL,11,G 3 Otteluiden maalim{{r{t
+OL,12,G    Lukko - Ilves
+OL,13,G    [ss{t - K-Espoo
+OL,14,G    KalPa - Tappara
 OL,15,K
-OL,16,Fla klo 17.00
-OL,17,G 3 Otteluiden maalim{{r{t
-OL,18,G    Lukko - Ilves
-OL,19,G    [ss{t - K-Espoo
-OL,20,G    KalPa - Tappara
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47610
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G10/10
-OL,2,K
-OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fsu klo 15.00                sivulla 487
-OL,5,G 6 Otteluiden maalim{{r{t
-OL,6,G    Jokerit - SaiPa
-OL,7,G    Chicago - Ottawa
-OL,8,G    Boston - Philadelphia
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,16,Fsu klo 15.00
+OL,17,G 6 Otteluiden maalim{{r{t
+OL,18,G    Jokerit - SaiPa
+OL,19,G    Chicago - Ottawa
+OL,20,G    Boston - Philadelphia
 OL,21,K
 OL,22,K
 OL,23,K

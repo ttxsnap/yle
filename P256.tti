@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 2/4
 OL,2,K
-OL,3,Bpe 18.12.
-OL,4,GVantaa Ducks - Kuortane     B3-0
-OL,5,K
-OL,6,Bla 19.12.
-OL,7,GHuki JKL     - Lempo-Volley Fklo 15.30
-OL,8,GIsku         - Jankko       Fklo 16.00
-OL,9,GPuMa         - Kiisto       Fklo 17.00
-OL,10,K
-OL,11,Bsu 20.12.
-OL,12,GOsVa         - Sampo        Fklo 14.00
-OL,13,GVantaa Ducks - Kiisto       Fklo 14.00
-OL,14,GIsku-Veikot  - Kuortane     Fklo 16.00
-OL,15,GJankko       - PuMa         Fklo 17.00
-OL,16,K
-OL,17,Bsu 3.1.2027
-OL,18,GSampo        - Isku         Fklo 15.00
-OL,19,GIsku-Veikot  - Jankko       Fklo 16.00
-OL,20,GPuMa         - P{Lu         Fklo 17.00
-OL,21,GKiisto       - OsVa         Fklo 17.00
+OL,3,Bla 19.12.
+OL,4,GHuki JKL     - Lempo-Volley Fklo 15.30
+OL,5,GIsku         - Jankko       Fklo 16.00
+OL,6,GPuMa         - Kiisto       Fklo 17.00
+OL,7,K
+OL,8,Bsu 20.12.
+OL,9,GOsVa         - Sampo        Fklo 14.00
+OL,10,GVantaa Ducks - Kiisto       Fklo 14.00
+OL,11,GIsku-Veikot  - Kuortane     Fklo 16.00
+OL,12,GJankko       - PuMa         Fklo 17.00
+OL,13,K
+OL,14,Bsu 3.1.2027
+OL,15,GSampo        - Isku         Fklo 15.00
+OL,16,GIsku-Veikot  - Jankko       Fklo 16.00
+OL,17,GPuMa         - P{Lu         Fklo 17.00
+OL,18,GKiisto       - OsVa         Fklo 17.00
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,B         Otteluseuranta s. 255
 PN,25603
@@ -77,7 +77,7 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,K
+OL,21,B         Otteluseuranta s. 255
 OL,22,K
 OL,23,K
 PN,25604
@@ -106,4 +106,4 @@ OL,19,GPyrint|      - TuUL         Fklo 17.00
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
+OL,23,B         Otteluseuranta s. 255

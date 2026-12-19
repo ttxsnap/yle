@@ -3,52 +3,52 @@ PN,76201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 1/9
+OL,1,FSH ` IG                          G 1/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
 OL,6,GVarningar f|r havsomr}den
 OL,7,K
 OL,8,FVarning f|r h}rd vind:G
-OL,9,GNorra Bottenviken: Sydlig till
-OL,10,Gsydv{stlig vind till en b|rjan 14 m/s.
+OL,9,GNorra Bottenhavet och Kvarken: Sydlig
+OL,10,Gtill sydostlig vind 14 m/s.
 OL,11,K
-OL,12,FNorra Bottenhavet och Kvarken:G
-OL,13,GSydlig till sydostlig vind p} morgonen
-OL,14,Goch f|rmiddagen 14 m/s.
-OL,15,K
-OL,16,FV{stra Finska viken:G
-OL,17,GSydostlig vind p} eftermiddagen 14 m/s.
-OL,18,K
-OL,19,GV{derrapporten f|r de kommande 24
-OL,20,Gtimmarna
+OL,12,FFinska viken:G
+OL,13,GSydostlig vind p} eftermiddagen 14 m/s.
+OL,14,K
+OL,15,GV{derrapporten f|r de kommande 24
+OL,16,Gtimmarna
+OL,17,K
+OL,18,GEn h|gtrycksrygg r|r sig |ver Finland
+OL,19,Gmot |ster. Ett l}gtryck |ver Norska
+OL,20,Ghavet r|r sig mot nordost.
 OL,21,K
-OL,22,K
+OL,22,F\stra Finska viken:G
 OL,23,K
 PN,76202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 2/9
+OL,1,FSH ` IG                          G 2/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
-OL,6,GEn h|gtrycksrygg r|r sig |ver Finland
-OL,7,Gmot |ster. Ett l}gtryck |ver Norska
-OL,8,Ghavet r|r sig mot nordost.
+OL,6,GSydostlig vind 8-13 m/s. Fr}n och med
+OL,7,Geftermiddagen lokalt regn, annars god
+OL,8,Gsikt.
 OL,9,K
-OL,10,F\stra Finska viken:G
+OL,10,FV{stra Finska viken:G
 OL,11,K
 OL,12,K
-OL,13,GSydlig vind som tilltar sm}ningom,
-OL,14,Gf|rst 4-7 m/s, fr}n och med morgonen
-OL,15,Gsydostlig vind 9-14 m/s. P} dagen och
-OL,16,Gp} kv{llen lokalt duggregn, som
-OL,17,Gf|rvandlas till regn, annars god sikt.
+OL,13,GSydostlig vind 8-13 m/s. P}
+OL,14,Geftermiddagen vind som avtar, fr}n och
+OL,15,Gmed kv{llen 6-10 m/s. Fr}n och med
+OL,16,Geftermiddagen lokalt regn, annars god
+OL,17,Gsikt.
 OL,18,K
-OL,19,FV{stra Finska viken:G
+OL,19,F\stra delen av Norra \stersj|n:G
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,25 +57,25 @@ PN,76203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 3/9
+OL,1,FSH ` IG                          G 3/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydostlig vind som tilltar
-OL,7,Gsm}ningom, f|rst 5-7 m/s, fr}n och med
-OL,8,Gmorgonen sydostlig vind 9-14 m/s. Fr}n
-OL,9,Goch med eftermiddagen vind som avtar,
-OL,10,Gp} kv{llen 6-9 m/s. P} dagen och p}
-OL,11,Gkv{llen lokalt duggregn, som f|rvandlas
-OL,12,Gtill regn, annars god sikt.
-OL,13,K
-OL,14,F\stra delen av Norra \stersj|n:G
-OL,15,K
-OL,16,K
-OL,17,GSydostlig vind 8-12 m/s. God sikt.
-OL,18,K
-OL,19,FV{stra delen av Norra \stersj|n:G
+OL,6,GSydlig till sydostlig vind 7-12 m/s.
+OL,7,GFr}n och med f|rmiddagen lokalt regn,
+OL,8,Gannars god sikt.
+OL,9,K
+OL,10,FV{stra delen av Norra \stersj|n:G
+OL,11,K
+OL,12,K
+OL,13,GSydostlig vind som avtar sm}ningom,
+OL,14,Gf|rst 7-11 m/s, p} efternatten
+OL,15,Gtillf{lligt vind av varierande riktning
+OL,16,G1-5 m/s. God sikt.
+OL,17,K
+OL,18,F]lands hav:G
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -84,161 +84,80 @@ PN,76204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 4/9
+OL,1,FSH ` IG                          G 4/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydostlig vind 6-11 m/s. Fr}n och med
-OL,7,Gf|rmiddagen vind som avtar sm}ningom,
-OL,8,Gp} kv{llen 3-7 m/s. God sikt.
-OL,9,K
-OL,10,F]lands hav:G
-OL,11,K
+OL,6,GOstlig till sydostlig vind som avtar
+OL,7,Gsm}ningom, f|rst 7-11 m/s, p}
+OL,8,Gefternatten vind av varierande riktning
+OL,9,G1-4 m/s. God sikt.
+OL,10,K
+OL,11,FSk{rg}rdshavet:G
 OL,12,K
-OL,13,GSydlig till sydostlig vind 7-12 m/s.
-OL,14,GFr}n och med efternatten vind som avtar
-OL,15,Gsm}ningom, p} kv{llen ostlig till
-OL,16,Gsydostlig vind 4-8 m/s. God sikt.
+OL,13,K
+OL,14,GSydostlig vind som avtar sm}ningom,
+OL,15,Gf|rst 7-12 m/s, p} efternatten 4-8 m/s.
+OL,16,GGod sikt.
 OL,17,K
-OL,18,FSk{rg}rdshavet:G
+OL,18,FS|dra Bottenhavet:G
 OL,19,K
 OL,20,K
-OL,21,GSydostlig vind 5-10 m/s, upp till 12
-OL,22,Gm/s. God sikt.
-OL,23,K
+OL,21,GSydostlig vind som avtar sm}ningom,
+OL,22,Gf|rst 9-13 m/s, fr}n och med natten 5-9
+OL,23,Gm/s. God sikt.
 PN,76205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 5/9
+OL,1,FSH ` IG                          G 5/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
-OL,6,FS|dra Bottenhavet:G
+OL,6,FNorra Bottenhavet:G
 OL,7,K
 OL,8,K
-OL,9,GSydostlig vind 8-12 m/s. God sikt.
-OL,10,K
-OL,11,FNorra Bottenhavet:G
+OL,9,GSydostlig vind som avtar sm}ningom,
+OL,10,Gf|rst 10-14 m/s, fr}n och med kv{llen
+OL,11,G5-9 m/s. God sikt.
 OL,12,K
-OL,13,K
-OL,14,GSydlig till sydostlig vind 10-14 m/s.
-OL,15,GFr}n och med f|rmiddagen vind som avtar
-OL,16,Gsm}ningom, p} kv{llen 7-10 m/s. God
-OL,17,Gsikt.
-OL,18,K
-OL,19,FKvarken:G
+OL,13,FKvarken:G
+OL,14,K
+OL,15,K
+OL,16,GSydlig till sydostlig vind 8-13 m/s.
+OL,17,GFr}n och med f|rmiddagen vind som avtar
+OL,18,Gsm}ningom, senare under kv{llen 5-9
+OL,19,Gm/s. God sikt.
 OL,20,K
-OL,21,K
+OL,21,FS|dra Bottenviken:G
 OL,22,K
 OL,23,K
 PN,76206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 6/9
+OL,1,FSH ` IG                          G 6/6
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
+OL,3,D] W5 G Sj|v{dret 19.12. kl. 5
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydostlig vind 7-12 m/s,
-OL,7,Gupp till 14 m/s. Fr}n och med
-OL,8,Gf|rmiddagen vind som avtar sm}ningom,
-OL,9,Gp} kv{llen 5-9 m/s. God sikt.
+OL,6,GSydlig till sydostlig vind 9-14 m/s.
+OL,7,GFr}n och med f|rmiddagen vind som avtar
+OL,8,Gsm}ningom, senare under kv{llen 6-9
+OL,9,Gm/s. God sikt.
 OL,10,K
-OL,11,FS|dra Bottenviken:G
+OL,11,FNorra Bottenviken:G
 OL,12,K
 OL,13,K
 OL,14,GSydlig vind 9-14 m/s. Fr}n och med
 OL,15,Gf|rmiddagen vind som avtar sm}ningom,
-OL,16,Gp} kv{llen 7-9 m/s. I natt och i morgon
-OL,17,Glokalt duggregn, mest god sikt.
-OL,18,K
-OL,19,FNorra Bottenviken:G
-OL,20,K
-OL,21,K
-OL,22,GSydlig vind 8-13 m/s, upp till 15 m/s.
-OL,23,GF|rst lokalt svag sn|fall eller regn.
-PN,76207
-SC,0007
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 7/9
-OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
-OL,4,Q  "##
-OL,5,K
-OL,6,FSaimen:G
-OL,7,K
-OL,8,K
-OL,9,GSydlig vind 1-4 m/s. Fr}n och med
-OL,10,Gefternatten vind som tilltar, fr}n och
-OL,11,Gmed morgonen sydostlig vind, p}
-OL,12,Geftermiddagen 3-7 m/s. P} dagen lokalt
-OL,13,Gsn|byar. P} kv{llen lokalt svag sn|fall
-OL,14,Goch underkylt duggregn.
-OL,15,K
-OL,16,K
+OL,16,Gp} efternatten 6-9 m/s. God sikt.
 OL,17,K
-OL,18,K
+OL,18,FSaimen:G
 OL,19,K
 OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76208
-SC,0008
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 8/9
-OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
-OL,4,Q  "##
-OL,5,K
-OL,6,FUtsikterna fr}n l|rdag kv{ll till
-OL,7,Fs|ndag kv{ll:G
-OL,8,K
-OL,9,FFinska viken, |stra delen av norra
-OL,10,F\stersj|n och Sk{rg}rdshavet:G
-OL,11,GVind omkring sydost under 14 m/s. Under
-OL,12,Gnatten avtar vinden, fr}n i morgon
-OL,13,Gbitti sydlig till ostlig vind under 10
-OL,14,Gm/s.
-OL,15,K
-OL,16,FV{stra delen av norra \stersj|n och
-OL,17,F]lands hav:G
-OL,18,GSydlig till ostlig vind under 10 m/s.
-OL,19,GUnder natten avtar vinden, p} dagen
-OL,20,Gmest sannolikt svag vind.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76209
-SC,0009
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 9/9
-OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 18.12. kl. 21
-OL,4,Q  "##
-OL,5,K
-OL,6,FBottniska viken:G
-OL,7,GSydlig till sydostlig vind under 14
-OL,8,Gm/s. Vinden avtar, p} morgonen under 10
-OL,9,Gm/s, p} eftermiddagen mest sannolikt
-OL,10,Gsvag vind.
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,21,GSydostlig vind 4-7 m/s. I kv{ll och i
+OL,22,Gnatt lokalt svag sn|fall och underkylt
+OL,23,Gduggregn.

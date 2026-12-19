@@ -3,26 +3,26 @@ PN,47901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 51    G 1/8
+OL,1,D]G     Lauantaivakio 1 KRS 51    G 1/7
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 23.55, vaihto 156296 E
+OL,4,FPelijakauma 05.45, vaihto 160996 E
 OL,5,B                                1  X  2
 OL,6, 1. Liverpool   - Tottenham  FME57G25G18
-OL,7, 2. Mancheste.C - Hull       FME76G16G 9
+OL,7, 2. Mancheste.C - Hull       FME76G15G 9
 OL,8, 3. Bournemouth - Coventry C FME73G16G11
 OL,9,B---------------------------------------
 OL,10, 4. Leeds U     - Fulham     FME62G23G15
 OL,11, 5. Norwich C   - WolverhamptFMG25G30E44
 OL,12, 6. Middlesbrou - Portsmouth FME72G17G11
 OL,13,B---------------------------------------
-OL,14, 7. Southampton - Blackburn  FME63G22G16
+OL,14, 7. Southampton - Blackburn  FME63G21G16
 OL,15, 8. Burnley     - Stoke        G29G28E43
 OL,16, 9. Wrexham     - QPR          E42G30G29
 OL,17,B---------------------------------------
 OL,18,10. Derby       - Lincoln C    E52G26G22
 OL,19,11. Stockport   - MK Dons      E62G21G17
-OL,20,12. AFC Wimbled - Oxford U     G22G25E53
+OL,20,12. AFC Wimbled - Oxford U     G22G26E53
 OL,21,13. Reading FC  - Leicester    E40G29G31
 OL,22,BPelaaminen p{{ttyy la 19.12. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
@@ -31,22 +31,22 @@ PN,47902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G 15.00 Sunnuntaivakio 2 KRS 51 G 2/8
+OL,1,D]G 15.00 Sunnuntaivakio 2 KRS 51 G 2/7
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 23.55, vaihto 4689 E
+OL,4,FPelijakauma 05.45, vaihto 4773 E
 OL,5,B                                1  X  2
-OL,6, 1. Brighton    - Ipswich T  FME83G10G 6
+OL,6, 1. Brighton    - Ipswich T  FME83G11G 6
 OL,7, 2. Nottingham  - Everton    FME37G33G30
 OL,8, 3. Sunderland  - Crystal P  FME40G32G28
 OL,9,B---------------------------------------
-OL,10, 4. Venezia     - Monza      FMG30G33E37
+OL,10, 4. Venezia     - Monza      FMG30G32E37
 OL,11, 5. Torino      - Cagliari   FME63G24G13
-OL,12, 6. Rayo Vallec - Malaga     FME80G12G 8
+OL,12, 6. Rayo Vallec - Malaga     FME79G12G 9
 OL,13,B---------------------------------------
-OL,14, 7. Celta       - At. Madrid FMG 8G14E79
-OL,15, 8. SC Freiburg - VfB Stuttga  E67G19G14
-OL,16, 9. Feyenoord   - FC Twente    E48G32G20
+OL,14, 7. Celta       - At. Madrid FMG 7G14E78
+OL,15, 8. SC Freiburg - VfB Stuttga  E67G20G14
+OL,16, 9. Feyenoord   - FC Twente    E49G31G20
 OL,17,B---------------------------------------
 OL,18,10. SC Cambuur  - FC Groninge  E36G29G35
 OL,19,11. GoAhe.Eagle - Ajax         G 8G13E78
@@ -59,10 +59,10 @@ PN,47903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 3/8
+OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 3/7
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 23.55, vaihto 4019 E
+OL,4,FPelijakauma 05.45, vaihto 4050 E
 OL,5,B                                1  X  2
 OL,6, 1. Arsenal     - Mancheste.UFME75G16G10
 OL,7, 2. Genoa       - Udinese    FME66G19G15
@@ -74,11 +74,11 @@ OL,12, 6. Deportivo   - Real MadridFMG 6G 9E85
 OL,13,B---------------------------------------
 OL,14, 7. Union Berli - Hoffenheim FMG21G23E56
 OL,15, 8. Schalke 04  - M|nchenglad  E40G35G25
-OL,16, 9. PSV         - PEC Zwolle   E90G 6G 4
+OL,16, 9. PSV         - PEC Zwolle   E89G 6G 4
 OL,17,B---------------------------------------
 OL,18,10. Union SG    - Club Brugge  E45G36G19
 OL,19,11. Westerlo    - KAA Gent     G14G29E57
-OL,20,12. Santa Clara - V. Guimarae  E70G19G12
+OL,20,12. Santa Clara - V. Guimarae  E69G19G12
 OL,21,K
 OL,22,BPelaaminen p{{ttyy su 20.12. klo 18.28
 OL,23,BPelinumero 3. Rivihinta 0,10 E
@@ -87,26 +87,26 @@ PN,47904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G       NFL-Vakio 4 KRS 51      G 4/8
+OL,1,D]G       NFL-Vakio 4 KRS 51      G 4/7
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 23.55, vaihto 383 E
+OL,4,FPelijakauma 05.45, vaihto 399 E
 OL,5,B                                1  X  2
 OL,6, 1. NY Giants   - CLE Browns FME62G12G26
-OL,7, 2. HOU Texans  - JAX JaguarsFME57G 9G35
-OL,8, 3. CAR Panther - CIN BengalsFMG24G11E66
+OL,7, 2. HOU Texans  - JAX JaguarsFME55G 9G36
+OL,8, 3. CAR Panther - CIN BengalsFMG24G10E66
 OL,9,B---------------------------------------
-OL,10, 4. PIT Steeler - BAL Ravens FME70G 8G22
-OL,11, 5. WSH Command - ATL FalconsFME51G 8G41
-OL,12, 6. TB Buccanee - NO Saints  FME75G 6G20
+OL,10, 4. PIT Steeler - BAL Ravens FME70G 7G22
+OL,11, 5. WSH Command - ATL FalconsFME52G 9G39
+OL,12, 6. TB Buccanee - NO Saints  FME76G 5G19
 OL,13,B---------------------------------------
-OL,14, 7. TEN Titans  - IND Colts  FMG31G15E55
-OL,15, 8. GB Packers  - MIA Dolphin  E92G 3G 5
-OL,16, 9. ARI Cardina - NY Jets      G31G15E53
+OL,14, 7. TEN Titans  - IND Colts  FMG31G15E53
+OL,15, 8. GB Packers  - MIA Dolphin  E90G 4G 6
+OL,16, 9. ARI Cardina - NY Jets      G32G16E52
 OL,17,B---------------------------------------
-OL,18,10. LV Raiders  - DEN Broncos  G15G 4E81
-OL,19,11. LA Rams     - DAL Cowboys  E61G 7G32
-OL,20,12. MIN Vikings - DET Lions    E64G11G25
+OL,18,10. LV Raiders  - DEN Broncos  G15G 4E82
+OL,19,11. LA Rams     - DAL Cowboys  E59G 8G33
+OL,20,12. MIN Vikings - DET Lions    E63G11G26
 OL,21,K
 OL,22,BPelaaminen p{{ttyy su 20.12. klo 19.58
 OL,23,BPelinumero 4. Rivihinta 0,10 E
@@ -115,35 +115,7 @@ PN,47905
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 7 KRS 51      G 5/8
-OL,2,K
-OL,3,K
-OL,4,FPelijakauma 19.58, vaihto 32469 E
-OL,5,B                                1  X  2
-OL,6, 1. Liverpool   - BournemouthFME54G26G20
-OL,7, 2. Crystal P   - Sunderland FME44G30G26
-OL,8, 3. Napoli      - Fiorentina FME64G22G14
-OL,9,B---------------------------------------
-OL,10, 4. Girona      - Alaves     FMG32G31E37
-OL,11, 5. Mirandes    - Deportivo  FMG22G29E49
-OL,12, 6. Sant Andreu - Valencia   FMG14G19E68
-OL,13,B---------------------------------------
-OL,14, 7. R. Majadaho - Osasuna    FMG14G24E62
-OL,15, 8. Reus FC Red - Real Socied  G 9G16E75
-OL,16, 9. Arosa SC    - At. Madrid   G 5G 9E86
-OL,17,B---------------------------------------
-OL,18,10. Castellon   - Albacete     E52G29G19
-OL,19,11. HSV Hoek    - AZ           G10G15E75
-OL,20,12. PSV         - Vitesse      E84G11G 6
-OL,21,K
-OL,22,K
-OL,23,C            KOHDE SULJETTU
-OL,26,@ldPaOk
-PN,47906
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 51      G 6/8
+OL,1,D]G      Futisvakio 8 KRS 51      G 5/7
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
 OL,4,FPelijakauma 21.58, vaihto 53307 E
@@ -167,11 +139,11 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@ldPaOk
-PN,47907
-SC,0007
+PN,47906
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G      L{tk{vakio 9 KRS 51      G 7/8
+OL,1,D]G      L{tk{vakio 9 KRS 51      G 6/7
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 18.28, vaihto 28386 E
@@ -195,11 +167,11 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@ldPaOk
-PN,47908
-SC,0008
+PN,47907
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 10 KRS 51     G 8/8
+OL,1,D]G      Futisvakio 10 KRS 51     G 7/7
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 20.58, vaihto 27315 E

@@ -3,21 +3,21 @@ PN,48001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/12
-OL,2,FKertoimet 23.55,   vaihto          37 E
+OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/10
+OL,2,FKertoimet 05.45,   vaihto          95 E
 OL,3,B[ss{t       - K-Espoo
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 5- 2   2,84  2- 2  14,24  0- 3   9,49
-OL,6,G 3- 0   7,12  3- 3  14,24  1- 3  28,49
-OL,7,G 4- 1   7,12               3- 6  28,49
-OL,8,F 3- 1   9,49
-OL,9,G 4- 2   9,49
-OL,10,G 3- 2  14,24
-OL,11,G 5- 1  28,49
-OL,12,F 6- 3  28,49
-OL,13,K
-OL,14,K
-OL,15,K
+OL,5,G 5- 2   4,57  2- 2  14,63  2- 5  12,19
+OL,6,G 3- 1   6,65  3- 3  14,63  1- 5  14,63
+OL,7,G 3- 2  12,19  1- 1  24,38  0- 3  24,38
+OL,8,F 5- 1  12,19               1- 2  24,38
+OL,9,G 3- 0  18,28               2- 3  24,38
+OL,10,G 4- 1  18,28               1- 3  73,15
+OL,11,G 4- 2  18,28               2- 4  73,15
+OL,12,F 2- 1  24,38               3- 4  73,15
+OL,13,G 4- 3  73,15               3- 6  73,15
+OL,14,G 5- 4  73,15               4- 5  73,15
+OL,15,G 6- 3  73,15
 OL,16,K
 OL,17,K
 OL,18,K
@@ -31,25 +31,25 @@ PN,48002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 2  J{{kiekko    G 2/12
-OL,2,FKertoimet 23.55,   vaihto          68 E
+OL,1,D]G     TULOSVETO 2  J{{kiekko    G 2/10
+OL,2,FKertoimet 05.45,   vaihto          99 E
 OL,3,BSport       - K{rp{t
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 2   4,76  2- 2  13,09  1- 2   2,49
-OL,6,G 3- 0  10,47  3- 3  26,18  0- 3  17,45
-OL,7,G 3- 1  26,18  0- 0  52,36  0- 1  52,36
-OL,8,F 3- 2  26,18  1- 1  52,36  0- 2  52,36
-OL,9,G 1- 0  52,36               1- 3  52,36
-OL,10,G 2- 0  52,36               2- 3  52,36
-OL,11,G 2- 1  52,36               2- 4  52,36
-OL,12,F 4- 0  52,36               2- 5  52,36
-OL,13,G 4- 1  52,36               3- 6  52,36
-OL,14,G 5- 0  52,36
-OL,15,G 5- 1  52,36
-OL,16,F 5- 2  52,36
-OL,17,G 6- 3  52,36
-OL,18,K
-OL,19,K
+OL,5,G 4- 2   6,94  2- 2  15,27  1- 2   3,32
+OL,6,G 3- 0  15,27  1- 1  19,09  2- 4  15,27
+OL,7,G 3- 2  25,46  3- 3  19,09  2- 3  19,09
+OL,8,F 2- 1  38,19  0- 0  76,38  1- 3  23,87
+OL,9,G 3- 1  38,19  4- 4  76,38  0- 3  25,46
+OL,10,G 1- 0  76,38               2- 5  25,46
+OL,11,G 2- 0  76,38               3- 4  25,46
+OL,12,F 4- 0  76,38               1- 4  38,19
+OL,13,G 4- 1  76,38               0- 1  76,38
+OL,14,G 4- 3  76,38               0- 2  76,38
+OL,15,G 5- 0  76,38               1- 5  76,38
+OL,16,F 5- 1  76,38               3- 6  76,38
+OL,17,G 5- 2  76,38               4- 5  76,38
+OL,18,G 5- 4  76,38
+OL,19,G 6- 3  76,38
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 16.58
@@ -59,26 +59,26 @@ PN,48003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 3  J{{kiekko    G 3/12
-OL,2,FKertoimet 23.55,   vaihto          90 E
+OL,1,D]G     TULOSVETO 3  J{{kiekko    G 3/10
+OL,2,FKertoimet 05.45,   vaihto         145 E
 OL,3,BHPK         - HIFK
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 2   8,66  3- 3  13,86  2- 6  11,55
-OL,6,G 3- 1  17,32  1- 1  23,10  2- 7  11,55
-OL,7,G 3- 0  23,10  2- 2  23,10  3- 6  11,55
-OL,8,F 4- 1  23,10  4- 4  69,30  2- 5  13,86
-OL,9,G 4- 3  34,65               3- 5  13,86
-OL,10,G 5- 2  34,65               3- 7  13,86
-OL,11,G 2- 1  69,30               0- 3  17,32
-OL,12,F 4- 2  69,30               1- 3  17,32
-OL,13,G 6- 3  69,30               1- 4  34,65
-OL,14,G10- 3  69,30               2- 3  34,65
-OL,15,G                           2- 4  34,65
-OL,16,F                           3- 4  34,65
-OL,17,G                           1- 2  69,30
-OL,18,G                           1- 6  69,30
-OL,19,G                           1- 7  69,30
-OL,20,K
+OL,5,G 3- 2   8,27  3- 3  11,75  2- 4  15,95
+OL,6,G 3- 1  18,60  2- 2  18,60  3- 5  15,95
+OL,7,G 4- 1  22,33  1- 1  27,91  2- 5  18,60
+OL,8,F 4- 3  22,33  4- 4 111,65  2- 6  18,60
+OL,9,G 5- 2  24,81               2- 7  18,60
+OL,10,G 2- 1  27,91               3- 6  18,60
+OL,11,G 4- 2  27,91               3- 4  22,33
+OL,12,F 3- 0  37,21               3- 7  22,33
+OL,13,G 5- 3  44,66               0- 3  27,91
+OL,14,G 5- 1 111,65               1- 2  27,91
+OL,15,G 5- 4 111,65               1- 3  27,91
+OL,16,F 6- 3 111,65               2- 3  27,91
+OL,17,G10- 3 111,65               1- 4  37,21
+OL,18,G                           1- 5  37,21
+OL,19,G                           1- 6 111,65
+OL,20,F                          Muut  111,65
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 16.58
 OL,23,K
@@ -87,22 +87,22 @@ PN,48004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 4  J{{kiekko    G 4/12
-OL,2,FKertoimet 23.45,   vaihto          20 E
+OL,1,D]G     TULOSVETO 4  J{{kiekko    G 4/10
+OL,2,FKertoimet 05.45,   vaihto          29 E
 OL,3,BJokerit     - SaiPa
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0  15,40  2- 2  15,40  0- 3   7,70
-OL,6,G 3- 1  15,40  3- 3  15,40  1- 3   7,70
-OL,7,G                           1- 4   7,70
-OL,8,F                           1- 5   7,70
-OL,9,G                           2- 5   7,70
-OL,10,G                           0- 5  15,40
-OL,11,G                           0- 6  15,40
-OL,12,F                           0- 7  15,40
-OL,13,G                           1- 6  15,40
-OL,14,G                           1- 7  15,40
-OL,15,G                           2- 4  15,40
-OL,16,K
+OL,5,G 2- 1  11,16  1- 1  11,16  1- 3   7,44
+OL,6,G 3- 1  11,16  2- 2  22,33  0- 3  11,16
+OL,7,G 3- 0  22,33  3- 3  22,33  1- 2  11,16
+OL,8,F10- 3  22,33               1- 4  11,16
+OL,9,G                           1- 5  11,16
+OL,10,G                           2- 5  11,16
+OL,11,G                           0- 5  22,33
+OL,12,F                           0- 6  22,33
+OL,13,G                           0- 7  22,33
+OL,14,G                           1- 6  22,33
+OL,15,G                           1- 7  22,33
+OL,16,F                           2- 4  22,33
 OL,17,K
 OL,18,K
 OL,19,K
@@ -115,26 +115,26 @@ PN,48005
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/12
-OL,2,FKertoimet 23.45,   vaihto          61 E
+OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/10
+OL,2,FKertoimet 05.45,   vaihto         108 E
 OL,3,BLukko       - Ilves
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   9,34  4- 4   8,19  0- 3   7,78
-OL,6,G 4- 2  15,57  2- 2  11,68  1- 3   7,78
-OL,7,G 1- 0  23,36  1- 1  15,57  1- 2  15,57
-OL,8,F 3- 1  23,36  0- 0  23,36  0- 1  23,36
-OL,9,G 3- 2  23,36  3- 3  23,36  2- 4  23,36
-OL,10,G 2- 0  46,73  5- 5  46,73  0- 2  46,73
-OL,11,G 2- 1  46,73               0- 4  46,73
-OL,12,F 5- 1  46,73               1- 4  46,73
-OL,13,G 6- 3  46,73               1- 5  46,73
-OL,14,G                           2- 3  46,73
-OL,15,G                           3- 6  46,73
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5,G 2- 1  13,82  1- 1   8,29  1- 2  10,36
+OL,6,G 3- 0  16,58  2- 2  11,84  1- 3  10,36
+OL,7,G 3- 1  20,73  4- 4  14,54  0- 3  13,82
+OL,8,F 3- 2  20,73  3- 3  20,73  0- 1  27,64
+OL,9,G 4- 2  20,73  0- 0  27,64  2- 3  27,64
+OL,10,G 1- 0  27,64  5- 5  82,92  3- 6  27,64
+OL,11,G 6- 3  41,46               1- 5  41,46
+OL,12,F 2- 0  82,92               2- 4  41,46
+OL,13,G 5- 1  82,92               2- 5  41,46
+OL,14,G 5- 2  82,92               0- 2  82,92
+OL,15,G 5- 4  82,92               0- 4  82,92
+OL,16,F                           1- 4  82,92
+OL,17,G                           2- 6  82,92
+OL,18,G                           2- 7  82,92
+OL,19,G                           3- 5  82,92
+OL,20,F                          Muut   82,92
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 16.58
 OL,23,K
@@ -143,25 +143,25 @@ PN,48006
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/12
-OL,2,FKertoimet 23.45,   vaihto          64 E
+OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/10
+OL,2,FKertoimet 05.45,   vaihto          98 E
 OL,3,BKooKoo      - Pelicans
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 5- 2   6,16  4- 4  12,32  2- 5   3,52
-OL,6,G 5- 3  12,32  3- 3  16,42  0- 3   9,85
-OL,7,G 3- 0  16,42  2- 2  24,64  3- 5  12,32
-OL,8,F 2- 0  49,28               3- 4  16,42
-OL,9,G 3- 1  49,28               0- 2  24,64
-OL,10,G 4- 3  49,28               1- 2  24,64
-OL,11,G 6- 1  49,28               0- 1  49,28
-OL,12,F 6- 3  49,28               1- 3  49,28
-OL,13,G                           1- 6  49,28
-OL,14,G                           2- 3  49,28
-OL,15,G                           3- 6  49,28
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,5,G 5- 2   9,43  2- 2  15,09  2- 5   5,03
+OL,6,G 3- 0  15,09  4- 4  18,86  0- 3  15,09
+OL,7,G 5- 1  15,09  1- 1  25,15  1- 2  18,86
+OL,8,F 5- 3  18,86  3- 3  25,15  2- 3  18,86
+OL,9,G 2- 1  25,15               3- 4  18,86
+OL,10,G 3- 1  25,15               3- 5  18,86
+OL,11,G 2- 0  37,73               0- 2  37,73
+OL,12,F 4- 3  37,73               1- 3  37,73
+OL,13,G 3- 2  75,46               1- 6  37,73
+OL,14,G 6- 1  75,46               0- 1  75,46
+OL,15,G 6- 3  75,46               0- 5  75,46
+OL,16,F                           0- 6  75,46
+OL,17,G                           1- 5  75,46
+OL,18,G                           3- 6  75,46
+OL,19,G                           4- 5  75,46
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 16.58
@@ -171,25 +171,25 @@ PN,48007
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 7  J{{kiekko    G 7/12
-OL,2,FKertoimet 23.45,   vaihto          45 E
+OL,1,D]G     TULOSVETO 7  J{{kiekko    G 7/10
+OL,2,FKertoimet 05.45,   vaihto          84 E
 OL,3,BKalPa       - Tappara
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   8,66  1- 1  11,55  0- 3   5,77
-OL,6,G 2- 1  17,32  2- 2  11,55  1- 3  11,55
-OL,7,G 3- 1  17,32  3- 3  11,55  1- 2  17,32
-OL,8,F 1- 0  34,65  0- 0  34,65  2- 3  17,32
-OL,9,G 2- 0  34,65               0- 1  34,65
-OL,10,G 3- 2  34,65               0- 2  34,65
-OL,11,G 4- 1  34,65               1- 4  34,65
-OL,12,F 4- 3  34,65               1- 5  34,65
-OL,13,G 6- 3  34,65               1- 6  34,65
-OL,14,G                           2- 4  34,65
-OL,15,G                           2- 5  34,65
-OL,16,F                           3- 6  34,65
-OL,17,K
-OL,18,K
-OL,19,K
+OL,5,G 2- 1  16,17  2- 2  12,93  1- 3   7,18
+OL,6,G 3- 0  16,17  3- 3  14,37  1- 4   8,08
+OL,7,G 3- 2  25,87  1- 1  16,17  1- 5   8,08
+OL,8,F 3- 1  32,34  0- 0  64,68  0- 3   9,24
+OL,9,G 5- 2  43,12               1- 2  16,17
+OL,10,G 5- 3  43,12               0- 2  32,34
+OL,11,G 1- 0  64,68               2- 3  32,34
+OL,12,F 2- 0  64,68               0- 1  64,68
+OL,13,G 4- 1  64,68               0- 4  64,68
+OL,14,G 4- 3  64,68               0- 5  64,68
+OL,15,G 5- 1  64,68               1- 6  64,68
+OL,16,F 6- 3  64,68               2- 4  64,68
+OL,17,G                           2- 5  64,68
+OL,18,G                           3- 6  64,68
+OL,19,G                           4- 5  64,68
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 16.58
@@ -199,15 +199,15 @@ PN,48008
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 8  J{{kiekko    G 8/12
-OL,2,FKertoimet 23.45,   vaihto        8,00 E
+OL,1,D]G     TULOSVETO 8  J{{kiekko    G 8/10
+OL,2,FKertoimet 05.45,   vaihto          13 E
 OL,3,BNew Jersey  - Boston
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   3,08  2- 2   6,16  0- 3   3,08
-OL,6,G 4- 0   6,16               0- 4   6,16
-OL,7,G 5- 3   6,16
-OL,8,K
-OL,9,K
+OL,5,G 3- 0   5,00  2- 2  10,01  0- 3   5,00
+OL,6,G 5- 2   5,00               0- 4  10,01
+OL,7,G 5- 3   5,00
+OL,8,F 6- 2   5,00
+OL,9,G 4- 0  10,01
 OL,10,K
 OL,11,K
 OL,12,K
@@ -227,18 +227,18 @@ PN,48009
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 9  Jalkapallo    G 9/12
-OL,2,FKertoimet 23.45,   vaihto        9,00 E
+OL,1,D]G    TULOSVETO 9  Jalkapallo    G 9/10
+OL,2,FKertoimet 05.45,   vaihto          21 E
 OL,3,BLiverpool   - Tottenham
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   3,46
-OL,6,G 2- 0   6,93
-OL,7,G 2- 1   6,93
-OL,8,F 3- 1   6,93
-OL,9,G 3- 2   6,93
-OL,10,G 4- 0   6,93
-OL,11,G 4- 2   6,93
-OL,12,F 6- 0   6,93
+OL,5,G 3- 1   2,69  0- 0  16,17
+OL,6,G 3- 0   4,04  1- 1  16,17
+OL,7,G 2- 0   8,08  2- 2  16,17
+OL,8,F 2- 1   8,08
+OL,9,G 3- 2  16,17
+OL,10,G 4- 0  16,17
+OL,11,G 4- 2  16,17
+OL,12,F 6- 0  16,17
 OL,13,K
 OL,14,K
 OL,15,K
@@ -255,8 +255,8 @@ PN,48010
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 10  J{{kiekko    G10/12
-OL,2,FKertoimet 23.45,   vaihto        8,00 E
+OL,1,D]G    TULOSVETO 10  J{{kiekko    G10/10
+OL,2,FKertoimet 05.45,   vaihto        8,00 E
 OL,3,BFlorida     - Calgary
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
 OL,5,G 3- 0   6,16  2- 2   6,16  0- 3   6,16
@@ -277,61 +277,5 @@ OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy la 19.12. klo 19.58
-OL,23,K
-OL,26,@jdSgOk
-PN,48011
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 11  Jalkapallo   G11/12
-OL,2,FKertoimet 23.55,   vaihto        0,00 E
-OL,3,BRoma        - Juventus
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy la 19.12. klo 21.43
-OL,23,K
-OL,26,@jdSgOk
-PN,48012
-SC,0012
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 12  Jalkapallo   G12/12
-OL,2,FKertoimet 23.56,   vaihto        0,00 E
-OL,3,BBarcelona   - Real Sociedad
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy la 19.12. klo 21.58
 OL,23,K
 OL,26,@jdSgOk

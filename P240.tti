@@ -17,14 +17,14 @@ OL,11,GKampparit      9  2  1  6  40-50   5
 OL,12,GWP 35          9  1  1  7  26-57   3
 OL,13,GOLS           10  0  0 10  30-92   0
 OL,14,K
-OL,15,Bpe 18.12.
-OL,16,GWP 35        - HIFK         B2-5
-OL,17,Bla 19.12.
-OL,18,GNaruker{     - OLS          Fklo 15.00
-OL,19,GBotnia       - Akilles      Fklo 15.00
-OL,20,K
-OL,21,K
-OL,22,K
+OL,15,Bla 19.12.
+OL,16,GNaruker{     - OLS          Fklo 15.00
+OL,17,GBotnia       - Akilles      Fklo 15.00
+OL,18,Bsu 20.12.
+OL,19,GHIFK         - OLS          Fklo 13.00
+OL,20,GNaruker{     - WP 35        Fklo 15.00
+OL,21,GKampparit    - Botnia       Fklo 15.00
+OL,22,GVeiter{      - Akilles      Fklo 16.00
 OL,23,B         Otteluseuranta s. 239
 PN,24002
 SC,0002
@@ -79,7 +79,7 @@ OL,19,GSudet        - Akilles      Fklo 14.00
 OL,20,GAkilles      - Kampparit/JPSFklo 17.00
 OL,21,K
 OL,22,K
-OL,23,K
+OL,23,B         Otteluseuranta s. 239
 PN,24004
 SC,0004
 PS,8140

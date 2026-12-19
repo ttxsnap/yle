@@ -1,17 +1,180 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 18.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.07 Rikoksen aakkosetA(12)
-OL,5,GKausi 3, 6/6. Kerro se kukkasin.
-OL,6,GVapautetun vangin ruumis l|ytyy
-OL,7,Gistumassa portailla, vierell{{n
-OL,8,Gkukkakimppu ja pieni kangaspussi. Mit{
-OL,9,GLouise opiskelijoidensa kanssa saa
-OL,10,Gtapauksesta selville?
+OL,4,BKlo 7.00 Anne ja Anders Euroopassa
+OL,5,GOsa 6/6. Laulujuhlia ja
+OL,6,Gsotilasharjoituksia Virossa. Annen ja
+OL,7,GAndersin Euroopan matka p{{ttyy Viroon.
+OL,8,GMaa tunnetaan historiastaan, mutta my|s
+OL,9,Gupeista lauluperinteist{. T: DR, 2022.
+OL,10,G(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 8.05 Prisma: L{{kkeet|n hyvinvointi
+OL,13,GBrittil{{k{ri Rangan Chatterjee tutkii,
+OL,14,Gmiten ruokavalio, liikunta ja
+OL,15,Gmielenhallinta voivat tarjota
+OL,16,Gvaihtoehtoja l{{kitykselle ja auttaa
+OL,17,Gtyypin 2 diabeteksen, masennuksen ja
+OL,18,Gkroonisen kivun hallinnassa.
+OL,19,GYksinkertaiset el{m{ntapamuutokset
+OL,20,Glis{{v{t hyvinvointia.
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.51 Egenlandin matkakohteetET
+OL,5,GEino Leino syntyi Ouluj{rven rannalla
+OL,6,GH|vel|ss{ ja Kainuun maisemat el{v{t
+OL,7,Gyh{ runoilijan s{keiss{. Euroopan
+OL,8,Gpohjoisin h|yrylaiva S/S Kouta vie
+OL,9,Gristeilylle, jossa kanssamatkustajana
+OL,10,Gon Leino itse.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.05 Historia: Pienen saaren suuri
+OL,13,Btarina
+OL,14,G2/2. Muutokset. Kuninkaiden kamppailut,
+OL,15,Gn{l{nh{t{ ja massasiirtolaisuus
+OL,16,Gmuovaavat Irlannin identiteetti{.
+OL,17,GIrlantilaisten el{m{ maailmalla,
+OL,18,Gitsen{isyystaistelu ja kulttuurin
+OL,19,Gmonimuotoisuus n{kyv{t nykyajassa.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.04 Sivistysmies - V{in| Voionmaa
+OL,5,Bja h{nen aikansaET
+OL,6,GV{in| Voionmaa oli rauhanpoliitikko ja
+OL,7,Ghistoriantutkija, joka uskoi
+OL,8,Gsivistyksen voimaan. Dokumentti kuvaa
+OL,9,Gkirjeiden, arkistofilmien ja valokuvien
+OL,10,Gavulla, kuinka Suomi kehittyi tasa-
+OL,11,Garvoiseksi sivistysvaltioksi. (2023)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 12.05 RSO MusiikkitalossaB(S)
+OL,14,GRadion sinfoniaorkesteri,
+OL,15,Gkapellimestarina Karl-Heinz Steffens,
+OL,16,Gpianosolistina Leif Ove Andsnes. -
+OL,17,GEdvard Grieg: Pianokonsertto. Taltioitu
+OL,18,GMusiikkitalossa 27.11.2026.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.45 Kysy l{{k{rilt{ terveydest{
+OL,5,GOhjelmassa syvennyt{{n kaksisuuntaiseen
+OL,6,Gmielialah{iri||n. Ylil{{k{ri Rolf
+OL,7,GLundgren vastaa diagnoosia ja hoitoa
+OL,8,Gkoskeviin kysymyksiin, ja artisti
+OL,9,GRobert Pettersson kertoo avoimesti
+OL,10,Gel{m{st{{n sairauden kanssa niin
+OL,11,Glavalla kuin perhe-el{m{ss{kin.
+OL,12,GStudiossa on my|s yleisl{{k{ri Jens
+OL,13,GPersson. Juontaja: Linda Olofsson.
+OL,14,A---------------------------------------
+OL,15,BKlo 13.45 Unohtumattomat - Muistikuoron
+OL,16,BmatkaB(S)ET
+OL,17,GKausi 2, 6/6. T{n{{n on se p{iv{!
+OL,18,GValtava lava ja laaja festarialue
+OL,19,Gaiheuttavat j{nnityksen tunteita, jotka
+OL,20,Gpurkaantuvat soundcheckiss{. Kuoron
+OL,21,Gkanssa lavalla n{hd{{n Anna Puun
+OL,22,Glis{ksi RSO:n jousikvartetti.
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.15 Ilmakuvien SuomiET
+OL,5,GL{hes jokaisen suomalaisen maatalon
+OL,6,Gtuvassa oli entisaikaan ilmakuva
+OL,7,Gtilasta ja sen rakennuksista.
+OL,8,GIlmakuvien Suomi -dokumentti kertoo
+OL,9,Gn{iden kuvien ja niiden kuvaajien
+OL,10,Gtarinan. (2022)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 15.15 Viimeinen suksimestariET
+OL,13,GErkki Yl|nen on viimeinen puusuksen
+OL,14,Gtekij{. Suvussa kulkenut taito kohtaa
+OL,15,Gviel{ tekij{n, vaikka markkinamatkat
+OL,16,Govatkin taakse j{{nytt{ el{m{{. O:
+OL,17,GPertti Ahonen. (2006) (U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.46 Kadonneet perij{t
+OL,5,GKausi 7, 5/5. Mystinen postikortti.
+OL,6,GVanha postikortti paljastaa, ett{ Svend
+OL,7,GAagella saattaa olla suvussaan
+OL,8,Gsalaisuus. Luvassa on hankala tapaus,
+OL,9,Gjossa jokainen uusi tieto voi laittaa
+OL,10,Gkoko perinn|njaon uusiksi.
+OL,11,A---------------------------------------
+OL,12,BKlo 17.10 Is{ Brown ja h{nen laumansa
+OL,13,A(7)
+OL,14,GKausi 13, 6/10. Kannustava vaimo. Is{
+OL,15,GBrown tutkii vanhemman konstaapelin
+OL,16,Gkuolemaa, joka tapahtui poliisien
+OL,17,Gp{iv{llisill{. Samassa tilaisuudessa
+OL,18,Gmy|s komisario Goodfellowin vaimo
+OL,19,Gjoutuu hy|kk{yksen kohteeksi. Onko
+OL,20,Gmahdollista, ett{ joku kantoi kaunaa
+OL,21,Guhrille? (U)
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35107
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.56 Str|ms|n joulukalenteri
+OL,5,GValoin ja koristein luotua saa,
+OL,6,Gkaunista joulun tunnelmaa.
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +188,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

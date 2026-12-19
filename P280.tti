@@ -7,25 +7,25 @@ OL,1,A]GSVEITSIN J[[KIEKKO    G]A18.12.D 1/3
 OL,2,K
 OL,3, Ajoie          - Kloten       B    7-4
 OL,4,FBrown         18FRamel         13
-OL,5,BN{ttinen      21BRuotsalainen  33
-OL,6,FCarr          31B(Puhakka)
-OL,7,B(Turkulainen,   FLindroth      46
-OL,8,BTanus)          FJohansson     58
-OL,9,FCarr          36
-OL,10,FDevos         41
-OL,11,B(N{ttinen,Tanus)
-OL,12,FWick          57
-OL,13,FCarr          58
-OL,14,K
-OL,15, Biel           - Ambri-P.     B    4-6
-OL,16,FVermin         3FMuggli         7
-OL,17,FZryd           8FH{fliger      11
-OL,18,FSablatnig     25BVirtanen      19
-OL,19,FZwerger       29BVirtanen      39
-OL,20,                 FJoly          56
-OL,21,                 FM~ller        59
-OL,22,K
-OL,23,K
+OL,5,BN{ttinen      21B(Puhakka)
+OL,6,FCarr          31BRuotsalainen  33
+OL,7,B(Turkulainen,   B(Puhakka)
+OL,8,BTanus)          FLindroth      46
+OL,9,FCarr          36FJohansson     58
+OL,10,B(Tanus)
+OL,11,FDevos         41
+OL,12,B(N{ttinen,Tanus)
+OL,13,FWick          57
+OL,14,FCarr          58
+OL,15,K
+OL,16, Biel           - Ambri-P.     B    4-6
+OL,17,FVermin         3FMuggli         7
+OL,18,FZryd           8FH{fliger      11
+OL,19,FSablatnig     25BVirtanen      19
+OL,20,FZwerger       29BVirtanen      39
+OL,21,                 FJoly          56
+OL,22,                 FM~ller        59
+OL,23,                 B(Virtanen)
 PN,28002
 SC,0002
 PS,8140
@@ -38,7 +38,7 @@ OL,5,FS|rensen      57
 OL,6,K
 OL,7, Rapperswil     - Geneve-S.    B    2-1
 OL,8,FBisig         11BManninen      44
-OL,9,FRask          23
+OL,9,FRask          23B(Granlund)
 OL,10,K
 OL,11, Lugano         - Zug          B    4-3
 OL,12,FCanonica       3FKubalik       22

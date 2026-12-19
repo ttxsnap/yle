@@ -3,103 +3,103 @@ PN,41201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 18.12.2026 23.54   G 1/4
+OL,1,D]GM    TIES[[ 19.12.2026 05.49   G 1/4
 OL,3,C]D          Keskinen Suomi
 OL,4,K
-OL,5, Tie 3  Parkano     ilma  -0,3 Heik.sade
-OL,6,                    tie   -1,0 Mahd.liuk
+OL,5, Tie 3  Parkano     ilma  -0,2 Pouta
+OL,6,                    tie   -1,0 Luminen
 OL,7,K
-OL,8, Tie 4  [{nekoski   ilma  -2,1 Heik.lumi
-OL,9,                    tie   -1,8 Kostea
+OL,8, Tie 4  [{nekoski   ilma  -2,5 Pouta
+OL,9,                    tie   -2,5 Kuiva
 OL,10,K
-OL,11, Tie 4  Viitasaari  ilma  -2,4 Heik.lumi
-OL,12,                    tie   -2,1 Luminen
+OL,11, Tie 4  Viitasaari  ilma  -2,8 Pouta
+OL,12,                    tie   -2,9 Kostea
 OL,13,K
-OL,14, Tie 5  Mikkeli     ilma  -2,9 Heik.lumi
-OL,15,                    tie   -2,5 Luminen
+OL,14, Tie 5  Mikkeli     ilma  -0,2 Pouta
+OL,15,                    tie   -1,2 M{rk{
 OL,16,K
-OL,17, Tie 5  Joroinen    ilma  -3,3 Heik.lumi
-OL,18,                    tie   -2,1 M{rk{
+OL,17, Tie 5  Joroinen    ilma  -3,1 Heik.lumi
+OL,18,                    tie   -2,1 Mahd.liuk
 OL,19,K
-OL,20, Tie 5  Kuopio      ilma  -3,0 Heik.lumi
-OL,21,                    tie   -2,4 Mahd.liuk
+OL,20, Tie 5  Kuopio      ilma  -3,3 Heik.lumi
+OL,21,                    tie   -2,6 Mahd.liuk
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 18.12.2026 23.54   G 2/4
+OL,1,D]GM    TIES[[ 19.12.2026 05.49   G 2/4
 OL,3,C]D          Keskinen Suomi
 OL,4,K
-OL,5, Tie 5  Iisalmi     ilma  -2,7 Heik.lumi
-OL,6,                    tie   -2,4 Mahd.liuk
+OL,5, Tie 5  Iisalmi     ilma  -3,8 Heik.lumi
+OL,6,                    tie   -2,9 M{rk{
 OL,7,K
-OL,8, Tie 6  Parikkala   ilma  -3,2 Pouta
-OL,9,                    tie   -2,3 Mahd.liuk
+OL,8, Tie 6  Parikkala   ilma  -1,6 Pouta
+OL,9,                    tie   -1,8 Mahd.liuk
 OL,10,K
-OL,11, Tie 6  Kitee       ilma  -3,0 Heik.lumi
-OL,12,                    tie   -2,7 Mahd.liuk
+OL,11, Tie 6  Kitee       ilma  -3,2 Pouta
+OL,12,                    tie   -3,0 J{inen
 OL,13,K
-OL,14, Tie 6  Joensuu     ilma  -3,3 Heik.lumi
-OL,15,                    tie   -3,0 M{rk{
+OL,14, Tie 6  Joensuu     ilma  -3,5 Heik.sade
+OL,15,                    tie   -2,6 Luminen
 OL,16,K
-OL,17, Tie 6  Nurmes      ilma  -3,0 Pouta
-OL,18,                    tie   -2,9 Kostea
+OL,17, Tie 6  Nurmes      ilma  -4,4 Heik.lumi
+OL,18,                    tie   -3,6 J{inen
 OL,19,K
-OL,20, Tie 8  Lapv{{rtti  ilma   1,4 Pouta
-OL,21,                    tie   -0,2 M{rk{
+OL,20, Tie 8  Lapv{{rtti  ilma   1,3 Heik.sade
+OL,21,                    tie   -0,3 M{rk{
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 18.12.2026 23.54   G 3/4
+OL,1,D]GM    TIES[[ 19.12.2026 05.49   G 3/4
 OL,3,C]D          Keskinen Suomi
 OL,4,K
-OL,5, Tie 8  Mustasaari  ilma   1,1 Pouta
-OL,6,                    tie    0,1 M{rk{
+OL,5, Tie 8  Mustasaari  ilma   1,2 Pouta
+OL,6,                    tie   -0,4 Mahd.liuk
 OL,7,K
-OL,8, Tie 8  Kruunupyy   ilma   1,2 Pouta
-OL,9,                    tie    0,2 M{rk{
+OL,8, Tie 8  Kruunupyy   ilma   0,3 Pouta
+OL,9,                    tie   -0,8 Mahd.liuk
 OL,10,K
-OL,11, Tie 9  L{ngelm{ki  ilma  -0,4 Pouta
-OL,12,                    tie   -1,0 Mahd.liuk
+OL,11, Tie 9  L{ngelm{ki  ilma   0,1 Pouta
+OL,12,                    tie   -1,0 M{rk{
 OL,13,K
-OL,14, Tie 9  J{ms{       ilma  -2,6 Pouta
-OL,15,                    tie   -2,7 Luminen
+OL,14, Tie 9  J{ms{       ilma  -0,3 Pouta
+OL,15,                    tie   -1,3 Mahd.liuk
 OL,16,K
-OL,17, Tie 9  Jyv{skyl{   ilma  -2,2 Pouta
-OL,18,                    tie   -3,4 Mahd.liuk
+OL,17, Tie 9  Jyv{skyl{   ilma  -1,4 Heik.lumi
+OL,18,                    tie   -2,0 M{rk{
 OL,19,K
-OL,20, Tie 9  Hankasalmi  ilma  -2,2 Heik.lumi
-OL,21,                    tie   -2,0 Mahd.liuk
+OL,20, Tie 9  Hankasalmi  ilma  -3,3 Pouta
+OL,21,                    tie   -2,7 Mahd.liuk
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 18.12.2026 23.54   G 4/4
+OL,1,D]GM    TIES[[ 19.12.2026 05.49   G 4/4
 OL,3,C]D          Keskinen Suomi
 OL,4,K
-OL,5, Tie 9  V{rtsil{    ilma  -3,7 Heik.lumi
-OL,6,                    tie   -3,9 M{rk{
+OL,5, Tie 9  V{rtsil{    ilma  -4,1 Heik.lumi
+OL,6,                    tie   -3,6 M{rk{
 OL,7,K
-OL,8, Tie 13 L{s{koski   ilma  -3,0 Heik.lumi
-OL,9,                    tie   -2,3 Mahd.liuk
+OL,8, Tie 13 L{s{koski   ilma  -1,9 Pouta
+OL,9,                    tie   -2,0 Mahd.liuk
 OL,10,K
-OL,11, Tie 13 Kyyj{rvi    ilma  -2,6 Pouta
-OL,12,                    tie   -2,4 Mahd.liuk
+OL,11, Tie 13 Kyyj{rvi    ilma  -2,3 Pouta
+OL,12,                    tie   -2,6 J{inen
 OL,13,K
-OL,14, Tie 14 Savonlinna  ilma  -2,7 Heik.lumi
-OL,15,                    tie   -2,0 M{rk{
+OL,14, Tie 14 Savonlinna  ilma  -0,9 Pouta
+OL,15,                    tie   -1,4 M{rk{
 OL,16,K
-OL,17, Tie 18 T|ys{       ilma  -1,5 Pouta
-OL,18,                    tie   -1,6 Kostea
+OL,17, Tie 18 T|ys{       ilma  -0,8 Heik.lumi
+OL,18,                    tie   -1,7 Kuiva
 OL,19,K
-OL,20, Tie 66 Lapua       ilma   0,2 Pouta
-OL,21,                    tie   -0,8 M{rk{
+OL,20, Tie 66 Lapua       ilma  -0,2 Pouta
+OL,21,                    tie   -1,2 Mahd.liuk
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi

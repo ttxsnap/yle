@@ -3,7 +3,34 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           PERJANTAI  G 1/5
+OL,1,D]GPirkanmaa           LAUANTAI   G 1/5
+OL,2,K
+OL,3,BIhminen raahautui bussin alla pitk{n
+OL,4,Bmatkan Tampereella, loukkaantui
+OL,5,Bvakavasti
+OL,6,GBussin alla raahautunut ihminen
+OL,7,Gloukkaantui perjantai-iltana vakavasti
+OL,8,GTampereella. Asiasta kertoo Pirkanmaan
+OL,9,Gpelastuslaitos.
+OL,10,FPelastuslaitoksen mukaan onnettomuuteen
+OL,11,Fjoutunut ihminen oli horjahtanut
+OL,12,Fpoistuessaan bussista ja kaatunut
+OL,13,Fbussin alle tai sen viereen. H{n oli
+OL,14,Fj{{nyt vaatteistaan kiinni bussin
+OL,15,Fpohjarakenteisiin bussin l{htiess{
+OL,16,Fliikkeelle.
+OL,17,GUhri raahautui pelastuslaitoksen mukaan
+OL,18,Gbussin alla pitk{n matkan, ennen kuin
+OL,19,Gsivullinen oli havainnut tilanteen ja
+OL,20,Gsaanut bussin kuljettajan huomion ja
+OL,21,Gbussin pys{ytetty{.
+OL,22,K
+OL,23,K
+PN,51002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           PERJANTAI  G 2/5
 OL,2,K
 OL,3,BPetoakin vaanii pakkanen - n{in
 OL,4,Bluontokoulussa opitaan talviluonnossa
@@ -27,11 +54,11 @@ OL,21,Foravana loppuun asti.
 OL,22,G- En l|yt{nyt tarpeeksi ruokaa.
 OL,23,K
 OL,26,@kDMZOhsd@AOh~d@AOh
-PN,51002
-SC,0002
+PN,51003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           PERJANTAI  G 2/5
+OL,1,D]GPirkanmaa           PERJANTAI  G 3/5
 OL,2,K
 OL,3,BSappeen toimitusjohtaja puolustaa
 OL,4,Bpienen Mustanvuoren jatkoa:
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@md@AO]ndDIO]
-PN,51003
-SC,0003
+PN,51004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           PERJANTAI  G 3/5
+OL,1,D]GPirkanmaa           PERJANTAI  G 4/5
 OL,2,K
 OL,3,BP{{radan junaliikenteess{ muutaman
 OL,4,Bminuutin viiveit{ - VR:lle kuulumaton
@@ -83,11 +110,11 @@ OL,21,Fjunalle tulee noin 35 minuutin
 OL,22,Fmy|h{styminen.
 OL,23,K
 OL,26,@ldISOh
-PN,51004
-SC,0004
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 4/5
+OL,1,D]GPirkanmaa           TORSTAI    G 5/5
 OL,2,K
 OL,3,BTampere, Turku, Helsinki - sama sohjo,
 OL,4,Beri kaupunki
@@ -111,31 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kDMZOhsDFLOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 5/5
-OL,2,K
-OL,3,BN{sij{rvi on korkealla ja
-OL,4,BTammerkoskessa ohijuoksutetaan - tulvat
-OL,5,Bvoivat jatkua kev{ttalveen
-OL,6,GPohjoisen Pirkanmaan j{rvet ovat
-OL,7,Gj{{tyneet kev{ttulvalukemiin.
-OL,8,GTavallista korkeampi vesi kasvattaa
-OL,9,Gtalvitulvan riski{ my|s Kokem{enjoella.
-OL,10,FVedenkorkeudet ovat tulvalukemissa
-OL,11,Fpohjoisella Pirkanmaalla, tiedottavat
-OL,12,Felinvoimakeskukset.
-OL,13,GTavallista korkeammat pinnankorkeudet
-OL,14,Gkasvattavat keskusten mukaan
-OL,15,Gtalvitulvan riski{ my|s Kokem{enjoella.
-OL,16,FKohonnut tulvariski n{kyy erityisesti
-OL,17,FVanajavedell{ ja Tampereen
-OL,18,FPyh{j{rvell{, joiden pinnankorkeudet
-OL,19,Fvoivat heilahdella tavallista rajummin.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDP`Oh
