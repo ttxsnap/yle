@@ -6,34 +6,6 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
-OL,4, 16.07GFaunin iltap{iv{C>346
-OL,5, 17.00GYle Uutiset ja s{{
-OL,6, 17.05GMarko Gustafsson: K{{nnekohdissa
-OL,7,      GLiisa Keltikangas-J{rvinenC>346
-OL,8, 17.53GYksi on hyv{{ seuraa
-OL,9, 18.00GEhtookellot: Muurlan kirkon
-OL,10,      Gkellot
-OL,11, 18.01GIltahartausC>346
-OL,12, 18.10GLauantain toivotut levytC>346
-OL,13, 19.00GYle Uutiset ja s{{
-OL,14, 19.02GJoulumusiikin S{vel on vapaaC>346
-OL,15, 21.00GUutispodcast: Stubb varoitti
-OL,16,      Gl{hestyv{st{ teko{lykatastrofista
-OL,17,      G- mist{ on kyse?C>346
-OL,18, 21.24GAitiovieras: Arja Koriseva:
-OL,19,      G"Joulu saa aikaan monenlaisia
-OL,20,      Gihmeit{"C>346
-OL,21, 22.28GRadio 1 soiC>346
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@ydCGOh
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Lauantai 19.12.
-OL,3,S#######################################
 OL,4, 22.40GKeinuva talo - Mika Kauhanen:
 OL,5,      GSininen hetkiC>346
 OL,6, 23.40GY|klassinen
@@ -54,11 +26,11 @@ OL,20, 10.00GMuskarimessu Taulum{en kirkosta
 OL,21,      GJyv{skyl{st{
 OL,22, 11.00GMuistojen bulevardi
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
 OL,4, 12.00GYle Uutiset ja s{{
@@ -81,11 +53,11 @@ OL,20, 17.06GKaustinen 2026: Johanna Juhola &
 OL,21,      GOona Sinkko
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
 OL,4, 17.59GJazzklubi: Timo K{m{r{inen: "Ei
@@ -108,11 +80,11 @@ OL,20,      GMarita Paasonen levitt{{ k{sill{
 OL,21,      Gtekemisen iloa
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
 OL,4, 21.49GKlasariparatiisi: Ihmemies
@@ -135,3 +107,31 @@ OL,20, 07.06GAamusoitto
 OL,21, 08.00GYle Uutiset ja s{{
 OL,22, 08.07GRadio 1:n aamu
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Maanantai 21.12.
+OL,3,S#######################################
+OL,4, 09.00GYle Uutiset
+OL,5, 09.04GMuistojen bulevardi
+OL,6, 10.00GVirtasen taloushistoria:
+OL,7,      GVauvoille osakkeita valtiolta?
+OL,8, 10.55GYksi on hyv{{ seuraa
+OL,9, 11.00GV{lilevyj{: Joululevyj{ tehd{{n
+OL,10,      Gyh{!
+OL,11, 11.57GP{iv{n mietelause ja Turun
+OL,12,      Gtuomiokirkon kello ly| 12
+OL,13, 12.00GYle Uutiset ja s{{
+OL,14, 12.05GEl{v{ historia: [l{ mene liian
+OL,15,      Gmy|h{{n saunaan! - tonttujen
+OL,16,      Ghurja historia
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@wDLXOh

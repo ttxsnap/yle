@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 2/3
 OL,2,K
-OL,3,GAS Moon     - Akaa         B3-5 (2-2)
-OL,4,K
-OL,5,B04.48 1-0 Kylm{l{ (6m)
-OL,6,F05.53 1-1 Intala (Vuohtoniemi)
-OL,7,B18.51 2-1 Ojala (Junnila)
-OL,8,F19.34 2-2 Suarez (Vuohtoniemi)
-OL,9,B35.20 3-2 Ulander (Knuutinen)
-OL,10,F36.51 3-3 Vuohtoniemi (Suarez)
-OL,11,F40.32 3-4 Suarez (Vuohtoniemi)
-OL,12,F42.12 3-5 Suarez
-OL,13,K
-OL,14,Bklo 17.00
-OL,15,K
-OL,16,GFC Kemi     - VehU         F1-1
+OL,3,GAS Moon     - Akaa         B3-5 ja
+OL,4,                              B3-3 (2-2)
+OL,5,K
+OL,6,B04.48 1-0 Kylm{l{ (6m)
+OL,7,F05.53 1-1 Intala (Vuohtoniemi)
+OL,8,B18.51 2-1 Ojala (Junnila)
+OL,9,F19.34 2-2 Suarez (Vuohtoniemi)
+OL,10,B35.20 3-2 Ulander (Knuutinen)
+OL,11,F36.51 3-3 Vuohtoniemi (Suarez)
+OL,12,F40.32 3-4 Suarez (Vuohtoniemi)
+OL,13,F42.12 3-5 Suarez
+OL,14,K
+OL,15,GFC Kemi     - VehU         B vm 3-2
+OL,16,                      Bja 2-2, 2-2 (1-1)
 OL,17,K
 OL,18,F14.28 0-1 Kotti (Kiikkinen)
 OL,19,B17.01 1-1 Nasser (Cizmar)
-OL,20,K
-OL,21,K
+OL,20,F23.53 1-2 Laakso (Hannula)
+OL,21,B30.22 2-2 Nasser
 OL,22,K
 OL,23,K
 PN,28703
@@ -59,19 +59,19 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 3/3
 OL,2,K
-OL,3,K
-OL,4,Bklo 19.00
-OL,5,K
-OL,6,GAU          - Vieska
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,3,GAU          - Vieska       B4-7 (2-3)
+OL,4,K
+OL,5,F01.45 0-1 V{h{aho (Ojala)
+OL,6,B03.14 1-1 Bushi (Barbata)
+OL,7,B10.27 2-1 Barbata (Bushi)
+OL,8,F12.38 2-2 Laakso (K{{nt{)
+OL,9,F14.37 2-3 K{{nt{ (Laakso)
+OL,10,F26.09 2-4 Heikkil{ Kimi (K{{nt{)
+OL,11,F30.51 2-5 Pichugin
+OL,12,F36.48 2-6 K{{nt{ (Heikkil{ Kimi)
+OL,13,F37.15 2-7 Savolainen
+OL,14,B38.17 3-7 Tamminen
+OL,15,B39.11 4-7 Louhela (Bushi)
 OL,16,K
 OL,17,K
 OL,18,K

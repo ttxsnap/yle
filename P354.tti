@@ -1,36 +1,39 @@
 DE,Yle TV1 HD
 PN,35401
+SC,0000
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
+OL,2,Qj5$S]ATV2:n ohjelmia          La 19.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.45 ParatiisiA(12)ET
+OL,5,GK3, 5/6. Isien synnit. Suomesta alkanut
+OL,6,Grikostutkinta muuttuu yh{
+OL,7,Gvaarallisemmaksi edetess{{n syvemm{lle
+OL,8,Gkohti Kanariansaarten alamaailman
+OL,9,Gkivikovaa ydint{. (2023)(U)
+OL,10,A---------------------------------------
+OL,11,BKlo 23.40 Olaus ja amerikkalainen
+OL,12,BunelmaB(S)ET
+OL,13,GKausi 1, 2/5. Tulos tai ulos. Olaus ei
+OL,14,Gsaa mielest{{n tarpeeksi peliaikaa.
+OL,15,GRiitt{v{tk| lupaukset ensi vuoden
+OL,16,Gpelipaikasta, vai t{ytyyk| h{nen
+OL,17,Gp{ivitt{{ unelmiaan?
+OL,18,A---------------------------------------
+OL,19,BKlo 0.03 YleX Joulubiisi 2026 musavideo
+OL,20,ET
+OL,21,GYLEX JOULUBIISI 2026: JOULUB[MSKIT
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35402
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
-OL,2,Qj5$S]ATV2:n ohjelmia          La 19.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.45 Joulukalenteri: J{{t{v{
-OL,5,BseikkailuB(S)ET
-OL,6,G19/24. Paluu Korvatunturille. Pirpana
-OL,7,Gesittelee J{{tikkiselle paikkoja.
-OL,8,GV{in|kkinen saa teht{v{kseen selvitt{{,
-OL,9,Gmist{ Korvatunturia riivaava kylmyys
-OL,10,Gjohtuu. Kuvailutulkattu. (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 21.00 Pieni pyhiinvaellusA(7)ET
-OL,13,GRitva joutuu salaamaan ja hylk{{m{{n
-OL,14,Gaviottoman lapsensa 50-luvun Etel{-
-OL,15,GPohjanmaalla. Rooleissa: Saana
-OL,16,GHyv{rinen, Esko Nikkari, Maria
-OL,17,GJ{rvenhelmi. Ohjaus: Heikki Kujanp{{.
-OL,18,GDada-Filmi Oy & YLE Draama. (1999)(U)
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          La 19.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.00 Hormonit!B(S)ET
@@ -54,10 +57,10 @@ OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
 PN,35403
-SC,0003
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          La 19.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.40 Olaus ja amerikkalainen

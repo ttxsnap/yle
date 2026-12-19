@@ -3,34 +3,34 @@ PN,18201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  1/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, FESGDYNA   108,32 EUR 17 C+0,92  C+4,30
-OL,6, FFAMERICA  503,12 USD 17 C+3,08  C+0,83
-OL,7, FFCHINA     62,84 USD 17 F-0,25 F-18,36
-OL,8, FFDYNAMIC   35,59 EUR 17 C+0,68  C+9,27
-OL,9, FFEMERMAR   56,70 USD 17 C+2,22 C+11,26
-OL,10, FFEUROEQT   95,20 EUR 17 C+1,51  C+7,36
-OL,11, FFEUROPEA   87,18 EUR 17 C+1,00  C+7,36
-OL,12, FFEUSMACO  121,41 EUR 17 C+1,45 C+12,53
-OL,13, FFEUSTRGR   31,65 EUR 17 C+1,22  C+8,50
-OL,14, FFEUSTRVA   26,80 EUR 17 C+0,83 C+13,37
-OL,15, FFGLOBEQT   63,97 USD 17 C+3,75  F-5,15
-OL,16, FFGROWTH    46,48 USD 17 C+3,82  F-8,84
-OL,17, FFINDIA    121,89 USD 17 C+0,39  F-1,46
-OL,18, FFJAPANES   59,63 USD 17 C+2,28  F-0,72
-OL,19, FFLATINAM   48,68 USD 17 C+1,59  F-8,72
-OL,20, FFVALUA    231,10 EUR 17 C+2,08G      -
-OL,21, FFVALUE     56,68 USD 17 C+1,96 C+10,21
+OL,6, FFAMERICA  509,83 USD 18 C+1,33  C+2,19
+OL,7, FFCHINA     62,95 USD 18 C+0,18 F-17,71
+OL,8, FFDYNAMIC   35,98 EUR 18 C+1,10 C+10,50
+OL,9, FFEMERMAR   56,65 USD 18 F-0,09 C+11,19
+OL,10, FFEUROEQT   96,08 EUR 18 C+0,92  C+8,42
+OL,11, FFEUROPEA   88,32 EUR 18 C+1,31  C+8,74
+OL,12, FFEUSMACO  122,56 EUR 18 C+0,95 C+13,33
+OL,13, FFEUSTRGR   31,96 EUR 18 C+0,98  C+9,53
+OL,14, FFEUSTRVA   27,17 EUR 18 C+1,38 C+14,88
+OL,15, FFGLOBEQT   64,62 USD 18 C+1,02  F-4,04
+OL,16, FFGROWTH    47,05 USD 18 C+1,23  F-6,94
+OL,17, FFINDIA    122,39 USD 18 C+0,41  F-1,57
+OL,18, FFJAPANES   59,93 USD 18 C+0,50  C+0,77
+OL,19, FFLATINAM   48,71 USD 18 C+0,06  F-8,44
+OL,20, FFVALUA    234,80 EUR 18 C+1,60G      -
+OL,21, FFVALUE     57,49 USD 18 C+1,43 C+11,59
 OL,22, FIEREMERME  10,52 EUR 17 C+1,50G      -
 OL,23, FIEREMERMU  11,25 USD 17 C+1,64G      -
 PN,18202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  2/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  3/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  4/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  5/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 18.12. 20:40
+OL,1,D]GRahastojen arvot 19.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  6/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

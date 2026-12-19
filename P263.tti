@@ -13,11 +13,11 @@ OL,7,GNokian KrP    14 10  2  0  2 123-64  34
 OL,8,GClassic       12 10  1  0  1 148-48  32
 OL,9,GIndians       12  6  1  2  3  73-49  22
 OL,10,GEr{Viikingit  14  6  0  1  7  65-79  19
-OL,11,GO2-Jyv{skyl{  14  5  1  1  7  60-96  18
-OL,12,GOLS           12  3  0  2  7  48-84  11
-OL,13,FHawks         12  3  0  1  8  41-80  10
-OL,14,FTPS           14  2  2  0 10  57-92  10
-OL,15,BJymy          12  1  1  0 10  47-121  5
+OL,11,GO2-Jyv{skyl{  15  5  1  1  8  64-102 18
+OL,12,GTPS           15  3  2  0 10  63-96  13
+OL,13,FOLS           12  3  0  2  7  48-84  11
+OL,14,FHawks         13  3  0  1  9  45-86  10
+OL,15,BJymy          13  2  1  0 10  53-125  8
 OL,16,GLASB          14  0  0  1 13  32-158  1
 OL,17,K
 OL,18,FRunkosarjassa pelataan 28 kierrosta
@@ -35,8 +35,8 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bla 19.12.
-OL,6,GHawks        - Jymy         Fklo 16.00
-OL,7,GO2-JKL       - TPS          Fklo 18.00
+OL,6,GHawks        - Jymy         B4-6
+OL,7,GO2-JKL       - TPS          B4-6
 OL,8,K
 OL,9,Bsu 20.12.
 OL,10,GOLS          - TPS          Fklo 15.00

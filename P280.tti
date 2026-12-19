@@ -1,22 +1,77 @@
 DE,Yle TV1 HD
-PN,28000
-SC,0000
+PN,28001
+SC,0001
 PS,8140
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A19.12.  1/1
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A19.12.D 1/3
 OL,2,K
-OL,3, Ambri-P.       - ZSC Lions      G20.45
-OL,4,K
-OL,5, Bern           - Ajoie          G20.45
-OL,6,K
-OL,7, Davos          - Rapperswil     G20.45
+OL,3, Ambri-P.       - ZSC Lions    B ja 6-5
+OL,4,FJoly           5FAndrighetto   31
+OL,5,BVirtanen      31FKnak          37
+OL,6,FSchnarr       56FKnak          40
+OL,7,B(Virtanen)      BLammikko      43
+OL,8,FHeed          57B(Lehtonen)
+OL,9,FKodytek       58FGrant         50
+OL,10,EJoly          63
+OL,11,K
+OL,12, Bern           - Ajoie        B    5-3
+OL,13,FBaumgartner    0BN{ttinen       1
+OL,14,FDionicio      24FBerthoud      15
+OL,15,FM~ller        41B(Tanus)
+OL,16,FM~ller        41FSopa          30
+OL,17,FBemstr|m      50
+OL,18,K
+OL,19, Davos          - Rapperswil   B vl 3-2
+OL,20,FJ{ger         19FLarsson       15
+OL,21,FZadina        46FJensen        56
+OL,22,EKessler       65
+OL,23,K
+PN,28002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A19.12.D 2/3
+OL,2,K
+OL,3, Geneve-S.      - Fribourg     B    2-1
+OL,4,FMarsden       13BLuoto          7
+OL,5,B(Saarij{rvi)
+OL,6,FM~ller        37
+OL,7,K
+OL,8, Kloten         - Biel         B    6-3
+OL,9,FH~gli          1FSylveg}rd     25
+OL,10,FH~gli         11FSkinner       37
+OL,11,B(Ruotsalainen,  FS|derstr|m    59
+OL,12,BPuhakka)
+OL,13,FWeibel        47
+OL,14,BRuotsalainen  52
+OL,15,FJohansson     58
+OL,16,FJohansson     59
+OL,17,K
+OL,18, Lausanne       - Lugano       B    5-2
+OL,19,FRiat           9FAlatalo        6
+OL,20,FFuchs         18FZanetti       29
+OL,21,FKurashev      55
+OL,22,FRiat          56
+OL,23,FFuchs         57
+PN,28003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A19.12.D 3/3
+OL,2,K
+OL,3, Zug            - SCL Tigers   B    4-2
+OL,4,FTatar         26FDahl`n         2
+OL,5,FAntenen       46B(Bj|rninen)
+OL,6,FMartschini    53FSchmutz       27
+OL,7,FSklenicka     59
 OL,8,K
-OL,9, Geneve-S.      - Fribourg       G20.45
+OL,9,K
 OL,10,K
-OL,11, Kloten         - Biel           G20.45
+OL,11,K
 OL,12,K
-OL,13, Lausanne       - Lugano         G20.45
+OL,13,K
 OL,14,K
-OL,15, Zug            - SCL Tigers     G20.45
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

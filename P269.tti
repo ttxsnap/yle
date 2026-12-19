@@ -10,17 +10,17 @@ OL,4,K
 OL,5,GBlackbirds    16 13  1  0  2 125-64  41
 OL,6,GKoovee        14 10  1  0  3 121-87  32
 OL,7,GTiikerit      16 10  1  0  5  98-65  32
-OL,8,GSBS Wirmo     13  8  2  0  3  79-62  28
-OL,9,GRangers       15  6  2  0  7  83-78  22
-OL,10,GLNM           11  5  2  1  3  56-56  20
+OL,8,GSBS Wirmo     14  9  2  0  3  86-67  31
+OL,9,GLNM           12  6  2  1  3  63-59  23
+OL,10,GRangers       15  6  2  0  7  83-78  22
 OL,11,GM-Team        14  6  0  1  7  70-75  19
-OL,12,GJosba         12  5  1  2  4  61-49  19
+OL,12,GJosba         13  5  1  2  5  66-56  19
 OL,13,FSalBa         14  4  2  2  6  72-77  18
-OL,14,FKarhut        13  3  1  4  5  62-85  15
-OL,15,FNibacos       12  2  1  4  5  51-74  12
-OL,16,BFBC Turku     13  2  1  1  9  53-77   9
+OL,14,FNibacos       13  3  1  4  5  60-79  15
+OL,15,FKarhut        13  3  1  4  5  62-85  15
+OL,16,BFBC Turku     14  2  1  1 10  58-86   9
 OL,17,BPirkat        13  2  1  1  9  64-100  9
-OL,18,GSB Vantaa     14  2  1  1 10  54-100  9
+OL,18,GSB Vantaa     15  2  1  1 11  57-107  9
 OL,19,K
 OL,20,FRunkosarjassa pelataan 26 kierrosta
 OL,21,K
@@ -36,9 +36,9 @@ OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bla 19.12.
 OL,6,GKarhut       - M-Team       B4-3
-OL,7,GJosba        - Wirmo        Fklo 17.00
-OL,8,GLNM          - Vantaa       Fklo 17.00
-OL,9,GNibacos      - FBC          Fklo 18.00
+OL,7,GJosba        - Wirmo        B5-7
+OL,8,GLNM          - Vantaa       B7-3
+OL,9,GNibacos      - FBC          B9-5
 OL,10,K
 OL,11,Bsu 20.12.
 OL,12,GLNM          - FBC          Fklo 15.00
@@ -66,9 +66,9 @@ OL,6,GFB Factor     14  7  3  2  2  87-75  29
 OL,7,GBlue Fox      13  8  2  0  3  70-43  28
 OL,8,GO2-Jyv{skyl{  13  8  1  1  3  82-57  27
 OL,9,GM-Team        13  8  0  3  2  66-46  27
-OL,10,GHaHe          12  7  0  0  5  52-40  21
-OL,11,G]IF           13  4  2  2  5  50-52  18
-OL,12,GH{me Stars    13  5  0  1  7  49-57  16
+OL,10,GHaHe          13  7  0  0  6  54-43  21
+OL,11,GH{me Stars    14  6  0  1  7  52-59  19
+OL,12,G]IF           13  4  2  2  5  50-52  18
 OL,13,FWelhot        15  2  2  2  9  44-82  12
 OL,14,FSalBa         14  2  2  1  9  44-68  11
 OL,15,BNibacos       14  3  0  1 10  58-89  10
@@ -93,7 +93,7 @@ OL,6,GO2-JKL       - Factor       B11-5
 OL,7,GSalBa        - Welhot       B10-2
 OL,8,GBlue Fox     - YT Jalpa     B7-1
 OL,9,GNibacos      - ]IF          B6-4
-OL,10,GHaHe         - H{me         Fklo 18.00
+OL,10,GHaHe         - H{me         B2-3
 OL,11,K
 OL,12,Bsu 20.12.
 OL,13,GNibacos      - YT Jalpa     Fklo 13.00

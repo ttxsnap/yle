@@ -9,14 +9,14 @@ OL,3,GLempo-Volley 14 11  1  2  0 40-11 37
 OL,4,GVantaa Ducks 13  9  2  1  1 35-13 32
 OL,5,GSampo        12  8  0  1  3 26-15 25
 OL,6,GJankko       13  7  1  1  4 26-22 24
-OL,7,GKiisto       10  4  3  1  2 24-17 19
+OL,7,GKiisto       11  5  3  1  2 27-17 22
 OL,8,GIsku         14  4  2  1  7 24-30 17
 OL,9,GP{Lu         13  2  2  4  5 23-31 14
 OL,10,GKuortane     13  4  0  2  7 18-29 14
 OL,11,GIsku-Veikot  11  2  2  0  7 14-26 10
 OL,12,GHuki JKL     14  2  2  0 10 17-34 10
 OL,13,GOsVa         11  2  1  2  6 16-26 10
-OL,14,GPuMa         10  3  0  1  6 14-23 10
+OL,14,GPuMa         11  3  0  1  7 14-26 10
 OL,15,K
 OL,16,FRunkosarjassa pelataan 22 kierrosta
 OL,17,K
@@ -35,7 +35,7 @@ OL,2,K
 OL,3,Bla 19.12.
 OL,4,GHuki JKL     - Lempo-Volley B0-3
 OL,5,GIsku         - Jankko       B3-0
-OL,6,GPuMa         - Kiisto       Fklo 17.00
+OL,6,GPuMa         - Kiisto       B0-3
 OL,7,K
 OL,8,Bsu 20.12.
 OL,9,GOsVa         - Sampo        Fklo 14.00
@@ -60,8 +60,8 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 3/4
 OL,2,K
 OL,3,GLP Viesti Ak 13  9  3  0  1 37-12 33
-OL,4,GTsemppi-82   12  7  2  2  1 32-15 27
-OL,5,GLempo-Volley 11  6  2  2  1 29-15 24
+OL,4,GLempo-Volley 12  7  2  2  1 32-15 27
+OL,5,GTsemppi-82   12  7  2  2  1 32-15 27
 OL,6,GPuMa HVA     10  4  5  0  1 28-16 22
 OL,7,GPyrint|      12  5  2  2  3 26-21 21
 OL,8,GIsku         12  4  2  3  3 24-22 19
@@ -70,7 +70,7 @@ OL,10,GLP Vampula   12  3  1  2  6 17-27 13
 OL,11,GNJ Akatemia  11  3  0  4  4 17-26 13
 OL,12,GPuWo         12  2  0  2  8 11-31  8
 OL,13,GEr{          12  2  0  1  9 12-30  7
-OL,14,GJoen Juju    10  1  0  0  9  7-28  3
+OL,14,GJoen Juju    11  1  0  0 10  7-31  3
 OL,15,K
 OL,16,FRunkosarjassa pelataan 22 kierrosta
 OL,17,K
@@ -87,7 +87,7 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 4/4
 OL,2,K
 OL,3,Bla 19.12.
-OL,4,GJoen Juju    - Lempo-Volley Fklo 17.00
+OL,4,GJoen Juju    - Lempo-Volley B0-3
 OL,5,K
 OL,6,Bsu 20.12.
 OL,7,GPuMa HVA     - TuUL         Fklo 14.00

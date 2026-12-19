@@ -3,7 +3,7 @@ PN,67501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 1/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 1/3
 OL,2,K
 OL,3, Birmingham    - West Ham     B0-2 (0-1)
 OL,4,                FMavropanos   42
@@ -30,26 +30,53 @@ PN,67502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 2/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 2/3
 OL,2,K
-OL,3,Bklo 17.00
-OL,4,K
-OL,5, Burnley       - Stoke        F0-2 (0-2)
-OL,6,                FWilmot       23
-OL,7,                FLawal        32
-OL,8,K
-OL,9, Derby         - Lincoln City F0-0 (0-0)
+OL,3, Burnley       - Stoke        B3-3 (0-2)
+OL,4,FJohansson  om50FWilmot       23
+OL,5,FPires        58FLawal        32
+OL,6,FRamazani     83FLawal        65
+OL,7,K
+OL,8, Derby         - Lincoln City B1-1 (0-0)
+OL,9,FSalvesen   90+1FHackett      64
 OL,10,K
-OL,11, Middlesbrough - Portsmouth   F0-0 (0-0)
+OL,11, Middlesbrough - Portsmouth   B1-0 (0-0)
+OL,12,FConway       55
+OL,13,K
+OL,14, Norwich       - WolverhamptonB3-1 (1-1)
+OL,15,FBrooks       39FGomes        03
+OL,16,AMcLean   # 45+3
+OL,17,FWright       51
+OL,18,FKvistgaarden 78
+OL,19,AKvistgaard # 81
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,67503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 3/3
+OL,2,K
+OL,3, Southampton   - Blackburn    B3-2 (1-1)
+OL,4,FLarin        15FBeyuku       11
+OL,5,FMatsuki      52FCantwell     63
+OL,6,FLarin      rp68ABeyuku     # 85
+OL,7,K
+OL,8, Wrexham       - QPR          B2-1 (0-0)
+OL,9,FKabor`       60FChair        82
+OL,10,FMoore        65
+OL,11,K
 OL,12,K
-OL,13, Norwich       - WolverhamptonF1-1 (1-1)
-OL,14,FBrooks       39FGomes        03
-OL,15,AMcLean   # 45+3
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17, Southampton   - Blackburn    F1-1 (1-1)
-OL,18,FLarin        15FBeyuku       11
+OL,17,K
+OL,18,K
 OL,19,K
-OL,20, Wrexham       - QPR          F0-0 (0-0)
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

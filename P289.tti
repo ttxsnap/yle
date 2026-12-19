@@ -49,7 +49,7 @@ OL,16,K
 OL,17,GPato        - Peto United  B2-2 (2-1)
 OL,18,K
 OL,19,B07.24 1-0 Matinaro
-OL,20,B11.12 2-0 Salo (Matinaro)
+OL,20,B11.12 2-0 Salo (Arponen)
 OL,21,F17.42 2-1 H{nninen (Kyt|l{)
 OL,22,F24.44 2-2 Kyt|l{ (H{nninen)
 OL,23,K
@@ -59,17 +59,17 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 3/7
 OL,2,K
-OL,3,K
-OL,4,Bklo 18.00
-OL,5,K
-OL,6,GBFF GAZIJE  - JoSePa       F0-0
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
+OL,3,GBFF GAZIJE  - JoSePa       B4-5 (2-1)
+OL,4,K
+OL,5,B10.19 1-0 Mujkic (Ghulamzada)
+OL,6,F16.02 1-1 Haapam{ki (Paappanen Oliver)
+OL,7,B18.27 2-1 Muzyka (Kalabic)
+OL,8,F26.35 2-2 Happonen (Paappanen Oliver)
+OL,9,B27.04 3-2 Elkaz (Muzyka)
+OL,10,F32.46 3-3 Ihalainen Leino
+OL,11,F36.43 3-4 Kassala (Haapam{ki)
+OL,12,B38.36 4-4 Mujkic (Kasperovych)
+OL,13,F39.21 4-5 Kahilampi (Happonen)
 OL,14,K
 OL,15,K
 OL,16,K
@@ -140,21 +140,21 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 6/7
 OL,2,K
-OL,3,K
-OL,4,Bklo 16.30
-OL,5,K
-OL,6,GTPV         - Pato         F3-5
-OL,7,K
-OL,8,F00.12 0-1 Hakala (Ruuskanen)
-OL,9,B01.13 1-1 Keskitalo (Ruponen)
-OL,10,F01.39 1-2 Huhta (Korpisaari)
-OL,11,F02.54 1-3 Autio (Hakala)
-OL,12,B17.41 2-3 Koivisto (Koulik)
-OL,13,B24.00 3-3 Koivisto
-OL,14,F26.07 3-4 Hakala (Ruuskanen)
-OL,15,F30.35 3-5 Kulmala
+OL,3,GTPV         - Pato         B5-6 (2-3)
+OL,4,K
+OL,5,F00.12 0-1 Hakala (Ruuskanen)
+OL,6,B01.13 1-1 Keskitalo (Ruponen)
+OL,7,F01.39 1-2 Huhta (Korpisaari)
+OL,8,F02.54 1-3 Autio (Hakala)
+OL,9,B17.41 2-3 Koivisto (Koulik)
+OL,10,B24.00 3-3 Koivisto
+OL,11,F26.07 3-4 Hakala (Ruuskanen)
+OL,12,F30.35 3-5 Kulmala
+OL,13,F34.03 3-6 Yl{-Soininm{ki (Ruuskanen)
+OL,14,B38.10 4-6 Liitti (Taivassalo)
+OL,15,B39.44 5-6 Keskitalo (Koivisto)
 OL,16,K
-OL,17,GVIFK        - FC Br{nd|p.  F2-0
+OL,17,GVIFK        - FC Br{nd|p.  B2-0 (0-0)
 OL,18,K
 OL,19,B25.44 1-0 Berts (Lillhonga)
 OL,20,B32.25 2-0 Kass
@@ -167,16 +167,16 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 7/7
 OL,2,K
-OL,3,K
-OL,4,Bklo 19.30
-OL,5,K
-OL,6,GPP-70       - TuTo
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,3,GPP-70       - TuTo         B6-2 (5-0)
+OL,4,K
+OL,5,B01.25 1-0 Oma maali
+OL,6,B01.59 2-0 Salom{ki (Lepikonm{ki)
+OL,7,B05.43 3-0 Erden (Kalliala)
+OL,8,B09.17 4-0 P|yry (Wiik)
+OL,9,B16.59 5-0 Erden (Kalliala)
+OL,10,F20.57 5-1 L{hdesm{ki (Laurila)
+OL,11,B28.01 6-1 Erden (H{kli)
+OL,12,F38.35 6-2 Abi Mosleh (L{hdesm{ki)
 OL,13,K
 OL,14,K
 OL,15,K

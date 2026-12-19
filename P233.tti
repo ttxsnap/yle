@@ -8,12 +8,12 @@ OL,2,T#######################################
 OL,3,K
 OL,4,K
 OL,5, K-Espoo    24 23  0  1  0 121- 25  70
-OL,6, HIFK       24 17  3  0  4  85- 41  57
+OL,6, HIFK       25 18  3  0  4  89- 41  60
 OL,7,FHPK        25 14  1  2  8  95- 68  46
-OL,8,FKuortane   26 13  3  1  9  85- 62  46
-OL,9,FIlves      20  9  1  2  8  58- 64  31
+OL,8,FKuortane   27 13  3  1 10  85- 66  46
+OL,9,FIlves      21 10  1  2  8  67- 67  34
 OL,10,FTPS        24  6  0  2 16  49- 84  20
-OL,11,GPelicans   24  3  1  1 19  44-130  12
+OL,11,GPelicans   25  3  1  1 20  47-139  12
 OL,12,GK{rp{t     25  2  0  0 23  36- 99   6
 OL,13,K
 OL,14,K
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]G  AURORALIIGA PISTEP\RSSI      G 3/3
 OL,2,                           Bot  m  s
-OL,3,GYenna Kolmonen         Kuo 23 17+24=41
+OL,3,GYenna Kolmonen         Kuo 24 17+24=41
 OL,4,FKiira Yrj{nen          K-E 23 20+18=38
-OL,5,GAbigail Byskata        Kuo 26 19+16=35
-OL,6,GPaige Mcguire          HPK 25 14+21=35
-OL,7,FKiti Seikkula          K-E 22 11+21=32
-OL,8,GErika Kankkunen        Kuo 26  9+22=31
-OL,9,FEmmi Loponen           HPK 23 13+17=30
-OL,10,GEmma Ekoluoma          Ilv 18 20+ 9=29
-OL,11,FAnni-Elina Montonen    K-E 24 12+16=28
-OL,12,GEva Lamberg            HPK 24 14+12=26
-OL,13,FTinja-Mariia Haukij{rv K-E 21 13+12=25
-OL,14,FKaroliina Rantam{ki    K-E 24 10+15=25
-OL,15,GSenja Siivonen         Kuo 23 13+11=24
-OL,16,FLisette T{ks           K-E 23  6+15=21
-OL,17,FHeta Seikkula          K-E 24  6+15=21
-OL,18,GHenni Virtanen         HPK 25 12+ 8=20
-OL,19,GAino Lehikoinen        IFK 22 10+10=20
-OL,20,GEmilia Varpula         Ilv 20  5+15=20
-OL,21,FEmma Lappalainen       IFK 22  8+11=19
-OL,22,FIlona Palin            IFK 24  6+13=19
+OL,5,GEmma Ekoluoma          Ilv 19 24+11=35
+OL,6,GAbigail Byskata        Kuo 27 19+16=35
+OL,7,GPaige Mcguire          HPK 25 14+21=35
+OL,8,FKiti Seikkula          K-E 22 11+21=32
+OL,9,GErika Kankkunen        Kuo 27  9+22=31
+OL,10,FEmmi Loponen           HPK 23 13+17=30
+OL,11,GAnni-Elina Montonen    K-E 24 12+16=28
+OL,12,FEva Lamberg            HPK 24 14+12=26
+OL,13,GTinja-Mariia Haukij{rv K-E 21 13+12=25
+OL,14,GKaroliina Rantam{ki    K-E 24 10+15=25
+OL,15,FSenja Siivonen         Kuo 24 13+11=24
+OL,16,GEmilia Varpula         Ilv 21  5+18=23
+OL,17,FAino Lehikoinen        IFK 23 11+10=21
+OL,18,FAnna-Kaisa Antti-Roiko Ilv 19 10+11=21
+OL,19,FEmma Lappalainen       IFK 23  8+13=21
+OL,20,FLisette T{ks           K-E 23  6+15=21
+OL,21,FHeta Seikkula          K-E 24  6+15=21
+OL,22,GHenni Virtanen         HPK 25 12+ 8=20
 OL,23,K

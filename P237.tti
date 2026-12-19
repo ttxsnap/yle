@@ -8,7 +8,7 @@ OL,2,K
 OL,3,BMETROPOLITAN-DIVISIOONA
 OL,4,K
 OL,5,FCarolina     35 23  4  3  5 142- 73  57
-OL,6,FNew Jersey   35 20  6  0  9 143- 98  52
+OL,6,FNew Jersey   36 21  6  0  9 148-100  54
 OL,7,FNY Islanders 35 11  5  7 12 101-101  39
 OL,8,GNY Rangers   36 17  1  2 16 100-113  38
 OL,9,GWashington   32 16  2  0 14 116-107  36
@@ -19,10 +19,10 @@ OL,13,K
 OL,14,BATLANTIN DIVISIOONA
 OL,15,K
 OL,16,FOttawa       37 19  3  5 10 117-102  49
-OL,17,FFlorida      35 17  3  5 10 115-101  45
+OL,17,FFlorida      36 18  3  5 10 119-102  47
 OL,18,FTampa Bay    34 16  3  4 11 108-104  42
 OL,19,GMontreal     36 12  5  7 12 104-108  41
-OL,20,GBoston       34 14  5  1 14 118-105  39
+OL,20,GBoston       35 14  5  1 15 120-110  39
 OL,21,GBuffalo      35 11  6  5 13 112-116  39
 OL,22,GToronto      36 10  2  6 18 104-119  30
 OL,23,GDetroit      35 10  2  5 18  91-111  29
@@ -50,7 +50,7 @@ OL,17,FVegas        36 16  3  9  8 124-110  47
 OL,18,FAnaheim      37 15  2  3 17 135-137  37
 OL,19,GSan Jose     38  8  9  3 18 110-145  37
 OL,20,GSeattle      34 12  3  6 13 116-123  36
-OL,21,GCalgary      36 13  1  4 18  91-129  32
+OL,21,GCalgary      37 13  1  4 19  92-133  32
 OL,22,GLos Angeles  32  9  5  2 16  94-103  30
 OL,23,GVancouver    37  4  3  2 28  96-162  16
 PN,23703
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
-OL,3,B19.12.
-OL,4, New Jersey    - Boston        F19.00
-OL,5, Florida       - Calgary       F20.00
-OL,6, Edmonton      - Utah          F22.30
-OL,7,K
-OL,8,B20.12.
-OL,9, Columbus      - Los Angeles   F02.00
-OL,10, Washington    - St. Louis     F02.00
-OL,11, Toronto       - Tampa Bay     F02.00
-OL,12, Minnesota     - Montreal      F02.00
-OL,13, Winnipeg      - Dallas        F02.00
-OL,14, Vancouver     - San Jose      F05.00
-OL,15, Chicago       - Ottawa        F15.00
-OL,16, Boston        - Philadelphia  F20.00
-OL,17,K
-OL,18,B21.12.
-OL,19, Detroit       - Tampa Bay     F00.00
-OL,20, Winnipeg      - Dallas        F00.00
-OL,21, Buffalo       - Los Angeles   F01.00
-OL,22, New Jersey    - Nashville     F02.00
-OL,23, NY Islanders  - NY Rangers    F02.00
+OL,3,B20.12.
+OL,4, Columbus      - Los Angeles   F02.00
+OL,5, Washington    - St. Louis     F02.00
+OL,6, Toronto       - Tampa Bay     F02.00
+OL,7, Minnesota     - Montreal      F02.00
+OL,8, Winnipeg      - Dallas        F02.00
+OL,9, Vancouver     - San Jose      F05.00
+OL,10, Chicago       - Ottawa        F15.00
+OL,11, Boston        - Philadelphia  F20.00
+OL,12,K
+OL,13,B21.12.
+OL,14, Detroit       - Tampa Bay     F00.00
+OL,15, Winnipeg      - Dallas        F00.00
+OL,16, Buffalo       - Los Angeles   F01.00
+OL,17, New Jersey    - Nashville     F02.00
+OL,18, NY Islanders  - NY Rangers    F02.00
+OL,19, Edmonton      - Anaheim       F02.00
+OL,20, Colorado      - Seattle       F03.00
+OL,21, Toronto       - Washington    F21.00
+OL,22,K
+OL,23,K

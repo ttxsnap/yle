@@ -5,16 +5,16 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 1/4
 OL,2,K
-OL,3,GKipin{        15 11  4 1418-1333 22
-OL,4,GKTP-Basket    15 11  4 1373-1272 22
-OL,5,GSeagulls      15  9  6 1279-1243 18
+OL,3,GKipin{        16 11  5 1503-1421 22
+OL,4,GKTP-Basket    16 11  5 1465-1367 22
+OL,5,GSeagulls      16  9  7 1344-1331 18
 OL,6,GVilpas        15  9  6 1311-1217 18
-OL,7,GKataja        15  9  6 1281-1199 18
-OL,8,GKorihait      14  7  7 1244-1258 14
-OL,9,FKauhajoki     15  7  8 1277-1227 14
+OL,7,GKataja        16  9  7 1351-1273 18
+OL,8,GKorihait      15  8  7 1339-1350 16
+OL,9,FKauhajoki     16  8  8 1365-1292 16
 OL,10,FHonka         16  7  9 1555-1648 14
-OL,11,FLahti         15  6  9 1225-1260 12
-OL,12,FPyrint|       15  6  9 1234-1276 12
+OL,11,FLahti         16  7  9 1313-1345 14
+OL,12,FPyrint|       16  7  9 1308-1346 14
 OL,13,GKouvot        16  6 10 1390-1434 12
 OL,14,GBisons        16  3 13 1225-1445  6
 OL,15,K
@@ -34,10 +34,10 @@ OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/4
 OL,2,K
 OL,3,Bla 19.12.
 OL,4,GBisons       - Kouvot       B76-91
-OL,5,GLahti        - Kipin{       Fklo 16.00
-OL,6,GPyrint|      - Kataja       Fklo 17.00
-OL,7,GKauhajoki    - Seagulls     Fklo 18.00
-OL,8,GKorihait     - KTP-Basket   Fklo 18.00
+OL,5,GLahti        - Kipin{       B88-85
+OL,6,GPyrint|      - Kataja       B74-70
+OL,7,GKauhajoki    - Seagulls     B88-65
+OL,8,GKorihait     - KTP-Basket   B95-92
 OL,9,K
 OL,10,Bla 26.12.
 OL,11,GKouvot       - Lahti        Fklo 17.00
@@ -61,21 +61,21 @@ OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 3/4
 OL,2,K
 OL,3,BPISTEKESKIARVOT
 OL,4,K
-OL,5,GLeland Walker             SAL    23.9
-OL,6,GMason Gillis              KTP    23.5
-OL,7,GStevie Strong             KAT    20.8
-OL,8,GDevin Tillis              UKI    20.8
-OL,9,GJalen McCoy               KIP    20.2
-OL,10,GDerrin Boyd               KIP    19.2
-OL,11,GSheldon Williams          KOU    19.1
-OL,12,GAlvar Peltoniemi          TAP    19.1
-OL,13,GAaron Johnson-Cash        KOU    18.2
-OL,14,GTristan Smith             KIP    17.9
-OL,15,GJoel M{ntynen             KTP    17.5
-OL,16,GAlonzo Sule               KTP    17.5
-OL,17,GJamal West Jr.            PYR    17.1
-OL,18,GBrandon Stroud            KOU    17.0
-OL,19,GRene Rougeau              SEA    16.6
+OL,5,GJared Billups             PYR    28.0
+OL,6,GLeland Walker             SAL    23.9
+OL,7,GMason Gillis              KTP    23.5
+OL,8,GStevie Strong             KAT    21.5
+OL,9,GJalen McCoy               KIP    20.3
+OL,10,GDevin Tillis              UKI    20.2
+OL,11,GDerrin Boyd               KIP    19.4
+OL,12,GSheldon Williams          KOU    19.1
+OL,13,GAlvar Peltoniemi          TAP    19.1
+OL,14,GAaron Johnson-Cash        KOU    18.2
+OL,15,GTristan Smith             KIP    18.2
+OL,16,GJamal West Jr.            PYR    17.7
+OL,17,GJoel M{ntynen             KTP    17.6
+OL,18,GAlonzo Sule               KTP    17.5
+OL,19,GGarry Clark               UKI    17.2
 OL,20,K
 OL,21,K
 OL,22,K
@@ -88,21 +88,21 @@ OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 4/4
 OL,2,K
 OL,3,BLEVYPALLOT
 OL,4,K
-OL,5,GJosiah Harris             KAT    11.1
+OL,5,GJosiah Harris             KAT    11.4
 OL,6,GJerrell Bellamy           KHJ    10.9
-OL,7,GAaron Carver              LAB     9.9
-OL,8,GTristan Smith             KIP     9.9
-OL,9,GJamal West Jr.            PYR     9.8
+OL,7,GJamal West Jr.            PYR    10.0
+OL,8,GTristan Smith             KIP    10.0
+OL,9,GAaron Carver              LAB     9.9
 OL,10,GHannes P|ll{              KIP     9.6
 OL,11,GMason Gillis              KTP     9.3
-OL,12,GBrandon Stroud            KOU     8.7
-OL,13,GJoel M{ntynen             KTP     8.5
-OL,14,GRoydell Brown             BIS     8.5
-OL,15,GMarco Anthony             KHJ     8.1
-OL,16,GGarry Clark               UKI     8.1
-OL,17,GJavion Ogunyemi           BIS     7.8
-OL,18,GRene Rougeau              SEA     7.5
-OL,19,GDevin Tillis              UKI     7.4
+OL,12,GMarco Anthony             KHJ     9.3
+OL,13,GGarry Clark               UKI     9.0
+OL,14,GJared Billups             PYR     9.0
+OL,15,GBrandon Stroud            KOU     8.7
+OL,16,GJoel M{ntynen             KTP     8.5
+OL,17,GRoydell Brown             BIS     8.5
+OL,18,GJavion Ogunyemi           BIS     7.8
+OL,19,GJeremiah Bailey           KAT     7.4
 OL,20,K
 OL,21,K
 OL,22,K

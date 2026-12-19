@@ -5,20 +5,20 @@ PS,8140
 CT,8,T
 OL,1,A]GSVEITSI (52 OTTELUA)  G]A      D 1/4
 OL,2,K
-OL,3,FZSC Lions   29 17  6  1  5 111- 71  64
-OL,4,FBern        29 15  5  3  6  93- 76  58
-OL,5,FZug         26 17  1  3  5  96- 56  56
-OL,6,FAmbri-P.    30 14  3  3 10  98- 91  51
-OL,7,FSCL Tigers  31 15  1  4 11 107- 84  51
-OL,8,FGeneve-S.   30 12  3  3 12  77- 92  45
-OL,9,BLugano      30 13  1  3 13  90- 89  44
-OL,10,BAjoie       30  8  8  2 12  93- 99  42
-OL,11,BLausanne    30 10  5  2 13  86- 96  42
-OL,12,BFribourg    28 11  2  3 12  83- 70  40
-OL,13,GRapperswil  30  8  2  6 14  77-100  34
-OL,14,GDavos       29  8  2  2 17  66- 89  30
-OL,15,BKloten      30  8  2  2 18  71-108  30
-OL,16,BBiel        28  8  0  4 16  84-111  28
+OL,3,FZSC Lions   30 17  6  2  5 116- 77  65
+OL,4,FBern        30 16  5  3  6  98- 79  61
+OL,5,FZug         27 18  1  3  5 100- 58  59
+OL,6,FAmbri-P.    31 14  4  3 10 104- 96  53
+OL,7,FSCL Tigers  32 15  1  4 12 109- 88  51
+OL,8,FGeneve-S.   31 13  3  3 12  79- 93  48
+OL,9,BLausanne    31 11  5  2 13  91- 98  45
+OL,10,BLugano      31 13  1  3 14  92- 94  44
+OL,11,BAjoie       31  8  8  2 13  96-104  42
+OL,12,BFribourg    29 11  2  3 13  84- 72  40
+OL,13,GRapperswil  31  8  2  7 14  79-103  35
+OL,14,GKloten      31  9  2  2 18  77-111  33
+OL,15,BDavos       30  8  3  2 17  69- 91  32
+OL,16,BBiel        29  8  0  4 17  87-117  28
 OL,17,K
 OL,18,K
 OL,19,K
@@ -32,24 +32,24 @@ PS,8140
 CT,8,T
 OL,1,A]GSVEITSIN J[[KIEKKO    G]A      D 2/4
 OL,2,K
-OL,3,B19.12.
-OL,4, Ambri-P.      - ZSC Lions     F20.45
-OL,5, Bern          - Ajoie         F20.45
-OL,6, Davos         - Rapperswil    F20.45
-OL,7, Geneve-S.     - Fribourg      F20.45
-OL,8, Kloten        - Biel          F20.45
-OL,9, Lausanne      - Lugano        F20.45
-OL,10, Zug           - SCL Tigers    F20.45
-OL,11,K
-OL,12,B21.12.
-OL,13, Fribourg      - SCL Tigers    F20.45
-OL,14,K
-OL,15,B22.12.
-OL,16, Davos         - Biel          F20.45
-OL,17, Ajoie         - Rapperswil    F20.45
-OL,18, Kloten        - ZSC Lions     F20.45
-OL,19, Lugano        - Ambri-P.      F20.45
-OL,20, Zug           - Bern          F20.45
+OL,3,B21.12.
+OL,4, Fribourg      - SCL Tigers    F20.45
+OL,5,K
+OL,6,B22.12.
+OL,7, Davos         - Biel          F20.45
+OL,8, Ajoie         - Rapperswil    F20.45
+OL,9, Kloten        - ZSC Lions     F20.45
+OL,10, Lugano        - Ambri-P.      F20.45
+OL,11, Zug           - Bern          F20.45
+OL,12,K
+OL,13,B23.12.
+OL,14, Ambri-P.      - Davos         F20.45
+OL,15, Bern          - Fribourg      F20.45
+OL,16, Geneve-S.     - Kloten        F20.45
+OL,17, Rapperswil    - Zug           F20.45
+OL,18, Lausanne      - Ajoie         F20.45
+OL,19, SCL Tigers    - Lugano        F20.45
+OL,20, ZSC Lions     - Biel          F20.45
 OL,21,K
 OL,22,K
 OL,23,K
@@ -59,20 +59,20 @@ PS,8140
 CT,8,T
 OL,1,C]DSHL (52 OTTELUA)      D]G      G 3/4
 OL,2,K
-OL,3,FF{rjestad   23 17  3  1  2  90- 39  58
-OL,4,FFr|lunda    26 14  2  2  8  82- 58  48
-OL,5,FSkellefte}  23 13  2  2  6  81- 63  45
-OL,6,F\rebro      24 12  1  3  8  59- 68  41
-OL,7,FBryn{s      23 10  2  1 10  72- 55  35
-OL,8,FMalm|       23  7  5  4  7  62- 51  35
-OL,9,BV{xj|       23  9  3  1 10  59- 62  34
-OL,10,BR|gle       24  9  2  2 11  63- 66  33
-OL,11,BTimr}       23  8  3  2 10  56- 57  32
-OL,12,BLule}       23  8  1  5  9  59- 65  31
-OL,13,GDjurg}rden  24  7  3  3 11  47- 67  30
-OL,14,GBj|rkl|ven  23  6  4  0 13  46- 71  26
-OL,15,BLink|ping   23  6  1  3 13  52- 81  23
-OL,16,BHV 71       23  4  2  5 12  52- 77  21
+OL,3,FF{rjestad   24 17  3  1  3  92- 43  58
+OL,4,FFr|lunda    27 14  2  3  8  82- 59  49
+OL,5,FSkellefte}  24 14  2  2  6  85- 63  48
+OL,6,F\rebro      25 12  2  3  8  63- 71  43
+OL,7,FBryn{s      24 11  2  1 10  76- 57  38
+OL,8,FMalm|       24  7  5  4  8  62- 55  35
+OL,9,BLule}       24  9  1  5  9  63- 67  34
+OL,10,BV{xj|       24  9  3  1 11  61- 66  34
+OL,11,BR|gle       25  9  2  2 12  65- 70  33
+OL,12,BDjurg}rden  25  8  3  3 11  51- 69  33
+OL,13,GTimr}       24  8  3  2 11  59- 63  32
+OL,14,GBj|rkl|ven  24  7  4  0 13  52- 74  29
+OL,15,BLink|ping   24  6  1  4 13  55- 85  24
+OL,16,BHV 71       24  4  3  5 12  53- 77  23
 OL,17,K
 OL,18,K
 OL,19,K
@@ -86,24 +86,24 @@ PS,8140
 CT,8,T
 OL,1,C]DSHL-J[[KIEKKO         D]G      G 4/4
 OL,2,K
-OL,3,B19.12.
-OL,4, Link|ping     - \rebro        F19.00
-OL,5, Malm|         - Skellefte}    F19.00
-OL,6, Timr}         - Bj|rkl|ven    F19.00
-OL,7,K
-OL,8,B26.12.
-OL,9, Bryn{s        - Timr}         F16.15
-OL,10, Malm|         - Link|ping     F16.15
-OL,11, Skellefte}    - Lule}         F16.15
-OL,12, F{rjestad     - Bj|rkl|ven    F19.00
-OL,13, HV 71         - R|gle         F19.00
-OL,14, \rebro        - V{xj|         F19.00
-OL,15,K
-OL,16,B28.12.
-OL,17, Djurg}rden    - HV 71         F20.00
-OL,18, Bj|rkl|ven    - Malm|         F20.00
-OL,19, Link|ping     - Lule}         F20.00
-OL,20, R|gle         - F{rjestad     F20.00
-OL,21, Timr}         - Skellefte}    F20.00
-OL,22, V{xj|         - Bryn{s        F20.00
-OL,23,K
+OL,3,B26.12.
+OL,4, Bryn{s        - Timr}         F16.15
+OL,5, Malm|         - Link|ping     F16.15
+OL,6, Skellefte}    - Lule}         F16.15
+OL,7, F{rjestad     - Bj|rkl|ven    F19.00
+OL,8, HV 71         - R|gle         F19.00
+OL,9, \rebro        - V{xj|         F19.00
+OL,10,K
+OL,11,B28.12.
+OL,12, Djurg}rden    - HV 71         F20.00
+OL,13, Bj|rkl|ven    - Malm|         F20.00
+OL,14, Link|ping     - Lule}         F20.00
+OL,15, R|gle         - F{rjestad     F20.00
+OL,16, Timr}         - Skellefte}    F20.00
+OL,17, V{xj|         - Bryn{s        F20.00
+OL,18,K
+OL,19,B30.12.
+OL,20, Bryn{s        - Djurg}rden    F20.00
+OL,21, F{rjestad     - Link|ping     F20.00
+OL,22, HV 71         - \rebro        F20.00
+OL,23, Bj|rkl|ven    - Skellefte}    F20.00

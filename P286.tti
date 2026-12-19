@@ -61,15 +61,15 @@ OL,1,B]DRINGETTE ]GYKK\SSARJA          G 3/6
 OL,2,K
 OL,3,BYLEMPI JATKOSARJA
 OL,4,K
-OL,5,BBR Ak         4  3  0  1  33-23  6
+OL,5,BBR Ak         5  4  0  1  42-29  8
 OL,6,BIlves         3  1  1  1  15-16  3
 OL,7,BK-Espoo       3  1  1  1  15-18  3
-OL,8,BVG-62         3  0  2  1  21-22  2
+OL,8,BVG-62         4  0  2  2  27-31  2
 OL,9,GBR Yk         3  1  0  2  17-22  2
 OL,10,K
 OL,11,Bla 19.12.
 OL,12,GBR Yk        - Ilves        B6-3
-OL,13,GVG-62        - BR Ak        Fklo 18.00
+OL,13,GVG-62        - BR Ak        B6-9
 OL,14,Bsu 20.12.
 OL,15,GVG-62        - BR Yk        Fklo 15.30
 OL,16,GIlves        - K-Espoo      Fklo 17.00
@@ -88,21 +88,21 @@ OL,1,B]DRINGETTE ]GYKK\SSARJA          G 4/6
 OL,2,K
 OL,3,BPistep|rssi
 OL,4,K
-OL,5,GHeikkil{ Taru   BR Ak     7+ 12= 19  0
-OL,6,FSandvik Emilia  VG-62     6+  7= 13  2
-OL,7,GNieminen Heli   Ilves     3+  7= 10  6
-OL,8,GKaija Minna     BR Ak     3+  7= 10  2
-OL,9,FKangaskoski Jul BR Yk     5+  4=  9  2
-OL,10,GM{ntyvaara Aada VG-62     8+  0=  8  6
-OL,11,GRinne Ilona     Ilves     3+  5=  8  6
-OL,12,GNarikka Maiju   BR Ak     3+  5=  8  2
-OL,13,FThesleff Nicole K-Espoo   3+  4=  7  2
-OL,14,GHalme Tiia      BR Ak     6+  0=  6  0
+OL,5,GHeikkil{ Taru   BR Ak     7+ 15= 22  0
+OL,6,FSandvik Emilia  VG-62     8+  8= 16  4
+OL,7,GM{ntyvaara Aada VG-62    10+  1= 11  6
+OL,8,FKyh{l{ Salla    BR Ak     7+  3= 10  6
+OL,9,FNarikka Maiju   BR Ak     4+  6= 10  4
+OL,10,FNieminen Heli   Ilves     3+  7= 10  6
+OL,11,FKaija Minna     BR Ak     3+  7= 10  2
+OL,12,GKangaskoski Jul BR Yk     5+  4=  9  2
+OL,13,GHelenius Pinja  VG-62     3+  6=  9  4
+OL,14,FLevander Claudi BR Ak     4+  4=  8  2
 OL,15,K
 OL,16,BMaalivahdit
 OL,17,K
 OL,18,GPaavola Emilie  BR Yk     60.00 94,83%
-OL,19,GHokkanen Veera  VG-62    179.53 86,90%
+OL,19,GHickman Jasmin  BR Ak    210.00 87,14%
 OL,20,GLamminaho Milla K-Espoo  118.51 86,59%
 OL,21,K
 OL,22,K

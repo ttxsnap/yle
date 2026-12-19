@@ -5,17 +5,17 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 1/12
 OL,2,K
-OL,3,GAkaa         12 10  0  1  1  57-21  31
-OL,4,GMad Max      12  9  1  1  1  86-26  30
+OL,3,GMad Max      12  9  1  1  1  86-26  30
+OL,4,GAkaa         12  9  1  1  1  57-21  30
 OL,5,GSoVo         11  7  0  1  3  53-32  22
-OL,6,GVieska       11  5  1  1  4  45-41  18
-OL,7,GAS Moon      12  4  3  0  5  43-41  18
+OL,6,GVieska       12  6  1  1  4  52-45  21
+OL,7,GAS Moon      12  4  3  1  4  43-41  19
 OL,8,GTPK          12  5  0  3  4  46-55  18
-OL,9,GVehU         11  3  2  1  5  32-45  14
+OL,9,GVehU         12  3  2  2  5  34-48  15
 OL,10,GKF Kosova    11  4  0  0  7  40-54  12
-OL,11,FAU           11  3  1  0  7  34-82  11
-OL,12,FRiemu        10  2  0  0  8  19-37   6
-OL,13,BFC Kemi      11  1  1  1  8  26-47   6
+OL,11,FAU           12  3  1  0  8  38-89  11
+OL,12,FFC Kemi      12  1  2  1  8  29-49   8
+OL,13,BRiemu        10  2  0  0  8  19-37   6
 OL,14,K
 OL,15,K
 OL,16,K
@@ -34,9 +34,9 @@ OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 2/12
 OL,2,K
 OL,3,Bla 19.12.
 OL,4,GTPK          - Mad Max      B6-4
-OL,5,GAS Moon      - Akaa         B3-5
-OL,6,GFC Kemi      - VehU         Fklo 17.00
-OL,7,GAU           - Vieska       Fklo 19.00
+OL,5,GAS Moon      - Akaa         B3-5 ja
+OL,6,GFC Kemi      - VehU         B3-2 vm
+OL,7,GAU           - Vieska       B4-7
 OL,8,K
 OL,9,Bsu 20.12.
 OL,10,GKF Kosova    - Riemu        Fklo 14.00
@@ -76,9 +76,9 @@ OL,16,FIntala Tero      Akaa Futs  11+  3= 14
 OL,17,FNascimento       Mad Max    10+  4= 14
 OL,18,FKylm{l{ Aleksi   AS Moon     9+  5= 14
 OL,19,FKorhonen Antti   SoVo        6+  8= 14
-OL,20,GPllana Altin     SoVo       10+  2= 12
-OL,21,GNiittysalo Sami  TPK         9+  3= 12
-OL,22,GTaipale Atte     AS Moon     6+  6= 12
+OL,20,GLaakso Joar      Vieska Fu   9+  4= 13
+OL,21,K
+OL,22,K
 OL,23,K
 PN,29004
 SC,0004
@@ -156,8 +156,8 @@ OL,15,GLind Sandra      HIFK FS     6+  6= 12
 OL,16,FSivula Maisa     Mad Max     9+  2= 11
 OL,17,FYl{-Soininm{ki E HIFK FS     8+  3= 11
 OL,18,FM{ki Ella        RaiFu       8+  3= 11
-OL,19,FKakkonen Saana   Mad Max     6+  5= 11
-OL,20,GMyllykoski Jenny FC Sein{j   9+  1= 10
+OL,19,GMyllykoski Jenny FC Sein{j   9+  1= 10
+OL,20,GKakkonen Saana   Mad Max     5+  5= 10
 OL,21,GKaires Karla     HIFK FS     4+  6= 10
 OL,22,GSaukkio Nella    FC Halikk   3+  7= 10
 OL,23,GNguyen Minea     PU-62       2+  8= 10
@@ -167,24 +167,24 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 7/12
 OL,2,K
-OL,3,BPeto Utd       11 11  0  0  76-30  33
+OL,3,BPeto Utd       12 11  1  0  78-32  34
 OL,4,FFC KIISTO      12  9  1  2  75-39  28
-OL,5,GPato           11  7  0  4  64-27  21
+OL,5,GPato           12  7  1  4  66-29  22
 OL,6,GHauPa          11  5  2  4  46-34  17
 OL,7,GFC Kurenpojat  12  5  2  5  44-62  17
 OL,8,GPJK            11  5  0  6  42-41  15
-OL,9,GRaiFu          12  4  2  6  43-52  14
-OL,10,GIlves FS       12  4  2  6  33-58  14
-OL,11,GTP-49          11  4  1  6  35-35  13
-OL,12,FJoSePa         11  3  3  5  38-56  12
+OL,9,GJoSePa         12  4  3  5  43-60  15
+OL,10,GRaiFu          12  4  2  6  43-52  14
+OL,11,GIlves FS       12  4  2  6  33-58  14
+OL,12,FTP-49          11  4  1  6  35-35  13
 OL,13,FTPK 2          11  2  1  8  39-58   7
-OL,14,FBFF GAZIJE     11  1  2  8  33-76   5
+OL,14,FBFF GAZIJE     12  1  2  9  37-81   5
 OL,15,K
 OL,16,Bla 19.12.
 OL,17,GIlves FS     - FC KIISTO    B3-2
 OL,18,GFC Kurenpojat- RaiFu        B7-4
-OL,19,GPato         - Peto Utd     Fklo 16.00
-OL,20,GBFF GAZIJE   - JoSePa       Fklo 18.00
+OL,19,GPato         - Peto Utd     B2-2
+OL,20,GBFF GAZIJE   - JoSePa       B4-5
 OL,21,K
 OL,22,K
 OL,23,B         Otteluseuranta s. 289
@@ -197,22 +197,22 @@ OL,2,K
 OL,3,BPISTEP\RSSI 19.12.
 OL,4,K
 OL,5,GKorhonen Heikki  Peto Unit  14+ 25= 39
-OL,6,FH{nninen Eemeli  Peto Unit  18+  5= 23
-OL,7,FAckalin Vilho    FC KIISTO  15+  8= 23
-OL,8,GKyt|l{ Jukka     Peto Unit  11+ 10= 21
-OL,9,FPaappanen Oliver JoSePa     14+  6= 20
-OL,10,GArponen Teemu    Pato        8+ 11= 19
-OL,11,GLaatikainen Aatu FC KIISTO   7+ 12= 19
-OL,12,FTiilola Daniel   Pato       14+  3= 17
-OL,13,FSoli Omar        PJK        14+  3= 17
-OL,14,FNisula Topi      FC KIISTO  11+  6= 17
-OL,15,FPekos Kabinga    FC Kurenp   9+  8= 17
-OL,16,GOksanen Niklas   HauPa      11+  5= 16
-OL,17,GUkkola Eemil     FC KIISTO  10+  6= 16
-OL,18,FPihlaja Aleksi   FC Kurenp  11+  4= 15
-OL,19,GLehto Eetu       PJK        10+  4= 14
-OL,20,GPaappanen Elias  JoSePa      8+  6= 14
-OL,21,GMara Jere        JoSePa      7+  7= 14
+OL,6,FH{nninen Eemeli  Peto Unit  19+  6= 25
+OL,7,GAckalin Vilho    FC KIISTO  15+  8= 23
+OL,8,GKyt|l{ Jukka     Peto Unit  12+ 11= 23
+OL,9,FPaappanen Oliver JoSePa     14+  8= 22
+OL,10,GArponen Teemu    Pato        8+ 12= 20
+OL,11,FLaatikainen Aatu FC KIISTO   7+ 12= 19
+OL,12,GTiilola Daniel   Pato       14+  3= 17
+OL,13,GSoli Omar        PJK        14+  3= 17
+OL,14,GNisula Topi      FC KIISTO  11+  6= 17
+OL,15,GPekos Kabinga    FC Kurenp   9+  8= 17
+OL,16,FOksanen Niklas   HauPa      11+  5= 16
+OL,17,FUkkola Eemil     FC KIISTO  10+  6= 16
+OL,18,GPihlaja Aleksi   FC Kurenp  11+  4= 15
+OL,19,FLehto Eetu       PJK        10+  4= 14
+OL,20,FPaappanen Elias  JoSePa      8+  6= 14
+OL,21,FMara Jere        JoSePa      7+  7= 14
 OL,22,K
 OL,23,K
 PN,29009
@@ -226,20 +226,20 @@ OL,4,K
 OL,5,GEBK           10  9  1  0  30-15  28
 OL,6,GPPJ           11  7  2  2  55-24  23
 OL,7,FPK-09         11  5  3  3  45-35  18
-OL,8,FRaiFu 2       11  5  2  4  43-41  17
-OL,9,FFC Kiffen     10  5  1  4  41-35  16
-OL,10,FPP-70         10  5  0  5  35-35  15
-OL,11,FPato          10  4  2  4  39-34  14
+OL,8,FPP-70         11  6  0  5  41-37  18
+OL,9,FPato          11  5  2  4  45-39  17
+OL,10,FRaiFu 2       11  5  2  4  43-41  17
+OL,11,FFC Kiffen     10  5  1  4  41-35  16
 OL,12,FMU            11  3  1  7  38-49  10
 OL,13,BTiPS          10  3  1  6  37-50  10
-OL,14,GTuTo          10  2  1  7  24-46   7
-OL,15,GTPV           10  1  2  7  19-42   5
+OL,14,GTuTo          11  2  1  8  26-52   7
+OL,15,GTPV           11  1  2  8  24-48   5
 OL,16,K
 OL,17,Bla 19.12.
 OL,18,GRaiFu 2      - PK-09        B4-1
 OL,19,GPPJ          - MU           B8-2
-OL,20,GTPV          - Pato         Fklo 16.30
-OL,21,GPP-70        - TuTo         Fklo 19.30
+OL,20,GTPV          - Pato         B5-6
+OL,21,GPP-70        - TuTo         B6-2
 OL,22,Bsu 20.12.
 OL,23,GEBK          - FC Kiffen    Fklo 17.00
 PN,29010
@@ -253,20 +253,20 @@ OL,4,K
 OL,5,GLeskel{ Ella     PK-09      13+  8= 21
 OL,6,FHaapalehto Viivi PPJ        12+  4= 16
 OL,7,GJohansson Lotta  PPJ        12+  3= 15
-OL,8,FKastsiukovich Vi PPJ        10+  4= 14
-OL,9,FT|rm{ Anni       PPJ         3+ 11= 14
-OL,10,GH{kli Jenni      PP-70      10+  3= 13
+OL,8,FH{kli Jenni      PP-70      10+  4= 14
+OL,9,FKastsiukovich Vi PPJ        10+  4= 14
+OL,10,FT|rm{ Anni       PPJ         3+ 11= 14
 OL,11,GTervo Liina      MU          9+  4= 13
 OL,12,FKataja Matilda   TiPS        9+  3= 12
 OL,13,FCarpelan Mathild FC Kiffen   8+  4= 12
 OL,14,FEkholm Michelle  RaiFu 2     8+  4= 12
-OL,15,FLeino Elsa       PPJ         6+  6= 12
-OL,16,GT|lkk| Erika     RaiFu 2     9+  2= 11
-OL,17,GJokela Annika    PK-09       8+  3= 11
-OL,18,GNiemi Rosa       FC Kiffen   7+  4= 11
-OL,19,GLammio Hertta    PK-09       6+  5= 11
-OL,20,K
-OL,21,K
+OL,15,FKalliala Liisa   PP-70       7+  5= 12
+OL,16,FLeino Elsa       PPJ         6+  6= 12
+OL,17,GT|lkk| Erika     RaiFu 2     9+  2= 11
+OL,18,GJokela Annika    PK-09       8+  3= 11
+OL,19,GNiemi Rosa       FC Kiffen   7+  4= 11
+OL,20,GLammio Hertta    PK-09       6+  5= 11
+OL,21,GErden Esra       PP-70       3+  8= 11
 OL,22,K
 OL,23,K
 PN,29011
@@ -279,17 +279,17 @@ OL,3,BLOHKO B
 OL,4,K
 OL,5,GHauPa         9  6  0  3  42-29  18
 OL,6,GPaRi/2        8  5  1  2  43-23  16
-OL,7,FLiPK          8  5  0  3  35-27  15
-OL,8,FFTK-Tornio    8  4  2  2  56-24  14
-OL,9,FYll{tys       8  4  2  2  42-32  14
-OL,10,FVIFK          8  4  1  3  38-27  13
+OL,7,FVIFK          9  5  1  3  40-27  16
+OL,8,FLiPK          8  5  0  3  35-27  15
+OL,9,FFTK-Tornio    8  4  2  2  56-24  14
+OL,10,FYll{tys       8  4  2  2  42-32  14
 OL,11,FVieska        9  3  0  6  33-58   9
-OL,12,BFC Br{nd|p.   8  2  2  4  24-30   8
+OL,12,BFC Br{nd|p.   9  2  2  5  24-32   8
 OL,13,GAS Moon       8  0  0  8   9-72   0
 OL,14,K
 OL,15,Bla 19.12.
 OL,16,GHauPa        - Vieska       B7-2
-OL,17,GVIFK         - FC Br{nd|p.  Fklo 16.30
+OL,17,GVIFK         - FC Br{nd|p.  B2-0
 OL,18,Bsu 20.12.
 OL,19,GLiPK         - AS Moon      Fklo 19.00
 OL,20,Bla 9.1.2027
@@ -310,16 +310,16 @@ OL,7,FKurki Pinja      Yll{tys    10+ 12= 22
 OL,8,GKolehmainen Rian PaRi/2     13+  8= 21
 OL,9,FTimoskainen Veer Yll{tys    14+  5= 19
 OL,10,GPuustinen Pinja  FTK-Torni  13+  5= 18
-OL,11,FKass Amanda      VIFK        9+  5= 14
-OL,12,FKy|sti Kaisa     Vieska Fu   4+ 10= 14
-OL,13,GBerts Tilde      VIFK       11+  2= 13
+OL,11,FKass Amanda      VIFK       10+  5= 15
+OL,12,GBerts Tilde      VIFK       12+  2= 14
+OL,13,GKy|sti Kaisa     Vieska Fu   4+ 10= 14
 OL,14,FHanhineva Emmi   HauPa       9+  3= 12
 OL,15,FSuhonen Jenni    FTK-Torni   7+  5= 12
 OL,16,GKauppila Anni    Vieska Fu   8+  3= 11
 OL,17,FLoukusa Essi-Emi HauPa       8+  2= 10
 OL,18,FPohjanen Tiia    Limingan    5+  5= 10
 OL,19,FM{kiranta Sanni  Yll{tys     5+  5= 10
-OL,20,FB{ckstr|m Frida  FC Br{nd|   3+  7= 10
-OL,21,FPer{niemi Anni   PaRi/2      3+  7= 10
+OL,20,FPer{niemi Anni   PaRi/2      3+  7= 10
+OL,21,FB{ckstr|m Frida  FC Br{nd|   3+  7= 10
 OL,22,FPeltonen Nellie  VIFK        1+  9= 10
 OL,23,K

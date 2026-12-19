@@ -1,43 +1,15 @@
 DE,Yle TV1 HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]AYle Teema & Fem         La 19.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.45 Y| autiolla vuorella ja
-OL,5,BSibeliuksen lauluja
-OL,6,GNorjalainen mezzosopraano Marianne
-OL,7,GBeate Kiellan esitt{{ Sibeliuksen
-OL,8,Glauluja ylikapellimestari Petr Popelkan
-OL,9,Gjohdolla. Konsertti alkaa Modest
-OL,10,GMusorgskin teoksella Y| autiolla
-OL,11,Gvuorella. T: NRK, 2021
-OL,12,A---------------------------------------
-OL,13,BKlo 17.24 Kansan teko{ly
-OL,14,G3/6. Tunnistaako teko{ly humalaisen?
-OL,15,GVoiko teko{ly auttaa pelastamaan henki{
-OL,16,Gliikenteess{? Peter tutustuu siihen,
-OL,17,Gmiten rattijuopumus havaitaan. Mist{
-OL,18,Gteko{ly saa "tietonsa" ja miksi
-OL,19,Glaadukas aineisto on niin t{rke{{?
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,35902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Qj5$S]AYle Teema & Fem         La 19.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.53 Str|ms|n joulukalenteri
-OL,5,GValoin ja koristein luotua saa,
-OL,6,Gkaunista joulun tunnelmaa.
-OL,7,K
-OL,8,K
+OL,4,BKlo 17.55 Yle Nyheter TV-nytt 17.55
+OL,5,GViimeisimm{t uutiset, uutisanalyysit ja
+OL,6,Greportaasit ruotsinkieliselt{
+OL,7,Grannikkoseudulta, muualta Suomesta ja
+OL,8,Gmaailmalta.
 OL,9,K
 OL,10,K
 OL,11,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -4,48 +4,48 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,VpppppppppppppppppppppppppppppppppG 1/3
-OL,2,D]MGS{{ maa-asemilla 19.12. klo 15LF1/3
+OL,2,D]MGS{{ maa-asemilla 19.12. klo 20LF1/3
 OL,4,V#######################################
-OL,5,CHelsinki     C  3C SEC 6CTIHKUSADETTA
-OL,6,GHki-Vantaa   G  2G SEG 5GHEIK.VESIKUUR
-OL,7,CTurku        C  2C  EC 4CPILVIST[
-OL,8,GMaarianhaminaG  4G  EG 4GPILVIST[
-OL,9,CPori         C  2C  EC 4CHEIK.VESIKUUR
-OL,10,GKankaanp{{   G  0G  EG 3GPILVIST[
-OL,11,CTampere      C  0C  EC 4CPILVIST[
-OL,12,GJokioinen    G  1G  EG 4GUTUA
-OL,13,CLahti        C  0C --C -CHEIK.VESIKUUR
-OL,14,GLappeenranta G -1G SEG 4GUTUA
-OL,15,CVarkaus      C -1C  EC 2CHEIK.LUMISAD
-OL,16,GIlomantsi    G -4G SEG 3GPILVIST[
-OL,17,CJoensuu      C -2C SEC 5CHEIK.LUMISAD
-OL,18,GKuopio       G -1G SEG 2GHEIK.LUMISAD
-OL,19,CViitasaari   C -1C SEC 2CHEIK.LUMIKUUR
-OL,20,GJyv{skyl{    G -1G SEG 4GPILVIST[
-OL,21,C[ht{ri       C  0C --C -CPILVIST[
+OL,5,CHelsinki     C  2C SEC 4CHEIK.VESISAD
+OL,6,GHki-Vantaa   G  2G SEG 4GHEIK.VESIKUUR
+OL,7,CTurku        C  2C  EC 4CHEIK.VESISAD
+OL,8,GMaarianhaminaG  3G  EG 3GHEIK.VESISAD
+OL,9,CPori         C  2C  EC 5CPILVIST[
+OL,10,GKankaanp{{   G  1G  EG 3GPILVIST[
+OL,11,CTampere      C  0C  EC 4CHEIK.LUMISAD
+OL,12,GJokioinen    G  0G  EG 4GHEIK.LUMISAD
+OL,13,CLahti        C  0C --C -CHEIK.LUMISAD
+OL,14,GLappeenranta G -2G SEG 3GHEIK.LUMISAD
+OL,15,CVarkaus      C  0C SEC 3CPILVIST[
+OL,16,GIlomantsi    G -4G SEG 3GHEIK.LUMISAD
+OL,17,CJoensuu      C -2C SEC 6CHEIK.LUMISAD
+OL,18,GKuopio       G -1G SEG 3GHEIK.LUMIKUUR
+OL,19,CViitasaari   C -1C SEC 3CPILVIST[
+OL,20,GJyv{skyl{    G -1G SEG 6GHEIK.LUMIKUUR
+OL,21,C[ht{ri       C -1C --C -CPILVIST[
 OL,22,GKauhava      G  0G SEG 4GPILVIST[
-OL,23,CVaasa        C  0C SEC 4CPILVIST[
+OL,23,CVaasa        C  1C SEC 4CPILVIST[
 PN,40202
 SC,0002
 PS,8140
 CT,8,T
 OL,1,VpppppppppppppppppppppppppppppppppG 2/3
-OL,2,D]MGS{{ maa-asemilla 19.12. klo 15LF2/3
+OL,2,D]MGS{{ maa-asemilla 19.12. klo 20LF2/3
 OL,4,V#######################################
-OL,5,GYlivieska    G -2G SEG 4GHEIK.LUMISAD
-OL,6,CKajaani      C -4C SEC 4CHEIK.LUMIKUUR
-OL,7,GOulu         G -2G SEG 4GHEIK.LUMISAD
-OL,8,CPudasj{rvi   C -4C  SC 5CHEIK.LUMIKUUR
-OL,9,GSuomussalmi  G -6G SEG 2GPILVIST[
-OL,10,CKuusamo      C -5C  SC 5CHEIK.LUMIKUUR
-OL,11,GRovaniemi    G -2G  SG 4GPILVIST[
-OL,12,CPello        C  0C SEC 6CHEIK.VESIKUUR
-OL,13,GSalla        G -4G  SG 4GPILVIST[
-OL,14,CSodankyl{    C -2C  SC 5CHEIK.LUMISAD
-OL,15,GKittil{      G -1G  SG 6GHEIK.R[NT[SAD
-OL,16,CKilpisj{rvi  C -4C SEC 7CPILVIST[
-OL,17,GInari        G  0G  SG 5GHEIK.LUMIKUUR
-OL,18,CUtsjoki      C -1C  SC 3CPILVIST[
+OL,5,GYlivieska    G -1G SEG 5GPILVIST[
+OL,6,CKajaani      C -4C  EC 4CPILVIST[
+OL,7,GOulu         G -2G SEG 4GHEIK.LUMIKUUR
+OL,8,CPudasj{rvi   C -4C SEC 2CHEIK.LUMISAD
+OL,9,GSuomussalmi  G -6G SEG 2GUTUA
+OL,10,CKuusamo      C -7C  SC 4CPILVIST[
+OL,11,GRovaniemi    G -4G SEG 3GPILVIST[
+OL,12,CPello        C -2C SEC 5CHEIK.LUMIKUUR
+OL,13,GSalla        G -6G  SG 4GPILVIST[
+OL,14,CSodankyl{    C -4C  SC 3CHEIK.LUMIKUUR
+OL,15,GKittil{      G -3G  SG 7GHEIK.LUMISAD
+OL,16,CKilpisj{rvi  C -1C SEC 4CPILVIST[
+OL,17,GInari        G -2G  SG 6GHEIK.LUMIKUUR
+OL,18,CUtsjoki      C  0C  SC 5CHEIK.VESIKUUR
 OL,19,K
 OL,20,F---------------------------------------
 OL,21,FS=etel{ N=pohjoinen W=l{nsi E=it{

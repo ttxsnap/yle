@@ -10,16 +10,16 @@ OL,4,GReal Madrid     17 13  1  3  44-14   40
 OL,5,GAtl Madrid      17 11  2  4  37-22   35
 OL,6,GReal Betis      16  9  4  3  28-23   31
 OL,7,GSevilla         17  8  5  4  32-23   29
-OL,8,GReal Sociedad   17  8  1  8  28-34   25
-OL,9,GAth Bilbao      16  6  6  4  26-17   24
-OL,10,GVillarreal      16  7  3  6  26-20   24
-OL,11,GAlaves          16  5  6  5  25-24   21
-OL,12,GSantander       17  6  3  8  25-40   21
-OL,13,GDeportivo       16  4  7  5  20-24   19
-OL,14,GOsasuna         16  5  4  7  16-29   19
-OL,15,GEspanyol        16  4  6  6  17-17   18
+OL,8,GVillarreal      17  8  3  6  29-21   27
+OL,9,GReal Sociedad   17  8  1  8  28-34   25
+OL,10,GAth Bilbao      16  6  6  4  26-17   24
+OL,11,GEspanyol        17  5  6  6  19-17   21
+OL,12,GAlaves          16  5  6  5  25-24   21
+OL,13,GSantander       17  6  3  8  25-40   21
+OL,14,GDeportivo       16  4  7  5  20-24   19
+OL,15,GOsasuna         17  5  4  8  17-32   19
 OL,16,GR. Vallecano    16  5  3  8  18-30   18
-OL,17,GValencia        16  4  5  7  15-23   17
+OL,17,GValencia        17  4  5  8  15-25   17
 OL,18,GCelta Vigo      16  2  8  6  14-19   14
 OL,19,GLevante         16  2  7  7  22-30   13
 OL,20,FGetafe          16  3  4  9   8-26   13
@@ -32,24 +32,24 @@ PS,8140
 CT,8,T
 OL,1,C]DESPANJAN LA LIGA      A]G      G 2/2
 OL,2,K
-OL,3,B19.12.
-OL,4, Osasuna       - Villarreal   F19.30
-OL,5, Barcelona     - Real SociedadF22.00
-OL,6,K
-OL,7,B20.12.
-OL,8, R. Vallecano  - Malaga       F15.00
-OL,9, Celta Vigo    - Atl Madrid   F17.15
-OL,10, Alaves        - Elche        F19.30
-OL,11, Getafe        - Levante      F19.30
-OL,12, Deportivo     - Real Madrid  F22.00
-OL,13,K
-OL,14,B21.12.
-OL,15, Ath Bilbao    - Real Betis   F22.00
-OL,16,K
-OL,17,B02.01.
-OL,18, R. Vallecano  - Atl Madrid   F15.00
-OL,19, Levante       - Valencia     F17.15
-OL,20, Real Sociedad - Osasuna      F19.30
-OL,21, Espanyol      - Barcelona    F22.00
-OL,22,K
-OL,23,K
+OL,3,B20.12.
+OL,4, R. Vallecano  - Malaga       F15.00
+OL,5, Celta Vigo    - Atl Madrid   F17.15
+OL,6, Alaves        - Elche        F19.30
+OL,7, Getafe        - Levante      F19.30
+OL,8, Deportivo     - Real Madrid  F22.00
+OL,9,K
+OL,10,B21.12.
+OL,11, Ath Bilbao    - Real Betis   F22.00
+OL,12,K
+OL,13,B02.01.
+OL,14, R. Vallecano  - Atl Madrid   F15.00
+OL,15, Levante       - Valencia     F17.15
+OL,16, Real Sociedad - Osasuna      F19.30
+OL,17, Espanyol      - Barcelona    F22.00
+OL,18,K
+OL,19,B03.01.
+OL,20, Villarreal    - Sevilla      F15.00
+OL,21, Real Madrid   - Getafe       F17.15
+OL,22, Malaga        - Elche        F19.30
+OL,23, Santander     - Ath Bilbao   F19.30

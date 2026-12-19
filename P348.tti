@@ -1,72 +1,17 @@
 DE,Yle TV1 HD
-PN,34801
-SC,0001
+PN,34800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.10 Entisten nuorten s{vellahja
-OL,5,GJuontajana on Jyri Kataja-Rahko. ENS
-OL,6,G(v{li) oma toive tai haaste 16149 (0,40
-OL,7,Ge).Fyle.fi/ensG
-OL,8,A---------------------------------------
-OL,9,BKlo 18.02 Sekahaku - Jenna B}geberg
-OL,10,GRautaisannos tanssittavan
-OL,11,Giskelm{musiikin yst{ville.
-OL,12,A---------------------------------------
-OL,13,BKlo 19.05 Toni Laaksosen
-OL,14,BLauantaitanssit
-OL,15,GT{ll{ tanssilattialla on tilaa
-OL,16,Gkaikille! Toni Laaksonen tarjoilee
-OL,17,Gkattauksen jalan alle menev{{
-OL,18,Gmenomusiikkia meilt{ ja maailmalta -
-OL,19,Gilman vuosirajotteita.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.03 Toni Laaksosen
-OL,5,BLauantaitanssit
-OL,6,GT{ll{ tanssilattialla on tilaa
-OL,7,Gkaikille! Toni Laaksonen tarjoilee
-OL,8,Gkattauksen jalan alle menev{{
-OL,9,Gmenomusiikkia meilt{ ja maailmalta -
-OL,10,Gilman vuosirajotteita.
-OL,11,A---------------------------------------
-OL,12,BKlo 21.07 Viikon uutinen selkosuomeksi
-OL,13,GTeko{lyapurit
-OL,14,A---------------------------------------
-OL,15,BKlo 21.12 Radio Suomen Ilta
-OL,16,GHanna Kataja-Rahko
-OL,17,A---------------------------------------
-OL,18,BKlo 22.05 Menomesta
-OL,19,GSuomen p|yd{ll{tanssittavin radio-
-OL,20,Gohjelma. Juontajana on Anna Ker{nen.
-OL,21,K
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
-OL,2,Sj5$Q]CYle Radio Suomi         La 19.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.02 Menomesta
+OL,4,BKlo 22.05 Menomesta
 OL,5,GSuomen p|yd{ll{tanssittavin radio-
 OL,6,Gohjelma. Juontajana on Anna Ker{nen.
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
+OL,7,A---------------------------------------
+OL,8,BKlo 23.02 Menomesta
+OL,9,GSuomen p|yd{ll{tanssittavin radio-
+OL,10,Gohjelma. Juontajana on Anna Ker{nen.
 OL,11,K
 OL,12,K
 OL,13,K
@@ -80,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

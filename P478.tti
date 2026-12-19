@@ -3,7 +3,62 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 7 KRS 51      G 1/4
+OL,1,D]G     Lauantaivakio 1 KRS 51    G 1/6
+OL,2,B        TULOKSET 19.12.2026
+OL,3,  1 Liverpool    - Tottenham   B  2-1 1
+OL,4,  2 Manchester C - Hull        B  2-1 1
+OL,5,  3 Bournemouth  - Coventry C  B  1-1 X
+OL,6,B--------------------------------------
+OL,7,  4 Leeds U      - Fulham      B  3-0 1
+OL,8,  5 Norwich C    - WolverhamptoB  3-1 1
+OL,9,  6 Middlesbroug - Portsmouth  B  1-0 1
+OL,10,B--------------------------------------
+OL,11,  7 Southampton  - Blackburn   B  3-2 1
+OL,12,  8 Burnley      - Stoke       B  3-3 X
+OL,13,  9 Wrexham      - QPR         B  2-1 1
+OL,14,B--------------------------------------
+OL,15, 10 Derby        - Lincoln C   B  1-1 X
+OL,16, 11 Stockport    - MK Dons     B  2-0 1
+OL,17, 12 AFC Wimbledo - Oxford U    B  0-1 2
+OL,18, 13 Reading FC   - Leicester   B  2-1 1
+OL,19,FKohteet 1 - 7 Minivakiota
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G     Lauantaivakio 1 KRS 51    G 2/6
+OL,2,B        TULOKSET 19.12.2026
+OL,3,K
+OL,4,B   Voitonjako:
+OL,5,K
+OL,6,G   13 oikein     4 347,10 E (26)
+OL,7,G   12 oikein        89,74 E
+OL,8,G   11 oikein         5,62 E
+OL,9,G   10 oikein              -
+OL,10,K
+OL,11,B   MiniVakio voitonjako:
+OL,12,K
+OL,13,G   7 oikein         44,02 E (370)
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ndM[OkodM[OkpdM[OkudM[Ok
+PN,47803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G      Futisvakio 7 KRS 51      G 3/6
 OL,2,B        TULOKSET 17.12.2026
 OL,3,  1 Liverpool    - Bournemouth B  4-2 1
 OL,4,  2 Crystal P    - Sunderland  B  1-0 1
@@ -27,11 +82,11 @@ OL,21,G            11 oikein      5,27 E
 OL,22,G            10 oikein           -
 OL,23,BMinivakio: G7 oikein      94,19 E (38)
 OL,26,@|dPaOk}dPaOkdPaOk
-PN,47802
-SC,0002
+PN,47804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 51      G 2/4
+OL,1,D]G      Futisvakio 8 KRS 51      G 4/6
 OL,2,B        TULOKSET 18.12.2026
 OL,3,  1 Nordsjaellan - KuPS        B  5-1 1
 OL,4,  2 Panathinaiko - Brighton    B  1-1 X
@@ -55,11 +110,11 @@ OL,21,G            11 oikein    26,50 E
 OL,22,G            10 oikein     2,18 E
 OL,23,BMinivakio: G7 oikein     19,93 E (178)
 OL,26,@|DP`Ok}DP`Ok~DP`OkDP`Ok
-PN,47803
-SC,0003
+PN,47805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      L{tk{vakio 9 KRS 51      G 3/4
+OL,1,D]G      L{tk{vakio 9 KRS 51      G 5/6
 OL,2,B        TULOKSET 18.12.2026
 OL,3,  1 Tappara      - KalPa       B  1-1 X
 OL,4,  2 HIFK         - Lukko       B  5-4 1
@@ -83,11 +138,11 @@ OL,21,G            11 oikein     36,23 E
 OL,22,G            10 oikein      2,77 E
 OL,23,BMinivakio: G7 oikein      54,66 E (56)
 OL,26,@|dPaOk}dPaOk~dPaOkdPaOk
-PN,47804
-SC,0004
+PN,47806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 10 KRS 51     G 4/4
+OL,1,D]G      Futisvakio 10 KRS 51     G 6/6
 OL,2,B        TULOKSET 19.12.2026
 OL,3,  1 Lecce        - Inter       B  1-5 2
 OL,4,  2 Bayern M~nch - Werder BremeB  2-0 1

@@ -3,100 +3,46 @@ PN,23501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D      D 1/4
+OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 1/2
 OL,2,K
-OL,3,GNew Jersey     - Boston        F19.00
-OL,4,K
-OL,5,GFlorida        - Calgary       F20.00
-OL,6,K
-OL,7,GEdmonton       - Utah          F22.30
-OL,8,K
-OL,9,GColumbus       - Los Angeles   F02.00
-OL,10,K
-OL,11,GWashington     - St. Louis     F02.00
-OL,12,K
-OL,13,GToronto        - Tampa Bay     F02.00
-OL,14,K
-OL,15,GMinnesota      - Montreal      F02.00
+OL,3, New Jersey     - Boston       B    5-2
+OL,4,FGritsyuk       9FPeterka        4
+OL,5,FHischier      12FAspirot       56
+OL,6,FMantha        27
+OL,7,FHughes        36
+OL,8,FHughes        59
+OL,9,K
+OL,10, Florida        - Calgary      B    4-1
+OL,11,FM Tkachuk      4FGridin        21
+OL,12,FVerhaeghe     15
+OL,13,FReinhart      17
+OL,14,FJones         33
+OL,15,B(Barkov)
 OL,16,K
-OL,17,GWinnipeg       - Dallas        F02.00
-OL,18,K
-OL,19,GVancouver      - San Jose      F05.00
+OL,17,F22.30 (1-0,0-0,x-x)
+OL,18, Edmonton       - Utah         F    1-0
+OL,19,FJoseph         8
 OL,20,K
-OL,21,K
+OL,21, Columbus       - Los Angeles    G02.00
 OL,22,K
-OL,23,K
+OL,23, Washington     - St. Louis      G02.00
 PN,23502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D18.12.D 2/4
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/2
 OL,2,K
-OL,3,GOttawa         - Chicago      B    1-5
-OL,4,FBurakovsky    52FBertuzzi      15
-OL,5,G                FMoore         41
-OL,6,G                FLevshunov     51
-OL,7,G                B(Ter{v{inen)
-OL,8,G                FMoore         57
-OL,9,G                BTer{v{inen    59
+OL,3, Toronto        - Tampa Bay      G02.00
+OL,4,K
+OL,5, Minnesota      - Montreal       G02.00
+OL,6,K
+OL,7, Winnipeg       - Dallas         G02.00
+OL,8,K
+OL,9, Vancouver      - San Jose       G05.00
 OL,10,K
-OL,11,GNY Rangers     - Nashville    B    1-5
-OL,12,FZibanejad     31FWilsby        26
-OL,13,G                FForsberg      38
-OL,14,G                FDrury         40
-OL,15,G                FBourque       50
-OL,16,G                FStamkos       57
-OL,17,K
-OL,18,GPhiladelphia   - Detroit      B    5-2
-OL,19,FDvorak        17FCompher        1
-OL,20,FBarkey        23FKolesar       34
-OL,21,FBarkey        31
-OL,22,FFoerster      40
-OL,23,FZegras        55
-PN,23503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 3/4
-OL,2,K
-OL,3,GPittsburgh     - Seattle      B ja 5-4
-OL,4,FLapierre       2FEberle        11
-OL,5,FNovak         14B(Kakko)
-OL,6,FMcGroarty     38FEberle        27
-OL,7,FKarlsson      45FBeniers       36
-OL,8,EKarlsson      61B(Kakko)
-OL,9,B(Koivunen)      FMelanson      42
-OL,10,K
-OL,11,GBuffalo        - Montreal     B ja 4-3
-OL,12,FQuinn         37FSuzuki        21
-OL,13,FMetsa         50FCaufield      24
-OL,14,FThompson      59BKapanen       48
-OL,15,EBenson        60
-OL,16,K
-OL,17,GMinnesota      - Anaheim      B    3-2
-OL,18,FHartman       16FCarlsson       9
-OL,19,FBoldy         30FMyatovic      19
-OL,20,FEk            42
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 4/4
-OL,2,K
-OL,3,GColorado       - Carolina     B ja 3-4
-OL,4,FToews         21FStaal         30
-OL,5,FHughes        36FWalker        40
-OL,6,B(Lehkonen)      BAho           43
-OL,7,FMakar         59EGostisbehere  64
-OL,8,G                B(Aho)
-OL,9,K
-OL,10,GVegas          - NY Islanders B ja 2-3
-OL,11,FHertl         40FHeineman      11
-OL,12,FMarner        54FFinley        50
-OL,13,G                EBarzal        62
+OL,11, Chicago        - Ottawa         G15.00
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K

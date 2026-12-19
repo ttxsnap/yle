@@ -1,47 +1,19 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Lauantai 19.12.
 OL,3,S##########^Q###########################
-OL,4, 16.45GY| autiolla vuorella ja
-OL,5,      GSibeliuksen laulujaBAC>359
-OL,6, 17.24GKansan teko{lyBAC>359
-OL,7, 17.53GStr|ms|n joulukalenteriBAC>359
-OL,8, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,9, 18.00GBUU-klubbenBA
-OL,10, 18.20GKl|suksen joulukalenteriG(S)BA
-OL,11, 18.25GTyra-pennun seikkailutG(S)BA
-OL,12, 18.30GAikamatka 2G(7)BA
-OL,13, 19.00GMetten jouluC>360
-OL,14, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,15, 19.39GSportnyttFA
-OL,16, 19.50GLivet - suomenruotsalaisia
-OL,17,      GtarinoitaBAC>356
-OL,18, 20.00GMuotihaasteETBAC>360
-OL,19, 20.27GMuotihaasteETBAC>360
-OL,20, 21.00GKino Klassikko: VaihtokaupatG(7)
-OL,21,      FAC>360 &358
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Lauantai 19.12.
-OL,3,R##########^W###########################
-OL,4, 19.39GSportnyttFA
-OL,5, 19.50GLivet - suomenruotsalaisia
-OL,6,      GtarinoitaBAC>356
-OL,7, 20.00GMuotihaasteETBAC>360
-OL,8, 20.27GMuotihaasteETBAC>360
-OL,9, 21.00GKino Klassikko: VaihtokaupatG(7)
-OL,10,      FAC>360 &358
-OL,11, 22.51GUusi Kino: UnderdogG(7)ETBAC>360
-OL,12, 23.25GQuincy Jones, musiikkimiesBAC>360
+OL,4, 22.51GUusi Kino: UnderdogG(7)ETBAC>360
+OL,5, 23.25GQuincy Jones, musiikkimiesBAC>360
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -51,5 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

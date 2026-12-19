@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/13
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G12 Nordsjaelland - KuPS      5-1  26,46
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/13
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G 8 WP 35 - HIFK              2-5  25,59
@@ -51,13 +51,40 @@ OL,18,G15 SSRA N - SB-Pro N         4-1  61,23
 OL,19,G16 Botnia - Akilles         10-1
 OL,20,BEi osumia, jakosumma jaetaan my|hemmin.
 OL,21,G17 SIF - HIFK              23-34 159,95
-OL,22,K
-OL,23,K
+OL,22,G18 HIFK N - Kuortane N       4-0  36,11
+OL,23,G 1 [ss{t - K-Espoo           1-3  21,35
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/13
+OL,2,K
+OL,3,CTULOSVETO
+OL,4,G 2 Sport - K{rp{t            1-1  19,78
+OL,5,G 3 HPK - HIFK                2-3  23,00
+OL,6,G 5 Lukko - Ilves             4-1  17,03
+OL,7,G 6 KooKoo - Pelicans         2-2  12,78
+OL,8,G 7 KalPa - Tappara           2-3  17,53
+OL,9,G19 RoKi - TUTO Hockey        2-4  17,67
+OL,10,G20 Manchester C - Hull       2-1  10,48
+OL,11,G21 Pyrint| - Kataja        74-70 3167,7
+OL,12,G22 O2 Jyv{skyl{ - TPS        4-6  30,98
+OL,13,G 8 New Jersey - Boston       5-2  14,34
+OL,14,G23 Milan - Como              1-1   7,08
+OL,15,G 9 Liverpool - Tottenham     2-1   7,50
+OL,16,G24 RB Leipzi - Bor. Dort     2-0  18,47
+OL,17,G10 Florida - Calgary         4-1  17,40
+OL,18,G11 Roma - Juventus           0-3  62,16
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/13
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 5 Nordsjaelland - KuPS      5-1
@@ -80,50 +107,50 @@ OL,20,G   Baye.M~nc - Werd.Brem     2-0
 OL,21,G   West Brom - Sheffie.U     2-0
 OL,22,G   1. voittoluokka             7 052,73
 OL,23,K
-PN,48804
-SC,0004
+PN,48805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/13
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 9 Minnesota - Anaheim       3-2
 OL,5,G   Colorado - Carolina       3-3
 OL,6,G   1. voittoluokka               199,66
 OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,8,G10 Brentford - Newcast.U     1-4
+OL,9,G   Manchester C - Hull       2-1
+OL,10,G   Leeds U - Fulham          3-0
+OL,11,G   1. voittoluokka            28 707,23
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,13,G 1 Lukko - Ilves             4-1
+OL,14,G   HPK - HIFK                2-3
+OL,15,G   KalPa - Tappara           2-3
+OL,16,G   Sport - K{rp{t            1-1
+OL,17,G   1. voittoluokka           117 317,22
+OL,18,G   2. voittoluokka               331,50
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
+PN,48806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/13
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
 OL,5,K
 OL,6,CP[IV[N TRIO
-OL,7,G 5 Otteluiden maalim{{r{t
-OL,8,G   A: Minnesota - Anaheim
-OL,9,G   B: Colorado - Carolina
-OL,10,G   C: Vegas - NY Islanders
-OL,11,G   A: 5 5 maalia                 214.30
-OL,12,G   B: 6 6 maalia
-OL,13,G   C: 4 4 maalia
+OL,7,G 1 Puoliaika/lopputulos
+OL,8,G   A: Liverpool - Tottenham
+OL,9,G   B: Osasuna - Villarreal
+OL,10,G   C: RB Leipzig - Bor. Dortmund
+OL,11,G   A: 1 1/1                       34.25
+OL,12,G   B: 9 2/2
+OL,13,G   C: 1 1/1
 OL,14,G   Poissa: -
 OL,15,K
 OL,16,K
@@ -134,11 +161,38 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48806
-SC,0006
+PN,48807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/13
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 5 Otteluiden maalim{{r{t
+OL,5,G   A: Minnesota - Anaheim
+OL,6,G   B: Colorado - Carolina
+OL,7,G   C: Vegas - NY Islanders
+OL,8,G   A: 5 5 maalia                 214.30
+OL,9,G   B: 6 6 maalia
+OL,10,G   C: 4 4 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 3 Otteluiden maalim{{r{t
+OL,14,G   A: Lukko - Ilves
+OL,15,G   B: [ss{t - K-Espoo
+OL,16,G   C: KalPa - Tappara
+OL,17,G   A: 5 5 maalia                 108.36
+OL,18,G   B: 4 4 maalia
+OL,19,G   C: 5 5 maalia
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/13
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 2 Puoliaika/lopputulos
@@ -161,11 +215,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48807
-SC,0007
+PN,48809
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/13
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 7 Otteluiden maalim{{r{t
@@ -188,11 +242,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48808
-SC,0008
+PN,48810
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G10/13
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 1 Yhdistetty, naiset - Ramsau
@@ -215,11 +269,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48809
-SC,0009
+PN,48811
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G11/13
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 3 Yhdistetty, miehet - Ramsau
@@ -231,66 +285,66 @@ OL,9,G   2: 4 Oftebra Jens Luraas
 OL,10,G   3: 5 Rettenegger Thomas
 OL,11,G   Poissa: 9
 OL,12,K
-OL,13,G 1 Yhdistetty, naiset, Ramsau
+OL,13,G 5 M{kihyppy miehet - Engelberg
 OL,14,G   1: Voittaja
 OL,15,G   2: 2. sija
 OL,16,G   3: 3. sija
-OL,17,G   1: 2 Brabec Alexa             164.89
-OL,18,G   2: 13 Geraghty-Moat Tara
-OL,19,G   3: 1 Hagen Ida-Marie
+OL,17,G   1: 1 Lindvik Marius            52.80
+OL,18,G   2: 2 Nikaido Ren
+OL,19,G   3: 3 Tomasiak Kacper
 OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48810
-SC,0010
+PN,48812
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G10/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G12/13
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 2 Yhdistetty, miehet, Ramsau
+OL,4,G 1 Yhdistetty, naiset, Ramsau
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   1: 1 Rettenegger Stefan       959.98
-OL,9,G   2: 13 Herola Ilkka
-OL,10,G   3: 4 Oftebra Einar Luraas
+OL,8,G   1: 2 Brabec Alexa             164.89
+OL,9,G   2: 13 Geraghty-Moat Tara
+OL,10,G   3: 1 Hagen Ida-Marie
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 3 Hiihto, miehet 10km (v), Trondheim,
+OL,13,G 2 Yhdistetty, miehet, Ramsau
 OL,14,G   1: Voittaja
 OL,15,G   2: 2. sija
 OL,16,G   3: 3. sija
-OL,17,G   1: 14 Andersen Iver Tildhe   1249.71
-OL,18,G   2: 7 Hjelmeset Lars Agnar
-OL,19,G   3: 16 Muu 3. sija
-OL,20,G   Poissa: 12
+OL,17,G   1: 1 Rettenegger Stefan       959.98
+OL,18,G   2: 13 Herola Ilkka
+OL,19,G   3: 4 Oftebra Einar Luraas
+OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48811
-SC,0011
+PN,48813
+SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G11/11
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G13/13
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 2 Yhdistetty, naiset - Ramsau
+OL,4,G 3 Hiihto, miehet 10km (v), Trondheim,
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   Poissa: -
-OL,9,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,10,K
-OL,11,K
+OL,8,G   1: 14 Andersen Iver Tildhe   1249.71
+OL,9,G   2: 7 Hjelmeset Lars Agnar
+OL,10,G   3: 16 Muu 3. sija
+OL,11,G   Poissa: 12
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,13,G 2 Yhdistetty, naiset - Ramsau
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   Poissa: -
+OL,18,BOikeaa voittoyhdistelm{{ ei ole pelattu
 OL,19,K
 OL,20,K
 OL,21,K

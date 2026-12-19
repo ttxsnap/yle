@@ -3,45 +3,84 @@ PN,47101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G             LOTTO             G 1/2
+OL,1,D]G             LOTTO             G 1/3
 OL,2,K
-OL,3,F              KIERROS 51
+OL,3,F         19.12.2026 KIERROS 51
 OL,4,K
-OL,5,BM           Seuraava arvonta
+OL,5,G OIKEAT NUMEROT: 4,7,15,21,23,27,29
+OL,6,C    LIS[NUMERO: 40
 OL,7,K
-OL,8,CM          lauantaina 19.12.
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
-OL,13,K
-OL,14,CM            n. 1 000 000 E
-OL,16,K
-OL,17,BMPeliaika p{{ttyy lauantaina klo 21.45
+OL,8,B    PLUSNUMERO: 2
+OL,9,K
+OL,10,B                             Plusnumero
+OL,11,GVoitonjako       EB          oikein   E
+OL,12,G7                -       B            -
+OL,13,G6C+1     60 751,00 (2)   B            -
+OL,14,G6         1 268,81       B            -
+OL,15,G5            39,36       B       196,80
+OL,16,G4            10,00       B        50,00
+OL,17,G3C+1          2,00       B        10,00
+OL,18,BPlusnumero oikein                  5,00
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdM[Ok
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@sDIROkgOk
 PN,47102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G        LAUANTAI-JOKERI        G 2/2
+OL,1,D]G        LAUANTAI-JOKERI        G 2/3
 OL,2,K
 OL,3,F         19.12.2026 KIERROS 51
 OL,4,K
-OL,5,BM           Seuraava arvonta
-OL,7,K
-OL,8,BM          lauantaina 19.12.
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
+OL,5,B      Voittonumero:G4 1 5 8 9 1C1
+OL,6,K
+OL,7,B      Voitonjako:
+OL,8,G      7 oikein             - E
+OL,9,G      6  "         20 000,00 E (3)
+OL,10,G      5  "            500,00 E
+OL,11,G      4  "             50,00 E
+OL,12,G      3  "              6,00 E
+OL,13,G      2  "              3,00 E
+OL,14,B      Tuplaus-voitonjako:
+OL,15,G      7 oikein             - E
+OL,16,G      6  "         40 000,00 E (2)
+OL,17,G      5  "          1 000,00 E
+OL,18,G      4  "            100,00 E
+OL,19,G      3  "             12,00 E
+OL,20,G      2  "              6,00 E
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@pDO^OkqDO^OkrDO^OksDO^OktDO^OkuDO^OkwDO
+OL,26,A^OkxDO^OkyDO^OkzDO^Ok{DO^Ok|DO^Ok
+PN,47103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G       LAUANTAI-LOMATONNI      G 3/3
+OL,2,K
+OL,3,F         19.12.2026 KIERROS 51
+OL,4,K
+OL,5,BOikea rivi:GSplit 34
+OL,6,K
+OL,7,BVoitonjako:
+OL,8,K
+OL,9,GKaupunki ja numero
+OL,10,Goikein              1 000,00 E (4)
+OL,11,K
+OL,12,GKaupunki oikein         5,00 E
 OL,13,K
-OL,14,CM             1 000 000 E
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17,BMPeliaika p{{ttyy lauantaina klo 21.45
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdLYOk
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@rDO^OktDO^Ok

@@ -5,13 +5,13 @@ PS,8140
 CT,8,T
 OL,1,A]CPORTUGALIN LIIGA      B]D19.12.D 1/3
 OL,2,K
-OL,3, Alverca       - Gil Vicente  G20.00
-OL,4,K
-OL,5, Arouca        - Casa Pia     G22.30
-OL,6,K
+OL,3, Alverca       - Gil Vicente  B0-1 (0-0)
+OL,4,                FLausen       90+2
+OL,5,K
+OL,6,Bklo 22.30
 OL,7,K
-OL,8,K
-OL,9,K
+OL,8, Arouca        - Casa Pia     F1-1 (1-1)
+OL,9,FBarbero    rp14FLivolant   rp04
 OL,10,K
 OL,11,K
 OL,12,K
@@ -36,11 +36,11 @@ OL,3,GFC Porto        14 13  1  0  34- 9   40
 OL,4,GBenfica         14 12  1  1  41-12   37
 OL,5,GSporting CP     14  9  3  2  31-15   30
 OL,6,GSanta Clara     14  7  4  3  20-12   25
-OL,7,GArouca          14  6  4  4  16-12   22
-OL,8,GBraga           14  6  3  5  19-17   21
-OL,9,GGil Vicente     14  6  3  5  14-14   21
+OL,7,GGil Vicente     15  7  3  5  15-14   24
+OL,8,GArouca          14  6  4  4  16-12   22
+OL,9,GBraga           14  6  3  5  19-17   21
 OL,10,GAcademico V     14  6  3  5  18-19   21
-OL,11,GAlverca         14  5  3  6  21-20   18
+OL,11,GAlverca         15  5  3  7  21-21   18
 OL,12,GFamalicao       14  4  5  5  20-21   17
 OL,13,GNacional        14  5  1  8  14-24   16
 OL,14,GMoreirense      14  4  3  7  17-26   15
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,A]CPORTUGALIN LIIGA      B]D      D 3/3
 OL,2,K
-OL,3,B19.12.
-OL,4, Alverca       - Gil Vicente  F20.00
-OL,5, Arouca        - Casa Pia     F22.30
-OL,6,K
-OL,7,B20.12.
-OL,8, Nacional      - Moreirense   F17.30
-OL,9, Estr Amadora  - Maritimo     F20.00
-OL,10, Santa Clara   - Vitoria      F22.30
+OL,3,B20.12.
+OL,4, Nacional      - Moreirense   F17.30
+OL,5, Estr Amadora  - Maritimo     F20.00
+OL,6, Santa Clara   - Vitoria      F22.30
+OL,7,K
+OL,8,B21.12.
+OL,9, Rio Ave       - Benfica      F20.45
+OL,10, Famalicao     - FC Porto     F22.45
 OL,11,K
-OL,12,B21.12.
-OL,13, Rio Ave       - Benfica      F20.45
-OL,14, Famalicao     - FC Porto     F22.45
+OL,12,B22.12.
+OL,13, Braga         - Academico V  F20.45
+OL,14, Sporting CP   - Estoril      F22.45
 OL,15,K
-OL,16,B22.12.
-OL,17, Braga         - Academico V  F20.45
-OL,18, Sporting CP   - Estoril      F22.45
-OL,19,K
-OL,20,B27.12.
-OL,21, Santa Clara   - Estr Amadora F17.30
-OL,22,K
+OL,16,B27.12.
+OL,17, Santa Clara   - Estr Amadora F17.30
+OL,18,K
+OL,19,B28.12.
+OL,20, Maritimo      - Braga        F20.00
+OL,21, Gil Vicente   - Arouca       F20.45
+OL,22, FC Porto      - Nacional     F22.45
 OL,23,K

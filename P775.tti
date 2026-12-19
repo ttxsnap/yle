@@ -1,49 +1,21 @@
 DE,Yle TV1 HD
-PN,77501
-SC,0001
+PN,77500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 16.45 Natt p} Bloksberg och s}nger
-OL,5,Bav Sibelius
-OL,6,GMezzosopranen Marianne Beate Kiellan
-OL,7,Gframf|r s}nger av Sibelius under
-OL,8,Gledning av chefsdirigenten Petr
-OL,9,GPopelka. Konserten |ppnas med Modest
-OL,10,GMusorgskijs Natt p} Bloksberg. P: NRK,
-OL,11,G2021.
-OL,12,A---------------------------------------
-OL,13,BKl. 17.24 Folkets AIET
-OL,14,G3/6. Kan AI se om man {r full? Kan AI
-OL,15,Ghj{lpa oss att ta b{ttre beslut och
-OL,16,Gr{dda liv i trafiken? Peter tittar p}
-OL,17,Ghur man kan uppt{cka rattfylla.
-OL,18,GVarifr}n f}r AI sin kunskap och vad var
-OL,19,Gg}r gr{nsen f|r dess kunnande?
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 17.53 Str|ms| julkalender
-OL,5,GNaturmaterial p} en str{ng, ger
-OL,6,Gmysbelysningen h|ga po{ng!
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,4,BKl. 17.24 Folkets AIET
+OL,5,G3/6. Kan AI se om man {r full? Kan AI
+OL,6,Ghj{lpa oss att ta b{ttre beslut och
+OL,7,Gr{dda liv i trafiken? Peter tittar p}
+OL,8,Ghur man kan uppt{cka rattfylla.
+OL,9,GVarifr}n f}r AI sin kunskap och vad var
+OL,10,Gg}r gr{nsen f|r dess kunnande?
+OL,11,A---------------------------------------
+OL,12,BKl. 17.53 Str|ms| julkalender
+OL,13,GNaturmaterial p} en str{ng, ger
+OL,14,Gmysbelysningen h|ga po{ng!
 OL,15,K
 OL,16,K
 OL,17,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

@@ -5,21 +5,21 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 1/4
 OL,2,K
-OL,3,BMiddlesbrough   21 12  6  3  40-24   42
-OL,4,BWolverhampton   21 12  6  3  37-21   42
+OL,3,BMiddlesbrough   22 13  6  3  41-24   45
+OL,4,BWolverhampton   22 12  6  4  38-24   42
 OL,5,FWest Bromwich   22 12  6  4  34-20   42
-OL,6,FStoke           21 13  2  6  29-22   41
+OL,6,FStoke           22 13  3  6  32-25   42
 OL,7,FBirmingham      22 10  6  6  37-26   36
-OL,8,FSwansea         22 10  5  7  35-28   35
-OL,9,FWest Ham        22  9  7  6  44-28   34
-OL,10,FSouthampton     21 10  6  5  37-25   32
-OL,11,GSheffield U     22  8  8  6  33-26   32
-OL,12,GQPR             21  8  8  5  30-24   32
-OL,13,GBolton          22  9  3 10  34-40   30
-OL,14,GNorwich         21  8  5  8  41-32   29
-OL,15,GWrexham         21  7  8  6  24-23   29
-OL,16,GPortsmouth      21  8  5  8  23-23   29
-OL,17,GBlackburn       21  8  5  8  29-31   29
+OL,8,FSouthampton     22 11  6  5  40-27   35
+OL,9,FSwansea         22 10  5  7  35-28   35
+OL,10,FWest Ham        22  9  7  6  44-28   34
+OL,11,GNorwich         22  9  5  8  44-33   32
+OL,12,GSheffield U     22  8  8  6  33-26   32
+OL,13,GQPR             22  8  8  6  31-26   32
+OL,14,GWrexham         22  8  8  6  26-24   32
+OL,15,GBolton          22  9  3 10  34-40   30
+OL,16,GPortsmouth      22  8  5  9  23-24   29
+OL,17,GBlackburn       22  8  5  9  31-34   29
 OL,18,GCardiff         22  7  7  8  40-41   28
 OL,19,GCharlton        22  6  7  9  22-31   25
 OL,20,GMillwall        22  6  6 10  30-36   24
@@ -32,11 +32,11 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 2/4
 OL,2,K
-OL,3,GLincoln City    21  5  5 11  21-36   20
+OL,3,GLincoln City    22  5  6 11  22-37   21
 OL,4,GWatford         22  5  5 12  22-38   20
-OL,5,GBristol City    22  5  4 13  20-41   19
-OL,6,FDerby           21  4  6 11  19-36   18
-OL,7,FBurnley         21  2 10  9  27-40   16
+OL,5,GDerby           22  4  7 11  20-37   19
+OL,6,FBristol City    22  5  4 13  20-41   19
+OL,7,FBurnley         22  2 11  9  30-43   17
 OL,8,FPreston         22  3  6 13  22-38   15
 OL,9,K
 OL,10,K
@@ -91,8 +91,8 @@ OL,4,K
 OL,5,GJack Moylan                 CAC    16
 OL,6,GWill Lankshear              MID    16
 OL,7,FAndri Gudjohnsen            BLB    11
-OL,8,GAugust Priske               BIR     9
-OL,9,GCyle Larin                  SOU     9
+OL,8,FCyle Larin                  SOU    11
+OL,9,GAugust Priske               BIR     9
 OL,10,FAdam Armstrong              WOL     8
 OL,11,FFer Lopez                   WOL     8
 OL,12,FKonstantinos Mavropanos     WHU     8
@@ -100,10 +100,10 @@ OL,13,FYousef Salech               CAC     8
 OL,14,GAune Selland Heggeb|        WBA     7
 OL,15,GIsaac Price                 WBA     7
 OL,16,GJarrod Bowen                WHU     7
-OL,17,GPatrick Bamford             SHU     7
-OL,18,GSam Dalby                   BOL     7
-OL,19,FJi-Sung Eom                 SWA     6
-OL,20,FReeco Hackett               LIN     6
-OL,21,FRuben Rodrigues             BOL     6
+OL,17,GMathias Kvistgaarden        NOR     7
+OL,18,GPatrick Bamford             SHU     7
+OL,19,GReeco Hackett               LIN     7
+OL,20,GSam Dalby                   BOL     7
+OL,21,FKieffer Moore               WRE     6
 OL,22,K
 OL,23,K

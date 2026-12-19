@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 3/4
 OL,2,T#######################################
-OL,3, Pelicans- Ilves   G57.52G3-9
+OL,3, Pelicans- Ilves   B   3-9 (1-5,0-3,2-1)
 OL,4,K
 OL,5,B01.46B1-0 Lehtonen (Palmroos)
 OL,6,F04.25F1-1 Julkunen (Nilsson,Juutilaine)
@@ -76,8 +76,8 @@ OL,16,B54.07B3-9 Paroinen (Niemist|,Salmi)
 OL,17,K
 OL,18,GMaalivahdit       Yleis|{: 70
 OL,19,BHolopainen         4+ 0+ 0 = 4
-OL,20,BKobayashi          6+13+ 5 = 24
-OL,21,FPohjamo            3+ 6+ 8 = 17
+OL,20,BKobayashi          6+13+ 6 = 25
+OL,21,FPohjamo            3+ 6+ 9 = 18
 OL,22,K
 OL,23,K
 PN,23204
@@ -86,16 +86,16 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 4/4
 OL,2,T#######################################
-OL,3, HIFK    - KuortaneG41.53G1-0
+OL,3, HIFK    - KuortaneB   4-0 (0-0,0-0,4-0)
 OL,4,K
 OL,5,B40.17B1-0 Holmberg (E Lappalainen,Turu)
-OL,6,K
-OL,7,GMaalivahdit
-OL,8,BKuja-Halkola       5+ 7+ 0 = 12
-OL,9,FKankaanp{{         7+14+ 0 = 21
-OL,10,K
-OL,11,K
-OL,12,K
+OL,6,B47.18B2-0 Timonen (Vihervuori,Boudin)
+OL,7,B50.03B3-0 Lehikoinen (E Lappalainen,Vi)
+OL,8,B58.07B4-0 Galbrun tm
+OL,9,K
+OL,10,GMaalivahdit       Yleis|{: 84
+OL,11,BKuja-Halkola       5+ 7+11 = 23
+OL,12,FKankaanp{{         7+14+ 8 = 29
 OL,13,K
 OL,14,K
 OL,15,K
