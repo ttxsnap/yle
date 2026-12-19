@@ -3,7 +3,35 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 1/5
+OL,1,D]GUusimaa             LAUANTAI   G 1/5
+OL,2,K
+OL,3,BN{ill{ Suomen alueilla on eniten
+OL,4,Bty|tt|myytt{ - Helsingin Kontulassa
+OL,5,Buskotaan, ett{ koulutus ja kannustus
+OL,6,Btehovat
+OL,7,GTietyt tekij{t yhdist{v{t korkean
+OL,8,Gty|tt|myyden alueita: sijainti kaukana
+OL,9,Gkaupungin keskustasta sek{ asukkaiden
+OL,10,Gpienet tulot ja v{h{inen koulutus.
+OL,11,FTy|tt|myys kasaantuu Suomessa suurten
+OL,12,Fkaupunkien suuriin l{hi|ihin.
+OL,13,GLahden Liipolassa ja Jyv{skyl{n
+OL,14,GHuhtasuolla ty|tt|myysaste on yli 30
+OL,15,Gprosenttia. Oulun Kaukovainiolla ja
+OL,16,GTurun Varissuolla on puolestaan l{hes
+OL,17,G25 prosentin ty|tt|myysasteet.
+OL,18,FTy|tt|myysaste tarkoittaa ty|tt|mien
+OL,19,Fosuutta ty|voimasta.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDGNOh
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             PERJANTAI  G 2/5
 OL,2,K
 OL,3,BPuoliper{vaunurekka ajautui ojaan
 OL,4,BVantaalla - onnettomuus haittaa
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldEKOh
-PN,51602
-SC,0002
+PN,51603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 2/5
+OL,1,D]GUusimaa             PERJANTAI  G 3/5
 OL,2,K
 OL,3,BKerrostaloasunnossa tulipalo
 OL,4,BHelsingiss{ - Mediat: kyseess{ Andy
@@ -55,11 +83,11 @@ OL,21,Fyl{puolella n{kyy savuvahinkoja, ja
 OL,22,Ftalon porrask{yt{v{ss{ haisee savu.
 OL,23,K
 OL,26,@ldFMOh
-PN,51603
-SC,0003
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 3/5
+OL,1,D]GUusimaa             PERJANTAI  G 4/5
 OL,2,K
 OL,3,BEsitutkinta Helsingin kaupungin
 OL,4,Btietosuojarikosjutussa valmistui:
@@ -82,11 +110,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51604
-SC,0004
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 4/5
+OL,1,D]GUusimaa             PERJANTAI  G 5/5
 OL,2,K
 OL,3,BLVV kielsi Helsingin keskustassa
 OL,4,Bsijaitsevan esteettisen klinikan
@@ -109,31 +137,3 @@ OL,20,FLVV teki 10. joulukuuta ennalta
 OL,21,Filmoittamatta tarkastuksen klinikan
 OL,22,Ftiloihin Aleksanterinkadulla ja kielsi
 OL,23,Fsuullisesti yksik|n k{yt|n.
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 5/5
-OL,2,K
-OL,3,BMiehelle seitsem{n vuoden vankeustuomio
-OL,4,Blapsen t|rke{st{ seksuaalisesta
-OL,5,Bhyv{ksik{yt|st{
-OL,6,GTuomittu on ollut uhrin {idin puoliso.
-OL,7,GRikokset ovat tapahtuneet vuosina
-OL,8,G2004-2010.
-OL,9,FL{nsi-Uudenmaan k{r{j{oikeus on
-OL,10,Ftuominnut miehen seitsem{n vuoden
-OL,11,Fvankeuteen lapsen t|rke{st{
-OL,12,Fseksuaalisesta hyv{ksik{yt|st{.
-OL,13,GUhri on ollut hyv{ksik{yt|n alkaessa
-OL,14,Gkahdeksanvuotias ja teot ovat jatkuneet
-OL,15,Gsiihen saakka, kun h{n on ollut
-OL,16,Gkolmetoistavuotias.
-OL,17,FTuomittu on ollut sukupuoliyhteydess{
-OL,18,Fuhrin kanssa ja koskettelemalla ja
-OL,19,Fmuulla tavoin tehnyt h{nelle
-OL,20,Fseksuaalisia tekoja, jotka ovat omiaan
-OL,21,Fvahingoittamaan h{nen kehityst{{n ja
-OL,22,Fsaanut h{net ryhtym{{n sellaisiin
-OL,23,Ftekoihin, oikeus perustelee.
-OL,26,@pdBEOh

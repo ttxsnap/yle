@@ -6,25 +6,25 @@ CT,8,T
 OL,1,C]C                              AD 1/2
 OL,2,C]AYleX              Lauantai 19.12.
 OL,3,S#######################################
-OL,4, 06.00GYleX Aamu: Parhaat palat
-OL,5, 10.00GViki ja K|pi Show: Parhaat palat
-OL,6, 13.00GYleX Viikonloppu: Mika Parikka ja
-OL,7,      GRiina Lehtola
-OL,8, 17.00GLy|m{tt|m{t!
-OL,9, 20.00GYleX Sessarit: Ella Ossi
-OL,10, 22.00GRaskain terveisin, Kjell
-OL,11,K
-OL,12,     B  Sunnuntai 20.12.B
-OL,13, 06.00GYleX Aamu: Parhaat palat
-OL,14, 10.00GViki ja K|pi Show: Parhaat palat
-OL,15, 13.00GYleX Viikonloppu: Mika Parikka ja
-OL,16,      GRiina Lehtola
-OL,17, 17.00GYleX Iltap{iv{: Parhaat palat
-OL,18, 20.00GAnne Lainto <3 Rock
-OL,19, 22.00GYleX Vaihtoehto: Raine Laaksonen
-OL,20,K
-OL,21,     B  Maanantai 21.12.B
-OL,22, 06.00GYleX Aamu: Aikku ja Mellu
+OL,4, 10.00GViki ja K|pi Show: Parhaat palat
+OL,5, 13.00GYleX Viikonloppu: Mika Parikka ja
+OL,6,      GRiina Lehtola
+OL,7, 17.00GLy|m{tt|m{t!
+OL,8, 20.00GYleX Sessarit: Ella Ossi
+OL,9, 22.00GRaskain terveisin, Kjell
+OL,10,K
+OL,11,     B  Sunnuntai 20.12.B
+OL,12, 06.00GYleX Aamu: Parhaat palat
+OL,13, 10.00GViki ja K|pi Show: Parhaat palat
+OL,14, 13.00GYleX Viikonloppu: Mika Parikka ja
+OL,15,      GRiina Lehtola
+OL,16, 17.00GYleX Iltap{iv{: Parhaat palat
+OL,17, 20.00GAnne Lainto <3 Rock
+OL,18, 22.00GYleX Vaihtoehto: Raine Laaksonen
+OL,19,K
+OL,20,     B  Maanantai 21.12.B
+OL,21, 06.00GYleX Aamu: Aikku ja Mellu
+OL,22, 08.00GViki ja K|pi Show
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34102
 SC,0002
@@ -33,20 +33,20 @@ CT,8,T
 OL,1,C]C                              AD 2/2
 OL,2,C]AYleX              Maanantai 21.12.
 OL,3,S#######################################
-OL,4, 08.00GViki ja K|pi Show
-OL,5, 10.00GUuden musiikin X: Sonny Kyl{-
-OL,6,      GLiuhala
-OL,7, 13.00GYleX Iltap{iv{: Imppu ja Linne
-OL,8, 17.00GYleX Ilta: Riina Lehtola
-OL,9, 20.00GYleX Vaihtoehto: Raine Laaksonen
-OL,10, 22.00GYleX Aamu: Parhaat palat
-OL,11, 23.00GYleX Iltap{iv{: Parhaat palat
-OL,12,K
-OL,13,     B  Tiistai 22.12.B
-OL,14, 06.00GYleX Aamu: Aikku ja Mellu
-OL,15, 08.00GViki ja K|pi Show
-OL,16, 10.00GUuden musiikin X: Sonny Kyl{-
-OL,17,      GLiuhala
+OL,4, 10.00GUuden musiikin X: Sonny Kyl{-
+OL,5,      GLiuhala
+OL,6, 13.00GYleX Iltap{iv{: Imppu ja Linne
+OL,7, 17.00GYleX Ilta: Riina Lehtola
+OL,8, 20.00GYleX Vaihtoehto: Raine Laaksonen
+OL,9, 22.00GYleX Aamu: Parhaat palat
+OL,10, 23.00GYleX Iltap{iv{: Parhaat palat
+OL,11,K
+OL,12,     B  Tiistai 22.12.B
+OL,13, 06.00GYleX Aamu: Aikku ja Mellu
+OL,14, 08.00GViki ja K|pi Show
+OL,15, 10.00GUuden musiikin X: Sonny Kyl{-
+OL,16,      GLiuhala
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

@@ -21,7 +21,7 @@ OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,K
+OL,19,B         Otteluseuranta s. 287
 OL,20,K
 OL,21,K
 OL,22,K
@@ -52,7 +52,7 @@ OL,19,GRiemu        - Vieska       Fklo 15.00
 OL,20,K
 OL,21,Bke 6.1.2027
 OL,22,GAkaa         - AU           Fklo 16.00
-OL,23,K
+OL,23,B         Otteluseuranta s. 287
 PN,29003
 SC,0003
 PS,8140
@@ -113,24 +113,24 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GNAISTEN LIIGA         G 5/12
 OL,2,K
-OL,3,Bpe 18.12.
-OL,4,GRiemu        - FC Nokia     B5-3
-OL,5,K
-OL,6,Bla 19.12.
-OL,7,GFC Sport     - FC Sein{joki Fklo 13.00
-OL,8,GPU-62        - Ilves FS     Fklo 14.00
-OL,9,GMad Max      - RaiFu        Fklo 16.00
-OL,10,K
-OL,11,Bsu 20.12.
-OL,12,GPaRi         - HIFK FS      Fklo 13.00
-OL,13,GGFT          - FC Halikko   Fklo 13.15
-OL,14,K
-OL,15,Bla 2.1.2027
-OL,16,GFC Sein{joki - Ilves FS     Fklo 13.00
-OL,17,GRiemu        - GFT          Fklo 13.00
-OL,18,GHIFK FS      - PaRi         Fklo 13.00
-OL,19,GRaiFu        - FC Sport     Fklo 13.00
-OL,20,GFC Nokia     - Mad Max      Fklo 13.15
+OL,3,Bla 19.12.
+OL,4,GFC Sport     - FC Sein{joki Fklo 13.00
+OL,5,GPU-62        - Ilves FS     Fklo 14.00
+OL,6,GMad Max      - RaiFu        Fklo 16.00
+OL,7,K
+OL,8,Bsu 20.12.
+OL,9,GPaRi         - HIFK FS      Fklo 13.00
+OL,10,GGFT          - FC Halikko   Fklo 13.15
+OL,11,K
+OL,12,Bla 2.1.2027
+OL,13,GFC Sein{joki - Ilves FS     Fklo 13.00
+OL,14,GRiemu        - GFT          Fklo 13.00
+OL,15,GHIFK FS      - PaRi         Fklo 13.00
+OL,16,GRaiFu        - FC Sport     Fklo 13.00
+OL,17,GFC Nokia     - Mad Max      Fklo 13.15
+OL,18,K
+OL,19,Bsu 3.1.2027
+OL,20,GFC Halikko   - FC Sport     Fklo 13.00
 OL,21,K
 OL,22,K
 OL,23,B         Otteluseuranta s. 288
@@ -187,7 +187,7 @@ OL,19,GPato         - Peto Utd     Fklo 16.00
 OL,20,GBFF GAZIJE   - JoSePa       Fklo 18.00
 OL,21,K
 OL,22,K
-OL,23,K
+OL,23,B         Otteluseuranta s. 289
 PN,29008
 SC,0008
 PS,8140

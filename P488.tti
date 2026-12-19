@@ -41,16 +41,16 @@ OL,8,G12 Baye.M~nc - Werd.Brem     2-0   8,76
 OL,9,G24 Norja N - Ranska N      28-28 113,12
 OL,10,G17 Lecce - Inter             1-5  20,94
 OL,11,G18 West Brom - Sheffie.U     2-0  10,10
-OL,12,K
-OL,13,CMONIVETO
-OL,14,G 5 Nordsjaelland - KuPS      5-1
-OL,15,G   Panathinai - Brighton     1-1
-OL,16,G   Atalanta - Mj{llby        4-0
-OL,17,G   1. voittoluokka             2 249,52
-OL,18,K
-OL,19,G 6 Edmonton - Dallas         5-1
-OL,20,G   Utah - Carolina           1-0
-OL,21,G   1. voittoluokka            21 647,19
+OL,12,G19 NY Ranger - Nashville     1-5  45,69
+OL,13,G20 BOS Celtic - UTA Jazz 144-129 2356,0
+OL,14,G21 Colorado - Carolina       3-3  14,43
+OL,15,G22 Vegas - NY Islanders      2-2  10,75
+OL,16,K
+OL,17,CMONIVETO
+OL,18,G 5 Nordsjaelland - KuPS      5-1
+OL,19,G   Panathinai - Brighton     1-1
+OL,20,G   Atalanta - Mj{llby        4-0
+OL,21,G   1. voittoluokka             2 249,52
 OL,22,K
 OL,23,K
 PN,48803
@@ -60,24 +60,24 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/8
 OL,2,K
 OL,3,CMONIVETO
-OL,4,G 7 Tappara - KalPa           1-1
-OL,5,G   HIFK - Lukko              5-4
-OL,6,G   JYP - [ss{t               3-0
-OL,7,G   Jukurit - Jokerit         4-5
-OL,8,G   2. voittoluokka            70 136,97
-OL,9,K
-OL,10,G 8 Lecce - Inter             1-5
-OL,11,G   Baye.M~nc - Werd.Brem     2-0
-OL,12,G   West Brom - Sheffie.U     2-0
-OL,13,G   1. voittoluokka             7 052,73
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4,G 6 Edmonton - Dallas         5-1
+OL,5,G   Utah - Carolina           1-0
+OL,6,G   1. voittoluokka            21 647,19
+OL,7,K
+OL,8,G 7 Tappara - KalPa           1-1
+OL,9,G   HIFK - Lukko              5-4
+OL,10,G   JYP - [ss{t               3-0
+OL,11,G   Jukurit - Jokerit         4-5
+OL,12,G   2. voittoluokka            70 136,97
+OL,13,K
+OL,14,G 8 Lecce - Inter             1-5
+OL,15,G   Baye.M~nc - Werd.Brem     2-0
+OL,16,G   West Brom - Sheffie.U     2-0
+OL,17,G   1. voittoluokka             7 052,73
 OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,19,G 9 Minnesota - Anaheim       3-2
+OL,20,G   Colorado - Carolina       3-3
+OL,21,G   1. voittoluokka               199,66
 OL,22,K
 OL,23,K
 PN,48804
@@ -90,13 +90,13 @@ OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
 OL,5,K
 OL,6,CP[IV[N TRIO
-OL,7,G 2 Puoliaika/lopputulos
-OL,8,G   A: Nordsjaelland - KuPS
-OL,9,G   B: Crvena zvezda - Trabzonspor
-OL,10,G   C: KAA Gent - Brann
-OL,11,G   A: 1 1/1                      132.83
-OL,12,G   B: 7 2/1
-OL,13,G   C: 1 1/1
+OL,7,G 5 Otteluiden maalim{{r{t
+OL,8,G   A: Minnesota - Anaheim
+OL,9,G   B: Colorado - Carolina
+OL,10,G   C: Vegas - NY Islanders
+OL,11,G   A: 5 5 maalia                 214.30
+OL,12,G   B: 6 6 maalia
+OL,13,G   C: 4 4 maalia
 OL,14,G   Poissa: -
 OL,15,K
 OL,16,K
@@ -114,22 +114,22 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/8
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 4 Puoliaika/lopputulos
-OL,5,G   A: Lecce - Inter
-OL,6,G   B: Royal Antwerp - OH Leuven
-OL,7,G   C: West Bromwich - Sheffield U
-OL,8,G   A: 9 2/2                       18.08
-OL,9,G   B: 1 1/1
+OL,4,G 2 Puoliaika/lopputulos
+OL,5,G   A: Nordsjaelland - KuPS
+OL,6,G   B: Crvena zvezda - Trabzonspor
+OL,7,G   C: KAA Gent - Brann
+OL,8,G   A: 1 1/1                      132.83
+OL,9,G   B: 7 2/1
 OL,10,G   C: 1 1/1
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 7 Otteluiden maalim{{r{t
-OL,14,G   A: HIFK - Lukko
-OL,15,G   B: SaiPa - HPK
-OL,16,G   C: Jukurit - Jokerit
-OL,17,G   A: 9 9 maalia                6998.15
-OL,18,G   B: 4 4 maalia
-OL,19,G   C: 9 9 maalia
+OL,13,G 4 Puoliaika/lopputulos
+OL,14,G   A: Lecce - Inter
+OL,15,G   B: Royal Antwerp - OH Leuven
+OL,16,G   C: West Bromwich - Sheffield U
+OL,17,G   A: 9 2/2                       18.08
+OL,18,G   B: 1 1/1
+OL,19,G   C: 1 1/1
 OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
@@ -141,24 +141,24 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/8
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 3 Otteluiden maalim{{r{t
-OL,5,G   A: New Jersey - Toronto
-OL,6,G   B: Edmonton - Dallas
-OL,7,G   C: Utah - Carolina
-OL,8,G   A: 3 3 maalia                1345.34
-OL,9,G   B: 6 6 maalia
-OL,10,G   C: 1 0-1 maalia
+OL,4,G 7 Otteluiden maalim{{r{t
+OL,5,G   A: HIFK - Lukko
+OL,6,G   B: SaiPa - HPK
+OL,7,G   C: Jukurit - Jokerit
+OL,8,G   A: 9 9 maalia                6998.15
+OL,9,G   B: 4 4 maalia
+OL,10,G   C: 9 9 maalia
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,CSUPERTRIPLA
-OL,14,G 1 Yhdistetty, naiset, Ramsau
-OL,15,G   1: Voittaja
-OL,16,G   2: 2. sija
-OL,17,G   3: 3. sija
-OL,18,G   1: 2 Brabec Alexa             164.89
-OL,19,G   2: 13 Geraghty-Moat Tara
-OL,20,G   3: 1 Hagen Ida-Marie
-OL,21,G   Poissa: -
+OL,13,G 3 Otteluiden maalim{{r{t
+OL,14,G   A: New Jersey - Toronto
+OL,15,G   B: Edmonton - Dallas
+OL,16,G   C: Utah - Carolina
+OL,17,G   A: 3 3 maalia                1345.34
+OL,18,G   B: 6 6 maalia
+OL,19,G   C: 1 0-1 maalia
+OL,20,G   Poissa: -
+OL,21,K
 OL,22,K
 OL,23,K
 PN,48807
@@ -168,23 +168,23 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/8
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 2 Yhdistetty, miehet, Ramsau
+OL,4,G 1 Yhdistetty, naiset, Ramsau
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   1: 1 Rettenegger Stefan       959.98
-OL,9,G   2: 13 Herola Ilkka
-OL,10,G   3: 4 Oftebra Einar Luraas
+OL,8,G   1: 2 Brabec Alexa             164.89
+OL,9,G   2: 13 Geraghty-Moat Tara
+OL,10,G   3: 1 Hagen Ida-Marie
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 3 Hiihto, miehet 10km (v), Trondheim,
+OL,13,G 2 Yhdistetty, miehet, Ramsau
 OL,14,G   1: Voittaja
 OL,15,G   2: 2. sija
 OL,16,G   3: 3. sija
-OL,17,G   1: 14 Andersen Iver Tildhe   1249.71
-OL,18,G   2: 7 Hjelmeset Lars Agnar
-OL,19,G   3: 16 Muu 3. sija
-OL,20,G   Poissa: 12
+OL,17,G   1: 1 Rettenegger Stefan       959.98
+OL,18,G   2: 13 Herola Ilkka
+OL,19,G   3: 4 Oftebra Einar Luraas
+OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
@@ -195,21 +195,21 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/8
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 2 Yhdistetty, naiset - Ramsau
+OL,4,G 3 Hiihto, miehet 10km (v), Trondheim,
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   Poissa: -
-OL,9,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,10,K
-OL,11,K
+OL,8,G   1: 14 Andersen Iver Tildhe   1249.71
+OL,9,G   2: 7 Hjelmeset Lars Agnar
+OL,10,G   3: 16 Muu 3. sija
+OL,11,G   Poissa: 12
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,13,G 2 Yhdistetty, naiset - Ramsau
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   Poissa: -
+OL,18,BOikeaa voittoyhdistelm{{ ei ole pelattu
 OL,19,K
 OL,20,K
 OL,21,K

@@ -3,7 +3,34 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 1/5
+OL,1,D]GLappi               LAUANTAI   G 1/5
+OL,2,K
+OL,3,BUlkomaiset matkailijat t{ytt{v{t Lapin
+OL,4,By|junat
+OL,5,GY|junissa matkustaa t{n{ vuonna
+OL,6,Genn{tysm{{r{ kansainv{lisi{
+OL,7,Gmatkailijoita. Yksi suosituimmista on
+OL,8,GRovaniemen y|juna, jonka kyytiin mekin
+OL,9,Ghypp{simme.
+OL,10,FY|juna 273 kiit{{ aamun pimeydess{
+OL,11,Fkohti pohjoista. Kemin kohdalla
+OL,12,Fravintolavaunun t{ytt{{ puheensorina,
+OL,13,Fjosta ei suomen sanaa erota.
+OL,14,GVR:n mukaan junissa matkustaa t{n{
+OL,15,Gvuonna enn{tysm{{r{ ulkomaisia
+OL,16,Gmatkailijoita. Erityisen suosittuja
+OL,17,Govat Lapin y|junat.
+OL,18,F\inen junamatka talviseen Lappiin on
+OL,19,Fmonelle turistille ainutkertainen
+OL,20,Fel{mys ja t{rke{ osa matkakokemusta.
+OL,21,GY|juna Lappiin on ollut turkkilaisen
+OL,22,GEzgi Turkmenin toivelistalla pitk{{n:
+OL,23,K
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               PERJANTAI  G 2/5
 OL,2,K
 OL,3,BLentoyhti| siirsi Kemin odottamat
 OL,4,Breittilennot Rovaniemelle -
@@ -27,11 +54,11 @@ OL,21,Fviestinn{st{ kertoo.
 OL,22,K
 OL,23,K
 OL,26,@ldM[OhmDGNO]ndISO]zd@AOh
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 2/5
+OL,1,D]GLappi               PERJANTAI  G 3/5
 OL,2,K
 OL,3,BRovaniemen teatterin kausi pahasti
 OL,4,Bpakkasella - peruu suurtuotannon
@@ -55,11 +82,11 @@ OL,21,Folisi ollut teatterin mukaan mahdotonta
 OL,22,Fkattaa odotetulla katsojam{{r{ll{.
 OL,23,K
 OL,26,@lDFLOh
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 3/5
+OL,1,D]GLappi               PERJANTAI  G 4/5
 OL,2,K
 OL,3,BTuristien n{pistykset uusi ilmi|
 OL,4,BRovaniemell{ - kaikki tapaukset eiv{t
@@ -83,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDGNOh
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 4/5
+OL,1,D]GLappi               PERJANTAI  G 5/5
 OL,2,K
 OL,3,BLuulajan tehdasty|maa aiheuttaa
 OL,4,Bmystisi{ sairastumisia - nyt
@@ -111,30 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDLXOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TORSTAI    G 5/5
-OL,2,K
-OL,3,BOktomurskeen p|ly ei asiantuntijoiden
-OL,4,Bmukaan uhkaa autoilijan terveytt{,
-OL,5,Bmutta tutkimustietoa kaivataan silti
-OL,6,Blis{{
-OL,7,GTeiden p{{llysteiss{ k{ytetyn
-OL,8,Goktomurskeen vaikutuksia autojen
-OL,9,Gmoottoreihin on tutkittu laajasti,
-OL,10,Gmutta ihmisten altistumista pit{isi
-OL,11,Gselvitt{{ enemm{n.
-OL,12,FTeiden p{{llysteiss{ erityisesti
-OL,13,FPohjois-Suomessa ja Vaasan seudulla
-OL,14,Fk{ytetyn oktomurskeen p|ly ei
-OL,15,Fnykytiedon mukaan aiheuta erityist{
-OL,16,Fterveysriski{ tavalliselle
-OL,17,Fautoilijalle, kertovat Terveyden ja
-OL,18,Fhyvinvoinnin laitoksen ja
-OL,19,FTy|terveyslaitoksen asiantuntijat.
-OL,20,GT{st{ huolimatta he kaipaisivat
-OL,21,Glis{tutkimusta oktomurskep|lylle
-OL,22,Galtistumisesta.
-OL,23,K

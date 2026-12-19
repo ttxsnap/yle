@@ -3,16 +3,16 @@ PN,27501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 1/5
+OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 1/2
 OL,2,K
-OL,3,GHBA           - ACO Basket B    60-93
-OL,4,B(12-21, 18-24, 12-29, 18-19)
-OL,5,K
-OL,6,GHNMKY         - Pyrint| A  B    81-86
-OL,7,B(17-13, 26-21, 28-17, 10-35)
+OL,3,Bklo 15.00
+OL,4,K
+OL,5,GKarkkila      - JBA
+OL,6,K
+OL,7,K
 OL,8,K
-OL,9,GToPo          - Kobrat     Bja 102-108
-OL,10,B(27-23, 24-21, 24-21, 12-22, 15-21)
+OL,9,K
+OL,10,K
 OL,11,K
 OL,12,K
 OL,13,K
@@ -30,94 +30,13 @@ PN,27502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 2/5
+OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 2/2
 OL,2,K
-OL,3,GHBA           - ACO Basket B    60-93
-OL,4,B(12-21, 18-24, 12-29, 18-19)
-OL,5,K
-OL,6,FVarila       19/2  Valkama      29/2
-OL,7,FHemdahl      10/6  Koehler      16/12
-OL,8,FKorhonen     9/1   Kaunola      16/6
-OL,9,K
-OL,10,GYleis|{: 137
-OL,11,K
-OL,12,GHNMKY         - Pyrint| A  B    81-86
-OL,13,B(17-13, 26-21, 28-17, 10-35)
-OL,14,K
-OL,15,FPeltola      24/5  Montonen     26/10
-OL,16,FAare         14/2  Honkaniemi   17/7
-OL,17,FKataja       12/5  Eskelinen    14/13
-OL,18,K
-OL,19,GYleis|{: 253
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,27503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 3/5
-OL,2,K
-OL,3,GToPo          - Kobrat     Bja 102-108
-OL,4,B(27-23, 24-21, 24-21, 12-22, 15-21)
-OL,5,K
-OL,6,FMichelsen    25/7  Nikkarinen   33/2
-OL,7,FKantero      14/3  Whitney-Sidn 19/5
-OL,8,FSufuentes Pe 11/9  Smith        15/8
-OL,9,K
-OL,10,GYleis|{: 343
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,27504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 4/5
-OL,2,K
-OL,3,GUra Basket    - TuNMKY     B    92-74
-OL,4,B(18-28, 26-21, 25-19, 23-6)
-OL,5,K
-OL,6,GRaiders       - Pajulahti  B    93-60
-OL,7,B(20-12, 18-19, 18-10, 37-19)
-OL,8,K
-OL,9,GPuHu          - HyPo       B    93-71
-OL,10,B(21-27, 21-14, 23-16, 28-14)
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,B             Taulukot s. 276
-OL,23,K
-PN,27505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 5/5
-OL,2,K
-OL,3,GPuhuttaret    - Pantterit  B    70-48
-OL,4,B(13-9, 20-17, 19-12, 18-10)
-OL,5,K
-OL,6,GTuNMKY        - HNMKY      B    65-82
-OL,7,B(11-20, 12-22, 25-19, 17-21)
+OL,3,Bklo 18.30
+OL,4,K
+OL,5,GJBA           - Catz
+OL,6,K
+OL,7,K
 OL,8,K
 OL,9,K
 OL,10,K

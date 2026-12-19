@@ -4,33 +4,6 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/5
-OL,2,C]AYle Radio 1       Perjantai 18.12.
-OL,3,S#######################################
-OL,4, 23.40GY|klassinen
-OL,5,K
-OL,6,     B  Lauantai 19.12.B
-OL,7, 07.30GKirjani tarina: Jyrki Kiiskinen -
-OL,8,      GKolme p{iv{{, kolme y|t{C>345
-OL,9, 07.51GYksi on hyv{{ seuraa
-OL,10, 08.00GYle Uutiset ja s{{
-OL,11, 08.05GHartaita s{veli{C>345
-OL,12, 08.25GAamuhartausC>345
-OL,13, 08.35GYksi on hyv{{ seuraa
-OL,14, 08.40GMaailman t{rkein pieni asia:
-OL,15,      GSelviytyj{t-ekspertti Tommi
-OL,16,      GManninenC>345
-OL,17, 09.00GYle Uutiset
-OL,18, 09.04GMuistojen bulevardiC>345
-OL,19, 10.00GMaailmanpolitiikan arkip{iv{{
-OL,20,      C>345
-OL,21, 10.25GUusiutuva tiede: Neandertal antoi
-OL,22,      GnikotiinikoukunC>345
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
 OL,4, 11.00GVirtasen taloushistoria:
@@ -54,11 +27,11 @@ OL,21,      Gon kyll{ enemm{nC>345
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@|DKVOh
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
 OL,4, 15.00GUudenvuoden kellot: Muutosten
@@ -81,11 +54,11 @@ OL,20,      Gkellot
 OL,21, 18.01GIltahartausC>346
 OL,22, 18.10GLauantain toivotut levytC>346
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Lauantai 19.12.
 OL,3,S#######################################
 OL,4, 19.00GYle Uutiset ja s{{
@@ -109,11 +82,11 @@ OL,21, 07.57GRadio 1 soi
 OL,22, 08.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@pdCGOh
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
 OL,4, 08.05GNarrin aamulaulu - Muuan
@@ -135,4 +108,31 @@ OL,19, 14.55GYkk|skolumni: Tieteen
 OL,20,      Ghy|dytt|myydest{ meuhkaavat
 OL,21,      Gkriitikot ovat oikeassa, vaikka
 OL,22,      Geiv{t sit{ itse ymm{rr{k{{n
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Sunnuntai 20.12.
+OL,3,S#######################################
+OL,4, 15.00GKuunnelman tiet 12/13:
+OL,5,      G[{nitaidetta kuuleville korville
+OL,6, 15.35GMusiikkikamari
+OL,7, 16.00GYle Uutiset ja s{{
+OL,8, 16.07GFaunin iltap{iv{
+OL,9, 17.00GYle Uutiset ja s{{
+OL,10, 17.06GKaustinen 2026: Johanna Juhola &
+OL,11,      GOona Sinkko
+OL,12, 17.59GJazzklubi: Timo K{m{r{inen: "Ei
+OL,13,      Gvitsi, miten siisti{, ett{ t{m{
+OL,14,      Gon jonkun el{m{ni biisi!
+OL,15,      GKitaristi kertoo rakastumisesta
+OL,16,      Gmusiikkiin"
+OL,17, 19.00GYle Uutiset ja s{{
+OL,18, 19.02GJazzklubin viikon keikka: Timo
+OL,19,      GK{m{r{inen & UMO Helsinki Jazz
+OL,20,      GOrchestra.
+OL,21, 20.00GAitolahden adventtiseurakunnan
+OL,22,      Gjumalanpalvelus Takriko-salista
 OL,23,C]  GGALis{tietoja sivuilla 344-348

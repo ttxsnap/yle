@@ -1,20 +1,21 @@
 DE,Yle TV1 HD
-PN,48300
+PN,48301
 SC,0000
 PS,8140
+CT,8,T
 OL,1,D]G         VOITTAJAVETO 5         1/1
-OL,2,FKertoimet 05.46, vaihto 186 E
+OL,2,FKertoimet 11.46, vaihto 201 E
 OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
-OL,5,G 1. 2 Kanada U20                 2.25
-OL,6,G 2. 1 Suomi U20                  4.62
-OL,7,G 3. 3 USA U20                    4.90
-OL,8,F 4. 4 Ruotsi U20                 6.74
-OL,9,G 5. 5 Tshekki U20                20.23
-OL,10,G 6. 6 Sveitsi U20                20.23
-OL,11,G 7. 9 Latvia U20                 40.46
-OL,12,F 8.10 Norja U20                  161.82
-OL,13,G 9. 8 Saksa U20                  161.82
+OL,5,G 1. 2 Kanada U20                 2.13
+OL,6,G 2. 3 USA U20                    4.73
+OL,7,G 3. 1 Suomi U20                  5.00
+OL,8,F 4. 4 Ruotsi U20                 6.99
+OL,9,G 5. 5 Tshekki U20                21.86
+OL,10,G 6. 6 Sveitsi U20                21.86
+OL,11,G 7. 9 Latvia U20                 43.72
+OL,12,F 8.10 Norja U20                  174.87
+OL,13,G 9. 8 Saksa U20                  174.87
 OL,14,K
 OL,15,K
 OL,16,K
@@ -27,3 +28,59 @@ OL,22,K
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jdN]Ok
 FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,48302
+SC,0001
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 1        G 1/2
+OL,2,FKertoimet 11.56, vaihto 0,00 E
+OL,3,BOmar Tugarev-Niko Aikonen     Osal. 477
+OL,4,K
+OL,5,K
+OL,6,F  Kertoimia ei ole saatavilla.
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy la 19.12. klo 23.00
+OL,26,@jDO^Ok
+PN,48303
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 5        G 2/2
+OL,2,FKertoimet 11.56, vaihto 202 E
+OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
+OL,4,K
+OL,5,G 1. 2 Kanada U20                 2.14
+OL,6,G 2. 3 USA U20                    4.75
+OL,7,G 3. 1 Suomi U20                  5.02
+OL,8,F 4. 4 Ruotsi U20                 7.03
+OL,9,G 5. 5 Tshekki U20                19.53
+OL,10,G 6. 6 Sveitsi U20                21.97
+OL,11,G 7. 9 Latvia U20                 43.94
+OL,12,F 8.10 Norja U20                  175.74
+OL,13,G 9. 8 Saksa U20                  175.74
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
+OL,26,@jdN]Ok

@@ -1,77 +1,22 @@
 DE,Yle TV1 HD
-PN,28001
-SC,0001
+PN,28000
+SC,0000
 PS,8140
-CT,8,T
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A18.12.D 1/3
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A19.12.  1/1
 OL,2,K
-OL,3, Ajoie          - Kloten       B    7-4
-OL,4,FBrown         18FRamel         13
-OL,5,BN{ttinen      21B(Puhakka)
-OL,6,FCarr          31BRuotsalainen  33
-OL,7,B(Turkulainen,   B(Puhakka)
-OL,8,BTanus)          FLindroth      46
-OL,9,FCarr          36FJohansson     58
-OL,10,B(Tanus)
-OL,11,FDevos         41
-OL,12,B(N{ttinen,Tanus)
-OL,13,FWick          57
-OL,14,FCarr          58
-OL,15,K
-OL,16, Biel           - Ambri-P.     B    4-6
-OL,17,FVermin         3FMuggli         7
-OL,18,FZryd           8FH{fliger      11
-OL,19,FSablatnig     25BVirtanen      19
-OL,20,FZwerger       29BVirtanen      39
-OL,21,                 FJoly          56
-OL,22,                 FM~ller        59
-OL,23,                 B(Virtanen)
-PN,28002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A18.12.D 2/3
-OL,2,K
-OL,3, Fribourg       - Davos        B    2-1
-OL,4,BBorgstr|m     35FKlaus          5
-OL,5,FS|rensen      57
+OL,3, Ambri-P.       - ZSC Lions      G20.45
+OL,4,K
+OL,5, Bern           - Ajoie          G20.45
 OL,6,K
-OL,7, Rapperswil     - Geneve-S.    B    2-1
-OL,8,FBisig         11BManninen      44
-OL,9,FRask          23B(Granlund)
-OL,10,K
-OL,11, Lugano         - Zug          B    4-3
-OL,12,FCanonica       3FKubalik       22
-OL,13,BThomson       13FRohrer        36
-OL,14,BThomson       40FPetrovic      59
-OL,15,FShore         45
-OL,16,B(Thomson)
-OL,17,K
-OL,18, SCL Tigers     - Lausanne     B    3-1
-OL,19,FDahl`n        17FVidal          2
-OL,20,B(Riikola)
-OL,21,BRiikola       56
-OL,22,B(Bj|rninen)
-OL,23,FPettersson    59
-PN,28003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A18.12.D 3/3
-OL,2,K
-OL,3, ZSC Lions      - Bern         B ja 2-3
-OL,4,FBalcers        1FBaumgartner   26
-OL,5,FBalcers       50FAbols         59
-OL,6,                 EM~ller        62
-OL,7,K
+OL,7, Davos          - Rapperswil     G20.45
 OL,8,K
-OL,9,K
+OL,9, Geneve-S.      - Fribourg       G20.45
 OL,10,K
-OL,11,K
+OL,11, Kloten         - Biel           G20.45
 OL,12,K
-OL,13,K
+OL,13, Lausanne       - Lugano         G20.45
 OL,14,K
-OL,15,K
+OL,15, Zug            - SCL Tigers     G20.45
 OL,16,K
 OL,17,K
 OL,18,K
@@ -80,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

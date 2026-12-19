@@ -7,25 +7,25 @@ OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 1/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GMIN - ANAG3-2
+OL,5,GVGK - NYIG2-3 ja
 OL,6,K
-OL,7,GM{{tt{      MIN F -    0  1  -  13.18
-OL,8,GGranlund    ANA F -    0  1  2  19.35
-OL,9,GHusso       ANA F22/25 torj.    57.28
+OL,7,GMaccelli    NYI F -    0  1  -  14.08
+OL,8,K
+OL,9,GCOL - CARG3-4 ja
 OL,10,K
-OL,11,GBUF - MTLG4-3 ja
-OL,12,K
-OL,13,GHelenius    BUF F -    0  2  -  14.59
-OL,14,GKapanen     MTL F1+0   0  3  -  10.41
+OL,11,GLehkonen    COL F0+1   0  4  -  22.40
+OL,12,GAho         CAR F1+1  +1  1  4  22.57
+OL,13,K
+OL,14,GMIN - ANAG3-2
 OL,15,K
-OL,16,GNYR - NSHG1-5
-OL,17,K
-OL,18,GKorpisalo   NYR F18/22 torj.    58.13
-OL,19,GSaros       NSH F18/19 torj.    59.35
-OL,20,K
-OL,21,GPHI - DETG5-2
-OL,22,K
-OL,23,GRistolainen PHI F -   +2  -  -  19.57
+OL,16,GM{{tt{      MIN F -    0  1  -  13.18
+OL,17,GGranlund    ANA F -    0  1  2  19.35
+OL,18,GHusso       ANA F22/25 torj.    57.28
+OL,19,K
+OL,20,GBUF - MTLG4-3 ja
+OL,21,K
+OL,22,GHelenius    BUF F -    0  2  -  14.59
+OL,23,GKapanen     MTL F1+0   0  3  -  10.41
 PN,23602
 SC,0002
 PS,8140
@@ -34,22 +34,22 @@ OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 2/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GPIT - SEAG5-4 ja
+OL,5,GNYR - NSHG1-5
 OL,6,K
-OL,7,GKoivunen    PIT F0+1  +3  4  -  16.10
-OL,8,GKakko       SEA F0+2  +2  -  -  16.40
+OL,7,GKorpisalo   NYR F18/22 torj.    58.13
+OL,8,GSaros       NSH F18/19 torj.    59.35
 OL,9,K
-OL,10,GOTT - CHIG1-5
+OL,10,GPHI - DETG5-2
 OL,11,K
-OL,12,GMatinpalo   OTT F -   +1  -  -  16.15
-OL,13,GTer{v{inen  CHI F1+1  +1  3  -  16.04
-OL,14,K
+OL,12,GRistolainen PHI F -   +2  -  -  19.57
+OL,13,K
+OL,14,GPIT - SEAG5-4 ja
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16,GKoivunen    PIT F0+1  +3  4  -  16.10
+OL,17,GKakko       SEA F0+2  +2  -  -  16.40
 OL,18,K
-OL,19,K
+OL,19,GOTT - CHIG1-5
 OL,20,K
-OL,21,K
-OL,22,K
+OL,21,GMatinpalo   OTT F -   +1  -  -  16.15
+OL,22,GTer{v{inen  CHI F1+1  +1  3  -  16.04
 OL,23,K

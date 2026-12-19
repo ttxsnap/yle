@@ -3,47 +3,47 @@ PN,48201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G        Liiga-Moniveto 1       G 1/16
-OL,2,FKertoimet 05.45, vaihto 3819 E
+OL,1,D]G        Liiga-Moniveto 1       G 1/22
+OL,2,FKertoimet 11.55, vaihto 13037 E
 OL,3,B1. Lukko - Ilves
 OL,4,B2. HPK - HIFK
 OL,5,B3. KalPa - Tappara
 OL,6,B4. Sport - K{rp{t
 OL,7,F    1.ott 2.ott 3.ott 4.ott
-OL,8,G 1.  2- 3  3- 3  5- 2  2- 2   179
-OL,9,G 2.  1- 3  2- 3  1- 2  3- 1   224
-OL,10,G 3.  2- 2  2- 2  2- 2  2- 2   351
-OL,11,F 4.  3- 3  3- 3  3- 3  3- 3   398
-OL,12,G 5.  1- 3  3- 3  1- 2  2- 3   442
-OL,13,G 6.  3- 3  2- 4  4- 2  2- 4   587
-OL,14,G 7.  3- 2  4- 2  2- 3  2- 4   587
-OL,15,F 8.  1- 3  4- 2  4- 2  2- 4   597
-OL,16,G 9.  3- 3  2- 4  2- 4  2- 4   779
-OL,17,G10.  3- 3  2- 4  2- 4  2- 2   796
-OL,18,G11.  1- 1  4- 2  2- 5  2- 2   833
-OL,19,F12.  5- 1  3- 3  2- 4  3- 3   853
-OL,20,G13.  2- 3  3- 3  2- 4  4- 2   853
-OL,21,G14.  3- 3  2- 2  4- 2  4- 1   874
-OL,22,G15.  0- 2  4- 1  0- 3  4- 2   895
+OL,8,G 1.  2- 2  2- 2  2- 2  2- 2   353
+OL,9,G 2.  3- 3  3- 3  3- 3  3- 3   428
+OL,10,G 3.  2- 3  3- 3  5- 2  2- 2   612
+OL,11,F 4.  1- 3  2- 3  1- 2  3- 1   719
+OL,12,G 5.  2- 2  3- 3  2- 2  2- 2  1036
+OL,13,G 6.  3- 1  2- 2  4- 2  4- 2  1199
+OL,14,G 7.  4- 4  4- 4  4- 4  4- 4  1199
+OL,15,F 8.  3- 2  3- 2  2- 3  2- 3  1261
+OL,16,G 9.  4- 2  1- 4  2- 2  2- 2  1315
+OL,17,G10.  1- 3  3- 3  1- 2  2- 3  1422
+OL,18,G11.  3- 2  3- 2  1- 5  2- 2  1439
+OL,19,F12.  2- 3  1- 3  2- 2  2- 3  1456
+OL,20,G13.  3- 2  4- 2  2- 3  2- 4  1529
+OL,21,G14.  3- 3  2- 2  3- 3  2- 2  1529
+OL,22,G15.  3- 3  3- 3  3- 2  3- 4  1799
 OL,23,BPeliaika p{{ttyy la 19.12. klo 16.58
-OL,26,@jDO^Ok
+OL,26,@jdO_Ok
 PN,48202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G        Liiga-Moniveto 1       G 2/16
-OL,2,F% jakauma 05.45, vaihto 3819 E
+OL,1,D]G        Liiga-Moniveto 1       G 2/22
+OL,2,F% jakauma 11.55, vaihto 13037 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3  k4 v4
-OL,5,B  0G 2G 3 G 3G 2 G 4G 2 G 9G 9
-OL,6,B  1G15G15 G10G13 G19G 8 G19G11
-OL,7,B  2G21G30 G29E31 E31E25 E36G28
-OL,8,B  3E30E31 E30G29 G21G25 G22E28
-OL,9,B  4G23G13 G21G21 G19G22 G11G16
-OL,10,B  5G 7G 6 G 6G 3 G 6G14 G 2G 6
-OL,11,B  6G 1G 1 G 1G 1 G 0G 2 G 1G 2
-OL,12,B  7G 0G 0 G 0G 0 G 0G 1 G 0G 0
-OL,13,B  8G 0G   G 0G   G  G 0 G  G
+OL,5,B  0G 3G 3 G 3G 3 G 4G 2 G 5G 5
+OL,6,B  1G16G21 G13G17 G23G14 G21G14
+OL,7,B  2G24E31 G29E29 E32G24 E34G26
+OL,8,B  3E28G27 E30G26 G23E26 G25E27
+OL,9,B  4G21G12 G18G19 G13G22 G12G19
+OL,10,B  5G 9G 5 G 5G 6 G 4G11 G 3G 8
+OL,11,B  6G 1G 1 G 1G 1 G 0G 2 G 0G 1
+OL,12,B  7G 0G 0 G 0G 0 G 0G 0 G 0G 0
+OL,13,B  8G 0G   G 0G   G  G 0 G 0G
 OL,14,B  9G  G   G 0G   G  G   G  G
 OL,15,B  >G  G   G  G   G  G 0 G  G
 OL,16,K
@@ -54,52 +54,52 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 19.12. klo 16.58
-OL,26,@jDO^Ok
+OL,26,@jdO_Ok
 PN,48203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 2        G 3/16
-OL,2,FKertoimet 05.45, vaihto 5229 E
+OL,1,D]G        Futismoniveto 2        G 3/22
+OL,2,FKertoimet 11.55, vaihto 13008 E
 OL,3,B1. Liverpool - Tottenham
 OL,4,B2. Roma - Juventus
 OL,5,B3. Barcelona - Real Sociedad
 OL,6,F      1.ott   2.ott   3.ott
-OL,7,G 1.    2- 0    1- 1    2- 0    1152
-OL,8,G 2.    2- 1    1- 1    3- 1    1187
-OL,9,G 3.    2- 1    1- 1    2- 1    1224
-OL,10,F 4.    2- 1    2- 1    3- 1    1526
-OL,11,G 5.    2- 1    1- 1    3- 0    1577
-OL,12,G 6.    2- 1    2- 1    2- 1    1577
-OL,13,G 7.    2- 1    2- 2    3- 1    1679
-OL,14,F 8.    3- 1    2- 1    3- 1    1767
-OL,15,G 9.    2- 0    1- 1    3- 0    1851
-OL,16,G10.    3- 1    1- 1    3- 1    1975
-OL,17,G11.    2- 1    2- 1    4- 1    1975
-OL,18,F12.    3- 1    2- 1    4- 1    2099
-OL,19,G13.    2- 1    1- 1    2- 0    2099
-OL,20,G14.    3- 1    1- 2    3- 1    2197
-OL,21,G15.    2- 0    2- 1    3- 0    2207
+OL,7,G 1.    2- 1    1- 1    3- 1     512
+OL,8,G 2.    2- 1    2- 1    3- 1     595
+OL,9,G 3.    2- 1    1- 1    2- 1     725
+OL,10,F 4.    2- 1    1- 1    3- 0     733
+OL,11,G 5.    2- 1    2- 1    2- 1     787
+OL,12,G 6.    3- 1    2- 1    3- 1     870
+OL,13,G 7.    3- 1    1- 1    3- 1     893
+OL,14,F 8.    2- 0    1- 1    2- 0     932
+OL,15,G 9.    2- 1    2- 2    3- 1     938
+OL,16,G10.    2- 1    2- 1    4- 1     964
+OL,17,G11.    2- 1    2- 1    3- 0    1031
+OL,18,F12.    2- 1    1- 1    2- 0    1080
+OL,19,G13.    3- 1    2- 1    4- 1    1100
+OL,20,G14.    2- 1    1- 1    4- 1    1109
+OL,21,G15.    2- 0    1- 1    3- 1    1111
 OL,22,BPeliaika p{{ttyy la 19.12. klo 19.28
 OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
-OL,26,@jDO^Ok
+OL,26,@jdO_Ok
 PN,48204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 2        G 4/16
-OL,2,F% jakauma 05.45, vaihto 5229 E
+OL,1,D]G        Futismoniveto 2        G 4/22
+OL,2,F% jakauma 11.55, vaihto 13008 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
-OL,5,B  0G 6G29 G14G28 G 3G36
-OL,6,B  1G21E38 E33E41 G10E41
-OL,7,B  2E30G23 G31G26 G22G22
-OL,8,B  3G26G 9 G15G 5 E23G 2
-OL,9,B  4G12G 0 G 7G 0 G21G 0
-OL,10,B  5G 5G   G 0G 0 G12G 0
-OL,11,B  6G 0G   G 0G 0 G 6G
-OL,12,B  7G 0G   G  G   G 2G
-OL,13,B  >G  G   G  G 0 G 2G
+OL,5,B  0G 8G29 G14G27 G 3G36
+OL,6,B  1G24E40 E33E39 G10E42
+OL,7,B  2E31G23 G32G27 G22G20
+OL,8,B  3G24G 8 G15G 6 E25G 2
+OL,9,B  4G11G 0 G 6G 1 G21G 0
+OL,10,B  5G 3G 0 G 1G 0 G11G 0
+OL,11,B  6G 0G   G 0G 0 G 5G
+OL,12,B  7G 0G   G  G   G 1G
+OL,13,B  >G  G   G  G 0 G 1G
 OL,14,K
 OL,15,K
 OL,16,K
@@ -110,54 +110,54 @@ OL,20,K
 OL,21,K
 OL,22,BPeliaika p{{ttyy la 19.12. klo 19.28
 OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
-OL,26,@jDO^Ok
+OL,26,@jdO_Ok
 PN,48205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 3        G 5/16
-OL,2,FKertoimet 05.45, vaihto 1142 E
+OL,1,D]G         NHL-Moniveto 3        G 5/22
+OL,2,FKertoimet 11.55, vaihto 3545 E
 OL,3,B1. Edmonton - Utah
 OL,4,B2. Winnipeg - Dallas
 OL,5,F         1.ott      2.ott
-OL,6,G 1.       2- 3       0- 3         75
-OL,7,G 2.       3- 3       3- 3         87
-OL,8,G 3.       2- 2       2- 2         93
-OL,9,F 4.       5- 2       3- 3        103
-OL,10,G 5.       3- 3       2- 3        114
-OL,11,G 6.       4- 2       3- 3        123
-OL,12,G 7.       4- 3       4- 3        123
-OL,13,F 8.       4- 4       4- 4        128
-OL,14,G 9.       3- 2       2- 3        147
-OL,15,G10.       4- 3       2- 3        147
-OL,16,G11.       4- 2       2- 4        149
-OL,17,F12.       4- 2       4- 2        149
-OL,18,G13.       5- 3       3- 3        151
-OL,19,G14.       4- 3       3- 4        153
-OL,20,G15.       2- 2       3- 3        153
-OL,21,F16.       5- 3       2- 3        159
-OL,22,G17.       3- 3       4- 3        163
+OL,6,G 1.       2- 2       2- 2         80
+OL,7,G 2.       3- 3       3- 3         83
+OL,8,G 3.       4- 3       3- 3        117
+OL,9,F 4.       3- 2       3- 3        122
+OL,10,G 5.       4- 2       3- 3        129
+OL,11,G 6.       5- 2       3- 3        134
+OL,12,G 7.       4- 1       1- 4        143
+OL,13,F 8.       4- 4       4- 4        143
+OL,14,G 9.       4- 2       3- 4        145
+OL,15,G10.       4- 2       2- 3        153
+OL,16,G11.       3- 2       2- 3        155
+OL,17,F12.       5- 2       2- 5        158
+OL,18,G13.       4- 2       2- 4        162
+OL,19,G14.       5- 3       3- 5        165
+OL,20,G15.       2- 2       3- 3        172
+OL,21,F16.       3- 3       2- 3        172
+OL,22,G17.       5- 3       3- 3        179
 OL,23,BPeliaika p{{ttyy la 19.12. klo 22.28
 OL,26,@jDO^Ok
 PN,48206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 3        G 6/16
-OL,2,F% jakauma 05.45, vaihto 1142 E
+OL,1,D]G         NHL-Moniveto 3        G 6/22
+OL,2,F% jakauma 11.55, vaihto 3545 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2
-OL,5,B  0G 2G 6 G 6G 2
-OL,6,B  1G 7G18 G18G14
-OL,7,B  2G15G26 G20G18
-OL,8,B  3G21E27 E24E27
-OL,9,B  4E21G14 G19G23
-OL,10,B  5G21G 5 G10G 9
-OL,11,B  6G 8G 2 G 3G 5
-OL,12,B  7G 4G 1 G 1G 2
+OL,5,B  0G 2G 7 G 6G 3
+OL,6,B  1G 6G18 G15G13
+OL,7,B  2G14E25 G22G19
+OL,8,B  3G21G24 E24E25
+OL,9,B  4E22G13 G18G21
+OL,10,B  5G19G 8 G 9G12
+OL,11,B  6G 9G 3 G 4G 5
+OL,12,B  7G 4G 2 G 0G 2
 OL,13,B  8G 2G 0 G 0G 0
 OL,14,B  9G 0G 0 G  G
-OL,15,B  >G  G   G  G
+OL,15,B  >G 0G   G  G 0
 OL,16,K
 OL,17,K
 OL,18,K
@@ -171,47 +171,47 @@ PN,48207
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G        L{tk{moniveto 4        G 7/16
-OL,2,FKertoimet 05.45, vaihto 423 E
+OL,1,D]G        L{tk{moniveto 4        G 7/22
+OL,2,FKertoimet 11.55, vaihto 857 E
 OL,3,B1. Jokerit - SaiPa
 OL,4,B2. Chicago - Ottawa
 OL,5,F         1.ott      2.ott
-OL,6,G 1.       2- 2       2- 2         75
-OL,7,G 2.       3- 2       2- 3        101
-OL,8,G 3.       3- 2       3- 3        118
-OL,9,F 4.       2- 2       3- 3        118
-OL,10,G 5.       2- 7       2- 5        118
-OL,11,G 6.       2- 5       2- 5        129
-OL,12,G 7.       3- 3       1- 3        129
-OL,13,F 8.       3- 6       3- 5        142
-OL,14,G 9.       3- 3       3- 3        142
-OL,15,G10.       2- 4       3- 3        142
-OL,16,G11.       2- 2       2- 3        142
-OL,17,F12.       3- 5       3- 5        142
-OL,18,G13.       2- 3       3- 3        149
-OL,19,G14.       3- 4       3- 5        157
-OL,20,G15.       2- 4       3- 5        157
-OL,21,F16.       2- 5       2- 6        157
-OL,22,G17.       2- 5       3- 5        157
+OL,6,G 1.       2- 3       2- 3         71
+OL,7,G 2.       2- 2       2- 2         88
+OL,8,G 3.       2- 4       3- 5         93
+OL,9,F 4.       3- 5       3- 5        108
+OL,10,G 5.       2- 5       2- 5        137
+OL,11,G 6.       2- 2       3- 5        137
+OL,12,G 7.       2- 4       3- 3        137
+OL,13,F 8.       3- 2       2- 3        137
+OL,14,G 9.       2- 4       2- 5        144
+OL,15,G10.       2- 2       3- 3        151
+OL,16,G11.       3- 4       3- 5        151
+OL,17,F12.       2- 5       3- 5        151
+OL,18,G13.       3- 2       3- 3        160
+OL,19,G14.       2- 3       3- 5        160
+OL,20,G15.       3- 3       3- 3        160
+OL,21,F16.       2- 3       3- 3        164
+OL,22,G17.       4- 2       2- 4        169
 OL,23,BPeliaika p{{ttyy su 20.12. klo 14.58
 OL,26,@jdN]Ok
 PN,48208
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G        L{tk{moniveto 4        G 8/16
-OL,2,F% jakauma 05.45, vaihto 423 E
+OL,1,D]G        L{tk{moniveto 4        G 8/22
+OL,2,F% jakauma 11.45, vaihto 856 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2
-OL,5,B  0G 4G 3 G 4G 2
-OL,6,B  1G14G 9 G13G 9
-OL,7,B  2E31E18 G25G10
-OL,8,B  3G25G17 E26E21
-OL,9,B  4G21G15 G20G11
-OL,10,B  5G 4G16 G 9G20
-OL,11,B  6G 0G10 G 1G15
-OL,12,B  7G 1G10 G 1G12
-OL,13,B  8G 1G 1 G 0G 0
+OL,5,B  0G 7G 5 G 6G 3
+OL,6,B  1G13G 9 G14G 7
+OL,7,B  2E31E20 E27G11
+OL,8,B  3G24G19 G27G20
+OL,9,B  4G20G19 G18G16
+OL,10,B  5G 3G15 G 8E22
+OL,11,B  6G 0G 6 G 1G13
+OL,12,B  7G 1G 6 G 1G 8
+OL,13,B  8G 0G 0 G 0G 0
 OL,14,B  9G  G   G  G
 OL,15,B  >G  G   G  G
 OL,16,K
@@ -227,43 +227,43 @@ PN,48209
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     Valioliiga-Moniveto 5     G 9/16
-OL,2,FKertoimet 05.45, vaihto 1322 E
+OL,1,D]G     Valioliiga-Moniveto 5     G 9/22
+OL,2,FKertoimet 11.45, vaihto 1899 E
 OL,3,B1. Brighton - Ipswich T
 OL,4,B2. Nottingham - Everton
 OL,5,B3. Sunderland - Crystal P
 OL,6,B4. Arsenal - Manchester U
 OL,7,F    1.ott 2.ott 3.ott 4.ott
-OL,8,G 1.  2- 0  2- 1  2- 0  3- 1   197
-OL,9,G 2.  1- 1  1- 1  0- 1  2- 2   282
-OL,10,G 3.  1- 1  1- 1  1- 1  1- 0   288
-OL,11,F 4.  2- 0  2- 1  2- 1  2- 1   295
-OL,12,G 5.  4- 0  1- 1  1- 0  3- 0   302
-OL,13,G 6.  4- 0  1- 1  1- 0  4- 0   310
-OL,14,G 7.  2- 0  2- 1  1- 1  2- 1   413
-OL,15,F 8.  2- 0  1- 1  1- 1  2- 1   428
-OL,16,G 9.  3- 1  2- 1  1- 2  3- 1   459
-OL,17,G10.  2- 1  1- 1  1- 1  3- 0   459
-OL,18,G11.  2- 1  1- 1  1- 2  3- 1   459
-OL,19,F12.  2- 0  1- 1  2- 1  2- 1   477
-OL,20,G13.  3- 1  1- 2  2- 1  3- 1   496
-OL,21,G14.  3- 0  0- 1  0- 2  2- 0   496
-OL,22,G15.  1- 0  0- 1  0- 2  2- 0   517
+OL,8,G 1.  1- 1  1- 1  1- 1  1- 1   210
+OL,9,G 2.  2- 0  1- 1  1- 1  2- 0   266
+OL,10,G 3.  2- 0  2- 1  2- 0  3- 1   270
+OL,11,F 4.  2- 1  1- 1  1- 1  2- 1   302
+OL,12,G 5.  2- 0  2- 1  2- 1  2- 1   363
+OL,13,G 6.  3- 1  1- 2  2- 1  3- 1   371
+OL,14,G 7.  2- 0  1- 1  1- 1  2- 1   371
+OL,15,F 8.  1- 1  1- 1  1- 1  1- 0   387
+OL,16,G 9.  1- 1  1- 1  0- 1  2- 2   396
+OL,17,G10.  4- 0  1- 1  1- 0  3- 0   434
+OL,18,G11.  2- 0  1- 1  1- 3  3- 2   445
+OL,19,F12.  4- 0  1- 1  1- 0  4- 0   445
+OL,20,G13.  2- 0  1- 1  2- 1  2- 1   457
+OL,21,G14.  3- 1  1- 2  2- 1  1- 1   495
+OL,22,G15.  2- 0  2- 1  1- 1  2- 1   495
 OL,23,BPeliaika p{{ttyy su 20.12. klo 15.58
 OL,26,@jDO^Ok
 PN,48210
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G     Valioliiga-Moniveto 5     G10/16
-OL,2,F% jakauma 05.45, vaihto 1322 E
+OL,1,D]G     Valioliiga-Moniveto 5     G10/22
+OL,2,F% jakauma 11.45, vaihto 1899 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3  k4 v4
-OL,5,B  0G 9G39 G12G19 G20G23 G 5G38
-OL,6,B  1G24E43 G32E45 E34E42 G20E41
-OL,7,B  2E30G17 E35G25 G33G26 E36G15
-OL,8,B  3G23G 0 G18G10 G10G 8 G24G 5
-OL,9,B  4G10G   G 2G 1 G 4G 0 G13G 0
+OL,5,B  0G11G41 G14G20 G20G25 G 7G37
+OL,6,B  1G25E43 E36E44 E36E43 G21E41
+OL,7,B  2E31G15 G34G27 G31G24 E34G17
+OL,8,B  3G22G 1 G16G 9 G10G 9 G25G 5
+OL,9,B  4G 9G 0 G 2G 1 G 3G 0 G11G 0
 OL,10,B  5G 2G   G 0G 0 G 0G   G 2G 0
 OL,11,B  6G 1G   G  G   G  G   G 1G
 OL,12,B  7G  G   G  G   G  G   G  G
@@ -283,44 +283,44 @@ PN,48211
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 6        G11/16
-OL,2,FKertoimet 05.45, vaihto 457 E
+OL,1,D]G        Futismoniveto 6        G11/22
+OL,2,FKertoimet 11.45, vaihto 649 E
 OL,3,B1. Deportivo - Real Madrid
 OL,4,B2. Atalanta - Napoli
 OL,5,B3. Schalke 04 - M|nchengladb.
 OL,6,F      1.ott   2.ott   3.ott
-OL,7,G 1.    0- 2    2- 1    1- 2     102
-OL,8,G 2.    1- 1    1- 1    1- 1     139
-OL,9,G 3.    2- 1    2- 2    3- 1     153
-OL,10,F 4.    0- 2    1- 2    1- 2     170
-OL,11,G 5.    1- 2    2- 1    2- 1     170
-OL,12,G 6.    1- 3    2- 1    2- 1     191
-OL,13,G 7.    0- 3    2- 1    2- 1     191
-OL,14,F 8.    0- 1    2- 2    1- 1     204
-OL,15,G 9.    0- 2    1- 1    1- 1     204
-OL,16,G10.    0- 1    1- 1    1- 1     204
-OL,17,G11.    0- 2    2- 2    2- 1     204
-OL,18,F12.    1- 3    2- 1    1- 2     219
-OL,19,G13.    1- 3    0- 2    2- 2     219
-OL,20,G14.    1- 2    2- 1    2- 2     219
-OL,21,G15.    1- 1    0- 2    2- 2     219
-OL,22,F16.    0- 2    1- 0    1- 1     219
+OL,7,G 1.    1- 1    1- 1    1- 1      89
+OL,8,G 2.    1- 2    2- 1    2- 1      90
+OL,9,G 3.    1- 3    2- 1    2- 1      94
+OL,10,F 4.    1- 2    2- 1    1- 1     102
+OL,11,G 5.    0- 2    2- 1    1- 2     121
+OL,12,G 6.    0- 3    2- 1    2- 1     132
+OL,13,G 7.    1- 2    1- 1    1- 1     143
+OL,14,F 8.    1- 2    1- 1    2- 1     153
+OL,15,G 9.    1- 3    2- 1    1- 1     153
+OL,16,G10.    1- 3    2- 2    2- 1     161
+OL,17,G11.    0- 2    1- 1    1- 1     161
+OL,18,F12.    0- 2    2- 2    1- 1     161
+OL,19,G13.    0- 2    2- 2    2- 1     161
+OL,20,G14.    1- 3    1- 1    1- 1     164
+OL,21,G15.    1- 3    2- 1    1- 2     168
+OL,22,F16.    0- 3    2- 2    2- 1     168
 OL,23,BPeliaika p{{ttyy su 20.12. klo 20.28
 OL,26,@jdN]Ok
 PN,48212
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 6        G12/16
-OL,2,F% jakauma 05.45, vaihto 457 E
+OL,1,D]G        Futismoniveto 6        G12/22
+OL,2,F% jakauma 11.45, vaihto 649 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
-OL,5,B  0G39G14 G27G12 G19G15
-OL,6,B  1E41E28 G29E36 E39E38
-OL,7,B  2G15G28 E35G36 G25G37
-OL,8,B  3G 3G20 G 7G10 G11G10
-OL,9,B  4G 2G 9 G 2G 6 G 5G 1
-OL,10,B  5G  G 1 G 0G 0 G 1G
+OL,5,B  0G39G11 G22G12 G18G15
+OL,6,B  1E43G26 G31E40 E40E42
+OL,7,B  2G14E30 E38G35 G28G33
+OL,8,B  3G 3G25 G 8G 8 G 9G 9
+OL,9,B  4G 1G 7 G 1G 4 G 4G 1
+OL,10,B  5G 0G 1 G 0G 0 G 1G
 OL,11,B  6G  G 0 G  G   G  G
 OL,12,B  7G  G   G  G   G  G
 OL,13,B  >G  G   G  G   G  G
@@ -339,7 +339,175 @@ PN,48213
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 9        G13/16
+OL,1,D]G         NHL-Moniveto 7        G13/22
+OL,2,FKertoimet 11.45, vaihto 268 E
+OL,3,B1. Winnipeg - Dallas
+OL,4,B2. Edmonton - Anaheim
+OL,5,F         1.ott      2.ott
+OL,6,G 1.       2- 2       2- 2         37
+OL,7,G 2.       2- 3       2- 2         56
+OL,8,G 3.       2- 1       2- 4         69
+OL,9,F 4.       3- 2       3- 2         69
+OL,10,G 5.       4- 3       3- 2         75
+OL,11,G 6.       2- 3       2- 3         75
+OL,12,G 7.       2- 3       2- 4         82
+OL,13,F 8.       4- 3       2- 4         82
+OL,14,G 9.       3- 4       2- 4         82
+OL,15,G10.       4- 1       2- 4         82
+OL,16,G11.       2- 1       2- 2         90
+OL,17,F12.       4- 3       2- 2         90
+OL,18,G13.       4- 1       2- 2         90
+OL,19,G14.       4- 2       3- 2        100
+OL,20,G15.       4- 1       3- 2        100
+OL,21,F16.       4- 2       2- 2        100
+OL,22,G17.       2- 3       3- 4        100
+OL,23,BPeliaika p{{ttyy su 20.12. klo 23.58
+OL,26,@jdN]Ok
+PN,48214
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G         NHL-Moniveto 7        G14/22
+OL,2,F% jakauma 11.45, vaihto 268 E
+OL,3,K
+OL,4,B    k1 v1  k2 v2
+OL,5,B  0G 1G 1 G 3G 7
+OL,6,B  1G 6G24 G14G14
+OL,7,B  2E30G20 E31E29
+OL,8,B  3G23E28 G26G16
+OL,9,B  4G28G11 G17G27
+OL,10,B  5G 9G11 G 7G 2
+OL,11,B  6G 0G 3 G 1G 4
+OL,12,B  7G 1G 1 G 2G 0
+OL,13,B  8G 0G 0 G 0G 0
+OL,14,B  9G 0G   G 0G
+OL,15,B  >G  G   G  G
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy su 20.12. klo 23.58
+OL,26,@jdN]Ok
+PN,48215
+SC,0015
+PS,8140
+CT,8,T
+OL,1,D]G        Liiga-Moniveto 8       G15/22
+OL,2,FKertoimet 11.45, vaihto 320 E
+OL,3,B1. TPS - K{rp{t
+OL,4,B2. Sport - Tappara
+OL,5,F         1.ott      2.ott
+OL,6,G 1.       2- 2       2- 2       2197
+OL,7,G 2.       2- 3       1- 4       4594
+OL,8,G 3.       4- 2       1- 4       9626
+OL,9,F 4.       2- 3       2- 4      10107
+OL,10,G 5.       4- 2       2- 4      10639
+OL,11,G 6.       2- 1       1- 3      11230
+OL,12,G 7.       4- 3       2- 4      11230
+OL,13,F 8.       2- 1       2- 4      11230
+OL,14,G 9.       2- 2       1- 4      11230
+OL,15,G10.       2- 2       1- 3      11230
+OL,16,G11.       5- 3       3- 3      11230
+OL,17,F12.       5- 3       1- 6      11551
+OL,18,G13.       3- 2       2- 4      11891
+OL,19,G14.       4- 3       3- 4      12634
+OL,20,G15.       5- 1       1- 4      12634
+OL,21,F16.       4- 3       1- 6      12634
+OL,22,BPeliaika p{{ttyy ma 21.12. klo 17.58
+OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
+OL,26,@jdN]Ok
+PN,48216
+SC,0016
+PS,8140
+CT,8,T
+OL,1,D]G        Liiga-Moniveto 8       G16/22
+OL,2,F% jakauma 11.45, vaihto 320 E
+OL,3,K
+OL,4,B    k1 v1  k2 v2
+OL,5,B  0G 6G 6 G13G 3
+OL,6,B  1G12G24 E31G 9
+OL,7,B  2E27G23 G29G16
+OL,8,B  3G17E26 G17G18
+OL,9,B  4G17G13 G 9E30
+OL,10,B  5G17G 3 G 1G 6
+OL,11,B  6G 4G 3 G  G18
+OL,12,B  7G 1G 1 G 1G 0
+OL,13,B  8G 0G 0 G 0G 0
+OL,14,B  9G  G   G  G
+OL,15,B  >G  G   G  G
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,BPeliaika p{{ttyy ma 21.12. klo 17.58
+OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
+OL,26,@jdN]Ok
+PN,48217
+SC,0017
+PS,8140
+CT,8,T
+OL,1,D]G        Futismoniveto 9        G17/22
+OL,2,FKertoimet 11.45, vaihto 208 E
+OL,3,B1. Chelsea - Aston Villa
+OL,4,B2. Athletic - Betis
+OL,5,B3. FC Famalicao - FC Porto
+OL,6,F      1.ott   2.ott   3.ott
+OL,7,G 1.    2- 1    1- 2    1- 2      87
+OL,8,G 2.    1- 1    1- 1    0- 2      99
+OL,9,G 3.    2- 0    1- 2    3- 3     116
+OL,10,F 4.    2- 0    2- 1    1- 0     116
+OL,11,G 5.    2- 0    2- 1    0- 1     116
+OL,12,G 6.    2- 0    1- 0    1- 1     116
+OL,13,G 7.    2- 0    2- 2    0- 4     139
+OL,14,F 8.    1- 0    1- 1    1- 2     139
+OL,15,G 9.    2- 0    1- 0    1- 2     139
+OL,16,G10.    0- 2    1- 0    1- 2     139
+OL,17,G11.    0- 2    1- 0    1- 1     139
+OL,18,F12.    1- 0    0- 0    0- 2     139
+OL,19,G13.    1- 0    2- 2    2- 0     139
+OL,20,G14.    3- 0    2- 1    0- 1     139
+OL,21,G15.    0- 0    2- 2    2- 1     139
+OL,22,F16.    2- 2    2- 2    1- 3     154
+OL,23,BPeliaika p{{ttyy ma 21.12. klo 21.58
+OL,26,@jdN]Ok
+PN,48218
+SC,0018
+PS,8140
+CT,8,T
+OL,1,D]G        Futismoniveto 9        G18/22
+OL,2,F% jakauma 11.45, vaihto 208 E
+OL,3,K
+OL,4,B    k1 v1  k2 v2  k3 v3
+OL,5,B  0G26G34 G10G27 E31G10
+OL,6,B  1G23E37 E41G26 G30G30
+OL,7,B  2E38G22 G29E37 G23E41
+OL,8,B  3G10G 5 G19G 9 G 3G18
+OL,9,B  4G 5G 0 G 1G 0 G13G 1
+OL,10,B  5G  G   G  G   G  G
+OL,11,B  6G  G 1 G  G   G  G
+OL,12,B  7G  G   G  G   G  G
+OL,13,B  >G  G   G  G   G  G
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy ma 21.12. klo 21.58
+OL,26,@jdN]Ok
+PN,48219
+SC,0019
+PS,8140
+CT,8,T
+OL,1,D]G         NHL-Moniveto 9        G19/22
 OL,2,FKertoimet 02.58, vaihto 11846 E
 OL,3,B1. Minnesota - Anaheim
 OL,4,B2. Colorado - Carolina
@@ -363,11 +531,11 @@ OL,21,F16.       4- 2       2- 3        251
 OL,22,G17.       3- 3       4- 4        256
 OL,23,C            KOHDE SULJETTU
 OL,26,@jdO_Ok
-PN,48214
-SC,0014
+PN,48220
+SC,0020
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 9        G14/16
+OL,1,D]G         NHL-Moniveto 9        G20/22
 OL,2,F% jakauma 02.58, vaihto 11846 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2
@@ -391,51 +559,51 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@jdO_Ok
-PN,48215
-SC,0015
+PN,48221
+SC,0021
 PS,8140
 CT,8,T
-OL,1,D]G     Valioliiga-Moniveto 10    G15/16
-OL,2,FKertoimet 05.45, vaihto 2691 E
+OL,1,D]G     Valioliiga-Moniveto 10    G21/22
+OL,2,FKertoimet 11.55, vaihto 8596 E
 OL,3,B1. Brentford - Newcastle U
 OL,4,B2. Manchester C - Hull
 OL,5,B3. Leeds U - Fulham
 OL,6,F      1.ott   2.ott   3.ott
-OL,7,G 1.    2- 1    2- 1    2- 1     138
-OL,8,G 2.    2- 1    3- 1    2- 1     157
-OL,9,G 3.    2- 1    2- 1    1- 1     170
-OL,10,F 4.    2- 1    3- 0    2- 0     170
-OL,11,G 5.    2- 1    3- 0    2- 1     175
-OL,12,G 6.    2- 1    2- 0    2- 1     179
-OL,13,G 7.    2- 1    3- 1    1- 1     200
-OL,14,F 8.    2- 1    2- 0    1- 1     217
-OL,15,G 9.    2- 2    3- 1    2- 1     220
-OL,16,G10.    2- 2    3- 1    1- 1     237
-OL,17,G11.    2- 1    3- 1    2- 0     244
-OL,18,F12.    1- 1    2- 0    1- 1     245
-OL,19,G13.    2- 2    2- 1    1- 1     250
-OL,20,G14.    2- 1    1- 1    2- 1     254
-OL,21,G15.    3- 1    2- 0    2- 1     258
-OL,22,F16.    3- 1    3- 1    2- 1     265
+OL,7,G 1.    2- 1    2- 1    2- 1     122
+OL,8,G 2.    2- 1    3- 1    2- 1     136
+OL,9,G 3.    2- 1    2- 1    1- 1     185
+OL,10,F 4.    2- 1    3- 1    1- 1     202
+OL,11,G 5.    2- 1    3- 0    2- 1     216
+OL,12,G 6.    2- 1    2- 0    2- 1     224
+OL,13,G 7.    1- 1    2- 1    2- 1     232
+OL,14,F 8.    2- 2    3- 1    2- 1     233
+OL,15,G 9.    1- 1    2- 1    1- 1     239
+OL,16,G10.    1- 1    3- 1    2- 1     244
+OL,17,G11.    1- 1    1- 1    1- 1     253
+OL,18,F12.    2- 1    3- 1    2- 0     257
+OL,19,G13.    2- 1    2- 0    1- 1     270
+OL,20,G14.    2- 1    2- 1    2- 0     272
+OL,21,G15.    2- 1    3- 0    2- 0     282
+OL,22,F16.    2- 2    3- 1    1- 1     289
 OL,23,BPeliaika p{{ttyy la 19.12. klo 14.28
 OL,26,@jDO^Ok
-PN,48216
-SC,0016
+PN,48222
+SC,0022
 PS,8140
 CT,8,T
-OL,1,D]G     Valioliiga-Moniveto 10    G16/16
-OL,2,F% jakauma 05.45, vaihto 2691 E
+OL,1,D]G     Valioliiga-Moniveto 10    G22/22
+OL,2,F% jakauma 11.55, vaihto 8596 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
-OL,5,B  0G 9G23 G 6G36 G14G32
-OL,6,B  1G25E39 G22E43 G32E46
-OL,7,B  2E35G31 G28G18 E34G19
-OL,8,B  3G27G 6 E30G 3 G16G 2
-OL,9,B  4G 4G 1 G10G 0 G 3G 0
-OL,10,B  5G 0G   G 4G   G 0G 0
-OL,11,B  6G  G   G 0G   G 0G
-OL,12,B  7G  G   G  G   G  G
-OL,13,B  >G  G   G  G   G  G
+OL,5,B  0G 9G21 G 7G35 G12G33
+OL,6,B  1G28E39 G20E43 G31E44
+OL,7,B  2E33G29 G26G18 E35G19
+OL,8,B  3G25G10 E27G 4 G18G 3
+OL,9,B  4G 5G 1 G13G 0 G 4G 0
+OL,10,B  5G 0G 0 G 6G 0 G 0G 0
+OL,11,B  6G 0G   G 1G   G 0G
+OL,12,B  7G  G   G 0G   G  G
+OL,13,B  >G  G   G 0G   G  G
 OL,14,K
 OL,15,K
 OL,16,K

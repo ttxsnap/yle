@@ -11,47 +11,47 @@ OL,5,GEvan Bouchard      EDM 37 13+41=54  +34
 OL,6,FKirill Kaprizov    MIN 34 21+31=52  +25
 OL,7,GMacklin Celebrini  SJS 36 15+36=51    0
 OL,8,FJack Hughes        NJD 35 16+32=48  +20
-OL,9,BSebastian Aho      CAR 34 18+27=45  +17
+OL,9,BSebastian Aho      CAR 35 19+28=47  +18
 OL,10,FKyle Connor        WPG 36 25+19=44  + 9
-OL,11,GCutter Gauthier    ANA 35 29+13=42  - 3
-OL,12,GJason Robertson    DAL 33 18+24=42  +17
-OL,13,BMikko Rantanen     DAL 33 17+25=42  +12
-OL,14,GJack Eichel        VGK 35 13+29=42  - 5
+OL,11,GJack Eichel        VGK 36 13+30=43  - 5
+OL,12,FCutter Gauthier    ANA 36 29+13=42  - 3
+OL,13,FJason Robertson    DAL 33 18+24=42  +17
+OL,14,BMikko Rantanen     DAL 33 17+25=42  +12
 OL,15,FTim Stutzle        OTT 37 19+22=41  +10
-OL,16,FMark Scheifele     WPG 36 13+28=41  +12
-OL,17,GMatthew Tkachuk    FLA 33  8+32=40  + 2
-OL,18,FMatthew Boldy      MIN 36 16+23=39  +26
-OL,19,FClayton Keller     UTA 36  8+31=39  -11
-OL,20,FMitchell Marner    VGK 33  6+33=39  - 3
-OL,21,GSteven Stamkos     NSH 34 18+20=38  - 5
-OL,22,GLogan Cooley       UTA 33 18+20=38  - 5
-OL,23,GBeckett Sennecke   ANA 32 18+20=38  + 2
+OL,16,FMatthew Boldy      MIN 37 17+24=41  +25
+OL,17,FMark Scheifele     WPG 36 13+28=41  +12
+OL,18,FMitchell Marner    VGK 34  7+34=41  - 2
+OL,19,GFilip Forsberg     NSH 35 13+27=40  +11
+OL,20,GMatthew Tkachuk    FLA 33  8+32=40  + 2
+OL,21,FTage Thompson      BUF 35 21+18=39  + 8
+OL,22,FSteven Stamkos     NSH 35 19+20=39  - 5
+OL,23,FBeckett Sennecke   ANA 33 18+21=39  + 2
 PN,23802
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GNHL-PISTEP\RSSI       B]D      D 2/4
 OL,2,K
-OL,3,GSebastian Aho      CAR 34 18+27=45  +17
+OL,3,GSebastian Aho      CAR 35 19+28=47  +18
 OL,4,FMikko Rantanen     DAL 33 17+25=42  +12
-OL,5,GMikael Granlund    ANA 35  9+28=37  - 2
-OL,6,FArtturi Lehkonen   COL 34 21+12=33  +23
+OL,5,GMikael Granlund    ANA 36  9+28=37  - 2
+OL,6,FArtturi Lehkonen   COL 35 21+13=34  +23
 OL,7,GRoope Hintz        DAL 33 10+18=28  + 5
-OL,8,FKaapo Kakko        SEA 33  7+15=22  + 1
+OL,8,FKaapo Kakko        SEA 34  7+17=24  + 3
 OL,9,GMiro Heiskanen     DAL 28  7+14=21  + 6
 OL,10,FAnton Lundell      FLA 34 10+ 8=18  - 4
 OL,11,FKasperi Kapanen    EDM 37  7+11=18    0
 OL,12,GTeuvo Ter{v{inen   CHI 31  6+ 9=15  - 5
-OL,13,GMatias Maccelli    NYI 25  4+11=15  + 1
+OL,13,GMatias Maccelli    NYI 26  4+11=15  + 1
 OL,14,FArttu Hyry         DAL 33  7+ 6=13  + 2
 OL,15,FErik Haula         LAK 32  6+ 7=13  - 1
 OL,16,GJesperi Kotkaniemi CAR 25  5+ 7=12  + 9
-OL,17,FEetu Luostarinen   FLA 35  6+ 5=11  + 2
-OL,18,FJoel Armia         LAK 32  4+ 7=11  + 3
-OL,19,FAleksander Barkov  FLA 13  3+ 8=11  + 4
-OL,20,FVille Koivunen     PIT 31  3+ 8=11  - 2
-OL,21,GOliver Kapanen     MTL 28  6+ 4=10  + 8
-OL,22,GKonsta Helenius    BUF 19  4+ 6=10  + 3
+OL,17,GVille Koivunen     PIT 32  3+ 9=12  + 1
+OL,18,FOliver Kapanen     MTL 29  7+ 4=11  + 8
+OL,19,FEetu Luostarinen   FLA 35  6+ 5=11  + 2
+OL,20,FJoel Armia         LAK 32  4+ 7=11  + 3
+OL,21,FAleksander Barkov  FLA 13  3+ 8=11  + 4
+OL,22,GKonsta Helenius    BUF 20  4+ 6=10  + 3
 OL,23,FNiko Mikkola       FLA 35  3+ 6=9   + 8
 PN,23803
 SC,0003
@@ -62,8 +62,8 @@ OL,2,K
 OL,3,GLenni H{meenaho    NJD 10  2+ 6=8   + 5
 OL,4,FEeli Tolvanen      NYR 30  4+ 3=7   + 2
 OL,5,FAleksanteri Kaskim STL 25  2+ 5=7   + 5
-OL,6,GRasmus Ristolainen PHI 20  3+ 3=6   + 4
-OL,7,GOlli M{{tt{        MIN 20  1+ 5=6   +11
+OL,6,GRasmus Ristolainen PHI 21  3+ 3=6   + 6
+OL,7,GOlli M{{tt{        MIN 21  1+ 5=6   +11
 OL,8,FEsa Lindell        DAL 28  1+ 4=5   + 9
 OL,9,FNikolas Matinpalo  OTT 34  1+ 4=5   +11
 OL,10,GJoel Kiviranta     DAL 25  3+ 1=4   + 2
@@ -90,20 +90,20 @@ OL,3,B                      BOT   T%   PMK
 OL,4,K
 OL,5,GLinus Ullmark      OTT 22  92,8  1,77
 OL,6,GMichael DiPietro   BOS 11  92,3  2,20
-OL,7,GJoel Hofer         STL 26  91,8  2,43
-OL,8,GIlya Sorokin       NYI 24  91,7  2,43
+OL,7,GIlya Sorokin       NYI 25  91,9  2,41
+OL,8,GJoel Hofer         STL 26  91,8  2,43
 OL,9,GConnor Hellebuyck  NJD 19  91,3  2,24
-OL,10,GPyotr Kochetkov    CAR 20  91,3  1,75
+OL,10,GPyotr Kochetkov    CAR 21  91,3  1,81
 OL,11,GTristan Jarry      EDM 13  91,1  2,42
 OL,12,GJesper Wallstedt   MIN 30  91,0  2,27
 OL,13,GAnthony Stolarz    TOR 18  90,9  2,66
 OL,14,GBrandon Bussi      CAR 14  90,9  2,34
 OL,15,B--------------------------------------
-OL,16,FJuuse Saros        NSH 26  90,7  2,69
-OL,17,FJoonas Korpisalo   NYR 10  89,3  3,29
+OL,16,FJuuse Saros        NSH 27  90,8  2,62
+OL,17,FJoonas Korpisalo   NYR 11  88,8  3,36
 OL,18,FNiklas Kokko       SEA  4  88,7  3,75
 OL,19,FUkko-Pekka Luukkon BUF 20  88,6  3,14
 OL,20,FLeevi Meril{inen   VAN 25  87,6  3,76
-OL,21,FJustus Annunen     NSH 10  86,8  3,89
-OL,22,FVille Husso        ANA 14  86,7  3,25
+OL,21,FVille Husso        ANA 15  86,8  3,24
+OL,22,FJustus Annunen     NSH 10  86,8  3,89
 OL,23,FKevin Lankinen     VAN 15  83,7  4,55

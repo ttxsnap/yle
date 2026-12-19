@@ -3,7 +3,34 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 1/5
+OL,1,D]GSatakunta           LAUANTAI   G 1/5
+OL,2,K
+OL,3,BPotilastietoj{rjestelm{n h{iri|t saatu
+OL,4,Bkorjattua Satakunnan
+OL,5,Bhyvinvointialueella
+OL,6,GH{iri|iden syyst{ ei ole viel{ tietoa.
+OL,7,GJ{rjestelm{ toimii nyt normaalisti.
+OL,8,FSatakunnan hyvinvointialueen
+OL,9,Fpotilastietoj{rjestelm{n h{iri|tilanne
+OL,10,Fon p{{ttynyt.
+OL,11,GTerveys lifecare -j{rjestelm{ toimii
+OL,12,Gj{lleen normaalisti kaikissa sit{
+OL,13,Gk{ytt{viss{ yksik|iss{, hyvinvointialue
+OL,14,Gtiedottaa.
+OL,15,FJ{rjestelm{n toimivuutta seurataan
+OL,16,Fkuitenkin edelleen.
+OL,17,GJ{rjestelm{n h{iri|t vaikeuttavat
+OL,18,Gerityisesti potilastietojen avaamista,
+OL,19,Gkirjaamista ja tallentamista.
+OL,20,FH{iri|n syy ei ole viel{ selvill{.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           PERJANTAI  G 2/5
 OL,2,K
 OL,3,BPotilastietoj{rjestelm{ss{ h{iri|it{
 OL,4,BSatakunnan hyvinvointialueella
@@ -26,11 +53,11 @@ OL,20,Fohjeistanut henkil|st|{ ottamaan
 OL,21,Ftarvittaessa varaj{rjestelyt k{ytt||n.
 OL,22,K
 OL,23,K
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 2/5
+OL,1,D]GSatakunta           PERJANTAI  G 3/5
 OL,2,K
 OL,3,BPoliisi: Suden mets{styksess{ on
 OL,4,Btiedossa yksi ep{ilty h{irint{tapaus
@@ -53,11 +80,11 @@ OL,20,FPoliisi on valvonut suden mets{styst{
 OL,21,Fjoulukuun alusta saakka, eik{ esiin ole
 OL,22,Fnoussut erityisi{ ongelmia.
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 3/5
+OL,1,D]GSatakunta           PERJANTAI  G 4/5
 OL,2,K
 OL,3,BSatakunnan k{r{j{oikeuden tuomareilla
 OL,4,Brikosjuttuja eniten koko maassa -
@@ -81,11 +108,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldPaOh
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 4/5
+OL,1,D]GSatakunta           PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPoliisilla iso etsint{operaatio Porissa
 OL,4,B- uhkaavasti k{ytt{ytynyt henkil|
@@ -109,31 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ld@AOh
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 5/5
-OL,2,K
-OL,3,BRauman j{{hallin mittavat
-OL,4,Bremonttisuunnitelmat tarkentuivat -
-OL,5,BLukko tavoittelee jatkossa yh{ isompia
-OL,6,Btapahtumia
-OL,7,GUudistuvan j{{hallin
-OL,8,Gyleis|kapasiteetiksi tavoitellaan 5 300
-OL,9,Gpaikkaa j{{kiekko-otteluissa ja 6 000
-OL,10,Gpaikkaa muissa tapahtumissa.
-OL,11,FRauman j{{hallin mittava peruskorjaus-
-OL,12,Fja laajennushanke toteutetaan kahdessa
-OL,13,Fvaiheessa seuraavan kahden vuoden
-OL,14,Faikana.
-OL,15,GRakentaminen on tarkoitus toteuttaa
-OL,16,Gniin, ett{ j{{halli voi toimia p{{osin
-OL,17,Gnormaalisti vuoden 2027 aikana, jolloin
-OL,18,Gty|t painottuvat j{{hallin
-OL,19,Glaajennusosan rakentamiseen.
-OL,20,FVuonna 2028 hallin kattorakenteita
-OL,21,Fuudistetaan, ja t{m{n vaiheen ajan
-OL,22,Fhalli on poissa k{yt|st{.
-OL,23,K
-OL,26,@ldQcOh

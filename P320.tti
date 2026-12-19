@@ -3,28 +3,27 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B07.00 Anne ja Anders Euroopassa
-OL,3,G       08.00 Yle Uutiset 8.00
-OL,4,G       08.05 Prisma: L{{kkeet|n hyvinvo
-OL,5,G       08.51 Egenlandin matkakohteet
-OL,6,G TV2  B06.20 Meid{n maamme - V}rt land
-OL,7,G       06.50 Pikku Kakkonen
-OL,8,G       06.51 Nimip{iv{onnittelu: 19.12.
-OL,9,G       06.53 Pikku Kakkonen pienimmille
-OL,10,G TeemaB07.50 BUU-klubben
-OL,11,G Fem   08.11 Lumiunelmia (7)
-OL,12,G       08.25 Kes{jumppaa Sofian kanssa
-OL,13,G       08.46 Joulukonsertti Eva Weel Sk
-OL,14,G MTV3 B06.30 Muumilaakson tarinoita
-OL,15,G       06.55 Muumilaakson tarinoita
-OL,16,G 4    B06.00 Bing ja yst{v{t
-OL,17,G       06.15 Muumilaakson tarinoita
-OL,18,G SUB  B06.00 MTV s{{kamera
-OL,19,G       07.00 Ava, Riko ja Teo
-OL,20,G Jim  B09.00 Suomen huutokauppakeisari
-OL,21,G       10.00 Jaksa paremmin
-OL,22,G Ava  B03.20 MTV Uutiset Live
-OL,23,G       06.00 MTV Uutiset Live
-OL,24,
-OL,26,@
+OL,2,G TV1  B11.54 Oddasat
+OL,3,G       12.05 RSO Musiikkitalossa
+OL,4,G       12.45 Kysy l{{k{rilt{ terveydest
+OL,5,K
+OL,6,G TV2  B11.26 Maailman kauneimmat junare
+OL,7,G       12.10 Maailman kauneimmat junare
+OL,8,G       12.53 Maailman kauneimmat junare
+OL,9,G       13.40 Tarinoita tuntureilta (S)
+OL,10,G TeemaB11.30  S|ren Vesterin puutarha -
+OL,11,G Fem   12.00 La Promesa - Salaisuuksien
+OL,12,G       12.55 La Promesa - Salaisuuksien
+OL,13,G       13.47 La Promesa - Salaisuuksien
+OL,14,G MTV3 B08.55 Huomenta Suomi
+OL,15,G       12.00 Pit{{k| olla huolissaan?
+OL,16,G 4    B11.35 Marley & Me (S)
+OL,17,G       14.00 Simpsonit
+OL,18,G SUB  B11.30 T{m{ on t{m{
+OL,19,G       12.25 Jay Lenon autotalli
+OL,20,G Jim  B11.30 Australian rajalla
+OL,21,G       12.00 Alaskan j{{lentokentt{
+OL,22,G Ava  B11.20 Kartanoiden kunnostajat
+OL,23,G       12.10 Suomalainen menestysresept
+OL,26,@rDHPo|
 FL,4FF,4FF,4FF,4FF,4FF,4FF

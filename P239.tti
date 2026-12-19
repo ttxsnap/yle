@@ -1,17 +1,18 @@
 DE,Yle TV1 HD
-PN,23900
-SC,0000
+PN,23901
+SC,0001
 PS,8140
-OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 1/2
 OL,2,K
-OL,3,GWP 35         - HIFK         B2-5 (1-2)
-OL,4,BHolopainen   45FPartanen      2
-OL,5,BRuippo       91FKivenjuuri   43
-OL,6,B               FParkkonen    59
-OL,7,B               FKivenjuuri   85
-OL,8,B               FKivenjuuri   88
+OL,3,Bklo 15.00
+OL,4,K
+OL,5,GBotnia        - Akilles
+OL,6,K
+OL,7,GNaruker{      - OLS
+OL,8,K
 OL,9,K
-OL,10,GYleis|{: 445
+OL,10,K
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +26,30 @@ OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 240
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,23902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 2/2
+OL,2,K
+OL,3,Bklo 11.00
+OL,4,K
+OL,5,GKampparit/JPS - Akilles      F0-5 (0-3)
+OL,6,B               FLempinen      2
+OL,7,B               FNiiranen      7
+OL,8,B               FNiemi        10
+OL,9,B               FLempinen     36
+OL,10,B               FLappalainen  38
+OL,11,K
+OL,12,Bklo 13.30
+OL,13,K
+OL,14,GSudet         - Akilles
+OL,15,K
+OL,16,K
+OL,17,Bklo 16.00
+OL,18,K
+OL,19,GKampparit/JPS - Sudet
+OL,20,K
+OL,21,K
+OL,22,B             Taulukot s. 240
+OL,23,K

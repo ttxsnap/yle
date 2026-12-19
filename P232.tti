@@ -1,21 +1,76 @@
 DE,Yle TV1 HD
-PN,23200
-SC,0000
+PN,23201
+SC,0001
 PS,8140
-OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  18.12.  1/1
-OL,2,T#######################################
-OL,3, HPK     - HIFK    B   5-1 (2-1,2-0,1-0)
+CT,8,T
+OL,1,D]G   K-Espoo - HPK               G 1/4
+OL,2,R#######################################
+OL,3,BK-Espoo
+OL,4,F      Drufva / Pajarinen
+OL,5,GRantam{ki    Rakkolainen  Montonen
+OL,6,G     T{ks         Lampinen
+OL,7,FToivonen     Katajam{ki   Koskipalo
+OL,8,F     Varjonen     Ojala
+OL,9,GYrj{nen      K Seikkula   Haukij{rvi
+OL,10,G     H Seikkula   Valkj{rvi
+OL,11,FK{yhty       Koljonen     Viitala
+OL,12,F     J{rvinen
+OL,13,K
+OL,14,BHPK
+OL,15,F     Sweeney / Ikonen
+OL,16,GLamberg      Loponen      McGuire
+OL,17,G     Kuukasj{rvi  Virtanen
+OL,18,FPelkonen     Viitala      Str|mberg
+OL,19,F     Saarni       Wilkman
+OL,20,GMolchun      Katajam{ki   Kokora
+OL,21,G     H{m{l{inen   Saukkonen
+OL,22,FSkog         K{ppi        Puhto
+OL,23,F     Tammisto
+PN,23202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G   TPS     - K{rp{t            G 2/4
+OL,2,R#######################################
+OL,3,BTPS
+OL,4,F       Mcgee / Williamson
+OL,5,GMarjatsalo   Sundman      Nurmisto
+OL,6,G     Grinnbo      Seki
+OL,7,FJackson      Korpela      Narinen
+OL,8,F     Tiro         Bolt
+OL,9,GK{hk|nen     Bullert      Uusim{ki
+OL,10,G     Elomaa       Lepola
+OL,11,FKotilainen   Antila       Haapasalo
+OL,12,F     Gabija
+OL,13,K
+OL,14,BK{rp{t
+OL,15,F       P{tsi / Fialova
+OL,16,GW{{n{nen     Tukiainen    Makkonen
+OL,17,G     Pitk{nen     Holopainen
+OL,18,FAikio        Arvola       Hautala
+OL,19,F     Ruonakoski   Pinola
+OL,20,GRonkainen    Sainio       Pekkala
+OL,21,G     Mateickova   Tolonen
+OL,22,FLampinen     Korpi-Halkol Puusaari
+OL,23,F     Laitam{ki
+PN,23203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G   Pelicans- Ilves             G 3/4
+OL,2,R#######################################
+OL,3,K
 OL,4,K
-OL,5,B05.27B1-0 Tammisto (Siltaniemi)
-OL,6,B12.29B2-0 Molchun (Loponen,Lamberg) yv
-OL,7,F19.08F2-1 Turunen (Holmberg,E Lappalai)
-OL,8,B26.28B3-1 Lamberg (Puhto)
-OL,9,B37.32B4-1 Virtanen (Kokora,Pelkonen) yv
-OL,10,B50.57B5-1 McGuire (Lamberg,Kuukasj{rvi)
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
-OL,12,GMaalivahdit       Yleis|{: 74
-OL,13,BSweeney            6+ 9+10 = 25
-OL,14,FPackalen           5+ 4+ 6 = 15
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +80,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,23204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G   HIFK    - Kuortane          G 4/4
+OL,2,R#######################################
+OL,3,K
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,BKuortane
+OL,15,F  Kankaanp{{ / M{{tt{nen
+OL,16,GSiivonen     Byskata      Kolmonen
+OL,17,G     H{m{l{inen   Kankkunen
+OL,18,FSiitonen     Murto        Puustinen
+OL,19,F     Sepp{nen     Ketola
+OL,20,GJa Ojala     Huotari      Tissarinen
+OL,21,G     Salo         Wessman
+OL,22,FViinam{ki    Jo Ojala     Huovinen
+OL,23,K
