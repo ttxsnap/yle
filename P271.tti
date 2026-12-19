@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,27100
-SC,0000
+PN,27101
+SC,0001
 PS,8140
-OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA
+CT,8,T
+OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 1/2
 OL,2,K
-OL,3,Bklo 15.00
-OL,4,K
-OL,5,GBisons        - Kouvot
-OL,6,K
-OL,7,Bklo 16.00
-OL,8,K
-OL,9,GLahti         - Kipin{
+OL,3,GBisons        - Kouvot     B    76-91
+OL,4,B(29-29, 13-22, 16-21, 18-19)
+OL,5,K
+OL,6,Bklo 16.00
+OL,7,K
+OL,8,GLahti         - Kipin{     F    88-85
+OL,9,F(22-19, 29-19, 25-18, 12-29)
 OL,10,K
 OL,11,Bklo 17.00
 OL,12,K
-OL,13,GPyrint|       - Kataja
+OL,13,GPyrint|       - Kataja     F    34-42
+OL,14,F(13-20, 21-22)
+OL,15,K
+OL,16,Bklo 18.00
+OL,17,K
+OL,18,GKauhajoki     - Seagulls   F
+OL,19,K
+OL,20,GKorihait      - KTP-Basket F
+OL,21,K
+OL,22,K
+OL,23,B             Taulukot s. 272
+PN,27102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/2
+OL,2,K
+OL,3,GBisons        - Kouvot     B    76-91
+OL,4,B(29-29, 13-22, 16-21, 18-19)
+OL,5,K
+OL,6,FAlanen       23/11 Williams     21/8
+OL,7,FBrown        22/13 Stroud       20/14
+OL,8,FHorn         15/2  Johnson-Cash 19/7
+OL,9,K
+OL,10,GYleis|{: 508
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,Bklo 18.00
+OL,15,K
 OL,16,K
-OL,17,GKauhajoki     - Seagulls
+OL,17,K
 OL,18,K
-OL,19,GKorihait      - KTP-Basket
+OL,19,K
 OL,20,K
 OL,21,K
-OL,22,B             Taulukot s. 272
+OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

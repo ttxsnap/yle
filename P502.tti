@@ -3,7 +3,35 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 1/5
+OL,1,D]GEtel{-Savo          LAUANTAI   G 1/5
+OL,2,K
+OL,3,BJumalanpalveluksissakin hy|dynnet{{n
+OL,4,Bteko{ly{ - Savonlinnassa saarna k{{ntyy
+OL,5,Byli sadalle kielelle
+OL,6,GJumalanpalveluksia tulkataan teko{lyn
+OL,7,Gavulla jo ainakin yksitt{isiss{
+OL,8,Gseurakunnissa Suomessa. Se palvelee
+OL,9,Gerikielisi{ ja kuulorajoitteisia
+OL,10,Gihmisi{.
+OL,11,FSavonlinnan tuomiokirkossa voi ensi
+OL,12,Fsunnuntaista alkaen kuunnella
+OL,13,Fjumalanpalveluksen yli sadalla eri
+OL,14,Fkielell{.
+OL,15,GJumalanpalveluksen samanaikaisen
+OL,16,Gtulkkauksen tai tekstik{{nn|ksen hoitaa
+OL,17,Gteko{ly, joka k{{nt{{ puheen muutaman
+OL,18,Gsekunnin viiveell{.
+OL,19,FPalvelun avulla kirkossak{vij{ voi
+OL,20,Fseurata jumalanpalvelusta tekstin{ tai
+OL,21,Fkuunnella sit{ kuulokkeiden kautta
+OL,22,Fvalitsemallaan kielell{.
+OL,23,K
+OL,26,@lDEJOh
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          PERJANTAI  G 2/5
 OL,2,K
 OL,3,BJukurit-Jokerit-ottelu jouduttiin
 OL,4,Bkeskeytt{m{{n - syyn{ Jokeri-fanien
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kDDHOhldGOOhuDDHOh
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 2/5
+OL,1,D]GEtel{-Savo          PERJANTAI  G 3/5
 OL,2,K
 OL,3,BEtel{savolaismiehelle ehdotonta
 OL,4,Bvankeutta t|rke{st{ lapsenraiskauksesta
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@md@AOh
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 3/5
+OL,1,D]GEtel{-Savo          PERJANTAI  G 4/5
 OL,2,K
 OL,3,BSavonlinnan ja Frankfurtin v{linen
 OL,4,Bsuora lentoyhteys saa
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mDLXOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 4/5
+OL,1,D]GEtel{-Savo          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPieks{m{en uusi alakoulu sai nimekseen
 OL,4,BHiekkapuron koulu
@@ -110,31 +138,3 @@ OL,20,Gtekee opetuslautakunta.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BMaailman suurin puukirkko remontoitiin
-OL,4,Bmiljoonilla - t{lt{ siell{ n{ytt{{
-OL,5,GSavonlinnassa Kerim{en kirkko
-OL,6,Gsuljettiin kattoremontin takia
-OL,7,Gmaaliskuussa. Kirkkotila valmistui
-OL,8,Gsopivasti joulua varten.
-OL,9,FKerim{en kirkko avasi pitk{n tauon
-OL,10,Fj{lkeen ovensa.
-OL,11,GMaailman suurimmassa puukirkossa alkoi
-OL,12,Gkev{{ll{ remontti, jonka p{{urakka oli
-OL,13,Gvesikaton uusiminen.
-OL,14,FKyse on vuonna 1847 rakennetun kirkon
-OL,15,Fyhdest{ suurimmasta urakasta.
-OL,16,FSavonlinnan seurakunta varasi remontin
-OL,17,Fbudjetiksi noin 2 miljoonaa euroa.
-OL,18,GUusittu kirkko avattiin 18. joulukuuta
-OL,19,GKerim{en koululaisten joulukirkkoa
-OL,20,Gvarten. Ensimm{inen kaikille avoin
-OL,21,Gtilaisuus j{rjestet{{n joulup{iv{n
-OL,22,Gaamuna.
-OL,23,K
-OL,26,@ldFMOh

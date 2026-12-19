@@ -3,17 +3,44 @@ PN,23901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 1/2
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 1/4
 OL,2,K
-OL,3,Bklo 15.00
-OL,4,K
-OL,5,GBotnia        - Akilles
-OL,6,K
-OL,7,GNaruker{      - OLS
-OL,8,K
-OL,9,K
+OL,3,GBotnia        - Akilles      B10-1 (3-0
+OL,4,BPesonen      18FL|nnberg     67
+OL,5,BNiska      rl25F
+OL,6,BKaivola      31F
+OL,7,BPulkkinen    47F
+OL,8,BNiska        52F
+OL,9,BLappi        53F
+OL,10,BLappi        58F
+OL,11,BPulkkinen    61F
+OL,12,BPesonen      77F
+OL,13,BPulkkinen    79F
+OL,14,K
+OL,15,GYleis|{: 87
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 2/4
+OL,2,K
+OL,3,GNaruker{      - OLS          B6-2 (2-2)
+OL,4,BAaltonen J   18FValtanen M    5
+OL,5,BRajala       25FPitsinki     11
+OL,6,BArponen R  rl59F
+OL,7,BArponen R    64F
+OL,8,BArponen R  rl67F
+OL,9,BM}rtensson   79F
 OL,10,K
-OL,11,K
+OL,11,GYleis|{: 132
 OL,12,K
 OL,13,K
 OL,14,K
@@ -26,30 +53,57 @@ OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 240
 OL,23,K
-PN,23902
-SC,0002
+PN,23903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 2/2
+OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 3/4
 OL,2,K
-OL,3,Bklo 11.00
-OL,4,K
-OL,5,GKampparit/JPS - Akilles      F0-5 (0-3)
-OL,6,B               FLempinen      2
-OL,7,B               FNiiranen      7
-OL,8,B               FNiemi        10
-OL,9,B               FLempinen     36
-OL,10,B               FLappalainen  38
-OL,11,K
-OL,12,Bklo 13.30
+OL,3,GKampparit/JPS - Akilles      B1-9 (0-3)
+OL,4,BRoivas       45FLempinen      3
+OL,5,B               FNiiranen      8
+OL,6,B               FNiemi        11
+OL,7,B               FLempinen     37
+OL,8,B               FLappalainen  39
+OL,9,B               FNiemi        45
+OL,10,B               FHaikonen V   56
+OL,11,B               FNiemi        60
+OL,12,B               FHaikonen V   64
 OL,13,K
-OL,14,GSudet         - Akilles
+OL,14,GYleis|{: 55
 OL,15,K
 OL,16,K
-OL,17,Bklo 16.00
+OL,17,K
 OL,18,K
-OL,19,GKampparit/JPS - Sudet
+OL,19,K
 OL,20,K
 OL,21,K
-OL,22,B             Taulukot s. 240
+OL,22,K
+OL,23,K
+PN,23904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 4/4
+OL,2,K
+OL,3,GSudet         - Akilles      B1-9 (0-5)
+OL,4,BVerhel{      60FLempinen     18
+OL,5,B               FLempinen     20
+OL,6,B               FNiemi        24
+OL,7,B               FNiemi        26
+OL,8,B               FLappalainen  31
+OL,9,B               FNiiranen     45
+OL,10,B               FRajala       49
+OL,11,B               FFeiring      53
+OL,12,B               FLempinen     63
+OL,13,K
+OL,14,GYleis|{: 56
+OL,15,K
+OL,16,GKampparit/JPS - Sudet        B4-3 (2-2)
+OL,17,BKastevaara   18FKiet{v{inen  14
+OL,18,BTulkki       20FKiet{v{inen  19
+OL,19,BKastevaara   37FKiet{v{inen  49
+OL,20,BTulkki       44F
+OL,21,K
+OL,22,GYleis|{: 20
 OL,23,K

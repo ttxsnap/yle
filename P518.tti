@@ -3,7 +3,34 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 1/5
+OL,1,D]GVarsinais-Suomi     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BPoliisi varoittaa loukkaantuneista
+OL,4,Bvillisioista Alastaron ja Huittisten
+OL,5,Balueella
+OL,6,GMets{st{j{t eiv{t saaneet lauantaina
+OL,7,Gkiinni liikenneonnettomuudessa
+OL,8,Gloukkaantuneita sikoja. Loukkaantuneet
+OL,9,Gel{imet voivat olla vaarallisia.
+OL,10,FLounais-Suomen poliisi varoitti
+OL,11,Flauantaina p{iv{ll{ Huittisten ja
+OL,12,FAlastaron rajalla Murron kyl{ss{
+OL,13,Folevasta villisikalaumasta. Usean
+OL,14,Fvillisian lauma oli paikallistettu
+OL,15,FSimulantien ja Kalsinkulmantien v{liin
+OL,16,Fj{{v{{n metsikk||n.
+OL,17,GPoliisin mukaan laumassa on
+OL,18,Gloukkaantuneita el{imi{, jotka voivat
+OL,19,Golla vaarallisia ihmisille ja
+OL,20,Gel{imille.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 2/5
 OL,2,K
 OL,3,BVainajan s{ilytys tulee todenn{k|isesti
 OL,4,Bmaksulliseksi kaikilla
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mdJUOh
-PN,51802
-SC,0002
+PN,51803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 2/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BPoliisi: Suden mets{styksess{ on
 OL,4,Btiedossa yksi ep{ilty h{irint{tapaus
@@ -54,11 +81,11 @@ OL,20,FPoliisi on valvonut suden mets{styst{
 OL,21,Fjoulukuun alusta saakka, eik{ esiin ole
 OL,22,Fnoussut erityisi{ ongelmia.
 OL,23,K
-PN,51803
-SC,0003
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 3/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BAutoilija t|rm{si tytt||n suojatiell{
 OL,4,BTurussa ja poistui paikalta - poliisi
@@ -82,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldN]Oh
-PN,51804
-SC,0004
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 4/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 5/5
 OL,2,K
 OL,3,BKirjalansalmen ja Hessundinsalmen
 OL,4,Bsiltaremontit valmistuivat
@@ -105,33 +132,6 @@ OL,16,Gkuljetuksia.
 OL,17,FKirjalansalmen uusi silta avatiin
 OL,18,Fliikenteelle viime vuonna ja
 OL,19,FHessundinsalmen silta vuonna 2024.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 5/5
-OL,2,K
-OL,3,BTyhjill{{n ollut pientalo tuhoutui
-OL,4,Bpalossa Turun Halisissa
-OL,5,GPalo syttyi varhain torstaiaamuna.
-OL,6,GSyttymissyyt{ selvitet{{n.
-OL,7,FTyhjill{{n ollut pientalo on tuhoutunut
-OL,8,Ftulipalossa Komoistenkadulla Turun
-OL,9,FHalisissa.
-OL,10,GPelastuslaitos tiedotti kahdeksalta,
-OL,11,Gett{ palon j{lkisammutus ja raivaus
-OL,12,Gjatkuu edelleen.
-OL,13,FPalon syttymissyyt{ selvitet{{n.
-OL,14,GPalo syttyi varhain torstaiaamuna.
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

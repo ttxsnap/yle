@@ -5,6 +5,33 @@ PS,8140
 CT,8,T
 OL,1,D]GSatakunta           LAUANTAI   G 1/5
 OL,2,K
+OL,3,BPoliisi varoittaa loukkaantuneista
+OL,4,Bvillisioista Alastaron ja Huittisten
+OL,5,Balueella
+OL,6,GMets{st{j{t eiv{t saaneet lauantaina
+OL,7,Gkiinni liikenneonnettomuudessa
+OL,8,Gloukkaantuneita sikoja. Loukkaantuneet
+OL,9,Gel{imet voivat olla vaarallisia.
+OL,10,FLounais-Suomen poliisi varoitti
+OL,11,Flauantaina p{iv{ll{ Huittisten ja
+OL,12,FAlastaron rajalla Murron kyl{ss{
+OL,13,Folevasta villisikalaumasta. Usean
+OL,14,Fvillisian lauma oli paikallistettu
+OL,15,FSimulantien ja Kalsinkulmantien v{liin
+OL,16,Fj{{v{{n metsikk||n.
+OL,17,GPoliisin mukaan laumassa on
+OL,18,Gloukkaantuneita el{imi{, jotka voivat
+OL,19,Golla vaarallisia ihmisille ja
+OL,20,Gel{imille.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           LAUANTAI   G 2/5
+OL,2,K
 OL,3,BPotilastietoj{rjestelm{n h{iri|t saatu
 OL,4,Bkorjattua Satakunnan
 OL,5,Bhyvinvointialueella
@@ -26,11 +53,11 @@ OL,20,FH{iri|n syy ei ole viel{ selvill{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 2/5
+OL,1,D]GSatakunta           PERJANTAI  G 3/5
 OL,2,K
 OL,3,BPotilastietoj{rjestelm{ss{ h{iri|it{
 OL,4,BSatakunnan hyvinvointialueella
@@ -53,11 +80,11 @@ OL,20,Fohjeistanut henkil|st|{ ottamaan
 OL,21,Ftarvittaessa varaj{rjestelyt k{ytt||n.
 OL,22,K
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 3/5
+OL,1,D]GSatakunta           PERJANTAI  G 4/5
 OL,2,K
 OL,3,BPoliisi: Suden mets{styksess{ on
 OL,4,Btiedossa yksi ep{ilty h{irint{tapaus
@@ -80,11 +107,11 @@ OL,20,FPoliisi on valvonut suden mets{styst{
 OL,21,Fjoulukuun alusta saakka, eik{ esiin ole
 OL,22,Fnoussut erityisi{ ongelmia.
 OL,23,K
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 4/5
+OL,1,D]GSatakunta           PERJANTAI  G 5/5
 OL,2,K
 OL,3,BSatakunnan k{r{j{oikeuden tuomareilla
 OL,4,Brikosjuttuja eniten koko maassa -
@@ -108,31 +135,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldPaOh
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 5/5
-OL,2,K
-OL,3,BPoliisilla iso etsint{operaatio Porissa
-OL,4,B- uhkaavasti k{ytt{ytynyt henkil|
-OL,5,Bl|ytyi
-OL,6,GPoliisi sai ilmoituksen uhkaavasti
-OL,7,Gk{ytt{ytyneest{ henkil|st{ Porin
-OL,8,Gkaupunginsairaalassa. Henkil| l|ytyi
-OL,9,Getsint|jen j{lkeen K{pp{r{st{.
-OL,10,FLounais-Suomen poliisilla oli
-OL,11,Fperjantaina laaja etsint{operaatio
-OL,12,FPorissa.
-OL,13,GPoliisi sai ennen yht{ iltap{iv{ll{
-OL,14,Gilmoituksen Porin kaupunginsairaalassa
-OL,15,Guhkaavasti k{ytt{ytyneest{ henkil|st{.
-OL,16,GSe kertoo tiedotteessaan, ett{ henkil|{
-OL,17,Getsittiin usean poliisipartion voimin
-OL,18,Guseissa kohteissa keskustan, K{pp{r{n
-OL,19,Gja L{nsi-Porin alueilla.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ld@AOh

@@ -5,17 +5,17 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 1/2
 OL,2,K
-OL,3, Huki JKL
-OL,4, Lempo-Volley   Fklo 15.30
-OL,5,K
-OL,6, Isku
-OL,7, Jankko         Fklo 16.00
-OL,8,K
-OL,9, PuMa
-OL,10, Kiisto         Fklo 17.00
+OL,3,K
+OL,4, Huki JKL      B23B21B21B  B    B0
+OL,5, Lempo-Volley  B25B25B25B  B    B3
+OL,6,K
+OL,7,K
+OL,8, Isku          B25B25B25B  B    B3
+OL,9, Jankko        B22B19B11B  B    B0
+OL,10,K
 OL,11,K
-OL,12,K
-OL,13,K
+OL,12, PuMa          B22B21F  F  F    F0
+OL,13, Kiisto        B25B25F  F  F    F2
 OL,14,K
 OL,15,K
 OL,16,K
@@ -32,9 +32,9 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 2/2
 OL,2,K
-OL,3, Joen Juju
-OL,4, Lempo-Volley   Fklo 17.00
-OL,5,K
+OL,3,K
+OL,4, Joen Juju     B18B18F  F  F    F0
+OL,5, Lempo-Volley  B25B25F  F  F    F2
 OL,6,K
 OL,7,K
 OL,8,K

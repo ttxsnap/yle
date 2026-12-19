@@ -1,16 +1,44 @@
 DE,Yle TV1 HD
-PN,25800
-SC,0000
+PN,25801
+SC,0001
 PS,8140
-OL,1,B]DK[SIPALLO ]GMIESTEN LIIGA
+CT,8,T
+OL,1,B]DK[SIPALLO ]GMIESTEN LIIGA      G 1/2
 OL,2,K
-OL,3,GEIF     - Dicken   Fklo 12.30F0 min 0-0
+OL,3,GEIF     - Dicken  B31-23 (12-12)
 OL,4,K
-OL,5,GSIF     - HIFK     Fklo 16.00
-OL,6,K
-OL,7,K
-OL,8,GBK-46   - ]IFK     Fklo 16.00
-OL,9,K
+OL,5,BHagman E      8  FSj|holm       7
+OL,6,BHagman I      7  FWickstr|m     4
+OL,7,BBolehovsky    5  FEnholm        3
+OL,8,K
+OL,9,GYleis|{: 161
+OL,10,K
+OL,11,GSIF     - HIFK    B23-34 (15-17)
+OL,12,K
+OL,13,BSj|stedt      5  FCosmo         10
+OL,14,BGr|nmark      5  FHagstr|m      7
+OL,15,BKemppainen    4  FKnopinskii    7
+OL,16,K
+OL,17,GYleis|{: 134
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,25802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DK[SIPALLO ]GMIESTEN LIIGA      G 2/2
+OL,2,K
+OL,3,GBK-46   - ]IFK    B43-23 (22-9)
+OL,4,K
+OL,5,BPr}hl         7  FHernelahti    5
+OL,6,BNordlund      5  FBen           4
+OL,7,BRanta-aho     5  FVarjo         3
+OL,8,K
+OL,9,GYleis|{: 277
 OL,10,K
 OL,11,K
 OL,12,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

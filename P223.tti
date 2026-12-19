@@ -32,22 +32,22 @@ PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO   ]G  SM-LIIGA      G 2/4
 OL,2,T#######################################
-OL,3,B19.12.
-OL,4, HPK          - HIFK        F17.00
-OL,5, KalPa        - Tappara     F17.00
-OL,6, KooKoo       - Pelicans    F17.00
-OL,7, Lukko        - Ilves       F17.00
-OL,8, Sport        - K{rp{t      F17.00
-OL,9, [ss{t        - K-Espoo     F17.00
-OL,10,K
-OL,11,B20.12.
-OL,12, Jokerit      - SaiPa       F15.00
-OL,13,K
-OL,14,B21.12.
-OL,15, TPS          - K{rp{t      F18.00
-OL,16, Sport        - Tappara     F18.30
-OL,17,K
-OL,18,K
+OL,3,B20.12.
+OL,4, Jokerit      - SaiPa       F15.00
+OL,5,K
+OL,6,B21.12.
+OL,7, TPS          - K{rp{t      F18.00
+OL,8, Sport        - Tappara     F18.30
+OL,9,K
+OL,10,B26.12.
+OL,11, Jukurit      - SaiPa       F17.00
+OL,12, KalPa        - HIFK        F17.00
+OL,13, K-Espoo      - Pelicans    F17.00
+OL,14, K{rp{t       - JYP         F17.00
+OL,15, TPS          - [ss{t       F17.00
+OL,16, Sport        - Lukko       F17.00
+OL,17, Tappara      - KooKoo      F17.00
+OL,18, Jokerit      - HPK         F17.00
 OL,19,K
 OL,20,K
 OL,21,K
@@ -59,26 +59,26 @@ PS,8140
 CT,8,T
 OL,1,D]G SM-LIIGAN PISTEP\RSSI         G 3/4
 OL,2,G                      Bot  m  s     +-
-OL,3,GDaniel M{kiaho     IFK 32 20+21=41  17
-OL,4,FLuke Henman        ILV 34 17+23=40  11
+OL,3,GDaniel M{kiaho     IFK 33 20+21=41  17
+OL,4,FLuke Henman        ILV 35 17+23=40  11
 OL,5,GAndrej Sustr       JUK 35  1+29=30   4
-OL,6,FFelix Robert       LUK 33 14+15=29  16
-OL,7,FIiro Pakarinen     IFK 31 11+18=29  15
+OL,6,FFelix Robert       LUK 34 14+15=29  16
+OL,7,FIiro Pakarinen     IFK 32 11+18=29  15
 OL,8,FJacob Hayhurst     JUK 35 10+19=29   7
 OL,9,GLukas Wernblom     TPS 27 15+12=27  -4
-OL,10,GNiko Huuhtanen     IFK 30 10+17=27  18
-OL,11,FLukas Jasek        ILV 21 12+14=26  17
-OL,12,FJere V{is{nen      K-E 32 11+15=26  11
+OL,10,GJere V{is{nen      K-E 33 12+15=27  11
+OL,11,GNiko Huuhtanen     IFK 31 10+17=27  18
+OL,12,FLukas Jasek        ILV 21 12+14=26  17
 OL,13,FAlexander Forslund JOK 33 11+15=26  -8
-OL,14,FAntti Saarela      LUK 30 11+15=26   9
+OL,14,FAntti Saarela      LUK 31 11+15=26   9
 OL,15,FJens L||ke         ILV 31  9+17=26  11
 OL,16,GValtteri Ojantakan JYP 32 17+ 8=25   0
-OL,17,GAlex Beaucage      LUK 33 13+12=25   7
+OL,17,GAlex Beaucage      LUK 34 13+12=25   6
 OL,18,GLukas Haudum       TPS 32  8+17=25  -6
 OL,19,GBrian Kramer       SAI 30  4+21=25   6
 OL,20,FAarne Intonen      SAI 30 10+14=24   3
 OL,21,FAlexander True     JYP 32  8+16=24  -9
-OL,22,FRoni Hirvonen      K[R 33  8+16=24   0
+OL,22,FRoni Hirvonen      K[R 34  8+16=24   0
 OL,23,K
 PN,22304
 SC,0004
@@ -86,20 +86,20 @@ PS,8140
 CT,8,T
 OL,1,D]G SM-LIIGAN MAALIVAHDIT         G 4/4
 OL,2,                       BOT T%     PMK
-OL,3,GMantas Armalis     ILV 25 94.10  1.42
-OL,4,GMasi H{rk|nen      SPO 24 92.19  2.17
-OL,5,GChristian Heljanko TAP 21 91.84  1.98
+OL,3,GMantas Armalis     ILV 26 94.15  1.40
+OL,4,GMasi H{rk|nen      SPO 25 92.30  2.14
+OL,5,GChristian Heljanko TAP 22 91.94  1.94
 OL,6,GPatrik Bartosak    PEL  9 91.67  1.57
 OL,7,GKari Piiroinen     SAI 19 91.54  2.12
 OL,8,GJesper Myrenberg   JUK 28 91.52  2.04
-OL,9,GDaniel Salonen     LUK 24 91.34  2.05
-OL,10,GKim Saarinen       HPK 23 91.33  2.24
+OL,9,GKim Saarinen       HPK 24 91.43  2.21
+OL,10,GDaniel Salonen     LUK 25 91.25  2.06
 OL,11,GAntti Raanta       LUK 10 91.23  2.06
 OL,12,GTim Juel           IFK  7 91.18  2.62
-OL,13,GRasmus Korhonen    KAL 14 91.17  1.88
-OL,14,GSami Rajaniemi     K-E 10 91.13  2.11
-OL,15,GRoope Taponen      [SS 11 91.09  2.30
-OL,16,GHugo Alnefelt      IFK 19 91.01  2.33
+OL,13,GSami Rajaniemi     K-E 11 91.16  2.15
+OL,14,GRasmus Korhonen    KAL 15 91.10  1.91
+OL,15,GRoope Taponen      [SS 12 91.05  2.32
+OL,16,GHugo Alnefelt      IFK 20 91.01  2.34
 OL,17,GPetteri Rimpinen   K-E 26 90.99  2.42
 OL,18,K
 OL,19,K

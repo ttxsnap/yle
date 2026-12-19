@@ -3,69 +3,96 @@ PN,23201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G   K-Espoo - HPK               G 1/4
-OL,2,R#######################################
-OL,3,BK-Espoo
-OL,4,F      Drufva / Pajarinen
-OL,5,GRantam{ki    Rakkolainen  Montonen
-OL,6,G     T{ks         Lampinen
-OL,7,FToivonen     Katajam{ki   Koskipalo
-OL,8,F     Varjonen     Ojala
-OL,9,GYrj{nen      K Seikkula   Haukij{rvi
-OL,10,G     H Seikkula   Valkj{rvi
-OL,11,FK{yhty       Koljonen     Viitala
-OL,12,F     J{rvinen
-OL,13,K
-OL,14,BHPK
-OL,15,F     Sweeney / Ikonen
-OL,16,GLamberg      Loponen      McGuire
-OL,17,G     Kuukasj{rvi  Virtanen
-OL,18,FPelkonen     Viitala      Str|mberg
-OL,19,F     Saarni       Wilkman
-OL,20,GMolchun      Katajam{ki   Kokora
-OL,21,G     H{m{l{inen   Saukkonen
-OL,22,FSkog         K{ppi        Puhto
-OL,23,F     Tammisto
+OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 1/4
+OL,2,T#######################################
+OL,3, K-Espoo - HPK     B   4-1 (1-0,1-0,2-1)
+OL,4,K
+OL,5,B09.27B1-0 Montonen (Rantam{ki) yv
+OL,6,B34.21B2-0 Toivonen (Katajam{ki,Koljone)
+OL,7,B41.03B3-0 Katajam{ki (Koskipalo,Toi) yv
+OL,8,F52.07F3-1 Viitala
+OL,9,B57.44B4-1 Ojala (Rantam{ki)
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 94
+OL,12,BDrufva            10+12+ 6 = 28
+OL,13,FSweeney           14+ 8+13 = 35
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,23202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G   TPS     - K{rp{t            G 2/4
-OL,2,R#######################################
-OL,3,BTPS
-OL,4,F       Mcgee / Williamson
-OL,5,GMarjatsalo   Sundman      Nurmisto
-OL,6,G     Grinnbo      Seki
-OL,7,FJackson      Korpela      Narinen
-OL,8,F     Tiro         Bolt
-OL,9,GK{hk|nen     Bullert      Uusim{ki
-OL,10,G     Elomaa       Lepola
-OL,11,FKotilainen   Antila       Haapasalo
-OL,12,F     Gabija
+OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 2/4
+OL,2,T#######################################
+OL,3, TPS     - K{rp{t  B   1-3 (0-1,1-1,0-1)
+OL,4,K
+OL,5,F14.25F0-1 Makkonen (W{{n{nen,Korpi-Hal)
+OL,6,F26.42F0-2 Arvola (Aikio,Pitk{nen) yv
+OL,7,B30.40B1-2 Tiro (K{hk|nen)
+OL,8,F46.04F1-3 Korpi-Halkola (Makkonen,R) yv
+OL,9,K
+OL,10,GMaalivahdit       Yleis|{: 47
+OL,11,BMcgee              7+ 7+ 4 = 18
+OL,12,FP{tsi             11+16+ 6 = 33
 OL,13,K
-OL,14,BK{rp{t
-OL,15,F       P{tsi / Fialova
-OL,16,GW{{n{nen     Tukiainen    Makkonen
-OL,17,G     Pitk{nen     Holopainen
-OL,18,FAikio        Arvola       Hautala
-OL,19,F     Ruonakoski   Pinola
-OL,20,GRonkainen    Sainio       Pekkala
-OL,21,G     Mateickova   Tolonen
-OL,22,FLampinen     Korpi-Halkol Puusaari
-OL,23,F     Laitam{ki
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,23203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G   Pelicans- Ilves             G 3/4
-OL,2,R#######################################
-OL,3,K
+OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 3/4
+OL,2,T#######################################
+OL,3, Pelicans- Ilves   G57.52G3-9
 OL,4,K
-OL,5,K
+OL,5,B01.46B1-0 Lehtonen (Palmroos)
+OL,6,F04.25F1-1 Julkunen (Nilsson,Juutilaine)
+OL,7,F04.40F1-2 Antti-Roiko (Ekoluoma,Varpul)
+OL,8,F05.22F1-3 Antti-Roiko (Ahlskog)
+OL,9,F07.42F1-4 Ekoluoma (Varpula,Hautala) vt
+OL,10,F08.02F1-5 Ekoluoma (Antti-Roiko,Ahlsko)
+OL,11,F22.45F1-6 Ekoluoma (Nilsson,Suoranta)
+OL,12,F26.53F1-7 Ekoluoma (Antti-Roiko)
+OL,13,F30.05F1-8 Turunen (Pohjola)
+OL,14,B42.56B2-8 Niemist|
+OL,15,F49.58F2-9 Antti-Roiko (Varpula,Ekoluom)
+OL,16,B54.07B3-9 Paroinen (Niemist|,Salmi)
+OL,17,K
+OL,18,GMaalivahdit       Yleis|{: 70
+OL,19,BHolopainen         4+ 0+ 0 = 4
+OL,20,BKobayashi          6+13+ 5 = 24
+OL,21,FPohjamo            3+ 6+ 8 = 17
+OL,22,K
+OL,23,K
+PN,23204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,B]DJ[[KIEKKO ]GAURORALIIGA  19.12.G 4/4
+OL,2,T#######################################
+OL,3, HIFK    - KuortaneG41.53G1-0
+OL,4,K
+OL,5,B40.17B1-0 Holmberg (E Lappalainen,Turu)
 OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
+OL,7,GMaalivahdit
+OL,8,BKuja-Halkola       5+ 7+ 0 = 12
+OL,9,FKankaanp{{         7+14+ 0 = 21
 OL,10,K
 OL,11,K
 OL,12,K
@@ -79,31 +106,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
-PN,23204
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G   HIFK    - Kuortane          G 4/4
-OL,2,R#######################################
-OL,3,K
-OL,4,K
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,BKuortane
-OL,15,F  Kankaanp{{ / M{{tt{nen
-OL,16,GSiivonen     Byskata      Kolmonen
-OL,17,G     H{m{l{inen   Kankkunen
-OL,18,FSiitonen     Murto        Puustinen
-OL,19,F     Sepp{nen     Ketola
-OL,20,GJa Ojala     Huotari      Tissarinen
-OL,21,G     Salo         Wessman
-OL,22,FViinam{ki    Jo Ojala     Huovinen
 OL,23,K

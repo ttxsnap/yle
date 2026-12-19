@@ -32,27 +32,27 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO  ] G     MESTIS      G 2/3
 OL,2,T#######################################
-OL,3,B19.12.
-OL,4, JoKP         - KeuPa HT    F17.00
-OL,5, K-Vantaa     - Ketter{     F17.00
-OL,6, Pyry         - Hermes      F17.00
-OL,7, RoKi         - TUTO Hockey F17.00
+OL,3,B29.12.
+OL,4, TUTO Hockey  - K-Vantaa    F18.30
+OL,5, Hermes       - RoKi        F18.30
+OL,6, JoKP         - IPK         F18.30
+OL,7, Ketter{      - Pyry        F18.30
 OL,8,K
-OL,9,B29.12.
-OL,10, TUTO Hockey  - K-Vantaa    F18.30
-OL,11, Hermes       - RoKi        F18.30
-OL,12, JoKP         - IPK         F18.30
-OL,13, Ketter{      - Pyry        F18.30
+OL,9,B30.12.
+OL,10, IPK          - JoKP        F18.30
+OL,11, RoKi         - Hermes      F18.30
+OL,12, Pyry         - KeuPa HT    F18.30
+OL,13, K-Vantaa     - TUTO Hockey F18.30
 OL,14,K
-OL,15,B30.12.
-OL,16, IPK          - JoKP        F18.30
-OL,17, RoKi         - Hermes      F18.30
-OL,18, Pyry         - KeuPa HT    F18.30
-OL,19, K-Vantaa     - TUTO Hockey F18.30
-OL,20,K
-OL,21,B5.1.
-OL,22, KeuPa HT     - TUTO Hockey F18.30
-OL,23, JoKP         - Ketter{     F18.30
+OL,15,B5.1.
+OL,16, KeuPa HT     - TUTO Hockey F18.30
+OL,17, JoKP         - Ketter{     F18.30
+OL,18,K
+OL,19,B6.1.
+OL,20, K-Vantaa     - IPK         F17.00
+OL,21,K
+OL,22,B7.1.
+OL,23, TUTO Hockey  - IPK         F18.30
 PN,22603
 SC,0003
 PS,8140

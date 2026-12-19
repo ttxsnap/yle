@@ -3,107 +3,107 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/10
+OL,1,D]G          P[IV[N VEDOT         G 1/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 13.13           sivuilla 480,481
-OL,5,G13 K-Espoo N - HPK N, J{{kiekko
+OL,4,Fla klo 17.58           sivuilla 480,481
+OL,5,G22 O2 Jyv{skyl{ - TPS, Salibandy
 OL,6,K
-OL,7,Fla klo 14.28
-OL,8,G14 Brentford - Newcastle U, Jalkapallo
-OL,9,K
-OL,10,Fla klo 14.58
-OL,11,G15 SSRA N - SB-Pro N, Salibandy
-OL,12,G16 Botnia - Akilles, J{{pallo
-OL,13,K
-OL,14,Fla klo 15.58
-OL,15,G17 SIF - HIFK, K{sipallo
-OL,16,K
-OL,17,Fla klo 16.28
-OL,18,G18 HIFK N - Kuortane N, J{{kiekko
-OL,19,K
-OL,20,Fla klo 16.58
-OL,21,G 1 [ss{t - K-Espoo, J{{kiekko
-OL,22,G 2 Sport - K{rp{t, J{{kiekko
-OL,23,G 3 HPK - HIFK, J{{kiekko
+OL,7,Fla klo 18.58
+OL,8,G 8 New Jersey - Boston, J{{kiekko
+OL,9,G23 Milan - Como, Jalkapallo
+OL,10,K
+OL,11,Fla klo 19.28
+OL,12,G 9 Liverpool - Tottenham, Jalkapallo
+OL,13,G24 RB Leipzig - Bor. Dortmund, Jalkapal
+OL,14,K
+OL,15,Fla klo 19.58
+OL,16,G10 Florida - Calgary, J{{kiekko
+OL,17,K
+OL,18,Fla klo 21.43
+OL,19,G11 Roma - Juventus, Jalkapallo
+OL,20,K
+OL,21,Fla klo 21.58
+OL,22,G12 Barcelona - Real Sociedad, Jalkapall
+OL,23,K
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/10
+OL,1,D]G          P[IV[N VEDOT         G 2/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 16.58           sivuilla 480,481
-OL,5,G 5 Lukko - Ilves, J{{kiekko
-OL,6,G 6 KooKoo - Pelicans, J{{kiekko
-OL,7,G 7 KalPa - Tappara, J{{kiekko
-OL,8,G19 RoKi - TUTO Hockey, J{{kiekko
-OL,9,G20 Manchester C - Hull, Jalkapallo
-OL,10,G21 Pyrint| - Kataja, Koripallo
-OL,11,K
-OL,12,Fla klo 17.58
-OL,13,G22 O2 Jyv{skyl{ - TPS, Salibandy
-OL,14,K
-OL,15,Fla klo 18.58
-OL,16,G 8 New Jersey - Boston, J{{kiekko
-OL,17,G23 Milan - Como, Jalkapallo
+OL,4,Fla klo 22.28           sivuilla 480,481
+OL,5,G25 Edmonton - Utah, J{{kiekko
+OL,6,K
+OL,7,Fsu klo 01.58
+OL,8,G26 Winnipeg - Dallas, J{{kiekko
+OL,9,K
+OL,10,Fsu klo 03.58
+OL,11,G27 DEN Nuggets - LA Lakers, Koripallo
+OL,12,K
+OL,13,Fsu klo 13.28
+OL,14,G13 Fiorentina - Bologna, Jalkapallo
+OL,15,K
+OL,16,Fsu klo 14.58
+OL,17,G 4 Jokerit - SaiPa, J{{kiekko
 OL,18,K
-OL,19,Fla klo 19.28
-OL,20,G 9 Liverpool - Tottenham, Jalkapallo
-OL,21,G24 RB Leipzig - Bor. Dortmund, Jalkapal
-OL,22,K
-OL,23,K
+OL,19,Fsu klo 15.58
+OL,20,G14 Brighton - Ipswich T, Jalkapallo
+OL,21,K
+OL,22,Fsu klo 16.18
+OL,23,G15 Haukat - Riemu, J{{kiekko
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/10
+OL,1,D]G          P[IV[N VEDOT         G 3/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 19.58           sivuilla 480,481
-OL,5,G10 Florida - Calgary, J{{kiekko
+OL,4,Fsu klo 17.13           sivuilla 480,481
+OL,5,G16 Celta - At. Madrid, Jalkapallo
 OL,6,K
-OL,7,Fla klo 21.43
-OL,8,G11 Roma - Juventus, Jalkapallo
-OL,9,K
-OL,10,Fla klo 21.58
-OL,11,G12 Barcelona - Real Sociedad, Jalkapall
-OL,12,K
-OL,13,Fla klo 22.28
-OL,14,G25 Edmonton - Utah, J{{kiekko
+OL,7,CMONIVETO              F     kertoimet
+OL,8,Fla klo 19.28                sivulla 482
+OL,9,G 2 Futismoniveto
+OL,10,G    Liverpool - Tottenham
+OL,11,G    Roma - Juventus
+OL,12,G    Barcelona - Real Sociedad
+OL,13,CBonusrahaa - 20 000 e lis{t{{n
+OL,14,Cjakosummaan.
 OL,15,K
-OL,16,Fsu klo 01.58
-OL,17,G26 Winnipeg - Dallas, J{{kiekko
-OL,18,K
-OL,19,Fsu klo 03.58
-OL,20,G27 DEN Nuggets - LA Lakers, Koripallo
+OL,16,K
+OL,17,Fla klo 22.28
+OL,18,G 3 NHL-Moniveto
+OL,19,G    Edmonton - Utah
+OL,20,G    Winnipeg - Dallas
 OL,21,K
-OL,22,Fsu klo 14.58
-OL,23,G 4 Jokerit - SaiPa, J{{kiekko
+OL,22,K
+OL,23,K
 PN,47604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/10
+OL,1,D]G          P[IV[N VEDOT         G 4/8
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fla klo 14.28                sivulla 482
-OL,5,G10 Valioliiga-Moniveto
-OL,6,G    Brentford - Newcastle U
-OL,7,G    Manchester C - Hull
-OL,8,G    Leeds U - Fulham
-OL,9,K
-OL,10,Fla klo 16.58
-OL,11,G 1 Liiga-Moniveto
-OL,12,G    Lukko - Ilves
-OL,13,G    HPK - HIFK
-OL,14,G    KalPa - Tappara
-OL,15,G    Sport - K{rp{t
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4,Fsu klo 14.58                sivulla 482
+OL,5,G 4 L{tk{moniveto
+OL,6,G    Jokerit - SaiPa
+OL,7,G    Chicago - Ottawa
+OL,8,K
+OL,9,Fsu klo 15.58
+OL,10,G 5 Valioliiga-Moniveto
+OL,11,G    Brighton - Ipswich T
+OL,12,G    Nottingham - Everton
+OL,13,G    Sunderland - Crystal P
+OL,14,G    Arsenal - Manchester U
+OL,15,K
+OL,16,Fsu klo 20.28
+OL,17,G 6 Futismoniveto
+OL,18,G    Deportivo - Real Madrid
+OL,19,G    Atalanta - Napoli
+OL,20,G    Schalke 04 - M|nchengladb.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -111,53 +111,53 @@ PN,47605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/10
+OL,1,D]G          P[IV[N VEDOT         G 5/8
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fla klo 19.28                sivulla 482
-OL,5,G 2 Futismoniveto
-OL,6,G    Liverpool - Tottenham
-OL,7,G    Roma - Juventus
-OL,8,G    Barcelona - Real Sociedad
-OL,9,CBonusrahaa - 20 000 e lis{t{{n
-OL,10,Cjakosummaan.
-OL,11,K
-OL,12,Fla klo 22.28
-OL,13,G 3 NHL-Moniveto
-OL,14,G    Edmonton - Utah
-OL,15,G    Winnipeg - Dallas
+OL,4,Fsu klo 23.58                sivulla 482
+OL,5,G 7 NHL-Moniveto
+OL,6,G    Winnipeg - Dallas
+OL,7,G    Edmonton - Anaheim
+OL,8,K
+OL,9,Fma klo 17.58
+OL,10,G 8 Liiga-Moniveto
+OL,11,G    TPS - K{rp{t
+OL,12,G    Sport - Tappara
+OL,13,CBonusrahaa - 20 000 e lis{t{{n
+OL,14,Cjakosummaan.
+OL,15,K
 OL,16,K
-OL,17,Fsu klo 14.58
-OL,18,G 4 L{tk{moniveto
-OL,19,G    Jokerit - SaiPa
-OL,20,G    Chicago - Ottawa
-OL,21,K
+OL,17,Fma klo 21.58
+OL,18,G 9 Futismoniveto
+OL,19,G    Chelsea - Aston Villa
+OL,20,G    Athletic - Betis
+OL,21,G    FC Famalicao - FC Porto
 OL,22,K
 OL,23,K
 PN,47606
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/10
+OL,1,D]G          P[IV[N VEDOT         G 6/8
 OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fsu klo 15.58                sivulla 482
-OL,5,G 5 Valioliiga-Moniveto
-OL,6,G    Brighton - Ipswich T
-OL,7,G    Nottingham - Everton
-OL,8,G    Sunderland - Crystal P
-OL,9,G    Arsenal - Manchester U
-OL,10,K
-OL,11,Fsu klo 20.28
-OL,12,G 6 Futismoniveto
-OL,13,G    Deportivo - Real Madrid
-OL,14,G    Atalanta - Napoli
-OL,15,G    Schalke 04 - M|nchengladb.
-OL,16,K
-OL,17,Fsu klo 23.58
-OL,18,G 7 NHL-Moniveto
-OL,19,G    Winnipeg - Dallas
-OL,20,G    Edmonton - Anaheim
+OL,3,CVOITTAJAVETO          F     kertoimet
+OL,4,Fla klo 20.30                sivulla 483
+OL,5,G 5 Mestari
+OL,6,K
+OL,7,Fla klo 23.00
+OL,8,K
+OL,9,CSUPERTRIPLA           F     kertoimet
+OL,10,Fsu klo 11.20                sivulla 485
+OL,11,G 1 Hiihto, Miehet 20 km(P) yhteisl{ht|
+OL,12,G    Voittaja
+OL,13,G    2. sija
+OL,14,G    3. sija
+OL,15,K
+OL,16,Fsu klo 14.30
+OL,17,G 2 M{kihyppy naiset - Engelberg
+OL,18,G    Voittaja
+OL,19,G    2. sija
+OL,20,G    3. sija
 OL,21,K
 OL,22,K
 OL,23,K
@@ -165,61 +165,7 @@ PN,47607
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/10
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fma klo 17.58                sivulla 482
-OL,5,G 8 Liiga-Moniveto
-OL,6,G    TPS - K{rp{t
-OL,7,G    Sport - Tappara
-OL,8,CBonusrahaa - 20 000 e lis{t{{n
-OL,9,Cjakosummaan.
-OL,10,K
-OL,11,Fma klo 21.58
-OL,12,G 9 Futismoniveto
-OL,13,G    Chelsea - Aston Villa
-OL,14,G    Athletic - Betis
-OL,15,G    FC Famalicao - FC Porto
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47608
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/10
-OL,2,K
-OL,3,CVOITTAJAVETO          F     kertoimet
-OL,4,Fla klo 20.30                sivulla 483
-OL,5,G 5 Mestari
-OL,6,K
-OL,7,CSUPERTRIPLA           F     kertoimet
-OL,8,Fla klo 14.15                sivulla 485
-OL,9,G 4 M{kihyppy naiset - Engelberg
-OL,10,G    Voittaja
-OL,11,G    2. sija
-OL,12,G    3. sija
-OL,13,K
-OL,14,Fla klo 17.00
-OL,15,G 5 M{kihyppy miehet - Engelberg
-OL,16,G    Voittaja
-OL,17,G    2. sija
-OL,18,G    3. sija
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47609
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 9/10
+OL,1,D]G          P[IV[N VEDOT         G 7/8
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fla klo 19.30                sivulla 487
@@ -234,38 +180,38 @@ OL,12,G    Roma - Juventus
 OL,13,G    Barcelona - Real Sociedad
 OL,14,G    FC Utrecht - SC Heerenveen
 OL,15,K
-OL,16,Fla klo 17.00
-OL,17,G 3 Otteluiden maalim{{r{t
-OL,18,G    Lukko - Ilves
-OL,19,G    [ss{t - K-Espoo
-OL,20,G    KalPa - Tappara
+OL,16,Fsu klo 18.30
+OL,17,G 4 Puoliaika/lopputulos
+OL,18,G    Arsenal - Manchester U
+OL,19,G    Genoa - Udinese
+OL,20,G    Alaves - Elche
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47610
-SC,0010
+PN,47608
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G10/10
+OL,1,D]G          P[IV[N VEDOT         G 8/8
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fsu klo 15.00                sivulla 487
-OL,5,G 6 Otteluiden maalim{{r{t
-OL,6,G    Jokerit - SaiPa
-OL,7,G    Chicago - Ottawa
-OL,8,G    Boston - Philadelphia
+OL,4,Fma klo 00.00                sivulla 487
+OL,5,G 7 Otteluiden maalim{{r{t
+OL,6,G    Winnipeg - Dallas
+OL,7,G    Edmonton - Anaheim
+OL,8,G    Colorado - Seattle
 OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,10,Fsu klo 15.00
+OL,11,G 6 Otteluiden maalim{{r{t
+OL,12,G    Jokerit - SaiPa
+OL,13,G    Chicago - Ottawa
+OL,14,G    Boston - Philadelphia
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,16,Fma klo 18.00
+OL,17,G 5 Otteluiden maalim{{r{t
+OL,18,G    TPS - K{rp{t
+OL,19,G    Sport - Tappara
+OL,20,G    Toronto - Washington
 OL,21,K
 OL,22,K
 OL,23,K

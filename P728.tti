@@ -1,37 +1,8 @@
 DE,Yle TV1 HD
-PN,72801
-SC,0001
+PN,72800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]FHUVUDSTADSREGIONENF     S\NDAG G 1/2
-OL,2,BNu m|ter Kronbergsbron sina f|rsta
-OL,3,Bvinterstormar med sp}rvagnstrafik
-OL,4,GVid riktigt kraftiga vindbyar st{ngs
-OL,5,Gsp}rvagnstrafiken p} Kronbergsbron
-OL,6,Gtillf{lligt. De h{ftigaste stormarna
-OL,7,Gbrukar dra in |ver Finland i november
-OL,8,Goch december.
-OL,9,FVintern 2026-2027 blir den f|rsta
-OL,10,Fvintern n{r Finlands l{ngst bro,
-OL,11,FKronbergsbron i Helsingfors, {r |ppen
-OL,12,Ff|r trafik, inklusive sp}rvagnstrafik.
-OL,13,GDet betyder samtidigt premi{r f|r kyla,
-OL,14,Gsn| och stormvind p} den v{derutsatta
-OL,15,Gstr{ckan.
-OL,16,FP} bolaget Stadstrafik som ansvarar f|r
-OL,17,Fstadens sp}rtrafik {r man f|rberedd,
-OL,18,Fber{ttar s{kerhetschefen Juhana
-OL,19,FHietaranta.
-OL,20,GDet finns en plan f|r n{r vinden n}r
-OL,21,Gstormstyrka p} den 1,2 kilometer l}nga
-OL,22,Gbron.
-OL,23,D]F   svenska.yle.fi/huvudstadsregionen
-OL,26,@qdFMOh
-PN,72802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]FHUVUDSTADSREGIONENF     S\NDAG G 2/2
+OL,1,D]FHUVUDSTADSREGIONENF     S\NDAG   1/1
 OL,2,BAdventsquiz: Vad b{r sk{mtlucia p}
 OL,3,Bhuvudet och var stod huvudstadens
 OL,4,Bf|rsta julgran?
@@ -54,3 +25,6 @@ OL,20,Gfyrdelade fr}gesporten.
 OL,21,K
 OL,22,K
 OL,23,D]F   svenska.yle.fi/huvudstadsregionen
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

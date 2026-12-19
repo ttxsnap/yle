@@ -3,61 +3,169 @@ PN,28901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 1/3
+OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 1/7
 OL,2,K
-OL,3,Bklo 13.00
+OL,3,GIlves FS    - FC KIISTO    B3-2 (1-1)
 OL,4,K
-OL,5,GIlves FS    - FC KIISTO
-OL,6,K
-OL,7,Bklo 15.00
-OL,8,K
-OL,9,GFC Kurenpojat - RaiFu
+OL,5,B00.29 1-0 Tiensuu (Pitk{nen)
+OL,6,F13.47 1-1 Ackalin
+OL,7,B27.34 2-1 Tiensuu (Gr|hn)
+OL,8,B28.14 3-1 Tiensuu (Tanninen)
+OL,9,F32.25 3-2 V{in{l{ (Ackalin)
 OL,10,K
-OL,11,Bklo 16.00
+OL,11,K
 OL,12,K
-OL,13,GPato        - Peto United
+OL,13,K
 OL,14,K
 OL,15,K
-OL,16,Bklo 18.00
+OL,16,K
 OL,17,K
-OL,18,GBFF GAZIJE  - JoSePa
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,B             Taulukot s. 290
+OL,22,K
 OL,23,K
 PN,28902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 2/3
+OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 2/7
 OL,2,K
-OL,3,Bklo 12.30
+OL,3,GFC Kurenpojat - RaiFu      B7-4 (2-2)
 OL,4,K
-OL,5,GRaiFu 2     - PK-09
-OL,6,K
-OL,7,Bklo 13.00
-OL,8,K
-OL,9,GPPJ         - MU
-OL,10,K
-OL,11,Bklo 16.00
-OL,12,K
-OL,13,GHauPa       - Vieska
-OL,14,K
-OL,15,Bklo 16.30
+OL,5,F04.56 0-1 Joento (Laine Oskari)
+OL,6,B05.05 1-1 Illikainen (Pekos Kabinga)
+OL,7,B05.52 2-1 Salo
+OL,8,F12.18 2-2 Laine Oskari (Ternava)
+OL,9,F20.26 2-3 Lehtinen (Hentula)
+OL,10,B24.46 3-3 Yannick Ntambwe (Pahkala)
+OL,11,B27.37 4-3 Matkaselk{ Verneri
+OL,12,B32.46 5-3 Pekos Kabinga (Niemel{ Otto)
+OL,13,B37.16 6-3 Niemel{ Otto (Pekos Kabinga)
+OL,14,B37.46 7-3 Pekos Kabinga (Pahkala)
+OL,15,F38.20 7-4 Joento
 OL,16,K
-OL,17,GTPV         - Pato
+OL,17,GPato        - Peto United  B2-2 (2-1)
 OL,18,K
-OL,19,GVIFK        - FC Br{nd|p.
-OL,20,K
-OL,21,K
-OL,22,K
+OL,19,B07.24 1-0 Matinaro
+OL,20,B11.12 2-0 Salo (Matinaro)
+OL,21,F17.42 2-1 H{nninen (Kyt|l{)
+OL,22,F24.44 2-2 Kyt|l{ (H{nninen)
 OL,23,K
 PN,28903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 3/3
+OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 3/7
+OL,2,K
+OL,3,K
+OL,4,Bklo 18.00
+OL,5,K
+OL,6,GBFF GAZIJE  - JoSePa       F0-0
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,B             Taulukot s. 290
+OL,23,K
+PN,28904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 4/7
+OL,2,K
+OL,3,GRaiFu 2     - PK-09        B4-1 (3-0)
+OL,4,K
+OL,5,B03.12 1-0 T|lkk| (Pihl)
+OL,6,B03.55 2-0 Ketola (Erkkil{)
+OL,7,B08.14 3-0 Ahlgren
+OL,8,B20.38 4-0 T|lkk| (Ahlgren)
+OL,9,F36.46 4-1 Jokela (P|ysti)
+OL,10,K
+OL,11,GPPJ         - MU           B8-2 (6-0)
+OL,12,K
+OL,13,B04.34 1-0 Kastsiukovich (Reijonen)
+OL,14,B06.08 2-0 Haapalehto (T|rm{)
+OL,15,B06.58 3-0 Kastsiukovich
+OL,16,B09.36 4-0 Kastsiukovich (Heilmann)
+OL,17,B16.42 5-0 Heilmann (Leino)
+OL,18,B18.01 6-0 Haapalehto (Johansson)
+OL,19,B22.11 7-0 Heilmann
+OL,20,F23.15 7-1 Tervo (Nevalainen)
+OL,21,F28.17 7-2 Ruuskanen (Kronqvist)
+OL,22,B39.08 8-2 Johansson
+OL,23,K
+PN,28905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 5/7
+OL,2,K
+OL,3,GHauPa       - Vieska       B7-2 (2-1)
+OL,4,K
+OL,5,B13.24 1-0 Loukusa (Kemppainen)
+OL,6,B15.22 2-0 Korvala (Kurvinen)
+OL,7,F18.14 2-1 Oma maali
+OL,8,B23.24 3-1 Kurvinen (Korvala)
+OL,9,B29.29 4-1 Korvala (Korolainen)
+OL,10,B33.48 5-1 Hanhineva (Korvala)
+OL,11,B35.27 6-1 Korvala (Hanhineva)
+OL,12,B37.59 7-1 Loukusa (Ker{nen)
+OL,13,F39.45 7-2 Heiska (Huhta)
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,28906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 6/7
+OL,2,K
+OL,3,K
+OL,4,Bklo 16.30
+OL,5,K
+OL,6,GTPV         - Pato         F3-5
+OL,7,K
+OL,8,F00.12 0-1 Hakala (Ruuskanen)
+OL,9,B01.13 1-1 Keskitalo (Ruponen)
+OL,10,F01.39 1-2 Huhta (Korpisaari)
+OL,11,F02.54 1-3 Autio (Hakala)
+OL,12,B17.41 2-3 Koivisto (Koulik)
+OL,13,B24.00 3-3 Koivisto
+OL,14,F26.07 3-4 Hakala (Ruuskanen)
+OL,15,F30.35 3-5 Kulmala
+OL,16,K
+OL,17,GVIFK        - FC Br{nd|p.  F2-0
+OL,18,K
+OL,19,B25.44 1-0 Berts (Lillhonga)
+OL,20,B32.25 2-0 Kass
+OL,21,K
+OL,22,K
+OL,23,K
+PN,28907
+SC,0007
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 7/7
 OL,2,K
 OL,3,K
 OL,4,Bklo 19.30

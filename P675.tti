@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,67500
-SC,0000
+PN,67501
+SC,0001
 PS,8140
-OL,1,A]GENGLANNIN MESTARUUSSARJA 18.12. 1/1
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 1/2
 OL,2,K
-OL,3, West Bromwich - Sheffield U  B2-0 (1-0)
-OL,4,FWhitwell     06
-OL,5,FNzingoula    52
+OL,3, Birmingham    - West Ham     B0-2 (0-1)
+OL,4,                FMavropanos   42
+OL,5,                FAjala        51
 OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,7, Bristol City  - Cardiff      B1-4 (1-1)
+OL,8,FBallard    45+2FColwill      13
+OL,9,                FMoylan       55
+OL,10,                FTurnbull     60
+OL,11,                FSalech       79
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,13, Millwall      - Charlton     B1-1 (1-1)
+OL,14,FCooper       21FGodden       02
+OL,15,                ABindon     # 68
 OL,16,K
-OL,17,K
-OL,18,K
+OL,17, Swansea       - Preston      B1-1 (1-0)
+OL,18,FEom          32FDevine       54
 OL,19,K
-OL,20,K
+OL,20, Watford       - Bolton       B3-2 (3-1)
+OL,21,FBoadu        07FRodrigues    41
+OL,22,FBravo        17FStephenson   56
+OL,23,FBravo        36ALarrazabal # 67
+PN,67502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 19.12.G 2/2
+OL,2,K
+OL,3,Bklo 17.00
+OL,4,K
+OL,5, Burnley       - Stoke        F0-2 (0-2)
+OL,6,                FWilmot       23
+OL,7,                FLawal        32
+OL,8,K
+OL,9, Derby         - Lincoln City F0-0 (0-0)
+OL,10,K
+OL,11, Middlesbrough - Portsmouth   F0-0 (0-0)
+OL,12,K
+OL,13, Norwich       - WolverhamptonF1-1 (1-1)
+OL,14,FBrooks       39FGomes        03
+OL,15,AMcLean   # 45+3
+OL,16,K
+OL,17, Southampton   - Blackburn    F1-1 (1-1)
+OL,18,FLarin        15FBeyuku       11
+OL,19,K
+OL,20, Wrexham       - QPR          F0-0 (0-0)
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF

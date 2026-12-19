@@ -3,7 +3,35 @@ PN,51901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 1/5
+OL,1,D]GEtel{-Pohjanmaa     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BTavoite 300 uudesta ampumaradasta ei
+OL,4,Bt{yty helpolla - Ilmajoelle j{ttipotti
+OL,5,Bjoululahjarahaa
+OL,6,GKaikkiaan ensi vuoden talousarvioon
+OL,7,Glis{t{{n avustuksia ampumaradoille
+OL,8,Gl{hes kaksi miljoonaa euroa. Ilmajoelle
+OL,9,Gsaadaan 300 000 eurolla uusi 300 metrin
+OL,10,Grata.
+OL,11,FLaukauksen {{ni halkoo mets{maisemaa.
+OL,12,GIlmajoen Mets{stysseuran omistamalla
+OL,13,GTervahaminan ampumaradalla ammutaan
+OL,14,Gvuosittain noin 200 000 laukausta. Pian
+OL,15,Gammutaan 50 000 laukausta enemm{n, jos
+OL,16,Gseura voi rakentaa uuden 300 metrin
+OL,17,Gradan entisten seitsem{n lis{ksi.
+OL,18,FTervahaminan ampumarata on yksi 30
+OL,19,Fampumaradasta, jotka saavat valtion
+OL,20,Fensi vuoden talousarviosta niin
+OL,21,Fsanottua joululahjarahaa. Avustussummat
+OL,22,Fvaihtelevat 20 000 eurosta 300 000
+OL,23,Feuroon.
+OL,26,@lDHPOh
+PN,51902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 2/5
 OL,2,K
 OL,3,BSein{joen lukiossa luotetaan nykyisen
 OL,4,Bsijainnin etuihin: yhteis|lliset tilat
@@ -27,11 +55,11 @@ OL,21,Fjossa kaikki olivat samaa mielt{,
 OL,22,FSein{joen lukiossa psykologiaa opettava
 OL,23,FTarja Ala-Heikkil{ kuvaa.
 OL,26,@yDEJOhzd@AOh
-PN,51902
-SC,0002
+PN,51903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 2/5
+OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BLauhtunut s{{ oli myrkky{
 OL,4,Blaskettelukeskuksille - Simpsi|ll{
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldKWOh
-PN,51903
-SC,0003
+PN,51904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 3/5
+OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BJ{tehuolto on osin laittomassa tilassa
 OL,4,BJ{rviseudun j{telautakunnan alueella -
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDSfOh
-PN,51904
-SC,0004
+PN,51905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 4/5
+OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 5/5
 OL,2,K
 OL,3,BAlavus etsii tyhji{ taloja uusille
 OL,4,Basukkaille - "N{it{ on ihan joka
@@ -111,31 +139,3 @@ OL,21,Gomistajien l|yt{miseksi.
 OL,22,K
 OL,23,K
 OL,26,@lDFLOhNO]mdDIO]
-PN,51905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 5/5
-OL,2,K
-OL,3,BYritt{j{lle ehdonalainen ja
-OL,4,Bliiketoimintakielto - vakuustakavarikko
-OL,5,Bjatkuu toista tuomiota odotellessa
-OL,6,GEtel{-Pohjanmaan k{r{j{oikeus m{{r{si
-OL,7,Gvakuustakavarikon pidett{v{ksi edelleen
-OL,8,Gvoimassa, sill{ miest{ odottaa toinen
-OL,9,Goikeudenk{ynti tammikuussa.
-OL,10,FEtel{-Pohjanmaan k{r{j{oikeus on
-OL,11,Ftuominnut yritt{j{n 1 vuoden ja 8
-OL,12,Fkuukauden ehdolliseen vankeuteen
-OL,13,Fuseista rikoksista. Lis{ksi h{net
-OL,14,Fm{{r{ttiin vuoden mittaiseen
-OL,15,Fliiketoimintakieltoon.
-OL,16,GEtel{pohjalainen mies sai tuomion
-OL,17,Gkahdesta t|rke{st{ petoksesta,
-OL,18,Gkirjanpitorikoksesta, t|rke{st{
-OL,19,Grahanpesusta, t|rke{st{
-OL,20,Grattijuopumuksesta ja
-OL,21,Gliikenneturvallisuuden vaarantamisesta.
-OL,22,K
-OL,23,K
-OL,26,@ldJUOh

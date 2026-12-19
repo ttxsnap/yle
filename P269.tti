@@ -13,11 +13,11 @@ OL,7,GTiikerit      16 10  1  0  5  98-65  32
 OL,8,GSBS Wirmo     13  8  2  0  3  79-62  28
 OL,9,GRangers       15  6  2  0  7  83-78  22
 OL,10,GLNM           11  5  2  1  3  56-56  20
-OL,11,GM-Team        13  6  0  1  6  67-71  19
+OL,11,GM-Team        14  6  0  1  7  70-75  19
 OL,12,GJosba         12  5  1  2  4  61-49  19
 OL,13,FSalBa         14  4  2  2  6  72-77  18
-OL,14,FNibacos       12  2  1  4  5  51-74  12
-OL,15,FKarhut        12  2  1  4  5  58-82  12
+OL,14,FKarhut        13  3  1  4  5  62-85  15
+OL,15,FNibacos       12  2  1  4  5  51-74  12
 OL,16,BFBC Turku     13  2  1  1  9  53-77   9
 OL,17,BPirkat        13  2  1  1  9  64-100  9
 OL,18,GSB Vantaa     14  2  1  1 10  54-100  9
@@ -35,7 +35,7 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bla 19.12.
-OL,6,GKarhut       - M-Team       Fklo 15.00
+OL,6,GKarhut       - M-Team       B4-3
 OL,7,GJosba        - Wirmo        Fklo 17.00
 OL,8,GLNM          - Vantaa       Fklo 17.00
 OL,9,GNibacos      - FBC          Fklo 18.00
@@ -62,17 +62,17 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,GBlackbirds    12  9  1  0  2  66-42  29
-OL,6,GFB Factor     13  7  3  2  1  82-64  29
-OL,7,GM-Team        13  8  0  3  2  66-46  27
-OL,8,GBlue Fox      12  7  2  0  3  63-42  25
-OL,9,GO2-Jyv{skyl{  12  7  1  1  3  71-52  24
+OL,6,GFB Factor     14  7  3  2  2  87-75  29
+OL,7,GBlue Fox      13  8  2  0  3  70-43  28
+OL,8,GO2-Jyv{skyl{  13  8  1  1  3  82-57  27
+OL,9,GM-Team        13  8  0  3  2  66-46  27
 OL,10,GHaHe          12  7  0  0  5  52-40  21
-OL,11,G]IF           12  4  2  2  4  46-46  18
+OL,11,G]IF           13  4  2  2  5  50-52  18
 OL,12,GH{me Stars    13  5  0  1  7  49-57  16
-OL,13,FWelhot        14  2  2  2  8  42-72  12
-OL,14,FYT Jalpa      11  3  0  0  8  47-58   9
-OL,15,BSalBa         13  1  2  1  9  34-66   8
-OL,16,GNibacos       13  2  0  1 10  52-85   7
+OL,13,FWelhot        15  2  2  2  9  44-82  12
+OL,14,FSalBa         14  2  2  1  9  44-68  11
+OL,15,BNibacos       14  3  0  1 10  58-89  10
+OL,16,GYT Jalpa      12  3  0  0  9  48-65   9
 OL,17,K
 OL,18,FRunkosarjassa pelataan 22 kierrosta
 OL,19,K
@@ -89,10 +89,10 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bla 19.12.
-OL,6,GO2-JKL       - Factor       Fklo 14.00
-OL,7,GSalBa        - Welhot       Fklo 15.00
-OL,8,GBlue Fox     - YT Jalpa     Fklo 15.00
-OL,9,GNibacos      - ]IF          Fklo 15.00
+OL,6,GO2-JKL       - Factor       B11-5
+OL,7,GSalBa        - Welhot       B10-2
+OL,8,GBlue Fox     - YT Jalpa     B7-1
+OL,9,GNibacos      - ]IF          B6-4
 OL,10,GHaHe         - H{me         Fklo 18.00
 OL,11,K
 OL,12,Bsu 20.12.

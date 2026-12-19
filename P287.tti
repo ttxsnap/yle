@@ -1,30 +1,82 @@
 DE,Yle TV1 HD
-PN,28700
-SC,0000
+PN,28701
+SC,0001
 PS,8140
-OL,1,B]DFUTSAL ]GMIESTEN LIIGA
+CT,8,T
+OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 1/3
 OL,2,K
-OL,3,Bklo 13.00
+OL,3,GTPK         - Mad Max      B6-4 (4-1)
 OL,4,K
-OL,5,GTPK         - Mad Max
-OL,6,K
-OL,7,Bklo 14.00
+OL,5,B08.44 1-0 Forsstr|m (Ekholm)
+OL,6,B08.54 2-0 Ekholm (Kurti)
+OL,7,B12.25 3-0 Nev{
+OL,8,F13.25 3-1 Kaikkola (Korsunov Sergei)
+OL,9,B16.19 4-1 Ekholm (Coloman Almin)
+OL,10,F25.40 4-2 Kaikkola (Kaisto)
+OL,11,F31.46 4-3 Kaikkola (Korsunov Sergei)
+OL,12,B33.00 5-3 Kurti (Ekholm)
+OL,13,F37.05 5-4 Niemel{ (10m)
+OL,14,B38.02 6-4 Coloman Almin
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,28702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 2/3
+OL,2,K
+OL,3,GAS Moon     - Akaa         B3-5 (2-2)
+OL,4,K
+OL,5,B04.48 1-0 Kylm{l{ (6m)
+OL,6,F05.53 1-1 Intala (Vuohtoniemi)
+OL,7,B18.51 2-1 Ojala (Junnila)
+OL,8,F19.34 2-2 Suarez (Vuohtoniemi)
+OL,9,B35.20 3-2 Ulander (Knuutinen)
+OL,10,F36.51 3-3 Vuohtoniemi (Suarez)
+OL,11,F40.32 3-4 Suarez (Vuohtoniemi)
+OL,12,F42.12 3-5 Suarez
+OL,13,K
+OL,14,Bklo 17.00
+OL,15,K
+OL,16,GFC Kemi     - VehU         F1-1
+OL,17,K
+OL,18,F14.28 0-1 Kotti (Kiikkinen)
+OL,19,B17.01 1-1 Nasser (Cizmar)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,28703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 3/3
+OL,2,K
+OL,3,K
+OL,4,Bklo 19.00
+OL,5,K
+OL,6,GAU          - Vieska
+OL,7,K
 OL,8,K
-OL,9,GAS Moon     - Akaa
+OL,9,K
 OL,10,K
-OL,11,Bklo 17.00
+OL,11,K
 OL,12,K
-OL,13,GFC Kemi     - VehU
+OL,13,K
 OL,14,K
 OL,15,K
-OL,16,Bklo 19.00
+OL,16,K
 OL,17,K
-OL,18,GAU          - Vieska
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 290
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

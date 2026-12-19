@@ -3,7 +3,33 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 1/7
+OL,1,D]G         VOITTAJAVETO 1        G 1/10
+OL,2,K
+OL,3,BM      Omar Tugarev-Niko Aikonen
+OL,5,K
+OL,6,K
+OL,7,G 1 Tugarev 1. er{ss{
+OL,8,G 2 Tugarev 2. er{ss{
+OL,9,G 3 Tugarev 3. er{ss{
+OL,10,G 4 Tugarev 4. er{ss{
+OL,11,G 5 Tugarev 5. er{ss{
+OL,12,G 6 Tugarev pisteill{
+OL,13,G 7 Tasapeli
+OL,14,G 8 Aikonen 1. er{ss{
+OL,15,G 9 Aikonen 2. er{ss{
+OL,16,G10 Aikonen 3. er{ss{
+OL,17,G11 Aikonen 4. er{ss{
+OL,18,G12 Aikonen 5. er{ss{
+OL,19,G13 Aikonen pisteill{
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 19.12. klo 23.00.
+PN,47702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 5        G 2/10
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -25,63 +51,63 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
-PN,47702
-SC,0002
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 2/7
+OL,1,D]G         SUPERTRIPLA 1         G 3/10
+OL,2,K
+OL,3,BMHiihto, Miehet 20 km(P) yhteisl{ht| -
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Krueger Simen He 15 Vika Jonas
+OL,9,G 2 Valnes Erik      16 Muu voittaja
+OL,10,G 3 Andersen Iver Ti
+OL,11,G 4 Ruuskanen Arsi
+OL,12,G 5 Jenssen Jan Thom
+OL,13,G 6 Herland Andersso
+OL,14,G 7 Moerk Kirkeberg
+OL,15,G 8 Sandvik Edvard
+OL,16,G 9 Ekberg Johan
+OL,17,G10 Rosj| Erik
+OL,18,G11 Grindhagen Kvam
+OL,19,G12 Michelsen Even S
+OL,20,G13 Moellestad Linne
+OL,21,G14 Myhre Simen
+OL,22,K
+OL,23,BPelaaminen p{{ttyy su 20.12. klo 11.20.
+PN,47704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 4/10
 OL,2,K
 OL,3,BM     M{kihyppy naiset - Engelberg
 OL,5,K
 OL,6,BVoittaja
 OL,7,K
-OL,8,G 1 Maruyama Nozomi  15 Prevc Nika
-OL,9,G 2 Ito Yuki         16 Muu voittaja
-OL,10,G 3 Strate Abigail
-OL,11,G 4 Kvandal Eirin Ma
-OL,12,G 5 Traaserud Heidi
-OL,13,G 6 Rautionaho Jenny
-OL,14,G 7 Stroem Anna Odin
-OL,15,G 8 Fettner Lisa
-OL,16,G 9 Seto Yuka
-OL,17,G10 Hansen Westwold
-OL,18,G11 Westman Frida
-OL,19,G12 Bjoerseth Thea
-OL,20,G13 Midtskogen Ingvi
-OL,21,G14 Reisch Agnes
+OL,8,G 1 Maruyama Nozomi  15 Stroem Anna Odin
+OL,9,G 2 Reisch Agnes     16 Muu voittaja
+OL,10,G 3 Prevc Nika
+OL,11,G 4 Ito Yuki
+OL,12,G 5 Kvandal Eirin Ma
+OL,13,G 6 Vodan Nika
+OL,14,G 7 Pagnier Josephin
+OL,15,G 8 Mattila Sofia
+OL,16,G 9 Hansen Westwold
+OL,17,G10 Strate Abigail
+OL,18,G11 Rautionaho Jenny
+OL,19,G12 Wiegele Hannah
+OL,20,G13 Fettner Lisa
+OL,21,G14 Seto Yuka
 OL,22,K
-OL,23,BPelaaminen p{{ttyy la 19.12. klo 14.15.
-PN,47703
-SC,0003
+OL,23,BPelaaminen p{{ttyy su 20.12. klo 14.30.
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 3/7
-OL,2,K
-OL,3,BM     M{kihyppy miehet - Engelberg
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Lindvik Marius   15 Granerud Halvor
-OL,9,G 2 Nikaido Ren      16 Muu voittaja
-OL,10,G 3 Tomasiak Kacper
-OL,11,G 4 Aigner Clemens
-OL,12,G 5 Tschofenig Danie
-OL,13,G 6 Kobayashi Ryoyu
-OL,14,G 7 Deschwanden Greg
-OL,15,G 8 Hauswirth Sandro
-OL,16,G 9 Prevc Domen
-OL,17,G10 Langmo Isak
-OL,18,G11 Sundal Kristoffe
-OL,19,G12 Embacher Stephan
-OL,20,G13 Hoerl Jan
-OL,21,G14 Zajc Timi
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 19.12. klo 17.00.
-PN,47704
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 4/7
+OL,1,D]G         P[IV[N TRIO 1         G 5/10
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -103,11 +129,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 19.12. klo 19.30.
-PN,47705
-SC,0005
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 5/7
+OL,1,D]G         P[IV[N TRIO 2         G 6/10
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -129,17 +155,43 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 19.12. klo 21.45.
-PN,47706
-SC,0006
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 6/7
+OL,1,D]G         P[IV[N TRIO 4         G 7/10
+OL,2,K
+OL,3,BM         Puoliaika/lopputulos
+OL,5,K
+OL,6,Bkilpailu 1: Arsenal - Manchester U
+OL,7,Bkilpailu 2: Genoa - Udinese
+OL,8,Bkilpailu 3: Alaves - Elche
+OL,9,K
+OL,10,G 1 1/1
+OL,11,G 2 1/X
+OL,12,G 3 1/2
+OL,13,G 4 X/1
+OL,14,G 5 X/X
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy su 20.12. klo 18.30.
+PN,47708
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 5         G 8/10
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
-OL,6,Bkilpailu 1: Lukko - Ilves
-OL,7,Bkilpailu 2: [ss{t - K-Espoo
-OL,8,Bkilpailu 3: KalPa - Tappara
+OL,6,Bkilpailu 1: TPS - K{rp{t
+OL,7,Bkilpailu 2: Sport - Tappara
+OL,8,Bkilpailu 3: Toronto - Washington
 OL,9,K
 OL,10,G 1 0-1 maalia
 OL,11,G 2 2 maalia
@@ -154,12 +206,12 @@ OL,19,G10 10 maalia
 OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
-OL,23,BPelaaminen p{{ttyy la 19.12. klo 17.00.
-PN,47707
-SC,0007
+OL,23,BPelaaminen p{{ttyy ma 21.12. klo 18.00.
+PN,47709
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G 7/7
+OL,1,D]G         P[IV[N TRIO 6         G 9/10
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -181,3 +233,29 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 15.00.
+PN,47710
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 7         G10/10
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Winnipeg - Dallas
+OL,7,Bkilpailu 2: Edmonton - Anaheim
+OL,8,Bkilpailu 3: Colorado - Seattle
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ma 21.12. klo 00.00.

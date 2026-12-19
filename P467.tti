@@ -1,29 +1,216 @@
 DE,Yle TV1 HD
-PN,46700
-SC,0000
+PN,46701
+SC,0001
 PS,8140
-OL,1,D]GKUOPIO (13)          TILANNE 11:54:36
-OL,2,D]GL[HT\ 3
-OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
-OL,4, B5- 6  G9,6  B9-11  G57,6  B3-10 G115,3
-OL,5, B5- 9 G10,4  B1- 9  G63,4  B1-14 G126,9
-OL,6, B3- 5 G14,2  B5- 8  G63,4  B5-16 G126,9
-OL,7, B6- 9 G17,8  B2- 5  G66,8 B11-14 G126,9
-OL,8, B1- 5 G20,8  B3-14  G70,5  B9-10 G139,7
-OL,9, B3- 6 G24,4  B5-15  G70,5  B1-10 G141,0
-OL,10, B4- 5 G30,2  B1- 2  G74,6  B6- 8 G141,0
-OL,11, B3- 9 G30,9  B3-11  G74,6  B3- 7 G158,6
-OL,12, B5-14 G32,5  B5- 7  G74,6  B4-11 G158,6
-OL,13, B1- 6 G37,1  B5-10  G76,7  B6- 7 G158,6
-OL,14, B5-11 G38,4  B1- 4  G79,3  B4- 7 G181,3
-OL,15, B1- 3 G40,9  B1-15  G97,6  B4- 8 G181,3
-OL,16, B4- 6 G40,9  B6-10 G102,5  B7- 9 G181,3
-OL,17, B6-14 G42,3  B4-14 G105,7  B7-14 G181,3
-OL,18, B9-14 G45,3 B14-16 G105,7  B8- 9 G181,3
-OL,19, B6-11 G50,7  B1- 7 G115,3  B9-15 G181,3
-OL,20, B4- 9 G55,1  B1-11 G115,3  B2- 6 G211,5
-OL,21, B3- 4 G57,6  B1-16 G115,3  B3- 8 G211,5
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  1G 1/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 1        3,27       1,82
+OL,7,   BM2 D- -  G 8                   3,05
+OL,9,   BM3 D- -  G 2                   3,19
+OL,11,BMKAKSARI    G1-8                 20,63
+OL,13,BML[HT\VAIHTO                 G8 023,61
+OL,15,BMKm-aika: G16,9
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
-OL,23,D]G        VAIHTO     1 511 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,K
+PN,46702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  2G 2/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 1       10,71       2,39
+OL,7,   BM2 D- -  G 5                   1,69
+OL,9,   BM3 D- -  G12                   1,60
+OL,11,BMKAKSARI    G1-5                 18,73
+OL,13,BML[HT\VAIHTO                G10 176,92
+OL,15,BMTAKAISINMAKSUG13
+OL,17,BMKm-aika: G30,5
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  3G 3/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 5        1,99       1,59
+OL,7,   BM2 D- -  G13                  18,28
+OL,9,   BM3 D- -  G 4                   5,07
+OL,11,BMKAKSARI    G5-13               137,47
+OL,13,BML[HT\VAIHTO                G16 701,37
+OL,15,BMKm-aika: G28,2
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  4G 4/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 7        1,85       1,33
+OL,7,   BM2 D- -  G 1                   3,87
+OL,9,   BM3 D- -  G 3                   5,19
+OL,11,BMKAKSARI    G1-7                 16,68
+OL,13,BML[HT\VAIHTO                G15 416,89
+OL,15,BMKm-aika: G13,6a
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46705
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  5G 5/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G13        3,63       2,01
+OL,7,   BM2 D- -  G 5                   7,89
+OL,9,   BM3 D- -  G 2                   4,02
+OL,11,BMKAKSARI    G5-13                69,15
+OL,13,BML[HT\VAIHTO                G15 682,55
+OL,15,BMTAKAISINMAKSUG8
+OL,17,BMKm-aika: G13,7a
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46706
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  6G 6/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G12       15,23       4,83
+OL,7,   BM2 D- -  G 9                   5,28
+OL,9,   BM3 D- -  G10                  17,65
+OL,11,BMKAKSARI    G9-12               102,87
+OL,13,BML[HT\VAIHTO                G15 020,61
+OL,15,BMKm-aika: G27,5
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46707
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  7G 7/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 2        3,37       1,45
+OL,7,   BM2 D- -  G 9                   1,47
+OL,9,   BM3 D- -  G 5                   1,67
+OL,11,BMKAKSARI    G2-9                  7,36
+OL,13,BML[HT\VAIHTO                G14 970,96
+OL,15,BMTROIKKA    G2-9-5               32,42
+OL,17,BMTROIKKAVAIHTO              G16 451,66
+OL,19,BMKm-aika: G12,6a
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46708
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  8G 8/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 5        1,73       1,24
+OL,7,   BM2 D- -  G 1                   1,58
+OL,9,   BM3 D- -  G 9                   2,73
+OL,11,BMKAKSARI    G1-5                  3,77
+OL,13,BML[HT\VAIHTO                G14 926,29
+OL,15,BMTAKAISINMAKSUG4,12
+OL,17,BMKm-aika: G13,0a
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46709
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\  9G 9/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 1        1,90       1,21
+OL,7,   BM2 D- -  G 5                   1,23
+OL,9,   BM3 D- -  G12                   1,52
+OL,11,BMKAKSARI    G1-5                  2,20
+OL,13,BML[HT\VAIHTO                G14 148,20
+OL,15,BMKm-aika: G13,0a
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46710
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\ 10G10/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 1       11,11       3,34
+OL,7,   BM2 D- -  G12                   4,58
+OL,9,   BM3 D- -  G 9                   2,72
+OL,11,BMKAKSARI    G1-12                73,43
+OL,13,BML[HT\VAIHTO                G19 047,86
+OL,15,BMTAKAISINMAKSUG10
+OL,17,BMKm-aika: G25,3
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,46711
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]MGKUOPIO 19.12.         L[HT\ 11G11/11
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 2        5,09       1,49
+OL,7,   BM2 D- -  G 5                   1,25
+OL,9,   BM3 D- -  G 9                   1,55
+OL,11,BMKAKSARI    G2-5                  3,69
+OL,13,BML[HT\VAIHTO                G15 812,01
+OL,15,B TROIKKA    G2-5-9               31,45
+OL,16,B TROIKKAVAIHTO              G15 182,15
+OL,17,B DUO        G1-2                 32,00
+OL,18,B DUOVAIHTO                   G4 235,43
+OL,19,B TOTO4                        G42,29 e
+OL,20,B Km-aika: G12,1a
+OL,21,K
+OL,22,K
+OL,23,K

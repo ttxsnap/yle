@@ -5,6 +5,60 @@ PS,8140
 CT,8,T
 OL,1,B]DNAISTEN UWCL          D]G      G 1/3
 OL,2,K
+OL,3,BNELJ[NNESV[LIER[T
+OL,4,K
+OL,5,B03.02.
+OL,6, Roma          - Real Madrid  F21.00
+OL,7, PSG           - Arsenal      F21.00
+OL,8, Benfica       - Man City     F21.00
+OL,9, Paris FC      - Juventus     F21.00
+OL,10,K
+OL,11,B10.02.
+OL,12, Real Madrid   - Roma         F21.00
+OL,13, Arsenal       - PSG          F21.00
+OL,14, Man City      - Benfica      F21.00
+OL,15, Juventus      - Paris FC     F21.00
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,66402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DNAISTEN UWCL          D]G      G 2/3
+OL,2,K
+OL,3,BPUOLIV[LIER[T
+OL,4,K
+OL,5,B23.03.
+OL,6, ROM/RMA       - Chelsea      F21.00
+OL,7, PSG/ARS       - B. M~nchen   F21.00
+OL,8, BEN/MCI       - Barcelona    F21.00
+OL,9, PAR/JUV       - Lyon         F21.00
+OL,10,K
+OL,11,B31.03.
+OL,12, Chelsea       - ROM/RMA      F21.00
+OL,13, B. M~nchen    - PSG/ARS      F21.00
+OL,14, Barcelona     - BEN/MCI      F21.00
+OL,15, Lyon          - PAR/JUV      F21.00
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,66403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DNAISTEN UWCL          D]G      G 3/3
+OL,2,K
 OL,3,FLyon           6  5  1  0  24- 0   16
 OL,4,FB. M~nchen     6  4  2  0  17- 7   14
 OL,5,FChelsea        6  4  2  0   8- 0   14
@@ -23,60 +77,6 @@ OL,17,GServette       6  1  0  5   7-23    3
 OL,18,GH{cken         6  0  2  4   1- 9    2
 OL,19,GLeuven         6  0  2  4   2-17    2
 OL,20,GAustria Wien   6  0  1  5   3-16    1
-OL,21,K
-OL,22,K
-OL,23,K
-PN,66402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DNAISTEN UWCL          D]G      G 2/3
-OL,2,K
-OL,3,B03.02.
-OL,4, Roma          - Real Madrid  F21.00
-OL,5, PSG           - Arsenal      F21.00
-OL,6, Benfica       - Man City     F21.00
-OL,7, Paris FC      - Juventus     F21.00
-OL,8,K
-OL,9,B10.02.
-OL,10, Real Madrid   - Roma         F21.00
-OL,11, Arsenal       - PSG          F21.00
-OL,12, Man City      - Benfica      F21.00
-OL,13, Juventus      - Paris FC     F21.00
-OL,14,K
-OL,15,B23.03.
-OL,16, Roma/Real Mad - Chelsea      F21.00
-OL,17, Paris Saint G - B. M~nchen   F21.00
-OL,18, SL Benfica/Ma - Barcelona    F21.00
-OL,19, Paris FC/Juve - Lyon         F21.00
-OL,20,K
-OL,21,B31.03.
-OL,22, Chelsea       - Roma/Real MadF21.00
-OL,23, B. M~nchen    - Paris Saint GF21.00
-PN,66403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]DNAISTEN UWCL          D]G      G 3/3
-OL,2,K
-OL,3,B31.03.
-OL,4, Barcelona     - SL Benfica/MaF21.00
-OL,5, Lyon          - Paris FC/JuveF21.00
-OL,6,K
-OL,7,B01.05.
-OL,8, Winner QF1    - Winner QF2   F21.00
-OL,9, Winner QF3    - Winner QF4   F21.00
-OL,10,K
-OL,11,B08.05.
-OL,12, Winner QF2    - Winner QF1   F21.00
-OL,13, Winner QF4    - Winner QF3   F21.00
-OL,14,K
-OL,15,B29.05.
-OL,16, Voittaja SF1  - Voittaja SF2 F21.00
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

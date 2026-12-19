@@ -8,15 +8,15 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,GClassic       13 10  2  1  0  88-35  35
-OL,6,GTPS           14  9  1  0  4 120-41  29
+OL,6,GTPS           15 10  1  0  4 139-41  32
 OL,7,GFBC Loisto    13  9  1  0  3  77-41  29
-OL,8,GEr{Viikingit  12  8  0  1  3  60-30  25
-OL,9,GSSRA          11  8  0  0  3  67-47  24
-OL,10,GSB-Pro        12  7  1  1  3  44-38  24
+OL,8,GSSRA          12  9  0  0  3  71-48  27
+OL,9,GEr{Viikingit  12  8  0  1  3  60-30  25
+OL,10,GSB-Pro        13  7  1  1  4  45-42  24
 OL,11,GSBS Wirmo     12  5  0  0  7  43-55  15
 OL,12,GPirkat        12  3  1  0  8  46-67  11
 OL,13,FKoovee        13  3  0  1  9  39-84  10
-OL,14,FPSS           11  3  0  0  8  29-81   9
+OL,14,FPSS           12  3  0  0  9  29-100  9
 OL,15,BStars         13  2  1  1  9  35-73   9
 OL,16,GSPV           12  0  0  2 10  28-84   2
 OL,17,K
@@ -35,8 +35,8 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bla 19.12.
-OL,6,GSSRA         - SB-Pro       Fklo 15.00
-OL,7,GTPS          - PSS          Fklo 15.00
+OL,6,GSSRA         - SB-Pro       B4-1
+OL,7,GTPS          - PSS          B19-0
 OL,8,K
 OL,9,Bla 2.1.2027
 OL,10,GLoisto       - SB-Pro       Fklo 17.00
@@ -61,21 +61,21 @@ OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 3/3
 OL,2,K
 OL,3,BPistep|rssi
 OL,4,K
-OL,5,GHonkuri Aada      FLoisto B 15+ 17= 32
-OL,6,GTurunen Miisa     FTPS    B 15+ 12= 27
-OL,7,GHeikkinen Aada    FTPS    B 17+  9= 26
+OL,5,GTurunen Miisa     FTPS    B 20+ 13= 33
+OL,6,GHonkuri Aada      FLoisto B 15+ 17= 32
+OL,7,GHeikkinen Aada    FTPS    B 19+  9= 28
 OL,8,GNordlund Milla    FTPS    B 15+ 11= 26
-OL,9,GLahti Tuulia      FLoisto B 13+  9= 22
-OL,10,GNissil{ Josefiina FSSRA   B  9+ 13= 22
-OL,11,GKoivisto Liinu    FSSRA   B 13+  8= 21
-OL,12,GPurhonen Lotta    FClassicB 13+  8= 21
-OL,13,GPitk{kangas NataliFClassicB  7+ 13= 20
-OL,14,GUljua Henna       FPSS    B  9+ 10= 19
+OL,9,GMarttala Anna     FTPS    B  7+ 18= 25
+OL,10,GNissil{ Josefiina FSSRA   B  9+ 15= 24
+OL,11,GKoivisto Liinu    FSSRA   B 15+  8= 23
+OL,12,GLahti Tuulia      FLoisto B 13+  9= 22
+OL,13,GPurhonen Lotta    FClassicB 13+  8= 21
+OL,14,GH|yn{l{ Meri-HelmiFTPS    B  8+ 12= 20
 OL,15,K
 OL,16,BMaalivahdit
 OL,17,K
 OL,18,GHebbi Naomi                  91,67%
-OL,19,GP|l|nen Emmi                 85,07%
+OL,19,GP|l|nen Emmi                 83,67%
 OL,20,GMaaranen Miia                83,46%
 OL,21,K
 OL,22,K

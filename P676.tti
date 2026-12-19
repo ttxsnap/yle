@@ -9,20 +9,20 @@ OL,3,BMiddlesbrough   21 12  6  3  40-24   42
 OL,4,BWolverhampton   21 12  6  3  37-21   42
 OL,5,FWest Bromwich   22 12  6  4  34-20   42
 OL,6,FStoke           21 13  2  6  29-22   41
-OL,7,FBirmingham      21 10  6  5  37-24   36
-OL,8,FSwansea         21 10  4  7  34-27   34
-OL,9,FSouthampton     21 10  6  5  37-25   32
-OL,10,FSheffield U     22  8  8  6  33-26   32
-OL,11,GQPR             21  8  8  5  30-24   32
-OL,12,GWest Ham        21  8  7  6  42-28   31
-OL,13,GBolton          21  9  3  9  32-37   30
+OL,7,FBirmingham      22 10  6  6  37-26   36
+OL,8,FSwansea         22 10  5  7  35-28   35
+OL,9,FWest Ham        22  9  7  6  44-28   34
+OL,10,FSouthampton     21 10  6  5  37-25   32
+OL,11,GSheffield U     22  8  8  6  33-26   32
+OL,12,GQPR             21  8  8  5  30-24   32
+OL,13,GBolton          22  9  3 10  34-40   30
 OL,14,GNorwich         21  8  5  8  41-32   29
 OL,15,GWrexham         21  7  8  6  24-23   29
 OL,16,GPortsmouth      21  8  5  8  23-23   29
 OL,17,GBlackburn       21  8  5  8  29-31   29
-OL,18,GCardiff         21  6  7  8  36-40   25
-OL,19,GCharlton        21  6  6  9  21-30   24
-OL,20,GMillwall        21  6  5 10  29-35   23
+OL,18,GCardiff         22  7  7  8  40-41   28
+OL,19,GCharlton        22  6  7  9  22-31   25
+OL,20,GMillwall        22  6  6 10  30-36   24
 OL,21,K
 OL,22,K
 OL,23,K
@@ -33,11 +33,11 @@ CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 2/4
 OL,2,K
 OL,3,GLincoln City    21  5  5 11  21-36   20
-OL,4,GBristol City    21  5  4 12  19-37   19
-OL,5,GDerby           21  4  6 11  19-36   18
-OL,6,FWatford         21  4  5 12  19-36   17
+OL,4,GWatford         22  5  5 12  22-38   20
+OL,5,GBristol City    22  5  4 13  20-41   19
+OL,6,FDerby           21  4  6 11  19-36   18
 OL,7,FBurnley         21  2 10  9  27-40   16
-OL,8,FPreston         21  3  5 13  21-37   14
+OL,8,FPreston         22  3  6 13  22-38   15
 OL,9,K
 OL,10,K
 OL,11,K
@@ -59,19 +59,19 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 3/4
 OL,2,K
-OL,3,B19.12.
-OL,4, Birmingham    - West Ham     F14.30
-OL,5, Bristol City  - Cardiff      F14.30
-OL,6, Millwall      - Charlton     F14.30
-OL,7, Swansea       - Preston      F14.30
-OL,8, Watford       - Bolton       F14.30
-OL,9, Burnley       - Stoke        F17.00
-OL,10, Derby         - Lincoln City F17.00
-OL,11, Middlesbrough - Portsmouth   F17.00
-OL,12, Norwich       - WolverhamptonF17.00
-OL,13, Southampton   - Blackburn    F17.00
-OL,14, Wrexham       - QPR          F17.00
-OL,15,K
+OL,3,B26.12.
+OL,4, Bolton        - Burnley      F14.30
+OL,5, Sheffield U   - MiddlesbroughF14.30
+OL,6, Blackburn     - Birmingham   F17.00
+OL,7, Cardiff       - Millwall     F17.00
+OL,8, Charlton      - Southampton  F17.00
+OL,9, Lincoln City  - West BromwichF17.00
+OL,10, Portsmouth    - Watford      F17.00
+OL,11, Preston       - Derby        F17.00
+OL,12, QPR           - Bristol City F17.00
+OL,13, Stoke         - Wrexham      F17.00
+OL,14, West Ham      - Norwich      F17.00
+OL,15, Wolverhampton - Swansea      F17.00
 OL,16,K
 OL,17,K
 OL,18,K
@@ -86,24 +86,24 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 4/4
 OL,2,K
-OL,3,BMAALIP\RSSI 18.12.
+OL,3,BMAALIP\RSSI 19.12.
 OL,4,K
-OL,5,GWill Lankshear              MID    16
-OL,6,FJack Moylan                 CAC    15
-OL,7,GAndri Gudjohnsen            BLB    11
-OL,8,FAugust Priske               BIR     9
-OL,9,FCyle Larin                  SOU     9
-OL,10,GAdam Armstrong              WOL     8
-OL,11,GFer Lopez                   WOL     8
-OL,12,FAune Selland Heggeb|        WBA     7
-OL,13,FIsaac Price                 WBA     7
-OL,14,FJarrod Bowen                WHU     7
-OL,15,FKonstantinos Mavropanos     WHU     7
-OL,16,FPatrick Bamford             SHU     7
-OL,17,FSam Dalby                   BOL     7
-OL,18,FYousef Salech               CAC     7
-OL,19,GJimmy-Jay Morgan            WBA     6
-OL,20,GMathias Kvistgaarden        NOR     6
-OL,21,GReeco Hackett               LIN     6
+OL,5,GJack Moylan                 CAC    16
+OL,6,GWill Lankshear              MID    16
+OL,7,FAndri Gudjohnsen            BLB    11
+OL,8,GAugust Priske               BIR     9
+OL,9,GCyle Larin                  SOU     9
+OL,10,FAdam Armstrong              WOL     8
+OL,11,FFer Lopez                   WOL     8
+OL,12,FKonstantinos Mavropanos     WHU     8
+OL,13,FYousef Salech               CAC     8
+OL,14,GAune Selland Heggeb|        WBA     7
+OL,15,GIsaac Price                 WBA     7
+OL,16,GJarrod Bowen                WHU     7
+OL,17,GPatrick Bamford             SHU     7
+OL,18,GSam Dalby                   BOL     7
+OL,19,FJi-Sung Eom                 SWA     6
+OL,20,FReeco Hackett               LIN     6
+OL,21,FRuben Rodrigues             BOL     6
 OL,22,K
 OL,23,K

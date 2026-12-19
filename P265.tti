@@ -5,24 +5,24 @@ PS,8140
 CT,8,T
 OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 1/3
 OL,2,K
-OL,3,GKoovee  - Classic B   3-9 (1-2,1-3,1-4)
+OL,3,GSSRA    - SB-Pro B   4-1 (1-0,1-0,2-1)
 OL,4,K
-OL,5,F 3:11 0-1 Mittentag (Lahti)
-OL,6,B18:34 1-1 Happonen (Murtonen)
-OL,7,F19:14 1-2 Mikkola (Kainulainen)
-OL,8,F26:58 1-3 Koski (Purhonen)
-OL,9,F29:33 1-4 Pitk{kangas (Koski)
-OL,10,B33:22 2-4 Laine P (Mustakoski)
-OL,11,F33:35 2-5 Purhonen (Gauffin-kauste)
-OL,12,F44:13 2-6 Lahti (Vilenius)
-OL,13,F46:44 2-7 Purhonen (Kotam{ki)
-OL,14,F47:29 2-8 Kainulainen (Koivum{ki)
-OL,15,F51:57 2-9 Koski (Manninen)
-OL,16,B52:45 3-9 Happonen (Murtonen)
+OL,5,B 2:36 1-0 Koivisto (Nissil{)
+OL,6,B39:33 2-0 Koivisto (Nissil{)
+OL,7,B41:14 3-0 Niemel{ H (Kylm{luoma)
+OL,8,B42:58 4-0 Holpainen (Varis)
+OL,9,F43:57 4-1 Jolkkonen
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 316
+OL,12,BNiemel{              2+ 8+ 3 = 13
+OL,13,FP|l|nen              3+ 2+ 4 =  9
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
-OL,18,GMaalivahdit       Yleis|{: 135
-OL,19,BViitanen             8+ 6+ 8 = 22
-OL,20,FTulla                1+ 4+ 3 =  8
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
@@ -32,20 +32,20 @@ PS,8140
 CT,8,T
 OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 2/3
 OL,2,K
-OL,3,GLoisto  - Stars  B   13-2 (4-1,5-1,4-0)
+OL,3,GTPS     - PSS    B   19-0 (3-0,3-0,13-0
 OL,4,K
-OL,5,B 4:12 1-0 K{rki (Honkuri)
-OL,6,B 4:54 2-0 Lahti (Honkuri)
-OL,7,B 9:27 3-0 Honkuri (Lahti)
-OL,8,F12:37 3-1 Sormunen A (It{nen)
-OL,9,B14:37 4-1 Lahti (Honkuri)
-OL,10,B21:39 5-1 K{rki (Vahlman)
-OL,11,B30:19 6-1 Lahti (Virtanen)
-OL,12,B30:23 7-1 Isom{ki (J{lk|)
-OL,13,F33:51 7-2 Nylund (J{rn)
-OL,14,Gjatkuu..
-OL,15,K
-OL,16,K
+OL,5,B 3:41 1-0 Heikkinen A (Marttala)
+OL,6,B18:27 2-0 Turunen Mi
+OL,7,B19:18 3-0 Niemi (Nousiainen)
+OL,8,B30:50 4-0 Turunen Mi (Aydemir)
+OL,9,B32:45 5-0 Nousiainen (Marttala)  SR
+OL,10,B36:39 6-0 Turunen Mi (Aydemir)
+OL,11,B40:32 7-0 J{rvinen (Holopainen) YV
+OL,12,B41:08 8-0 H|yn{l{ (Nousiainen)
+OL,13,B41:20 9-0 Granlund (Virta)
+OL,14,B43:03 10-0 Granlund (Niemi)
+OL,15,B43:21 11-0 Isom{ki (Marttala)
+OL,16,Gjatkuu..
 OL,17,K
 OL,18,K
 OL,19,K
@@ -59,19 +59,19 @@ PS,8140
 CT,8,T
 OL,1,B]DSALIBANDY ]GF-LIIGA NAISET     G 3/3
 OL,2,K
-OL,3,B36:49 8-2 Lehtil{ (Isom{ki)
-OL,4,B38:36 9-2 Vahlman (Honkuri)
-OL,5,B44:32 10-2 Honkuri (K{rki)
-OL,6,B45:26 11-2 Oma maali
-OL,7,B46:01 12-2 Hedman (Kaisti)
-OL,8,B49:09 13-2 Gr|nblom (Falkman)
-OL,9,K
-OL,10,GMaalivahdit       Yleis|{: 48
-OL,11,BTorvi                6+ 4+ 7 = 17
-OL,12,FMarttila             0+ 6+ 8 = 14
-OL,13,FPleisch              5+ 5+ 0 = 10
-OL,14,K
-OL,15,K
+OL,3,B45:12 12-0 Koskinen (Marttala)
+OL,4,B46:02 13-0 Turunen Mi (J{rvinen)
+OL,5,B50:40 14-0 Virta (Aydemir)
+OL,6,B53:50 15-0 Talsi (Marttala)
+OL,7,B54:15 16-0 Turunen Mi (Granlund)
+OL,8,B56:38 17-0 Koskinen (Marttala)
+OL,9,B56:45 18-0 Granlund (Turunen Mi)
+OL,10,B58:16 19-0 Heikkinen A (Aydemir)
+OL,11,K
+OL,12,GMaalivahdit       Yleis|{: 278
+OL,13,BViitala              5+ 2+ 1 =  8
+OL,14,FJunkkari            12+11+ 6 = 29
+OL,15,FK{kel{               0+ 0+ 3 =  3
 OL,16,K
 OL,17,K
 OL,18,K

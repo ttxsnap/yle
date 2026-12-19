@@ -3,53 +3,53 @@ PN,46501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKUOPIO (13)     TILANNE 11:58:1G 1/2
-OL,2,D<T>GL[HT\ 7
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B2- 9- 5   G30,5     B9- 3- 2   G91,1
-OL,5,  B2- 5- 9   G34,5     B5- 2- 3   G93,9
-OL,6,  B9- 2- 5   G39,7     B9- 3- 5   G95,6
-OL,7,  B5- 2- 9   G41,3     B9- 2- 7   G97,8
-OL,8,  B9- 5- 2   G46,0     B9- 5- 4   G99,5
-OL,9,  B5- 9- 2   G54,4     B5- 9- 4  G100,4
-OL,10,  B2- 9- 3   G62,9     B5- 2- 1  G102,1
-OL,11,  B9- 2- 3   G68,1     B2- 3- 5  G104,9
-OL,12,  B2- 5- 3   G71,4     B9- 2- 4  G106,8
-OL,13,  B2- 5- 1   G80,3     B5- 2- 4  G107,8
-OL,14,  B9- 2- 1   G81,4     B9- 5- 1  G108,8
-OL,15,  B2- 5- 4   G82,6     B2- 5-10  G110,9
-OL,16,  B2- 9- 1   G83,7     B5- 9- 3  G114,1
-OL,17,  B2- 9- 4   G85,0     B9- 5- 7  G115,3
-OL,18,  B2- 5- 7   G87,5     B2- 9-10  G120,0
-OL,19,  B2- 3- 9   G88,9     B5- 2- 7  G121,3
-OL,20,  B9- 5- 3   G88,9     B5- 3- 9  G121,3
-OL,21,  B2- 9- 7   G90,2     B3- 2- 9  G122,6
+OL,1,D]G      KUOPIO 19.12. L[HT\ 7    G 1/2
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  2 Mill Flash*
+OL,7,K
+OL,8,            2.  9 Kiikku's Gagnant
+OL,9,K
+OL,10,            3.  5 Mudcake Comery
+OL,11,K
+OL,12,K
+OL,13,          Poissa: -
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           2- 9- 5: 32,42
 OL,22,K
-OL,23,D]G       VAIHTO     4 160,08 e
+OL,23,D]G       VAIHTO    16 451,66 e
 PN,46502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GKUOPIO (13)     TILANNE 11:52:2G 2/2
-OL,2,D<T>GL[HT\ 11
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B5- 2- 9   G16,0     B5- 2-11   G76,7
-OL,5,  B5- 9- 2   G26,0     B5- 9- 6   G76,7
-OL,6,  B2- 5- 9   G26,7     B5- 4- 9   G81,0
-OL,7,  B9- 5- 2   G28,0     B2- 5- 3   G94,0
-OL,8,  B9- 2- 5   G30,3     B2- 5-11   G94,0
-OL,9,  B5- 2- 4   G35,1     B5- 2- 8   G94,0
-OL,10,  B5- 9- 4   G41,6     B2- 5- 1   G97,2
-OL,11,  B2- 9- 5   G43,5     B9- 5- 4   G97,2
-OL,12,  B5- 2- 1   G47,8     B2- 5- 6  G104,1
-OL,13,  B5- 2-10   G50,2     B2- 9- 4  G104,1
-OL,14,  B5- 2- 6   G52,0     B5-10- 2  G108,0
-OL,15,  B2- 5- 4   G59,5     B5- 9- 3  G121,5
-OL,16,  B5- 2- 3   G67,8     B5- 9-11  G121,5
-OL,17,  B5- 9- 1   G69,4     B2- 9-10  G132,5
-OL,18,  B5- 9-10   G69,4     B5- 1- 2  G132,5
-OL,19,  B5- 4- 2   G71,1     B5-10- 9  G132,5
-OL,20,  B2- 5-10   G72,9     B2- 5- 7  G138,8
-OL,21,  B5- 2- 7   G74,7     B2- 4- 5  G145,8
+OL,1,D]G      KUOPIO 19.12. L[HT\ 11   G 2/2
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  2 Endurance Boy
+OL,7,K
+OL,8,            2.  5 Knight Journey*
+OL,9,K
+OL,10,            3.  9 Overhead Panel
+OL,11,K
+OL,12,K
+OL,13,          Poissa: -
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           2- 5- 9: 31,45
 OL,22,K
-OL,23,D]G       VAIHTO     2 083,00 e
+OL,23,D]G       VAIHTO    15 182,15 e

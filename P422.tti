@@ -3,7 +3,7 @@ PN,42201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 1/2
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 1/3
 OL,2,K
 OL,3,CHimos
 OL,4,GL{nsikeskuksentie 11, 42100 J{ms{
@@ -19,37 +19,64 @@ OL,13,FRinteetG2
 OL,14,FHissitG3
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CLaajis
-OL,18,GLaajavuorentie 15, 40740 Jyv{skyl{
+OL,17,CKoli
+OL,18,GRantatie 27, 83960 Koli
 OL,19,Fp{ivitettyG19.12.
-OL,20,FRinteetG3
-OL,21,FHissitG4
-OL,22,FLatuja aukiG2 km
+OL,20,FRinteetG2
+OL,21,FHissitG2
+OL,22,FLatuja aukiG0 km
 OL,23,K
 PN,42202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 2/2
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 2/3
 OL,2,K
-OL,3,CMustavaara
-OL,4,GSelkientie 69, 82110 Hein{vaara
-OL,5,Fp{ivitettyG17.12.
+OL,3,CLaajis
+OL,4,GLaajavuorentie 15, 40740 Jyv{skyl{
+OL,5,Fp{ivitettyG19.12.
 OL,6,FRinteetG3
-OL,7,FHissitG3
-OL,8,FLatuja aukiG0 km
+OL,7,FHissitG4
+OL,8,FLatuja aukiG2 km
 OL,9,K
-OL,10,CRiihivuori
-OL,11,GRiihivuorentie 313, 40950 Muurame
-OL,12,Fp{ivitettyG19.12.
-OL,13,FRinteetG4
+OL,10,CMustavaara
+OL,11,GSelkientie 69, 82110 Hein{vaara
+OL,12,Fp{ivitettyG17.12.
+OL,13,FRinteetG3
 OL,14,FHissitG3
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CTahko
-OL,18,GTahkolaaksontie 1, 73310 Tahkovuori
+OL,17,CRiihivuori
+OL,18,GRiihivuorentie 313, 40950 Muurame
 OL,19,Fp{ivitettyG19.12.
-OL,20,FRinteetG3
-OL,21,FHissitG6
-OL,22,FLatuja aukiG11 km
+OL,20,FRinteetG4
+OL,21,FHissitG3
+OL,22,FLatuja aukiG0 km
+OL,23,K
+PN,42203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 3/3
+OL,2,K
+OL,3,CTahko
+OL,4,GTahkolaaksontie 1, 73310 Tahkovuori
+OL,5,Fp{ivitettyG19.12.
+OL,6,FRinteetG3
+OL,7,FHissitG6
+OL,8,FLatuja aukiG11 km
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K

@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
-OL,2,D]GTV2     G]D    Lauantai 19.12.
-OL,3,T#########^W############################
-OL,4, 10.43GMaailman kauneimmat junareititBA
-OL,5,      C>353
-OL,6, 11.26GMaailman kauneimmat junareititBA
-OL,7,      C>353
-OL,8, 12.10GMaailman kauneimmat junareititBA
-OL,9,      C>353
-OL,10, 12.53GMaailman kauneimmat junareititBA
-OL,11,      C>353
-OL,12, 13.40GTarinoita tuntureiltaG(S)ETBA
-OL,13,      C>353
-OL,14, 13.45GJ{rvihylkeiden j{ljill{ETBAC>353
-OL,15, 15.00GPoliisiopiskelijatG(7)ETBAC>353
-OL,16, 15.30GYhdysvaltojen mahtava etel{BA
-OL,17,      C>353
-OL,18, 16.20GMenestyj{: LillbackaETBAC>353
-OL,19, 16.47GLakeuden vuosi: Suomen hienoimmat
-OL,20,      GlakeudetETC>353
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Lauantai 19.12.
 OL,3,T#########^W############################
 OL,4, 16.55GM{kihypyn maailmancup, miesten
@@ -51,5 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

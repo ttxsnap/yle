@@ -48,10 +48,10 @@ OL,15,FLatuja aukiG3 km
 OL,16,K
 OL,17,CPyh{
 OL,18,GKultakeronkatu 21, 98530 Pyh{tunturi
-OL,19,Fp{ivitettyG16.12.
+OL,19,Fp{ivitettyG19.12.
 OL,20,FRinteetG5
 OL,21,FHissitG5
-OL,22,FLatuja aukiG14 km
+OL,22,FLatuja aukiG85 km
 OL,23,K
 PN,42103
 SC,0003
@@ -88,7 +88,7 @@ OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 4/5
 OL,2,K
 OL,3,CSalla
 OL,4,GRevontulentie 7, 98900 Salla
-OL,5,Fp{ivitettyG17.12.
+OL,5,Fp{ivitettyG19.12.
 OL,6,FRinteetG3
 OL,7,FHissitG3
 OL,8,FLatuja aukiG0 km
@@ -100,12 +100,12 @@ OL,13,FRinteetG3
 OL,14,FHissitG2
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CVuokatti
-OL,18,GVeikontie 3, 88610 Vuokatti
+OL,17,CUkkohalla
+OL,18,GUkkohallantie 19, 89400 Hyrynsalmi
 OL,19,Fp{ivitettyG19.12.
-OL,20,FRinteetG5
-OL,21,FHissitG5
-OL,22,FLatuja aukiG6 km
+OL,20,FRinteetG4
+OL,21,FHissitG2
+OL,22,FLatuja aukiG2 km
 OL,23,K
 PN,42105
 SC,0005
@@ -113,19 +113,19 @@ PS,8140
 CT,8,T
 OL,1,D]GRINNETIEDOT POHJOIS-SUOMI      G 5/5
 OL,2,K
-OL,3,CYll{s
-OL,4,GIso-Yll{ksentie 44, 95980 Yll{sj{rvi, T
+OL,3,CVuokatti
+OL,4,GVeikontie 3, 88610 Vuokatti
 OL,5,Fp{ivitettyG19.12.
-OL,6,FRinteetG15
-OL,7,FHissitG14
-OL,8,FLatuja aukiG36 km
+OL,6,FRinteetG5
+OL,7,FHissitG5
+OL,8,FLatuja aukiG6 km
 OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,10,CYll{s
+OL,11,GIso-Yll{ksentie 44, 95980 Yll{sj{rvi, T
+OL,12,Fp{ivitettyG19.12.
+OL,13,FRinteetG15
+OL,14,FHissitG14
+OL,15,FLatuja aukiG36 km
 OL,16,K
 OL,17,K
 OL,18,K

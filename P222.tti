@@ -3,25 +3,25 @@ PN,22201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 1/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 1/6
 OL,2,T#######################################
-OL,3, Jukurit - Jokerit B   4-5 (1-5,1-0,2-0)
+OL,3, HPK     - HIFK    G20.00G1-0
 OL,4,K
-OL,5,F03.31F0-1 Forslund (Lucas,Tuulola) yv
-OL,6,F03.44F0-2 Nalli (Henriksson)
-OL,7,F07.34F0-3 Mcgregor (H{nnik{inen)
-OL,8,B09.11B1-3 Koponen (Sustr,Olsen)
-OL,9,F11.59F1-4 Caito (Nalli,Tuulola)
-OL,10,F13.46F1-5 Mcgregor (Elorinne,Pulli)
-OL,11,B28.56B2-5 Olofsson (Tammela,Sj|din) yv
-OL,12,B44.57B3-5 Sj|din (Olofsson,Lintuniemi)
-OL,13,B59.37B4-5 Ford (Hayhurst,Lintuniemi) yv
+OL,5,B08.30B1-0 Tedenby (Andzans)
+OL,6,K
+OL,7,GMaalivahdit
+OL,8,BSaarinen           7+ 0+ 0 = 7
+OL,9,FAlnefelt          10+ 0+ 0 = 10
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,GMaalivahdit       Yleis|{: 3439
-OL,16,BMyrenberg          7+ 7+ 5 = 19
-OL,17,BHerpin             3+ 0+ 0 = 3
-OL,18,FEriksson ek        1+ 0+ 0 = 1
-OL,19,FKarhunen           3+ 9+11 = 23
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -30,17 +30,17 @@ PN,22202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 2/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 2/6
 OL,2,T#######################################
-OL,3, JYP     - [ss{t   B   3-0 (0-0,1-0,2-0)
+OL,3, KalPa   - Tappara G20.00G0-1
 OL,4,K
-OL,5,B23.26B1-0 Torgersson (Lassila,Peson) yv
-OL,6,B44.55B2-0 Bourque (M{kinen,Newkirk)
-OL,7,B59.07B3-0 True (Pesonen) tm
-OL,8,K
-OL,9,GMaalivahdit       Yleis|{: 2609
-OL,10,BSet{nen            7+ 6+ 9 = 22
-OL,11,FTaponen            9+11+ 9 = 29
+OL,5,F04.12F0-1 Blichfeld (Rautiainen,Pul) yv
+OL,6,K
+OL,7,GMaalivahdit
+OL,8,BKorhonen           8+ 0+ 0 = 8
+OL,9,FHeljanko           6+ 0+ 0 = 6
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -57,17 +57,17 @@ PN,22203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 3/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 3/6
 OL,2,T#######################################
-OL,3, Pelicans- TPS     B   2-1 (2-0,0-1,0-0)
+OL,3, KooKoo  - PelicansG21.00G2-0
 OL,4,K
-OL,5,B13.36B1-0 Stapley (Dudas,H{kkil{) tv
-OL,6,B16.00B2-0 Lind (Batna,H{kkil{) yv
-OL,7,F23.30F2-1 Munkki (Koivu)
-OL,8,K
-OL,9,GMaalivahdit       Yleis|{: 2712
-OL,10,BBartosak           3+ 7+ 8 = 18
-OL,11,FM{kiniemi          6+11+ 3 = 20
+OL,5,B04.40B1-0 Rooba (Pakaslahti,Meskanen)
+OL,6,B21.00B2-0 Siikonen (Rooba,Meskanen) yv
+OL,7,K
+OL,8,GMaalivahdit
+OL,9,BRandelin           2+ 0+ 0 = 2
+OL,10,FOlkinuora          1+ 1+ 0 = 2
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -84,18 +84,18 @@ PN,22204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 4/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 4/6
 OL,2,T#######################################
-OL,3, SaiPa   - HPK     B   4-0 (0-0,2-0,2-0)
+OL,3, Lukko   - Ilves   G20.00G0-1
 OL,4,K
-OL,5,B24.28B1-0 Perttu (Palmu,Kramer) yv
-OL,6,B38.22B2-0 Emanuelsson (Zabaneh,Kramer)
-OL,7,B48.36B3-0 Niinisaari (Klintrup,Hokkane)
-OL,8,B51.12B4-0 Perttu (Palmu,Kramer)
-OL,9,K
-OL,10,GMaalivahdit       Yleis|{: 3179
-OL,11,BGrigals            6+ 7+ 4 = 17
-OL,12,FCrespin            8+ 6+ 7 = 21
+OL,5,F04.17F0-1 Haatanen (Engberg,Niskanen)
+OL,6,K
+OL,7,GMaalivahdit
+OL,8,BSalonen            5+ 0+ 0 = 5
+OL,9,FArmalis            5+ 0+ 0 = 5
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -111,23 +111,23 @@ PN,22205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 5/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 5/6
 OL,2,T#######################################
-OL,3, HIFK    - Lukko   B   5-4 (2-0,1-1,2-3)
+OL,3, Sport   - K{rp{t  G20.00G0-0
 OL,4,K
-OL,5,B04.50B1-0 Repo (Ahlroth,Leschyshyn)
-OL,6,B13.35B2-0 Sinivuori (Ranta,Puutio)
-OL,7,F21.52F2-1 Krannila (Tukiainen,Liedes)
-OL,8,B36.37B3-1 Melart (Huuhtanen,Ojantakane)
-OL,9,F40.33F3-2 Stenqvist (Sepp{l{,An Saarel)
-OL,10,B43.06B4-2 Huuhtanen (Puutio,M{kiaho)
-OL,11,F43.29F4-3 Beaucage (Liedes,Tukiainen)
-OL,12,B46.56B5-3 Ahlroth (Liukas,Repo)
-OL,13,F51.46F5-4 Al Saarela (V{lil{,Tuuva) yv
+OL,5,K
+OL,6,GMaalivahdit
+OL,7,BH{rk|nen           9+ 0+ 0 = 9
+OL,8,FRubin             15+ 0+ 0 = 15
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,GMaalivahdit       Yleis|{: 7952
-OL,16,BV{yrynen          11+13+10 = 34
-OL,17,FRaanta             8+ 6+ 3 = 17
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
@@ -138,17 +138,17 @@ PN,22206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 18.12. G 6/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 6/6
 OL,2,T#######################################
-OL,3, Tappara - KalPa   Bja 1-2 (0-1,0-0,1-0)
+OL,3, [ss{t   - K-Espoo G20.00G1-1
 OL,4,K
-OL,5,F16.39F0-1 Lyytinen (Hartikainen,Pii) yv
-OL,6,B42.42B1-1 Strandell (Sallinen)
-OL,7,E61.52F1-2 Ketola (Piitulainen,Kombe) ja
-OL,8,K
-OL,9,GMaalivahdit       Yleis|{: 6796
-OL,10,BHeljanko          12+ 6+ 4+ 0 = 22
-OL,11,FLekkas             5+12+ 3+ 3 = 23
+OL,5,B13.35B1-0 Juhola (Olofsson,Kostilai) sr
+OL,6,F14.36F1-1 V{is{nen rl
+OL,7,K
+OL,8,GMaalivahdit
+OL,9,BTaponen            9+ 0+ 0 = 9
+OL,10,FRajaniemi         11+ 0+ 0 = 11
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K

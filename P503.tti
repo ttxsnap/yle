@@ -3,7 +3,35 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 1/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 1/5
+OL,2,K
+OL,3,BTy|ntekij{ putosi kuolemaan
+OL,4,Bturvavaljaista huolimatta -
+OL,5,Bviranomainen tarkastaa Parolan ty|maan
+OL,6,GTy|suojeluviranomainen tarkastaa
+OL,7,GParolan ty|maan ensi viikolla kuolemaan
+OL,8,Gjohtaneen tapaturman j{lkeen.
+OL,9,GTy|ntekij{ putosi perjantaina katolta
+OL,10,Gja kuoli.
+OL,11,FTy|suojeluviranomainen tekee
+OL,12,Fkiireellisen tarkastuksen Parolan
+OL,13,Fty|maalle, jossa tapahtui kuolemaan
+OL,14,Fjohtanut ty|tapaturma.
+OL,15,GPerjantaina ty|ntekij{ putosi noin
+OL,16,Gkymmenen metrin matkan katolta ja
+OL,17,Gmenehtyi Parolan yhteiskoulun
+OL,18,Grakennusty|maalla Hattulassa. Miehell{
+OL,19,Goli tapaturmahetkell{ yll{{n
+OL,20,Gturvavaljaat. Kyseess{ oli
+OL,21,Galiurakoitsijan ty|ntekij{.
+OL,22,K
+OL,23,K
+OL,26,@ldM[Oh
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          PERJANTAI  G 2/5
 OL,2,K
 OL,3,BYlen tiedot: Parolan
 OL,4,Bonnettomuusty|maalla ollut toistuvia
@@ -26,11 +54,11 @@ OL,20,Gtapahtumia ty|tapaturmana ja selvitt{{
 OL,21,Gk|yden kytkemiseen liittyvi{ seikkoja.
 OL,22,FKyse ei t{m{n hetken tietojen mukaan
 OL,23,Fole rikostutkinnasta, kertoo poliisi.
-PN,50302
-SC,0002
+PN,50303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 2/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 3/5
 OL,2,K
 OL,3,BLautakunta torppasi datakeskushankkeen
 OL,4,BRiihim{ell{ - asutuksen l{heisyys
@@ -54,11 +82,11 @@ OL,21,Gyhti| olisi selvitt{nyt, voiko se
 OL,22,Gtoteuttaa hankkeensa tontille.
 OL,23,K
 OL,26,@ldFMOhydGOOh
-PN,50303
-SC,0003
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 3/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 4/5
 OL,2,K
 OL,3,BTy|ntekij{ putosi katolta ja kuoli
 OL,4,Bkoulun rakennusty|maalla Parolassa -
@@ -82,11 +110,11 @@ OL,21,G- Iso, valitettava tapaus.
 OL,22,K
 OL,23,K
 OL,26,@lDRdOh}d@AOh
-PN,50304
-SC,0004
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 4/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BP{{radan junaliikenteess{ muutaman
 OL,4,Bminuutin viiveit{ - VR:lle kuulumaton
@@ -110,31 +138,3 @@ OL,21,Fjunalle tulee noin 35 minuutin
 OL,22,Fmy|h{styminen.
 OL,23,K
 OL,26,@ldISOh
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          TORSTAI    G 5/5
-OL,2,K
-OL,3,BOpettajilla on ymp{rivuotinen
-OL,4,Bjouluvessa H{meenlinnassa - koristeista
-OL,5,Bei luovuta edes kes{ll{
-OL,6,GJoulun odotus voi olla ty|paikan
-OL,7,Gyhteinen juttu. H{meenlinnassa Ortelan
-OL,8,Gkoulussa soi jouluvessa ja sairaalan
-OL,9,Gbioanalyytikko kirjoitti
-OL,10,Gty|kavereilleen dekkarin.
-OL,11,FH{meenlinnassa Ortelan koulun
-OL,12,Fopettajainhuoneen sein{n takaa kuuluu
-OL,13,Fvaimeaa musiikkia. Sein{n takana on
-OL,14,Fhenkil|kunnan vessa, jossa on
-OL,15,Fymp{rivuotinen joulukoristelu. Siell{
-OL,16,Fsoi jouluradio.
-OL,17,GJouluvessan valot sytytet{{n ja
-OL,18,Gjouluradio avataan juhlallisin menoin
-OL,19,Gjo marraskuun ensimm{isen{ p{iv{n{.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldM[Oh

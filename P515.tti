@@ -3,7 +3,35 @@ PN,51501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 1/5
+OL,1,D]GP{ij{t-H{me         LAUANTAI   G 1/5
+OL,2,K
+OL,3,BAuto suistui tielt{ Asikkalassa -
+OL,4,Bs{hk|pylv{s katkesi, kuljettaja
+OL,5,Bloukkaantui liev{sti
+OL,6,GHenkil|auto ajautui ulos tielt{
+OL,7,GAsikkalassa lauantaina iltap{iv{ll{.
+OL,8,GKuljettaja selvisi lievin vammoin,
+OL,9,Gmutta rys{yksess{ katkesi s{hk|pylv{s.
+OL,10,FHenkil|auto suistui tielt{ Asikkalassa
+OL,11,Flauantaina iltap{iv{ll{.
+OL,12,FOnnettomuudessa katkesi s{hk|pylv{s,
+OL,13,Fmutta kuljettaja selvisi rys{yksest{
+OL,14,Flievin vammoin.
+OL,15,GAutossa ei ollut kuljettajan lis{ksi
+OL,16,Gmuita, ja h{n p{{si poistumaan itse
+OL,17,Gulos autosta.
+OL,18,FVaikka henkil|vahingot j{iv{t lieviksi,
+OL,19,Fajoneuvo vaurioitui onnettomuudessa
+OL,20,Fpahoin.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kdPaOh
+PN,51502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 2/5
 OL,2,K
 OL,3,BEnsi vuonna Lahdessa noin 50 lasta saa
 OL,4,Bel{m{{ns{ kasvattajan ja harrastuksen
@@ -26,11 +54,11 @@ OL,20,Fharrastuksessa valmentajana, joka
 OL,21,Fauttaa kotona, koulussa ja nuoren
 OL,22,Fel{m{ss{ yleens{.
 OL,23,K
-PN,51502
-SC,0002
+PN,51503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 2/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BNordic Ren-Gas hakee rakennuslupaa
 OL,4,Bvetylaitokselle Lahdessa - yhti|n
@@ -54,11 +82,11 @@ OL,21,Fs{hk|verkkoliittym{n saaminen, Kujala
 OL,22,Fsanoo.
 OL,23,K
 OL,26,@lDMZOhzd@AOh
-PN,51503
-SC,0003
+PN,51504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 3/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 4/5
 OL,2,K
 OL,3,BVanhojen ostareiden purkubuumi jatkuu:
 OL,4,BLahti sallii 60-luvun ostoskeskuksen
@@ -81,11 +109,11 @@ OL,20,F60-luvulla rakennetun ostoskeskuksen
 OL,21,Fkohtalo on ollut jo pitk{{n ep{varma,
 OL,22,Fmutta nyt sen purku n{ytt{{
 OL,23,Ftodenn{k|iselt{.
-PN,51504
-SC,0004
+PN,51505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 4/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPeltosen suksitehdas Heinolassa siirtyy
 OL,4,Buudelle omistajalle
@@ -106,32 +134,5 @@ OL,18,Gsopineet, ett{ Rapala VMC:n kaikki
 OL,19,Gmaastohiihtoliiketoimintaan liittyv{t
 OL,20,Gomaisuuser{t ja liiketoiminta
 OL,21,Gsiirret{{n uudelle yhti|lle.
-OL,22,K
-OL,23,K
-PN,51505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKoskisen Oyj irtisanoo 27 henkil|{
-OL,4,GIrtisanomisten taustalla on
-OL,5,Gkustannusten nousu ja ep{varma
-OL,6,Gty|tilanne. Alun perin vaarassa oli 40
-OL,7,Gty|paikkaa.
-OL,8,FPuutuoteyhti| Koskisen irtisanoo 27
-OL,9,Fihmist{. Marraskuussa k{ynnistetyt
-OL,10,Fmuutosneuvottelut koskivat yhteens{ 800
-OL,11,Fhenkil|{. Muutosneuvotteluiden alussa
-OL,12,Fyhti| arvioi, ett{ ty|paikkojen m{{r{
-OL,13,Fvoisi v{henty{ nelj{ll{kymmenell{.
-OL,14,G12 henkil|lle l|ydettiin muita t|it{ ja
-OL,15,Gniiden lis{ksi kuuden ihmisen
-OL,16,Gty|teht{v{t muuttuvat olleellisesti.
-OL,17,GLis{ksi yhti| varautuu mahdollisiin
-OL,18,Glomautuksiin ensi vuonna.
-OL,19,FKoskisen muutosneuvotteluiden taustalla
-OL,20,Fon talouden ep{varma tilanne ja
-OL,21,Fkustannusten nousu.
 OL,22,K
 OL,23,K

@@ -6,27 +6,26 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/2
 OL,2,C]A    Fem  A]C   Lauantai 19.12.
 OL,3,S##########^Q###########################
-OL,4, 10.13GP} sp}retBAC>359
-OL,5, 11.12GHemmalive jouluBAC>359
-OL,6, 11.30GS|ren Vesterin puutarha - Hauskaa
-OL,7,      Gjoulua!BAC>359
-OL,8, 12.00GLa Promesa - Salaisuuksien
-OL,9,      Gkartano (12)G(12)BAC>359
-OL,10, 12.55GLa Promesa - Salaisuuksien
-OL,11,      Gkartano (12)G(7)BAC>359
-OL,12, 13.47GLa Promesa - Salaisuuksien
-OL,13,      Gkartano (12)G(7)BAC>359
-OL,14, 14.50GLa Promesa - Salaisuuksien
-OL,15,      Gkartano (12)G(7)BAC>359
-OL,16, 15.47GLa Promesa - Salaisuuksien
-OL,17,      Gkartano (12)G(7)BAC>359
-OL,18, 16.45GY| autiolla vuorella ja
-OL,19,      GSibeliuksen laulujaBAC>359
-OL,20, 17.24GKansan teko{lyBAC>359
-OL,21, 17.53GStr|ms|n joulukalenteriBAC>359
+OL,4, 16.45GY| autiolla vuorella ja
+OL,5,      GSibeliuksen laulujaBAC>359
+OL,6, 17.24GKansan teko{lyBAC>359
+OL,7, 17.53GStr|ms|n joulukalenteriBAC>359
+OL,8, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,9, 18.00GBUU-klubbenBA
+OL,10, 18.20GKl|suksen joulukalenteriG(S)BA
+OL,11, 18.25GTyra-pennun seikkailutG(S)BA
+OL,12, 18.30GAikamatka 2G(7)BA
+OL,13, 19.00GMetten jouluC>360
+OL,14, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,15, 19.39GSportnyttFA
+OL,16, 19.50GLivet - suomenruotsalaisia
+OL,17,      GtarinoitaBAC>356
+OL,18, 20.00GMuotihaasteETBAC>360
+OL,19, 20.27GMuotihaasteETBAC>360
+OL,20, 21.00GKino Klassikko: VaihtokaupatG(7)
+OL,21,      FAC>360 &358
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@nDDHo|
 PN,30502
 SC,0002
 PS,8140
@@ -34,22 +33,22 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Lauantai 19.12.
 OL,3,R##########^W###########################
-OL,4, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,5, 18.00GBUU-klubbenBA
-OL,6, 18.20GKl|suksen joulukalenteriG(S)BA
-OL,7, 18.25GTyra-pennun seikkailutG(S)BA
-OL,8, 18.30GAikamatka 2G(7)BA
-OL,9, 19.00GMetten jouluC>360
-OL,10, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,11, 19.39GSportnyttFA
-OL,12, 19.50GLivet - suomenruotsalaisia
-OL,13,      GtarinoitaBAC>356
-OL,14, 20.00GMuotihaasteETBAC>360
-OL,15, 20.27GMuotihaasteETBAC>360
-OL,16, 21.00GKino Klassikko: VaihtokaupatG(7)
-OL,17,      FAC>360 &358
-OL,18, 22.51GUusi Kino: UnderdogG(7)ETBAC>360
-OL,19, 23.25GQuincy Jones, musiikkimiesBAC>360
+OL,4, 19.39GSportnyttFA
+OL,5, 19.50GLivet - suomenruotsalaisia
+OL,6,      GtarinoitaBAC>356
+OL,7, 20.00GMuotihaasteETBAC>360
+OL,8, 20.27GMuotihaasteETBAC>360
+OL,9, 21.00GKino Klassikko: VaihtokaupatG(7)
+OL,10,      FAC>360 &358
+OL,11, 22.51GUusi Kino: UnderdogG(7)ETBAC>360
+OL,12, 23.25GQuincy Jones, musiikkimiesBAC>360
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

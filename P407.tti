@@ -3,28 +3,28 @@ PN,40700
 SC,0000
 PS,8140
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk ennuste
-OL,2,Tj5$D]G19.12. klo 11.45  selitteet s.419
+OL,2,Tj5$D]G19.12. klo 17.45  selitteet s.419
 OL,3,T*/%Cklo 15    SU        MA        TI
-OL,4,GHelsinki   +4vs  S3  +4vs SW4  +3pi NW2
-OL,5,GHki-Vanta  +3vs  S2  +2vs  S2  +1pi  W1
-OL,6,BJoensuu    +0rs SE4  +1vs SE3  +0pi SW1
-OL,7,BJyv{skyl{  +0Ls SE2  +0Ls  E2  +0pi SW1
-OL,8,GKajaani    -1pi SE2  +0pi SE3  +0pi SW2
+OL,4,GHelsinki   +4pi  S3  +4vs  S4  +3pi NW2
+OL,5,GHki-Vanta  +3vs SE2  +3vs SE2  +1pi  W1
+OL,6,BJoensuu    +0Ls SE3  +1pi SE3  +0pi SW1
+OL,7,BJyv{skyl{  +0Ls SE2  +0Ls SE2  +0pi SW1
+OL,8,GKajaani    -1pi SE3  +0pi SE2  +0pi SW2
 OL,9,GKokkola    -1pi SE2  +1pi  S3  +0pi  S2
 OL,10,BKuopio     -1Ls SE3  +0pi SE2  +1pi SW1
-OL,11,BKuusamo    -4Ls  S3  -2pi  S3  -1pi  W2
-OL,12,GLahti      +1rs SE2  +1vs SE3  +1pi  W1
-OL,13,GLappeenra  +1pi SE3  +1vs SE3  +1pi  W1
-OL,14,BMikkeli    +0Ls SE3  +1vs SE2  +1pi  W1
-OL,15,BOulu       -1Ls SE3  +1pi  S4  +0pi SW2
-OL,16,GPori       +1vs  E2  +1vs SE2  +1pi  S1
-OL,17,GRovaniemi  -2pi SE2  -1pi  S3  -3pi  N1
-OL,18,BSein{joki  +0Ls SE2  +1vs SE2  +0pi SW2
-OL,19,BSodankyl{  -3pi  S4  -2pi  S4  -6pi  W2
-OL,20,GTampere    +1vs SE4  +1vs  E2  +1pi  S1
-OL,21,GTurku      +4vs  S2  +3vs SE2  +1pi  S1
+OL,11,BKuusamo    -4pi  S2  -3vs  S3  -1pi  W2
+OL,12,GLahti      +1vs SE2  +2vs SE3  +1pi  W1
+OL,13,GLappeenra  +0rs SE3  +1vs SE3  +1pi  W1
+OL,14,BMikkeli    +0Ls SE2  +0rs SE2  +1pi  W1
+OL,15,BOulu       -1Ls SE3  +0pi SE4  +0pi SW2
+OL,16,GPori       +1pi  E2  +1vs SE2  +1pi  S1
+OL,17,GRovaniemi  -2pi SE2  -1pi  S2  -3pi  N1
+OL,18,BSein{joki  +0pi SE1  +1pi SE2  +0pi SW2
+OL,19,BSodankyl{  -3pi  S4  -2pi  S3  -6pi  W2
+OL,20,GTampere    +1pi SE4  +2vs  E3  +1pi  S1
+OL,21,GTurku      +4pi SE3  +4vs  E2  +1pi  S1
 OL,22,BUtsjoki    -1pi SW6  -1pi  S6  -6se SW4
-OL,23,BVaasa      +0pi SE2  +1vs SE2  +0pi  S2
+OL,23,BVaasa      +0pi  E2  +1pi SE2  +0pi  S2
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

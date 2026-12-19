@@ -7,19 +7,19 @@ OL,1,B]DK[SIPALLO ]GMIESTEN LIIGA      G 1/4
 OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
-OL,5,GHIFK          13 11  1  1 486-363 23
-OL,6,GBK-46         13 10  1  2 415-341 21
+OL,5,GHIFK          14 12  1  1 520-386 25
+OL,6,GBK-46         14 11  1  2 458-364 23
 OL,7,FCocks         14 10  0  4 489-412 20
-OL,8,FDicken        13  8  1  4 372-369 17
+OL,8,FDicken        14  8  1  5 395-400 17
 OL,9,FGrIFK         14  5  0  9 397-410 10
-OL,10,FSIF           13  4  0  9 322-395  8
-OL,11,GEIF           13  3  1  9 383-417  7
-OL,12,G]IFK          13  0  0 13 332-489  0
+OL,10,FEIF           14  4  1  9 414-440  9
+OL,11,GSIF           14  4  0 10 345-429  8
+OL,12,G]IFK          14  0  0 14 355-532  0
 OL,13,K
 OL,14,Bla 19.12.
-OL,15,GEIF          - Dicken       Fklo 12.30
-OL,16,GSIF          - HIFK         Fklo 16.00
-OL,17,GBK-46        - ]IFK         Fklo 16.00
+OL,15,GEIF          - Dicken       B31-23
+OL,16,GSIF          - HIFK         B23-34
+OL,17,GBK-46        - ]IFK         B43-23
 OL,18,Bke 13.1.2027
 OL,19,GEIF          - HIFK         Fklo 18.30
 OL,20,GGrIFK        - Cocks        Fklo 19.00
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,B]DK[SIPALLO ]GMIESTEN LIIGA      G 2/4
 OL,2,K
-OL,3,BMAALIP\RSSI 16.12.
+OL,3,BMAALIP\RSSI 19.12.
 OL,4,K
 OL,5,GTeemu Tamminen       FCocks     B113
-OL,6,GRui Rolo             FDicken    B104
-OL,7,GChristian Cosmo      FHIFK      B100
-OL,8,GSebastian S{kkinen   FBK-46     B 85
-OL,9,GJan Bolehovsky       FEIF       B 83
-OL,10,GJooa Knaapinen       FHIFK      B 81
-OL,11,GSebastian Hernelahti F]IFK      B 71
-OL,12,GLiam Hagman          FEIF       B 68
-OL,13,GTopias Laine         FGrIFK     B 68
-OL,14,K
-OL,15,BMaalivahdit            O    T   P  %
-OL,16,GPedersen      F      G13  143 266 35
-OL,17,GParvinen      F      G13  136 266 34
-OL,18,GUkkonen       F      G13  125 193 39
-OL,19,GSj|str|m      F      G11  121 255 32
-OL,20,GHeinonen      F      G12  118 181 39
-OL,21,GMalassu       F      G11   79 165 32
+OL,6,GChristian Cosmo      FHIFK      B110
+OL,7,GRui Rolo             FDicken    B107
+OL,8,GSebastian S{kkinen   FBK-46     B 89
+OL,9,GJan Bolehovsky       FEIF       B 88
+OL,10,GJooa Knaapinen       FHIFK      B 84
+OL,11,GSebastian Hernelahti F]IFK      B 76
+OL,12,K
+OL,13,BMaalivahdit            O    T   P  %
+OL,14,GPedersen      F      G13  143 266 35
+OL,15,GSj|str|m      F      G12  139 277 33
+OL,16,GParvinen      F      G14  137 276 33
+OL,17,GUkkonen       F      G14  132 212 38
+OL,18,GHeinonen      F      G12  118 181 39
+OL,19,GMalassu       F      G12   82 182 31
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,26003
@@ -63,15 +63,15 @@ OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,GHIFK          12 12  0  0 430-275 24
 OL,6,GGrIFK         12  8  1  3 352-295 17
-OL,7,FAtlas         12  7  0  5 327-307 14
-OL,8,FCocks         11  7  0  4 317-299 14
-OL,9,FDicken        11  6  1  4 359-282 13
+OL,7,FCocks         12  8  0  4 347-324 16
+OL,8,FAtlas         12  7  0  5 327-307 14
+OL,9,FDicken        12  6  1  5 384-312 13
 OL,10,FPIF           12  3  0  9 282-414  6
 OL,11,GSIF           12  2  0 10 259-361  4
 OL,12,GBK-46         12  1  0 11 241-334  2
 OL,13,K
 OL,14,Bla 19.12.
-OL,15,GDicken       - Cocks        Fklo 15.45
+OL,15,GDicken       - Cocks        B25-30
 OL,16,Bla 9.1.2027
 OL,17,GAtlas        - HIFK         Fklo 15.30
 OL,18,GCocks        - BK-46        Fklo 16.00
@@ -86,24 +86,24 @@ PS,8140
 CT,8,T
 OL,1,B]DK[SIPALLO ]GNAISTEN LIIGA      G 4/4
 OL,2,K
-OL,3,BMAALIP\RSSI 18.12.
+OL,3,BMAALIP\RSSI 19.12.
 OL,4,K
 OL,5,GElla Holopainen      FHIFK      B 89
 OL,6,GStefani Petrova      FSIF       B 89
 OL,7,GKira H{rk|nen        FHIFK      B 84
 OL,8,GAstrid Stubb         FPIF       B 77
-OL,9,GMatilda Peitsaro     FDicken    B 68
-OL,10,GAminata Doucoure     FCocks     B 65
+OL,9,GAminata Doucoure     FCocks     B 75
+OL,10,GMatilda Peitsaro     FDicken    B 71
 OL,11,GLiisa Holopainen     FAtlas     B 60
 OL,12,GMariela L|nnqvist    FAtlas     B 58
-OL,13,GAndjela Petrovic     FSIF       B 56
-OL,14,K
-OL,15,BMaalivahdit            O    T   P  %
-OL,16,GKosonen       F      G11  119 187 39
-OL,17,GNarkiniemi    F      G12  118 205 37
-OL,18,GTerlinden     F      G11  101 196 34
-OL,19,GOlsson        F      G 9  100 123 45
-OL,20,GFr|jd|        F      G11   97 237 29
-OL,21,GErhovaara     F      G 9   88 121 42
+OL,13,K
+OL,14,BMaalivahdit            O    T   P  %
+OL,15,GKosonen       F      G11  119 187 39
+OL,16,GNarkiniemi    F      G12  118 205 37
+OL,17,GTerlinden     F      G11  101 196 34
+OL,18,GOlsson        F      G 9  100 123 45
+OL,19,GFr|jd|        F      G11   97 237 29
+OL,20,GErhovaara     F      G 9   88 121 42
+OL,21,K
 OL,22,K
 OL,23,K
