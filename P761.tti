@@ -5,23 +5,23 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 19.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GEtt nederb|rdsomr}de |ver landets s|dra
-OL,7,Gdel r|r sig mot norr sm}ningom. Det
-OL,8,Gf|rekommer l{tt sn|fall eller n}got
-OL,9,Gunderkylt duggregn ocks} i Lappland.
+OL,6,GI en stor del av landet {r det molnigt
+OL,7,Goch det f|rekommer tidvis sn|fall,
+OL,8,Gsn|blandat regn eller regn, lokalt {ven
+OL,9,Gunderkylt duggregn.
 OL,10,K
-OL,11,FUtsikterna fram till i morgon kv{ll:G
+OL,11,FUtsikterna fram till i morgon bitti:G
 OL,12,K
 OL,13,FI landets s|dra del:G
-OL,14,GMulet och s|derifr}n regn, sn|blandat
-OL,15,Gregn eller sn|fall. Fr}n p} morgonen
-OL,16,Gmest regn. Temperaturen {r mest 0...+5
-OL,17,Ggrader, mildast i sydv{stra sk{rg}rden.
-OL,18,GSvag eller m}ttlig sydostlig vind.
-OL,19,K
+OL,14,GMulet, lokalt ocks} dis eller dimma.
+OL,15,GTidvis regn eller duggregn, i norr
+OL,16,Glokalt ocks} sn|blandat regn. I natt
+OL,17,Gtillf{lligt mest uppeh}ll. Temperaturen
+OL,18,G{r 0...+5 grader. Svag eller m}ttlig
+OL,19,Gsydlig till sydostlig vind.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 19.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FI landets mellersta del:G
-OL,7,GMulet och s|derifr}n sn|fall eller
-OL,8,Gsn|blandat regn. P} dagen m|jligen
-OL,9,Gocks} underkylt duggregn. Temperaturen
-OL,10,G{r mest +1...-3 grader. Svag eller
-OL,11,Gm}ttlig sydostlig vind.
-OL,12,K
-OL,13,FI landets norra del:G
-OL,14,GMulet och lokalt l{tt sn|fall eller
-OL,15,Gunderkylt duggregn. Temperaturen {r
-OL,16,Gmest 0...-5 grader. Svag eller m}ttlig
-OL,17,Gvind omkring syd, i norr frisk och byig
-OL,18,Gvind.
-OL,19,K
-OL,20,K
-OL,21,K
+OL,7,GMulet och tidvis sn|fall eller
+OL,8,Gsn|blandat regn, lokalt {ven underkylt
+OL,9,Gduggregn. Senare s|derifr}n lokalt l{tt
+OL,10,Gregn eller duggregn samt dis eller
+OL,11,Gdimma. Temperaturen stiger s|derifr}n
+OL,12,Gtill mellan +2 och 0 grader. Svag eller
+OL,13,Gm}ttlig sydlig till sydostlig vind.
+OL,14,K
+OL,15,FI landets norra del:G
+OL,16,GMulet och lokalt l{tt sn|fall eller
+OL,17,Gunderkylt duggregn. Temperaturen {r
+OL,18,Gmest 0...-5 grader, fr}n i kv{ll i
+OL,19,Gs|der n}got h|gre. Svag eller m}ttlig
+OL,20,Gvind omkring syd, i norra Lappland {r
+OL,21,Gvinden lokalt frisk.
 OL,22,K
 OL,23,K
 PN,76103
@@ -59,15 +59,15 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 19.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GI landskapen Satakunta, Egentliga
 OL,7,GTavastland, P{ij{nne-Tavastland,
 OL,8,GKymmenedalen och Birkaland {r
-OL,9,Gtrottoarerna fr}n och med midnatten
-OL,10,Gmycket hala p} grund av ett tunt lager
-OL,11,Gvatten ovanp} isiga ytor.
+OL,9,Gtrottoarerna mycket hala p} grund av
+OL,10,Gett tunt lager vatten ovanp} isiga
+OL,11,Gytor.
 OL,12,K
 OL,13,CTrafikv{dret:G
 OL,14,GV{glaget {r d}ligt i landskapen

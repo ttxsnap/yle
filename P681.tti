@@ -1,9 +1,8 @@
 DE,Yle TV1 HD
-PN,68101
-SC,0001
+PN,68100
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]DESPANJAN LA LIGA      A]G19.12.G 1/2
+OL,1,C]DESPANJAN LA LIGA      A]G19.12.  1/1
 OL,2,K
 OL,3, Sevilla       - Santander    B4-0 (2-0)
 OL,4,FUre          14
@@ -20,37 +19,12 @@ OL,14,FOroz         05FRomero       08
 OL,15,ABoyomo   # 45+5FMikautadze   31
 OL,16,                FMikautadze   35
 OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,18, Barcelona     - Real SociedadB3-0 (2-0)
+OL,19,FRaphinha     01
+OL,20,FRaphinha     05
+OL,21,AMartin     # 38
+OL,22,FCancelo      51
 OL,23,K
+OL,24,
 OL,26,@rdJUrp
-PN,68102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]DESPANJAN LA LIGA      A]G19.12.G 2/2
-OL,2,K
-OL,3,Bklo 22.00
-OL,4,K
-OL,5, Barcelona     - Real SociedadF3-0 (2-0)
-OL,6,FRaphinha     01
-OL,7,FRaphinha     05
-OL,8,AMartin     # 38
-OL,9,FCancelo      51
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+FL,1FF,1FF,1FF,1FF,1FF,1FF

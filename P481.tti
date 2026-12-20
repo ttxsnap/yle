@@ -3,17 +3,17 @@ PN,48101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 14  Jalkapallo   G 1/13
-OL,2,FKertoimet 23.45,   vaihto          14 E
-OL,3,BBrighton    - Ipswich T
+OL,1,D]G    TULOSVETO 13  Jalkapallo   G 1/10
+OL,2,FKertoimet 05.45,   vaihto          44 E
+OL,3,BFiorentina  - Bologna
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1   5,39  1- 1   2,15  0- 4  10,78
-OL,6,G 3- 0  10,78               1- 4  10,78
-OL,7,G 3- 1  10,78
-OL,8,F 5- 0  10,78
-OL,9,G 5- 1  10,78
-OL,10,G 5- 3  10,78
-OL,11,K
+OL,5,G 3- 1   6,77  1- 1   1,35  0- 1  33,88
+OL,6,G 1- 0  33,88  0- 0  16,94  0- 3  33,88
+OL,7,G 2- 1  33,88  3- 3  33,88  0- 4  33,88
+OL,8,F 3- 0  33,88               1- 3  33,88
+OL,9,G 3- 2  33,88               1- 4  33,88
+OL,10,G 4- 0  33,88
+OL,11,G 4- 1  33,88
 OL,12,K
 OL,13,K
 OL,14,K
@@ -24,23 +24,51 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 20.12. klo 15.58
+OL,22,BPeliaika p{{ttyy su 20.12. klo 13.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 15  J{{kiekko    G 2/13
-OL,2,FKertoimet 23.45,   vaihto        5,00 E
+OL,1,D]G    TULOSVETO 14  Jalkapallo   G 2/10
+OL,2,FKertoimet 05.45,   vaihto          37 E
+OL,3,BBrighton    - Ipswich T
+OL,4,FKotivoitto   Tasapeli     Vierasvoitto
+OL,5,G 3- 1   3,16  1- 1   4,07  0- 4  28,49
+OL,6,G 2- 1   7,12  3- 3  28,49  1- 3  28,49
+OL,7,G 4- 1   9,49               1- 4  28,49
+OL,8,F 2- 0  14,24
+OL,9,G 3- 0  14,24
+OL,10,G 1- 0  28,49
+OL,11,G 4- 0  28,49
+OL,12,F 5- 0  28,49
+OL,13,G 5- 1  28,49
+OL,14,G 5- 2  28,49
+OL,15,G 5- 3  28,49
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,FMuut=muut kertoimet v{hint{{n
+OL,22,BPeliaika p{{ttyy su 20.12. klo 15.58
+OL,23,K
+OL,26,@jdSgOk
+PN,48103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G    TULOSVETO 15  J{{kiekko    G 3/10
+OL,2,FKertoimet 05.45,   vaihto        8,00 E
 OL,3,BHaukat      - Riemu
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1   3,85
-OL,6,G 4- 2   3,85
-OL,7,G 5- 0   3,85
-OL,8,F 6- 1   3,85
-OL,9,G 6- 2   3,85
-OL,10,K
+OL,5,G 3- 0   6,16  3- 3   6,16  0- 3   6,16
+OL,6,G 4- 1   6,16
+OL,7,G 4- 2   6,16
+OL,8,F 5- 0   6,16
+OL,9,G 6- 1   6,16
+OL,10,G 6- 2   6,16
 OL,11,K
 OL,12,K
 OL,13,K
@@ -55,20 +83,20 @@ OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy su 20.12. klo 16.18
 OL,23,K
 OL,26,@jdSgOk
-PN,48103
-SC,0003
+PN,48104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 16  Jalkapallo   G 3/13
-OL,2,FKertoimet 23.45,   vaihto          13 E
+OL,1,D]G    TULOSVETO 16  Jalkapallo   G 4/10
+OL,2,FKertoimet 05.45,   vaihto          22 E
 OL,3,BCelta       - At. Madrid
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 0  10,01  1- 1   3,33  0- 4   5,00
-OL,6,G 4- 1  10,01               1- 4   5,00
-OL,7,G                           0- 2  10,01
-OL,8,F                           0- 3  10,01
-OL,9,G                           1- 2  10,01
-OL,10,G                           1- 3  10,01
+OL,5,G 3- 1  16,94  1- 1   4,23  1- 3   2,82
+OL,6,G 4- 0  16,94  3- 3  16,94  0- 2   8,47
+OL,7,G 4- 1  16,94               0- 4   8,47
+OL,8,F                           1- 4   8,47
+OL,9,G                           0- 3  16,94
+OL,10,G                           1- 2  16,94
 OL,11,K
 OL,12,K
 OL,13,K
@@ -83,15 +111,15 @@ OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy su 20.12. klo 17.13
 OL,23,K
 OL,26,@jdSgOk
-PN,48104
-SC,0004
+PN,48105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 17  K{sipallo    G 4/13
-OL,2,FKertoimet 23.46,   vaihto        0,00 E
+OL,1,D]G    TULOSVETO 17  K{sipallo    G 5/10
+OL,2,FKertoimet 05.45,   vaihto        0,20 E
 OL,3,BRanska N    - Saksa N
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,K
+OL,5,G32-30   1,00
 OL,6,K
 OL,7,K
 OL,8,K
@@ -111,12 +139,12 @@ OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy su 20.12. klo 18.58
 OL,23,K
 OL,26,@jdSgOk
-PN,48105
-SC,0005
+PN,48106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 18  Jalkapallo   G 5/13
-OL,2,FKertoimet 23.45,   vaihto        9,00 E
+OL,1,D]G    TULOSVETO 18  Jalkapallo   G 6/10
+OL,2,FKertoimet 05.45,   vaihto        9,00 E
 OL,3,BAlaves      - Elche
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
 OL,5,G 3- 1   3,46               0- 4   6,93
@@ -139,86 +167,58 @@ OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy su 20.12. klo 19.28
 OL,23,K
 OL,26,@jdSgOk
-PN,48106
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G  TULOSVETO 19  Am. jalkapallo G 6/13
-OL,2,FKertoimet 23.45,   vaihto          12 E
-OL,3,BNY Giants   - CLE Browns
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G22-17  18,48 24-24  46,20 24-27   9,24
-OL,6,G26-22  46,20 26-26  46,20 23-28  18,48
-OL,7,G28-22  46,20 28-28  46,20 24-26  46,20
-OL,8,F28-26  46,20 30-30  46,20 24-28  46,20
-OL,9,G30-24  46,20 32-32  46,20 24-30  46,20
-OL,10,G30-28  46,20 34-34  46,20 24-32  46,20
-OL,11,G32-24  46,20 36-36  46,20 24-34  46,20
-OL,12,F32-26  46,20              24-36  46,20
-OL,13,G32-28  46,20              26-28  46,20
-OL,14,G32-30  46,20              26-30  46,20
-OL,15,G34-22  46,20              26-32  46,20
-OL,16,F34-24  46,20              26-34  46,20
-OL,17,G34-26  46,20              26-36  46,20
-OL,18,G34-28  46,20              28-30  46,20
-OL,19,G34-30  46,20              28-32  46,20
-OL,20,FMuut   46,20              Muut   46,20
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 20.12. klo 19.58
-OL,23,K
-OL,26,@jdSgOk
 PN,48107
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 20  Jalkapallo   G 7/13
-OL,2,FKertoimet 23.46,   vaihto        1432 E
-OL,3,BManchester C - Hull
+OL,1,D]G  TULOSVETO 19  Am. jalkapallo G 7/10
+OL,2,FKertoimet 05.45,   vaihto          13 E
+OL,3,BNY Giants   - CLE Browns
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 1   6,99  1- 1  12,87  0- 1  28,26
-OL,6,G 2- 0   9,08  2- 2  19,00  1- 2  28,26
-OL,7,G 3- 0   9,59  0- 0  26,88  0- 2  47,92
-OL,8,F 2- 1  10,48  3- 3  64,83  2- 3  64,83
-OL,9,G 1- 0  13,01  4- 4 275,56  1- 3  68,89
-OL,10,G 4- 0  14,37               0- 3 110,22
-OL,11,G 4- 1  14,56               1- 4 220,45
-OL,12,F 4- 2  19,10               2- 4 220,45
-OL,13,G 3- 2  20,60               0- 4 275,56
-OL,14,G 5- 0  24,49               3- 4 367,41
-OL,15,G 5- 1  31,94               0- 5 1102,3
-OL,16,F 5- 2  40,37               2- 5 1102,3
-OL,17,G 6- 0  58,01
-OL,18,G 6- 1  73,48
-OL,19,G 6- 2 122,47
-OL,20,FMuut  137,78
+OL,5,G22-17  20,02 24-24  50,05 24-27  10,01
+OL,6,G31-17  25,02 26-26  50,05 23-28  20,02
+OL,7,G26-22  50,05 28-28  50,05 17-31  25,02
+OL,8,F28-22  50,05 30-30  50,05  9-31  50,05
+OL,9,G28-26  50,05 32-32  50,05 24-26  50,05
+OL,10,G30-24  50,05 34-34  50,05 24-28  50,05
+OL,11,G30-28  50,05 36-36  50,05 24-30  50,05
+OL,12,F32-24  50,05              24-32  50,05
+OL,13,G32-26  50,05              24-34  50,05
+OL,14,G32-28  50,05              24-36  50,05
+OL,15,G32-30  50,05              26-28  50,05
+OL,16,F34-22  50,05              26-30  50,05
+OL,17,G34-24  50,05              26-32  50,05
+OL,18,G34-26  50,05              26-34  50,05
+OL,19,G34-28  50,05              26-36  50,05
+OL,20,FMuut   50,05              Muut   50,05
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,C            KOHDE SULJETTU
+OL,22,BPeliaika p{{ttyy su 20.12. klo 19.58
 OL,23,K
 OL,26,@jdSgOk
 PN,48108
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 21  Koripallo    G 8/13
-OL,2,FKertoimet 23.56,   vaihto         823 E
-OL,3,BPyrint|     - Kataja
-OL,4,K
-OL,5,FPienimm{t kertoimet
-OL,6,G 85- 82     93,17     77- 84    158,38
-OL,7,G 76- 83    126,71     74- 84    162,45
-OL,8,G 76- 84    126,71     74- 85    162,45
-OL,9,F 74- 86    134,79     75- 87    162,45
-OL,10,G 75- 85    134,79     76- 85    162,45
-OL,11,G 76- 86    134,79     77- 87    162,45
-OL,12,G 77- 82    134,79     77- 88    162,45
-OL,13,F 75- 83    140,79     77- 83    166,72
-OL,14,G 75- 84    140,79     79- 84    166,72
-OL,15,G 77- 85    140,79     74- 83    171,23
-OL,16,G 76- 82    143,99     78- 86    171,23
-OL,17,F 75- 86    147,33     80- 88    171,23
-OL,18,G 77- 86    147,33     79- 85    175,98
-OL,19,G 76- 87    154,52     80- 80    175,98
-OL,20,F                     Muut       253,42
+OL,1,D]G    TULOSVETO 25  J{{kiekko    G 8/10
+OL,2,FKertoimet 05.46,   vaihto        2767 E
+OL,3,BEdmonton    - Utah
+OL,4,FKotivoitto   Tasapeli     Vierasvoitto
+OL,5,G 5- 2  17,84  2- 2  14,47  2- 5  30,92
+OL,6,G 4- 1  21,94  3- 3  15,28  1- 4  31,94
+OL,7,G 4- 2  23,05  4- 4  26,83  2- 3  32,43
+OL,8,F 5- 3  23,56  1- 1  30,87  2- 4  33,71
+OL,9,G 3- 2  28,10  5- 5  63,03  3- 4  36,54
+OL,10,G 5- 1  28,14  0- 0  99,10  1- 3  37,31
+OL,11,G 6- 3  30,39  6- 6 177,55  1- 2  43,75
+OL,12,F 3- 1  30,78  7- 7 1065,3  3- 5  44,02
+OL,13,G 6- 2  33,82  8- 8 2130,7  3- 6  58,05
+OL,14,G 4- 3  36,29               1- 5  63,41
+OL,15,G 2- 1  46,82               0- 3  66,58
+OL,16,F 6- 4  53,26               2- 6  75,28
+OL,17,G 3- 0  53,40               4- 5  78,04
+OL,18,G 4- 0  56,07               0- 2  91,44
+OL,19,G 6- 1  56,07               4- 6  91,44
+OL,20,FMuut   57,58              Muut   98,18
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,C            KOHDE SULJETTU
 OL,23,K
@@ -227,26 +227,26 @@ PN,48109
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 22  Salibandy    G 9/13
-OL,2,FKertoimet 23.56,   vaihto        1368 E
-OL,3,BO2 Jyv{skyl{ - TPS
+OL,1,D]G    TULOSVETO 26  J{{kiekko    G 9/10
+OL,2,FKertoimet 05.46,   vaihto        2628 E
+OL,3,BWinnipeg    - Dallas
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 5- 3  23,94  4- 4  17,64  3- 5  30,09
-OL,6,G 6- 4  27,00  3- 3  21,49  3- 6  30,98
-OL,7,G 4- 3  32,91  5- 5  22,89  4- 6  30,98
-OL,8,F 5- 4  33,97  6- 6  45,20  3- 4  39,30
-OL,9,G 6- 3  36,32  2- 2  46,20  4- 5  40,51
-OL,10,G 7- 3  40,51  7- 7  81,02  5- 6  45,79
-OL,11,G 9- 5  43,89  1- 1 131,67  4- 7  58,52
-OL,12,F 7- 5  47,88  0- 0 263,34  2- 5  61,96
-OL,13,G 7- 4  50,16  8- 8 263,34  2- 3  63,07
-OL,14,G 8- 5  50,16  9- 9 526,68  2- 4  63,84
-OL,15,G 4- 2  50,64 10-10 1053,4  5- 7  70,22
-OL,16,F 5- 2  50,88               2- 7  75,24
-OL,17,G 6- 5  55,44               3- 7  75,24
-OL,18,G 3- 2  55,73               2-10  87,78
-OL,19,G 7- 2  58,52               5- 9  87,78
-OL,20,FMuut   65,83              Muut   93,21
+OL,5,G 4- 2  25,94  3- 3  12,87  2- 4  18,53
+OL,6,G 3- 2  27,60  2- 2  13,36  3- 4  20,43
+OL,7,G 4- 3  28,62  1- 1  26,65  2- 3  20,60
+OL,8,F 3- 1  31,13  4- 4  28,62  2- 5  21,29
+OL,9,G 4- 1  34,00  5- 5  53,24  3- 5  21,94
+OL,10,G 5- 2  34,88  0- 0 126,46  1- 4  23,91
+OL,11,G 5- 3  41,89  6- 6 224,83  1- 3  25,38
+OL,12,F 2- 1  41,98  7- 7 505,87  1- 2  32,58
+OL,13,G 5- 1  65,27  8- 8 2023,5  2- 6  36,13
+OL,14,G 3- 0  66,34               1- 5  40,46
+OL,15,G 6- 3  68,59               3- 6  43,05
+OL,16,F 5- 4  74,94               0- 3  46,51
+OL,17,G 6- 2  86,10               0- 4  63,23
+OL,18,G 2- 0  96,35               4- 5  63,83
+OL,19,G 6- 4 101,17               0- 2  70,50
+OL,20,FMuut  106,49              Muut   80,93
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,C            KOHDE SULJETTU
 OL,23,K
@@ -255,111 +255,27 @@ PN,48110
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 23  Jalkapallo   G10/13
-OL,2,FKertoimet 23.56,   vaihto         780 E
-OL,3,BMilan       - Como
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 1   7,76  1- 1   7,08  1- 2  12,57
-OL,6,G 2- 1   9,31  2- 2  14,34  0- 1  13,65
-OL,7,G 1- 0  12,26  0- 0  16,32  0- 2  19,38
-OL,8,F 2- 0  13,65  3- 3  28,61  2- 3  24,03
-OL,9,G 3- 2  21,93  4- 4 200,30  1- 3  28,07
-OL,10,G 3- 0  23,11               0- 3  40,06
-OL,11,G 4- 2  30,04               1- 4  66,76
-OL,12,F 4- 0  35,34               2- 4  85,84
-OL,13,G 4- 1  46,22               0- 4 136,57
-OL,14,G 5- 2  66,76               3- 4 150,22
-OL,15,G 4- 3  75,11               1- 5 200,30
-OL,16,F 5- 0  85,84               2- 5 300,45
-OL,17,G 5- 3  85,84               3- 5 300,45
-OL,18,G 5- 1 300,45               0- 5 600,90
-OL,19,G 5- 4 300,45
-OL,20,FMuut  600,90
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,C            KOHDE SULJETTU
-OL,23,K
-OL,26,@jdSgOk
-PN,48111
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 24  Jalkapallo   G11/13
-OL,2,FKertoimet 23.56,   vaihto         576 E
-OL,3,BRB Leipzig  - Bor. Dortmund
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 2- 1  12,11  1- 1   8,99  1- 2   8,23
-OL,6,G 1- 0  14,29  2- 2  12,04  0- 1  15,83
-OL,7,G 3- 1  17,59  0- 0  15,28  2- 3  17,18
-OL,8,F 2- 0  18,47  3- 3  30,99  0- 2  19,10
-OL,9,G 3- 2  19,87  4- 4 221,64  1- 3  21,10
-OL,10,G 3- 0  26,07  5- 5 443,28  2- 4  30,99
-OL,11,G 4- 1  29,95  6- 6 443,28  1- 4  33,33
-OL,12,F 4- 2  30,99               0- 3  55,41
-OL,13,G 4- 0  52,77               3- 4  70,36
-OL,14,G 4- 3  60,72               0- 4  73,88
-OL,15,G 5- 2  82,09               2- 5  88,65
-OL,16,F 5- 1  85,24               1- 5 221,64
-OL,17,G 5- 0 147,76               3- 5 221,64
-OL,18,G 5- 3 147,76               0- 5 443,28
-OL,19,G 6- 1 211,09               1- 6 443,28
-OL,20,FMuut  221,64              Muut  443,28
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,C            KOHDE SULJETTU
-OL,23,K
-OL,26,@jdSgOk
-PN,48112
-SC,0012
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 26  J{{kiekko    G12/13
-OL,2,FKertoimet 23.45,   vaihto        1786 E
-OL,3,BWinnipeg    - Dallas
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 2  20,52  3- 3  11,34  2- 4  15,59
-OL,6,G 4- 3  24,69  2- 2  17,08  3- 4  17,19
-OL,7,G 3- 1  27,50  4- 4  25,61  3- 5  18,79
-OL,8,F 4- 1  29,77  1- 1  34,38  2- 3  19,05
-OL,9,G 3- 2  32,74  5- 5  50,94  2- 5  21,16
-OL,10,G 5- 2  32,74  0- 0  98,24  1- 4  23,71
-OL,11,G 5- 3  43,66  6- 6 229,24  1- 3  29,90
-OL,12,F 5- 1  52,90  7- 7 458,48  1- 5  35,26
-OL,13,G 6- 3  58,52  8- 8 1375,5  2- 6  40,45
-OL,14,G 5- 4  59,80               3- 6  44,36
-OL,15,G 2- 1  61,95               1- 2  57,31
-OL,16,F 6- 2  70,53               4- 5  60,59
-OL,17,G 3- 0  76,41               4- 6  76,41
-OL,18,G 2- 0  85,96               0- 3  80,90
-OL,19,G 6- 4  91,69               5- 6  80,90
-OL,20,FMuut  125,04              Muut   85,96
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 20.12. klo 01.58
-OL,23,K
-OL,26,@jdSgOk
-PN,48113
-SC,0013
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 27  Koripallo    G13/13
-OL,2,FKertoimet 23.45,   vaihto         660 E
+OL,1,D]G    TULOSVETO 27  Koripallo    G10/10
+OL,2,FKertoimet 05.46,   vaihto         973 E
 OL,3,BDEN Nuggets - LA Lakers
 OL,4,K
 OL,5,FPienimm{t kertoimet
-OL,6,G112-115     79,44    117-118    242,11
-OL,7,G140-118    121,05    119-119    254,21
-OL,8,G117-117    149,53    121-107    254,21
-OL,9,F118-118    149,53    114-119    267,59
-OL,10,G124-124    149,53    115-119    267,59
-OL,11,G115-115    169,47    120-110    267,59
-OL,12,G121-120    169,47    128-128    267,59
-OL,13,F116-116    175,32    110-110    282,46
-OL,14,G118-112    175,32    115-120    282,46
-OL,15,G113-107    211,84    118-111    282,46
-OL,16,G124-118    221,05    118-121    282,46
-OL,17,F114-122    231,10    118-124    282,46
-OL,18,G116-111    231,10    120-111    282,46
-OL,19,G112-112    242,11    121-110    282,46
-OL,20,F                     Muut       317,76
+OL,6,G112-115    113,51    118-121    312,17
+OL,7,G118-118    170,27    119-119    312,17
+OL,8,G140-118    178,38    114-119    325,74
+OL,9,F117-117    187,30    116-111    340,55
+OL,10,G124-124    208,11    116-118    340,55
+OL,11,G115-115    220,35    121-107    340,55
+OL,12,G118-112    227,03    112-112    356,76
+OL,13,F121-120    234,12    113-118    356,76
+OL,14,G116-116    241,68    120-110    356,76
+OL,15,G124-118    258,34    111-116    374,60
+OL,16,G115-119    299,68    114-118    374,60
+OL,17,F117-118    299,68    118-124    374,60
+OL,18,G113-107    312,17    120-111    374,60
+OL,19,G114-122    312,17    121-112    374,60
+OL,20,F                     Muut       416,22
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 20.12. klo 03.58
+OL,22,C            KOHDE SULJETTU
 OL,23,K
 OL,26,@jdSgOk

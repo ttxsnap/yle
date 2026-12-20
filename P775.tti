@@ -1,21 +1,266 @@
 DE,Yle TV1 HD
-PN,77500
-SC,0000
+PN,77501
+SC,0001
 PS,8140
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
-OL,2,Wj5$B]DYle Teema & Fem    L|rdag 19.12.
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 17.24 Folkets AIET
-OL,5,G3/6. Kan AI se om man {r full? Kan AI
-OL,6,Ghj{lpa oss att ta b{ttre beslut och
-OL,7,Gr{dda liv i trafiken? Peter tittar p}
-OL,8,Ghur man kan uppt{cka rattfylla.
-OL,9,GVarifr}n f}r AI sin kunskap och vad var
-OL,10,Gg}r gr{nsen f|r dess kunnande?
+OL,4,BKl. 8.35 Sommargympa med SofiaET
+OL,5,GGympa med SVT:s hemmagympapass! Denna
+OL,6,Gg}ng fokuserar vi p} core (mage/rygg).
+OL,7,A---------------------------------------
+OL,8,BKl. 8.56 Julmat med br|derna Price
+OL,9,GI Korsb{k st}r julen f|r d|rren och
+OL,10,GAdam och James har intagit Lauras gamla
+OL,11,Gk|k f|r att laga lite julmat. Menyn
+OL,12,Gpassar perfekt till bankdirekt|rens hem
+OL,13,Goch best}r av julsill, sillsallad,
+OL,14,Galad}b, blodkorv, revbensspj{ll och
+OL,15,Gnaturligtvis v{rldens b{sta k|ttbullar.
+OL,16,GG{sterna, de omtyckta personerna i tv-
+OL,17,Gserien Matador, Malene Schwartz,
+OL,18,GKirsten Olesen, Ulla Henningsen och Per
+OL,19,GPallesen intar herrskapets matsal och
+OL,20,Gavnjuter maten p} julbordet. (R)
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+OL,26,@qDDHox
+PN,77502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 9.42 Lokal-TV LandET
+OL,5,G5/6. Den h{r k|pmannen... Eleverna
+OL,6,Gstorsatsar och spelar in TV f|r fullt.
+OL,7,GAnders Borg avsl|jar sin galna passion
+OL,8,Gf|r dansband, samtidigt som en k{nd
+OL,9,Gk|pman visar sig ha ett barnbarn.
+OL,10,A---------------------------------------
+OL,11,BKl. 10.03 Guld i k|pst{derna
+OL,12,GS{song 2, 10/10. Experterna f}r ett
+OL,13,Gunikt porlsinsf|rem}l f|r v{rdering
+OL,14,Gmedan kunderna bjuder |ver varandra f|r
+OL,15,Gen silversked och en m}lning av Paul
+OL,16,GFischer. Vi bekantar oss med fem olika
+OL,17,Ghandelsst{der. (R)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 11.02 Tv}ngstangoET
+OL,5,G5/6. Fem veckor har g}tt av
+OL,6,Gbehandlingen. Amanda och Adina har
+OL,7,Gf|ljt Eriks hemuppgifter - men m}r
+OL,8,Gs{mre {n n}gonsin. Med bara en vecka
+OL,9,Gkvar v{nder Erik p} rollerna: systrarna
+OL,10,Gska nu behandla varandra. Amanda
+OL,11,Gexponerar Adina f|r hennes elr{dsla -
+OL,12,Gmen f}r sj{lv en insikt om sin barndom.
+OL,13,GHon tr{ffar {ven artisten Caroline af
+OL,14,GUgglas och de pratar om f|rbjudna
+OL,15,Gtankar.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 11.31 HimlalivET
+OL,5,GJanne K~timaa bor i Tallinn, jobbar som
+OL,6,Gpastor i Adventkyrkan i Helsingfors och
+OL,7,GMariehamn och har sitt hj{rta p} K|kar.
+OL,8,G- Jag vill f|lja min inre kompass, det
+OL,9,G{r ocks} Guds tilltal till mig.
+OL,10,GRedakt|r: Nina Granvik. (R)
 OL,11,A---------------------------------------
-OL,12,BKl. 17.53 Str|ms| julkalender
-OL,13,GNaturmaterial p} en str{ng, ger
-OL,14,Gmysbelysningen h|ga po{ng!
+OL,12,BKl. 12.00 \nskefilm: L}ng het sommar
+OL,13,A(12)
+OL,14,GEn fartfylld film om hur bandet Kalle
+OL,15,GP{{talo blir ber|mt i Joensuu 1980,
+OL,16,Gsamma }r som Suomi-rock f|ddes. S: Unto
+OL,17,GHelo, Mikko Hakola, Konsta Hiekkanen
+OL,18,Galias Jimi Constantine. R: Perttu
+OL,19,GLepp{. (1999) Syntolkat p} finska.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 13.36 RSO f|revisar: 100
+OL,5,B|nskefilmer
+OL,6,GMusik ur tittarnas {lskade inhemska
+OL,7,Gfilmer fr}n |ver 100 }rs tid. Musiken
+OL,8,Gframf|rs av Radions symfoniorkester och
+OL,9,Gdirigent Elisar Riddelin. (Finland
+OL,10,G2026)
+OL,11,A---------------------------------------
+OL,12,BKl. 13.42 Air Horse OneB(S)
+OL,13,GLegacy {r en h{ststj{rna som lever
+OL,14,Gjetsetliv och flyger businessklass
+OL,15,Gv{rlden |ver. Dokument{ren f|ljer
+OL,16,Ghopph{stens vardag bakom kulisserna.
+OL,17,GRegi: Lasse Linder. (Schweiz/Belgien
+OL,18,G2025)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 14.03 L|nedagenA(7)
+OL,5,GPuustinen sliter i ett tungt
+OL,6,Gfabriksjobb. Matti {r den katt som bor
+OL,7,Gi Puustinens pl}nbok. Hur g}r det n{r
+OL,8,Gpengarna fr}n l|nedagen krymper i takt
+OL,9,Gmed Mattis |nskningar? R: P{ivi
+OL,10,GHirsiaho. (Palkkap{iv{, Finland 2024)
+OL,11,A---------------------------------------
+OL,12,BKl. 14.13 Death of a fantastic machine
+OL,13,A(7)
+OL,14,GEn kort dokument{rfilm om hur
+OL,15,Ganv{ndningen av kameran har f|r{ndrats.
+OL,16,GI b|rjan ville man bevara verkligheten.
+OL,17,GFilmen visar hur pengar har p}verkat
+OL,18,Gvad som fotograferas och varf|r.
+OL,19,G(Sverige 2025)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 14.29 SuperstarA(7)
+OL,5,GLinda vill vara en b{ttre mamma till
+OL,6,Gsin ton}riga dotter och f|rs|ker med
+OL,7,Galla medel hj{lpa henne att uppfylla
+OL,8,Gsin st|rsta dr|m. Sk}despelare Seidi
+OL,9,GHaarla, Miro Lopperi och Isabella Soto
+OL,10,GHolmberg. Regiss|r Jan Forsstr|m.
+OL,11,GProduktion Tekele Productions. (Finland
+OL,12,G2026)
+OL,13,A---------------------------------------
+OL,14,BKl. 14.44 Simo var h{rB(S)
+OL,15,GSimo Salminen bes|ker ett utomhusbad
+OL,16,Goch roar barn. Kortfilmen har
+OL,17,Gsammanst{llts nyligen p}tr{ffat
+OL,18,Gfilmmaterial fr}n det sena 1990-talet.
+OL,19,GI huvudrollen: Simo Salminen. Regi: PV
+OL,20,GLehtinen. (Simo k{vi t{{ll{, Finland
+OL,21,G2026)
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 14.47 Puolanka pussy rallyB(S)
+OL,5,GI Puolanka k|r unga killar runt p} byn
+OL,6,Gunder sommarkv{llarna med sina f{rska
+OL,7,Gk|rkort, medan de {ldre herrarna h{nger
+OL,8,Gp} bensinstationens kaf`. Men vart har
+OL,9,Gkvinnorna tagit v{gen? R: Inka Acht`,
+OL,10,GEinari Paakkanen. (2026)
+OL,11,A---------------------------------------
+OL,12,BKl. 14.52 F|rnimmelser fr}n det
+OL,13,Bf|rflutnaB(S)
+OL,14,GDen h{r introspektiva dokument{rfilmen
+OL,15,Gf|renar biografens utrymme,
+OL,16,Gf|rstoringar av gamla biljetter och
+OL,17,Gtittandets ritual med dr|mmar och
+OL,18,Gminnen. R: Eero Tammi. (Aavetuntohetki,
+OL,19,GFinland 2025)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 15.03 LoynesA(7)
+OL,5,GAbsurt r{ttssalsdrama som utspelar sig
+OL,6,Gi 1800-talets Liverpool och d{r den
+OL,7,G}talade {r ett ok{nt lik. Regi: Dorian
+OL,8,GJespers.
+OL,9,G(Belgien/Frankrike/Nordmakedonien/Storb
+OL,10,Gritannien 2025)
+OL,11,A---------------------------------------
+OL,12,BKl. 15.30 Bio Klassiker: Ombytta roller
+OL,13,A(7)
+OL,14,GEn komedi om tv} stenrika br|der som
+OL,15,Gtvingar en b|rshaj p} Wall Street och
+OL,16,Gen slug gatubluffare att byta liv med
+OL,17,Gvarandra. S: Eddie Murphy, Dan Aykroyd,
+OL,18,GJamie Lee Curtis. R: John Landis.
+OL,19,G(Trading Places, USA 1983)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Wj5$B]DYle Teema & Fem    S|ndag 20.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 17.25 Med r|tterna i sn|nET
+OL,5,G1/4. Kalls}ddens tid. Tr{dg}rdarna
+OL,6,Gsover under flera meter sn| men
+OL,7,Gsommarens odlingar planeras och
+OL,8,Gf|rbereds - och till sist kommer de
+OL,9,Gf|rsta v}rblommorna och gr|nskan kommer
+OL,10,Gi takt med ljuset.
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +270,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

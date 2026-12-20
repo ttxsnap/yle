@@ -9,9 +9,9 @@ OL,3, Detroit        - Vancouver    B    2-1
 OL,4,FBorgiel        8FJohansson      5
 OL,5,FJuodikis      57
 OL,6,K
-OL,7, New York       - Ottawa         G02.00
-OL,8,K
-OL,9,K
+OL,7, New York       - Ottawa       B    2-0
+OL,8,FKrizova        5
+OL,9,FFillier       58
 OL,10,K
 OL,11,K
 OL,12,K
@@ -36,9 +36,9 @@ OL,3,BIT[ (30 OTTELUA)
 OL,4,K
 OL,5,BBoston        4  2  1  0  1  10-8     8
 OL,6,BMontreal      3  2  0  0  1   7-3     6
-OL,7,BToronto       3  1  1  1  0  14-6     6
-OL,8,BOttawa        4  0  2  1  1  10-11    5
-OL,9,GNew York      2  1  0  0  1   5-4     3
+OL,7,BNew York      3  2  0  0  1   7-4     6
+OL,8,BToronto       3  1  1  1  0  14-6     6
+OL,9,GOttawa        5  0  2  1  2  10-13    5
 OL,10,GHamilton      4  0  1  1  2   7-16    3
 OL,11,K
 OL,12,K
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/3
 OL,2,K
 OL,3,B20.12.
-OL,4, New York      - Ottawa        F02.00
-OL,5, Minnesota     - Montreal      F21.00
-OL,6, Toronto       - San Jose      F23.00
-OL,7,K
-OL,8,B21.12.
-OL,9, Seattle       - Las Vegas     F02.00
-OL,10,K
-OL,11,B23.12.
-OL,12, Toronto       - New York      F02.00
-OL,13, Vancouver     - Boston        F04.30
-OL,14,K
-OL,15,B24.12.
-OL,16, Ottawa        - Detroit       F02.00
-OL,17, Seattle       - Boston        F05.00
-OL,18,K
-OL,19,B26.12.
-OL,20, Montreal      - Ottawa        F21.00
-OL,21,K
-OL,22,B27.12.
-OL,23, Hamilton      - Toronto       F02.00
+OL,4, Minnesota     - Montreal      F21.00
+OL,5, Toronto       - San Jose      F23.00
+OL,6,K
+OL,7,B21.12.
+OL,8, Seattle       - Las Vegas     F02.00
+OL,9,K
+OL,10,B23.12.
+OL,11, Toronto       - New York      F02.00
+OL,12, Vancouver     - Boston        F04.30
+OL,13,K
+OL,14,B24.12.
+OL,15, Ottawa        - Detroit       F02.00
+OL,16, Seattle       - Boston        F05.00
+OL,17,K
+OL,18,B26.12.
+OL,19, Montreal      - Ottawa        F21.00
+OL,20,K
+OL,21,B27.12.
+OL,22, Hamilton      - Toronto       F02.00
+OL,23, Las Vegas     - Boston        F02.00

@@ -8,24 +8,24 @@ OL,2,K
 OL,3, Ambri-P.       - ZSC Lions    B ja 6-5
 OL,4,FJoly           5FAndrighetto   31
 OL,5,BVirtanen      31FKnak          37
-OL,6,FSchnarr       56FKnak          40
+OL,6,FSchnarr       56FAndrighetto   40
 OL,7,B(Virtanen)      BLammikko      43
 OL,8,FHeed          57B(Lehtonen)
-OL,9,FKodytek       58FGrant         50
-OL,10,EJoly          63
-OL,11,K
-OL,12, Bern           - Ajoie        B    5-3
-OL,13,FBaumgartner    0BN{ttinen       1
-OL,14,FDionicio      24FBerthoud      15
-OL,15,FM~ller        41B(Tanus)
-OL,16,FM~ller        41FSopa          30
-OL,17,FBemstr|m      50
-OL,18,K
-OL,19, Davos          - Rapperswil   B vl 3-2
-OL,20,FJ{ger         19FLarsson       15
-OL,21,FZadina        46FJensen        56
-OL,22,EKessler       65
-OL,23,K
+OL,9,B(Virtanen)      FGrant         50
+OL,10,FKodytek       58
+OL,11,EJoly          63
+OL,12,K
+OL,13, Bern           - Ajoie        B    5-3
+OL,14,FBaumgartner    0FBrown          1
+OL,15,FDionicio      24B(Honka,Tanus)
+OL,16,FM~ller        41FBerthoud      15
+OL,17,FM~ller        41B(Tanus)
+OL,18,FBemstr|m      50FSopa          30
+OL,19,K
+OL,20, Davos          - Rapperswil   B vl 3-2
+OL,21,FJ{ger         19FLarsson       15
+OL,22,FZadina        46FJensen        56
+OL,23,EKessler       65
 PN,28002
 SC,0002
 PS,8140
@@ -50,7 +50,7 @@ OL,17,K
 OL,18, Lausanne       - Lugano       B    5-2
 OL,19,FRiat           9FAlatalo        6
 OL,20,FFuchs         18FZanetti       29
-OL,21,FKurashev      55
+OL,21,FKurashev      55B(Thomson)
 OL,22,FRiat          56
 OL,23,FFuchs         57
 PN,28003
@@ -63,7 +63,7 @@ OL,3, Zug            - SCL Tigers   B    4-2
 OL,4,FTatar         26FDahl`n         2
 OL,5,FAntenen       46B(Bj|rninen)
 OL,6,FMartschini    53FSchmutz       27
-OL,7,FSklenicka     59
+OL,7,FSklenicka     59B(Kinnunen)
 OL,8,K
 OL,9,K
 OL,10,K

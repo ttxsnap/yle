@@ -3,7 +3,34 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 1/5
+OL,1,D]GPirkanmaa           SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BPelastuslaitos pelasti j{ihin pudonneen
+OL,4,Bhevosen Yl|j{rvell{
+OL,5,GHevonen putosi j{ihin lauantai-iltana
+OL,6,GYl|j{rvell{, mutta Pirkanmaan
+OL,7,Gpelastuslaitos onnistui pelastamaan
+OL,8,Gel{imen.
+OL,9,FPelastuslaitoksen mukaan hevosen
+OL,10,Fomistaja oli lauantai-iltana havainnut
+OL,11,Fhevosen pudonneen j{ihin ja h{lytt{nyt
+OL,12,Fapua paikalle. Pelastuslaitos kertoo,
+OL,13,Fett{ hevosen pelastamiseksi
+OL,14,Fty|skenneltiin kahden yksik|n voimin
+OL,15,Fl{hes kahden tunnin ajan ennen kuin
+OL,16,Fhevonen saatiin pelastettua.
+OL,17,GHevonen oli Pikku Oksj{rven j{ist{
+OL,18,Gnostettaessa k{velykunnossa. Se j{i
+OL,19,Gpelastuslaitoksen mukaan omistajan
+OL,20,Ghoteisiin hoidettavaksi ja
+OL,21,Garvioitavaksi, oliko el{inl{{k{rille
+OL,22,Gmahdollisesti tarvetta.
+OL,23,K
+PN,51002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           LAUANTAI   G 2/5
 OL,2,K
 OL,3,BVanhan ajan joulu l|ytyy Pispalan
 OL,4,Bikkunoista
@@ -26,11 +53,11 @@ OL,20,GYksi tempauksen {ideist{ on joka vuosi
 OL,21,Gmukana ollut Anja Moijanen.
 OL,22,FT{m{n vuoden jouluikkunan Moijanen on
 OL,23,Frakentanut yhdess{ tytt{rens{ kanssa.
-PN,51002
-SC,0002
+PN,51003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 2/5
+OL,1,D]GPirkanmaa           LAUANTAI   G 3/5
 OL,2,K
 OL,3,BIL: Vartija kuollut Tampereella, l{hti
 OL,4,Bseuraamaan anastuksesta ep{ilty{
@@ -53,11 +80,11 @@ OL,20,Fsilminn{kij|it{ ottamaan yhteytt{ Sis{-
 OL,21,FSuomen poliisin.
 OL,22,K
 OL,23,K
-PN,51003
-SC,0003
+PN,51004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 3/5
+OL,1,D]GPirkanmaa           LAUANTAI   G 4/5
 OL,2,K
 OL,3,BUhri kuoli vakaviin kaulavammoihin ja
 OL,4,Bverenvuotoon Sastamalassa - 37-vuotias
@@ -81,11 +108,11 @@ OL,21,GK{r{j{oikeus hylk{si syytteen murhasta
 OL,22,G56-vuotiaan naisen osalta.
 OL,23,K
 OL,26,@ldM[Oh
-PN,51004
-SC,0004
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 4/5
+OL,1,D]GPirkanmaa           LAUANTAI   G 5/5
 OL,2,K
 OL,3,BNoin 60-vuotias mies raahautui linja-
 OL,4,Bauton alla Tampereella - poliisi
@@ -109,31 +136,3 @@ OL,21,GPelastuslaitos h{lytettiin Linnainmaan
 OL,22,GM{entakusenkadulle noin puoli
 OL,23,Gyhdelt{toista illalla.
 OL,26,@lDLXOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 5/5
-OL,2,K
-OL,3,BN{sij{rvess{ makaa jopa 10 metri{
-OL,4,Bh|tt|ist{ j{tett{ - t{st{ syyst{
-OL,5,BTampere ei saa nostaa sit{
-OL,6,GNollakuitu oli tarkoitus k{sitell{
-OL,7,GN{sisaaren tekosaarelle rakennettavassa
-OL,8,Glaitoksessa. Lupaviranomaisen mukaan
-OL,9,Gsuunnitelmaan liittyi liikaa riskej{.
-OL,10,FYksi Tampereen vuosikausia kest{neist{
-OL,11,Fhankkeista on kokenut merkitt{v{n
-OL,12,Ftakaiskun.
-OL,13,GLupa- ja valvontavirasto (LVV) kertoi
-OL,14,Gmaanantaina, ettei se anna kaupungille
-OL,15,Glupaa niin sanotun nollakuidun
-OL,16,Gnostamiseksi N{sij{rvest{.
-OL,17,FP{{t|s ei ollut virastollekaan helppo,
-OL,18,Fsill{ punnittavina olivat vaikutukset
-OL,19,Fsek{ vesist||n ett{ ymp{rist||n.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldISOh

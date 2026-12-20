@@ -67,16 +67,16 @@ OL,7,BK-Espoo       3  1  1  1  15-18  3
 OL,8,BVG-62         4  0  2  2  27-31  2
 OL,9,GBR Yk         3  1  0  2  17-22  2
 OL,10,K
-OL,11,Bla 19.12.
-OL,12,GBR Yk        - Ilves        B6-3
-OL,13,GVG-62        - BR Ak        B6-9
-OL,14,Bsu 20.12.
-OL,15,GVG-62        - BR Yk        Fklo 15.30
-OL,16,GIlves        - K-Espoo      Fklo 17.00
-OL,17,Bsu 3.1.2027
-OL,18,GBR Yk        - K-Espoo      Fklo 13.45
-OL,19,Bti 5.1.2027
-OL,20,GBR Ak        - BR Yk        Fklo 19.00
+OL,11,Bsu 20.12.
+OL,12,GVG-62        - BR Yk        Fklo 15.30
+OL,13,GIlves        - K-Espoo      Fklo 17.00
+OL,14,Bsu 3.1.2027
+OL,15,GBR Yk        - K-Espoo      Fklo 13.45
+OL,16,Bti 5.1.2027
+OL,17,GBR Ak        - BR Yk        Fklo 19.00
+OL,18,Bke 6.1.2027
+OL,19,GVG-62        - Ilves        Fklo 18.00
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B         Otteluseuranta s. 285
@@ -121,15 +121,15 @@ OL,7,GHelsinki      4  2  0  2  28-27  4
 OL,8,GNoU Ak        4  1  0  3  14-28  2
 OL,9,GVaPS          4  0  0  4   9-40  0
 OL,10,K
-OL,11,Bla 19.12.
-OL,12,GLukko        - VaPS         B16-0
-OL,13,GNSR          - NoU Ak       B8-2
-OL,14,Bla 2.1.2027
-OL,15,GVaPS         - NSR          Fklo 14.00
-OL,16,Bsu 3.1.2027
-OL,17,GHelsinki     - Lukko        Fklo 17.00
-OL,18,Bma 4.1.2027
-OL,19,GNoU Ak       - VaPS         Fklo 19.30
+OL,11,Bla 2.1.2027
+OL,12,GVaPS         - NSR          Fklo 14.00
+OL,13,Bsu 3.1.2027
+OL,14,GHelsinki     - Lukko        Fklo 17.00
+OL,15,Bma 4.1.2027
+OL,16,GNoU Ak       - VaPS         Fklo 19.30
+OL,17,Bke 6.1.2027
+OL,18,GNSR          - Helsinki     Fklo 19.00
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

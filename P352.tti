@@ -1,30 +1,109 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.30 M/S RomanticA(12)ET
-OL,5,G4/4. Yritt{j{ l|yt{{ rakkauden laivan
-OL,6,Gspeed dating -leikist{. Risteilyis{nn{n
-OL,7,Gpinna katkeaa lopullisesti. Kaiken
-OL,8,Gkatkaisee s{hk|katkos, ja alus
-OL,9,Gajelehtii pime{n{, |isell{ merell{. KK:
-OL,10,GJani Volanen, Tommi Korpela. (U)
+OL,4,BKlo 18.15 Er{nk{vij{tET
+OL,5,GKausi 11, 10/12. Sakke tekee vaikean
+OL,6,Gratkaisun Pajalassa. Aki ja [ij{
+OL,7,Gkokevat yll{tyksen pilkkiavannolla.
+OL,8,GNiilo ja Tero osuvat otolliseen aikaan
+OL,9,GK{rn{nkoskelle. Katja on
+OL,10,Gkaurispukkijahdissa kotiseuduillaan.
 OL,11,A---------------------------------------
-OL,12,BKlo 23.31 Roy GraceA(16)
-OL,13,GKausi 6, 3/4. Merkityksellinen el{m{.
-OL,14,GKaupungin vuokrataloilla tapetaan
-OL,15,Gnuorukainen. Toisaalla paljastuu raaka
-OL,16,Gry|st|sarja. Gracen tiimi jakaantuu
-OL,17,Gkahtia, ja hiljalleen juttujen v{lilt{
-OL,18,Gl|ytyy erikoinen yhteys.
+OL,12,BKlo 18.45 FokusA(12)ET
+OL,13,G3/6. Milloin s{ tajuut ett{ kaikessa ei
+OL,14,Gole kyse susta. Maajoukkueleiri
+OL,15,Gk{ynnistyy, ja Carlan paluu j{{lle
+OL,16,Gsekoittaa Toven p{{n. Miina aloittaa
+OL,17,Gsalaisen yhteisty|n Johanin kanssa.
+OL,18,GTove tekee kohtalokkaan virheen.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.10 FokusA(12)ET
+OL,5,G4/6. M{ palaan j{{lle, se on mun koti.
+OL,6,GMiina yritt{{ keplotella Toven GP-
+OL,7,Gpaikan takaisin. Toven diilaukset
+OL,8,Gottavat huolestuttavan suunnan. Tilanne
+OL,9,Gk{rjistyy Fokuksen 50-vuotisjuhlissa
+OL,10,GKaarinan yll{tyksen my|t{.
+OL,11,A---------------------------------------
+OL,12,BKlo 19.40 Tonttu
+OL,13,GLilja ja Olli soittavat tuttua
+OL,14,Gjoululaulua, kun tonttu johdattaa
+OL,15,Gheid{t sadunhohtoiseen paikkaan. Lilja
+OL,16,GHaatainen, viulu ja hyr{ily, ja Olli
+OL,17,GOksava, piano, sek{ tonttuna Lilja
+OL,18,GSirkka. Ohjaus Joonas Josefsson.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.45 Erikoisryhm{ Kitzb~helA(12)
+OL,5,GKausi 19, 9/13. Vihre{n liekin kivi.
+OL,6,GTobias toipuu kyll{, mutta {rsytt{v{n
+OL,7,Ghitaasti. Kollegat tutkivat vanhassa
+OL,8,Gjalokivikaivoksessa ty|skennelleen
+OL,9,Gmiehen surmaa. Mit{ sen takaa
+OL,10,Gpaljastuu?
+OL,11,A---------------------------------------
+OL,12,BKlo 21.00 Toive-elokuva: Akseli ja
+OL,13,BElinaA(12)ET
+OL,14,GPerustuu V{in| Linnan romaaniin. El{m{{
+OL,15,GPentinkulmalla 1920-luvulta 40-luvulle.
+OL,16,GAkseli palaa vankileirilt{, Lapuanliike
+OL,17,Gon voimissaan ja maailmansota syttyy.
+OL,18,GO: Edvin Laine. N: Aarno Sulkanen, Ulla
+OL,19,GEklund. (1970)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.11 LinnamurhatA(12)
+OL,5,G1/6. Uusi teht{v{. Palattuaan
+OL,6,GLontooseen, Susan suostuu ottamaan
+OL,7,Gvastaan ty|n, jonka k{sikirjoituksen
+OL,8,Gkeski|ss{ on Atticus P~ndin viimeisin
+OL,9,Gtapaus. T{ll{ kertaa P~nd selvitt{{
+OL,10,Gmysteeri{ kauniilla Korfun saarella
+OL,11,Gvuonna 1955.
+OL,12,A---------------------------------------
+OL,13,BKlo 0.02 Ulkolinja: Eurooppa
+OL,14,Bvalmistautuu sotaanA(7)ET
+OL,15,GVen{j{n sotilaalliset suunnitelmat
+OL,16,Gher{tt{v{t huolta Euroopassa.
+OL,17,GDokumentissa tutkitaan mm. entisen
+OL,18,Gsuomalaisen tiedustelu-upseerin avulla
+OL,19,GVen{j{n sotilaallista vahvistumista
+OL,20,GPohjoismaiden ja Baltian maiden
+OL,21,Grajoilla. Onko Eurooppa valmis sotaan?
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

@@ -3,80 +3,53 @@ PN,31201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/3
-OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Maanantai 21.12.
 OL,3,S##########^Q###########################
-OL,4, 08.01GBUU-klubbenFA
-OL,5, 08.21GLumiunelmiaG(7)BA
-OL,6, 08.35GKes{jumppaa Sofian kanssa
-OL,7, 08.56GVeljekset Price joulukeitti|ss{BA
-OL,8, 09.42GKyl{kanavan valtakuntaBA
-OL,9, 10.03GKauppakaupunkien aarteita
-OL,10, 11.02GPakkotango
-OL,11, 11.31GTaivaallista menoa: Sis{inen
-OL,12,      GkompassiBA
-OL,13, 12.00GToive-elokuva: Pitk{ kuuma kes{
-OL,14,      G(12)ETBAC>358
-OL,15, 13.36GRSO esitt{{: 100 toive-elokuvaaBA
-OL,16, 13.42GAir Horse OneG(S)FA
-OL,17, 14.03GPalkkap{iv{G(7)ETFA
-OL,18, 14.13GFantastisen koneen kuolemaG(7)FA
-OL,19, 14.29GSuperstarG(7)ETFA
-OL,20, 14.44GSimo k{vi t{{ll{G(S)FA
-OL,21, 14.47GPuolanka pussy rally (S)G(S)ETFA
+OL,4, 08.12GBUU-klubbenFA
+OL,5, 08.33GLumiunelmiaG(S)
+OL,6, 08.47GMuumilaaksoG(S)BA
+OL,7, 09.10GLucian p{iv{n aamu 2026BA
+OL,8, 09.31GMaatilallisen verta suonissaBA
+OL,9, 10.01GJoulu kuninkaallisessa
+OL,10,      Gkuparikeitti|ss{
+OL,11, 10.30GTiett|m{n taipaleen takana -
+OL,12,      GjouluBA
+OL,13, 11.30GMetten joulu
+OL,14, 12.00GSo this is ChristmasG(S)BA
+OL,15, 13.23GHaave V{limerest{G(S)ET
+OL,16, 14.06GKoti-ik{v{G(7)BA
+OL,17, 15.00GLa Promesa - Salaisuuksien
+OL,18,      Gkartano (12)G(7)FA
+OL,19, 16.00GSchjerfbeck New YorkissaETBA
+OL,20, 17.00GRuby ja toivomuskaivoG(7)BA
+OL,21, 17.42GStr|ms|n joulukalenteriFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/3
-OL,2,B]D    Fem  G]D   Sunnuntai 20.12.
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Maanantai 21.12.
 OL,3,R##########^W###########################
-OL,4, 14.52GAavetuntohetkiG(S)FA
-OL,5, 15.03GLoynesG(7)FA
-OL,6, 15.30GKino Klassikko: VaihtokaupatG(7)
-OL,7,      BAC>358
-OL,8, 17.25GJuuret lumessaBA
-OL,9, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,10, 18.00GBUU-klubbenFA
-OL,11, 18.19GKl|suksen joulukalenteriG(S)BA
-OL,12, 18.23GTyra-pennun seikkailutG(S)BA
-OL,13, 18.30GAikamatka 2G(7)FA
-OL,14, 18.57GPieni suuri maailmaBA
-OL,15, 19.02GJoululauluja Suomen Lucian kanssa
-OL,16,      BA
-OL,17, 19.26GStr|ms|n joulukalenteriFA
-OL,18, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,19, 19.39GSportnyttFA
-OL,20, 19.48GSportlivBA
-OL,21, 20.00GP} sp}retBA
-OL,22, 21.00GIs{viikonloputG(7)BA
-OL,23,B]DTeema&Fem t{n{{nD305  ylihuomennaD317
-PN,31203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 3/3
-OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
-OL,3,S##########^Q###########################
-OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,5, 19.39GSportnyttFA
-OL,6, 19.48GSportlivBA
-OL,7, 20.00GP} sp}retBA
-OL,8, 21.00GIs{viikonloputG(7)BA
-OL,9, 21.46GValokuvaajan sielunmessuG(12)BA
-OL,10, 23.06GJoulukonsertti Eva Weel Skramin
-OL,11,      GseurassaBA
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4, 17.45GLivet - suomenruotsalaisia
+OL,5,      GtarinoitaBA
+OL,6, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,7, 18.00GBUU-klubbenFA
+OL,8, 18.20GKl|suksen joulukalenteriG(S)BA
+OL,9, 18.25GHiekkarannallaG(S)BA
+OL,10, 18.30GAikamatka 2G(7)FA
+OL,11, 19.00GKyl{kanavan valtakuntaBA
+OL,12, 19.21GSvenskfinland runtBA
+OL,13, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,14, 19.45GKuusiG(7)ETBA
+OL,15, 20.00GLyran ja Akademen -
+OL,16,      Gjoulukonsertti 2025
+OL,17, 21.00GEfter NioFA
+OL,18, 22.00GYh{ hengiss{G(12)BA
+OL,19, 22.50GSolsidan - Onnea onkimassaG(S)
+OL,20, 23.12GSolsidan - Onnea onkimassaG(S)FA
 OL,21,K
 OL,22,K
-OL,23,A]C    TV-ohjelmien hakemisto s.C300
+OL,23,B]DTeema&Fem t{n{{nD305  ylihuomennaD317

@@ -6,26 +6,26 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 1/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 01.58           sivuilla 480,481
-OL,5,G26 Winnipeg - Dallas, J{{kiekko
+OL,4,Fsu klo 13.13           sivuilla 480,481
+OL,5,G 1 K-Espoo N - Kuortane N, J{{kiekko
 OL,6,K
-OL,7,Fsu klo 03.58
-OL,8,G27 DEN Nuggets - LA Lakers, Koripallo
+OL,7,Fsu klo 13.28
+OL,8,G13 Fiorentina - Bologna, Jalkapallo
 OL,9,K
-OL,10,Fsu klo 13.13
-OL,11,G 1 K-Espoo N - Kuortane N, J{{kiekko
-OL,12,K
-OL,13,Fsu klo 13.28
-OL,14,G13 Fiorentina - Bologna, Jalkapallo
-OL,15,K
-OL,16,Fsu klo 14.58
-OL,17,G 4 Jokerit - SaiPa, J{{kiekko
-OL,18,G 5 Chicago - Ottawa, J{{kiekko
-OL,19,G 6 OLS - TPS, Salibandy
-OL,20,K
-OL,21,Fsu klo 15.58
-OL,22,G 7 Oilers - O2 Jyv{skyl{, Salibandy
-OL,23,G 8 Veiter{ - Akilles, J{{pallo
+OL,10,Fsu klo 14.58
+OL,11,G 4 Jokerit - SaiPa, J{{kiekko
+OL,12,G 5 Chicago - Ottawa, J{{kiekko
+OL,13,G 6 OLS - TPS, Salibandy
+OL,14,K
+OL,15,Fsu klo 15.58
+OL,16,G 7 Oilers - O2 Jyv{skyl{, Salibandy
+OL,17,G 8 Veiter{ - Akilles, J{{pallo
+OL,18,G14 Brighton - Ipswich T, Jalkapallo
+OL,19,K
+OL,20,Fsu klo 16.18
+OL,21,G15 Haukat - Riemu, J{{kiekko
+OL,22,K
+OL,23,K
 PN,47602
 SC,0002
 PS,8140
@@ -33,26 +33,26 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 2/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 15.58           sivuilla 480,481
-OL,5,G14 Brighton - Ipswich T, Jalkapallo
+OL,4,Fsu klo 16.28           sivuilla 480,481
+OL,5,G 9 Nokian KrP - Indians, Salibandy
 OL,6,K
-OL,7,Fsu klo 16.18
-OL,8,G15 Haukat - Riemu, J{{kiekko
+OL,7,Fsu klo 17.13
+OL,8,G16 Celta - At. Madrid, Jalkapallo
 OL,9,K
-OL,10,Fsu klo 16.28
-OL,11,G 9 Nokian KrP - Indians, Salibandy
+OL,10,Fsu klo 18.28
+OL,11,G10 Arsenal - Manchester U, Jalkapallo
 OL,12,K
-OL,13,Fsu klo 17.13
-OL,14,G16 Celta - At. Madrid, Jalkapallo
+OL,13,Fsu klo 18.58
+OL,14,G17 Ranska N - Saksa N, K{sipallo
 OL,15,K
-OL,16,Fsu klo 18.28
-OL,17,G10 Arsenal - Manchester U, Jalkapallo
+OL,16,Fsu klo 19.28
+OL,17,G18 Alaves - Elche, Jalkapallo
 OL,18,K
-OL,19,Fsu klo 18.58
-OL,20,G17 Ranska N - Saksa N, K{sipallo
-OL,21,K
-OL,22,Fsu klo 19.28
-OL,23,G18 Alaves - Elche, Jalkapallo
+OL,19,Fsu klo 19.58
+OL,20,G11 Boston - Philadelphia, J{{kiekko
+OL,21,G19 NY Giants - CLE Browns, Am. jalkapal
+OL,22,K
+OL,23,K
 PN,47603
 SC,0003
 PS,8140
@@ -60,25 +60,25 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 3/8
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 19.58           sivuilla 480,481
-OL,5,G11 Boston - Philadelphia, J{{kiekko
-OL,6,G19 NY Giants - CLE Browns, Am. jalkapal
-OL,7,K
-OL,8,Fsu klo 21.58
-OL,9,G12 Deportivo - Real Madrid, Jalkapallo
-OL,10,K
-OL,11,CMONIVETO              F     kertoimet
-OL,12,Fsu klo 14.58                sivulla 482
-OL,13,G 4 L{tk{moniveto
-OL,14,G    Jokerit - SaiPa
-OL,15,G    Chicago - Ottawa
-OL,16,K
-OL,17,Fsu klo 15.58
-OL,18,G 5 Valioliiga-Moniveto
-OL,19,G    Brighton - Ipswich T
-OL,20,G    Nottingham - Everton
-OL,21,G    Sunderland - Crystal P
-OL,22,G    Arsenal - Manchester U
+OL,4,Fsu klo 21.58           sivuilla 480,481
+OL,5,G12 Deportivo - Real Madrid, Jalkapallo
+OL,6,K
+OL,7,CMONIVETO              F     kertoimet
+OL,8,Fsu klo 14.58                sivulla 482
+OL,9,G 4 L{tk{moniveto
+OL,10,G    Jokerit - SaiPa
+OL,11,G    Chicago - Ottawa
+OL,12,K
+OL,13,Fsu klo 15.58
+OL,14,G 5 Valioliiga-Moniveto
+OL,15,G    Brighton - Ipswich T
+OL,16,G    Nottingham - Everton
+OL,17,G    Sunderland - Crystal P
+OL,18,G    Arsenal - Manchester U
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,47604
 SC,0004

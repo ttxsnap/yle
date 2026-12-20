@@ -1,18 +1,17 @@
 DE,Yle TV1 HD
-PN,46501
-SC,0001
+PN,46500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]G      KUOPIO 19.12. L[HT\ 7    G 1/2
+OL,1,D]G       TURKU 18.12. L[HT\ 7
 OL,2,B]D      TROIKKA-PELIN TULOKSET
 OL,3,K
 OL,4,         BSIJABNOBNIMI
 OL,5,K
-OL,6,            1.  2 Mill Flash*
+OL,6,            1.  5 Truthisoutthere
 OL,7,K
-OL,8,            2.  9 Kiikku's Gagnant
+OL,8,            2.  9 Fortnite
 OL,9,K
-OL,10,            3.  5 Mudcake Comery
+OL,10,            3.  4 Rudy Ray
 OL,11,K
 OL,12,K
 OL,13,          Poissa: -
@@ -23,33 +22,9 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,         BTROIKKA-KERROIN
-OL,21,           2- 9- 5: 32,42
+OL,21,           5- 9- 4: 897,31
 OL,22,K
-OL,23,D]G       VAIHTO    16 451,66 e
-PN,46502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G      KUOPIO 19.12. L[HT\ 11   G 2/2
-OL,2,B]D      TROIKKA-PELIN TULOKSET
-OL,3,K
-OL,4,         BSIJABNOBNIMI
-OL,5,K
-OL,6,            1.  2 Endurance Boy
-OL,7,K
-OL,8,            2.  5 Knight Journey*
-OL,9,K
-OL,10,            3.  9 Overhead Panel
-OL,11,K
-OL,12,K
-OL,13,          Poissa: -
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,         BTROIKKA-KERROIN
-OL,21,           2- 5- 9: 31,45
-OL,22,K
-OL,23,D]G       VAIHTO    15 182,15 e
+OL,23,D]G       VAIHTO     8 399,32 e
+OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

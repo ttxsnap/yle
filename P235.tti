@@ -3,7 +3,7 @@ PN,23501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 1/2
+OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 1/3
 OL,2,K
 OL,3, New Jersey     - Boston       B    5-2
 OL,4,FGritsyuk       9FPeterka        4
@@ -19,37 +19,64 @@ OL,13,FReinhart      17
 OL,14,FJones         33
 OL,15,B(Barkov)
 OL,16,K
-OL,17,F22.30 (1-0,0-0,x-x)
-OL,18, Edmonton       - Utah         F    1-0
-OL,19,FJoseph         8
-OL,20,K
-OL,21, Columbus       - Los Angeles    G02.00
+OL,17, Edmonton       - Utah         B ja 3-2
+OL,18,FJoseph         8FMarino        44
+OL,19,FBouchard      37FMarino        52
+OL,20,EMcDavid       60
+OL,21,K
 OL,22,K
-OL,23, Washington     - St. Louis      G02.00
+OL,23,K
 PN,23502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/2
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/3
 OL,2,K
-OL,3, Toronto        - Tampa Bay      G02.00
-OL,4,K
-OL,5, Minnesota      - Montreal       G02.00
-OL,6,K
-OL,7, Winnipeg       - Dallas         G02.00
-OL,8,K
-OL,9, Vancouver      - San Jose       G05.00
+OL,3, Columbus       - Los Angeles  B vl 6-5
+OL,4,FMateychuk     19FLaferriere     3
+OL,5,FFantilli      41FLaferriere    10
+OL,6,FSeverson      43FLaferriere    36
+OL,7,FCoyle         49FTurcotte      43
+OL,8,FSillinger     55FAnderson      53
+OL,9,EJohnson       65
 OL,10,K
-OL,11, Chicago        - Ottawa         G15.00
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,11, Washington     - St. Louis    B    2-5
+OL,12,FStrome        26FMcMichael     22
+OL,13,FLeonard       53FThomas        40
+OL,14,                 FHolloway      56
+OL,15,                 BKaskim{ki     58
+OL,16,                 FToropchenko   58
 OL,17,K
-OL,18,K
+OL,18, Toronto        - Tampa Bay    B    1-5
+OL,19,FRaddysh       28FHedman        14
+OL,20,                 FGuentzel      18
+OL,21,                 FKutsherov     38
+OL,22,                 FHedman        57
+OL,23,                 FKutsherov     57
+PN,23503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 3/3
+OL,2,K
+OL,3, Minnesota      - Montreal     B ja 3-4
+OL,4,FKaprizov      36FCaufield       5
+OL,5,FBrink         45FSuzuki        13
+OL,6,FKaprizov      48FNewhook       46
+OL,7,                 B(Kapanen)
+OL,8,                 ELarkin        60
+OL,9,K
+OL,10, Winnipeg       - Dallas       B    4-2
+OL,11,FBarron        12FJohnston       6
+OL,12,FConnor        29B(Hintz)
+OL,13,FIafallo       30FJohnston      46
+OL,14,FVilardi       58
+OL,15,K
+OL,16,F05.00 (0-1,x-x,x-x)
+OL,17, Vancouver      - San Jose     F    0-1
+OL,18,                 FStenberg       9
 OL,19,K
-OL,20,K
+OL,20, Chicago        - Ottawa         G15.00
 OL,21,K
 OL,22,K
 OL,23,K

@@ -3,28 +3,27 @@ PN,34900
 SC,0000
 PS,8140
 OL,1,G       CRadiot: Nyt ja seuraavaksi
-OL,2,G Suomi B23.02 Menomesta
-OL,3,G        00.00 Yle Uutiset
-OL,4,G        00.02 Y|radio - toiveiden y| -
+OL,2,G Suomi B05.53 Radio Suomen Varhaisaamu
+OL,3,G        06.00 Yle Uutiset
+OL,4,G        06.02 Radio Suomen Varhaisaamu
 OL,5,G Radio B23.40 Y|klassinen
 OL,6,G 1      07.00 Klasariparatiisi: Ihmemie
 OL,7,G        07.57 Radio 1 soi
-OL,8,G YleX  B22.00 Raskain terveisin, Kjell
-OL,9,G        06.00 YleX Aamu: Parhaat palat
-OL,10,G        10.00 Viki ja K|pi Show: Parhaa
+OL,8,G YleX  B06.00 YleX Aamu: Parhaat palat
+OL,9,G        10.00 Viki ja K|pi Show: Parhaa
+OL,10,G        13.00 YleX Viikonloppu: Mika Pa
 OL,11,G Klass B23.40 Y|klassinen
 OL,12,G        07.00 Aamuklassinen
-OL,13,G Vega  B22.15 Lux med DJ Bunuel
-OL,14,G        00.05 Nattklassiskt
-OL,15,G        06.04 Norsken, svensken og dans
-OL,16,G X3M   B23.00 Supernova
-OL,17,G        00.05 Nattklassiskt
-OL,18,G        06.00 X3M Mood
+OL,13,G Vega  B00.05 Nattklassiskt
+OL,14,G        06.04 Norsken, svensken og dans
+OL,15,G        07.00 V{der- och sj|rapport
+OL,16,G X3M   B00.05 Nattklassiskt
+OL,17,G        06.00 X3M Mood
+OL,18,G        07.55 X3M Nonstop
 OL,19,G Sami  B07.00 Yle S}mi idit - iideed -
 OL,20,G        07.30 Yle Oddasat S}pmi
-OL,21,G Mondo B22.05 BBC in English.
-OL,22,G        00.00 BBC in English.
+OL,21,G Mondo B00.00 BBC in English.
+OL,22,G        08.00 NDR Info auf Deutsch.
 OL,23,G       ELis{{ radio-ohjelmista 339-350
-OL,24,
 OL,26,@{DJTrpYOyaOy|DJTOyUOy\rp
 FL,4FF,4FF,4FF,4FF,4FF,4FF

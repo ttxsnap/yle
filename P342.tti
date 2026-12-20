@@ -3,34 +3,7 @@ PN,34201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 1/4
-OL,2,D]GYle Radio Suomi   Lauantai 19.12.
-OL,3,T#######################################
-OL,4, 22.05GMenomestaC>348
-OL,5, 23.00GYle Uutiset
-OL,6, 23.02GMenomestaC>348
-OL,7,K
-OL,8,     B  Sunnuntai 20.12.B
-OL,9, 00.00GYle Uutiset
-OL,10, 00.02GY|radio - toiveiden y| - Laura
-OL,11,      GHaikala
-OL,12, 01.00GYle Uutiset ja s{{
-OL,13, 01.02GY|radio - toiveiden y| - Laura
-OL,14,      GHaikala
-OL,15, 02.00GYle Uutiset
-OL,16, 02.02GY|radio
-OL,17, 02.15GMaailmanpolitiikan arkip{iv{{
-OL,18, 02.40GY|radio
-OL,19, 03.00GYle Uutiset
-OL,20, 03.02GSekahaku - Jenna B}geberg
-OL,21, 03.50GY|radio
-OL,22, 04.00GYle Uutiset ja s{{
-OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]D                              GG 2/4
+OL,1,D]D                              GG 1/5
 OL,2,D]GYle Radio Suomi   Sunnuntai 20.12.
 OL,3,T#######################################
 OL,4, 04.02GRadio Suomen Varhaisaamu - Paavo
@@ -51,59 +24,113 @@ OL,18,      GArvila
 OL,19, 07.50GMeris{{
 OL,20, 07.53GRadio Suomen Viikonloppu
 OL,21, 08.00GYle Uutiset ja s{{
-OL,22, 08.05GRadio Suomen Viikonloppu
+OL,22, 08.05GRadio Suomen ViikonloppuC>348
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 2/5
+OL,2,D]GYle Radio Suomi   Sunnuntai 20.12.
+OL,3,T#######################################
+OL,4, 08.10GJuha Laaksosen luontoretkiC>348
+OL,5, 08.22GRadio Suomen ViikonloppuC>348
+OL,6, 08.30GMinna Pyyk|n maailmaC>348
+OL,7, 08.55GRadio Suomen ViikonloppuC>348
+OL,8, 09.00GYle Uutiset ja s{{
+OL,9, 09.03GUrheiluradio
+OL,10, 09.08GIskelm{radioC>348
+OL,11, 10.00GYle Uutiset
+OL,12, 10.03GPekka Laineen IhmemaaC>348
+OL,13, 11.00GYle Uutiset
+OL,14, 11.02GSillanp{{n sunnuntaiC>348
+OL,15, 12.00GYle Uutiset ja s{{
+OL,16, 12.05GUrheiluradio
+OL,17, 12.07GKansanradio: Pit{{k| viel{
+OL,18,      Gtaivaan portillakin kirjautua?
+OL,19,      C>348
+OL,20, 12.40GRadio Suomen Viikonloppu - Miia
+OL,21,      GKrause
+OL,22, 12.45GMeris{{
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 3/4
+OL,1,D]D                              GG 3/5
 OL,2,D]GYle Radio Suomi   Sunnuntai 20.12.
 OL,3,T#######################################
-OL,4, 08.10GJuha Laaksosen luontoretki
-OL,5, 08.22GRadio Suomen Viikonloppu
-OL,6, 08.30GMinna Pyyk|n maailma
-OL,7, 08.55GRadio Suomen Viikonloppu
-OL,8, 09.00GYle Uutiset ja s{{
-OL,9, 09.03GUrheiluradio
-OL,10, 09.08GIskelm{radio
-OL,11, 10.00GYle Uutiset
-OL,12, 10.03GPekka Laineen Ihmemaa
-OL,13, 11.00GYle Uutiset
-OL,14, 11.02GSillanp{{n sunnuntai
-OL,15, 12.00GYle Uutiset ja s{{
-OL,16, 12.05GUrheiluradio
-OL,17, 12.07GKansanradio: Pit{{k| viel{
-OL,18,      Gtaivaan portillakin kirjautua?
-OL,19, 12.40GRadio Suomen Viikonloppu - Miia
-OL,20,      GKrause
-OL,21, 12.45GMeris{{
-OL,22, 12.55GRadio Suomen Viikonloppu
+OL,4, 12.55GRadio Suomen Viikonloppu
+OL,5, 13.00GYle Uutiset
+OL,6, 13.02GRadio Suomen ViikonloppuC>348
+OL,7, 13.15GMaailmanpolitiikan arkip{iv{{
+OL,8,      C>348
+OL,9, 13.40GRadio Suomen ViikonloppuC>348
+OL,10, 14.00GYle Uutiset
+OL,11, 14.02GRadio Suomen Viikonloppu: Kysy
+OL,12,      Gs{{st{C>348
+OL,13, 15.00GYle Uutiset
+OL,14, 15.02GRadio Suomen ViikonloppuC>348
+OL,15, 15.15GSunnuntaivierasC>348
+OL,16, 15.37GRadio Suomen ViikonloppuC>348
+OL,17, 16.00GYle Uutiset ja s{{
+OL,18, 16.07GUrheiluradio
+OL,19, 16.10GRadio Suomen ViikonloppuC>348
+OL,20, 17.00GYle Uutiset ja s{{
+OL,21, 17.05GUrheiluradio
+OL,22,K
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 4/4
+OL,1,D]D                              GG 4/5
 OL,2,D]GYle Radio Suomi   Sunnuntai 20.12.
 OL,3,T#######################################
-OL,4, 13.00GYle Uutiset
-OL,5, 13.02GRadio Suomen Viikonloppu
-OL,6, 13.15GMaailmanpolitiikan arkip{iv{{
-OL,7, 13.40GRadio Suomen Viikonloppu
-OL,8, 14.00GYle Uutiset
-OL,9, 14.02GRadio Suomen Viikonloppu: Kysy
-OL,10,      Gs{{st{
-OL,11, 15.00GYle Uutiset
-OL,12, 15.02GRadio Suomen Viikonloppu
-OL,13, 15.15GSunnuntaivieras
-OL,14, 15.37GRadio Suomen Viikonloppu
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4, 17.08GRadio Suomen Viikonloppu - Kati
+OL,5,      GLahtinen
+OL,6, 18.00GYle Uutiset
+OL,7, 18.02GOlli Haapakangas -
+OL,8,      GTekstink{sittelij{C>348
+OL,9, 18.50GMeris{{
+OL,10, 18.55GRadio Suomen Viikonloppu
+OL,11, 19.00GYle Uutiset ja s{{
+OL,12, 19.02GUrheiluradio
+OL,13, 19.05GKissankehto - Susanna Vainiola
+OL,14,      C>348
+OL,15, 20.00GYle Uutiset
+OL,16, 20.02GS{{
+OL,17, 20.03GRadio Suomen ViikonloppuC>348
+OL,18, 21.00GYle Uutiset
+OL,19, 21.02GUrheiluradio
+OL,20, 21.07GUutisviikko selkosuomeksi
+OL,21, 21.12GRadio Suomen IltaC>348
+OL,22, 21.50GMeris{{
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34205
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 5/5
+OL,2,D]GYle Radio Suomi   Sunnuntai 20.12.
+OL,3,T#######################################
+OL,4, 21.55GRadio Suomen Ilta
+OL,5, 22.00GYle Uutiset ja s{{
+OL,6, 22.03GUrheiluradio
+OL,7, 22.05GValoon p{inC>348
+OL,8, 23.00GYle Uutiset
+OL,9, 23.02GPaikka auringossa - Jyrki Hakanen
+OL,10, 23.40GY|radio - Lasse Olkinuora
+OL,11,K
+OL,12,     B  Maanantai 21.12.B
+OL,13, 00.00GYle Uutiset
+OL,14, 00.02GY|radio - toiveiden y| - Laura
+OL,15,      GHaikala
+OL,16, 01.00GYle Uutiset ja s{{
+OL,17, 01.02GY|radio - toiveiden y| - Laura
+OL,18,      GHaikala
+OL,19, 02.00GYle Uutiset
+OL,20, 02.02GY|radio
+OL,21, 02.15GSunnuntaivieras
+OL,22, 02.37GY|radio
 OL,23,G]  GGDLis{tietoja sivuilla 344-348

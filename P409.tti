@@ -1,18 +1,46 @@
 DE,Yle TV1 HD
-PN,40900
-SC,0000
+PN,40901
+SC,0001
 PS,8140
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 19.12. klo 20
+OL,3,T*/%D]CEnnakkovaroitukset 20.12. klo 5
 OL,4,K
-OL,5,GEtel{-Karjalan, Etel{-Savon ja Pohjois-
-OL,6,GKarjalan maakunnissa huonon ajokelin
-OL,7,Gtodenn{k|isyys on 30 % maanantaina
-OL,8,Glumi- tai r{nt{sateen vuoksi.
+OL,5,GPirkanmaan, Keski-Suomen, Pohjois-
+OL,6,GSavon, Etel{-Pohjanmaan, Pohjanmaan,
+OL,7,GKeski-Pohjanmaan, Pohjois-Pohjanmaan ja
+OL,8,GKainuun maakunnissa sek{ Lapin
+OL,9,Gmaakunnassa lukuun ottamatta
+OL,10,GEnonteki|n, Inarin ja Utsjoen kuntia
+OL,11,Ghuonon ajokelin todenn{k|isyys on 30 %
+OL,12,Gmaanantaina lumi- tai r{nt{sateen
+OL,13,Gvuoksi.
+OL,14,K
+OL,15,GPohjois-Pohjanmaan ja Kainuun
+OL,16,Gmaakunnissa sek{ seuraavissa Lapin
+OL,17,Gkunnissa: Ranua, Posio, Rovaniemi,
+OL,18,GKemij{rvi, Salla, Sodankyl{,
+OL,19,GPelkosenniemi ja Savukoski huonon
+OL,20,Gajokelin todenn{k|isyys on 30 %
+OL,21,Gtiistaina lumisateen vuoksi.
+OL,22,K
+OL,23,K
+PN,40902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,2,Tj5$F]DIlmatieteen laitos
+OL,3,T*/%D]CEnnakkovaroitukset 20.12. klo 5
+OL,4,K
+OL,5,GEnnakkovaroitukset koskevat seuraavan
+OL,6,G24 tunnin j{lkeist{ aikaa.
+OL,7,K
+OL,8,K
 OL,9,K
-OL,10,GEnnakkovaroitukset koskevat seuraavan
-OL,11,G24 tunnin j{lkeist{ aikaa.
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G  Voimassaolevat varoitukset s. 401
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

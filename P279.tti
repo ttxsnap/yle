@@ -8,17 +8,17 @@ OL,2,K
 OL,3,FBoston             28 20  8  71,4
 OL,4,FPhiladelphia       28 19  9  67,9
 OL,5,FMiami              27 18  9  66,7
-OL,6,FAtlanta            26 16 10  61,5
+OL,6,FAtlanta            27 17 10  63,0
 OL,7,FDetroit            27 16 11  59,3
-OL,8,FOrlando            26 14 12  53,8
-OL,9,BNew York           28 15 13  53,6
-OL,10,BChicago            27 12 15  44,4
+OL,8,FNew York           28 15 13  53,6
+OL,9,BOrlando            27 14 13  51,9
+OL,10,BChicago            28 12 16  42,9
 OL,11,BToronto            27 11 16  40,7
 OL,12,BIndiana            27 11 16  40,7
 OL,13,GCleveland          28 11 17  39,3
 OL,14,GWashington         28 10 18  35,7
-OL,15,GCharlotte          26  9 17  34,6
-OL,16,GBrooklyn           27  9 18  33,3
+OL,15,GBrooklyn           27  9 18  33,3
+OL,16,GCharlotte          27  9 18  33,3
 OL,17,GMilwaukee          29  5 24  17,2
 OL,18,K
 OL,19,K
@@ -37,8 +37,8 @@ OL,4,FLA Lakers          27 21  6  77,8
 OL,5,FHouston            28 21  7  75,0
 OL,6,FMinnesota          29 20  9  69,0
 OL,7,FMemphis            29 19 10  65,5
-OL,8,FPortland           27 16 11  59,3
-OL,9,BDallas             26 15 11  57,7
+OL,8,FPortland           28 17 11  60,7
+OL,9,BDallas             27 16 11  59,3
 OL,10,BDenver             25 14 11  56,0
 OL,11,BOklahoma           27 14 13  51,9
 OL,12,BGolden State       27 14 13  51,9
@@ -60,26 +60,26 @@ CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G      G 3/5
 OL,2,K
 OL,3,B20.12.
-OL,4, Charlotte     - Portland      F01.00
-OL,5, Atlanta       - Orlando       F02.00
-OL,6, Dallas        - Chicago       F03.00
-OL,7, Denver        - LA Lakers     F04.00
-OL,8, Brooklyn      - Washington    F22.00
-OL,9, Toronto       - Houston       F22.30
-OL,10, Memphis       - Phoenix       F23.00
-OL,11,K
-OL,12,B21.12.
-OL,13, Miami         - Sacramento    F01.00
-OL,14, Cleveland     - Utah          F01.00
-OL,15, New Orleans   - San Antonio   F02.00
-OL,16, Atlanta       - Oklahoma      F02.00
-OL,17, Milwaukee     - Golden State  F03.00
-OL,18, Boston        - Detroit       F03.00
-OL,19, LA Clippers   - Indiana       F05.00
-OL,20,K
-OL,21,B22.12.
-OL,22, Orlando       - Sacramento    F02.00
-OL,23, Charlotte     - Philadelphia  F02.00
+OL,4, Brooklyn      - Washington    F22.00
+OL,5, Toronto       - Houston       F22.30
+OL,6, Memphis       - Phoenix       F23.00
+OL,7,K
+OL,8,B21.12.
+OL,9, Miami         - Sacramento    F01.00
+OL,10, Cleveland     - Utah          F01.00
+OL,11, New Orleans   - San Antonio   F02.00
+OL,12, Atlanta       - Oklahoma      F02.00
+OL,13, Milwaukee     - Golden State  F03.00
+OL,14, Boston        - Detroit       F03.00
+OL,15, LA Clippers   - Indiana       F05.00
+OL,16,K
+OL,17,B22.12.
+OL,18, Orlando       - Sacramento    F02.00
+OL,19, Charlotte     - Philadelphia  F02.00
+OL,20, Cleveland     - New York      F02.00
+OL,21, Brooklyn      - Portland      F02.30
+OL,22, Miami         - Chicago       F02.30
+OL,23, Minnesota     - Phoenix       F03.00
 PN,27904
 SC,0004
 PS,8140
@@ -95,9 +95,9 @@ OL,8,GStephen Curry             GSW    28,7
 OL,9,GScottie Barnes            TOR    28,1
 OL,10,GJayson Tatum              BOS    27,4
 OL,11,GGiannis Antetokounmpo     MIA    27,3
-OL,12,GJamal Murray              DEN    25,9
-OL,13,GAustin Reaves             LAL    25,8
-OL,14,GCooper Flagg              DAL    25,8
+OL,12,GCooper Flagg              DAL    26,6
+OL,13,GJamal Murray              DEN    25,9
+OL,14,GAustin Reaves             LAL    25,8
 OL,15,GDevin Booker              PHX    25,7
 OL,16,GJalen Brunson             NYK    25,4
 OL,17,GDonovan Mitchell          CLE    25,3

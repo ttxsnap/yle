@@ -32,26 +32,26 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 2/8
 OL,2,K
-OL,3,Bla 19.12.
-OL,4,GKarkkila     - JBA          B63-69
-OL,5,K
-OL,6,Bsu 20.12.
-OL,7,GRaPy         - LrNMKY       Fklo 17.00
-OL,8,GHuima        - Pantterit    Fklo 17.00
-OL,9,K
-OL,10,Bsu 3.1.2027
-OL,11,GKarkkila     - LrNMKY       Fklo 16.00
-OL,12,GRaPy         - Pyrint| A    Fklo 17.00
-OL,13,GHNMKY        - ACO Basket   Fklo 17.00
-OL,14,GPantterit    - Kobrat       Fklo 17.00
-OL,15,K
-OL,16,Bto 7.1.2027
-OL,17,GLrNMKY       - Huima        Fklo 18.30
-OL,18,GJBA          - Pantterit    Fklo 18.30
-OL,19,GPyrint| A    - Karkkila     Fklo 19.00
-OL,20,K
-OL,21,B         Otteluseuranta s. 275
-OL,22,K
+OL,3,Bsu 20.12.
+OL,4,GRaPy         - LrNMKY       Fklo 17.00
+OL,5,GHuima        - Pantterit    Fklo 17.00
+OL,6,K
+OL,7,Bsu 3.1.2027
+OL,8,GKarkkila     - LrNMKY       Fklo 16.00
+OL,9,GRaPy         - Pyrint| A    Fklo 17.00
+OL,10,GHNMKY        - ACO Basket   Fklo 17.00
+OL,11,GPantterit    - Kobrat       Fklo 17.00
+OL,12,K
+OL,13,Bto 7.1.2027
+OL,14,GLrNMKY       - Huima        Fklo 18.30
+OL,15,GJBA          - Pantterit    Fklo 18.30
+OL,16,GPyrint| A    - Karkkila     Fklo 19.00
+OL,17,K
+OL,18,Bpe 8.1.2027
+OL,19,GACO Basket   - RaPy         Fklo 18.30
+OL,20,GKobrat       - HBA          Fklo 18.30
+OL,21,GToPo         - HNMKY        Fklo 18.30
+OL,22,B         Otteluseuranta s. 275
 OL,23,K
 PN,27603
 SC,0003
@@ -75,7 +75,7 @@ OL,15,FRunkosarjassa pelataan 20 kierrosta
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,K
+OL,19,B         Otteluseuranta s. 275
 OL,20,K
 OL,21,K
 OL,22,K
@@ -104,7 +104,7 @@ OL,17,Bke 13.1.2027
 OL,18,GPajulahti    - Honka II     Fklo 18.30
 OL,19,K
 OL,20,K
-OL,21,K
+OL,21,B         Otteluseuranta s. 275
 OL,22,K
 OL,23,K
 PN,27605
@@ -196,22 +196,22 @@ OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 8/8
 OL,2,K
 OL,3,BLOHKO B
 OL,4,K
-OL,5,Bla 19.12.
-OL,6,GJBA          - Catz         B73-62
-OL,7,K
-OL,8,Bsu 20.12.
-OL,9,GKataja       - BC Nokia II  Fklo 15.30
-OL,10,GVilpas       - PeKa A       Fklo 17.00
-OL,11,GHyPo         - Feeniks      Fklo 17.00
-OL,12,GTikS         - Kouvot       Fklo 18.00
+OL,5,Bsu 20.12.
+OL,6,GKataja       - BC Nokia II  Fklo 15.30
+OL,7,GVilpas       - PeKa A       Fklo 17.00
+OL,8,GHyPo         - Feeniks      Fklo 17.00
+OL,9,GTikS         - Kouvot       Fklo 18.00
+OL,10,K
+OL,11,Bla 2.1.2027
+OL,12,GVilpas       - Feeniks      Fklo 12.00
 OL,13,K
-OL,14,Bla 2.1.2027
-OL,15,GVilpas       - Feeniks      Fklo 12.00
-OL,16,K
-OL,17,Bsu 3.1.2027
-OL,18,GTikS         - PeKa A       Fklo 14.00
-OL,19,GJBA          - Kouvot       Fklo 15.00
-OL,20,K
-OL,21,K
+OL,14,Bsu 3.1.2027
+OL,15,GTikS         - PeKa A       Fklo 14.00
+OL,16,GJBA          - Kouvot       Fklo 15.00
+OL,17,K
+OL,18,Bke 6.1.2027
+OL,19,GKataja       - Catz         Fklo 13.30
+OL,20,GBC Nokia II  - Lemkem       Fklo 18.30
+OL,21,GHyPo         - JBA          Fklo 18.30
 OL,22,K
 OL,23,B         Otteluseuranta s. 275

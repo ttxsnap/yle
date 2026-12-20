@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Lauantai 19.12.
+CT,8,T
+OL,1,E]         G]                   E D 1/2
+OL,2,E]GNELONEN G]E    Sunnuntai 20.12.
 OL,3,U#########^W############################
-OL,4,G17.55GTulossa: HelsinkiMission Joulun
-OL,5,G     Gt{hdet -konsertti
-OL,6,G18.00GVain el{m{{: Joulu
-OL,7,G19.30GAmazing Race Suomi
-OL,8,G21.30GEp{tyypillisesti
-OL,9,G22.30GTulossa: Elisa Viihde -
-OL,10,G     Galkuper{issarja Kylm{{n kadonneet
-OL,11,G22.35GKorisliiga 360
-OL,12,G22.40GThe Sentinel - Salaliitto (12)
-OL,13,G00.55GOperaatio Napoleon (16)
-OL,14,G03.25GUusi el{m{ Floridassa
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,G06.00GBing ja yst{v{t
+OL,5,G06.15GMuumilaakson tarinoita
+OL,6,G06.40GMuumilaakson tarinoita
+OL,7,G07.00GLEGO Friends: Uusi luku
+OL,8,G07.10GLEGO Friends: Uusi luku
+OL,9,G07.25GLEGO Ninjago: Lohik{{rmeiden
+OL,10,G     Gnousu
+OL,11,G07.45GSmurffit
+OL,12,G08.00GSmurffit
+OL,13,G08.10GSonic Boom (7)
+OL,14,G08.25GSonic Boom (7)
+OL,15,G08.35GMiraculous: Ladybugin ja Cat
+OL,16,G     GNoirin seikkailut
+OL,17,G09.00GKorkeasaari
+OL,18,G10.00GJaksa paremmin
+OL,19,G10.30GMaryn helpot kokkailut
+OL,20,G11.00GMaryn helpot kokkailut
+OL,21,G11.30GTapahtui Vegasissa (12)
+OL,22,G13.35GTulossa elokuvateattereihin:
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/2
+OL,2,E]GNELONEN G]E    Sunnuntai 20.12.
+OL,3,U#########^W############################
+OL,4,G13.40GSuomen huutokauppakeisari
+OL,5,G14.40GBurgerimiehet kes{lomalla
+OL,6,G15.40GUneton Seattlessa (S)
+OL,7,G17.55GTulossa: ERNA HUSKO #NOFILTER
+OL,8,G18.00GSami Kieksi - Digihuijaukset
+OL,9,G19.00GEp{tyypillisesti
+OL,10,G20.00GHelsinkiMission Joulun t{hdet -
+OL,11,G     Gkonsertti
+OL,12,G21.30GKylm{{n kadonneet (12)
+OL,13,G22.35GTulossa: Raskasta Joulua 2026
+OL,14,G22.40GAmazing Race Suomi
+OL,15,G00.35GOperaatio Napoleon (16)
+OL,16,G03.00GPoliisit 24/7
+OL,17,G03.35GPoliisit 24/7
+OL,18,G04.05GSuomen huutokauppakeisari
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300

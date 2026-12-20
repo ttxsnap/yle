@@ -29,16 +29,16 @@ PN,59602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DMPuskatutkaL B\P{ivitetty 23:57G 2/3
+OL,1,B]DMPuskatutkaL B\P{ivitetty 05:54G 2/3
 OL,3,D]G Finnish Flora & Fauna - OHFF.fi
 OL,4,K
 OL,5,C* GAgendalla ..
 OL,6,C3.1 10 GOG3E/P   DOHFF-0006CSSB 80/60/
 OL,7,C4.1 11 GOG3E/P   DOHFF-0010CSSB/FT8 80
 OL,8,K
-OL,9,C* GPuskassa t{n{{n oli
-OL,10,C13:02 3680k CSSB GOH3KRH  DOHFF-0009
-OL,11,C11:53 14245kCSSB GOH2NOS/PDOHFF-1935
+OL,9,K
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -55,26 +55,26 @@ PN,59603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,S]Q <5<<4<4  B\  P{ivitetty 23:56 G 3/3
+OL,1,S]Q <5<<4<4  B\  P{ivitetty 05:54 G 3/3
 OL,2,S]Q -%%!%%    \
 OL,3,A]G FinDMR:n viimeksi kuullut asemat
 OL,4,K
 OL,5,CAika  Kutsu    Toistin          RSSI *
-OL,6,G23:53FOH6EYP  GOH6RUJ Jyv{skyl{B -78A
-OL,7,G22:54FOH2DTI  GOH2DMRE JuhanilaB -73A
-OL,8,G22:53FOH3GMZ  GOH2DMRE JuhanilaC-104A
-OL,9,G22:45FOH2DPN  GOH2DMRE JuhanilaB -80A
-OL,10,G22:15FOH2EPI  GOH2RUF Vantaa   C-103A
-OL,11,G20:48FOH3OM   GOH3DMRA Lahti   C -92A
-OL,12,G20:47FOH6CGH  GOH6DMR Kokkola       A
-OL,13,G19:33FOH2II   GOH2DMRE JuhanilaB -86A
-OL,14,G19:32FOH2TJS  GOH6RAH Sein{jokiB -43A
-OL,15,G19:30FOH6JAT  GOH6RUS J{ms{    C-121A
-OL,16,G19:27FOH2ABB  GOH2DMRA Porvoo  C-103A
-OL,17,G19:26FOH6CZP  GOH6RAH Sein{jokiB -43A
-OL,18,G19:25FOH8DXS  GOH8RMD Oulu 2m       A
-OL,19,G19:25FOH5MWZ  GOH5RUG Kouvola  B -89A
-OL,20,G19:25FOH2LOI  GOH2RUP J{rvenp{{C-110A
-OL,21,G19:25FOH2BVL  GOH2DMRH Pasila  C-103A
+OL,6,G01:32FOH3LMM  GOH3RNE Tampere V     A
+OL,7,G00:35FOH2DTI  GOH2DMRE JuhanilaB -75A
+OL,8,U$$$ $,$$C19.12.2026U((, ((,((
+OL,9,G23:53FOH6EYP  GOH6RUJ Jyv{skyl{B -78A
+OL,10,G22:53FOH3GMZ  GOH2DMRE JuhanilaC-104A
+OL,11,G22:45FOH2DPN  GOH2DMRE JuhanilaB -80A
+OL,12,G22:15FOH2EPI  GOH2RUF Vantaa   C-103A
+OL,13,G20:48FOH3OM   GOH3DMRA Lahti   C -92A
+OL,14,G20:47FOH6CGH  GOH6DMR Kokkola       A
+OL,15,G19:33FOH2II   GOH2DMRE JuhanilaB -86A
+OL,16,G19:32FOH2TJS  GOH6RAH Sein{jokiB -43A
+OL,17,G19:30FOH6JAT  GOH6RUS J{ms{    C-121A
+OL,18,G19:27FOH2ABB  GOH2DMRA Porvoo  C-103A
+OL,19,G19:26FOH6CZP  GOH6RAH Sein{jokiB -43A
+OL,20,G19:25FOH8DXS  GOH8RMD Oulu 2m       A
+OL,21,G19:25FOH5MWZ  GOH5RUG Kouvola  B -89A
 OL,22,CSuomen aikaa.ABCBittivirhe
 OL,23,CKatso lis{{: brandmeister.network

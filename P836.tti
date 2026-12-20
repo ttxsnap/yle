@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,83600
-SC,0000
+PN,83601
+SC,0001
 PS,8140
-OL,1,E18          ZQ(,                   G.
+CT,8,T
+OL,1,E18          ZQ(,                 G 1/3
 OL,2,G. ZQ~76jj76j76  ~774k}k74
 OL,3,G  ZQ5 jnj5 j*-|5# 5  5j*-|0 G.
 OL,4,G  ZQouejj5 jjuez?z5  5jju%
@@ -25,6 +26,57 @@ OL,20,W0  R,#/?'     Q  W  ppp|||/s}w}~
 OL,21,Wtp0  Qj5Wppx|~/?s{}v??
 OL,22,G] T
 OL,23,G]
-OL,24,
-OL,26,@
-FL,7FF,7FF,7FF,7FF,7FF,7FF
+PN,83602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,U`~?//o/////G 2/3
+OL,2,U,,,(Qx?tU$,,,(Q`>}0U$,,,,,(Q`~m0U$,,
+OL,3,D * W`ssq"D .T $W"`ssq T(  D. Wbssp!D *
+OL,4,T!0WhgsssmT xo}0WhgsssmT xm0WhgsssmT` !
+OL,5,T"'Wjjx}zjTj}xWjhx}xjTj}xWjjx}zjT+!
+OL,6,TxtWjv%5g~T +?!Wjv%5g~T +?!Wjv%5g~T`|0
+OL,7,To?Wjoo~T`l0  Wj}yT   xdWj~ooT*%
+OL,8,T0 Wj}v~T"/!~}Wjv~v~Th4+'Wjv~}T  0
+OL,9,Wp  ~?}y4T `"!W~}y4T#`  W~}y?4 `0
+OL,10,V+}~?k~k4pW`p~k~~ktpV`0~k~k|?!
+OL,11,V "#(?+=+' "o?)?+=+' "o?)?+=##
+OL,12,T"`0Sh  hT   n$  Sh  hT   n$  Sh  hT`0"
+OL,13,T o?Sj  jTh4  ~}Sj  jTh4  ~}Sj  jTo?
+OL,14,Txt Sz0`ndT# p0"!Sj  z0T# p0"!Sz0 j T`|0
+OL,15,To;S*j*"*"T j~ Shki*j*T j~ S*j*hkiT*{%
+OL,16,V  W td`d D.T#!  S"D   * T#!     S"T
+OL,17,V   h!:!6V`pW`p  `p W` `F from theGNYC
+OL,18,V  `%h!: 8-,a&b=`&b=W6 : FGwater tower
+OL,19,R )&   ),+,,! ",!W",&"l% `F barn owls!
+OL,20,Dilla  W 8#i h D * W6 6Wpv0D     *   D
+OL,21,Drter V h!  `=dW<0 1"c0 8!p` W8d  `0D .
+OL,22,Date V0 u 8 6V6h!7h!8!:h1h!a%z0vW8!: 0
+OL,23,D    R"#"# #  "! "!# ##!#!W # #"# ###E19
+PN,83603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,V pp x||0  D. R`}0 Fo R xu A.  V`|G 3/3
+OL,2,V~'k}j5ouRit `x}+)0 ~0~?g}t0`8V'+5~?4
+OL,3,W+%~'2*R"}^7o}!WxR*>' +oo~? W ~? oxt!
+OL,4,W^zwx5o}' R"'W0R!Wx}tpx}0R+! W~wp~j7{5
+OL,5,Wh/'    Wp|/|>mt #/'*}%
+OL,6,G^AHoI W`~?#  +e j'#o'  +  }0 D.
+OL,7,C^ .   Wo'  xt z  5 0  n$ '#% o- F  o
+OL,8,W   S (y0W`.###o  }x'   `~!   U p|}0G.
+OL,9,E *S`fn?1Q*|<W ~  7 `  (?# Q~4 U)f BH.
+OL,10,^  S89Q} Q   ` W ! +!  Q`t " h Uw=9
+OL,11,S^ `v?Qk}tp`|5  +t p~l|?k=<|{U??af$
+OL,12,S^ f'Q(o~'up7/yt0x3!~?(ww&+vU*;9
+OL,13,S^ 9Q0~?!    "o'#"+#o}"m}2o'  kwUmf$
+OL,14,S^b~Q}!  xl0 `tpp0p~tn//~4 "U?o;1
+OL,15,S^xoQg5  z?//lvo'   "o'    +}  k?Uxonn
+OL,16,S^9=Q5  0   k% `|0 "'  xt  k  *~U7{4
+OL,17,S^f?"Qt  "o?  z  "/! `5    j5  +#U~v/1
+OL,18,S^;y}Q+t     ho  0  `~u  "!  z{0  Uj/g$
+OL,19,S^*/Q/}t`px?k0 "//# kt0  p~~nmpU8i}
+OL,20,S^ "a|Q2oo}`}0    `~7{vc/U?&U/'
+OL,21,S ~} "+o?xQoe>'i||v/t+ogh//#! ~}
+OL,22,S^"!` Q ( p0#/&).=&//&! ! *% ! "!
+OL,23,E19    S n}Q4             "Dillarterate

@@ -17,14 +17,14 @@ OL,11,GKampparit      9  2  1  6  40-50   5
 OL,12,GWP 35          9  1  1  7  26-57   3
 OL,13,GOLS           11  0  0 11  32-98   0
 OL,14,K
-OL,15,Bla 19.12.
-OL,16,GNaruker{     - OLS          B6-2
-OL,17,GBotnia       - Akilles      B10-1
-OL,18,Bsu 20.12.
-OL,19,GHIFK         - OLS          Fklo 13.00
-OL,20,GNaruker{     - WP 35        Fklo 15.00
-OL,21,GKampparit    - Botnia       Fklo 15.00
-OL,22,GVeiter{      - Akilles      Fklo 16.00
+OL,15,Bsu 20.12.
+OL,16,GHIFK         - OLS          Fklo 13.00
+OL,17,GNaruker{     - WP 35        Fklo 15.00
+OL,18,GKampparit    - Botnia       Fklo 15.00
+OL,19,GVeiter{      - Akilles      Fklo 16.00
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,B         Otteluseuranta s. 239
 PN,24002
 SC,0002
@@ -65,21 +65,21 @@ OL,5,GAkilles        4  4  0  0  39-4   8
 OL,6,GKampparit/JPS  4  2  0  2  11-27  4
 OL,7,GSudet          4  0  0  4   9-28  0
 OL,8,K
-OL,9,Bla 19.12.
-OL,10,GKampparit/JPS- Akilles      B1-9
-OL,11,GSudet        - Akilles      B1-9
-OL,12,GKampparit/JPS- Sudet        B4-3
-OL,13,Bla 16.1.2027
-OL,14,GAkilles      - Sudet        Fklo 11.00
-OL,15,GSudet        - Kampparit/JPSFklo 14.00
-OL,16,GKampparit/JPS- Akilles      Fklo 17.00
-OL,17,Bla 13.2.2027
-OL,18,GKampparit/JPS- Sudet        Fklo 11.00
-OL,19,GSudet        - Akilles      Fklo 14.00
-OL,20,GAkilles      - Kampparit/JPSFklo 17.00
+OL,9,Bla 16.1.2027
+OL,10,GAkilles      - Sudet        Fklo 11.00
+OL,11,GSudet        - Kampparit/JPSFklo 14.00
+OL,12,GKampparit/JPS- Akilles      Fklo 17.00
+OL,13,Bla 13.2.2027
+OL,14,GKampparit/JPS- Sudet        Fklo 11.00
+OL,15,GSudet        - Akilles      Fklo 14.00
+OL,16,GAkilles      - Kampparit/JPSFklo 17.00
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B         Otteluseuranta s. 239
+OL,23,K
 PN,24004
 SC,0004
 PS,8140

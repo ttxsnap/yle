@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Lauantai 19.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Sunnuntai 20.12.
 OL,3,W#########^U############################
-OL,4,G18.00GRemppa vai muutto Uusi-Seelanti
-OL,5,G19.00GHuvila & Huussi
-OL,6,G20.00GRemppa vai muutto Suomi
-OL,7,G21.00GTulossa: Syke
-OL,8,G21.05GVain el{m{{: Joulu
-OL,9,G22.35GSelviytyj{t Suomi
-OL,10,G00.40GVaatekaapin vallankumous
-OL,11,G01.40GPetolliset
-OL,12,G03.10GRemppa vai muutto Uusi-Seelanti
-OL,13,K
-OL,14,K
+OL,4,G09.00GHuvila & Huussi
+OL,5,G10.00GHuvila & Huussi
+OL,6,G11.00GMichelin-kokkien keitti|iss{
+OL,7,G12.00GMichelin-kokkien keitti|iss{
+OL,8,G13.00GAmisp{iv{kirjat
+OL,9,G13.30GAmisp{iv{kirjat
+OL,10,G14.00GVaatekaapin vallankumous
+OL,11,G15.00GKiinteist|veljekset: Kohti
+OL,12,G     Gunelmakotia
+OL,13,G16.00GRemppa vai muutto Uusi-Seelanti
+OL,14,G17.00GRemppa vai muutto Uusi-Seelanti
+OL,15,G18.00GRemppa vai muutto Suomi
+OL,16,G19.00GTulossa elokuvateattereihin:
+OL,17,G     GKyll{ is{ osaa Espanjassa
+OL,18,G19.05GSofia Bling Bling Dubai
+OL,19,G19.25GSofia Bling Bling Dubai
+OL,20,G19.45GSofia Bling Bling Dubai
+OL,21,G20.00GSyke
+OL,22,G20.30GSyke
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Sunnuntai 20.12.
+OL,3,W#########^U############################
+OL,4,G21.00GSyke
+OL,5,G21.35GSyke
+OL,6,G22.05GSyke
+OL,7,G22.35GSyke
+OL,8,G23.10GTulossa: Syke
+OL,9,G23.15GKumman kaa (S)
+OL,10,G23.45GKumman kaa (S)
+OL,11,G00.15GKumman kaa (S)
+OL,12,G00.45GRosvopankki (7)
+OL,13,G01.45GVaatekaapin vallankumous
+OL,14,G02.45GPetolliset
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

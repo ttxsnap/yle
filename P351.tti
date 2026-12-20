@@ -1,30 +1,163 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 19.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Is{ Brown ja h{nen laumansa
-OL,5,A(7)
-OL,6,GKausi 13, 6/10. Kannustava vaimo. Is{
-OL,7,GBrown tutkii vanhemman konstaapelin
-OL,8,Gkuolemaa, joka tapahtui poliisien
-OL,9,Gp{iv{llisill{. Samassa tilaisuudessa
-OL,10,Gmy|s komisario Goodfellowin vaimo
-OL,11,Gjoutuu hy|kk{yksen kohteeksi. Onko
-OL,12,Gmahdollista, ett{ joku kantoi kaunaa
-OL,13,Guhrille? (U)
-OL,14,A---------------------------------------
-OL,15,BKlo 17.56 Str|ms|n joulukalenteri
-OL,16,GValoin ja koristein luotua saa,
-OL,17,Gkaunista joulun tunnelmaa.
-OL,18,K
+OL,4,BKlo 7.00 Varislintujen salatut el{m{tET
+OL,5,GVarislintujen salatut el{m{t -
+OL,6,Gdokumentti kertoo {lykk{{st{ ja
+OL,7,Gsopeutumiskykyisest{ linturyhm{st{,
+OL,8,Gjonka el{m{ on paljon monimuotoisempaa
+OL,9,Gkuin arkinen ensivaikutelma antaa
+OL,10,Gymm{rt{{. Ohjaus: Petri Merta (Suomi
+OL,11,G2026)
+OL,12,A---------------------------------------
+OL,13,BKlo 8.00 Prisma: Dinosaurusten j{ljill{
+OL,14,A(7)ET
+OL,15,GKausi 1, 1/6. Triceratops. Muinaisessa
+OL,16,GPohjois-Amerikassa 66 miljoonaa vuotta
+OL,17,Gsitten orvoksi j{{nyt Triceratopsin
+OL,18,Gpoikanen taistelee selviytymisest{{n
+OL,19,Gpetojen ja muiden vaarojen keskell{.
+OL,20,G(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.10 Flinkkil{ & Kellom{ki
+OL,5,GAnne Flinkkil{n erikoishaastattelussa
+OL,6,Gyhdysvaltalainen astronautti, {iti ja
+OL,7,Gtaiteilija Karen Nyberg. Karen tiet{{,
+OL,8,Gmilt{ maapallo n{ytt{{, mutta tiet{{k|
+OL,9,Gh{n, milt{ t{hdet tuoksuvat?
+OL,10,A---------------------------------------
+OL,11,BKlo 11.15 Tuhkimotarinoita:
+OL,12,BPy|r{tuolista huipulleET
+OL,13,G15-vuotiaana halvaantuneen Ullan,
+OL,14,Gtuoreen ratamoottoripy|r{ilyn
+OL,15,Gmaailmanmestarin uskomaton tarina
+OL,16,Gp{rj{{misest{, tahdosta ja sisusta.
+OL,17,GMiten Ulla suhtautuu Outi Brouxin ja
+OL,18,Gparalympiamitalisti Henry Mannin
+OL,19,Gehdotukseen? (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.05 Tuntematon perillinen
+OL,5,GKausi 5, 6/6. Bj{rsj|lag}rdin t{ti
+OL,6,GPrysselius. Christine W{rava oli
+OL,7,Gtunnettu hahmo kyl{ss{{n. Kukaan ei
+OL,8,Gkuitenkaan tied{, ovatko h{nen
+OL,9,Gperillisens{ Virossa vai It{vallassa.
+OL,10,GTapaus "Budapestin varjo" saadaan
+OL,11,Gp{{t|kseen.
+OL,12,A---------------------------------------
+OL,13,BKlo 13.05 Unelmakoti
+OL,14,GKausi 13, 4/11. 30 neli|n kartano. Sara
+OL,15,Gja William haaveilevat kartanosta!
+OL,16,GMutta koska heid{n talonsa t{ytyy olla
+OL,17,Gsiirrett{viss{, jos he saavat t|it{
+OL,18,Gtoisaalta, heid{n on tyydytt{v{ 30
+OL,19,Gneli|metriin.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.05 Akuutti: Pakkomielle seksiin
+OL,5,A(12)ET
+OL,6,GMichael Fjellstr|m vet{ytyi pornon
+OL,7,Gmaailmaan, Janne J{{skel{inen etsi
+OL,8,Gseksuaalisia kohtaamisia. [{ness{ ovat
+OL,9,Gitse addiktit, l{heiset ja terapeutit.
+OL,10,GHe kertovat seksi- ja pornoriippuvuuden
+OL,11,Gseurauksista ja toipumisesta.
+OL,12,A---------------------------------------
+OL,13,BKlo 14.40 Outo historiaA(12)ET
+OL,14,G8/8. Onko meit{ kusetettu? Mit{p{ jos
+OL,15,Gse, mit{ luulit tiet{v{si Suomen
+OL,16,Ghistoriasta ei olekaan totta?
+OL,17,GMannerheim sensuroi valokuvia. Simo
+OL,18,GH{yh{st{ rakennettiin myytti.
+OL,19,GK{hvellettiink| L|nnrotin perint|?
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.30 Toivola - Land of HopeET
+OL,5,GUSA:ssa, Pohjois-Michiganissa sijaitsee
+OL,6,GToivolan kyl{. Martin Johnson
+OL,7,Gyst{vineen on osoitus siit{, ett{
+OL,8,Gsuomalaisuus ei l{hde toisen ja
+OL,9,Gkolmannen polven suomalaisista
+OL,10,Gkulumallakaan. O: Erkki M{{tt{nen.
+OL,11,G(2007)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 16.19 Villen keitti| 30 minuutissa
+OL,14,ET
+OL,15,GKausi 1, 4/8. Ville kokkaa riistaa
+OL,16,Gsambialaisittain Allanin opissa.
+OL,17,GLapsivieraat n{ytt{v{t Villelle kuinka
+OL,18,Gtoukista ja kuivatuista pikkukaloista
+OL,19,Gloihditaan sambialaisia perinneherkkuja
+OL,20,Gja haastavat niiden maisteluun.
+OL,21,G(2016)(U)
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.10 Pikkukaupungin poliisiA(12)
+OL,5,GKausi 2, 10/10. Myrkyllinen kimppu.
+OL,6,GVarakas Doug Bodanski l|ytyy kuolleena
+OL,7,Gkotonaan, ja aluksi kuolema n{ytt{{
+OL,8,Golevan tapaturmainen putoaminen
+OL,9,Gportaissa. Pian Karl tiimins{
+OL,10,Gkanssa l|yt{{ todisteita, jotka
+OL,11,Gyhdist{v{t tapauksen er{isiin muihin
+OL,12,Gmurhiin.  Karl varoittaa Cassandraa
+OL,13,Gpysym{{n poissa tapauksen tutkimisesta,
+OL,14,Gmutta onnistuuko t{m{ siin{? (U)
+OL,15,A---------------------------------------
+OL,16,BKlo 17.56 Str|ms|n joulukalenteri
+OL,17,GArjen hy|rin{ unohtuu, kun mukissa
+OL,18,Gjoulu maistuu.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
