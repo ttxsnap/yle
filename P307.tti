@@ -6,25 +6,25 @@ CT,8,T
 OL,1,G]         E]                   C G 1/2
 OL,2,G]ELiv     E]C    Sunnuntai 20.12.
 OL,3,W#########^U############################
-OL,4,G09.00GHuvila & Huussi
-OL,5,G10.00GHuvila & Huussi
-OL,6,G11.00GMichelin-kokkien keitti|iss{
-OL,7,G12.00GMichelin-kokkien keitti|iss{
-OL,8,G13.00GAmisp{iv{kirjat
-OL,9,G13.30GAmisp{iv{kirjat
-OL,10,G14.00GVaatekaapin vallankumous
-OL,11,G15.00GKiinteist|veljekset: Kohti
-OL,12,G     Gunelmakotia
-OL,13,G16.00GRemppa vai muutto Uusi-Seelanti
-OL,14,G17.00GRemppa vai muutto Uusi-Seelanti
-OL,15,G18.00GRemppa vai muutto Suomi
-OL,16,G19.00GTulossa elokuvateattereihin:
-OL,17,G     GKyll{ is{ osaa Espanjassa
-OL,18,G19.05GSofia Bling Bling Dubai
-OL,19,G19.25GSofia Bling Bling Dubai
-OL,20,G19.45GSofia Bling Bling Dubai
-OL,21,G20.00GSyke
-OL,22,G20.30GSyke
+OL,4,G10.00GHuvila & Huussi
+OL,5,G11.00GMichelin-kokkien keitti|iss{
+OL,6,G12.00GMichelin-kokkien keitti|iss{
+OL,7,G13.00GAmisp{iv{kirjat
+OL,8,G13.30GAmisp{iv{kirjat
+OL,9,G14.00GVaatekaapin vallankumous
+OL,10,G15.00GKiinteist|veljekset: Kohti
+OL,11,G     Gunelmakotia
+OL,12,G16.00GRemppa vai muutto Uusi-Seelanti
+OL,13,G17.00GRemppa vai muutto Uusi-Seelanti
+OL,14,G18.00GRemppa vai muutto Suomi
+OL,15,G19.00GTulossa elokuvateattereihin:
+OL,16,G     GKyll{ is{ osaa Espanjassa
+OL,17,G19.05GSofia Bling Bling Dubai
+OL,18,G19.25GSofia Bling Bling Dubai
+OL,19,G19.45GSofia Bling Bling Dubai
+OL,20,G20.00GSyke
+OL,21,G20.30GSyke
+OL,22,G21.00GSyke
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
 PN,30702
 SC,0002
@@ -33,17 +33,17 @@ CT,8,T
 OL,1,G]         E]                   C G 2/2
 OL,2,G]ELiv     E]C    Sunnuntai 20.12.
 OL,3,W#########^U############################
-OL,4,G21.00GSyke
-OL,5,G21.35GSyke
-OL,6,G22.05GSyke
-OL,7,G22.35GSyke
-OL,8,G23.10GTulossa: Syke
-OL,9,G23.15GKumman kaa (S)
-OL,10,G23.45GKumman kaa (S)
-OL,11,G00.15GKumman kaa (S)
-OL,12,G00.45GRosvopankki (7)
-OL,13,G01.45GVaatekaapin vallankumous
-OL,14,G02.45GPetolliset
+OL,4,G21.35GSyke
+OL,5,G22.05GSyke
+OL,6,G22.35GSyke
+OL,7,G23.10GTulossa: Syke
+OL,8,G23.15GKumman kaa (S)
+OL,9,G23.45GKumman kaa (S)
+OL,10,G00.15GKumman kaa (S)
+OL,11,G00.45GRosvopankki (7)
+OL,12,G01.45GVaatekaapin vallankumous
+OL,13,G02.45GPetolliset
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

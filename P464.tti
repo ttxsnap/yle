@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,46401
-SC,0001
+PN,46400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]G           TURKU 18.12.        G 1/2
-OL,2,B]D       TOTO5-PELIN TULOKSET
-OL,3,K
-OL,4,   BL[HT\ NO NIMI              POISSA
-OL,5,  L4/T5-1  5 Takamaan Lurjus   1
-OL,6,K
-OL,7,  L5/T5-2  5 Star Striker      -
-OL,8,K
-OL,9,  L6/T5-3  7 Birchwood Beast   -
-OL,10,K
-OL,11,  L7/T5-4  5 Truthisoutthere   -
+OL,1,D]GKAUSTINEN (15)       TILANNE 11:54:10
+OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
+OL,3,    BL4/T4-1 BL5/T4-2 BL6/T4-3 BL7/T4-4
+OL,4, B1       G1       G1       G1       G2
+OL,5, B2      F56      F21       G1      G12
+OL,6, B3       G0       G5       G5      G27
+OL,7, B4      G14      G13       G1       G1
+OL,8, B5       G1       G7       G6      F29
+OL,9, B6       G3      G17      F51       G2
+OL,10, B7       G1      G16       G0       G6
+OL,11, B8       G5      G17      G24       G8
 OL,12,K
-OL,13,  L8/T5-5  7 Kajas Poseidon    3
-OL,14,K
-OL,15,K
+OL,13, B9       A0       G2       G1      G13
+OL,14,B10      G19                G2
+OL,15,B11                         G8
 OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,BVOITTO-OSUUS
-OL,22, 5-5-7-5-7: 108,68 e
-OL,23,K
-PN,46402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G           TURKU 18.12.        G 2/2
-OL,2,B]D   TOTO5-PELIN PROSENTTIJAKAUMA
-OL,3,      BT5-1  BT5-2  BT5-3  BT5-4  BT5-5
-OL,4, B1      A0     G5    G11    G17     G2
-OL,5, B2     G10    G19     G3     G9     G1
-OL,6, B3      G1     G0     G1    G12     A0
-OL,7, B4      G2     G7     G1     G3    G11
-OL,8, B5     F30    G14     G4     G6     G5
-OL,9, B6      G2    F51     G2     G2    G14
-OL,10, B7      G2     G1    F78     G2    F35
-OL,11, B8     G15     G3     G2     G1     G0
-OL,12,K
-OL,13, B9     G23                  F30     G2
-OL,14,B10      G1                  G17     G0
-OL,15,B11      G2                         G30
-OL,16,B12     G11
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FPeli sulkeutuu pe 18.12. n. klo 19.10
+OL,21,FPeli sulkeutuu su 20.12. n. klo 14.10
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    40 128,93 e  F]D    26 083,80 e
+OL,23,D]G     8 484,81 e  F]D     5 515,12 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

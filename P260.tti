@@ -16,13 +16,13 @@ OL,10,FEIF           14  4  1  9 414-440  9
 OL,11,GSIF           14  4  0 10 345-429  8
 OL,12,G]IFK          14  0  0 14 355-532  0
 OL,13,K
-OL,14,Bla 19.12.
-OL,15,GEIF          - Dicken       B31-23
-OL,16,GSIF          - HIFK         B23-34
-OL,17,GBK-46        - ]IFK         B43-23
-OL,18,Bke 13.1.2027
-OL,19,GEIF          - HIFK         Fklo 18.30
-OL,20,GGrIFK        - Cocks        Fklo 19.00
+OL,14,Bke 13.1.2027
+OL,15,GEIF          - HIFK         Fklo 18.30
+OL,16,GGrIFK        - Cocks        Fklo 19.00
+OL,17,Bla 16.1.2027
+OL,18,GSIF          - Dicken       Fklo 16.00
+OL,19,G]IFK         - BK-46        Fklo 17.30
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
@@ -70,16 +70,16 @@ OL,10,FPIF           12  3  0  9 282-414  6
 OL,11,GSIF           12  2  0 10 259-361  4
 OL,12,GBK-46         12  1  0 11 241-334  2
 OL,13,K
-OL,14,Bla 19.12.
-OL,15,GDicken       - Cocks        B25-30
-OL,16,Bla 9.1.2027
-OL,17,GAtlas        - HIFK         Fklo 15.30
-OL,18,GCocks        - BK-46        Fklo 16.00
-OL,19,GGrIFK        - SIF          Fklo 16.00
-OL,20,GPIF          - Dicken       Fklo 16.00
-OL,21,K
-OL,22,K
-OL,23,K
+OL,14,Bla 9.1.2027
+OL,15,GAtlas        - HIFK         Fklo 15.30
+OL,16,GCocks        - BK-46        Fklo 16.00
+OL,17,GGrIFK        - SIF          Fklo 16.00
+OL,18,GPIF          - Dicken       Fklo 16.00
+OL,19,Bla 16.1.2027
+OL,20,GSIF          - Dicken       Fklo 13.30
+OL,21,GCocks        - HIFK         Fklo 16.00
+OL,22,GGrIFK        - Atlas        Fklo 16.00
+OL,23,GBK-46        - PIF          Fklo 16.00
 PN,26004
 SC,0004
 PS,8140

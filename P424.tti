@@ -3,12 +3,12 @@ PN,42401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]CIlmanlaatu 20.12. klo 4-5      G 1/2
+OL,1,D]CIlmanlaatu 20.12. klo 10-11    G 1/2
 OL,2,T Ckaupungeissa
 OL,3,K
 OL,4,G C                   FIlmanlaatuluokka
-OL,5,BEspoo, Lepp{vaara          hyv{
-OL,6,GHelsinki, Mannerheimintie  hyv{
+OL,5,BEspoo, Lepp{vaara          tyydytt{v{
+OL,6,GHelsinki, Mannerheimintie  tyydytt{v{
 OL,7,BVantaa, Tikkurila          hyv{
 OL,8,GLappeenranta, keskusta     hyv{
 OL,9,BJyv{skyl{, Hannikaisenkatu hyv{
@@ -18,7 +18,7 @@ OL,12,GLahti, Saimaankatu         -
 OL,13,BOulu, keskusta             hyv{
 OL,14,GTampere, Pirkankatu        hyv{
 OL,15,BVaasa, keskusta            hyv{
-OL,16,GTurku, Kauppatori          hyv{
+OL,16,GTurku, Kauppatori          tyydytt{v{
 OL,17,K
 OL,18,K
 OL,19,K

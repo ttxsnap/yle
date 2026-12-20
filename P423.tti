@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 1/4
+OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 1/5
 OL,2,K
 OL,3,CKalpalinna
 OL,4,GKalpalinnantie, 14200 Turenki
@@ -30,7 +30,7 @@ PN,42302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 2/4
+OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 2/5
 OL,2,K
 OL,3,CPeuramaa Ski
 OL,4,GPeuramaantie 114, 02480 Kirkkonummi
@@ -39,71 +39,98 @@ OL,6,FRinteetG3
 OL,7,FHissitG5
 OL,8,FLatuja aukiG0 km
 OL,9,K
-OL,10,CP}minne
-OL,11,GBrunkomin rantatie 1, 10410 ]minnefors
-OL,12,Fp{ivitettyG18.12.
-OL,13,FRinteetG1
-OL,14,FHissitG1
+OL,10,CPorvoo Ski
+OL,11,GKokonniementie 3, 06100 Porvoo
+OL,12,Fp{ivitettyG20.12.
+OL,13,FRinteetG4
+OL,14,FHissitG4
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CRuokolahden FreeSki
-OL,18,GLomatie 16, 56120 Ruokolahti
-OL,19,Fp{ivitettyG12.12.
-OL,20,FRinteetG3
-OL,21,FHissitG3
+OL,17,CP}minne
+OL,18,GBrunkomin rantatie 1, 10410 ]minnefors
+OL,19,Fp{ivitettyG18.12.
+OL,20,FRinteetG1
+OL,21,FHissitG1
 OL,22,FLatuja aukiG0 km
 OL,23,K
 PN,42303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 3/4
+OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 3/5
 OL,2,K
-OL,3,CSappee Resort
-OL,4,GSappeenvuorentie 200, 36450 Salmentaka
-OL,5,Fp{ivitettyG19.12.
-OL,6,FRinteetG5
-OL,7,FHissitG5
+OL,3,CRuokolahden FreeSki
+OL,4,GLomatie 16, 56120 Ruokolahti
+OL,5,Fp{ivitettyG12.12.
+OL,6,FRinteetG3
+OL,7,FHissitG3
 OL,8,FLatuja aukiG0 km
 OL,9,K
-OL,10,CSerena Ski
-OL,11,GTornim{entie 10, 02970 Espoo
-OL,12,Fp{ivitettyG18.12.
-OL,13,FRinteetG4
-OL,14,FHissitG4
+OL,10,CSappee Resort
+OL,11,GSappeenvuorentie 200, 36450 Salmentaka
+OL,12,Fp{ivitettyG19.12.
+OL,13,FRinteetG5
+OL,14,FHissitG5
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CSveitsi
-OL,18,GPujottelutie 1, 05880 Hyvink{{
+OL,17,CSerena Ski
+OL,18,GTornim{entie 10, 02970 Espoo
 OL,19,Fp{ivitettyG18.12.
 OL,20,FRinteetG4
-OL,21,FHissitG5
+OL,21,FHissitG4
 OL,22,FLatuja aukiG0 km
 OL,23,K
 PN,42304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 4/4
+OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 4/5
 OL,2,K
-OL,3,CTalma Ski
-OL,4,GTalmantie 341, 04240 Talma, Sipoo
-OL,5,Fp{ivitettyG19.12.
+OL,3,CSveitsi
+OL,4,GPujottelutie 1, 05880 Hyvink{{
+OL,5,Fp{ivitettyG18.12.
 OL,6,FRinteetG4
-OL,7,FHissitG4
+OL,7,FHissitG5
 OL,8,FLatuja aukiG0 km
 OL,9,K
-OL,10,CUuperi
-OL,11,GViirankankaantie 237
+OL,10,CTalma Ski
+OL,11,GTalmantie 341, 04240 Talma, Sipoo
 OL,12,Fp{ivitettyG19.12.
-OL,13,FRinteetG2
-OL,14,FHissitG2
+OL,13,FRinteetG4
+OL,14,FHissitG4
 OL,15,FLatuja aukiG0 km
 OL,16,K
-OL,17,CVihti Ski Center
-OL,18,GJussinrinne 1, 03250 Ojakkala
-OL,19,Fp{ivitettyG16.12.
-OL,20,FRinteetG9
-OL,21,FHissitG6
-OL,22,FLatuja aukiG1 km
+OL,17,CUuperi
+OL,18,GViirankankaantie 237
+OL,19,Fp{ivitettyG19.12.
+OL,20,FRinteetG2
+OL,21,FHissitG2
+OL,22,FLatuja aukiG0 km
+OL,23,K
+PN,42305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GRINNETIEDOT ETEL[-SUOMI        G 5/5
+OL,2,K
+OL,3,CVihti Ski Center
+OL,4,GJussinrinne 1, 03250 Ojakkala
+OL,5,Fp{ivitettyG16.12.
+OL,6,FRinteetG9
+OL,7,FHissitG6
+OL,8,FLatuja aukiG1 km
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K

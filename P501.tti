@@ -3,7 +3,35 @@ PN,50101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       LAUANTAI   G 1/5
+OL,1,D]GEtel{-Karjala       SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BPime{t suojatievaroittimet
+OL,4,Bh{mm{styttiv{t asukkaita - selvisi,
+OL,5,Bett{ niiden valo onkin laiton
+OL,6,GSuojatievaroittimissa ollut sininen
+OL,7,Gvalo tulee vaihtaa valkoiseen
+OL,8,Gviimeist{{n ennen kes{{.
+OL,9,FMuutama vuosi sitten monet Suomen
+OL,10,Fkaupungit ja kunnat asensivat yhteens{
+OL,11,Fsatoja sinist{ valoa vilkuttavia
+OL,12,Fsuojatievaroittimia suojateidens{
+OL,13,Fvarteen.
+OL,14,GVaroittimet kertoivat autoilijalle,
+OL,15,Gett{ k{velij{ on astumassa suojatielle.
+OL,16,GNyt ne ovat kuitenkin olleet pime{n{ jo
+OL,17,Gpitk{{n useassa kaupungissa.
+OL,18,FEsimerkiksi Lappeenrannassa kaikki
+OL,19,Fvaroittimet ovat pimein{. Kyseess{ ei
+OL,20,Fole vahinko, vaan kaupunki on antanut
+OL,21,Fvalojen palaa loppuun.
+OL,22,K
+OL,23,K
+OL,26,@lDMZOh
+PN,50102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       LAUANTAI   G 2/5
 OL,2,K
 OL,3,BVeronika Yl{-Outinen, 41, hylk{si
 OL,4,Bkoulunpenkin ja meni hoivakotiin:
@@ -27,11 +55,11 @@ OL,21,FPiti olla tosi tarkka aikataulu, ett{
 OL,22,Fkerkesi tekem{{n kaiken, Yl{-Outinen
 OL,23,Fkertoo.
 OL,26,@md@AO]eO]{d@AOh
-PN,50102
-SC,0002
+PN,50103
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 2/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 3/5
 OL,2,K
 OL,3,BHaminaan ja Lappeenrantaan nousee uusia
 OL,4,Bkasarmeja taistelutavan muuttuessa -
@@ -55,11 +83,11 @@ OL,21,FMaasotakoulun johtaja eversti Timo
 OL,22,FH{nninen.
 OL,23,K
 OL,26,@lDRdOhmd@AO]PO]yd@AOh
-PN,50103
-SC,0003
+PN,50104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 3/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 4/5
 OL,2,K
 OL,3,BSuperakkuja valmistava Skeleton
 OL,4,BTechnologies palkkaa yli sata
@@ -83,11 +111,11 @@ OL,21,Gja Varkaudessa sek{ Saksassa ett{
 OL,22,GVirossa.
 OL,23,K
 OL,26,@mDN\Ohnd@AO]LO]
-PN,50104
-SC,0004
+PN,50105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 4/5
+OL,1,D]GEtel{-Karjala       PERJANTAI  G 5/5
 OL,2,K
 OL,3,BSavonlinnan ja Frankfurtin v{linen
 OL,4,Bsuora lentoyhteys saa
@@ -111,31 +139,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mDLXOh
-PN,50105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKaksi alaik{isen tekem{{ puukotusta
-OL,4,BImatralla - "Johtuu varmaan huumeista
-OL,5,Bja veloista", pohtii nuori
-OL,6,GImatralla on lyhyen ajan sis{ll{
-OL,7,Gtapahtunut kaksi alaik{isen tekem{{n
-OL,8,Gpuukotusta. Nuorisoty|ntekij|iden
-OL,9,Gmukaan valtaosa Imatran nuorista voi
-OL,10,Ghyvin.
-OL,11,FEtel{-Karjalassa Imatralla on
-OL,12,Ftapahtunut marras-joulukuussa kaksi
-OL,13,Falaik{isen tekem{{ puukotusta.
-OL,14,GMarraskuun alussa alaik{inen, mutta yli
-OL,15,G15-vuotias nuori puukotti kahta noin
-OL,16,Gsamanik{ist{ nuorta yksityisasunnossa.
-OL,17,F11/. joulukuuta 14-vuotias nuori
-OL,18,Fpuukotti keski-ik{ist{ miest{ vatsaan.
-OL,19,GNuoriso-ohjaaja Nelli Huplin mukaan
-OL,20,Gtapaukset ovat puhuttaneet Imatran
-OL,21,Gnuorien keskuudessa paljon.
-OL,22,K
-OL,23,K
-OL,26,@ldEKOhMO]mDFLO]ydACPn

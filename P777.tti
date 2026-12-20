@@ -6,25 +6,25 @@ CT,8,T
 OL,1,D]GRadio   G]                     D 1/5
 OL,2,D]GVega    G]D    S|ndag 20.12.
 OL,3,T#########^W############################
-OL,4, 00.05GNattklassiskt
-OL,5, 06.04GNorsken, svensken og dansken:
-OL,6,      GR|da linjer
-OL,7, 07.00GV{der- och sj|rapport
-OL,8, 07.03GVega Velvet
-OL,9, 08.00GYle Nyheter
-OL,10, 08.05GKvanthopp - det du inte visste
-OL,11,      Gatt du ville veta
-OL,12, 08.35GVega Visor
-OL,13, 09.00GYle Nyheter
-OL,14, 09.03GVega S|ndag
-OL,15, 10.00GYle Nyheter
-OL,16, 10.03GVega S|ndag
-OL,17, 11.00GYle Nyheter
-OL,18, 11.03GVega Kultur
-OL,19, 12.00GYle Nyheter
-OL,20, 12.03GVega Kultur
-OL,21, 12.45GV{der- och sj|rapport
-OL,22, 13.00GYle Nyheter
+OL,4, 10.03GVega S|ndag: Jul med ensamma och
+OL,5,      Gfrukt som aldrig mognar
+OL,6, 11.00GYle Nyheter
+OL,7, 11.03GVega Kultur
+OL,8, 12.00GYle Nyheter
+OL,9, 12.03GVega Kultur
+OL,10, 12.45GV{der- och sj|rapport
+OL,11, 13.00GYle Nyheter
+OL,12, 13.03GGudstj{nst
+OL,13, 14.00GYle Nyheter
+OL,14, 14.03GKaffekvarnen
+OL,15, 15.00GYle Nyheter
+OL,16, 15.03GLux med DJ Bunuel
+OL,17, 16.00GYle Nyheter
+OL,18, 16.09GLux med DJ Bunuel
+OL,19, 17.00GYle Nyheter
+OL,20, 17.05GLux med DJ Bunuel
+OL,21, 18.00GYle Nyheter
+OL,22,K
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
@@ -33,52 +33,52 @@ CT,8,T
 OL,1,D]GRadio   G]                     D 2/5
 OL,2,D]GVega    G]D    S|ndag 20.12.
 OL,3,T#########^W############################
-OL,4, 13.03GGudstj{nst
-OL,5, 14.00GYle Nyheter
-OL,6, 14.03GKaffekvarnen
-OL,7, 15.00GYle Nyheter
-OL,8, 15.03GLux med DJ Bunuel
-OL,9, 16.00GYle Nyheter
-OL,10, 16.09GLux med DJ Bunuel
-OL,11, 17.00GYle Nyheter
-OL,12, 17.05GLux med DJ Bunuel
-OL,13, 18.00GYle Nyheter
-OL,14, 18.03GS{llskapet: D{rf|r stannar vi
-OL,15,      Ghelst hemma i soffan
-OL,16, 19.00GYle Nyheter, v{der- och
+OL,4, 18.03GS{llskapet: D{rf|r stannar vi
+OL,5,      Ghelst hemma i soffan
+OL,6, 19.00GYle Nyheter, v{der- och
+OL,7,      Gsj|rapport
+OL,8, 19.15GAftonandakt
+OL,9, 19.22GKulturpodden: D{rf|r {r
+OL,10,      GFatherland }rets elegantaste
+OL,11,      Gfilmp{rla
+OL,12, 20.00GYle Nyheter
+OL,13, 20.03GFritt Fram
+OL,14, 21.00GYle Nyheter
+OL,15, 21.03GOrdet l{cker: Roll
+OL,16, 22.00GYle Nyheter, v{der- och
 OL,17,      Gsj|rapport
-OL,18, 19.15GAftonandakt
-OL,19, 19.22GKulturpodden: D{rf|r {r
-OL,20,      GFatherland }rets elegantaste
-OL,21,      Gfilmp{rla
-OL,22, 20.00GYle Nyheter
+OL,18, 22.15GDen klassiska konserten:
+OL,19,      GLussibrud
+OL,20, 23.12GTack och lov
+OL,21, 23.50GNattklassiskt
+OL,22,K
 OL,23,G]D    Nyheter 700
 PN,77703
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]GRadio   G]                     D 3/5
-OL,2,D]GVega    G]D    S|ndag 20.12.
+OL,2,D]GVega    G]D    M}ndag 21.12.
 OL,3,T#########^W############################
-OL,4, 20.03GFritt Fram
-OL,5, 21.00GYle Nyheter
-OL,6, 21.03GOrdet l{cker: Roll
-OL,7, 22.00GYle Nyheter, v{der- och
-OL,8,      Gsj|rapport
-OL,9, 22.15GDen klassiska konserten:
-OL,10,      GLussibrud
-OL,11, 23.12GTack och lov
-OL,12, 23.50GNattklassiskt
-OL,13,K
-OL,14,     B  M}ndag 21.12.B
-OL,15, 00.00GNattklassiskt
-OL,16, 06.00GYle Nyheter, v{der- och
-OL,17,      Gsj|rapport
-OL,18, 06.06GVega Musik
-OL,19, 06.54GAndrum
-OL,20, 07.00GYle Nyheter
-OL,21, 07.07GVega Morgon
-OL,22, 07.33GVega Morgon
+OL,4, 00.00GNattklassiskt
+OL,5, 06.00GYle Nyheter, v{der- och
+OL,6,      Gsj|rapport
+OL,7, 06.06GVega Musik
+OL,8, 06.54GAndrum
+OL,9, 07.00GYle Nyheter
+OL,10, 07.07GVega Morgon
+OL,11, 07.33GVega Morgon
+OL,12, 08.00GYle Nyheter och sport
+OL,13, 08.10GVega Morgon
+OL,14, 08.33GVega Morgon
+OL,15, 09.00GYle Nyheter
+OL,16, 09.10GVega F|rmiddag
+OL,17, 09.33GVega F|rmiddag
+OL,18, 09.54GAndrum
+OL,19, 10.00GYle Nyheter
+OL,20, 10.03GVega F|rmiddag
+OL,21, 11.00GYle Nyheter
+OL,22, 11.03GVega F|rmiddag
 OL,23,G]D    Nyheter 700
 PN,77704
 SC,0004
@@ -87,25 +87,25 @@ CT,8,T
 OL,1,D]GRadio   G]                     D 4/5
 OL,2,D]GVega    G]D    M}ndag 21.12.
 OL,3,T#########^W############################
-OL,4, 08.00GYle Nyheter och sport
-OL,5, 08.10GVega Morgon
-OL,6, 08.33GVega Morgon
-OL,7, 09.00GYle Nyheter
-OL,8, 09.10GVega F|rmiddag
-OL,9, 09.33GVega F|rmiddag
-OL,10, 09.54GAndrum
-OL,11, 10.00GYle Nyheter
-OL,12, 10.03GVega F|rmiddag
-OL,13, 11.00GYle Nyheter
-OL,14, 11.03GVega F|rmiddag
-OL,15, 11.30GYle Nyheter p} l{tt svenska
-OL,16, 11.35GVega F|rmiddag
-OL,17, 12.00GYle Nyheter
-OL,18, 12.03GSlaget - dagens debatt
-OL,19, 12.35GVega Musik
-OL,20, 13.00GYle Nyheter, v{der- och
-OL,21,      Gsj|rapport
-OL,22, 13.13GVega Eftermiddag
+OL,4, 11.30GYle Nyheter p} l{tt svenska
+OL,5, 11.35GVega F|rmiddag
+OL,6, 12.00GYle Nyheter
+OL,7, 12.03GSlaget - dagens debatt
+OL,8, 12.35GVega Musik
+OL,9, 13.00GYle Nyheter, v{der- och
+OL,10,      Gsj|rapport
+OL,11, 13.13GVega Eftermiddag
+OL,12, 14.00GYle Nyheter
+OL,13, 14.03GVega Eftermiddag
+OL,14, 15.00GYle Nyheter
+OL,15, 15.03GVega Eftermiddag
+OL,16, 16.00GYle Nyheter och sport
+OL,17, 16.09GVega Eftermiddag
+OL,18, 17.00GYle Nyheter
+OL,19, 17.09GNyhetspodden: Demokraterna har
+OL,20,      Gflyt, men vem kan bli deras n{sta
+OL,21,      Gpresidentkandidat?
+OL,22, 17.25GVega Musik
 OL,23,G]D    Nyheter 700
 PN,77705
 SC,0005
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]GRadio   G]                     D 5/5
 OL,2,D]GVega    G]D    M}ndag 21.12.
 OL,3,T#########^W############################
-OL,4, 14.00GYle Nyheter
-OL,5, 14.03GVega Eftermiddag
-OL,6, 15.00GYle Nyheter
-OL,7, 15.03GVega Eftermiddag
-OL,8, 16.00GYle Nyheter och sport
-OL,9, 16.09GVega Eftermiddag
-OL,10, 17.00GYle Nyheter
-OL,11, 17.09GNyhetspodden: Demokraterna har
-OL,12,      Gflyt, men vem kan bli deras n{sta
-OL,13,      Gpresidentkandidat?
-OL,14, 17.25GVega Musik
-OL,15, 17.38GVegatoppen utmanarna
-OL,16, 18.00GYle Nyheter
-OL,17, 18.03GMusikpodden
-OL,18, 18.52GVega Musik
-OL,19, 19.00GYle Nyheter, v{der- och
-OL,20,      Gsj|rapport
-OL,21, 19.15GAftonandakt
-OL,22, 19.22GTack och lov
+OL,4, 17.38GVegatoppen utmanarna
+OL,5, 18.00GYle Nyheter
+OL,6, 18.03GMusikpodden
+OL,7, 18.52GVega Musik
+OL,8, 19.00GYle Nyheter, v{der- och
+OL,9,      Gsj|rapport
+OL,10, 19.15GAftonandakt
+OL,11, 19.22GTack och lov
+OL,12, 20.00GYle Nyheter
+OL,13, 20.03GVega Kultur
+OL,14, 21.00GYle Nyheter
+OL,15, 21.03GVega Kultur
+OL,16, 21.45GVega Visor
+OL,17, 22.00GYle Nyheter, v{der- och
+OL,18,      Gsj|rapport
+OL,19, 22.15GFatta familjen: F|r{lder till en
+OL,20,      Gpojke
+OL,21, 22.43GS{llskapet: D{rf|r stannar vi
+OL,22,      Ghelst hemma i soffan
 OL,23,G]D    Nyheter 700

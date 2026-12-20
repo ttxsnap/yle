@@ -6,24 +6,24 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/3
 OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
 OL,3,S##########^Q###########################
-OL,4, 08.01GBUU-klubbenFA
-OL,5, 08.21GLumiunelmiaG(7)BA
-OL,6, 08.35GKes{jumppaa Sofian kanssaC>359
-OL,7, 08.56GVeljekset Price joulukeitti|ss{BA
-OL,8,      C>359
-OL,9, 09.42GKyl{kanavan valtakuntaBAC>359
-OL,10, 10.03GKauppakaupunkien aarteitaC>359
-OL,11, 11.02GPakkotangoC>359
-OL,12, 11.31GTaivaallista menoa: Sis{inen
-OL,13,      GkompassiBAC>359
-OL,14, 12.00GToive-elokuva: Pitk{ kuuma kes{
-OL,15,      G(12)ETBAC>359 &358
-OL,16, 13.36GRSO esitt{{: 100 toive-elokuvaaBA
-OL,17,      C>359
-OL,18, 13.42GAir Horse OneG(S)BAC>359
-OL,19, 14.03GPalkkap{iv{G(7)ETBAC>359
-OL,20, 14.13GFantastisen koneen kuolemaG(7)BA
-OL,21,      C>359
+OL,4, 10.03GKauppakaupunkien aarteitaBAC>359
+OL,5, 11.02GPakkotangoC>359
+OL,6, 11.31GTaivaallista menoa: Sis{inen
+OL,7,      GkompassiBAC>359
+OL,8, 12.00GToive-elokuva: Pitk{ kuuma kes{
+OL,9,      G(12)ETBAC>358 &359
+OL,10, 13.36GRSO esitt{{: 100 toive-elokuvaaBA
+OL,11,      C>359
+OL,12, 13.42GAir Horse OneG(S)BAC>359
+OL,13, 14.03GPalkkap{iv{G(7)ETBAC>359
+OL,14, 14.13GFantastisen koneen kuolemaG(7)BA
+OL,15,      C>359
+OL,16, 14.29GSuperstarG(7)ETBAC>359
+OL,17, 14.44GSimo k{vi t{{ll{G(S)BAC>359
+OL,18, 14.47GPuolanka pussy rally (S)G(S)ETBA
+OL,19,      C>359
+OL,20, 14.52GAavetuntohetkiG(S)BAC>359
+OL,21, 15.03GLoynesG(7)BAC>359
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30502
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   Sunnuntai 20.12.
 OL,3,R##########^W###########################
-OL,4, 14.29GSuperstarG(7)ETBAC>359
-OL,5, 14.44GSimo k{vi t{{ll{G(S)BAC>359
-OL,6, 14.47GPuolanka pussy rally (S)G(S)ETBA
-OL,7,      C>359
-OL,8, 14.52GAavetuntohetkiG(S)BAC>359
-OL,9, 15.03GLoynesG(7)BAC>359
-OL,10, 15.30GKino Klassikko: VaihtokaupatG(7)
-OL,11,      BAC>359 &358
-OL,12, 17.25GJuuret lumessaBAC>359
-OL,13, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,14, 18.00GBUU-klubbenFA
-OL,15, 18.19GKl|suksen joulukalenteriG(S)BA
-OL,16, 18.23GTyra-pennun seikkailutG(S)BA
-OL,17, 18.30GAikamatka 2G(7)FA
-OL,18, 18.57GPieni suuri maailmaBAC>360
-OL,19, 19.02GJoululauluja Suomen Lucian kanssa
-OL,20,      BAC>360
-OL,21, 19.26GStr|ms|n joulukalenteriBAC>360
-OL,22, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,4, 15.30GKino Klassikko: VaihtokaupatG(7)
+OL,5,      BAC>358 &359
+OL,6, 17.25GJuuret lumessaBAC>359
+OL,7, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,8, 18.00GBUU-klubbenBA
+OL,9, 18.19GKl|suksen joulukalenteriG(S)BA
+OL,10, 18.23GTyra-pennun seikkailutG(S)BA
+OL,11, 18.30GAikamatka 2G(7)BA
+OL,12, 18.57GPieni suuri maailmaBAC>360
+OL,13, 19.02GJoululauluja Suomen Lucian kanssa
+OL,14,      BAC>360
+OL,15, 19.26GStr|ms|n joulukalenteriBAC>360
+OL,16, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,17, 19.39GSportnyttFA
+OL,18, 19.48GSportlivBA
+OL,19, 20.00GP} sp}retBAC>360
+OL,20, 21.00GIs{viikonloputG(7)BAC>360
+OL,21, 21.46GValokuvaajan sielunmessuG(12)BA
+OL,22,      C>360
 OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
 PN,30503
 SC,0003
@@ -60,15 +60,15 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 3/3
 OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
 OL,3,S##########^Q###########################
-OL,4, 19.39GSportnyttFA
-OL,5, 19.48GSportlivBA
-OL,6, 20.00GP} sp}retBAC>360
-OL,7, 21.00GIs{viikonloputG(7)BAC>360
-OL,8, 21.46GValokuvaajan sielunmessuG(12)BA
-OL,9,      C>360
-OL,10, 23.06GJoulukonsertti Eva Weel Skramin
-OL,11,      GseurassaBAC>360
-OL,12,K
+OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,5, 19.39GSportnyttFA
+OL,6, 19.48GSportlivBA
+OL,7, 20.00GP} sp}retBAC>360
+OL,8, 21.00GIs{viikonloputG(7)BAC>360
+OL,9, 21.46GValokuvaajan sielunmessuG(12)BA
+OL,10,      C>360
+OL,11, 23.06GJoulukonsertti Eva Weel Skramin
+OL,12,      GseurassaBAC>360
 OL,13,K
 OL,14,K
 OL,15,K

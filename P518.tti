@@ -3,7 +3,62 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     LAUANTAI   G 1/5
+OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BTurun taidemuseossa yleis|rynt{ys -
+OL,4,BHugo Simbergist{ tulossa suosituin
+OL,5,Bn{yttely 15 vuoteen
+OL,6,GTurun taidemuseossa avautui lokakuussa
+OL,7,GHugo Simbergin taiden{yttely, ja se on
+OL,8,Gtuonut loppuvuoteen yleis|rynt{yksen.
+OL,9,FTurun taidemuseon k{vij{m{{r{t ovat
+OL,10,Fkohoamassa kaikkien aikojen
+OL,11,Fenn{tykseen.
+OL,12,GLokakuussa avautuneen Hugo Simberg -
+OL,13,Gn{yttelyn on n{hnyt nyt jo noin 48 000
+OL,14,Gihmist{. N{yttely kest{{ 17. tammikuuta
+OL,15,Gasti, ja se on ensimm{inen Simberg-
+OL,16,Gn{yttely noin 20 vuoteen.
+OL,17,FHugo Simberg -n{yttelyyn odotetaan
+OL,18,Fruuhkia loppuvuodeksi, kertoo
+OL,19,Famanuenssi Annina Sir`n.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kdQcOh
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 2/5
+OL,2,K
+OL,3,BV{kivallanteko yksityisasunnossa
+OL,4,BTurussa, yksi henkil| otettu kiinni
+OL,5,GPoliisi sai h{lytyksen
+OL,6,GKivikartanontielle sunnuntaina kello
+OL,7,G02. Esitutkinta asiassa on aloitettu.
+OL,8,FYksityisasunnossa Turun
+OL,9,FKivikartiontiell{ tapahtui poliisin
+OL,10,Fmukaan viime y|n{ v{kivallanteko, jossa
+OL,11,Foli useita osallisia.
+OL,12,GAsunnosta otettiin kiinni yksi henkil|
+OL,13,Grikoksesta ep{iltyn{, mutta poliisi ei
+OL,14,Gtarkenna viel{ rikosnimikkeit{.
+OL,15,FMy|sk{{n tapahtumien kulusta ei voida
+OL,16,Fpoliisin mukaan kertoa t{ss{ vaiheessa
+OL,17,Fenemp{{ ilman, ett{ tutkinta
+OL,18,Fvaarantuisi. Tarkka tapahtumien kulku
+OL,19,Fei ole viel{ selvill{ eik{ osapuolia
+OL,20,Fole kuultu, poliisi tiedottaa.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     LAUANTAI   G 3/5
 OL,2,K
 OL,3,BPoliisi varoittaa loukkaantuneista
 OL,4,Bvillisioista Alastaron ja Huittisten
@@ -26,11 +81,11 @@ OL,20,Gel{imille.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51802
-SC,0002
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 2/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BVainajan s{ilytys tulee todenn{k|isesti
 OL,4,Bmaksulliseksi kaikilla
@@ -54,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mdJUOh
-PN,51803
-SC,0003
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 3/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPoliisi: Suden mets{styksess{ on
 OL,4,Btiedossa yksi ep{ilty h{irint{tapaus
@@ -80,59 +135,4 @@ OL,19,Gmenness{ hyvin.
 OL,20,FPoliisi on valvonut suden mets{styst{
 OL,21,Fjoulukuun alusta saakka, eik{ esiin ole
 OL,22,Fnoussut erityisi{ ongelmia.
-OL,23,K
-PN,51804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 4/5
-OL,2,K
-OL,3,BAutoilija t|rm{si tytt||n suojatiell{
-OL,4,BTurussa ja poistui paikalta - poliisi
-OL,5,Bpyyt{{ silminn{kij{havaintoja
-OL,6,GOnnettomuus tapahtui Turun keskustassa
-OL,7,Gsuojatiell{. Poliisi ep{ilee asiassa
-OL,8,Grikosta.
-OL,9,FLounais-Suomen poliisi tutkii
-OL,10,Fmaanantaina Turun keskustassa
-OL,11,Ftapahtunutta liikenneonnettomuutta,
-OL,12,Fjossa autoilija t|rm{si jalankulkijaan
-OL,13,Fsuojatiell{.
-OL,14,GOnnettomuus tapahtui Puolalan koulun
-OL,15,Gkohdalla osoitteessa Puutarhakatu 5
-OL,16,Gmaanantaina noin kello 10 aikaan.
-OL,17,FPoliisille ilmoitetun tiedon mukaan
-OL,18,Ftytt| oli ylitt{m{ss{ katua
-OL,19,Fsuojatiell{, kun Puutarhakatua pitkin
-OL,20,Ftullut autoilija t|rm{si h{neen.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldN]Oh
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKirjalansalmen ja Hessundinsalmen
-OL,4,Bsiltaremontit valmistuivat
-OL,5,GSaaristotien vanhat sillat uusittiin,
-OL,6,Gkoska ne eiv{t kest{neet raskaimpia
-OL,7,Gkuljetuksia. Hanke jatkuu viel{ ensi
-OL,8,Gvuonna viimeistelyt|ill{.
-OL,9,FSaaristotiell{ Paraisilla sijaitsevien
-OL,10,FKirjalansalmen ja Hessundinsalmen
-OL,11,Fsiltojen uusiminen on valmistunut,
-OL,12,Ftiedottaa V{yl{virasto.
-OL,13,GSillat uusittiin, koska ne ovat tulleet
-OL,14,Gk{ytt|ik{ns{ p{{h{n, eiv{tk{ ne
-OL,15,Gkest{neet raskaimpia teollisuuden
-OL,16,Gkuljetuksia.
-OL,17,FKirjalansalmen uusi silta avatiin
-OL,18,Fliikenteelle viime vuonna ja
-OL,19,FHessundinsalmen silta vuonna 2024.
-OL,20,K
-OL,21,K
-OL,22,K
 OL,23,K

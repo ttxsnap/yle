@@ -3,7 +3,7 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/8
+OL,1,D]G          P[IV[N VEDOT         G 1/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fsu klo 13.13           sivuilla 480,481
@@ -30,7 +30,7 @@ PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/8
+OL,1,D]G          P[IV[N VEDOT         G 2/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fsu klo 16.28           sivuilla 480,481
@@ -57,11 +57,38 @@ PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/8
+OL,1,D]G          P[IV[N VEDOT         G 3/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 21.58           sivuilla 480,481
-OL,5,G12 Deportivo - Real Madrid, Jalkapallo
+OL,4,Fsu klo 21.43           sivuilla 480,481
+OL,5,G20 Atalanta - Napoli, Jalkapallo
+OL,6,K
+OL,7,Fsu klo 21.58
+OL,8,G12 Deportivo - Real Madrid, Jalkapallo
+OL,9,K
+OL,10,Fsu klo 22.58
+OL,11,G21 MEM Grizzlies - PHX Suns, Koripallo
+OL,12,K
+OL,13,Fsu klo 23.58
+OL,14,G22 Winnipeg - Dallas, J{{kiekko
+OL,15,K
+OL,16,Fma klo 00.58
+OL,17,G23 CLE Cavaliers - UTA Jazz, Koripallo
+OL,18,K
+OL,19,Fma klo 02.58
+OL,20,G24 Colorado - Seattle, J{{kiekko
+OL,21,K
+OL,22,Fma klo 17.58
+OL,23,G 2 TPS - K{rp{t, J{{kiekko
+PN,47604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 4/10
+OL,2,K
+OL,3,CTULOSVETO             Fkertoimet
+OL,4,Fma klo 18.28           sivuilla 480,481
+OL,5,G 3 Sport - Tappara, J{{kiekko
 OL,6,K
 OL,7,CMONIVETO              F     kertoimet
 OL,8,Fsu klo 14.58                sivulla 482
@@ -80,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47604
-SC,0004
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/8
+OL,1,D]G          P[IV[N VEDOT         G 5/10
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fsu klo 20.28                sivulla 482
@@ -107,11 +134,11 @@ OL,20,Cjakosummaan.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/8
+OL,1,D]G          P[IV[N VEDOT         G 6/10
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fma klo 21.58                sivulla 482
@@ -120,7 +147,34 @@ OL,6,G    Chelsea - Aston Villa
 OL,7,G    Athletic - Betis
 OL,8,G    FC Famalicao - FC Porto
 OL,9,K
-OL,10,K
+OL,10,Fti klo 01.58
+OL,11,G10 NHL-Moniveto
+OL,12,G    Florida - St.Louis
+OL,13,G    Vegas - Carolina
+OL,14,K
+OL,15,Fti klo 20.58
+OL,16,G 1 Futismoniveto
+OL,17,G    Inter - Lazio
+OL,18,G    Barnet - Leicester
+OL,19,G    Sporting CP - Estoril
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47607
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 7/10
+OL,2,K
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fke klo 01.58                sivulla 482
+OL,5,G 2 NHL-Moniveto
+OL,6,G    NY Rangers - New Jersey
+OL,7,G    Dallas - Calgary
+OL,8,G    Anaheim - Vegas
+OL,9,CBonusrahaa - 15 000 e jaetaan
+OL,10,Ct{ysosumien kesken.
 OL,11,K
 OL,12,K
 OL,13,K
@@ -134,25 +188,25 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47606
-SC,0006
+PN,47608
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/8
+OL,1,D]G          P[IV[N VEDOT         G 8/10
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
 OL,5,G 5 Mestari
 OL,6,K
 OL,7,CSUPERTRIPLA           F     kertoimet
-OL,8,Fsu klo 11.20                sivulla 485
-OL,9,G 1 Hiihto, Miehet 20 km(P) yhteisl{ht|
+OL,8,Fsu klo 14.30                sivulla 485
+OL,9,G 2 M{kihyppy naiset - Engelberg
 OL,10,G    Voittaja
 OL,11,G    2. sija
 OL,12,G    3. sija
 OL,13,K
-OL,14,Fsu klo 14.30
-OL,15,G 2 M{kihyppy naiset - Engelberg
+OL,14,Fsu klo 17.00
+OL,15,G 3 M{kihyppy miehet - Engelbe
 OL,16,G    Voittaja
 OL,17,G    2. sija
 OL,18,G    3. sija
@@ -161,51 +215,51 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47607
-SC,0007
+PN,47609
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/8
-OL,2,K
-OL,3,CSUPERTRIPLA           F     kertoimet
-OL,4,Fsu klo 17.00                sivulla 485
-OL,5,G 3 M{kihyppy miehet - Engelbe
-OL,6,G    Voittaja
-OL,7,G    2. sija
-OL,8,G    3. sija
-OL,9,K
-OL,10,CP[IV[N TRIO           F     kertoimet
-OL,11,Fsu klo 18.30                sivulla 487
-OL,12,G 4 Puoliaika/lopputulos
-OL,13,G    Arsenal - Manchester U
-OL,14,G    Genoa - Udinese
-OL,15,G    Alaves - Elche
-OL,16,K
-OL,17,Fma klo 00.00
-OL,18,G 7 Otteluiden maalim{{r{t
-OL,19,G    Winnipeg - Dallas
-OL,20,G    Edmonton - Anaheim
-OL,21,G    Colorado - Seattle
-OL,22,K
-OL,23,K
-PN,47608
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/8
+OL,1,D]G          P[IV[N VEDOT         G 9/10
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fsu klo 15.00                sivulla 487
-OL,5,G 6 Otteluiden maalim{{r{t
-OL,6,G    Jokerit - SaiPa
-OL,7,G    Chicago - Ottawa
-OL,8,G    Boston - Philadelphia
+OL,4,Fsu klo 18.30                sivulla 487
+OL,5,G 4 Puoliaika/lopputulos
+OL,6,G    Arsenal - Manchester U
+OL,7,G    Genoa - Udinese
+OL,8,G    Alaves - Elche
 OL,9,K
-OL,10,Fma klo 18.00
-OL,11,G 5 Otteluiden maalim{{r{t
-OL,12,G    TPS - K{rp{t
-OL,13,G    Sport - Tappara
-OL,14,G    Toronto - Washington
+OL,10,Fma klo 00.00
+OL,11,G 7 Otteluiden maalim{{r{t
+OL,12,G    Winnipeg - Dallas
+OL,13,G    Edmonton - Anaheim
+OL,14,G    Colorado - Seattle
+OL,15,K
+OL,16,Fsu klo 15.00
+OL,17,G 6 Otteluiden maalim{{r{t
+OL,18,G    Jokerit - SaiPa
+OL,19,G    Chicago - Ottawa
+OL,20,G    Boston - Philadelphia
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47610
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G10/10
+OL,2,K
+OL,3,CP[IV[N TRIO           F     kertoimet
+OL,4,Fma klo 18.00                sivulla 487
+OL,5,G 5 Otteluiden maalim{{r{t
+OL,6,G    TPS - K{rp{t
+OL,7,G    Sport - Tappara
+OL,8,G    Toronto - Washington
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

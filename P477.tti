@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 1/8
+OL,1,D]G         VOITTAJAVETO 5        G 1/7
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -29,33 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/8
-OL,2,K
-OL,3,BMHiihto, Miehet 20 km(P) yhteisl{ht| -
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Krueger Simen He 15 Vika Jonas
-OL,9,G 2 Valnes Erik      16 Muu voittaja
-OL,10,G 3 Andersen Iver Ti
-OL,11,G 4 Ruuskanen Arsi
-OL,12,G 5 Jenssen Jan Thom
-OL,13,G 6 Herland Andersso
-OL,14,G 7 Moerk Kirkeberg
-OL,15,G 8 Sandvik Edvard
-OL,16,G 9 Ekberg Johan
-OL,17,G10 Rosj| Erik
-OL,18,G11 Grindhagen Kvam
-OL,19,G12 Michelsen Even S
-OL,20,G13 Moellestad Linne
-OL,21,G14 Myhre Simen
-OL,22,K
-OL,23,BPelaaminen p{{ttyy su 20.12. klo 11.20.
-PN,47703
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 3/8
+OL,1,D]G         SUPERTRIPLA 2         G 2/7
 OL,2,K
 OL,3,BM     M{kihyppy naiset - Engelberg
 OL,5,K
@@ -77,11 +51,11 @@ OL,20,G13 Fettner Lisa
 OL,21,G14 Seto Yuka
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 14.30.
-PN,47704
-SC,0004
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 4/8
+OL,1,D]G         SUPERTRIPLA 3         G 3/7
 OL,2,K
 OL,3,BM      M{kihyppy miehet - Engelbe
 OL,5,K
@@ -103,11 +77,11 @@ OL,20,G13 Lanisek Anze
 OL,21,G14 Granerud Halvor
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 17.00.
-PN,47705
-SC,0005
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G 5/8
+OL,1,D]G         P[IV[N TRIO 4         G 4/7
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -129,11 +103,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 18.30.
-PN,47706
-SC,0006
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G 6/8
+OL,1,D]G         P[IV[N TRIO 5         G 5/7
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -155,11 +129,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 21.12. klo 18.00.
-PN,47707
-SC,0007
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G 7/8
+OL,1,D]G         P[IV[N TRIO 6         G 6/7
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -181,11 +155,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 15.00.
-PN,47708
-SC,0008
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 7         G 8/8
+OL,1,D]G         P[IV[N TRIO 7         G 7/7
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

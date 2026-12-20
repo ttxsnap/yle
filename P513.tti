@@ -3,7 +3,35 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 1/5
+OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BKaupunki my|nsi virheellisen
+OL,4,Brakennusluvan - yritt{j{lle aiheutui
+OL,5,Bvian korjaamisesta l{hes 30 000 euron
+OL,6,Blasku
+OL,7,GYritt{j{ on pettynyt rakennusvalvontaan
+OL,8,Gja palkkaamaansa suunnittelijaan.
+OL,9,FOulussa v{{nnet{{n erikoislaatuisesta
+OL,10,Frakennuskiistasta.
+OL,11,GEl{inl{{k{riyritt{j{ Kamila
+OL,12,GBernasiewicz rakennutti toimitilat
+OL,13,GHaukiputaalle vuonna 2024 kaupungin
+OL,14,Grakennusvalvonnan my|nt{m{n
+OL,15,Grakentamisluvan mukaisesti.
+OL,16,FMy|hemmin k{vi ilmi, ett{ lupa oli
+OL,17,Fasemakaavan vastainen.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldGOOh
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 2/5
 OL,2,K
 OL,3,BMiten Google l|ysi tiens{ Vaalaan?
 OL,4,BJouni Salonen: Min{h{n ne googlelaiset
@@ -27,11 +55,11 @@ OL,21,Gkatse {lyttiin kiinnitt{{ Pohjois-
 OL,22,GPohjanmaalle pieneen Vaalan kuntaan
 OL,23,GJouni Salosen ansiosta.
 OL,26,@pDJTOh
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
 OL,2,K
 OL,3,BKahden auton kolari Vaalassa -
 OL,4,Bosallisena kuusi henkil|{
@@ -55,11 +83,11 @@ OL,21,GPelastusajoneuvoista aiheutui
 OL,22,Gliikennehaittaa tielle 22.
 OL,23,K
 OL,26,@kDO^Oh
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
 OL,2,K
 OL,3,BMies tappoi veljens{ Raahessa -
 OL,4,Btuomittiin l{hes yhdeks{n vuoden
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdO_Oh
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
 OL,2,K
 OL,3,B"Postilaatikossa oli kissankakkaa" -
 OL,4,Bjulkisuus homouden vuoksi perutusta
@@ -111,30 +139,3 @@ OL,21,Gmuistotilaisuuteen Haapaj{rvell{
 OL,22,Glokakuussa 2024. Syyn{ oli Engstr|min
 OL,23,Ghomous.
 OL,26,@kd@AO]bO]dOhtd@AOh
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
-OL,2,K
-OL,3,BTalousvaikeuksissa oleva Wetteri
-OL,4,Blopettaa Mersujen myynnin
-OL,5,GMercedes-Benzin j{lleenmyynti ja
-OL,6,Ghuoltoedustukset p{{ttyv{t Wetterill{
-OL,7,Gv{litt|m{sti.
-OL,8,FTalousvaikeuksista k{rsiv{ Wetteri ei
-OL,9,Fjatkossa en{{ myy Mercedes-Benz -
-OL,10,Fmerkkisi{ henkil|-ja pakettiautoja,
-OL,11,Feik{ huolla niit{. P|rssiyhti| tiedotti
-OL,12,Fasiasta t{n{{n.
-OL,13,GMerkin maahantuoja Veho Oy Ab on
-OL,14,Gilmoittanut p{{tt{v{ns{ sopimukset
-OL,15,GWetterin kanssa.
-OL,16,FWetteri ja Veho pyrkiv{t yhteisty|ss{
-OL,17,Fvarmistamaan keskener{isten
-OL,18,Fasiakastilausten ja huoltot|iden
-OL,19,Fhallitun hoitamisen.
-OL,20,GSopimusten p{{ttymisell{ on olennainen
-OL,21,Gvaikutus yhti|n liiketoimintaan,
-OL,22,GWetteri kertoo tiedotteessaan.
-OL,23,K

@@ -3,7 +3,35 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 1/5
+OL,1,D]GLappi               SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BN{in koulutetaan joulupukki - tarinasta
+OL,4,Bsovittiin aikoinaan ministeri|ss{ asti
+OL,5,GJoulukaupungin el{mysyritt{j{t pit{v{t
+OL,6,Gkiinni yhten{isest{ pukkitarinasta.
+OL,7,GSatuhahmot koulutetaan kohtaamaan niin
+OL,8,Gvieraita kulttuureja kuin
+OL,9,Gkysymystulvia.
+OL,10,FMontako poroa sinulla on? Saavatko
+OL,11,Ftontut palkkaa? Miss{ asut oikeasti?
+OL,12,FMiten voit olla kahdessa paikassa yht{
+OL,13,Faikaa?
+OL,14,GKun loputtomat turistivirrat joka
+OL,15,Gpuolelta maailmaa saapuvat Rovaniemelle
+OL,16,Gtapaamaan Joulupukkia, kysymyksi{
+OL,17,Gsatelee.
+OL,18,FVastausten pit{{ olla yhten{isi{.
+OL,19,FTarina ei saa rakoilla, eik{ kahdessa
+OL,20,Feri paikassa kohdatun pukin puheissa
+OL,21,Folla ristiriitaisuuksia.
+OL,22,K
+OL,23,K
+OL,26,@kdN]Oh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               LAUANTAI   G 2/5
 OL,2,K
 OL,3,BTuristibussi ajoi ojaan Rovaniemell{
 OL,4,GPoliisin mukaan kyydiss{ oli 27
@@ -26,11 +54,11 @@ OL,20,Fmutta Lapin pelastuslaitoksen mukaan
 OL,21,Floukkaantuneita ei ollut.
 OL,22,K
 OL,23,K
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 2/5
+OL,1,D]GLappi               LAUANTAI   G 3/5
 OL,2,K
 OL,3,BMajoitushuijaus toi turistit Tarja
 OL,4,BTommolan kotiovelle - kyseess{
@@ -54,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldJUOh
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 3/5
+OL,1,D]GLappi               LAUANTAI   G 4/5
 OL,2,K
 OL,3,BUlkomaiset matkailijat t{ytt{v{t Lapin
 OL,4,By|junat
@@ -81,11 +109,11 @@ OL,20,Fel{mys ja t{rke{ osa matkakokemusta.
 OL,21,GY|juna Lappiin on ollut turkkilaisen
 OL,22,GEzgi Turkmenin toivelistalla pitk{{n:
 OL,23,K
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 4/5
+OL,1,D]GLappi               PERJANTAI  G 5/5
 OL,2,K
 OL,3,BLentoyhti| siirsi Kemin odottamat
 OL,4,Breittilennot Rovaniemelle -
@@ -109,31 +137,3 @@ OL,21,Fviestinn{st{ kertoo.
 OL,22,K
 OL,23,K
 OL,26,@ldM[OhmDGNO]ndISO]zd@AOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               PERJANTAI  G 5/5
-OL,2,K
-OL,3,BRovaniemen teatterin kausi pahasti
-OL,4,Bpakkasella - peruu suurtuotannon
-OL,5,Besityksi{
-OL,6,GTeatterin tilikaudesta on tulossa
-OL,7,Gmerkitt{v{sti alij{{m{inen.
-OL,8,GToiminnanjohtajan mukaan budjetoinnissa
-OL,9,Gon tehty virheit{.
-OL,10,FRovaniemen teatterin taloudellinen
-OL,11,Ftilanne on huono. Teatterin mukaan
-OL,12,Fkuluvalla tilikaudella varaudutaan jopa
-OL,13,F700 000 euron alij{{m{{n.
-OL,14,GTilanne on niin vakava, ett{ Lapin
-OL,15,Galueteatteriyhdistyksen hallitus p{{tyi
-OL,16,Gperuuttamaan vuoden suurtuotanto
-OL,17,GAmadeuksen kev{{n esitykset. Niit{
-OL,18,Golisi ollut tammi-helmikuussa kuusi
-OL,19,Gkappaletta.
-OL,20,FEsitt{misest{ syntyvi{ lis{kustannuksia
-OL,21,Folisi ollut teatterin mukaan mahdotonta
-OL,22,Fkattaa odotetulla katsojam{{r{ll{.
-OL,23,K
-OL,26,@lDFLOh

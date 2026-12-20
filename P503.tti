@@ -3,7 +3,35 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 1/5
+OL,1,D]GKanta-H{me          SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BMatkustaja repi k{sijarrusta 60
+OL,4,Bkilometrin tuntivauhdissa Hollolassa -
+OL,5,Bep{ilty pakeni koirapartiota kioskin
+OL,6,Btaakse
+OL,7,GPoliisi ep{ilee noin 25-vuotiasta
+OL,8,Gmiest{ t|rke{st{ rattijuopumuksesta ja
+OL,9,Gliikenneturvallisuuden vaarantamisesta.
+OL,10,FPoliisi sai lauantain ja sunnuntain
+OL,11,Fv{lisen{ y|n{ ilmoituksen autosta,
+OL,12,Fjonka matkustajana ollut mies oli
+OL,13,Falkanut riehua ja kiskaissut
+OL,14,Fk{sijarrusta auton ollessa kuudenkympin
+OL,15,Fvauhdissa. Auto pys{htyi keskelle
+OL,16,Ftiet{.
+OL,17,GAutoa kuljettanut nainen poistui
+OL,18,Gpaikalta nopeasti. My|s k{sijarrusta
+OL,19,Gvet{nyt noin 25-vuotias mies j{tti
+OL,20,Gauton ja l{hti juosten pakoon
+OL,21,Gtapahtumapaikalta.
+OL,22,K
+OL,23,K
+OL,26,@lDSfOh
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          LAUANTAI   G 2/5
 OL,2,K
 OL,3,BPeura j{i j{{n vangiksi Hausj{rvell{ -
 OL,4,Bpalomestari: "J{{t{ rikkomalla
@@ -27,11 +55,11 @@ OL,21,Gturvallisesti el{imen luokse.
 OL,22,K
 OL,23,K
 OL,26,@kDSfOhlDGNO]mDQbO]
-PN,50302
-SC,0002
+PN,50303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 2/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 3/5
 OL,2,K
 OL,3,BTy|ntekij{ putosi kuolemaan
 OL,4,Bturvavaljaista huolimatta -
@@ -55,11 +83,11 @@ OL,21,Galiurakoitsijan ty|ntekij{.
 OL,22,K
 OL,23,K
 OL,26,@ldM[Oh
-PN,50303
-SC,0003
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 3/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 4/5
 OL,2,K
 OL,3,BYlen tiedot: Parolan
 OL,4,Bonnettomuusty|maalla ollut toistuvia
@@ -82,11 +110,11 @@ OL,20,Gtapahtumia ty|tapaturmana ja selvitt{{
 OL,21,Gk|yden kytkemiseen liittyvi{ seikkoja.
 OL,22,FKyse ei t{m{n hetken tietojen mukaan
 OL,23,Fole rikostutkinnasta, kertoo poliisi.
-PN,50304
-SC,0004
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 4/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BLautakunta torppasi datakeskushankkeen
 OL,4,BRiihim{ell{ - asutuksen l{heisyys
@@ -110,31 +138,3 @@ OL,21,Gyhti| olisi selvitt{nyt, voiko se
 OL,22,Gtoteuttaa hankkeensa tontille.
 OL,23,K
 OL,26,@ldFMOhydGOOh
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BTy|ntekij{ putosi katolta ja kuoli
-OL,4,Bkoulun rakennusty|maalla Parolassa -
-OL,5,Bosa oppilaista n{ki tilanteen ikkunasta
-OL,6,GHyvinvointialue on j{rjest{nyt
-OL,7,Gkriisiapua koululla. Tapaturma tapahtui
-OL,8,Gaamulla yhdeks{lt{. Poliisi selvitt{{
-OL,9,Gonnettomuutta edelt{neit{ tapahtumia.
-OL,10,FHattulassa Parolan yhteiskoulun
-OL,11,Frakennusty|maalla on tapahtunut t{n{{n
-OL,12,Fvakava ty|tapaturma, jossa ty|ntekij{
-OL,13,Fon kuollut.
-OL,14,GTy|ntekij{ tippui katolta, kertoo
-OL,15,Gty|p{{llikk| Tuomas Nieminen
-OL,16,Gp{{urakoitsija Rakennustoimisto K.
-OL,17,GTervo Oy:st{.
-OL,18,FTy|tapaturmassa kuollut henkil| oli
-OL,19,Faliurakoitsijan ty|ntekij{, Nieminen
-OL,20,Fsanoo.
-OL,21,G- Iso, valitettava tapaus.
-OL,22,K
-OL,23,K
-OL,26,@lDRdOh}d@AOh

@@ -33,13 +33,13 @@ CT,8,T
 OL,1,B]DNBA/L[NSI (82 OTTELUA)D]G      G 2/5
 OL,2,K
 OL,3,FSan Antonio        29 23  6  79,3
-OL,4,FLA Lakers          27 21  6  77,8
+OL,4,FLA Lakers          28 22  6  78,6
 OL,5,FHouston            28 21  7  75,0
 OL,6,FMinnesota          29 20  9  69,0
 OL,7,FMemphis            29 19 10  65,5
 OL,8,FPortland           28 17 11  60,7
 OL,9,BDallas             27 16 11  59,3
-OL,10,BDenver             25 14 11  56,0
+OL,10,BDenver             26 14 12  53,8
 OL,11,BOklahoma           27 14 13  51,9
 OL,12,BGolden State       27 14 13  51,9
 OL,13,GPhoenix            27 13 14  48,1
@@ -96,8 +96,8 @@ OL,9,GScottie Barnes            TOR    28,1
 OL,10,GJayson Tatum              BOS    27,4
 OL,11,GGiannis Antetokounmpo     MIA    27,3
 OL,12,GCooper Flagg              DAL    26,6
-OL,13,GJamal Murray              DEN    25,9
-OL,14,GAustin Reaves             LAL    25,8
+OL,13,GJamal Murray              DEN    26,0
+OL,14,GAustin Reaves             LAL    25,9
 OL,15,GDevin Booker              PHX    25,7
 OL,16,GJalen Brunson             NYK    25,4
 OL,17,GDonovan Mitchell          CLE    25,3
@@ -120,12 +120,12 @@ OL,6,GGiannis Antetokounmpo     MIA    13,0
 OL,7,GDomantas Sabonis          SAC    13,0
 OL,8,GVictor Wembanyama         SAS    12,6
 OL,9,GAnthony Davis             WAS    11,2
-OL,10,GWalker Kessler            LAL    11,0
+OL,10,GWalker Kessler            LAL    11,1
 OL,11,GDonovan Clingan           POR    11,0
 OL,12,GIsaiah Hartenstein        OKC    10,9
-OL,13,GNikola Jokic              DEN    10,4
-OL,14,GMoussa Diabate            CHA    10,3
-OL,15,GIvica Zubac               IND    10,2
+OL,13,GMoussa Diabate            CHA    10,3
+OL,14,GIvica Zubac               IND    10,2
+OL,15,GNikola Jokic              DEN    10,2
 OL,16,GRudy Gobert               MIN    10,0
 OL,17,GCameron Boozer            MEM     9,2
 OL,18,GJalen Johnson             ATL     8,9

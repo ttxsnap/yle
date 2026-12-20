@@ -3,7 +3,35 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 1/5
+OL,1,D]GKymenlaakso         SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BPime{t suojatievaroittimet
+OL,4,Bh{mm{styttiv{t asukkaita - selvisi,
+OL,5,Bett{ niiden valo onkin laiton
+OL,6,GSuojatievaroittimissa ollut sininen
+OL,7,Gvalo tulee vaihtaa valkoiseen
+OL,8,Gviimeist{{n ennen kes{{.
+OL,9,FMuutama vuosi sitten monet Suomen
+OL,10,Fkaupungit ja kunnat asensivat yhteens{
+OL,11,Fsatoja sinist{ valoa vilkuttavia
+OL,12,Fsuojatievaroittimia suojateidens{
+OL,13,Fvarteen.
+OL,14,GVaroittimet kertoivat autoilijalle,
+OL,15,Gett{ k{velij{ on astumassa suojatielle.
+OL,16,GNyt ne ovat kuitenkin olleet pime{n{ jo
+OL,17,Gpitk{{n useassa kaupungissa.
+OL,18,FEsimerkiksi Lappeenrannassa kaikki
+OL,19,Fvaroittimet ovat pimein{. Kyseess{ ei
+OL,20,Fole vahinko, vaan kaupunki on antanut
+OL,21,Fvalojen palaa loppuun.
+OL,22,K
+OL,23,K
+OL,26,@lDMZOh
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         PERJANTAI  G 2/5
 OL,2,K
 OL,3,BHaminaan ja Lappeenrantaan nousee uusia
 OL,4,Bkasarmeja taistelutavan muuttuessa -
@@ -27,11 +55,11 @@ OL,21,FMaasotakoulun johtaja eversti Timo
 OL,22,FH{nninen.
 OL,23,K
 OL,26,@lDRdOhmd@AO]PO]yd@AOh
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 2/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BKouvolan ratsastuskeskuksen uusi
 OL,4,Bomistaja jatkaa ratsastustunteja -
@@ -55,11 +83,11 @@ OL,21,Gomistajaa. Yrityksen tavoitteena on
 OL,22,Galoittaa toimintansa Suursuolla ensi
 OL,23,Gkes{n{.
 OL,26,@lDQbOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 3/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 4/5
 OL,2,K
 OL,3,BPuolustusministeri H{kk{nen aikoo
 OL,4,Bselvitt{{ Zsar-kaupat: "Alue on
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDLXO]mDO^O]
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 4/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 5/5
 OL,2,K
 OL,3,BAfrikkalaisen sikaruton
 OL,4,B"puskurivy|hyke" laajeni Kaakkois-
@@ -111,30 +139,3 @@ OL,21,Glevi{minen uusille alueille.
 OL,22,K
 OL,23,K
 OL,26,@ld@AO]PO]
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 5/5
-OL,2,K
-OL,3,BVirolahden s{{st|kuurin seuraus: vuoden
-OL,4,B2027 talousarviossa puolen miljoonan
-OL,5,Bylij{{m{
-OL,6,GVirolahden talousarviossa vuosi 2027
-OL,7,Gp{{ttyy noin 530 000 euroa plussalle.
-OL,8,GKunta on aiemmin joutunut
-OL,9,Gtaloustilanteensa takia valtion
-OL,10,Garviointimenettelyyn.
-OL,11,FVirolahden talous j{{ ensi vuonna
-OL,12,Fplussalle, jos talousarvio toteutuu.
-OL,13,FYlij{{m{{ tulisi noin 530 000 euroa.
-OL,14,GVirolahti on tehnyt viime vuodet
-OL,15,Gmiinusmerkkisi{ tilinp{{t|ksi{.
-OL,16,GSuurimpia syit{ ovat it{rajan
-OL,17,Gsulkemisen vaikutukset, kuten
-OL,18,Gromahtanut matkailu ja toisaalta isoa
-OL,19,Gosaa Suomesta riivaava asukkaiden
-OL,20,Gv{heneminen ja vanhentuminen.
-OL,21,FValtuusto k{sittelee taloussuunnitelmaa
-OL,22,Fja talousarviota maanantaina 21.
-OL,23,Fjoulukuuta.

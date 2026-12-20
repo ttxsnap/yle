@@ -1,8 +1,37 @@
 DE,Yle TV1 HD
-PN,71800
-SC,0000
+PN,71801
+SC,0001
 PS,8140
-OL,1,D]FSPORT         INDEXF700 ONSDAG   1/1
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 TORSDAGG 1/2
+OL,2,BTv} finl{ndska m}l och utvisad m}lvakt
+OL,3,Bd} Colorado Avalanche slog New York
+OL,4,BIslanders - Cutter Gauthier delad etta
+OL,5,Bi m}lligan
+OL,6,GNattens NHL-omg}ng bj|d p} tv}
+OL,7,Gfinl{ndska m}lskyttar i Colorado
+OL,8,GAvalanches segermatch |ver New York
+OL,9,GIslanders.
+OL,10,FNattens NHL-matcher bj|d p} tv}
+OL,11,Ffinl{ndska m}l, en tung f|rlust f|r
+OL,12,FVancouver och heta k{nslor i Denver.
+OL,13,FMest uppm{rksamhet v{ckte New York
+OL,14,FIslanders m}lvakt Semyon Varlamov, som
+OL,15,Fvisades ut efter ett slagsm}l med
+OL,16,FColorados Nazem Kadri.
+OL,17,GIslanders f|ll med 3-5 mot Colorado
+OL,18,GAvalanche, trots att finl{ndske Matias
+OL,19,GMaccelli gav New York ledningen i
+OL,20,Gmatchen. Han slog till med sitt m}l i
+OL,21,Gden f|rsta perioden efter att ha tagit
+OL,22,Ghand om en retur fr}n Matthew Schaefer.
+OL,23,D]F                svenska.yle.fi/sport
+OL,26,@ldEKOhydJUOh
+PN,71802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 ONSDAG G 2/2
 OL,2,BJannike B{ckstr|m, 23, till}ter sig
 OL,3,Bsj{lv att vila f|r f|rsta g}ngen p} tio
 OL,4,B}r
@@ -25,6 +54,4 @@ OL,20,Fen tyngdlyftningssal f|r f|rsta g}ngen.
 OL,21,K
 OL,22,K
 OL,23,D]F                svenska.yle.fi/sport
-OL,24,
 OL,26,@vd@AOh
-FL,8FF,8FF,8FF,8FF,8FF,8FF

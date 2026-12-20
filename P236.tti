@@ -7,23 +7,23 @@ OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 1/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCBJ - LAKG6-5 vl
+OL,5,GVAN - SJSG1-2
 OL,6,K
-OL,7,GPyyhti{     CBJ F -   -1  1  -   7.08
-OL,8,GArmia       LAK F -    0  1  -  12.09
-OL,9,GHaula       LAK F -    0  1  -  15.44
+OL,7,GMeril{inen  VAN F19/21 torj.    56.57
+OL,8,K
+OL,9,GCBJ - LAKG6-5 vl
 OL,10,K
-OL,11,GWSH - STLG2-5
-OL,12,K
-OL,13,GKaskim{ki   STL F1+0  +1  2  -  14.25
+OL,11,GPyyhti{     CBJ F -   -1  1  -   7.08
+OL,12,GArmia       LAK F -    0  1  -  12.09
+OL,13,GHaula       LAK F -    0  1  -  15.44
 OL,14,K
-OL,15,GTOR - TBLG1-5
+OL,15,GWSH - STLG2-5
 OL,16,K
-OL,17,K
-OL,18,GMIN - MTLG3-4 ja
-OL,19,K
-OL,20,GM{{tt{      MIN F -   -1  -  -  13.04
-OL,21,GKapanen     MTL F0+1  +1  1  -  12.25
+OL,17,GKaskim{ki   STL F1+0  +1  2  -  14.25
+OL,18,K
+OL,19,GTOR - TBLG1-5
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,23602
@@ -34,25 +34,25 @@ OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GWPG - DALG4-2
+OL,5,GMIN - MTLG3-4 ja
 OL,6,K
-OL,7,GHeiskanen   DAL F -   -2  5  -  29.29
-OL,8,GRantanen    DAL F -    0  1  -   9.36
-OL,9,GLindell     DAL F -   -1  4  -  25.30
-OL,10,GHyry        DAL F -   -2  -  -  15.56
-OL,11,GHintz       DAL F0+1  -3  2  2  19.44
-OL,12,GKiviranta   DAL F -   -1  1  -  10.57
-OL,13,K
-OL,14,GEDM - UTAG3-2 ja
-OL,15,K
-OL,16,GKapanen     EDM F -    0  2  -  17.12
-OL,17,K
-OL,18,GFLA - CGYG4-1
-OL,19,K
-OL,20,GBarkov      FLA F0+1  +2  4  -  17.31
-OL,21,GMikkola     FLA F -   +2  -  2  22.28
-OL,22,GLundell     FLA F -    0  2  7  11.22
-OL,23,GLuostarinen FLA F -    0  1  -  12.38
+OL,7,GM{{tt{      MIN F -   -1  -  -  13.04
+OL,8,GKapanen     MTL F0+1  +1  1  -  12.25
+OL,9,K
+OL,10,GWPG - DALG4-2
+OL,11,K
+OL,12,GHeiskanen   DAL F -   -2  5  -  29.29
+OL,13,GRantanen    DAL F -    0  1  -   9.36
+OL,14,GLindell     DAL F -   -1  4  -  25.30
+OL,15,GHyry        DAL F -   -2  -  -  15.56
+OL,16,GHintz       DAL F0+1  -3  2  2  19.44
+OL,17,GKiviranta   DAL F -   -1  1  -  10.57
+OL,18,K
+OL,19,GEDM - UTAG3-2 ja
+OL,20,K
+OL,21,GKapanen     EDM F -    0  2  -  17.12
+OL,22,K
+OL,23,K
 PN,23603
 SC,0003
 PS,8140
@@ -61,14 +61,14 @@ OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 3/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GNJD - BOSG5-2
+OL,5,GFLA - CGYG4-1
 OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
+OL,7,GBarkov      FLA F0+1  +2  4  -  17.31
+OL,8,GMikkola     FLA F -   +2  -  2  22.28
+OL,9,GLundell     FLA F -    0  2  7  11.22
+OL,10,GLuostarinen FLA F -    0  1  -  12.38
 OL,11,K
-OL,12,K
+OL,12,GNJD - BOSG5-2
 OL,13,K
 OL,14,K
 OL,15,K

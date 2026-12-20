@@ -3,7 +3,35 @@ PN,51501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         LAUANTAI   G 1/5
+OL,1,D]GP{ij{t-H{me         SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BMatkustaja repi k{sijarrusta 60
+OL,4,Bkilometrin tuntivauhdissa Hollolassa -
+OL,5,Bep{ilty pakeni koirapartiota kioskin
+OL,6,Btaakse
+OL,7,GPoliisi ep{ilee noin 25-vuotiasta
+OL,8,Gmiest{ t|rke{st{ rattijuopumuksesta ja
+OL,9,Gliikenneturvallisuuden vaarantamisesta.
+OL,10,FPoliisi sai lauantain ja sunnuntain
+OL,11,Fv{lisen{ y|n{ ilmoituksen autosta,
+OL,12,Fjonka matkustajana ollut mies oli
+OL,13,Falkanut riehua ja kiskaissut
+OL,14,Fk{sijarrusta auton ollessa kuudenkympin
+OL,15,Fvauhdissa. Auto pys{htyi keskelle
+OL,16,Ftiet{.
+OL,17,GAutoa kuljettanut nainen poistui
+OL,18,Gpaikalta nopeasti. My|s k{sijarrusta
+OL,19,Gvet{nyt noin 25-vuotias mies j{tti
+OL,20,Gauton ja l{hti juosten pakoon
+OL,21,Gtapahtumapaikalta.
+OL,22,K
+OL,23,K
+OL,26,@lDSfOh
+PN,51502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GP{ij{t-H{me         LAUANTAI   G 2/5
 OL,2,K
 OL,3,BAuto suistui tielt{ Asikkalassa -
 OL,4,Bs{hk|pylv{s katkesi, kuljettaja
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdPaOh
-PN,51502
-SC,0002
+PN,51503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 2/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BEnsi vuonna Lahdessa noin 50 lasta saa
 OL,4,Bel{m{{ns{ kasvattajan ja harrastuksen
@@ -54,11 +82,11 @@ OL,20,Fharrastuksessa valmentajana, joka
 OL,21,Fauttaa kotona, koulussa ja nuoren
 OL,22,Fel{m{ss{ yleens{.
 OL,23,K
-PN,51503
-SC,0003
+PN,51504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 3/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 4/5
 OL,2,K
 OL,3,BNordic Ren-Gas hakee rakennuslupaa
 OL,4,Bvetylaitokselle Lahdessa - yhti|n
@@ -82,11 +110,11 @@ OL,21,Fs{hk|verkkoliittym{n saaminen, Kujala
 OL,22,Fsanoo.
 OL,23,K
 OL,26,@lDMZOhzd@AOh
-PN,51504
-SC,0004
+PN,51505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 4/5
+OL,1,D]GP{ij{t-H{me         PERJANTAI  G 5/5
 OL,2,K
 OL,3,BVanhojen ostareiden purkubuumi jatkuu:
 OL,4,BLahti sallii 60-luvun ostoskeskuksen
@@ -109,30 +137,3 @@ OL,20,F60-luvulla rakennetun ostoskeskuksen
 OL,21,Fkohtalo on ollut jo pitk{{n ep{varma,
 OL,22,Fmutta nyt sen purku n{ytt{{
 OL,23,Ftodenn{k|iselt{.
-PN,51505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GP{ij{t-H{me         PERJANTAI  G 5/5
-OL,2,K
-OL,3,BPeltosen suksitehdas Heinolassa siirtyy
-OL,4,Buudelle omistajalle
-OL,5,GTehtaan omistanut Rapala VMC luopuu
-OL,6,Gtalviurheiluv{lineiden valmistuksesta
-OL,7,Gja jakelusta.
-OL,8,FRapala VMC myy pois
-OL,9,Fmaastohiihtoliiketoimintansa. Siihen
-OL,10,Fkuuluvat Peltosen suksitehdas
-OL,11,FHeinolassa ja Rapala VMC North Europe
-OL,12,Foy:n talviurheilutuotteiden
-OL,13,Fjakelutoiminta Suomessa.
-OL,14,GRapala VMC sek{ Peltosen
-OL,15,Gtehtaanjohtajan Harri Pasilan ja
-OL,16,Gyksityissijoittaja Mika Varjolan
-OL,17,Gperustama Hartolan Suksi oy ovat
-OL,18,Gsopineet, ett{ Rapala VMC:n kaikki
-OL,19,Gmaastohiihtoliiketoimintaan liittyv{t
-OL,20,Gomaisuuser{t ja liiketoiminta
-OL,21,Gsiirret{{n uudelle yhti|lle.
-OL,22,K
-OL,23,K

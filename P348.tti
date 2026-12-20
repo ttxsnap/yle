@@ -3,61 +3,34 @@ PN,34801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 08.05 Radio Suomen Viikonloppu
-OL,5,GReetta Arvila
-OL,6,A---------------------------------------
-OL,7,BKlo 08.10 Juha Laaksosen luontoretki
-OL,8,GKolmen ilveksen ilta
-OL,9,A---------------------------------------
-OL,10,BKlo 08.22 Radio Suomen Viikonloppu
-OL,11,GReetta Arvila
-OL,12,A---------------------------------------
-OL,13,BKlo 08.30 Minna Pyyk|n maailma
-OL,14,GOhjelmassa pohditaan Suomen luonnon
-OL,15,Gilmi|it{, tavataan erilaisia aiheesta
-OL,16,Ginnostuneita ihmisi{: taiteilijoita,
-OL,17,Gtutkijoita, harrastajia, ja perehdyt{{n
-OL,18,Gymp{rist|kysymyksiin luonnon
-OL,19,Gl{ht|kohdista.
-OL,20,A---------------------------------------
-OL,21,BKlo 08.55 Radio Suomen Viikonloppu
-OL,22,GReetta Arvila
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
-OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 09.08 Iskelm{radio
-OL,5,GMe k{ymme joulun viettohon!
-OL,6,GToimittajana on Jenna B}geberg.
-OL,7,A---------------------------------------
-OL,8,BKlo 10.03 Pekka Laineen Ihmemaa
-OL,9,GPekka Laineen Ihmemaassa musiikki ei
-OL,10,Gole pieni {mp{ri, jossa on v{h{n vett{
-OL,11,Gpolskuteltavaksi. Musiikki on meri,
-OL,12,Gjossa utelias voi purjehtia ilman
-OL,13,Grajoja.
-OL,14,A---------------------------------------
-OL,15,BKlo 11.02 Sillanp{{n sunnuntai
-OL,16,GHelmi{ ja klassikoita viikon
-OL,17,Grennoimpaan hetkeen. Toimittajana JP
-OL,18,GSillanp{{.
+OL,4,BKlo 10.03 Pekka Laineen Ihmemaa
+OL,5,GPekka Laineen Ihmemaassa musiikki ei
+OL,6,Gole pieni {mp{ri, jossa on v{h{n vett{
+OL,7,Gpolskuteltavaksi. Musiikki on meri,
+OL,8,Gjossa utelias voi purjehtia ilman
+OL,9,Grajoja.
+OL,10,A---------------------------------------
+OL,11,BKlo 11.02 Sillanp{{n sunnuntai
+OL,12,GHelmi{ ja klassikoita viikon
+OL,13,Grennoimpaan hetkeen. Toimittajana JP
+OL,14,GSillanp{{.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34803
-SC,0003
+PN,34802
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 12.07 Kansanradio: Pit{{k| viel{
@@ -80,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34804
-SC,0004
+PN,34803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.15 Maailmanpolitiikan arkip{iv{{
@@ -107,11 +80,11 @@ OL,20,BKlo 13.40 Radio Suomen Viikonloppu
 OL,21,GMiia Krause
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34805
-SC,0005
+PN,34804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.02 Radio Suomen Viikonloppu:
@@ -134,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34806
-SC,0006
+PN,34805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.15 Sunnuntaivieras
@@ -161,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34807
-SC,0007
+PN,34806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.10 Radio Suomen Viikonloppu
@@ -188,11 +161,11 @@ OL,20,Grakentuu? Vanhoissa, uusissa ja
 OL,21,Gtulevissa jouluklassikoissa selvitet{{n
 OL,22,Garvoitusta
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34808
-SC,0008
+PN,34807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
 OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 20.03 Radio Suomen Viikonloppu

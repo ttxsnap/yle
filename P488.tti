@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/9
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G19 NY Ranger - Nashville     1-5  45,69
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/9
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G22 O2 Jyv{skyl{ - TPS        4-6  30,98
@@ -41,36 +41,63 @@ OL,8,G24 RB Leipzi - Bor. Dort     2-0  18,47
 OL,9,G10 Florida - Calgary         4-1  17,40
 OL,10,G11 Roma - Juventus           0-3  62,16
 OL,11,G12 Barcelona - Real Soci     3-0  10,86
-OL,12,K
-OL,13,CMONIVETO
-OL,14,G 9 Minnesota - Anaheim       3-2
-OL,15,G   Colorado - Carolina       3-3
-OL,16,G   1. voittoluokka               199,66
-OL,17,K
-OL,18,G10 Brentford - Newcast.U     1-4
-OL,19,G   Manchester C - Hull       2-1
-OL,20,G   Leeds U - Fulham          3-0
-OL,21,G   1. voittoluokka            28 707,23
+OL,12,G25 Edmonton - Utah           2-2  14,47
+OL,13,G26 Winnipeg - Dallas         4-2  25,94
+OL,14,G27 DEN Nugge - LA Lakers 106-114 1873,0
+OL,15,K
+OL,16,CMONIVETO
+OL,17,G 9 Minnesota - Anaheim       3-2
+OL,18,G   Colorado - Carolina       3-3
+OL,19,G   1. voittoluokka               199,66
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/9
 OL,2,K
 OL,3,CMONIVETO
-OL,4,G 1 Lukko - Ilves             4-1
-OL,5,G   HPK - HIFK                2-3
-OL,6,G   KalPa - Tappara           2-3
-OL,7,G   Sport - K{rp{t            1-1
-OL,8,G   1. voittoluokka           117 317,22
-OL,9,G   2. voittoluokka               331,50
+OL,4,G10 Brentford - Newcast.U     1-4
+OL,5,G   Manchester C - Hull       2-1
+OL,6,G   Leeds U - Fulham          3-0
+OL,7,G   1. voittoluokka            28 707,23
+OL,8,K
+OL,9,G 1 Lukko - Ilves             4-1
+OL,10,G   HPK - HIFK                2-3
+OL,11,G   KalPa - Tappara           2-3
+OL,12,G   Sport - K{rp{t            1-1
+OL,13,G   1. voittoluokka           117 317,22
+OL,14,G   2. voittoluokka               331,50
+OL,15,K
+OL,16,G 2 Liverpool - Tottenham     2-1
+OL,17,G   Roma - Juventus           0-3
+OL,18,G   Barcelona - Real Soci     3-0
+OL,19,G   1. voittoluokka             9 594,05
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/9
+OL,2,K
+OL,3,CMONIVETO
+OL,4,G 3 Edmonton - Utah           2-2
+OL,5,G   Winnipeg - Dallas         4-2
+OL,6,G   1. voittoluokka               517,32
+OL,7,K
+OL,8,K
+OL,9,K
 OL,10,K
-OL,11,G 2 Liverpool - Tottenham     2-1
-OL,12,G   Roma - Juventus           0-3
-OL,13,G   Barcelona - Real Soci     3-0
-OL,14,G   1. voittoluokka             9 594,05
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -80,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48804
-SC,0004
+PN,48805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/9
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -107,11 +134,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
+PN,48806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/9
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 1 Puoliaika/lopputulos
@@ -134,11 +161,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48806
-SC,0006
+PN,48807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/9
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Otteluiden maalim{{r{t
@@ -161,11 +188,11 @@ OL,20,G   3: 1 Hagen Ida Marie
 OL,21,G   Poissa: 6
 OL,22,K
 OL,23,K
-PN,48807
-SC,0007
+PN,48808
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/9
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 4 M{kihyppy naiset - Engelberg
@@ -188,11 +215,11 @@ OL,20,G   Poissa: 9
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48808
-SC,0008
+PN,48809
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/9
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 5 M{kihyppy miehet - Engelberg
