@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,67800
+PN,67801
 SC,0000
 PS,8140
+CT,8,T
 OL,1,G]AITALIAN SERIE A       B]D20.12.  1/1
 OL,2,K
 OL,3, Fiorentina    - Bologna      B1-3 (1-0)
@@ -9,21 +10,76 @@ OL,4,FPellegrino   12FDarmian      51
 OL,5,AOulai      # 54FPiccoli    rp66
 OL,6,                FOdgaard      87
 OL,7,K
-OL,8,Bklo 16.00
-OL,9,K
-OL,10, Torino        - Cagliari     F1-0 (1-0)
-OL,11,FMandragora rp31
-OL,12,K
-OL,13, Venezia       - Monza        B1-2 (1-1)
-OL,14,FAdams        21FAkinsanmiro  28
-OL,15,                FVarela       63
-OL,16,K
-OL,17, Genoa         - Udinese      G19.00
+OL,8, Torino        - Cagliari     B1-0 (1-0)
+OL,9,FMandragora rp31
+OL,10,K
+OL,11, Venezia       - Monza        B1-2 (1-1)
+OL,12,FAdams        21FAkinsanmiro  28
+OL,13,                FVarela       63
+OL,14,K
+OL,15, Genoa         - Udinese      B0-2 (0-0)
+OL,16,                FZarraga      68
+OL,17,                FGueye        77
 OL,18,K
-OL,19, Atalanta      - Napoli       G21.45
+OL,19, Atalanta      - Napoli       B2-2 (1-2)
+OL,20,FKessi`     rp40FH|jlund      15
+OL,21,FKrstovic     67FMcTominay    45+1
+OL,22,K
+OL,23,K
+OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,67802
+SC,0001
+PS,8140
+CT,8,T
+OL,1,G]AITALIAN SERIE A       B]D20.12.D 1/2
+OL,2,K
+OL,3, Fiorentina    - Bologna      B1-3 (1-0)
+OL,4,FPellegrino   12FDarmian      51
+OL,5,AOulai      # 54FPiccoli    rp66
+OL,6,                FOdgaard      87
+OL,7,K
+OL,8, Torino        - Cagliari     B1-0 (1-0)
+OL,9,FMandragora rp31
+OL,10,K
+OL,11, Venezia       - Monza        B1-2 (1-1)
+OL,12,FAdams        21FAkinsanmiro  28
+OL,13,                FVarela       63
+OL,14,K
+OL,15, Genoa         - Udinese      B0-2 (0-0)
+OL,16,                FZarraga      68
+OL,17,                FGueye        77
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,67803
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]AITALIAN SERIE A       B]D20.12.D 2/2
+OL,2,K
+OL,3,Bklo 21.45
+OL,4,K
+OL,5, Atalanta      - Napoli       F2-2 (1-2)
+OL,6,FKessi`     rp40FH|jlund      15
+OL,7,FKrstovic     67FMcTominay    45+1
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

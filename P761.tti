@@ -3,77 +3,104 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/3
+OL,1, S `"rr(  G                       G 1/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GV{dret {r mulet och det f|rekommer
 OL,7,Gsn|fall, regn eller duggren i en stor
 OL,8,Gdel av landet, lokalt ocks} underkylt
-OL,9,Gduggregn.
-OL,10,K
-OL,11,FUtsikterna fram till i morgon
-OL,12,Feftermiddag:G
+OL,9,Gduggregn. P} f|rmiddagen drar in ett
+OL,10,Gnytt nederb|rdsomr}de fr}n sydv{st.
+OL,11,K
+OL,12,FUtsikterna fram till i morgon kv{ll:G
 OL,13,K
 OL,14,FI landets s|dra del:G
-OL,15,GMulet, lokalt dis eller dimma. P} m}nga
-OL,16,Gh}ll regn eller duggregn, i norr ocks}
-OL,17,Gsn|blandat regn. I natt och i morgon
-OL,18,Gbitti tillf{lligt mest uppeh}ll.
-OL,19,GTemperaturen {r 0...+5 grader. Svag
-OL,20,Geller m}ttlig sydostlig vind.
-OL,21,K
+OL,15,GMulet, p} m}nga h}ll dis eller dimma.
+OL,16,GLokalt regn eller duggregn, i norr
+OL,17,Gocks} sn|blandat regn. I natt och p}
+OL,18,Gmorgonen tillf{lligt mest uppeh}ll, men
+OL,19,Gp} f|rmiddagen fr}n sydv{st igen regn.
+OL,20,GTemperaturen {r 0...+5 grader. Svag
+OL,21,Geller m}ttlig sydostlig vind.
 OL,22,K
 OL,23,K
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/3
+OL,1, S `"rr(  G                       G 2/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FI landets mellersta del:G
 OL,7,GMulet och p} m}nga h}ll sn|fall eller
 OL,8,Gsn|blandat regn, lokalt underkylt
-OL,9,Gduggregn. S|derifr}n ocks} l{tt regn
-OL,10,Geller duggregn samt dis eller dimma.
-OL,11,GTemperaturen {r -1...+2 grader. Svag
-OL,12,Geller m}ttlig sydostlig vind.
-OL,13,K
-OL,14,FI landets norra del:G
-OL,15,GMulet och lokalt l{tt sn|fall eller
-OL,16,Gunderkylt duggregn. Temperaturen {r
-OL,17,G+1...-5 grader. Svag eller m}ttlig vind
-OL,18,Gomkring syd, i norra Lappland {r vinden
-OL,19,Glokalt frisk.
-OL,20,K
-OL,21,K
-OL,22,K
+OL,9,Gduggregn. S|derifr}n dis eller dimma
+OL,10,Gsamt lokalt n}got regn, p}
+OL,11,Geftermiddagen mera allm{nt.
+OL,12,GTemperaturen {r -1...+2 grader. Svag
+OL,13,Geller m}ttlig sydostlig vind.
+OL,14,K
+OL,15,FI landets norra del:G
+OL,16,GMulet och lokalt l{tt sn|fall eller
+OL,17,Gunderkylt duggregn. P} eftermiddagen
+OL,18,Gallm{nt regn, i Lappland faller
+OL,19,Gnederb|rden i form av sn|. Temperaturen
+OL,20,G{r +1...-5 grader. Svag eller m}ttlig
+OL,21,Gvind omkring syd, i norra Lappland {r
+OL,22,Gvinden lokalt frisk.
 OL,23,K
 PN,76103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/3
+OL,1, S `"rr(  G                       G 3/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GI landskapen Satakunta, Egentliga
 OL,7,GTavastland, P{ij{nne-Tavastland,
-OL,8,GKymmenedalen och Birkaland {r
-OL,9,Gtrottoarerna mycket hala p} grund av
-OL,10,Gett tunt lager vatten ovanp} isiga
-OL,11,Gytor.
-OL,12,K
-OL,13,CTrafikv{dret:G
-OL,14,GV{glaget {r d}ligt i landskapen
-OL,15,GMellersta Finland, S|dra Savolax, Norra
-OL,16,GSavolax och Norra Karelen p.g.a.
-OL,17,Gsn|fall eller sn|blandat regn.
+OL,8,GKymmenedalen, S|dra Karelen, Birkaland,
+OL,9,GMellersta Finland, S|dra Savolax, S|dra
+OL,10,G\sterbotten, \sterbotten och Mellersta
+OL,11,G\sterbotten {r trottoarerna mycket hala
+OL,12,Gp} grund av ett tunt lager vatten
+OL,13,Govanp} isiga ytor.
+OL,14,K
+OL,15,CTrafikv{dret:G
+OL,16,GV{glaget {r d}ligt till en b|rjan i
+OL,17,Glandskapen Mellersta Finland, S|dra
+OL,18,GSavolax, Norra Savolax och Norra
+OL,19,GKarelen p.g.a. sn|fall eller sn|blandat
+OL,20,Gregn.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,76104
+SC,0004
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 4/4
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 20.12. kl. 22
+OL,4,WW +/o//!
+OL,5,K
+OL,6,GV{glaget blir d}ligt p} eftermiddagen i
+OL,7,Glandskapen Mellersta Finland, Norra
+OL,8,GSavolax, S|dra \sterbotten,
+OL,9,G\sterbotten, Mellersta \sterbotten,
+OL,10,GNorra \sterbotten och Kajanaland och i
+OL,11,Glandskapet Lappland fr}nsett kommunerna
+OL,12,GEnontekis, Enare och Utsjoki p.g.a.
+OL,13,Gsn|fall eller sn|blandat regn.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

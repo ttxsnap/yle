@@ -1,24 +1,23 @@
 DE,Yle TV1 HD
-PN,68301
+PN,68300
 SC,0000
 PS,8140
-CT,8,T
 OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
 OL,2,K
-OL,3,Bklo 16.30
-OL,4,K
-OL,5, Freiburg      - VfB StuttgartF1-1 (1-0)
-OL,6,FSuzuki       16FMittelst{dt  48
-OL,7,K
-OL,8, Union Berlin  - Hoffenheim   G18.30
-OL,9,K
-OL,10, Schalke 04    - M'gladbach   G20.30
-OL,11,K
-OL,12,K
+OL,3, Freiburg      - VfB StuttgartB2-1 (1-0)
+OL,4,FSuzuki       16FMittelst{dt  48
+OL,5,FGoto       90+4AStiller    # 89
+OL,6,K
+OL,7, Union Berlin  - Hoffenheim   B1-5 (0-3)
+OL,8,FQuerfeld     79FDaghim       07
+OL,9,                FHlozek       14
+OL,10,                FDaghim       43
+OL,11,                FCoufal       64
+OL,12,                FL{ssig       90
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,14, Schalke 04    - M'gladbach   B2-1 (1-0)
+OL,15,FHwang        30FKleindienst  50
+OL,16,FAyhan      90+4
 OL,17,K
 OL,18,K
 OL,19,K
@@ -28,61 +27,4 @@ OL,22,K
 OL,23,K
 OL,24,
 OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,68302
-SC,0000
-PS,8140
-CT,8,T
-OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
-OL,2,K
-OL,3,Bklo 16.30
-OL,4,K
-OL,5, Freiburg      - VfB StuttgartF2-1 (1-0)
-OL,6,FSuzuki       16FMittelst{dt  48
-OL,7,F             61
-OL,8,K
-OL,9, Union Berlin  - Hoffenheim   G18.30
-OL,10,K
-OL,11, Schalke 04    - M'gladbach   G20.30
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,68303
-SC,0000
-PS,8140
-CT,8,T
-OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
-OL,2,K
-OL,3,Bklo 16.30
-OL,4,K
-OL,5, Freiburg      - VfB StuttgartF2-1 (1-0)
-OL,6,FSuzuki       16FMittelst{dt  48
-OL,7,FK~bler       61
-OL,8,K
-OL,9, Union Berlin  - Hoffenheim   G18.30
-OL,10,K
-OL,11, Schalke 04    - M'gladbach   G20.30
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
 FL,1FF,1FF,1FF,1FF,1FF,1FF

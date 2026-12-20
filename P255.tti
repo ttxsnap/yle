@@ -18,8 +18,8 @@ OL,12, Isku-Veikot   B25B25B25B  B    B3
 OL,13, Kuortane      B19B21B22B  B    B0
 OL,14,K
 OL,15,K
-OL,16, Jankko        B25B25F  F  F    F2
-OL,17, PuMa          B22B14F  F  F    F0
+OL,16, Jankko        B25B25B25B  B    B3
+OL,17, PuMa          B22B14B21B  B    B0
 OL,18,K
 OL,19,K
 OL,20,K
@@ -45,8 +45,8 @@ OL,12, Tsemppi-82    B22B12B14B  B    B0
 OL,13, Pyrint|       B25B25B25B  B    B3
 OL,14,K
 OL,15,K
-OL,16, NJ Akatemia   B19B14B25F14F    F1
-OL,17, LP Viesti Ak  B25B25B19F24F    F2
+OL,16, NJ Akatemia   B19B14B25B15B    B1
+OL,17, LP Viesti Ak  B25B25B19B25B    B3
 OL,18,K
 OL,19,K
 OL,20,K

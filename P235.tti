@@ -1,109 +1,30 @@
 DE,Yle TV1 HD
-PN,23501
-SC,0001
+PN,23500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 1/4
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.  1/1
 OL,2,K
-OL,3, New Jersey     - Boston       B    5-2
-OL,4,FGritsyuk       9FPeterka        4
-OL,5,FHischier      12FAspirot       56
-OL,6,FMantha        27
-OL,7,FHughes        36
-OL,8,FHughes        59
-OL,9,K
-OL,10, Florida        - Calgary      B    4-1
-OL,11,FM Tkachuk      4FGridin        21
-OL,12,FVerhaeghe     15
-OL,13,FReinhart      17
-OL,14,FJones         33
-OL,15,B(Barkov)
-OL,16,K
-OL,17, Edmonton       - Utah         B ja 3-2
-OL,18,FJoseph         8FMarino        44
-OL,19,FBouchard      37FMarino        52
-OL,20,EMcDavid       60
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/4
-OL,2,K
-OL,3, Columbus       - Los Angeles  B vl 6-5
-OL,4,FMateychuk     19FLaferriere     3
-OL,5,FFantilli      41FLaferriere    10
-OL,6,FSeverson      43FLaferriere    36
-OL,7,FCoyle         49FTurcotte      43
-OL,8,FSillinger     55FAnderson      53
-OL,9,EJohnson       65
+OL,3, Boston         - Philadelphia B    1-4
+OL,4,FMcAvoy        16FCates          7
+OL,5,                 FCates         12
+OL,6,                 FDvorak        34
+OL,7,                 FBunting       55
+OL,8,K
+OL,9, Detroit        - Tampa Bay      G00.00
 OL,10,K
-OL,11, Washington     - St. Louis    B    2-5
-OL,12,FStrome        26FMcMichael     22
-OL,13,FLeonard       53FThomas        40
-OL,14,                 FHolloway      56
-OL,15,                 BKaskim{ki     58
-OL,16,                 FToropchenko   58
-OL,17,K
-OL,18, Toronto        - Tampa Bay    B    1-5
-OL,19,FRaddysh       28FHedman        14
-OL,20,                 FGuentzel      18
-OL,21,                 FKutsherov     38
-OL,22,                 FHedman        57
-OL,23,                 FKutsherov     57
-PN,23503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 3/4
-OL,2,K
-OL,3, Minnesota      - Montreal     B ja 3-4
-OL,4,FKaprizov      36FCaufield       5
-OL,5,FBrink         45FSuzuki        13
-OL,6,FKaprizov      48FNewhook       46
-OL,7,                 B(Kapanen)
-OL,8,                 ELarkin        60
-OL,9,K
-OL,10, Winnipeg       - Dallas       B    4-2
-OL,11,FBarron        12FJohnston       6
-OL,12,FConnor        29B(Hintz)
-OL,13,FIafallo       30FJohnston      46
-OL,14,FVilardi       58
-OL,15,K
-OL,16, Vancouver      - San Jose     B    1-2
-OL,17,FGallagher     26FStenberg       9
-OL,18,                 FLund          39
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 4/4
-OL,2,K
-OL,3, Chicago        - Ottawa       B    2-5
-OL,4,FRinzel        47FSpence         5
-OL,5,FMoore         57FBatherson      7
-OL,6,B(Ter{v{inen)    FAmadio        38
-OL,7,                 FBatherson     45
-OL,8,                 FStutzle       58
-OL,9,K
-OL,10,K
-OL,11,K
+OL,11, Winnipeg       - Dallas         G00.00
 OL,12,K
-OL,13,K
+OL,13, Buffalo        - Los Angeles    G01.00
 OL,14,K
-OL,15,K
+OL,15, New Jersey     - Nashville      G02.00
 OL,16,K
-OL,17,K
+OL,17, NY Islanders   - NY Rangers     G02.00
 OL,18,K
-OL,19,K
+OL,19, Edmonton       - Anaheim        G02.00
 OL,20,K
-OL,21,K
+OL,21, Colorado       - Seattle        G03.00
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

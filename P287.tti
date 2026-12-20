@@ -1,8 +1,7 @@
 DE,Yle TV1 HD
-PN,28701
+PN,28700
 SC,0000
 PS,8140
-CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN LIIGA
 OL,2,K
 OL,3,GKF Kosova   - Riemu        B6-4 (3-0)
@@ -18,65 +17,14 @@ OL,12,F34.01 5-3 Lahti (Sepp{l{)
 OL,13,F35.56 5-4 Lahti (Jakonen)
 OL,14,B38.42 6-4 Istrefi (Ibrahimi Flamur)
 OL,15,K
-OL,16,K
-OL,17,Bklo 16.30
-OL,18,K
-OL,19,GSoVo        - Vieska       F2-0
-OL,20,K
-OL,21,B04.45 1-0 Seferi
-OL,22,B19.19 2-0 Markhiyev
-OL,23,K
-PN,28702
-SC,0001
-PS,8140
-CT,8,T
-OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 1/2
-OL,2,K
-OL,3,GKF Kosova   - Riemu        B6-4 (3-0)
-OL,4,K
-OL,5,B03.40 1-0 Beka (Karaca)
-OL,6,B17.41 2-0 Terrnava (Voca)
-OL,7,B18.13 3-0 Terrnava
-OL,8,F27.12 3-1 Lahti
-OL,9,B27.32 4-1 Istrefi (Voca)
-OL,10,B32.11 5-1 Karaca (Voca)
-OL,11,F33.39 5-2 Rinta-Halkola (Kaivola)
-OL,12,F34.01 5-3 Lahti (Sepp{l{)
-OL,13,F35.56 5-4 Lahti (Jakonen)
-OL,14,B38.42 6-4 Istrefi (Ibrahimi Flamur)
-OL,15,K
-OL,16,K
+OL,16,GSoVo        - Vieska       B4-0 (2-0)
 OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,18,B04.45 1-0 Seferi
+OL,19,B19.19 2-0 Markhiyev (Paappanen)
+OL,20,B25.11 3-0 Kauria (Seferi)
+OL,21,B28.16 4-0 Kauria (Bekaj)
 OL,22,K
-OL,23,K
-PN,28703
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 2/2
-OL,2,K
-OL,3,K
-OL,4,Bklo 16.30
-OL,5,K
-OL,6,GSoVo        - Vieska       F4-0
-OL,7,K
-OL,8,B04.45 1-0 Seferi
-OL,9,B19.19 2-0 Markhiyev
-OL,10,B25.11 3-0 Kauria (Seferi)
-OL,11,B28.16 4-0 Kauria (Bekaj)
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,B             Taulukot s. 290
-OL,23,K
+OL,23,B             Taulukot s. 290
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

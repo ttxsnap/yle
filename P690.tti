@@ -5,8 +5,8 @@ PS,8140
 CT,8,T
 OL,1,G]DHOLLANNIN LIIGA       A]G      G 1/2
 OL,2,K
-OL,3,GPSV Eindhoven   16 12  2  2  54-18   38
-OL,4,GAjax            16 10  5  1  42-17   35
+OL,3,GPSV Eindhoven   17 13  2  2  55-18   41
+OL,4,GAjax            17 10  6  1  42-17   36
 OL,5,GSC Heerenveen   17 10  4  3  34-19   34
 OL,6,GFC Twente       16 10  3  3  39-17   33
 OL,7,GAZ Alkmaar      17  9  3  5  34-22   30
@@ -14,11 +14,11 @@ OL,8,GFeyenoord       17  7  5  5  45-32   26
 OL,9,GFortuna         17  6  6  5  23-25   24
 OL,10,GNEC Nijmegen    17  6  5  6  28-26   23
 OL,11,GFC Groningen    17  6  5  6  40-39   23
-OL,12,GGA Eagles       16  5  5  6  27-37   20
+OL,12,GGA Eagles       17  5  6  6  27-37   21
 OL,13,GExcelsior       16  6  2  8  23-34   20
 OL,14,GCambuur         17  5  4  8  33-37   19
 OL,15,GFC Utrecht      17  5  4  8  28-44   19
-OL,16,GPEC Zwolle      16  4  5  7  17-28   17
+OL,16,GPEC Zwolle      17  4  5  8  17-29   17
 OL,17,GSparta R        16  4  4  8  26-40   16
 OL,18,BTelstar         17  3  5  9  23-34   14
 OL,19,FADO Den Haag    16  2  4 10  19-35   10
@@ -32,24 +32,24 @@ PS,8140
 CT,8,T
 OL,1,G]DHOLLANNIN LIIGA       A]G      G 2/2
 OL,2,K
-OL,3,B20.12.
-OL,4, PSV Eindhoven - PEC Zwolle   F21.00
+OL,3,B08.01.
+OL,4, FC Twente     - Fortuna      F21.00
 OL,5,K
-OL,6,B08.01.
-OL,7, FC Twente     - Fortuna      F21.00
-OL,8,K
-OL,9,B09.01.
-OL,10, Sparta R      - Excelsior    F17.30
-OL,11, PEC Zwolle    - FC Utrecht   F19.45
-OL,12, Willem II     - Ajax         F21.00
-OL,13, AZ Alkmaar    - SC HeerenveenF22.00
-OL,14,K
-OL,15,B10.01.
-OL,16, NEC Nijmegen  - Cambuur      F13.15
-OL,17, ADO Den Haag  - Telstar      F15.30
-OL,18, Feyenoord     - PSV EindhovenF15.30
-OL,19, FC Groningen  - GA Eagles    F17.45
+OL,6,B09.01.
+OL,7, Sparta R      - Excelsior    F17.30
+OL,8, PEC Zwolle    - FC Utrecht   F19.45
+OL,9, Willem II     - Ajax         F21.00
+OL,10, AZ Alkmaar    - SC HeerenveenF22.00
+OL,11,K
+OL,12,B10.01.
+OL,13, NEC Nijmegen  - Cambuur      F13.15
+OL,14, ADO Den Haag  - Telstar      F15.30
+OL,15, Feyenoord     - PSV EindhovenF15.30
+OL,16, FC Groningen  - GA Eagles    F17.45
+OL,17,K
+OL,18,B15.01.
+OL,19, SC Heerenveen - Sparta R     F21.00
 OL,20,K
-OL,21,B15.01.
-OL,22, SC Heerenveen - Sparta R     F21.00
-OL,23,K
+OL,21,B16.01.
+OL,22, Telstar       - NEC Nijmegen F17.30
+OL,23, Excelsior     - Feyenoord    F19.45

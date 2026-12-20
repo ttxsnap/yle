@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
-OL,2,G]ELiv     E]C    Sunnuntai 20.12.
-OL,3,W#########^U############################
-OL,4,G16.00GRemppa vai muutto Uusi-Seelanti
-OL,5,G17.00GRemppa vai muutto Uusi-Seelanti
-OL,6,G18.00GRemppa vai muutto Suomi
-OL,7,G19.00GTulossa elokuvateattereihin:
-OL,8,G     GKyll{ is{ osaa Espanjassa
-OL,9,G19.05GSofia Bling Bling Dubai
-OL,10,G19.25GSofia Bling Bling Dubai
-OL,11,G19.45GSofia Bling Bling Dubai
-OL,12,G20.00GSyke
-OL,13,G20.30GSyke
-OL,14,G21.00GSyke
-OL,15,G21.35GSyke
-OL,16,G22.05GSyke
-OL,17,G22.35GSyke
-OL,18,G23.10GTulossa: Syke
-OL,19,G23.15GKumman kaa (S)
-OL,20,G23.45GKumman kaa (S)
-OL,21,G00.15GKumman kaa (S)
-OL,22,G00.45GRosvopankki (7)
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Sunnuntai 20.12.
 OL,3,W#########^U############################
 OL,4,G22.05GSyke
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

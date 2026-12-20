@@ -1,49 +1,19 @@
 DE,Yle TV1 HD
-PN,35101
+PN,35100
 SC,0000
 PS,8140
-CT,8,T
 OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Pikkukaupungin poliisiA(12)
-OL,5,GKausi 2, 10/10. Myrkyllinen kimppu.
-OL,6,GVarakas Doug Bodanski l|ytyy kuolleena
-OL,7,Gkotonaan, ja aluksi kuolema n{ytt{{
-OL,8,Golevan tapaturmainen putoaminen
-OL,9,Gportaissa. Pian Karl tiimins{
-OL,10,Gkanssa l|yt{{ todisteita, jotka
-OL,11,Gyhdist{v{t tapauksen er{isiin muihin
-OL,12,Gmurhiin.  Karl varoittaa Cassandraa
-OL,13,Gpysym{{n poissa tapauksen tutkimisesta,
-OL,14,Gmutta onnistuuko t{m{ siin{? (U)
-OL,15,A---------------------------------------
-OL,16,BKlo 17.56 Str|ms|n joulukalenteri
-OL,17,GArjen hy|rin{ unohtuu, kun mukissa
-OL,18,Gjoulu maistuu.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,35102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.19 Villen keitti| 30 minuutissa
-OL,5,ET
-OL,6,GKausi 1, 4/8. Ville kokkaa riistaa
-OL,7,Gsambialaisittain Allanin opissa.
-OL,8,GLapsivieraat n{ytt{v{t Villelle kuinka
-OL,9,Gtoukista ja kuivatuista pikkukaloista
-OL,10,Gloihditaan sambialaisia perinneherkkuja
-OL,11,Gja haastavat niiden maisteluun.
-OL,12,G(2016)(U)
+OL,4,BKlo 17.56 Str|ms|n joulukalenteri
+OL,5,GArjen hy|rin{ unohtuu, kun mukissa
+OL,6,Gjoulu maistuu.
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -55,30 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Pikkukaupungin poliisiA(12)
-OL,5,GKausi 2, 10/10. Myrkyllinen kimppu.
-OL,6,GVarakas Doug Bodanski l|ytyy kuolleena
-OL,7,Gkotonaan, ja aluksi kuolema n{ytt{{
-OL,8,Golevan tapaturmainen putoaminen
-OL,9,Gportaissa. Pian Karl tiimins{
-OL,10,Gkanssa l|yt{{ todisteita, jotka
-OL,11,Gyhdist{v{t tapauksen er{isiin muihin
-OL,12,Gmurhiin.  Karl varoittaa Cassandraa
-OL,13,Gpysym{{n poissa tapauksen tutkimisesta,
-OL,14,Gmutta onnistuuko t{m{ siin{? (U)
-OL,15,A---------------------------------------
-OL,16,BKlo 17.56 Str|ms|n joulukalenteri
-OL,17,GArjen hy|rin{ unohtuu, kun mukissa
-OL,18,Gjoulu maistuu.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

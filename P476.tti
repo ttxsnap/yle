@@ -3,142 +3,115 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/7
+OL,1,D]G          P[IV[N VEDOT         G 1/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 18.28           sivuilla 480,481
-OL,5,G10 Arsenal - Manchester U, Jalkapallo
+OL,4,Fsu klo 23.58           sivuilla 480,481
+OL,5,G22 Winnipeg - Dallas, J{{kiekko
 OL,6,K
-OL,7,Fsu klo 18.58
-OL,8,G17 Ranska N - Saksa N, K{sipallo
+OL,7,Fma klo 00.58
+OL,8,G23 CLE Cavaliers - UTA Jazz, Koripallo
 OL,9,K
-OL,10,Fsu klo 19.28
-OL,11,G18 Alaves - Elche, Jalkapallo
+OL,10,Fma klo 02.58
+OL,11,G24 Colorado - Seattle, J{{kiekko
 OL,12,K
-OL,13,Fsu klo 19.58
-OL,14,G11 Boston - Philadelphia, J{{kiekko
-OL,15,G19 NY Giants - CLE Browns, Am. jalkapal
-OL,16,K
-OL,17,Fsu klo 21.43
-OL,18,G20 Atalanta - Napoli, Jalkapallo
-OL,19,K
-OL,20,Fsu klo 21.58
-OL,21,G12 Deportivo - Real Madrid, Jalkapallo
-OL,22,K
-OL,23,K
+OL,13,Fma klo 09.58
+OL,14,G 1 Macarthur FC - Central Coast, Jalkap
+OL,15,K
+OL,16,Fma klo 17.58
+OL,17,G 2 TPS - K{rp{t, J{{kiekko
+OL,18,K
+OL,19,Fma klo 18.28
+OL,20,G 3 Sport - Tappara, J{{kiekko
+OL,21,K
+OL,22,Fma klo 18.58
+OL,23,G 4 Trabzonspor - Kocaelispor, Jalkapall
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/7
+OL,1,D]G          P[IV[N VEDOT         G 2/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 22.58           sivuilla 480,481
-OL,5,G21 MEM Grizzlies - PHX Suns, Koripallo
+OL,4,Fma klo 20.43           sivuilla 480,481
+OL,5,G 5 Fribourg - Langnau, J{{kiekko
 OL,6,K
-OL,7,Fsu klo 23.58
-OL,8,G22 Winnipeg - Dallas, J{{kiekko
+OL,7,Fma klo 20.58
+OL,8,G 6 Toronto - Washington, J{{kiekko
 OL,9,K
-OL,10,Fma klo 00.58
-OL,11,G23 CLE Cavaliers - UTA Jazz, Koripallo
-OL,12,K
-OL,13,Fma klo 02.58
-OL,14,G24 Colorado - Seattle, J{{kiekko
-OL,15,K
-OL,16,Fma klo 09.58
-OL,17,G 1 Macarthur FC - Central Coast, Jalkap
-OL,18,K
-OL,19,Fma klo 17.58
-OL,20,G 2 TPS - K{rp{t, J{{kiekko
+OL,10,Fma klo 21.58
+OL,11,G 7 Chelsea - Aston Villa, Jalkapallo
+OL,12,G 8 Athletic - Betis, Jalkapallo
+OL,13,K
+OL,14,Fti klo 01.58
+OL,15,G 9 Florida - St.Louis, J{{kiekko
+OL,16,K
+OL,17,Fti klo 04.58
+OL,18,G10 Vegas - Carolina, J{{kiekko
+OL,19,K
+OL,20,K
 OL,21,K
-OL,22,Fma klo 18.28
-OL,23,G 3 Sport - Tappara, J{{kiekko
+OL,22,K
+OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/7
+OL,1,D]G          P[IV[N VEDOT         G 3/6
 OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fma klo 18.58           sivuilla 480,481
-OL,5,G 4 Trabzonspor - Kocaelispor, Jalkapall
-OL,6,K
-OL,7,Fma klo 20.43
-OL,8,G 5 Fribourg - Langnau, J{{kiekko
-OL,9,K
-OL,10,Fma klo 20.58
-OL,11,G 6 Toronto - Washington, J{{kiekko
-OL,12,K
-OL,13,CMONIVETO              F     kertoimet
-OL,14,Fsu klo 20.28                sivulla 482
-OL,15,G 6 Futismoniveto
-OL,16,G    Deportivo - Real Madrid
-OL,17,G    Atalanta - Napoli
-OL,18,G    Schalke 04 - M|nchengladb.
-OL,19,K
-OL,20,Fsu klo 23.58
-OL,21,G 7 NHL-Moniveto
-OL,22,G    Winnipeg - Dallas
-OL,23,G    Edmonton - Anaheim
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fsu klo 23.58                sivulla 482
+OL,5,G 7 NHL-Moniveto
+OL,6,G    Winnipeg - Dallas
+OL,7,G    Edmonton - Anaheim
+OL,8,K
+OL,9,Fma klo 17.58
+OL,10,G 8 Liiga-Moniveto
+OL,11,G    TPS - K{rp{t
+OL,12,G    Sport - Tappara
+OL,13,CBonusrahaa - 20 000 e lis{t{{n
+OL,14,Cjakosummaan.
+OL,15,K
+OL,16,K
+OL,17,Fma klo 21.58
+OL,18,G 9 Futismoniveto
+OL,19,G    Chelsea - Aston Villa
+OL,20,G    Athletic - Betis
+OL,21,G    FC Famalicao - FC Porto
+OL,22,K
+OL,23,K
 PN,47604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/7
+OL,1,D]G          P[IV[N VEDOT         G 4/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fma klo 17.58                sivulla 482
-OL,5,G 8 Liiga-Moniveto
-OL,6,G    TPS - K{rp{t
-OL,7,G    Sport - Tappara
-OL,8,CBonusrahaa - 20 000 e lis{t{{n
-OL,9,Cjakosummaan.
-OL,10,K
-OL,11,Fma klo 21.58
-OL,12,G 9 Futismoniveto
-OL,13,G    Chelsea - Aston Villa
-OL,14,G    Athletic - Betis
-OL,15,G    FC Famalicao - FC Porto
-OL,16,K
-OL,17,Fti klo 01.58
-OL,18,G10 NHL-Moniveto
-OL,19,G    Florida - St.Louis
-OL,20,G    Vegas - Carolina
-OL,21,K
+OL,4,Fti klo 01.58                sivulla 482
+OL,5,G10 NHL-Moniveto
+OL,6,G    Florida - St.Louis
+OL,7,G    Vegas - Carolina
+OL,8,K
+OL,9,Fti klo 20.58
+OL,10,G 1 Futismoniveto
+OL,11,G    Inter - Lazio
+OL,12,G    Barnet - Leicester
+OL,13,G    Sporting CP - Estoril
+OL,14,K
+OL,15,Fke klo 01.58
+OL,16,G 2 NHL-Moniveto
+OL,17,G    NY Rangers - New Jersey
+OL,18,G    Dallas - Calgary
+OL,19,G    Anaheim - Vegas
+OL,20,CBonusrahaa - 15 000 e jaetaan
+OL,21,Ct{ysosumien kesken.
 OL,22,K
 OL,23,K
 PN,47605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/7
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fti klo 20.58                sivulla 482
-OL,5,G 1 Futismoniveto
-OL,6,G    Inter - Lazio
-OL,7,G    Barnet - Leicester
-OL,8,G    Sporting CP - Estoril
-OL,9,K
-OL,10,Fke klo 01.58
-OL,11,G 2 NHL-Moniveto
-OL,12,G    NY Rangers - New Jersey
-OL,13,G    Dallas - Calgary
-OL,14,G    Anaheim - Vegas
-OL,15,CBonusrahaa - 15 000 e jaetaan
-OL,16,Ct{ysosumien kesken.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47606
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/7
+OL,1,D]G          P[IV[N VEDOT         G 5/6
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -152,20 +125,20 @@ OL,11,G    2. sija
 OL,12,G    3. sija
 OL,13,K
 OL,14,CP[IV[N TRIO           F     kertoimet
-OL,15,Fsu klo 18.30                sivulla 487
-OL,16,G 4 Puoliaika/lopputulos
-OL,17,G    Arsenal - Manchester U
-OL,18,G    Genoa - Udinese
-OL,19,G    Alaves - Elche
+OL,15,Fma klo 22.00                sivulla 487
+OL,16,G 1 Puoliaika/lopputulos
+OL,17,G    Chelsea - Aston Villa
+OL,18,G    Athletic - Betis
+OL,19,G    FC Famalicao - FC Porto
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47607
-SC,0007
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/7
+OL,1,D]G          P[IV[N VEDOT         G 6/6
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fma klo 00.00                sivulla 487

@@ -3,53 +3,53 @@ PN,23601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 1/3
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 1/4
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCHI - OTTG2-5
+OL,5,GBOS - PHIG1-4
 OL,6,K
-OL,7,GTer{v{inen  CHI F0+1  +2  1  -  13.01
-OL,8,GMatinpalo   OTT F -    0  1  -  12.06
+OL,7,GJokiharju   BOS F -    0  -  -  20.37
+OL,8,GRistolainen PHI F -   +1  4  -  23.12
 OL,9,K
-OL,10,GVAN - SJSG1-2
+OL,10,GCHI - OTTG2-5
 OL,11,K
-OL,12,GMeril{inen  VAN F19/21 torj.    56.57
-OL,13,K
-OL,14,GCBJ - LAKG6-5 vl
-OL,15,K
-OL,16,GPyyhti{     CBJ F -   -1  1  -   7.08
-OL,17,GArmia       LAK F -    0  1  -  12.09
-OL,18,GHaula       LAK F -    0  1  -  15.44
-OL,19,K
-OL,20,GWSH - STLG2-5
-OL,21,K
-OL,22,GKaskim{ki   STL F1+0  +1  2  -  14.25
-OL,23,K
+OL,12,GTer{v{inen  CHI F0+1  +2  1  -  13.01
+OL,13,GMatinpalo   OTT F -    0  1  -  12.06
+OL,14,K
+OL,15,GVAN - SJSG1-2
+OL,16,K
+OL,17,GMeril{inen  VAN F19/21 torj.    56.57
+OL,18,K
+OL,19,GCBJ - LAKG6-5 vl
+OL,20,K
+OL,21,GPyyhti{     CBJ F -   -1  1  -   7.08
+OL,22,GArmia       LAK F -    0  1  -  12.09
+OL,23,GHaula       LAK F -    0  1  -  15.44
 PN,23602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/3
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 2/4
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GTOR - TBLG1-5
+OL,5,GWSH - STLG2-5
 OL,6,K
-OL,7,K
-OL,8,GMIN - MTLG3-4 ja
-OL,9,K
-OL,10,GM{{tt{      MIN F -   -1  -  -  13.04
-OL,11,GKapanen     MTL F0+1  +1  1  -  12.25
-OL,12,K
-OL,13,GWPG - DALG4-2
-OL,14,K
-OL,15,GHeiskanen   DAL F -   -2  5  -  29.29
-OL,16,GRantanen    DAL F -    0  1  -   9.36
-OL,17,GLindell     DAL F -   -1  4  -  25.30
-OL,18,GHyry        DAL F -   -2  -  -  15.56
-OL,19,GHintz       DAL F0+1  -3  2  2  19.44
-OL,20,GKiviranta   DAL F -   -1  1  -  10.57
+OL,7,GKaskim{ki   STL F1+0  +1  2  -  14.25
+OL,8,K
+OL,9,GTOR - TBLG1-5
+OL,10,K
+OL,11,K
+OL,12,GMIN - MTLG3-4 ja
+OL,13,K
+OL,14,GM{{tt{      MIN F -   -1  -  -  13.04
+OL,15,GKapanen     MTL F0+1  +1  1  -  12.25
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
@@ -57,24 +57,51 @@ PN,23603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 3/3
+OL,1,D]GNHL-J[[KIEKKO         B]D20.12.D 3/4
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GEDM - UTAG3-2 ja
+OL,5,GWPG - DALG4-2
 OL,6,K
-OL,7,GKapanen     EDM F -    0  2  -  17.12
-OL,8,K
-OL,9,GFLA - CGYG4-1
-OL,10,K
-OL,11,GBarkov      FLA F0+1  +2  4  -  17.31
-OL,12,GMikkola     FLA F -   +2  -  2  22.28
-OL,13,GLundell     FLA F -    0  2  7  11.22
-OL,14,GLuostarinen FLA F -    0  1  -  12.38
+OL,7,GHeiskanen   DAL F -   -2  5  -  29.29
+OL,8,GRantanen    DAL F -    0  1  -   9.36
+OL,9,GLindell     DAL F -   -1  4  -  25.30
+OL,10,GHyry        DAL F -   -2  -  -  15.56
+OL,11,GHintz       DAL F0+1  -3  2  2  19.44
+OL,12,GKiviranta   DAL F -   -1  1  -  10.57
+OL,13,K
+OL,14,GEDM - UTAG3-2 ja
 OL,15,K
-OL,16,GNJD - BOSG5-2
+OL,16,GKapanen     EDM F -    0  2  -  17.12
 OL,17,K
-OL,18,GJokiharju   BOS F
+OL,18,GFLA - CGYG4-1
+OL,19,K
+OL,20,GBarkov      FLA F0+1  +2  4  -  17.31
+OL,21,GMikkola     FLA F -   +2  -  2  22.28
+OL,22,GLundell     FLA F -    0  2  7  11.22
+OL,23,GLuostarinen FLA F -    0  1  -  12.38
+PN,23604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D19.12.D 4/4
+OL,2,K
+OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
+OL,4,K
+OL,5,GNJD - BOSG5-2
+OL,6,K
+OL,7,GJokiharju   BOS F
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

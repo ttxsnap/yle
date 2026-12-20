@@ -9,12 +9,12 @@ OL,3,GACO Basket    11 11  0 1038-772  22
 OL,4,GKarkkila      11  8  3  931-821  16
 OL,5,GJBA           12  7  5 1037-1026 14
 OL,6,GKobrat        11  7  4 1013-935  14
-OL,7,GHBA           10  5  5  796-773  10
-OL,8,GToPo          11  5  6  931-938  10
-OL,9,GHuima         11  4  7  928-977   8
-OL,10,GLrNMKY        10  4  6  799-872   8
-OL,11,FRaPy          10  4  6  762-837   8
-OL,12,FPantterit     10  4  6  768-823   8
+OL,7,GHuima         12  5  7 1033-1053 10
+OL,8,GHBA           10  5  5  796-773  10
+OL,9,GRaPy          11  5  6  847-921  10
+OL,10,GToPo          11  5  6  931-938  10
+OL,11,FLrNMKY        11  4  7  883-957   8
+OL,12,FPantterit     11  4  7  844-928   8
 OL,13,FPyrint| A     11  4  7  808-913   8
 OL,14,GHNMKY         10  1  9  744-868   2
 OL,15,K
@@ -33,8 +33,8 @@ CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 2/8
 OL,2,K
 OL,3,Bsu 20.12.
-OL,4,GRaPy         - LrNMKY       Fklo 17.00
-OL,5,GHuima        - Pantterit    Fklo 17.00
+OL,4,GRaPy         - LrNMKY       B85-84
+OL,5,GHuima        - Pantterit    B105-76
 OL,6,K
 OL,7,Bsu 3.1.2027
 OL,8,GKarkkila     - LrNMKY       Fklo 16.00
@@ -63,12 +63,12 @@ OL,3,GKTP           10  9  1  875-739  18
 OL,4,GPuHu          10  8  2  836-773  16
 OL,5,GUra Basket    10  8  2  953-782  16
 OL,6,GBC Nokia      10  7  3  854-783  14
-OL,7,GTuNMKY        10  5  5  896-851  10
-OL,8,GPeU-Basket     9  5  4  757-715  10
+OL,7,GPeU-Basket    10  6  4  836-790  12
+OL,8,GTuNMKY        10  5  5  896-851  10
 OL,9,GHonka II      10  4  6  813-836   8
 OL,10,GRaiders       10  3  7  779-888   6
 OL,11,FHyPo          10  2  8  799-886   4
-OL,12,FKB Academy     9  2  7  693-783   4
+OL,12,FKB Academy    10  2  8  768-862   4
 OL,13,GPajulahti     10  1  9  734-953   2
 OL,14,K
 OL,15,FRunkosarjassa pelataan 20 kierrosta
@@ -87,7 +87,7 @@ CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 4/8
 OL,2,K
 OL,3,Bsu 20.12.
-OL,4,GPeU-Basket   - KB Academy   Fklo 17.00
+OL,4,GPeU-Basket   - KB Academy   B79-75
 OL,5,K
 OL,6,Bto 7.1.2027
 OL,7,GKTP          - HyPo         Fklo 18.30
@@ -115,15 +115,15 @@ OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 5/8
 OL,2,K
 OL,3,BLOHKO A
 OL,4,K
-OL,5,GPantterit     9  7  2  613-544  14
-OL,6,GLePy          9  6  3  600-588  12
-OL,7,GEBT II        8  6  2  704-502  12
+OL,5,GEBT II        9  7  2  805-549  14
+OL,6,GPantterit     9  7  2  613-544  14
+OL,7,GLePy          9  6  3  600-588  12
 OL,8,GToPo II       9  6  3  688-588  12
 OL,9,GPuhuttaret    9  6  3  573-548  12
 OL,10,GPyrint| A     9  5  4  597-596  10
 OL,11,FHNMKY         9  4  5  622-636   8
 OL,12,FHuima         9  2  7  538-693   4
-OL,13,GHonka II      8  2  6  511-522   4
+OL,13,GHonka II      9  2  7  558-623   4
 OL,14,GTuNMKY        9  0  9  507-736   0
 OL,15,K
 OL,16,FRunkosarjassa pelataan 18 kierrosta
@@ -145,7 +145,7 @@ OL,4,K
 OL,5,Bsu 20.12.
 OL,6,GToPo II      - LePy         B79-80
 OL,7,GHuima        - Pyrint| A    B58-75
-OL,8,GEBT II       - Honka II     Fklo 17.00
+OL,8,GEBT II       - Honka II     B101-47
 OL,9,K
 OL,10,Bpe 8.1.2027
 OL,11,GTuNMKY       - Honka II     Fklo 18.30
@@ -171,14 +171,14 @@ OL,3,BLOHKO B
 OL,4,K
 OL,5,GJBA            9  8  1  660-563  16
 OL,6,GLemkem        10  7  3  706-686  14
-OL,7,FBC Nokia II   10  6  4  770-608  12
-OL,8,FPeKa A         9  6  3  666-637  12
+OL,7,FPeKa A        10  7  3  724-691  14
+OL,8,FBC Nokia II   10  6  4  770-608  12
 OL,9,FCatz          10  6  4  700-586  12
-OL,10,FKouvot         9  5  4  600-600  10
-OL,11,FFeeniks        9  5  4  637-516  10
-OL,12,FHyPo           8  4  4  589-581   8
-OL,13,FVilpas         9  3  6  528-529   6
-OL,14,FTikS           9  1  8  516-640   2
+OL,10,FHyPo           9  5  4  673-663  10
+OL,11,FKouvot        10  5  5  672-675  10
+OL,12,FFeeniks       10  5  5  719-600  10
+OL,13,FVilpas        10  3  7  582-587   6
+OL,14,FTikS          10  2  8  591-712   4
 OL,15,GKataja        10  0 10  465-891   0
 OL,16,K
 OL,17,FRunkosarjassa pelataan 20 kierrosta
@@ -198,9 +198,9 @@ OL,3,BLOHKO B
 OL,4,K
 OL,5,Bsu 20.12.
 OL,6,GKataja       - BC Nokia II  B47-87
-OL,7,GVilpas       - PeKa A       Fklo 17.00
-OL,8,GHyPo         - Feeniks      Fklo 17.00
-OL,9,GTikS         - Kouvot       Fklo 18.00
+OL,7,GVilpas       - PeKa A       B54-58
+OL,8,GHyPo         - Feeniks      B84-82
+OL,9,GTikS         - Kouvot       B75-72
 OL,10,K
 OL,11,Bla 2.1.2027
 OL,12,GVilpas       - Feeniks      Fklo 12.00

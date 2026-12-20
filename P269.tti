@@ -13,14 +13,14 @@ OL,7,GTiikerit      16 10  1  0  5  98-65  32
 OL,8,GSBS Wirmo     14  9  2  0  3  86-67  31
 OL,9,GLNM           13  7  2  1  3  73-65  26
 OL,10,GRangers       15  6  2  0  7  83-78  22
-OL,11,GM-Team        14  6  0  1  7  70-75  19
+OL,11,GM-Team        15  6  0  1  8  71-79  19
 OL,12,GJosba         13  5  1  2  5  66-56  19
 OL,13,FSalBa         14  4  2  2  6  72-77  18
-OL,14,FNibacos       13  3  1  4  5  60-79  15
+OL,14,FNibacos       14  4  1  4  5  63-81  18
 OL,15,FKarhut        13  3  1  4  5  62-85  15
-OL,16,BFBC Turku     15  2  1  1 11  64-96   9
-OL,17,BPirkat        13  2  1  1  9  64-100  9
-OL,18,GSB Vantaa     15  2  1  1 11  57-107  9
+OL,16,BPirkat        14  3  1  1  9  68-101 12
+OL,17,BFBC Turku     15  2  1  1 11  64-96   9
+OL,18,GSB Vantaa     16  2  1  1 12  59-110  9
 OL,19,K
 OL,20,FRunkosarjassa pelataan 26 kierrosta
 OL,21,K
@@ -36,8 +36,8 @@ OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bsu 20.12.
 OL,6,GLNM          - FBC          B10-6
-OL,7,GNibacos      - Vantaa       Fklo 17.00
-OL,8,GM-Team       - Pirkat       Fklo 18.30
+OL,7,GNibacos      - Vantaa       B3-2
+OL,8,GM-Team       - Pirkat       B1-4
 OL,9,K
 OL,10,Bla 2.1.2027
 OL,11,GM-Team       - FBC          Fklo 14.00

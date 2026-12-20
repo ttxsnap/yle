@@ -1,48 +1,20 @@
 DE,Yle TV1 HD
-PN,30101
-SC,0001
+PN,30100
+SC,0000
 PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 1/2
+OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Sunnuntai 20.12.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{BA
-OL,5, 17.00GYle Uutiset 17.00ETBA
-OL,6, 17.10GPikkukaupungin poliisiG(12)BA
-OL,7,      C>351
-OL,8, 17.56GStr|ms|n joulukalenteriBAC>351
-OL,9, 18.00GYle Uutiset 18.00ETFA
-OL,10, 18.10GUrheiluruutuFA
-OL,11, 18.15GEr{nk{vij{tETBAC>352
-OL,12, 18.45GFokusG(12)ETBAC>352
-OL,13, 19.10GFokusG(12)ETBAC>352
-OL,14, 19.40GTonttuBAC>352
-OL,15, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,16,      C>352
-OL,17, 20.29GYle Uutiset 20.30ETFA
-OL,18, 20.45GUrheiluruutuFA
-OL,19, 21.00GToive-elokuva: Akseli ja Elina
-OL,20,      G(12)ETBAC>352 &358
-OL,21, 23.11GLinnamurhatG(12)BAC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Sunnuntai 20.12.
-OL,3,Q#########^S############################
-OL,4, 19.40GTonttuBAC>352
-OL,5, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,6,      C>352
-OL,7, 20.29GYle Uutiset 20.30ETFA
-OL,8, 20.45GUrheiluruutuFA
-OL,9, 21.00GToive-elokuva: Akseli ja Elina
-OL,10,      G(12)ETBAC>352 &358
-OL,11, 23.11GLinnamurhatG(12)BAC>352
-OL,12, 00.02GUlkolinja: Eurooppa valmistautuu
-OL,13,      GsotaanG(7)ETBAC>352
+OL,4, 21.00GToive-elokuva: Akseli ja Elina
+OL,5,      G(12)ETBAC>358 &352
+OL,6, 23.11GLinnamurhatG(12)BAC>352
+OL,7, 00.02GUlkolinja: Eurooppa valmistautuu
+OL,8,      GsotaanG(7)ETBAC>352
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -51,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

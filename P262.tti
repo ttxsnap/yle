@@ -3,7 +3,7 @@ PN,26201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 1/3
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 1/4
 OL,2,K
 OL,3,GOLS     - TPS    B   4-6 (1-2,1-3,2-1)
 OL,4,K
@@ -30,9 +30,9 @@ PN,26202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 2/3
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 2/4
 OL,2,K
-OL,3,GOilers  - O2-JKL 53:41 10-5
+OL,3,GOilers  - O2-JKL B   14-5 (5-2,2-2,7-1)
 OL,4,K
 OL,5,F 0:25 0-1 Vaajala (Markkanen)
 OL,6,B 1:09 1-1 Astala (Pekari)
@@ -45,10 +45,10 @@ OL,12,B22:44 6-2 Laiti (Eloluoto)
 OL,13,F30:34 6-3 Knuuti A (Vaajala)
 OL,14,F33:19 6-4 Niemel{ (Vaajala)
 OL,15,B39:58 7-4 Auvinen (Salmi)
-OL,16,B40:52 8-4 Salmi (Auvinen)
-OL,17,F42:01 8-5 Vaajala (Paananen)
-OL,18,B42:43 9-5 Sorvali (M{kinen)
-OL,19,B44:09 10-5 Eloluoto
+OL,16,Gjatkuu..
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,9 +57,36 @@ PN,26203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 3/3
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 3/4
 OL,2,K
-OL,3,GKrP     - Indians 40:00 3-3
+OL,3,B40:52 8-4 Salmi (Auvinen)
+OL,4,F42:01 8-5 Vaajala (Paananen)
+OL,5,B42:43 9-5 Sorvali (M{kinen)
+OL,6,B44:09 10-5 Eloluoto (Sillanp{{)
+OL,7,B55:25 11-5 Eloluoto (Laiti)
+OL,8,B55:51 12-5 Lindfors S (Pekari)
+OL,9,B57:13 13-5 Vesterinen (Auvinen)
+OL,10,B59:08 14-5 Suhanto (Lindfors S)
+OL,11,K
+OL,12,GMaalivahdit       Yleis|{: 213
+OL,13,BLaakso               3+ 7+ 4 = 14
+OL,14,FAaltokallio          6+ 9+ 9 = 24
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,26204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 4/4
+OL,2,K
+OL,3,GKrP     - Indians B   4-5 (2-2,1-1,1-2)
 OL,4,K
 OL,5,B 8:55 1-0 Laakso (Zubek)
 OL,6,B10:00 2-0 Kilpel{inen (Arkkila)
@@ -67,13 +94,13 @@ OL,7,F11:26 2-1 Junnila (Roimela)
 OL,8,F12:33 2-2 Rauhala (Niemel{) TV
 OL,9,F21:56 2-3 Eini| (Niemel{)
 OL,10,B34:09 3-3 Simonen (Vaarala)
-OL,11,K
-OL,12,K
-OL,13,K
+OL,11,B42:46 4-3 Arkkila ([ij{l{)
+OL,12,F46:50 4-4 Kekki (Eini|)
+OL,13,F57:12 4-5 Lehkosuo (Kainulainen) YV
 OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,15,GMaalivahdit       Yleis|{: 435
+OL,16,BKarjalainen          8+ 4+ 6 = 18
+OL,17,FSipil{               9+ 7+ 5 = 21
 OL,18,K
 OL,19,K
 OL,20,K

@@ -62,14 +62,14 @@ OL,2,K
 OL,3,BYLEMPI JATKOSARJA
 OL,4,K
 OL,5,BBR Ak         5  4  0  1  42-29  8
-OL,6,BVG-62         5  1  2  2  34-33  4
-OL,7,BIlves         3  1  1  1  15-16  3
-OL,8,BK-Espoo       3  1  1  1  15-18  3
+OL,6,BK-Espoo       4  2  1  1  23-19  5
+OL,7,BVG-62         5  1  2  2  34-33  4
+OL,8,BIlves         4  1  1  2  16-24  3
 OL,9,GBR Yk         4  1  0  3  19-29  2
 OL,10,K
 OL,11,Bsu 20.12.
 OL,12,GVG-62        - BR Yk        B7-2
-OL,13,GIlves        - K-Espoo      Fklo 17.00
+OL,13,GIlves        - K-Espoo      B1-8
 OL,14,Bsu 3.1.2027
 OL,15,GBR Yk        - K-Espoo      Fklo 13.45
 OL,16,Bti 5.1.2027
@@ -92,18 +92,18 @@ OL,5,GHeikkil{ Taru   BR Ak     7+ 15= 22  0
 OL,6,FSandvik Emilia  VG-62     9+ 11= 20  4
 OL,7,GM{ntyvaara Aada VG-62    12+  3= 15  6
 OL,8,FHelenius Pinja  VG-62     5+  8= 13  4
-OL,9,GKyh{l{ Salla    BR Ak     7+  3= 10  6
-OL,10,GKangaskoski Jul BR Yk     5+  5= 10  4
-OL,11,GNarikka Maiju   BR Ak     4+  6= 10  4
-OL,12,GNieminen Heli   Ilves     3+  7= 10  6
-OL,13,GKaija Minna     BR Ak     3+  7= 10  2
-OL,14,FLevander Claudi BR Ak     4+  4=  8  2
+OL,9,GNieminen Heli   Ilves     4+  7= 11  8
+OL,10,FKyh{l{ Salla    BR Ak     7+  3= 10  6
+OL,11,FKangaskoski Jul BR Yk     5+  5= 10  4
+OL,12,FThesleff Nicole K-Espoo   5+  5= 10  2
+OL,13,FNarikka Maiju   BR Ak     4+  6= 10  4
+OL,14,FKaija Minna     BR Ak     3+  7= 10  2
 OL,15,K
 OL,16,BMaalivahdit
 OL,17,K
-OL,18,GPaavola Emilie  BR Yk    120.00 91,38%
-OL,19,GHokkanen Veera  VG-62    270.37 87,61%
-OL,20,GHickman Jasmin  BR Ak    210.00 87,14%
+OL,18,GWinqvist Amanda K-Espoo  119.45 91,49%
+OL,19,GPaavola Emilie  BR Yk    120.00 91,38%
+OL,20,GHokkanen Veera  VG-62    270.37 87,61%
 OL,21,K
 OL,22,K
 OL,23,K

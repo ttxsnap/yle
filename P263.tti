@@ -8,12 +8,12 @@ OL,2,K
 OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,GSPV           13 12  1  0  0 119-42  38
-OL,6,GOilers        13 11  0  1  1 135-35  34
-OL,7,GNokian KrP    14 10  2  0  2 123-64  34
+OL,6,GOilers        14 12  0  1  1 149-40  37
+OL,7,GNokian KrP    15 10  2  0  3 127-69  34
 OL,8,GClassic       12 10  1  0  1 148-48  32
-OL,9,GIndians       12  6  1  2  3  73-49  22
+OL,9,GIndians       13  7  1  2  3  78-53  25
 OL,10,GEr{Viikingit  14  6  0  1  7  65-79  19
-OL,11,GO2-Jyv{skyl{  15  5  1  1  8  64-102 18
+OL,11,GO2-Jyv{skyl{  16  5  1  1  9  69-116 18
 OL,12,GTPS           16  4  2  0 10  69-100 16
 OL,13,FOLS           13  3  0  2  8  52-90  11
 OL,14,FHawks         13  3  0  1  9  45-86  10
@@ -36,8 +36,8 @@ OL,3,BRUNKOSARJA
 OL,4,K
 OL,5,Bsu 20.12.
 OL,6,GOLS          - TPS          B4-6
-OL,7,GOilers       - O2-JKL       Fklo 16.00
-OL,8,GKrP          - Indians      Fklo 16.30
+OL,7,GOilers       - O2-JKL       B14-5
+OL,8,GKrP          - Indians      B4-5
 OL,9,K
 OL,10,Bsu 27.12.
 OL,11,GClassic      - TPS          Fklo 17.00
@@ -63,20 +63,20 @@ OL,3,BPistep|rssi
 OL,4,K
 OL,5,GRantala Joona     FClassicB 24+ 17= 41
 OL,6,GAhola Juuso       FKrP    B 20+ 18= 38
-OL,7,GLaakso Mikko      FKrP    B 23+ 10= 33
-OL,8,GAuvinen Jasper    FOilers B 19+ 13= 32
+OL,7,GAuvinen Jasper    FOilers B 21+ 15= 36
+OL,8,GLaakso Mikko      FKrP    B 24+ 10= 34
 OL,9,GSalokangas Tiitus FClassicB 15+ 17= 32
 OL,10,GLastikka Ville    FClassicB 14+ 18= 32
 OL,11,G[ij{l{ Eemil      FClassicB 12+ 20= 32
 OL,12,GHakanen Riku      FSPV    B 17+ 14= 31
-OL,13,GSalin Eemeli      FClassicB 18+ 10= 28
-OL,14,GSalmi Markus      FOilers B 14+ 14= 28
+OL,13,GSalmi Markus      FOilers B 15+ 16= 31
+OL,14,GAstala Aaro       FOilers B 21+  7= 28
 OL,15,K
 OL,16,BMaalivahdit
 OL,17,K
-OL,18,GLaakso Markus                86,03%
-OL,19,GKaltiainen Joonas            85,25%
-OL,20,GKarjalainen Aki              85,23%
+OL,18,GKaltiainen Joonas            85,25%
+OL,19,GLaakso Markus                84,85%
+OL,20,GKarjalainen Aki              83,78%
 OL,21,K
 OL,22,K
 OL,23,K
