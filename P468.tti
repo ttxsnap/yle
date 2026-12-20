@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 1/6
-OL,2,D]GKaustinen (15)        13:07 klo 11:53
+OL,2,D]GKaustinen (15)        13:07 klo 17:54
 OL,3,K
 OL,4,                G1. l{ht|A
 OL,5,                G2. l{ht|A
@@ -31,20 +31,20 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 2/6
-OL,2,D]GG{vle (54)            14:45 klo 11:54
+OL,2,D]GG{vle (54)            14:48 klo 17:55
 OL,3,K
-OL,4, 1:A5                G6:A8
-OL,5, 2:A                 G7:A11
+OL,4, 1:A5                G6:A4,8
+OL,5, 2:A4                G7:A2,11
 OL,6, 3:A                 G8:A
-OL,7, 4:A                 G9:A4
+OL,7, 4:A                 G9:A4,5
 OL,8, 5:A                G10:A
 OL,9,K
-OL,10,D]GVincennes (FR) (79)   14:23 klo 11:54
+OL,10,D]GVincennes (FR) (79)   14:23 klo 17:55
 OL,11,K
 OL,12, 1:A                 G6:A
 OL,13, 2:A                 G7:A
-OL,14, 3:A                 G8:A
-OL,15, 4:A13               G9:A
+OL,14, 3:A1                G8:A
+OL,15, 4:A2,13             G9:A
 OL,16, 5:A
 OL,17,K
 OL,18,K
@@ -58,20 +58,20 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 3/6
-OL,2,D]GVincennes (47)        14:23 klo 11:55
+OL,2,D]GVincennes (47)        14:23 klo 17:53
 OL,3,K
 OL,4, 1:A                 G6:A
 OL,5, 2:A                 G7:A
-OL,6, 3:A                 G8:A
-OL,7, 4:A13               G9:A
+OL,6, 3:A1                G8:A
+OL,7, 4:A2,13             G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GPontchateau (76)      12:27 klo 11:55
+OL,10,D]GPont De Vivaux (77)   17:07 klo 17:53
 OL,11,K
 OL,12, 1:A                 G5:A
 OL,13, 2:A                 G6:A
 OL,14, 3:A                 G7:A
-OL,15, 4:A6                G8:A
+OL,15, 4:A                 G8:A
 OL,16,K
 OL,17,K
 OL,18,K
@@ -85,18 +85,18 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 4/6
-OL,2,D]GPont De Vivaux (77)   17:07 klo 11:55
+OL,2,D]GSan Isidro (84)       19:44 klo 17:53
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A                 G8:A
-OL,8,K
-OL,9,D]GDortmund (78)         11:35 klo 11:55
-OL,10,K
-OL,11, 1:A4                G4:A
-OL,12, 2:A                 G5:A
-OL,13, 3:A
+OL,4, 1:A                 G4:A
+OL,5, 2:A                 G5:A
+OL,6, 3:A
+OL,7,K
+OL,8,D]GJarlsberg (67)        19:30 klo 17:53
+OL,9,K
+OL,10, 1:A                 G5:A4
+OL,11, 2:A3                G6:A8
+OL,12, 3:A                 G7:A
+OL,13, 4:A                 G8:A
 OL,14,K
 OL,15,K
 OL,16,K
@@ -112,20 +112,20 @@ SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 5/6
-OL,2,D]GSan Isidro (84)       19:44 klo 11:55
+OL,2,D]GUSA (58)              19:20 klo 17:53
 OL,3,K
-OL,4, 1:A                 G4:A
-OL,5, 2:A                 G5:A
-OL,6, 3:A
-OL,7,K
-OL,8,D]GCharlottenlund (61)   13:45 klo 11:55
+OL,4, 1:A                 G6:A1
+OL,5, 2:A5,7              G7:A
+OL,6, 3:A                 G8:A
+OL,7, 4:A4                G9:A5,6,7
+OL,8, 5:A1               G10:A4
 OL,9,K
-OL,10, 1:A3                G6:A
-OL,11, 2:A                 G7:A
-OL,12, 3:A                 G8:A
-OL,13, 4:A                 G9:A6
-OL,14, 5:A
-OL,15,K
+OL,10,D]GPontchateau (76)      12:27 klo 17:53
+OL,11,K
+OL,12, 1:A                 G5:A
+OL,13, 2:A                 G6:A1
+OL,14, 3:A                 G7:A
+OL,15, 4:A6                G8:A
 OL,16,K
 OL,17,K
 OL,18,K
@@ -139,20 +139,20 @@ SC,0006
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 20.12.    G 6/6
-OL,2,D]GJarlsberg (67)        19:30 klo 11:53
+OL,2,D]GDortmund (78)         11:35 klo 17:54
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A                 G8:A
-OL,8,K
-OL,9,D]GUSA (58)              19:20 klo 11:53
-OL,10,K
-OL,11, 1:A                 G6:A
-OL,12, 2:A                 G7:A
-OL,13, 3:A                 G8:A
-OL,14, 4:A                 G9:A
-OL,15, 5:A                G10:A
+OL,4, 1:A4                G4:A
+OL,5, 2:A                 G5:A
+OL,6, 3:A
+OL,7,K
+OL,8,D]GCharlottenlund (61)   13:45 klo 17:54
+OL,9,K
+OL,10, 1:A3                G6:A
+OL,11, 2:A                 G7:A
+OL,12, 3:A                 G8:A8
+OL,13, 4:A                 G9:A6
+OL,14, 5:A
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

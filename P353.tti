@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,35301
-SC,0001
+PN,35300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Qj5$S]ATV2:n ohjelmia          Su 20.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 10.00 Kurkien {itiA(7)ET
-OL,5,GEllen Vuosalo (1931 - 2025) eli
-OL,6,Guskomattoman el{m{n. H{n oli
-OL,7,Glintutieteilij{ ja asui vuosikymmeni{
-OL,8,GIranissa tehden itsen{isest{ el{m{st{{n
-OL,9,Gomann{k|isens{ seikkailun. O: Iiris
-OL,10,GH{rm{ (Suomi 2024) Kuvailutulkattu (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 13.30 Vuonokalastajan el{m{{
-OL,13,GVuonot, lohenkalastus ja maatilan hoito
-OL,14,Govat ainutlaatuinen yhdistelm{
-OL,15,Gnorjalaisella maaseudulla. Helge Furnes
-OL,16,Gon sitoutunut vuonoel{m{{n ja arvostaa
-OL,17,Gmonimuotoisuutta. El{m{ ei kuitenkaan
-OL,18,Gole ennallaan. (2019)(U)
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Su 20.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.10 Matkalla sukulaisten luo
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

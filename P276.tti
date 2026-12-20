@@ -116,13 +116,13 @@ OL,2,K
 OL,3,BLOHKO A
 OL,4,K
 OL,5,GPantterit     9  7  2  613-544  14
-OL,6,GEBT II        8  6  2  704-502  12
-OL,7,GToPo II       8  6  2  609-508  12
-OL,8,GPuhuttaret    9  6  3  573-548  12
-OL,9,GLePy          8  5  3  520-509  10
-OL,10,GPyrint| A     8  4  4  522-538   8
+OL,6,GLePy          9  6  3  600-588  12
+OL,7,GEBT II        8  6  2  704-502  12
+OL,8,GToPo II       9  6  3  688-588  12
+OL,9,GPuhuttaret    9  6  3  573-548  12
+OL,10,GPyrint| A     9  5  4  597-596  10
 OL,11,FHNMKY         9  4  5  622-636   8
-OL,12,FHuima         8  2  6  480-618   4
+OL,12,FHuima         9  2  7  538-693   4
 OL,13,GHonka II      8  2  6  511-522   4
 OL,14,GTuNMKY        9  0  9  507-736   0
 OL,15,K
@@ -143,8 +143,8 @@ OL,2,K
 OL,3,BLOHKO A
 OL,4,K
 OL,5,Bsu 20.12.
-OL,6,GToPo II      - LePy         Fklo 13.00
-OL,7,GHuima        - Pyrint| A    Fklo 14.00
+OL,6,GToPo II      - LePy         B79-80
+OL,7,GHuima        - Pyrint| A    B58-75
 OL,8,GEBT II       - Honka II     Fklo 17.00
 OL,9,K
 OL,10,Bpe 8.1.2027
@@ -171,15 +171,15 @@ OL,3,BLOHKO B
 OL,4,K
 OL,5,GJBA            9  8  1  660-563  16
 OL,6,GLemkem        10  7  3  706-686  14
-OL,7,FPeKa A         9  6  3  666-637  12
-OL,8,FCatz          10  6  4  700-586  12
-OL,9,FKouvot         9  5  4  600-600  10
-OL,10,FFeeniks        9  5  4  637-516  10
-OL,11,FBC Nokia II    9  5  4  683-561  10
+OL,7,FBC Nokia II   10  6  4  770-608  12
+OL,8,FPeKa A         9  6  3  666-637  12
+OL,9,FCatz          10  6  4  700-586  12
+OL,10,FKouvot         9  5  4  600-600  10
+OL,11,FFeeniks        9  5  4  637-516  10
 OL,12,FHyPo           8  4  4  589-581   8
 OL,13,FVilpas         9  3  6  528-529   6
 OL,14,FTikS           9  1  8  516-640   2
-OL,15,GKataja         9  0  9  418-804   0
+OL,15,GKataja        10  0 10  465-891   0
 OL,16,K
 OL,17,FRunkosarjassa pelataan 20 kierrosta
 OL,18,K
@@ -197,7 +197,7 @@ OL,2,K
 OL,3,BLOHKO B
 OL,4,K
 OL,5,Bsu 20.12.
-OL,6,GKataja       - BC Nokia II  Fklo 15.30
+OL,6,GKataja       - BC Nokia II  B47-87
 OL,7,GVilpas       - PeKa A       Fklo 17.00
 OL,8,GHyPo         - Feeniks      Fklo 17.00
 OL,9,GTikS         - Kouvot       Fklo 18.00

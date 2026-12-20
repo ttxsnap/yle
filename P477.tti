@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 1/7
+OL,1,D]G         VOITTAJAVETO 5        G 1/5
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -29,59 +29,33 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/7
+OL,1,D]G         SUPERTRIPLA 1         G 2/5
 OL,2,K
-OL,3,BM     M{kihyppy naiset - Engelberg
+OL,3,BM    Pujottelu miehet - Alta Badia
 OL,5,K
 OL,6,BVoittaja
 OL,7,K
-OL,8,G 1 Maruyama Nozomi  15 Stroem Anna Odin
-OL,9,G 2 Reisch Agnes     16 Muu voittaja
-OL,10,G 3 Prevc Nika
-OL,11,G 4 Ito Yuki
-OL,12,G 5 Kvandal Eirin Ma
-OL,13,G 6 Vodan Nika
-OL,14,G 7 Pagnier Josephin
-OL,15,G 8 Mattila Sofia
-OL,16,G 9 Hansen Westwold
-OL,17,G10 Strate Abigail
-OL,18,G11 Rautionaho Jenny
-OL,19,G12 Wiegele Hannah
-OL,20,G13 Fettner Lisa
-OL,21,G14 Seto Yuka
+OL,8,G 1 Pinheiro Braathe 15 Kristoffersen He
+OL,9,G 2 Ax Swartz Fabian 16 Muu voittaja
+OL,10,G 3 Haugan Timon
+OL,11,G 4 Noel Clement
+OL,12,G 5 Azzolin Antoine
+OL,13,G 6 Marchant Armand
+OL,14,G 7 Nef Tanguay
+OL,15,G 8 Hallberg Eduard
+OL,16,G 9 McGrath Atle Lie
+OL,17,G10 Solberg Hystad E
+OL,18,G11 Meillard Loic
+OL,19,G12 Matt Michael
+OL,20,G13 Rassat Paco
+OL,21,G14 Muffat-Jeandet V
 OL,22,K
-OL,23,BPelaaminen p{{ttyy su 20.12. klo 14.30.
+OL,23,BPelaaminen p{{ttyy ma 21.12. klo 18.45.
 PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/7
-OL,2,K
-OL,3,BM      M{kihyppy miehet - Engelbe
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Lindvik Marius   15 Prevc Domen
-OL,9,G 2 Nikaido Ren      16 Muu voittaja
-OL,10,G 3 Tomasiak Kacper
-OL,11,G 4 Tschofenig Danie
-OL,12,G 5 Deschwanden Greg
-OL,13,G 6 Hoerl Jan
-OL,14,G 7 Kobayashi Ryoyu
-OL,15,G 8 Embacher Stephan
-OL,16,G 9 Ortner Maximilia
-OL,17,G10 Aigner Clemens
-OL,18,G11 Sundal Eriksen K
-OL,19,G12 Zimmermann Raffa
-OL,20,G13 Lanisek Anze
-OL,21,G14 Granerud Halvor
-OL,22,K
-OL,23,BPelaaminen p{{ttyy su 20.12. klo 17.00.
-PN,47704
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G 4/7
+OL,1,D]G         P[IV[N TRIO 4         G 3/5
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -103,11 +77,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 20.12. klo 18.30.
-PN,47705
-SC,0005
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G 5/7
+OL,1,D]G         P[IV[N TRIO 5         G 4/5
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -129,37 +103,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 21.12. klo 18.00.
-PN,47706
-SC,0006
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G 6/7
-OL,2,K
-OL,3,BM        Otteluiden maalim{{r{t
-OL,5,K
-OL,6,Bkilpailu 1: Jokerit - SaiPa
-OL,7,Bkilpailu 2: Chicago - Ottawa
-OL,8,Bkilpailu 3: Boston - Philadelphia
-OL,9,K
-OL,10,G 1 0-1 maalia
-OL,11,G 2 2 maalia
-OL,12,G 3 3 maalia
-OL,13,G 4 4 maalia
-OL,14,G 5 5 maalia
-OL,15,G 6 6 maalia
-OL,16,G 7 7 maalia
-OL,17,G 8 8 maalia
-OL,18,G 9 9 maalia
-OL,19,G10 10 maalia
-OL,20,G11 11 maalia
-OL,21,G12 12 maalia tai yli
-OL,22,K
-OL,23,BPelaaminen p{{ttyy su 20.12. klo 15.00.
-PN,47707
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 7         G 7/7
+OL,1,D]G         P[IV[N TRIO 7         G 5/5
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

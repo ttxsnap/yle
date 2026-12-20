@@ -18,7 +18,7 @@ OL,12,GPittsburgh   36  7  8  3 18 112-123  33
 OL,13,K
 OL,14,BATLANTIN DIVISIOONA
 OL,15,K
-OL,16,FOttawa       37 19  3  5 10 117-102  49
+OL,16,FOttawa       38 20  3  5 10 122-104  51
 OL,17,FFlorida      36 18  3  5 10 119-102  47
 OL,18,FTampa Bay    35 17  3  4 11 113-105  44
 OL,19,GMontreal     37 12  6  7 12 108-111  43
@@ -41,7 +41,7 @@ OL,8,GNashville    35 14  4  7 10 115-106  43
 OL,9,GDallas       34 14  6  2 12 103- 92  42
 OL,10,GSt. Louis    37 16  3  4 14 123-121  42
 OL,11,GWinnipeg     37 14  4  5 14 115-116  41
-OL,12,GChicago      35 10  3  2 20  88-133  28
+OL,12,GChicago      36 10  3  2 21  90-138  28
 OL,13,K
 OL,14,BTYYNENMEREN DIVISIOONA
 OL,15,K
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
 OL,3,B20.12.
-OL,4, Chicago       - Ottawa        F15.00
-OL,5, Boston        - Philadelphia  F20.00
-OL,6,K
-OL,7,B21.12.
-OL,8, Detroit       - Tampa Bay     F00.00
-OL,9, Winnipeg      - Dallas        F00.00
-OL,10, Buffalo       - Los Angeles   F01.00
-OL,11, New Jersey    - Nashville     F02.00
-OL,12, NY Islanders  - NY Rangers    F02.00
-OL,13, Edmonton      - Anaheim       F02.00
-OL,14, Colorado      - Seattle       F03.00
-OL,15, Toronto       - Washington    F21.00
-OL,16,K
-OL,17,B22.12.
-OL,18, Florida       - St. Louis     F02.00
-OL,19, Philadelphia  - Columbus      F02.00
-OL,20, Vancouver     - Utah          F04.00
-OL,21, Vegas         - Carolina      F05.00
-OL,22,K
-OL,23,K
+OL,4, Boston        - Philadelphia  F20.00
+OL,5,K
+OL,6,B21.12.
+OL,7, Detroit       - Tampa Bay     F00.00
+OL,8, Winnipeg      - Dallas        F00.00
+OL,9, Buffalo       - Los Angeles   F01.00
+OL,10, New Jersey    - Nashville     F02.00
+OL,11, NY Islanders  - NY Rangers    F02.00
+OL,12, Edmonton      - Anaheim       F02.00
+OL,13, Colorado      - Seattle       F03.00
+OL,14, Toronto       - Washington    F21.00
+OL,15,K
+OL,16,B22.12.
+OL,17, Florida       - St. Louis     F02.00
+OL,18, Philadelphia  - Columbus      F02.00
+OL,19, Vancouver     - Utah          F04.00
+OL,20, Vegas         - Carolina      F05.00
+OL,21,K
+OL,22,B23.12.
+OL,23, Tampa Bay     - St. Louis     F02.00

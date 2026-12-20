@@ -83,34 +83,6 @@ OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
 PN,41504
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G26/31
-OL,2,K
-OL,3,CTie 23 v{lill{ Varkaus - Joensuu.
-OL,4,CTarkempi paikka: Paikasta Puurtilan
-OL,5,Ctienhaara, vaikutusalue 2,5 km,
-OL,6,Csuuntaan Sarkam{ki. Haittaa molempiin
-OL,7,Cajosuuntiin.G
-OL,8,K
-OL,9,GKaapelity|
-OL,10,K
-OL,11,GAjokaista kavennettu ty|maan kohdalla
-OL,12,GTy|koneita liikenteen seassa
-OL,13,GNopeusrajoitus: 50 km/h
-OL,14,GMatka, jolla nopeusrajoitus voimassa:
-OL,15,G300 m
-OL,16,K
-OL,17,GAjankohta: 15.04.2026 - 31.12.2026.
-OL,18,GTy|aika: ma-pe 06:00-18:00
-OL,19,K
-OL,20,GFintraffic Tieliikennekeskus Tampere
-OL,21,GPuh: 02002100
-OL,22,GS{hk|posti:
-OL,23,Gtampere.liikennekeskus*fintraffic.fi
-OL,26,@dKWP`
-PN,41505
 SC,0004
 PS,8140
 CT,8,T
@@ -137,7 +109,7 @@ OL,20,GKevyen liikenteen v{yl{
 OL,21,Gsuljettu/kavennettu
 OL,22,GKiertotie k{yt|ss{
 OL,23,GKiertotien mutkat ovat loivia
-PN,41506
+PN,41505
 SC,0005
 PS,8140
 CT,8,T
@@ -165,7 +137,7 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@|dKWP`
-PN,41507
+PN,41506
 SC,0006
 PS,8140
 CT,8,T
@@ -192,7 +164,7 @@ OL,20,K
 OL,21,GAjankohta: 02.11.2026 - 31.12.2026.
 OL,22,GTy|aika: ma-pe 07:00-18:00
 OL,23,K
-PN,41508
+PN,41507
 SC,0007
 PS,8140
 CT,8,T
@@ -220,7 +192,7 @@ OL,21,Gtampere.liikennekeskus*fintraffic.fi
 OL,22,K
 OL,23,K
 OL,26,@}dKWP`
-PN,41509
+PN,41508
 SC,0008
 PS,8140
 CT,8,T
@@ -248,7 +220,7 @@ OL,21,Gtampere.liikennekeskus*fintraffic.fi
 OL,22,K
 OL,23,K
 OL,26,@}dKWP`
-PN,41510
+PN,41509
 SC,0009
 PS,8140
 CT,8,T
@@ -276,7 +248,7 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@|DLXP`
-PN,41511
+PN,41510
 SC,0010
 PS,8140
 CT,8,T
@@ -303,7 +275,7 @@ OL,20,GTy|aika: ma-pe 08:00-18:00
 OL,21,K
 OL,22,K
 OL,23,K
-PN,41512
+PN,41511
 SC,0011
 PS,8140
 CT,8,T
@@ -330,7 +302,7 @@ OL,20,G19:00
 OL,21,GAjokaista kavennettu ty|maan kohdalla
 OL,22,GTy|koneita liikenteen seassa
 OL,23,GAjoneuvorajoitteet purettavissa
-PN,41513
+PN,41512
 SC,0012
 PS,8140
 CT,8,T
@@ -357,7 +329,7 @@ OL,20,K
 OL,21,GAjankohta: 08.06.2026 - 14.09.2029.
 OL,22,GTy|aika: ma-pe 06:00-22:00
 OL,23,K
-PN,41514
+PN,41513
 SC,0013
 PS,8140
 CT,8,T
@@ -385,7 +357,7 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41515
+PN,41514
 SC,0014
 PS,8140
 CT,8,T
@@ -412,7 +384,7 @@ OL,20,K
 OL,21,GAjankohta: 02.12.2026 - 31.01.2027.
 OL,22,GTy|aika: ma-pe 07:00-20:00
 OL,23,K
-PN,41516
+PN,41515
 SC,0015
 PS,8140
 CT,8,T
@@ -439,7 +411,7 @@ OL,20,K
 OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
-PN,41517
+PN,41516
 SC,0016
 PS,8140
 CT,8,T
@@ -466,7 +438,7 @@ OL,20,G800 m
 OL,21,K
 OL,22,GAjankohta: 20.07.2026 - 31.05.2029.
 OL,23,GTy|aika: ma-su 00:00-23:59
-PN,41518
+PN,41517
 SC,0017
 PS,8140
 CT,8,T

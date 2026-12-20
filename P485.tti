@@ -3,8 +3,118 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/12
-OL,2,FKertoimet 11.46, vaihto 1510 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/14
+OL,2,FKertoimet 17.46, vaihto 31 E
+OL,3,BPujottelu miehet - Alta Badia Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Pinhei  4 Noel C  8 Hallbe  14.92
+OL,7,G 2. 1 Pinhei  4 Noel C  6 Marcha  17.05
+OL,8,G 3. 1 Pinhei 11 Meilla  6 Marcha  19.89
+OL,9,F 4. 1 Pinhei  3 Haugan  6 Marcha  19.89
+OL,10,G 5. 1 Pinhei 11 Meilla 14 Muffat  59.68
+OL,11,G 6. 1 Pinhei 11 Meilla  3 Haugan  59.68
+OL,12,G 7. 1 Pinhei 11 Meilla  4 Noel C  59.68
+OL,13,F 8. 1 Pinhei 11 Meilla  8 Hallbe  59.68
+OL,14,G 9. 1 Pinhei 11 Meilla  9 McGrat  59.68
+OL,15,G10. 1 Pinhei  3 Haugan  8 Hallbe  59.68
+OL,16,G11. 1 Pinhei  4 Noel C 11 Meilla  59.68
+OL,17,F12. 1 Pinhei  4 Noel C 14 Muffat  59.68
+OL,18,G13. 1 Pinhei  4 Noel C  3 Haugan  59.68
+OL,19,G14. 1 Pinhei  4 Noel C  9 McGrat  59.68
+OL,20,G15. 1 Pinhei  8 Hallbe  3 Haugan  59.68
+OL,21,F16. 1 Pinhei  9 McGrat 11 Meilla  59.68
+OL,22,G17. 1 Pinhei  9 McGrat 14 Muffat  59.68
+OL,23,BPeliaika p{{ttyy ma 21.12. klo 18.45
+OL,26,@jDN\Ok
+PN,48502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 2/14
+OL,2,K
+OL,3,G18. 1 Pinhei  9 McGrat  3 Haugan  59.68
+OL,4,G19. 1 Pinhei  9 McGrat  4 Noel C  59.68
+OL,5,F20. 1 Pinhei  9 McGrat  8 Hallbe  59.68
+OL,6,G21. 1 Pinhei 12 Matt M 15 Kristo 119.35
+OL,7,G22. 1 Pinhei 12 Matt M  2 Ax Swa 119.35
+OL,8,G23. 1 Pinhei 12 Matt M  5 Azzoli 119.35
+OL,9,F24. 1 Pinhei 14 Muffat 11 Meilla 119.35
+OL,10,G25. 1 Pinhei 14 Muffat  3 Haugan 119.35
+OL,11,G26. 1 Pinhei 14 Muffat  4 Noel C 119.35
+OL,12,G27. 1 Pinhei 14 Muffat  6 Marcha 119.35
+OL,13,F28. 1 Pinhei 14 Muffat  8 Hallbe 119.35
+OL,14,G29. 1 Pinhei 14 Muffat  9 McGrat 119.35
+OL,15,G30. 1 Pinhei 15 Kristo  6 Marcha 119.35
+OL,16,G31. 1 Pinhei 15 Kristo  8 Hallbe 119.35
+OL,17,F32. 1 Pinhei  3 Haugan 11 Meilla 119.35
+OL,18,G33. 1 Pinhei  3 Haugan 14 Muffat 119.35
+OL,19,G34. 1 Pinhei  3 Haugan 15 Kristo 119.35
+OL,20,G35. 1 Pinhei  3 Haugan  2 Ax Swa 119.35
+OL,21,F36. 1 Pinhei  3 Haugan  4 Noel C 119.35
+OL,22,G37. 1 Pinhei  3 Haugan  5 Azzoli 119.35
+OL,23,G38. 1 Pinhei  3 Haugan  9 McGrat 119.35
+PN,48503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 3/14
+OL,2,FKertoimet 17.46, vaihto 1789 E
+OL,3,BHiihto, Miehet 20 km(P) yhteisl{ht| - S
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 2 Valnes  1 Kruege  3 Anders  30.21
+OL,7,G 2. 2 Valnes 16 Muu 2. 16 Muu 3.  39.69
+OL,8,G 3. 2 Valnes  1 Kruege 16 Muu 3.  50.64
+OL,9,F 4. 2 Valnes  3 Anders  1 Kruege  54.88
+OL,10,G 5. 1 Kruege  2 Valnes  3 Anders  57.15
+OL,11,G 6. 2 Valnes  1 Kruege  5 Jensse  59.37
+OL,12,G 7.16 Muu vo 16 Muu 2. 16 Muu 3.  64.06
+OL,13,F 8. 2 Valnes  5 Jensse  3 Anders  64.36
+OL,14,G 9. 2 Valnes 16 Muu 2.  3 Anders  66.22
+OL,15,G10. 2 Valnes 16 Muu 2.  1 Kruege  76.95
+OL,16,G11. 2 Valnes  1 Kruege  6 Herlan  77.82
+OL,17,F12. 2 Valnes  3 Anders  5 Jensse  77.82
+OL,18,G13. 2 Valnes  5 Jensse  1 Kruege  78.71
+OL,19,G14. 2 Valnes  3 Anders 16 Muu 3.  80.55
+OL,20,G15. 1 Kruege  2 Valnes  5 Jensse  84.50
+OL,21,F16. 1 Kruege  2 Valnes 16 Muu 3.  85.02
+OL,22,G17. 1 Kruege  5 Jensse  6 Herlan  87.18
+OL,23,C            KOHDE SULJETTU
+OL,26,@jDO^Ok
+PN,48504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 4/14
+OL,2,K
+OL,3,G18. 3 Anders  2 Valnes  1 Kruege  87.73
+OL,4,G19. 2 Valnes  5 Jensse 16 Muu 3.  91.83
+OL,5,F20. 2 Valnes  1 Kruege  7 Moerk  100.54
+OL,6,G21. 1 Kruege  3 Anders  2 Valnes 102.79
+OL,7,G22. 2 Valnes 16 Muu 2.  5 Jensse 105.95
+OL,8,G23. 1 Kruege  5 Jensse  3 Anders 109.32
+OL,9,F24. 2 Valnes 16 Muu 2.  7 Moerk  114.78
+OL,10,G25. 1 Kruege 16 Muu 2. 16 Muu 3. 120.82
+OL,11,G26. 1 Kruege  3 Anders  5 Jensse 127.53
+OL,12,G27. 1 Kruege  5 Jensse  2 Valnes 127.53
+OL,13,F28. 1 Kruege  2 Valnes  7 Moerk  142.00
+OL,14,G29. 3 Anders  2 Valnes 16 Muu 3. 143.48
+OL,15,G30. 1 Kruege 16 Muu 2.  2 Valnes 148.10
+OL,16,G31. 5 Jensse  2 Valnes  3 Anders 149.71
+OL,17,F32.16 Muu vo 16 Muu 2.  2 Valnes 154.76
+OL,18,G33.16 Muu vo  2 Valnes 16 Muu 3. 156.52
+OL,19,G34. 2 Valnes 16 Muu 2. 15 Vika J 156.52
+OL,20,G35. 2 Valnes 16 Muu 2.  8 Sandvi 156.52
+OL,21,F36. 2 Valnes  7 Moerk  16 Muu 3. 156.52
+OL,22,G37. 2 Valnes  3 Anders  7 Moerk  160.16
+OL,23,G38. 2 Valnes  5 Jensse  7 Moerk  163.97
+PN,48505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 5/14
+OL,2,FKertoimet 17.46, vaihto 1510 E
 OL,3,BYhdistetty, naiset - Ramsau   Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -27,11 +137,11 @@ OL,21,F16. 1 Hagen   2 Brabec  8 Korhon  57.00
 OL,22,G17. 1 Hagen   4 Armbru  6 Malaci  62.18
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48502
-SC,0002
+PN,48506
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/12
+OL,1,D]G         SUPERTRIPLA 1         G 6/14
 OL,2,K
 OL,3,G18. 1 Hagen   4 Armbru  5 Volavs  62.85
 OL,4,G19. 1 Hagen   6 Malaci  3 Geragh  63.54
@@ -54,122 +164,67 @@ OL,20,G35. 2 Brabec  3 Geragh  6 Malaci 153.00
 OL,21,F36. 1 Hagen   6 Malaci  4 Armbru 161.50
 OL,22,G37. 2 Brabec  1 Hagen   8 Korhon 187.54
 OL,23,G38. 3 Geragh  4 Armbru  1 Hagen  190.62
-PN,48503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 3/12
-OL,2,FKertoimet 11.46, vaihto 458 E
-OL,3,BM{kihyppy naiset - Engelberg  Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Maruya  3 Prevc   5 Kvanda  10.62
-OL,7,G 2. 1 Maruya  3 Prevc   2 Reisch  14.27
-OL,8,G 3. 1 Maruya  3 Prevc   4 Ito Yu  14.63
-OL,9,F 4. 1 Maruya  5 Kvanda  3 Prevc   21.76
-OL,10,G 5. 3 Prevc   1 Maruya  4 Ito Yu  22.60
-OL,11,G 6. 3 Prevc   1 Maruya  5 Kvanda  23.34
-OL,12,G 7. 1 Maruya  5 Kvanda  4 Ito Yu  27.33
-OL,13,F 8. 1 Maruya  5 Kvanda  2 Reisch  28.20
-OL,14,G 9. 1 Maruya  2 Reisch  5 Kvanda  28.89
-OL,15,G10. 1 Maruya  2 Reisch  3 Prevc   29.62
-OL,16,G11. 1 Maruya  4 Ito Yu  3 Prevc   30.92
-OL,17,F12. 3 Prevc   1 Maruya  2 Reisch  32.34
-OL,18,G13. 1 Maruya  4 Ito Yu  2 Reisch  33.57
-OL,19,G14. 1 Maruya  4 Ito Yu  5 Kvanda  34.22
-OL,20,G15. 1 Maruya  2 Reisch  4 Ito Yu  41.97
-OL,21,F16. 3 Prevc   5 Kvanda  1 Maruya  55.08
-OL,22,G17. 1 Maruya  3 Prevc  10 Strate  83.93
-OL,23,BPeliaika p{{ttyy su 20.12. klo 14.30
-OL,26,@jdN]Ok
-PN,48504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 4/12
-OL,2,K
-OL,3,G18. 5 Kvanda  1 Maruya  3 Prevc   85.98
-OL,4,G19. 1 Maruya  5 Kvanda 10 Strate  88.13
-OL,5,F20. 3 Prevc   2 Reisch  5 Kvanda  88.13
-OL,6,G21. 3 Prevc   5 Kvanda  2 Reisch  88.13
-OL,7,G22. 3 Prevc   4 Ito Yu  1 Maruya  92.76
-OL,8,G23. 3 Prevc   5 Kvanda  4 Ito Yu  95.27
-OL,9,F24. 3 Prevc   1 Maruya 10 Strate  97.92
-OL,10,G25. 1 Maruya  3 Prevc   6 Vodan  103.68
-OL,11,G26. 5 Kvanda  3 Prevc   1 Maruya 103.68
-OL,12,G27. 1 Maruya  4 Ito Yu 10 Strate 110.16
-OL,13,F28. 1 Maruya  3 Prevc  16 Muu 3. 117.50
-OL,14,G29. 1 Maruya  3 Prevc   9 Hansen 121.55
-OL,15,G30. 3 Prevc   1 Maruya  6 Vodan  125.90
-OL,16,G31. 5 Kvanda  1 Maruya  2 Reisch 125.90
-OL,17,F32. 5 Kvanda  3 Prevc   2 Reisch 130.56
-OL,18,G33. 1 Maruya  4 Ito Yu  9 Hansen 135.58
-OL,19,G34. 3 Prevc   4 Ito Yu  5 Kvanda 141.00
-OL,20,G35. 2 Reisch  1 Maruya  4 Ito Yu 146.88
-OL,21,F36. 5 Kvanda  2 Reisch  3 Prevc  146.88
-OL,22,G37. 1 Maruya 10 Strate  3 Prevc  153.26
-OL,23,G38. 3 Prevc   1 Maruya  9 Hansen 153.26
-PN,48505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 5/12
-OL,2,FKertoimet 11.46, vaihto 698 E
-OL,3,BM{kihyppy miehet - Engelbe    Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Lindvi  2 Nikaid  3 Tomasi  16.10
-OL,7,G 2. 1 Lindvi  2 Nikaid  4 Tschof  19.77
-OL,8,G 3. 1 Lindvi  3 Tomasi  2 Nikaid  25.49
-OL,9,F 4. 1 Lindvi  2 Nikaid  7 Kobaya  27.58
-OL,10,G 5. 1 Lindvi  2 Nikaid  8 Embach  27.86
-OL,11,G 6. 1 Lindvi  2 Nikaid  5 Deschw  35.85
-OL,12,G 7. 1 Lindvi  3 Tomasi  4 Tschof  46.76
-OL,13,F 8. 1 Lindvi  2 Nikaid  6 Hoerl   48.02
-OL,14,G 9. 1 Lindvi  4 Tschof  2 Nikaid  48.45
-OL,15,G10. 2 Nikaid  1 Lindvi  3 Tomasi  49.34
-OL,16,G11. 2 Nikaid  1 Lindvi  4 Tschof  50.26
-OL,17,F12. 2 Nikaid  1 Lindvi  8 Embach  56.02
-OL,18,G13. 1 Lindvi  3 Tomasi  8 Embach  57.82
-OL,19,G14. 1 Lindvi  3 Tomasi  5 Deschw  60.42
-OL,20,G15. 1 Lindvi  3 Tomasi  7 Kobaya  60.42
-OL,21,F16. 1 Lindvi  7 Kobaya  2 Nikaid  62.53
-OL,22,G17. 2 Nikaid  1 Lindvi  7 Kobaya  64.02
-OL,23,BPeliaika p{{ttyy su 20.12. klo 17.00
-OL,26,@jdN]Ok
-PN,48506
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 6/12
-OL,2,K
-OL,3,G18. 1 Lindvi  3 Tomasi  6 Hoerl   70.76
-OL,4,G19. 2 Nikaid  1 Lindvi  6 Hoerl   76.82
-OL,5,F20. 2 Nikaid  1 Lindvi  5 Deschw  80.26
-OL,6,G21. 1 Lindvi  8 Embach  3 Tomasi  84.03
-OL,7,G22. 7 Kobaya  1 Lindvi  4 Tschof  88.16
-OL,8,G23. 1 Lindvi  4 Tschof  3 Tomasi  91.15
-OL,9,F24. 1 Lindvi  7 Kobaya  3 Tomasi  91.15
-OL,10,G25. 1 Lindvi  8 Embach  6 Hoerl   91.15
-OL,11,G26. 7 Kobaya  2 Nikaid  1 Lindvi  92.72
-OL,12,G27. 1 Lindvi  6 Hoerl   8 Embach  96.03
-OL,13,F28. 1 Lindvi  8 Embach  2 Nikaid  96.03
-OL,14,G29. 1 Lindvi  6 Hoerl   3 Tomasi 101.47
-OL,15,G30. 4 Tschof  2 Nikaid  1 Lindvi 105.44
-OL,16,G31. 1 Lindvi  4 Tschof  5 Deschw 116.91
-OL,17,F32. 1 Lindvi  5 Deschw  2 Nikaid 119.50
-OL,18,G33. 1 Lindvi  7 Kobaya  4 Tschof 119.50
-OL,19,G34. 2 Nikaid  4 Tschof  1 Lindvi 119.50
-OL,20,G35. 1 Lindvi  4 Tschof  6 Hoerl  122.22
-OL,21,F36. 1 Lindvi  6 Hoerl   4 Tschof 122.22
-OL,22,G37. 1 Lindvi  4 Tschof  7 Kobaya 125.06
-OL,23,G38. 1 Lindvi  4 Tschof  8 Embach 128.04
 PN,48507
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 7/12
-OL,2,FKertoimet 11.46, vaihto 1406 E
+OL,1,D]G         SUPERTRIPLA 2         G 7/14
+OL,2,FKertoimet 17.46, vaihto 1748 E
+OL,3,BM{kihyppy naiset - Engelberg  Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Maruya  3 Prevc   4 Ito Yu  14.91
+OL,7,G 2. 1 Maruya  3 Prevc   5 Kvanda  17.26
+OL,8,G 3. 1 Maruya  3 Prevc  10 Strate  22.18
+OL,9,F 4. 1 Maruya  3 Prevc   2 Reisch  25.16
+OL,10,G 5. 3 Prevc   1 Maruya  4 Ito Yu  26.04
+OL,11,G 6. 1 Maruya  4 Ito Yu  3 Prevc   26.14
+OL,12,G 7. 3 Prevc   1 Maruya  5 Kvanda  33.08
+OL,13,F 8. 1 Maruya  5 Kvanda  3 Prevc   34.97
+OL,14,G 9. 1 Maruya  4 Ito Yu  5 Kvanda  36.38
+OL,15,G10. 1 Maruya  4 Ito Yu  2 Reisch  38.24
+OL,16,G11. 1 Maruya  2 Reisch  3 Prevc   42.33
+OL,17,F12. 1 Maruya  5 Kvanda  4 Ito Yu  43.01
+OL,18,G13. 1 Maruya  5 Kvanda  2 Reisch  50.80
+OL,19,G14. 3 Prevc   1 Maruya  2 Reisch  50.99
+OL,20,G15. 3 Prevc   1 Maruya 10 Strate  52.38
+OL,21,F16. 1 Maruya  2 Reisch  5 Kvanda  62.61
+OL,22,G17. 1 Maruya  2 Reisch  4 Ito Yu  64.10
+OL,23,C            KOHDE SULJETTU
+OL,26,@jDO^Ok
+PN,48508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 8/14
+OL,2,K
+OL,3,G18. 3 Prevc   1 Maruya  6 Vodan   65.67
+OL,4,G19. 1 Maruya  4 Ito Yu 10 Strate  67.31
+OL,5,F20. 1 Maruya  3 Prevc   6 Vodan   70.48
+OL,6,G21. 3 Prevc   4 Ito Yu  1 Maruya  84.67
+OL,7,G22. 1 Maruya  3 Prevc   9 Hansen  98.26
+OL,8,G23. 3 Prevc   1 Maruya  9 Hansen 104.36
+OL,9,F24. 1 Maruya  5 Kvanda 10 Strate 112.18
+OL,10,G25. 3 Prevc   5 Kvanda  1 Maruya 114.08
+OL,11,G26. 1 Maruya 10 Strate  3 Prevc  120.20
+OL,12,G27. 3 Prevc   4 Ito Yu  5 Kvanda 127.00
+OL,13,F28. 1 Maruya  3 Prevc   7 Pagnie 131.98
+OL,14,G29. 1 Maruya  3 Prevc  16 Muu 3. 137.37
+OL,15,G30. 1 Maruya  4 Ito Yu  6 Vodan  138.78
+OL,16,G31. 3 Prevc   5 Kvanda  4 Ito Yu 143.21
+OL,17,F32. 5 Kvanda  1 Maruya  3 Prevc  143.21
+OL,18,G33. 1 Maruya  4 Ito Yu  9 Hansen 146.33
+OL,19,G34. 3 Prevc   5 Kvanda  2 Reisch 147.93
+OL,20,G35. 4 Ito Yu  1 Maruya  3 Prevc  147.93
+OL,21,F36. 3 Prevc   4 Ito Yu  2 Reisch 156.53
+OL,22,G37. 5 Kvanda  3 Prevc   1 Maruya 170.40
+OL,23,G38. 3 Prevc   2 Reisch  1 Maruya 174.83
+PN,48509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 9/14
+OL,2,FKertoimet 17.46, vaihto 1406 E
 OL,3,BYhdistetty, miehet - Ramsau   Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -192,11 +247,11 @@ OL,21,F16. 3 Oftebr  1 Retten  4 Oftebr  66.03
 OL,22,G17. 1 Retten  3 Oftebr  9 Ilves   67.68
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48508
-SC,0008
+PN,48510
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 8/12
+OL,1,D]G         SUPERTRIPLA 3         G10/14
 OL,2,K
 OL,3,G18. 3 Oftebr  4 Oftebr  1 Retten  69.41
 OL,4,G19. 1 Retten  5 Retten  3 Oftebr  72.19
@@ -219,12 +274,12 @@ OL,20,G35. 1 Retten  9 Ilves   5 Retten 132.06
 OL,21,F36. 2 Herola  1 Retten  4 Oftebr 132.06
 OL,22,G37. 3 Oftebr  4 Oftebr  2 Herola 132.06
 OL,23,G38. 1 Retten  2 Herola  6 Skoglu 135.36
-PN,48509
-SC,0009
+PN,48511
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 9/12
-OL,2,FKertoimet 11.46, vaihto 1113 E
+OL,1,D]G         SUPERTRIPLA 4         G11/14
+OL,2,FKertoimet 17.46, vaihto 1113 E
 OL,3,BM{kihyppy naiset - Engelberg  Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -247,11 +302,11 @@ OL,21,F16.15 Prevc   1 Maruya  3 Strate  79.36
 OL,22,G17.15 Prevc   2 Ito Yu  4 Kvanda  82.41
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48510
-SC,0010
+PN,48512
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G10/12
+OL,1,D]G         SUPERTRIPLA 4         G12/14
 OL,2,K
 OL,3,G18. 1 Maruya 10 Hansen  2 Ito Yu  83.21
 OL,4,G19. 1 Maruya  2 Ito Yu  5 Traase  83.21
@@ -274,12 +329,12 @@ OL,20,G35.15 Prevc   3 Strate  2 Ito Yu 126.04
 OL,21,F36. 1 Maruya  4 Kvanda  5 Traase 127.92
 OL,22,G37. 1 Maruya 15 Prevc  16 Muu 3. 129.86
 OL,23,G38. 4 Kvanda  1 Maruya  2 Ito Yu 129.86
-PN,48511
-SC,0011
+PN,48513
+SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G11/12
-OL,2,FKertoimet 11.46, vaihto 3045 E
+OL,1,D]G         SUPERTRIPLA 5         G13/14
+OL,2,FKertoimet 17.46, vaihto 3045 E
 OL,3,BM{kihyppy miehet - Engelberg  Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -302,11 +357,11 @@ OL,21,F16. 1 Lindvi 12 Embach  3 Tomasi 112.18
 OL,22,G17. 1 Lindvi  6 Kobaya  5 Tschof 127.42
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48512
-SC,0012
+PN,48514
+SC,0014
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G12/12
+OL,1,D]G         SUPERTRIPLA 5         G14/14
 OL,2,K
 OL,3,G18. 1 Lindvi  2 Nikaid 16 Muu 3. 137.11
 OL,4,G19. 1 Lindvi  5 Tschof  3 Tomasi 141.23

@@ -5,27 +5,27 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN YKK\NEN       G 1/2
 OL,2,K
-OL,3,Bklo 13.00
+OL,3,GHauPa       - RaiFu        B7-5 (6-3)
 OL,4,K
-OL,5,GHauPa       - RaiFu
-OL,6,K
-OL,7,K
-OL,8,Bklo 18.00
-OL,9,K
-OL,10,GTPK 2       - TP-49
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,5,B00.41 1-0 Heinonen (Oksanen)
+OL,6,F02.39 1-1 Joento (Aso)
+OL,7,F06.38 1-2 Laine Oskari (Aso)
+OL,8,B07.43 2-2 Heinonen (Kaikkonen)
+OL,9,B10.16 3-2 Koivukangas (Saraj{rvi)
+OL,10,F11.34 3-3 Nilsson (Joento)
+OL,11,B15.43 4-3 P{hti (Kaikkonen)
+OL,12,B17.11 5-3 Sepp{l{
+OL,13,B18.41 6-3 Saraj{rvi
+OL,14,F24.50 6-4 Hentula
+OL,15,F27.08 6-5 Nilsson (Hentula)
+OL,16,B32.30 7-5 P{hti (Kaikkonen)
 OL,17,K
 OL,18,K
-OL,19,K
+OL,19,Bklo 18.00
 OL,20,K
-OL,21,K
-OL,22,B             Taulukot s. 290
-OL,23,K
+OL,21,GTPK 2       - TP-49        F0-0
+OL,22,K
+OL,23,B             Taulukot s. 290
 PN,28902
 SC,0002
 PS,8140
@@ -34,16 +34,16 @@ OL,1,B]DFUTSAL ]GNAISTEN YKK\NEN       G 2/2
 OL,2,K
 OL,3,Bklo 17.00
 OL,4,K
-OL,5,GEBK         - FC Kiffen
+OL,5,GEBK         - FC Kiffen    F3-0
 OL,6,K
-OL,7,K
-OL,8,Bklo 19.00
-OL,9,K
-OL,10,GLiPK        - AS Moon
+OL,7,B06.48 1-0 Siponen
+OL,8,B08.44 2-0 Joki (Alaj{rvi)
+OL,9,B16.17 3-0 Kiviniemi (Peltola)
+OL,10,K
 OL,11,K
-OL,12,K
+OL,12,Bklo 19.00
 OL,13,K
-OL,14,K
+OL,14,GLiPK        - AS Moon
 OL,15,K
 OL,16,K
 OL,17,K

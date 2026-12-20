@@ -3,7 +3,62 @@ PN,50901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          LAUANTAI   G 1/5
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,B"Tunsin itseni hyvin pieneksi" -
+OL,4,Bkapteeni Markku Soini ajoi Kemin
+OL,5,Bmatkailuj{{nmurtajaa Huippuvuorilla
+OL,6,GKemin matkailuyhti| on investoinut
+OL,7,Gj{{nmurtajien risteilyyn
+OL,8,GHuippuvuorilla. Ensimm{inen kes{ tuotti
+OL,9,Gtappiota, mutta jo ensi kes{ voi menn{
+OL,10,Gplussalle.
+OL,11,FKemin matkailuyhti| on tyytyv{inen
+OL,12,Fj{{nmurtaja Arktiksen p{{navaukseen
+OL,13,FHuippuvuorilla Pohjoisella j{{merell{.
+OL,14,FJ{{nmurtajien risteilyt ovat Kemin
+OL,15,Fmatkailun helmi ja viime kes{n{
+OL,16,Ftuotetta vietiin ensimm{inen kerran
+OL,17,Fmaailmalle ihan paikan p{{lle.
+OL,18,GKes{n asiakasm{{r{ j{i kuitenkin
+OL,19,Gv{h{iseksi eik{ myynniss{ p{{sty viel{
+OL,20,Gplussan puolelle.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kd@AO]^O]`Oh
+PN,50902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 2/5
+OL,2,K
+OL,3,BMatkustajille karu yll{tys
+OL,4,BHaaparannassa: jatkoyhteys ei odottanut
+OL,5,Bminuuttia ja j{tti asiakkaita
+OL,6,Bvieraaseen kaupunkiin
+OL,7,GUudet aikataulut eiv{t ratkaisseet
+OL,8,Gongelmia l{nsirajan junaliikenteess{.
+OL,9,GRuotsalainen juna saattaa l{hte{
+OL,10,GHaaparannasta ennen kuin suomalainen
+OL,11,Gjuna on perill{.
+OL,12,FSuomen ja Ruotsin v{lisess{
+OL,13,Fjunaliikenteess{ on edelleen ongelmia,
+OL,14,Fvaikka 13. joulukuuta otettiin k{ytt||n
+OL,15,Fuudet aikataulut. Niiss{ on sovitettu
+OL,16,Fyhteen junien kulku maiden v{lill{.
+OL,17,GUusien aikataulujen my|t{
+OL,18,Gjunaliikenteen pit{isi periaatteessa
+OL,19,Gtoimia niin, ett{ Suomen puolelta
+OL,20,Gtulevasta junasta p{{see Haaparannan
+OL,21,Gasemalla k{tev{sti Ruotsin puolella
+OL,22,Gkulkevaan junaan ja p{invastoin.
+OL,23,K
+PN,50903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          LAUANTAI   G 3/5
 OL,2,K
 OL,3,BUlkomaiset matkailijat t{ytt{v{t Lapin
 OL,4,By|junat
@@ -26,11 +81,11 @@ OL,20,Fel{mys ja t{rke{ osa matkakokemusta.
 OL,21,GY|juna Lappiin on ollut turkkilaisen
 OL,22,GEzgi Turkmenin toivelistalla pitk{{n:
 OL,23,K
-PN,50902
-SC,0002
+PN,50904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          PERJANTAI  G 2/5
+OL,1,D]GMeri-Lappi          PERJANTAI  G 4/5
 OL,2,K
 OL,3,BLentoyhti| siirsi Kemin odottamat
 OL,4,Breittilennot Rovaniemelle -
@@ -54,11 +109,11 @@ OL,21,Fviestinn{st{ kertoo.
 OL,22,K
 OL,23,K
 OL,26,@ldM[OhmDGNO]ndISO]zd@AOh
-PN,50903
-SC,0003
+PN,50905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          TORSTAI    G 3/5
+OL,1,D]GMeri-Lappi          TORSTAI    G 5/5
 OL,2,K
 OL,3,BKemin Teatterin loppuun myytyyn Jope-
 OL,4,Bn{ytelm{{n j{rjestet{{n seitsem{n
@@ -82,59 +137,3 @@ OL,21,F26.4. kello 13, 27.4. kello 13.00 ja
 OL,22,F30.4. kello 13.
 OL,23,K
 OL,26,@qDKVOh
-PN,50904
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          TIISTAI    G 4/5
-OL,2,K
-OL,3,BTornion talous on miinuksella
-OL,4,Bl{hivuodet - valtuusto hyv{ksyi
-OL,5,Bbudjetin, mutta perui muutaman
-OL,6,Bs{{st|esityksen
-OL,7,GTornion talous on vaikeassa jamassa.
-OL,8,GTilannetta helpottaa kuitenkin
-OL,9,Gaikaisemmilta vuosilta kertynyt
-OL,10,Gylij{{m{.
-OL,11,FTornion ensi vuoden talousarvio on 6,2
-OL,12,Fmiljoonaa euroa alij{{m{inen. My|s
-OL,13,Fkaupungin suunnitelmavuodet 2028 ja
-OL,14,F2029 ovat alij{{m{isi{.
-OL,15,GKaupungin taloustilanne on vaikea,
-OL,16,Gmutta talouden tasapainottamista
-OL,17,Ghelpottaa aikaisemmilta vuosilta
-OL,18,Gkertynyt ylij{{m{.
-OL,19,FTornio tekee t{n{ vuonna arviolta 6,4
-OL,20,Fmiljoonan euron alij{{m{n, mink{
-OL,21,Fj{lkeen kaupungin taseeseen j{{
-OL,22,Faikaisemmilta vuosilta kertynytt{
-OL,23,Fylij{{m{{ 22,2 miljoonaa euroa.
-OL,26,@lDFLOh
-PN,50905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          MAANANTAI  G 5/5
-OL,2,K
-OL,3,BTornion valtuusto p{{tti rahoittaa
-OL,4,Bjousikvartettia ainakin ensi vuoden -
-OL,5,Bjatko selvitet{{n kes{kuuhun menness{
-OL,6,GMeri-Lapin jousikvartetin rahoitus on
-OL,7,Gturvattu ainakin ensi vuodeksi.
-OL,8,FTornion kaupunginvaltuusto p{{tti
-OL,9,Fmaanantaina, ett{ kaupunki jatkaa Meri-
-OL,10,FLapin jousikvartetin rahoittamista
-OL,11,Fainakin ensi vuoden.
-OL,12,GKaupunginhallitus esitti s{{st|toimena
-OL,13,Gviiden kunnan sopimuksen irtisanomista
-OL,14,Gvuoden alusta l{htien. Sopimuksella on
-OL,15,Gpuolen vuoden irtisanomisaika.
-OL,16,FValtuusto p{{tti valtuustoryhmien
-OL,17,Fyhteisen esityksen mukaisesti, ett{
-OL,18,FTornion kaupunki ei irtisano Kemin,
-OL,19,FTornion, Keminmaan, Simon ja Tervolan
-OL,20,Fv{list{ Meri-Lapin jousikvartetin
-OL,21,Fhallintoa ja maksuosuuksia koskevaa
-OL,22,Fsopimusta.
-OL,23,K
-OL,26,@ldReOh

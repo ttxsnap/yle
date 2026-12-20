@@ -1,55 +1,28 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Sunnuntai 20.12.
 OL,3,T#########^W############################
-OL,4, 10.00GKurkien {itiG(7)ETBAC>353
-OL,5, 11.25GAlppihiihdon maailmancup, miesten
-OL,6,      Gsuurpujottelun 1. kierros.FA
-OL,7, 13.00GPaikan p{{ll{ Bubi WalleniusETBA
-OL,8, 13.30GVuonokalastajan el{m{{BAC>353
-OL,9, 14.10GMatkalla sukulaisten luo Haminaan
-OL,10,      G(S)BAC>353
-OL,11, 14.25GAlppihiihdon maailmancup, miesten
-OL,12,      Gsuurpujottelun 2. kierrosFA
-OL,13, 15.30GTaitoluistelun SMFA
-OL,14, 16.55GM{kihypyn maailmancup, miesten
-OL,15,      Gsuurm{kiFA
-OL,16, 18.45GTaitoluistelun SMFA
-OL,17, 19.45GKatsojien kesken HoopiETBA
-OL,18, 20.15GJoulukalenteri: J{{t{v{ seikkailu
-OL,19,      G(S)ETC>354
-OL,20, 20.26GMoneylabETBAC>354
-OL,21, 20.45GMoneylabETBAC>354
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Sunnuntai 20.12.
-OL,3,T#########^W############################
-OL,4, 21.05GStacey Dooley: VarkausepidemiaBA
-OL,5,      C>354
-OL,6, 21.50GIhmeiden {{rell{G(12)BAC>354
-OL,7, 22.30GPoliisiopiskelijatG(7)ETBAC>354
-OL,8, 23.00GLinnaG(S)ETBAC>354
-OL,9, 23.30G[l{ koske!G(12)ETBAC>354
-OL,10, 00.00GParatiisiG(12)ETBAC>354
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4, 16.55GM{kihypyn maailmancup, miesten
+OL,5,      Gsuurm{kiFA
+OL,6, 18.45GTaitoluistelun SMFA
+OL,7, 19.45GKatsojien kesken HoopiETBA
+OL,8, 20.15GJoulukalenteri: J{{t{v{ seikkailu
+OL,9,      G(S)ETC>354
+OL,10, 20.26GMoneylabETBAC>354
+OL,11, 20.45GMoneylabETBAC>354
+OL,12, 21.05GStacey Dooley: VarkausepidemiaBA
+OL,13,      C>354
+OL,14, 21.50GIhmeiden {{rell{G(12)BAC>354
+OL,15, 22.30GPoliisiopiskelijatG(7)ETBAC>354
+OL,16, 23.00GLinnaG(S)ETBAC>354
+OL,17, 23.30G[l{ koske!G(12)ETBAC>354
+OL,18, 00.00GParatiisiG(12)ETBAC>354
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+FL,4FF,4FF,4FF,4FF,4FF,4FF

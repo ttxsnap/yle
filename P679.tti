@@ -12,17 +12,17 @@ OL,6,GRoma            16 10  3  3  41-17   33
 OL,7,GComo            16 10  3  3  26-14   33
 OL,8,GJuventus        16  8  3  5  27-17   27
 OL,9,GFrosinone       16  8  3  5  37-32   27
-OL,10,GBologna         15  6  4  5  19-17   22
+OL,10,GBologna         16  7  4  5  22-18   25
 OL,11,GAtalanta        15  6  4  5  28-27   22
 OL,12,GNapoli          15  5  5  5  20-16   20
-OL,13,GGenoa           15  5  2  8  15-25   17
-OL,14,GCagliari        15  5  2  8  11-21   17
-OL,15,GTorino          15  4  4  7  21-25   16
-OL,16,GMonza           15  5  1  9  24-30   16
+OL,13,GMonza           16  6  1  9  26-31   19
+OL,14,GGenoa           15  5  2  8  15-25   17
+OL,15,GCagliari        15  5  2  8  11-21   17
+OL,16,GTorino          15  4  4  7  21-25   16
 OL,17,GSassuolo        16  4  3  9  22-34   15
 OL,18,GLecce           16  4  1 11  15-33   13
-OL,19,GFiorentina      15  3  3  9  20-31   12
-OL,20,FVenezia         15  3  2 10  10-26   11
+OL,19,GFiorentina      16  3  3 10  21-34   12
+OL,20,FVenezia         16  3  2 11  11-28   11
 OL,21,FParma           16  3  2 11  12-30   11
 OL,22,FUdinese         15  2  3 10  16-33    9
 OL,23,K
@@ -33,23 +33,23 @@ CT,8,T
 OL,1,G]AITALIAN SERIE A       B]D      D 2/2
 OL,2,K
 OL,3,B20.12.
-OL,4, Fiorentina    - Bologna      F13.30
-OL,5, Torino        - Cagliari     F16.00
-OL,6, Venezia       - Monza        F16.00
-OL,7, Genoa         - Udinese      F19.00
-OL,8, Atalanta      - Napoli       F21.45
-OL,9,K
-OL,10,B02.01.
-OL,11, Cagliari      - Genoa        F13.30
-OL,12, Fiorentina    - Lazio        F16.00
-OL,13, Torino        - Venezia      F16.00
-OL,14, Roma          - Frosinone    F19.00
-OL,15, Monza         - Milan        F21.45
-OL,16,K
-OL,17,B03.01.
-OL,18, Inter         - Sassuolo     F13.30
-OL,19, Como          - Lecce        F16.00
-OL,20, Udinese       - Atalanta     F16.00
-OL,21, Parma         - Napoli       F19.00
-OL,22, Bologna       - Juventus     F21.45
-OL,23,K
+OL,4, Genoa         - Udinese      F19.00
+OL,5, Atalanta      - Napoli       F21.45
+OL,6,K
+OL,7,B02.01.
+OL,8, Cagliari      - Genoa        F13.30
+OL,9, Fiorentina    - Lazio        F16.00
+OL,10, Torino        - Venezia      F16.00
+OL,11, Roma          - Frosinone    F19.00
+OL,12, Monza         - Milan        F21.45
+OL,13,K
+OL,14,B03.01.
+OL,15, Inter         - Sassuolo     F13.30
+OL,16, Como          - Lecce        F16.00
+OL,17, Udinese       - Atalanta     F16.00
+OL,18, Parma         - Napoli       F19.00
+OL,19, Bologna       - Juventus     F21.45
+OL,20,K
+OL,21,B05.01.
+OL,22, Genoa         - Monza        F19.30
+OL,23, Venezia       - Roma         F19.30

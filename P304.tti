@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 1/2
+OL,1,E]         G]                   E   1/1
 OL,2,E]GNELONEN G]E    Sunnuntai 20.12.
 OL,3,U#########^W############################
-OL,4,G10.30GMaryn helpot kokkailut
-OL,5,G11.00GMaryn helpot kokkailut
-OL,6,G11.30GTapahtui Vegasissa (12)
-OL,7,G13.35GTulossa elokuvateattereihin:
-OL,8,G     GKyll{ is{ osaa Espanjassa
-OL,9,G13.40GSuomen huutokauppakeisari
-OL,10,G14.40GBurgerimiehet kes{lomalla
-OL,11,G15.40GUneton Seattlessa (S)
-OL,12,G17.55GTulossa: ERNA HUSKO #NOFILTER
-OL,13,G18.00GSami Kieksi - Digihuijaukset
-OL,14,G19.00GEp{tyypillisesti
-OL,15,G20.00GHelsinkiMission Joulun t{hdet -
-OL,16,G     Gkonsertti
-OL,17,G21.30GKylm{{n kadonneet (12)
-OL,18,G22.35GTulossa: Raskasta Joulua 2026
-OL,19,G22.40GAmazing Race Suomi
-OL,20,G00.35GOperaatio Napoleon (16)
-OL,21,G03.00GPoliisit 24/7
-OL,22,G03.35GPoliisit 24/7
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-PN,30402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 2/2
-OL,2,E]GNELONEN G]E    Sunnuntai 20.12.
-OL,3,U#########^W############################
-OL,4,G19.00GEp{tyypillisesti
-OL,5,G20.00GHelsinkiMission Joulun t{hdet -
-OL,6,G     Gkonsertti
-OL,7,G21.30GKylm{{n kadonneet (12)
-OL,8,G22.35GTulossa: Raskasta Joulua 2026
-OL,9,G22.40GAmazing Race Suomi
-OL,10,G00.35GOperaatio Napoleon (16)
-OL,11,G03.00GPoliisit 24/7
-OL,12,G03.35GPoliisit 24/7
-OL,13,G04.05GSuomen huutokauppakeisari
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,G15.40GUneton Seattlessa (S)
+OL,5,G17.55GTulossa: ERNA HUSKO #NOFILTER
+OL,6,G18.00GSami Kieksi - Digihuijaukset
+OL,7,G19.00GEp{tyypillisesti
+OL,8,G20.00GHelsinkiMission Joulun t{hdet -
+OL,9,G     Gkonsertti
+OL,10,G21.30GKylm{{n kadonneet (12)
+OL,11,G22.35GTulossa: Raskasta Joulua 2026
+OL,12,G22.40GAmazing Race Suomi
+OL,13,G00.35GOperaatio Napoleon (16)
+OL,14,G03.00GPoliisit 24/7
+OL,15,G03.35GPoliisit 24/7
+OL,16,G04.05GSuomen huutokauppakeisari
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -6,58 +6,31 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
-OL,4, 11.00GMuistojen bulevardiC>345
-OL,5, 12.00GYle Uutiset ja s{{
-OL,6, 12.05GEl{v{ historia: El{m{{ Habsburg-
-OL,7,      Gprinsessana - kaikkea muuta kuin
-OL,8,      Gsatumaista auvoaC>345
-OL,9, 13.00GV{lilevyj{: Aikamme arvoistaC>345
-OL,10, 14.00GUudet levytC>345
-OL,11, 14.55GYkk|skolumni: Tieteen
-OL,12,      Ghy|dytt|myydest{ meuhkaavat
-OL,13,      Gkriitikot ovat oikeassa, vaikka
-OL,14,      Geiv{t sit{ itse ymm{rr{k{{nC>345
-OL,15, 15.00GKuunnelman tiet 12/13:
-OL,16,      G[{nitaidetta kuuleville korville
-OL,17,      C>346
-OL,18, 15.35GMusiikkikamari
-OL,19, 16.00GYle Uutiset ja s{{
-OL,20, 16.07GFaunin iltap{iv{C>346
-OL,21, 17.00GYle Uutiset ja s{{
-OL,22,K
+OL,4, 16.07GFaunin iltap{iv{C>346
+OL,5, 17.00GYle Uutiset ja s{{
+OL,6, 17.06GKaustinen 2026: Johanna Juhola &
+OL,7,      GOona SinkkoC>346
+OL,8, 17.59GJazzklubi: Timo K{m{r{inen: "Ei
+OL,9,      Gvitsi, miten siisti{, ett{ t{m{
+OL,10,      Gon jonkun el{m{ni biisi!
+OL,11,      GKitaristi kertoo rakastumisesta
+OL,12,      Gmusiikkiin"C>346
+OL,13, 19.00GYle Uutiset ja s{{
+OL,14, 19.02GJazzklubin viikon keikka: Timo
+OL,15,      GK{m{r{inen & UMO Helsinki Jazz
+OL,16,      GOrchestra.C>346
+OL,17, 20.00GAitolahden adventtiseurakunnan
+OL,18,      Gjumalanpalvelus Takriko-salista
+OL,19,      GTampereeltaC>346
+OL,20, 21.00GUutispodcast: Onko
+OL,21,      Gkansainv{lisell{ oikeudella yh{
+OL,22,      Gv{li{, Martti Koskenniemi?C>346
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34002
 SC,0002
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Sunnuntai 20.12.
-OL,3,S#######################################
-OL,4, 17.06GKaustinen 2026: Johanna Juhola &
-OL,5,      GOona SinkkoC>346
-OL,6, 17.59GJazzklubi: Timo K{m{r{inen: "Ei
-OL,7,      Gvitsi, miten siisti{, ett{ t{m{
-OL,8,      Gon jonkun el{m{ni biisi!
-OL,9,      GKitaristi kertoo rakastumisesta
-OL,10,      Gmusiikkiin"C>346
-OL,11, 19.00GYle Uutiset ja s{{
-OL,12, 19.02GJazzklubin viikon keikka: Timo
-OL,13,      GK{m{r{inen & UMO Helsinki Jazz
-OL,14,      GOrchestra.C>346
-OL,15, 20.00GAitolahden adventtiseurakunnan
-OL,16,      Gjumalanpalvelus Takriko-salista
-OL,17,      GTampereeltaC>346
-OL,18, 21.00GUutispodcast: Onko
-OL,19,      Gkansainv{lisell{ oikeudella yh{
-OL,20,      Gv{li{, Martti Koskenniemi?C>346
-OL,21,K
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Sunnuntai 20.12.
 OL,3,S#######################################
 OL,4, 21.24GAitiovieras: Neulomisvaikuttaja
@@ -80,11 +53,11 @@ OL,20, 06.30GHartaita s{veli{
 OL,21, 06.50GAamuhartaus
 OL,22, 07.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Maanantai 21.12.
 OL,3,S#######################################
 OL,4, 07.06GAamusoitto
@@ -108,11 +81,11 @@ OL,21,      Gtalousennusteet
 OL,22, 13.30GYksi on hyv{{ seuraa
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@zDLXOh
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Maanantai 21.12.
 OL,3,S#######################################
 OL,4, 13.35GAitiovieras: Maanantaimuseo -
@@ -135,3 +108,31 @@ OL,20,      Gtoivekonsertti
 OL,21, 18.50GIltahartaus
 OL,22, 19.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Maanantai 21.12.
+OL,3,S#######################################
+OL,4, 19.03GTalvi-illan taikaa er{maa-
+OL,5,      Gateljeessa - Visavuoressa Outi
+OL,6,      GPaananen vieraineen
+OL,7, 20.55GYksi on hyv{{ seuraa
+OL,8, 21.31GTosi tarina: Yst{v{ni Jurek eli
+OL,9,      Gkuinka musapojasta tuli
+OL,10,      Gtuottajasuuruus
+OL,11, 22.21GTiedeykk|nen: Gravitaatio - miksi
+OL,12,      Gemme putoa avaruuteen?
+OL,13, 23.11GMaailmanpolitiikan arkip{iv{{
+OL,14, 23.40GY|klassinen
+OL,15,K
+OL,16,     B  Tiistai 22.12.B
+OL,17, 06.30GHartaita s{veli{
+OL,18, 06.50GAamuhartaus
+OL,19, 07.00GYle Uutiset ja s{{
+OL,20, 07.06GAamusoitto
+OL,21, 08.00GYle Uutiset ja s{{
+OL,22, 08.07GRadio 1:n aamu
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@sdPaOh

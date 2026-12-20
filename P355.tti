@@ -2,29 +2,29 @@ DE,Yle TV1 HD
 PN,35500
 SC,0000
 PS,8140
-OL,1,D]GYLE URHEILU * SUNNUNTAI 20.12.
+OL,1,D]GYLE URHEILUN TULEVAT L[HETYKSET
 OL,2,K
-OL,3,F09.30 AreenaGSM-uinnit: 4. p{iv{, aamu
-OL,4,F11.25 TV2   GAlppicup: M suurpujottelu
-OL,5,F12.00 AreenaGTaitoluistelu: SM-taistot
-OL,6,F12.45 AreenaGBandyliiga: HIFK - OLS
-OL,7,F13.00 AreenaGTennis: SM-kilpailut
+OL,3,G     BSunnuntai 20.12.
+OL,4,K
+OL,5,F16.55 TV2   GM{kihyppy: Mc, M HS140
+OL,6,K
+OL,7,F18.00 AreenaGSM-uinnit: 4. p{iv{, ilta
 OL,8,K
-OL,9,F14.25 TV2   GAlppicup: M suurpujottelu
-OL,10,F15.30 TV2   GTaitoluistelu: SM-taistot
-OL,11,F16.55 TV2   GM{kihyppy: Mc, M HS140
-OL,12,F18.00 AreenaGSM-uinnit: 4. p{iv{, ilta
-OL,13,F18.45 TV2   GTaitoluistelu: SM-taistot
+OL,9,F18.45 TV2   GTaitoluistelu: SM-taistot
+OL,10,K
+OL,11,K     BMaanantai 21.12.
+OL,12,K
+OL,13,F18.40 TV2   GAlppicup: Mc, M pujottelu
 OL,14,K
-OL,15,K     BMaanantai 21.12.
+OL,15,F21.55 TV2   GAlppicup: Mc, M pujottelu
 OL,16,K
-OL,17,F18.40 TV2   GAlppicup: Mc, M pujottelu
-OL,18,F21.55 TV2   GAlppicup: Mc, M pujottelu
-OL,19,K
-OL,20,G     BTiistai 22.12.
-OL,21,K
-OL,22,F18.40 TV2   GAlppicup: Mc, N pujottelu
-OL,23,F21.40 TV2   GAlppicup: Mc, N pujottelu
+OL,17,G     BTiistai 22.12.
+OL,18,K
+OL,19,F18.40 TV2   GAlppicup: Mc, N pujottelu
+OL,20,K
+OL,21,F21.40 TV2   GAlppicup: Mc, N pujottelu
+OL,22,K
+OL,23,K
 OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

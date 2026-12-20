@@ -3,28 +3,26 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.15 Tuhkimotarinoita: Py|r{tuo
-OL,3,G       12.05 Tuntematon perillinen
-OL,4,G       13.05 Unelmakoti
-OL,5,G       14.05 Akuutti: Pakkomielle seksi
-OL,6,G TV2  B11.25 Alppihiihdon maailmancup,
-OL,7,G       13.00 Paikan p{{ll{ Bubi Walleni
-OL,8,G       13.30 Vuonokalastajan el{m{{
-OL,9,G       14.10 Matkalla sukulaisten luo H
-OL,10,G TeemaB11.31 Taivaallista menoa: Sis{in
-OL,11,G Fem   12.00 Toive-elokuva: Pitk{ kuuma
-OL,12,G       13.36 RSO esitt{{: 100 toive-elo
-OL,13,G       13.42 Air Horse One (S)
-OL,14,G MTV3 B08.55 Huomenta Suomi
-OL,15,G       12.00 Suomalainen menestysresept
-OL,16,G 4    B11.30 Tapahtui Vegasissa (12)
-OL,17,G       13.35 Tulossa elokuvateattereihi
-OL,18,G SUB  B11.30 Jarkko Tammisen maailma
-OL,19,G       12.00 Jay Lenon autotalli
-OL,20,G Jim  B11.00 Alaskan j{{lentokentt{
-OL,21,G       12.00 Alaskan j{{lentokentt{
-OL,22,G Ava  B11.15 Kartanoiden kunnostajat
-OL,23,G       12.10 Kartanoiden kunnostajat
-OL,24,
-OL,26,@
+OL,2,G TV1  B17.56 Str|ms|n joulukalenteri
+OL,3,G       18.00 Yle Uutiset 18.00
+OL,4,G       18.10 Urheiluruutu
+OL,5,G       18.15 Er{nk{vij{t
+OL,6,G TV2  B16.55 M{kihypyn maailmancup, mie
+OL,7,G       18.45 Taitoluistelun SM
+OL,8,G       19.45 Katsojien kesken Hoopi
+OL,9,G       20.15 Joulukalenteri: J{{t{v{ se
+OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
+OL,11,G Fem   18.00 BUU-klubben
+OL,12,G       18.19 Kl|suksen joulukalenteri (
+OL,13,G       18.23 Tyra-pennun seikkailut
+OL,14,G MTV3 B17.10 Kuokkavieras Kataja
+OL,15,G       18.00 Stadi vs. Lande
+OL,16,G 4    B17.55 Tulossa: ERNA HUSKO #NOFIL
+OL,17,G       18.00 Sami Kieksi - Digihuijauks
+OL,18,G SUB  B16.35 Masked Singer Suomi
+OL,19,G       18.00 Pilanp{iten
+OL,20,G Jim  B17.00 Suomen huutokauppakeisari
+OL,21,G       18.00 Panttilainaamo
+OL,22,G Ava  B17.55 Masked Singer Suomi
+OL,23,G       19.20 Elokuva: Rakkautta ja joul
 FL,4FF,4FF,4FF,4FF,4FF,4FF

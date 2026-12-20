@@ -1,30 +1,88 @@
 DE,Yle TV1 HD
-PN,68300
+PN,68301
 SC,0000
 PS,8140
-OL,1,A]GSAKSAN BUNDESLIIGA    C]D19.12.  1/1
+CT,8,T
+OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
 OL,2,K
-OL,3, Augsburg      - Paderborn    B3-2 (0-1)
-OL,4,FGregoritsch  62FTigges       20
-OL,5,FHorst      om71FPieringer    82
-OL,6,FClaude-Mauri 75AMarino     # 85
+OL,3,Bklo 16.30
+OL,4,K
+OL,5, Freiburg      - VfB StuttgartF1-1 (1-0)
+OL,6,FSuzuki       16FMittelst{dt  48
 OL,7,K
-OL,8, Leverkusen    - Frankfurt    B4-1 (1-0)
-OL,9,FMoreira      11ABaum       # 63
-OL,10,FSchick     rp83FPimpong      90
-OL,11,FMoreira      88
-OL,12,FTella      90+2
+OL,8, Union Berlin  - Hoffenheim   G18.30
+OL,9,K
+OL,10, Schalke 04    - M'gladbach   G20.30
+OL,11,K
+OL,12,K
 OL,13,K
-OL,14, Elversberg    - Hamburger SV B1-1 (0-0)
-OL,15,FOnyeka       52FGr|nb{k      49
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17, Mainz 05      - FC K|ln      B2-2 (2-1)
-OL,18,FTietz        04FMala         21
-OL,19,FPosch        11FSebulonsen   65
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
-OL,21, RB Leipzig    - Dortmund     B2-0 (1-0)
-OL,22,FNkunku       10AAnton      # 36
-OL,23,FNkunku       81ARyerson    # 79
+OL,21,K
+OL,22,K
+OL,23,K
 OL,24,
 OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,68302
+SC,0000
+PS,8140
+CT,8,T
+OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
+OL,2,K
+OL,3,Bklo 16.30
+OL,4,K
+OL,5, Freiburg      - VfB StuttgartF2-1 (1-0)
+OL,6,FSuzuki       16FMittelst{dt  48
+OL,7,F             61
+OL,8,K
+OL,9, Union Berlin  - Hoffenheim   G18.30
+OL,10,K
+OL,11, Schalke 04    - M'gladbach   G20.30
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,68303
+SC,0000
+PS,8140
+CT,8,T
+OL,1,A]GSAKSAN BUNDESLIIGA    C]D20.12.  1/1
+OL,2,K
+OL,3,Bklo 16.30
+OL,4,K
+OL,5, Freiburg      - VfB StuttgartF2-1 (1-0)
+OL,6,FSuzuki       16FMittelst{dt  48
+OL,7,FK~bler       61
+OL,8,K
+OL,9, Union Berlin  - Hoffenheim   G18.30
+OL,10,K
+OL,11, Schalke 04    - M'gladbach   G20.30
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 FL,1FF,1FF,1FF,1FF,1FF,1FF

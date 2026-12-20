@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30301
-SC,0001
+PN,30300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         A]                   G G 1/2
+OL,1,G]         A]                   G   1/1
 OL,2,G]AMTV3    A]G    Sunnuntai 20.12.
 OL,3,W#########^Q############################
-OL,4,G08.55GHuomenta Suomi
-OL,5,G12.00GSuomalainen menestysresepti
-OL,6,G12.50GMasked Singer Suomi
-OL,7,G14.15GJouluMielelle-
-OL,8,G     Ghyv{ntekev{isyyskonsertti
-OL,9,G16.25GKuokkavieras Kataja
-OL,10,G17.10GKuokkavieras Kataja
-OL,11,G18.00GStadi vs. Lande
-OL,12,G19.00GSeitsem{n Uutiset
-OL,13,G19.10GTulosruutu
-OL,14,G19.20GUrheiluextra
-OL,15,G19.30GElokuva: Kulkuset kulkuset
-OL,16,G21.30GJarkko Tammisen maailma
-OL,17,G22.00GKymmenen Uutiset
-OL,18,G22.20GMilli arvontal{hetys
-OL,19,G22.21GViikon s{{
-OL,20,G22.25GTulosruutu
-OL,21,G22.35GKolmosvaihde
-OL,22,G23.05GElokuva: Huonot naiset
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-PN,30302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         A]                   G G 2/2
-OL,2,G]AMTV3    A]G    Sunnuntai 20.12.
-OL,3,W#########^Q############################
-OL,4,G22.00GKymmenen Uutiset
-OL,5,G22.20GMilli arvontal{hetys
-OL,6,G22.21GViikon s{{
-OL,7,G22.25GTulosruutu
-OL,8,G22.35GKolmosvaihde
-OL,9,G23.05GElokuva: Huonot naiset
-OL,10,G01.00GPit{{k| olla huolissaan?
-OL,11,G01.50GPutous
-OL,12,G03.05GMyyr{
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4,G16.25GKuokkavieras Kataja
+OL,5,G17.10GKuokkavieras Kataja
+OL,6,G18.00GStadi vs. Lande
+OL,7,G19.00GSeitsem{n Uutiset
+OL,8,G19.10GTulosruutu
+OL,9,G19.20GUrheiluextra
+OL,10,G19.30GElokuva: Kulkuset kulkuset
+OL,11,G21.30GJarkko Tammisen maailma
+OL,12,G22.00GKymmenen Uutiset
+OL,13,G22.20GMilli arvontal{hetys
+OL,14,G22.21GViikon s{{
+OL,15,G22.25GTulosruutu
+OL,16,G22.35GKolmosvaihde
+OL,17,G23.05GElokuva: Huonot naiset
+OL,18,G01.00GPit{{k| olla huolissaan?
+OL,19,G01.50GPutous
+OL,20,G03.05GMyyr{
 OL,21,K
 OL,22,K
-OL,23,]A    TV-ohjelmien hakemisto s.A300
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

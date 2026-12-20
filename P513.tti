@@ -5,6 +5,33 @@ PS,8140
 CT,8,T
 OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 1/5
 OL,2,K
+OL,3,BMatkustajille karu yll{tys
+OL,4,BHaaparannassa: jatkoyhteys ei odottanut
+OL,5,Bminuuttia ja j{tti asiakkaita
+OL,6,Bvieraaseen kaupunkiin
+OL,7,GUudet aikataulut eiv{t ratkaisseet
+OL,8,Gongelmia l{nsirajan junaliikenteess{.
+OL,9,GRuotsalainen juna saattaa l{hte{
+OL,10,GHaaparannasta ennen kuin suomalainen
+OL,11,Gjuna on perill{.
+OL,12,FSuomen ja Ruotsin v{lisess{
+OL,13,Fjunaliikenteess{ on edelleen ongelmia,
+OL,14,Fvaikka 13. joulukuuta otettiin k{ytt||n
+OL,15,Fuudet aikataulut. Niiss{ on sovitettu
+OL,16,Fyhteen junien kulku maiden v{lill{.
+OL,17,GUusien aikataulujen my|t{
+OL,18,Gjunaliikenteen pit{isi periaatteessa
+OL,19,Gtoimia niin, ett{ Suomen puolelta
+OL,20,Gtulevasta junasta p{{see Haaparannan
+OL,21,Gasemalla k{tev{sti Ruotsin puolella
+OL,22,Gkulkevaan junaan ja p{invastoin.
+OL,23,K
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 2/5
+OL,2,K
 OL,3,BKaupunki my|nsi virheellisen
 OL,4,Brakennusluvan - yritt{j{lle aiheutui
 OL,5,Bvian korjaamisesta l{hes 30 000 euron
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldGOOh
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 2/5
+OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 3/5
 OL,2,K
 OL,3,BMiten Google l|ysi tiens{ Vaalaan?
 OL,4,BJouni Salonen: Min{h{n ne googlelaiset
@@ -55,11 +82,11 @@ OL,21,Gkatse {lyttiin kiinnitt{{ Pohjois-
 OL,22,GPohjanmaalle pieneen Vaalan kuntaan
 OL,23,GJouni Salosen ansiosta.
 OL,26,@pDJTOh
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKahden auton kolari Vaalassa -
 OL,4,Bosallisena kuusi henkil|{
@@ -83,11 +110,11 @@ OL,21,GPelastusajoneuvoista aiheutui
 OL,22,Gliikennehaittaa tielle 22.
 OL,23,K
 OL,26,@kDO^Oh
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
 OL,2,K
 OL,3,BMies tappoi veljens{ Raahessa -
 OL,4,Btuomittiin l{hes yhdeks{n vuoden
@@ -111,31 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdO_Oh
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
-OL,2,K
-OL,3,B"Postilaatikossa oli kissankakkaa" -
-OL,4,Bjulkisuus homouden vuoksi perutusta
-OL,5,Bmuistotilaisuudesta on kohteelleen
-OL,6,Brankkaa
-OL,7,GMuistotilaisuuden pitopalveluyritt{j{{
-OL,8,GJohan Engstr|mi{ syrjittiin syksyll{
-OL,9,G2024, totesi oikeus. Tilan vuokraaja
-OL,10,Gesti tilaisuuden Engstr|min homouden
-OL,11,Gvuoksi.
-OL,12,F- Koko ajan on pit{nyt katsoa v{h{n
-OL,13,Ftaakseen. Meille toimitettiin
-OL,14,Fkissankakkaa kirjekuoressa
-OL,15,Fpostilaatikkoon ja puolisoa heitettiin
-OL,16,Fkananmunalla.
-OL,17,GN{in kuvaa haapaj{rvinen Johan Engstr|m
-OL,18,Gel{m{{ sen j{lkeen, kun Yle kertoi,
-OL,19,Gett{ Engstr|mi{ oli estetty
-OL,20,Gj{rjest{m{st{ pitopalvelua
-OL,21,Gmuistotilaisuuteen Haapaj{rvell{
-OL,22,Glokakuussa 2024. Syyn{ oli Engstr|min
-OL,23,Ghomous.
-OL,26,@kd@AO]bO]dOhtd@AOh

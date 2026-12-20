@@ -34,9 +34,9 @@ OL,3,F6.l{ht| T75-3      F7.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2140 m     Tasoitusajo 2140 m
 OL,6, G1 Identical Chip*  G1 Ekas Paganini*
-OL,7, G2 Credence T.P.*   G2 Feels Cool*
+OL,7, G2 Credence T.P.*   A2 Feels Cool*
 OL,8, G3 Chiraz*          G3 Dr Nora*
-OL,9, G4 Isola Bella*     G4 Wallich*
+OL,9, A4 Isola Bella*     G4 Wallich*
 OL,10, G5 Lucky Lasse*     G5 Firewind*  F2160
 OL,11, G6 Lillemor*        G6 Donovan T.P.*
 OL,12, G7 Bransbys Konrad* G7 Mademoiselle*
@@ -63,7 +63,7 @@ OL,6, G1 Joyful Argos*    G1 Tomoe Gozen*
 OL,7, G2 Los del Rio Sisu G2 Choupette*
 OL,8, G3 Florenz G.*      G3 Crazyandwild*
 OL,9, G4 Legal Eagle Sisu A4 Cujo*
-OL,10, G5 Andragathos*     G5 Atlantico*
+OL,10, G5 Andragathos*     A5 Atlantico*
 OL,11, G6 Mellby Melon*    G6 Spirit W.J.*
 OL,12, G7 Lord Tobin*      G7 Kipling Sautreui
 OL,13, G8 Wilander*        G8 Krut*

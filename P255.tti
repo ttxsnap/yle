@@ -5,21 +5,21 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 1/2
 OL,2,K
-OL,3, OsVa
-OL,4, Sampo          Fklo 14.00
-OL,5,K
-OL,6, Vantaa Ducks
-OL,7, Kiisto         Fklo 14.00
-OL,8,K
-OL,9, Isku-Veikot
-OL,10, Kuortane       Fklo 16.00
+OL,3,K
+OL,4, OsVa          B25B25B25B  B    B3
+OL,5, Sampo         B17B14B22B  B    B0
+OL,6,K
+OL,7,K
+OL,8, Vantaa Ducks  B25B28B25B  B    B3
+OL,9, Kiisto        B20B26B19B  B    B0
+OL,10,K
 OL,11,K
-OL,12, Jankko
-OL,13, PuMa           Fklo 17.00
+OL,12, Isku-Veikot   B25B25B25B  B    B3
+OL,13, Kuortane      B19B21B22B  B    B0
 OL,14,K
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16, Jankko        B25B25F  F  F    F2
+OL,17, PuMa          B22B14F  F  F    F0
 OL,18,K
 OL,19,K
 OL,20,K
@@ -32,21 +32,21 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 2/2
 OL,2,K
-OL,3, PuMa HVA
-OL,4, TuUL           Fklo 14.00
-OL,5,K
-OL,6, PuWo
-OL,7, Lempo-Volley   Fklo 15.00
-OL,8,K
-OL,9, Tsemppi-82
-OL,10, Pyrint|        Fklo 15.00
+OL,3,K
+OL,4, PuMa HVA      B25B19B25B25B    B3
+OL,5, TuUL          B16B25B22B17B    B1
+OL,6,K
+OL,7,K
+OL,8, PuWo          B22B17B17B  B    B0
+OL,9, Lempo-Volley  B25B25B25B  B    B3
+OL,10,K
 OL,11,K
-OL,12, NJ Akatemia
-OL,13, LP Viesti Ak   Fklo 16.00
+OL,12, Tsemppi-82    B22B12B14B  B    B0
+OL,13, Pyrint|       B25B25B25B  B    B3
 OL,14,K
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16, NJ Akatemia   B19B14B25F14F    F1
+OL,17, LP Viesti Ak  B25B25B19F24F    F2
 OL,18,K
 OL,19,K
 OL,20,K

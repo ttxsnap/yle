@@ -6,16 +6,16 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 1/4
 OL,2,K
 OL,3,GLempo-Volley 14 11  1  2  0 40-11 37
-OL,4,GVantaa Ducks 13  9  2  1  1 35-13 32
-OL,5,GSampo        12  8  0  1  3 26-15 25
+OL,4,GVantaa Ducks 14 10  2  1  1 38-13 35
+OL,5,GSampo        13  8  0  1  4 26-18 25
 OL,6,GJankko       13  7  1  1  4 26-22 24
-OL,7,GKiisto       11  5  3  1  2 27-17 22
+OL,7,GKiisto       12  5  3  1  3 27-20 22
 OL,8,GIsku         14  4  2  1  7 24-30 17
 OL,9,GP{Lu         13  2  2  4  5 23-31 14
-OL,10,GKuortane     13  4  0  2  7 18-29 14
-OL,11,GIsku-Veikot  11  2  2  0  7 14-26 10
-OL,12,GHuki JKL     14  2  2  0 10 17-34 10
-OL,13,GOsVa         11  2  1  2  6 16-26 10
+OL,10,GKuortane     14  4  0  2  8 18-32 14
+OL,11,GIsku-Veikot  12  3  2  0  7 17-26 13
+OL,12,GOsVa         12  3  1  2  6 19-26 13
+OL,13,GHuki JKL     14  2  2  0 10 17-34 10
 OL,14,GPuMa         11  3  0  1  7 14-26 10
 OL,15,K
 OL,16,FRunkosarjassa pelataan 22 kierrosta
@@ -33,9 +33,9 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 2/4
 OL,2,K
 OL,3,Bsu 20.12.
-OL,4,GOsVa         - Sampo        Fklo 14.00
-OL,5,GVantaa Ducks - Kiisto       Fklo 14.00
-OL,6,GIsku-Veikot  - Kuortane     Fklo 16.00
+OL,4,GOsVa         - Sampo        B3-0
+OL,5,GVantaa Ducks - Kiisto       B3-0
+OL,6,GIsku-Veikot  - Kuortane     B3-0
 OL,7,GJankko       - PuMa         Fklo 17.00
 OL,8,K
 OL,9,Bsu 3.1.2027
@@ -60,15 +60,15 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 3/4
 OL,2,K
 OL,3,GLP Viesti Ak 13  9  3  0  1 37-12 33
-OL,4,GLempo-Volley 12  7  2  2  1 32-15 27
-OL,5,GTsemppi-82   12  7  2  2  1 32-15 27
-OL,6,GPuMa HVA     10  4  5  0  1 28-16 22
-OL,7,GPyrint|      12  5  2  2  3 26-21 21
+OL,4,GLempo-Volley 13  8  2  2  1 35-15 30
+OL,5,GTsemppi-82   13  7  2  2  2 32-18 27
+OL,6,GPuMa HVA     11  5  5  0  1 31-17 25
+OL,7,GPyrint|      13  6  2  2  3 29-21 24
 OL,8,GIsku         12  4  2  3  3 24-22 19
-OL,9,GTuUL         11  5  1  0  5 22-19 17
+OL,9,GTuUL         12  5  1  0  6 23-22 17
 OL,10,GLP Vampula   12  3  1  2  6 17-27 13
 OL,11,GNJ Akatemia  11  3  0  4  4 17-26 13
-OL,12,GPuWo         12  2  0  2  8 11-31  8
+OL,12,GPuWo         13  2  0  2  9 11-34  8
 OL,13,GEr{          12  2  0  1  9 12-30  7
 OL,14,GJoen Juju    11  1  0  0 10  7-31  3
 OL,15,K
@@ -87,9 +87,9 @@ CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 4/4
 OL,2,K
 OL,3,Bsu 20.12.
-OL,4,GPuMa HVA     - TuUL         Fklo 14.00
-OL,5,GPuWo         - Lempo-Volley Fklo 15.00
-OL,6,GTsemppi-82   - Pyrint|      Fklo 15.00
+OL,4,GPuMa HVA     - TuUL         B3-1
+OL,5,GPuWo         - Lempo-Volley B0-3
+OL,6,GTsemppi-82   - Pyrint|      B0-3
 OL,7,GNJ Akatemia  - LP Viesti Ak Fklo 16.00
 OL,8,K
 OL,9,Bla 2.1.2027

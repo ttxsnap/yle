@@ -1,163 +1,30 @@
 DE,Yle TV1 HD
-PN,22201
-SC,0001
+PN,22200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 1/6
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 20.12.   1/1
 OL,2,T#######################################
-OL,3, HPK     - HIFK    B   2-3 (1-0,0-3,1-0)
+OL,3, Jokerit - SaiPa   B   4-7 (1-3,1-0,2-4)
 OL,4,K
-OL,5,B08.30B1-0 Tedenby (Andzans)
-OL,6,F20.58F1-1 Ranta (Sinivuori,Huuhtanen)
-OL,7,F23.59F1-2 Huuhtanen (Pakarinen,Nemecek)
-OL,8,F27.44F1-3 Sinivuori (Marleau,N{ssen)
-OL,9,B56.04B2-3 Krastenbergs (Nychuk,Tede) im
-OL,10,K
-OL,11,GMaalivahdit       Yleis|{: 3970
-OL,12,BSaarinen           7+ 6+ 3 = 16
-OL,13,FAlnefelt          10+ 1+ 9 = 20
-OL,14,K
-OL,15,K
+OL,5,F04.41F0-1 Fridrich (Emanuelsson,Air) yv
+OL,6,F11.09F0-2 Tauslahti (Kramer,Hokkanen)
+OL,7,B12.03B1-2 Kallio (Juolevi,Pulli)
+OL,8,F16.47F1-3 Siikanen (Perttu,Intonen) yv
+OL,9,B34.50B2-3 Rask (H{nnik{inen,Nikkanen)
+OL,10,F48.15F2-4 Salminen (Perttu,Zezelj)
+OL,11,B48.29B3-4 Pulli (Nikkanen)
+OL,12,F50.16F3-5 Siikanen (Perttu,Palmu) yv
+OL,13,B54.46B4-5 Forslund (Curry)
+OL,14,F55.47F4-6 Intonen (Airola,Fridrich) yv
+OL,15,F57.27F4-7 Klintrup (Trejbal) av
 OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,17,GMaalivahdit       Yleis|{: 8239
+OL,18,BKarhunen           8+ 9+ 2 = 19
+OL,19,FPiiroinen          9+11+11 = 31
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,22202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 2/6
-OL,2,T#######################################
-OL,3, KalPa   - Tappara B   2-3 (0-1,2-2,0-0)
-OL,4,K
-OL,5,F04.12F0-1 Blichfeld (Rautiainen,Pul) yv
-OL,6,B21.51B1-1 Mononen (Kombe,Piitulainen)
-OL,7,F29.42F1-2 Rautiainen (A R{s{nen,Bli) yv
-OL,8,F31.39F1-3 A R{s{nen (I R{s{nen,Blichfe)
-OL,9,B39.26B2-3 Klemetti (Gallet,Kapanen)
-OL,10,K
-OL,11,GMaalivahdit       Yleis|{: 4075
-OL,12,BKorhonen           8+ 8+ 4 = 20
-OL,13,FHeljanko           6+ 8+13 = 27
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,22203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 3/6
-OL,2,T#######################################
-OL,3, KooKoo  - PelicansBvl 3-2 (1-0,0-1,1-1)
-OL,4,K
-OL,5,B04.40B1-0 Rooba (Pakaslahti,Meskanen)
-OL,6,F26.15F1-1 Fortier (H{m{l{inen,Hawel)
-OL,7,F41.33F1-2 Stapley (Fortier,Hawel)
-OL,8,B44.05B2-2 Rooba (Vuontisvaara,Berger)
-OL,9,E65.00B3-2 Rooba vl
-OL,10,K
-OL,11,GMaalivahdit       Yleis|{: 2853
-OL,12,BRandelin           2+ 8+ 5+ 4 = 19
-OL,13,FOlkinuora          1+ 8+ 9+ 0 = 18
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,22204
-SC,0004
-PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 4/6
-OL,2,T#######################################
-OL,3, Lukko   - Ilves   B   4-1 (0-1,2-0,2-0)
-OL,4,K
-OL,5,F04.17F0-1 Haatanen (Engberg,Niskanen)
-OL,6,B26.24B1-1 Beaucage (Sepp{l{) tv
-OL,7,B39.51B2-1 Al Saarela (Tuuva,Ruohoma) yv
-OL,8,B43.30B3-1 Robert (Al Saarela,An Saa) yv
-OL,9,B53.05B4-1 Robert (Haapanen,Ikonen)
-OL,10,K
-OL,11,GMaalivahdit       Yleis|{: 4067
-OL,12,BSalonen            5+ 3+ 4 = 12
-OL,13,FArmalis            5+ 5+ 6 = 16
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,22205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 5/6
-OL,2,T#######################################
-OL,3, Sport   - K{rp{t  Bvl 1-2 (0-0,0-0,1-1)
-OL,4,K
-OL,5,F41.54F0-1 Koivistoinen (Kylm{l{,Paaso)
-OL,6,B50.10B1-1 Grainger (Walther,Nieminen)
-OL,7,E65.00F1-2 Koivistoinen vl
-OL,8,K
-OL,9,GMaalivahdit       Yleis|{: 3921
-OL,10,BH{rk|nen           9+ 9+ 4+ 1 = 23
-OL,11,BOrtio              0+ 0+ 0 = 0
-OL,12,FRubin             15+10+12+ 2 = 39
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,22206
-SC,0006
-PS,8140
-CT,8,T
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 19.12. G 6/6
-OL,2,T#######################################
-OL,3, [ss{t   - K-Espoo B   1-3 (1-1,0-0,0-2)
-OL,4,K
-OL,5,B13.35B1-0 Juhola (Olofsson,Kostilai) sr
-OL,6,F14.36F1-1 V{is{nen rl
-OL,7,F47.03F1-2 Aronsson (Tuomaala,H{m{l{ine)
-OL,8,F58.13F1-3 Corcoran av
-OL,9,K
-OL,10,GMaalivahdit       Yleis|{: 3680
-OL,11,BTaponen            9+11+13 = 33
-OL,12,FRajaniemi         11+ 7+11 = 29
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

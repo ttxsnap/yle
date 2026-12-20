@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,32301
-SC,0001
+PN,32300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
+OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Sunnuntai 20.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 10.15GMeid{n maamme - V}rt land: L{nsi-
-OL,6,      GLappiBA
-OL,7, 10.45GPerjantai-dokkari: Meit{ h{vett{{
-OL,8,      Gkerj{t{BA
-OL,9, 10.55GTuhkimotarinoita: Py|r{tuolista
-OL,10,      GhuipulleETBA
-OL,11, 11.45GVarislintujen salatut el{m{tETBA
-OL,12, 12.35GKurkien {itiG(7)ETBA
-OL,13, 13.55GAkuutti: Pakkomielle seksiinG(12)
-OL,14,      ETBA
-OL,15, 14.25GOuto historiaG(12)ETBA
-OL,16, 15.15GAavetuntohetkiG(S)BA
-OL,17, 15.26GPuolanka pussy rally (S)G(S)ETBA
-OL,18, 15.31GSimo k{vi t{{ll{G(S)BA
-OL,19, 15.34GSuperstarG(7)ETBA
-OL,20, 15.49GPalkkap{iv{G(7)ETBA
-OL,21, 16.00GToivola - Land of HopeETBA
-OL,22,K
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Sunnuntai 20.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 16.50GToive-elokuva: Pitk{ kuuma kes{
-OL,6,      G(12)ETBA
-OL,7, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,8, 18.40GFlinkkil{ & Kellom{kiBA
-OL,9, 19.29GYle Uutiset 20.30ETFA
-OL,10, 19.45GUrheiluruutuFA
-OL,11, 20.00GToive-elokuva: Akseli ja Elina
-OL,12,      G(12)ETBA
-OL,13, 22.10GMuotihaasteETBA
-OL,14, 22.40GMuotihaasteETBA
-OL,15, 23.09GMoneylabETBA
-OL,16,K
-OL,17,K
+OL,5, 15.49GPalkkap{iv{G(7)ETBA
+OL,6, 16.00GToivola - Land of HopeETBA
+OL,7, 16.50GToive-elokuva: Pitk{ kuuma kes{
+OL,8,      G(12)ETBA
+OL,9, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,10, 18.40GFlinkkil{ & Kellom{kiBA
+OL,11, 19.29GYle Uutiset 20.30ETFA
+OL,12, 19.45GUrheiluruutuFA
+OL,13, 20.00GToive-elokuva: Akseli ja Elina
+OL,14,      G(12)ETBA
+OL,15, 22.10GMuotihaasteETBA
+OL,16, 22.40GMuotihaasteETBA
+OL,17, 23.09GMoneylabETBA
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

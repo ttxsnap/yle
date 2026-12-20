@@ -1,23 +1,105 @@
 DE,Yle TV1 HD
-PN,23900
-SC,0000
+PN,23901
+SC,0001
 PS,8140
-OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 1/4
 OL,2,K
-OL,3,Bklo 13.00
-OL,4,K
-OL,5,GHIFK          - OLS
-OL,6,K
-OL,7,Bklo 15.00
-OL,8,K
-OL,9,GKampparit     - Botnia
-OL,10,K
-OL,11,GNaruker{      - WP 35
+OL,3,GHIFK          - OLS          B14-2 (6-0
+OL,4,BAuvinen      12FValtanen N   49
+OL,5,BKivenjuuri   16FValtanen N rl66
+OL,6,BKivenjuuri   21F
+OL,7,BVuopio       28F
+OL,8,BOjanen       30F
+OL,9,BKivenjuuri   47F
+OL,10,BKivenjuuri   47F
+OL,11,BKivenjuuri   57F
+OL,12,BKivenjuuri   60F
+OL,13,BLaurent    rl69F
+OL,14,BPartanen     73F
+OL,15,BOjanen       86F
+OL,16,BPartanen     87F
+OL,17,BKivenjuuri   88F
+OL,18,K
+OL,19,GYleis|{: 104
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 2/4
+OL,2,K
+OL,3,GKampparit     - Botnia       B3-8 (0-5)
+OL,4,BKukkasniemi  50FLappi         9
+OL,5,BKokko O      62FPulkkinen    16
+OL,6,BToivanen     89FKumpuoja     27
+OL,7,B               FSchreck K    39
+OL,8,B               FPulkkinen    45
+OL,9,B               FNiska      rl61
+OL,10,B               FNiska        75
+OL,11,B               FAttenberg    86
+OL,12,K
+OL,13,GYleis|{: 204
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 3/4
+OL,2,K
+OL,3,GNaruker{      - WP 35        B14-2 (5-0
+OL,4,BKorhonen      9FMalinen      63
+OL,5,BM}rtensson   15FHolopainen   89
+OL,6,BKujansuu     19F
+OL,7,BRajala       25F
+OL,8,BKujansuu     33F
+OL,9,BKujansuu     48F
+OL,10,BHattunen     52F
+OL,11,BAaltonen J   55F
+OL,12,BArponen R    60F
+OL,13,BRajala       63F
+OL,14,BKujansuu     66F
+OL,15,BM}rtensson   68F
+OL,16,BPaukkonen    79F
+OL,17,BHattunen     83F
+OL,18,K
+OL,19,GYleis|{: 206
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 4/4
+OL,2,K
+OL,3,K
+OL,4,Bklo 16.00
+OL,5,K
+OL,6,GVeiter{       - Akilles      F4-1 (1-0)
+OL,7,BLiimatainen   1FTuhkanen   rl87
+OL,8,BLiimatainen  45F
+OL,9,BPeuhkuri J   59F
+OL,10,BHauska       89F
+OL,11,K
 OL,12,K
 OL,13,K
-OL,14,Bklo 16.00
+OL,14,K
 OL,15,K
-OL,16,GVeiter{       - Akilles
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +107,3 @@ OL,20,K
 OL,21,K
 OL,22,B             Taulukot s. 240
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

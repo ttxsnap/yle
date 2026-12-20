@@ -5,6 +5,33 @@ PS,8140
 CT,8,T
 OL,1,D]G              KENO             G 1/7
 OL,2,K
+OL,3,F         20.12.2026 KIERROS 51
+OL,4,K
+OL,5,BVoittonumerotFKunkkunumero
+OL,6,K
+OL,7,BP{iv{:
+OL,8,G 8,20,23,25,28,29,32,35,36,39,
+OL,9,G41,50,52,55,56,57,58,62,64,F69G
+OL,10,K
+OL,11,BIlta:
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,BMy|h{isilta:
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,B     Peliajat p{{ttyv{t joka p{iv{
+OL,20,B       klo 14.45, 20.45 ja 22.45
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+PN,47402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G              KENO             G 2/7
+OL,2,K
 OL,3,F         19.12.2026 KIERROS 51
 OL,4,K
 OL,5,BVoittonumerotFKunkkunumero
@@ -26,11 +53,11 @@ OL,20,B       klo 14.45, 20.45 ja 22.45
 OL,21,K
 OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit
-PN,47402
-SC,0002
+PN,47403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G              KENO             G 2/7
+OL,1,D]G              KENO             G 3/7
 OL,2,K
 OL,3,F         18.12.2026 KIERROS 51
 OL,4,K
@@ -47,33 +74,6 @@ OL,14,K
 OL,15,BMy|h{isilta:
 OL,16,G 6,12,16,17,22,24,25,32,34,37,
 OL,17,G40,43,48,58,59,61,63,F66G,68,70
-OL,18,K
-OL,19,B     Peliajat p{{ttyv{t joka p{iv{
-OL,20,B       klo 14.45, 20.45 ja 22.45
-OL,21,K
-OL,22,C   Tulokset s{hk|postiin osoitteesta
-OL,23,C       veikkaus.fi/tulosviestit
-PN,47403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G              KENO             G 3/7
-OL,2,K
-OL,3,F         17.12.2026 KIERROS 51
-OL,4,K
-OL,5,BVoittonumerotFKunkkunumero
-OL,6,K
-OL,7,BP{iv{:
-OL,8,G 1, 2, 7, 8,15,22,26,30,40,41,
-OL,9,G43,54,55,F59G,60,61,62,67,69,70
-OL,10,K
-OL,11,BIlta:
-OL,12,G 4, 7,11,12,16,17,19,22,F30G,31,
-OL,13,G36,40,46,51,54,56,58,59,60,69
-OL,14,K
-OL,15,BMy|h{isilta:
-OL,16,G 9,13,18,24,25,26,27,F28G,32,34,
-OL,17,G39,40,41,42,44,46,54,56,59,68
 OL,18,K
 OL,19,B     Peliajat p{{ttyv{t joka p{iv{
 OL,20,B       klo 14.45, 20.45 ja 22.45

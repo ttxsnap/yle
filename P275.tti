@@ -7,11 +7,11 @@ OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 1/4
 OL,2,K
 OL,3,Bklo 17.00
 OL,4,K
-OL,5,GRaPy          - LrNMKY
-OL,6,K
-OL,7,GHuima         - Pantterit
-OL,8,K
-OL,9,K
+OL,5,GRaPy          - LrNMKY     F    42-51
+OL,6,F(23-26, 19-25, 0-0)
+OL,7,K
+OL,8,GHuima         - Pantterit  F    51-47
+OL,9,F(23-25, 28-22)
 OL,10,K
 OL,11,K
 OL,12,K
@@ -34,8 +34,8 @@ OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 2/4
 OL,2,K
 OL,3,Bklo 17.00
 OL,4,K
-OL,5,GPeU-Basket    - KB Academy
-OL,6,K
+OL,5,GPeU-Basket    - KB Academy F    31-42
+OL,6,F(16-22, 15-20, 0-0)
 OL,7,K
 OL,8,K
 OL,9,K
@@ -59,25 +59,25 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 3/4
 OL,2,K
-OL,3,Bklo 13.00
-OL,4,K
-OL,5,GToPo II       - LePy
-OL,6,K
-OL,7,Bklo 14.00
+OL,3,GToPo II       - LePy       B    79-80
+OL,4,B(26-16, 16-16, 24-24, 13-24)
+OL,5,K
+OL,6,GHuima         - Pyrint| A  B    58-75
+OL,7,B(15-19, 11-20, 16-20, 16-16)
 OL,8,K
-OL,9,GHuima         - Pyrint| A
-OL,10,K
-OL,11,Bklo 15.30
-OL,12,K
-OL,13,GKataja        - BC Nokia II
-OL,14,K
-OL,15,Bklo 17.00
+OL,9,GKataja        - BC Nokia IIB    47-87
+OL,10,B(16-20, 8-24, 10-12, 13-31)
+OL,11,K
+OL,12,Bklo 17.00
+OL,13,K
+OL,14,GEBT II        - Honka II   F    51-26
+OL,15,F(23-20, 28-6, 0-0)
 OL,16,K
-OL,17,GEBT II        - Honka II
-OL,18,K
-OL,19,GHyPo          - Feeniks
-OL,20,K
-OL,21,GVilpas        - PeKa A
+OL,17,GHyPo          - Feeniks    F    41-36
+OL,18,F(19-17, 22-19)
+OL,19,K
+OL,20,GVilpas        - PeKa A     F    28-25
+OL,21,F(11-9, 17-16, 0-0)
 OL,22,K
 OL,23,K
 PN,27504
@@ -89,7 +89,7 @@ OL,2,K
 OL,3,K
 OL,4,Bklo 18.00
 OL,5,K
-OL,6,GTikS          - Kouvot
+OL,6,GTikS          - Kouvot     F
 OL,7,K
 OL,8,K
 OL,9,K

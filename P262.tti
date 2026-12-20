@@ -3,24 +3,24 @@ PN,26201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 1/2
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 1/3
 OL,2,K
-OL,3,GHawks   - Jymy   B   4-6 (1-2,1-1,2-3)
+OL,3,GOLS     - TPS    B   4-6 (1-2,1-3,2-1)
 OL,4,K
-OL,5,B 3:14 1-0 Mustonen (Junnilainen)
-OL,6,F 3:47 1-1 Karppanen (Lepp{niemi)
-OL,7,F 5:02 1-2 Ihala (Puntanen)
-OL,8,B34:16 2-2 Kuisma (Junnilainen)
-OL,9,F36:43 2-3 Lehtonen (Puntanen)
-OL,10,F46:21 2-4 Koitto (Lehtonen)
-OL,11,F50:28 2-5 Karppanen (Engman)
-OL,12,B51:42 3-5 Kataja-Rahko (Skand)
-OL,13,B57:58 4-5 Pohjanmaa (Huolman)  IM
-OL,14,F58:23 4-6 Karppanen (Engman)
+OL,5,F10:21 0-1 Koskinen Ju (Jalo) AV
+OL,6,F13:14 0-2 Koskinen Jo (Eklund)
+OL,7,B18:12 1-2 Lukkari O
+OL,8,F28:44 1-3 Koivisto
+OL,9,F29:04 1-4 Haataja (Jalo)
+OL,10,F32:54 1-5 Eklund (Paajanen)
+OL,11,B34:55 2-5 V{nttil{ (Gebremedhin)
+OL,12,B47:49 3-5 Karvonen V (Hyv{rinen)
+OL,13,B50:43 4-5 H{nninen (Hyv{rinen)
+OL,14,F57:09 4-6 Viitikka
 OL,15,K
-OL,16,GMaalivahdit       Yleis|{: 126
-OL,17,BWuorenjuuri          7+ 1+ 7 = 15
-OL,18,FSassi                9+ 6+13 = 28
+OL,16,GMaalivahdit       Yleis|{: 602
+OL,17,BPanuma               3+ 3+ 5 = 11
+OL,18,FKuisma               4+ 1+ 5 = 10
 OL,19,K
 OL,20,K
 OL,21,K
@@ -30,24 +30,51 @@ PN,26202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 2/2
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 2/3
 OL,2,K
-OL,3,GO2-JKL  - TPS    B   4-6 (1-2,3-0,0-4)
+OL,3,GOilers  - O2-JKL 53:41 10-5
 OL,4,K
-OL,5,B 0:29 1-0 Knuuti A (Knuuti M)
-OL,6,F 5:42 1-1 Kulmala (Molkka) YV
-OL,7,F11:03 1-2 Paajanen (Viitikka)
-OL,8,B28:33 2-2 Knuuti M (Vaajala)
-OL,9,B32:30 3-2 Siekkinen K (Gr|nfors)
-OL,10,B38:47 4-2 Markkanen (Niemel{)
-OL,11,F53:16 4-3 Haataja (Jalo)
-OL,12,F57:09 4-4 Jalo (Molkka) YV
-OL,13,F57:17 4-5 Eklund
-OL,14,F59:51 4-6 Eklund (Paajanen)  TM
+OL,5,F 0:25 0-1 Vaajala (Markkanen)
+OL,6,B 1:09 1-1 Astala (Pekari)
+OL,7,F 1:44 1-2 Paananen (Haapala)
+OL,8,B 2:24 2-2 Jokela (Salmi)
+OL,9,B 3:18 3-2 Pekari (M{kinen)
+OL,10,B13:05 4-2 Auvinen (Jokela)
+OL,11,B17:16 5-2 Astala (M{kinen)
+OL,12,B22:44 6-2 Laiti (Eloluoto)
+OL,13,F30:34 6-3 Knuuti A (Vaajala)
+OL,14,F33:19 6-4 Niemel{ (Vaajala)
+OL,15,B39:58 7-4 Auvinen (Salmi)
+OL,16,B40:52 8-4 Salmi (Auvinen)
+OL,17,F42:01 8-5 Vaajala (Paananen)
+OL,18,B42:43 9-5 Sorvali (M{kinen)
+OL,19,B44:09 10-5 Eloluoto
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,26203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 3/3
+OL,2,K
+OL,3,GKrP     - Indians 40:00 3-3
+OL,4,K
+OL,5,B 8:55 1-0 Laakso (Zubek)
+OL,6,B10:00 2-0 Kilpel{inen (Arkkila)
+OL,7,F11:26 2-1 Junnila (Roimela)
+OL,8,F12:33 2-2 Rauhala (Niemel{) TV
+OL,9,F21:56 2-3 Eini| (Niemel{)
+OL,10,B34:09 3-3 Simonen (Vaarala)
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
-OL,16,GMaalivahdit       Yleis|{: 425
-OL,17,BAaltokallio          3+ 5+ 6 = 14
-OL,18,FKuisma               6+ 3+ 2 = 11
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

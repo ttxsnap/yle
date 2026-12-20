@@ -3,7 +3,34 @@ PN,51201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     LAUANTAI   G 1/5
+OL,1,D]GPohjois-Karjala     SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BJoensuun kaupunki oli laittamassa
+OL,4,Bhiihtolatua kuntoon, kun joku tuli ja
+OL,5,Bt{rveli ty|n m|nkij{ll{
+OL,6,GM|nkij{n vierailu vaikeuttaa
+OL,7,GLykynlammelle viev{n hiihtoladun
+OL,8,Gtekemist{. Joensuun kaupungin mukaan
+OL,9,Gtoiminta viiv{stytt{{ huomattavasti
+OL,10,Glatujen avaamista.
+OL,11,FM|nkij{n luvaton vierailu hiihtoladulla
+OL,12,Fvaikeuttaa ladun avaamista
+OL,13,FLykynlammella. Joensuun kaupungin
+OL,14,Fliikuntapalvelut tiedotti asiasta
+OL,15,Fviikonloppuna.
+OL,16,GJoku on ajanut m|nkij{ll{ Lykynlammelle
+OL,17,Gviev{ll{ hiihtoladulla, jonka kaupunki
+OL,18,Goli jo ehtinyt pohjustaa. Ladulle on
+OL,19,Gnoussut multaa ja kivi{.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Karjala     LAUANTAI   G 2/5
 OL,2,K
 OL,3,BLastenkirjojen lainausm{{rien kasvu
 OL,4,Bjatkuu - "Muakaan ei alussa
@@ -27,11 +54,11 @@ OL,21,FSuomen yleisten kirjastojen
 OL,22,Ftilastoista.
 OL,23,K
 OL,26,@lDDHOhJO]mdISO]
-PN,51202
-SC,0002
+PN,51203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 2/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BAnalyysi: Suomessa saa tunnustamalla
 OL,4,Banteeksi jopa j{rjest{ytyneeseen
@@ -54,11 +81,11 @@ OL,20,Frahanpesusta ja t|rke{st{ petoksesta.
 OL,21,FTuomitut ovat p{{tekij|it{ laajassa
 OL,22,Ftalousrikosten kokonaisuudessa, jonka
 OL,23,Fpoliisi on nimennyt Case Crookiksi.
-PN,51203
-SC,0003
+PN,51204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKokenut rikostutkija selvitti suuren
 OL,4,Bpetosvyyhdin ja kritisoi nyt
@@ -82,11 +109,11 @@ OL,21,Fmaksimituomiot ovat suhteellisen pieni{
 OL,22,Fja rikoshy|ty suuri, se ruokkii
 OL,23,Fymp{rist|{ rikollisille.
 OL,26,@mDHPO]nDEJO]zd@AOh
-PN,51204
-SC,0004
+PN,51205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 4/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 5/5
 OL,2,K
 OL,3,BJoensuun kaupunki ja poliisi haluavat
 OL,4,Bpuuttua nuorten rasistiseen puheeseen
@@ -109,31 +136,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 5/5
-OL,2,K
-OL,3,BOnko pellillinen "laiskan piirakkaa"
-OL,4,Bkarjalanpiirakka? Asiantuntija Anni
-OL,5,BKorhonen antaa selv{n vastauksen
-OL,6,GVerkossa levi{{ ohje, jossa
-OL,7,Gkarjalanpiirakan aineksista tehd{{n
-OL,8,Gpellin kokoinen piirakka. Se ei ole
-OL,9,Gkarjalanpiirakka, muistuttaa
-OL,10,Gperinneleipuri.
-OL,11,FTehd{{n heti asia selv{ksi: somehitiksi
-OL,12,Fmuodostunut uunipellin kokoinen
-OL,13,Fpiirakka ei ole karjalanpiirakka.
-OL,14,GT{ll{ arviolla on painoarvoa, sill{ sen
-OL,15,Gsanoo em{nt{ Anni Korhonen Valtimolta,
-OL,16,GYl{-Karjalasta. Korhonen on maa- ja
-OL,17,Gkotitalousnaisten j{sen. Yhdistys haki
-OL,18,Gkarjalanpiirakalle EU:n aidon,
-OL,19,Gperinteisen tuotteen nimisuojan. Se
-OL,20,Gm{{ritt{{, mit{ saa myyd{
-OL,21,Gkarjalanpiirakkana.
-OL,22,K
-OL,23,K
-OL,26,@kDIRO]dO]

@@ -17,33 +17,6 @@ OL,11,      G(7)BA
 OL,12, 14.00GSchjerfbeck New YorkissaETBA
 OL,13, 15.00GLa Promesa - Salaisuuksien
 OL,14,      Gkartano (12)G(7)FA
-OL,15,G       12.00 Suomalainen menestysresept
-OL,16,G 4    B11.30 Tapahtui Vegasissa (12)
-OL,17,G       13.35 Tulossa elokuvateattereihi
-OL,18,G SUB  B11.30 Jarkko Tammisen maailma
-OL,19,G       12.00 Jay Lenon autotalli
-OL,20,G Jim  B11.00 Alaskan j{{lentokentt{
-OL,21,G       12.00 Alaskan j{{lentokentt{
-OL,22,G Ava  B11.15 Kartanoiden kunnostajat
-OL,23,G       12.10 Kartanoiden kunnostajat
-PN,31702
-SC,0001
-PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
-OL,2,C]A    Fem  A]C   Tiistai 22.12.
-OL,3,S##########^Q###########################
-OL,4, 07.57GBUU-klubbenFA
-OL,5, 08.18GLumiunelmiaG(S)
-OL,6, 08.32GTareq Taylorin ruokamatkaBA
-OL,7, 09.01GEfter NioFA
-OL,8, 10.00GUnelmamatka
-OL,9, 11.00GVihdoinkin joulu Str|ms|ss{BA
-OL,10, 12.00GKino: Hayao Miyazaki ja haikara
-OL,11,      G(7)BA
-OL,12, 14.00GSchjerfbeck New YorkissaETBA
-OL,13, 15.00GLa Promesa - Salaisuuksien
-OL,14,      Gkartano (12)G(7)FA
 OL,15, 15.55GKoti-ik{v{G(7)BA
 OL,16, 16.50GLoynesG(7)BA
 OL,17, 17.20GTuhat sanaa lumelleG(S)BA
@@ -53,7 +26,7 @@ OL,20, 18.00GBUU-klubbenFA
 OL,21, 18.19GKl|suksen joulukalenteriG(S)BA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,31703
+PN,31702
 SC,0002
 PS,8140
 CT,8,T

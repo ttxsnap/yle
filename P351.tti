@@ -1,90 +1,38 @@
 DE,Yle TV1 HD
 PN,35101
+SC,0000
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.10 Pikkukaupungin poliisiA(12)
+OL,5,GKausi 2, 10/10. Myrkyllinen kimppu.
+OL,6,GVarakas Doug Bodanski l|ytyy kuolleena
+OL,7,Gkotonaan, ja aluksi kuolema n{ytt{{
+OL,8,Golevan tapaturmainen putoaminen
+OL,9,Gportaissa. Pian Karl tiimins{
+OL,10,Gkanssa l|yt{{ todisteita, jotka
+OL,11,Gyhdist{v{t tapauksen er{isiin muihin
+OL,12,Gmurhiin.  Karl varoittaa Cassandraa
+OL,13,Gpysym{{n poissa tapauksen tutkimisesta,
+OL,14,Gmutta onnistuuko t{m{ siin{? (U)
+OL,15,A---------------------------------------
+OL,16,BKlo 17.56 Str|ms|n joulukalenteri
+OL,17,GArjen hy|rin{ unohtuu, kun mukissa
+OL,18,Gjoulu maistuu.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35102
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 11.15 Tuhkimotarinoita:
-OL,5,BPy|r{tuolista huipulleET
-OL,6,G15-vuotiaana halvaantuneen Ullan,
-OL,7,Gtuoreen ratamoottoripy|r{ilyn
-OL,8,Gmaailmanmestarin uskomaton tarina
-OL,9,Gp{rj{{misest{, tahdosta ja sisusta.
-OL,10,GMiten Ulla suhtautuu Outi Brouxin ja
-OL,11,Gparalympiamitalisti Henry Mannin
-OL,12,Gehdotukseen? (U)
-OL,13,A---------------------------------------
-OL,14,BKlo 12.05 Tuntematon perillinen
-OL,15,GKausi 5, 6/6. Bj{rsj|lag}rdin t{ti
-OL,16,GPrysselius. Christine W{rava oli
-OL,17,Gtunnettu hahmo kyl{ss{{n. Kukaan ei
-OL,18,Gkuitenkaan tied{, ovatko h{nen
-OL,19,Gperillisens{ Virossa vai It{vallassa.
-OL,20,GTapaus "Budapestin varjo" saadaan
-OL,21,Gp{{t|kseen.
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.05 Unelmakoti
-OL,5,GKausi 13, 4/11. 30 neli|n kartano. Sara
-OL,6,Gja William haaveilevat kartanosta!
-OL,7,GMutta koska heid{n talonsa t{ytyy olla
-OL,8,Gsiirrett{viss{, jos he saavat t|it{
-OL,9,Gtoisaalta, heid{n on tyydytt{v{ 30
-OL,10,Gneli|metriin.
-OL,11,A---------------------------------------
-OL,12,BKlo 14.05 Akuutti: Pakkomielle seksiin
-OL,13,A(12)ET
-OL,14,GMichael Fjellstr|m vet{ytyi pornon
-OL,15,Gmaailmaan, Janne J{{skel{inen etsi
-OL,16,Gseksuaalisia kohtaamisia. [{ness{ ovat
-OL,17,Gitse addiktit, l{heiset ja terapeutit.
-OL,18,GHe kertovat seksi- ja pornoriippuvuuden
-OL,19,Gseurauksista ja toipumisesta.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.40 Outo historiaA(12)ET
-OL,5,G8/8. Onko meit{ kusetettu? Mit{p{ jos
-OL,6,Gse, mit{ luulit tiet{v{si Suomen
-OL,7,Ghistoriasta ei olekaan totta?
-OL,8,GMannerheim sensuroi valokuvia. Simo
-OL,9,GH{yh{st{ rakennettiin myytti.
-OL,10,GK{hvellettiink| L|nnrotin perint|?
-OL,11,A---------------------------------------
-OL,12,BKlo 15.30 Toivola - Land of HopeET
-OL,13,GUSA:ssa, Pohjois-Michiganissa sijaitsee
-OL,14,GToivolan kyl{. Martin Johnson
-OL,15,Gyst{vineen on osoitus siit{, ett{
-OL,16,Gsuomalaisuus ei l{hde toisen ja
-OL,17,Gkolmannen polven suomalaisista
-OL,18,Gkulumallakaan. O: Erkki M{{tt{nen.
-OL,19,G(2007)(U)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35104
-SC,0004
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.19 Villen keitti| 30 minuutissa
@@ -107,11 +55,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35105
-SC,0005
+PN,35103
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.10 Pikkukaupungin poliisiA(12)

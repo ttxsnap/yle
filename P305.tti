@@ -3,36 +3,9 @@ PN,30501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/3
+OL,1,C]AYle TeemaA]                    G 1/2
 OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
 OL,3,S##########^Q###########################
-OL,4, 10.03GKauppakaupunkien aarteitaBAC>359
-OL,5, 11.02GPakkotangoC>359
-OL,6, 11.31GTaivaallista menoa: Sis{inen
-OL,7,      GkompassiBAC>359
-OL,8, 12.00GToive-elokuva: Pitk{ kuuma kes{
-OL,9,      G(12)ETBAC>358 &359
-OL,10, 13.36GRSO esitt{{: 100 toive-elokuvaaBA
-OL,11,      C>359
-OL,12, 13.42GAir Horse OneG(S)BAC>359
-OL,13, 14.03GPalkkap{iv{G(7)ETBAC>359
-OL,14, 14.13GFantastisen koneen kuolemaG(7)BA
-OL,15,      C>359
-OL,16, 14.29GSuperstarG(7)ETBAC>359
-OL,17, 14.44GSimo k{vi t{{ll{G(S)BAC>359
-OL,18, 14.47GPuolanka pussy rally (S)G(S)ETBA
-OL,19,      C>359
-OL,20, 14.52GAavetuntohetkiG(S)BAC>359
-OL,21, 15.03GLoynesG(7)BAC>359
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/3
-OL,2,B]D    Fem  G]D   Sunnuntai 20.12.
-OL,3,R##########^W###########################
 OL,4, 15.30GKino Klassikko: VaihtokaupatG(7)
 OL,5,      BAC>358 &359
 OL,6, 17.25GJuuret lumessaBAC>359
@@ -50,16 +23,16 @@ OL,17, 19.39GSportnyttFA
 OL,18, 19.48GSportlivBA
 OL,19, 20.00GP} sp}retBAC>360
 OL,20, 21.00GIs{viikonloputG(7)BAC>360
-OL,21, 21.46GValokuvaajan sielunmessuG(12)BA
-OL,22,      C>360
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
-PN,30503
-SC,0003
+OL,21,K
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30502
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]AYle TeemaA]                    G 3/3
-OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
-OL,3,S##########^Q###########################
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Sunnuntai 20.12.
+OL,3,R##########^W###########################
 OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
 OL,5, 19.39GSportnyttFA
 OL,6, 19.48GSportlivBA
@@ -79,4 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]C    TV-ohjelmien hakemisto s.C300
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317

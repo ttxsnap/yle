@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G19 NY Ranger - Nashville     1-5  45,69
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G22 O2 Jyv{skyl{ - TPS        4-6  30,98
@@ -44,11 +44,11 @@ OL,11,G12 Barcelona - Real Soci     3-0  10,86
 OL,12,G25 Edmonton - Utah           2-2  14,47
 OL,13,G26 Winnipeg - Dallas         4-2  25,94
 OL,14,G27 DEN Nugge - LA Lakers 106-114 1873,0
-OL,15,K
-OL,16,CMONIVETO
-OL,17,G 9 Minnesota - Anaheim       3-2
-OL,18,G   Colorado - Carolina       3-3
-OL,19,G   1. voittoluokka               199,66
+OL,15,G 1 K-Espoo N - Kuortan.N     4-1  10,13
+OL,16,G13 Fiorentina - Bologna      1-3  34,11
+OL,17,G 4 Jokerit - SaiPa           4-7 214,37
+OL,18,G 6 OLS - TPS                 4-6  27,87
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,7 +57,7 @@ PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/10
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G10 Brentford - Newcast.U     1-4
@@ -84,7 +84,7 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/10
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 3 Edmonton - Utah           2-2
@@ -111,7 +111,7 @@ PN,48805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/10
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -138,7 +138,7 @@ PN,48806
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/10
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 1 Puoliaika/lopputulos
@@ -165,7 +165,7 @@ PN,48807
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/10
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Otteluiden maalim{{r{t
@@ -178,21 +178,48 @@ OL,10,G   C: 5 5 maalia
 OL,11,G   Poissa: -
 OL,12,K
 OL,13,CSUPERTRIPLA
-OL,14,G 1 Yhdistetty, naiset - Ramsau
+OL,14,G 1 Hiihto, Miehet 20 km(P) yhteisl{ht|
 OL,15,G   1: Voittaja
 OL,16,G   2: 2. sija
 OL,17,G   3: 3. sija
-OL,18,G   1: 4 Armbruster Nathalie      277.41
-OL,19,G   2: 3 Geraghty-Moat Tara
-OL,20,G   3: 1 Hagen Ida Marie
-OL,21,G   Poissa: 6
+OL,18,G   1: 2 Valnes Erik              688.69
+OL,19,G   2: 12 Michelsen Even Solem
+OL,20,G   3: 15 Vika Jonas
+OL,21,G   Poissa: -
 OL,22,K
 OL,23,K
 PN,48808
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/10
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 2 M{kihyppy naiset - Engelberg
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 4 Ito Yuki                 184.41
+OL,9,G   2: 3 Prevc Nika
+OL,10,G   3: 1 Maruyama Nozomi
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 1 Yhdistetty, naiset - Ramsau
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   1: 4 Armbruster Nathalie      277.41
+OL,18,G   2: 3 Geraghty-Moat Tara
+OL,19,G   3: 1 Hagen Ida Marie
+OL,20,G   Poissa: 6
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/10
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 4 M{kihyppy naiset - Engelberg
@@ -215,11 +242,11 @@ OL,20,G   Poissa: 9
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48809
-SC,0009
+PN,48810
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G10/10
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 5 M{kihyppy miehet - Engelberg
