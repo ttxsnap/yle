@@ -3,81 +3,54 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/3
+OL,1,B]DYle TeemaG]                    D 1/2
 OL,2,B]D    Fem  G]D   M}ndag 21.12.
 OL,3,R##########^W###########################
-OL,4, 16.00GSchjerfbeck i New YorkBAC>775
-OL,5, 17.00GRuby och |nskebrunnenG(7)BAC>775
-OL,6, 17.42GStr|ms| julkalenderBAC>775
-OL,7, 17.45GLivet - ber{ttelser fr}n
-OL,8,      GSvenskfinlandETBA
-OL,9, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,10, 18.00GBUU-klubbenETBA
-OL,11, 18.20GKl|sus julkalenderG(S)ETBA
-OL,12, 18.25GSandstrandenG(S)ETBAC>776
-OL,13, 18.30GTidsresan 2G(7)ETBA
-OL,14, 19.00GLokal-TV LandETBAC>776
-OL,15, 19.21GSvenskfinland runtETBA
-OL,16, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,17, 19.45GGranenG(7)BAC>776
-OL,18, 20.00GJulkonsert med Lyran och Akademen
-OL,19,      G2025ETC>776
-OL,20, 21.00GEfter NioETFAC>776
-OL,21, 22.00GStill BreathingG(12)BAC>776
-OL,22, 22.50GSolsidanG(S)ETC>776
+OL,4, 22.50GSolsidanG(S)ETBAC>776
+OL,5, 23.12GSolsidanG(S)ETC>776
+OL,6,K
+OL,7,     B  Tisdag 22.12.B
+OL,8, 07.57GBUU-klubbenETFA
+OL,9, 08.18GSn|dr|mmarG(S)ET
+OL,10, 08.32GTareq Taylors matresaETBA
+OL,11, 09.01GEfter NioETBA
+OL,12, 10.00GDr|mresan
+OL,13, 11.00G[ntligen jul p} Str|ms|ETBA
+OL,14, 12.00GKino: Hayao Miyazaki och h{gern
+OL,15,      G(7)BA
+OL,16, 14.00GSchjerfbeck i New YorkBA
+OL,17, 15.00GLa Promesa - hemligheternas
+OL,18,      Gherrg}rdG(7)BA
+OL,19, 15.55GHeml{ngtanG(7)BA
+OL,20, 16.50GLoynesG(7)BA
+OL,21, 17.20G1 000 ord f|r sn|G(S)BA
+OL,22, 17.51GStr|ms| julkalenderFA
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/3
-OL,2,B]D    Fem  G]D   M}ndag 21.12.
-OL,3,R##########^W###########################
-OL,4, 23.12GSolsidanG(S)ETBAC>776
-OL,5,K
-OL,6,     B  Tisdag 22.12.B
-OL,7, 07.57GBUU-klubbenETFA
-OL,8, 08.18GSn|dr|mmarG(S)ET
-OL,9, 08.32GTareq Taylors matresaETBA
-OL,10, 09.01GEfter NioETFA
-OL,11, 10.00GDr|mresan
-OL,12, 11.00G[ntligen jul p} Str|ms|ETBA
-OL,13, 12.00GKino: Hayao Miyazaki och h{gern
-OL,14,      G(7)BA
-OL,15, 14.00GSchjerfbeck i New YorkBA
-OL,16, 15.00GLa Promesa - hemligheternas
-OL,17,      Gherrg}rdG(7)BA
-OL,18, 15.55GHeml{ngtanG(7)BA
-OL,19, 16.50GLoynesG(7)BA
-OL,20, 17.20G1 000 ord f|r sn|G(S)BA
-OL,21, 17.51GStr|ms| julkalenderFA
-OL,22, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,23,B]D    NyheterD700
-PN,77403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 3/3
+OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Tisdag 22.12.
 OL,3,R##########^W###########################
-OL,4, 18.00GBUU-klubbenETFA
-OL,5, 18.19GKl|sus julkalenderG(S)ETBA
-OL,6, 18.24GSandstrandenG(S)ETBA
-OL,7, 18.30GTidsresan 2G(7)ETFA
-OL,8, 19.00GAndarnas rikeETBA
-OL,9, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,10, 19.45GPianolektionG(7)ETBA
-OL,11, 20.00GMakari - Sicilianska
-OL,12,      GmordmysterierG(7)BA
-OL,13, 21.00GSjung f|r mig Arja!BA
-OL,14, 22.40G\nskefilm: Rare ExportsG(12)
-OL,15,K
-OL,16,     B  Onsdag 23.12.B
-OL,17, 00.00GNy film: UnderdogG(7)BA
-OL,18,K
+OL,4, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,5, 18.00GBUU-klubbenETFA
+OL,6, 18.19GKl|sus julkalenderG(S)ETBA
+OL,7, 18.24GSandstrandenG(S)ETBA
+OL,8, 18.30GTidsresan 2G(7)ETFA
+OL,9, 19.00GAndarnas rikeETBA
+OL,10, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,11, 19.45GPianolektionG(7)ETBA
+OL,12, 20.00GMakari - Sicilianska
+OL,13,      GmordmysterierG(7)BA
+OL,14, 21.00GSjung f|r mig Arja!BA
+OL,15, 22.40G\nskefilm: Rare ExportsG(12)
+OL,16,K
+OL,17,     B  Onsdag 23.12.B
+OL,18, 00.00GNy film: UnderdogG(7)BA
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D    NyheterD700
-OL,26,@sDDHqp
+OL,26,@tDDHqp

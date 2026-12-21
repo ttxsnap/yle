@@ -5,16 +5,42 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/5
 OL,3,  Fpvm      klo rata
-OL,4,ma 21.12. 18:07 Jokimaa (03)
-OL,5,          14:55 Deauville (79)
-OL,6,          17:32 Cagnes-Sur- (77)
-OL,7,          17:32 Cagnes sur  (47)
-OL,8,          19:37 Santiago (84)
-OL,9,          19:20 F{rjestad (51)F  Toto64
-OL,10,          19:55 Forus (67)F      Toto65
-OL,11,          12:51 Argentan (76)
-OL,12,          12:05 Casablanca (78)
-OL,13,          13:20 ]by (55)B        Toto5
+OL,4,ti 22.12. 18:07 Jyv{skyl{ (08)B  Toto5
+OL,5,          14:55 Vincennes ( (79)
+OL,6,          14:55 Vincennes (47)
+OL,7,          12:51 Pau (76)
+OL,8,          17:32 Pornichet (77)
+OL,9,          12:10 Son Pardo (78)
+OL,10,          19:37 Mons (84)
+OL,11,          19:20 J{gersro (51)F   Toto64
+OL,12,          13:20 Bergs}ker (55)B  Toto5
+OL,13,          20:00 Bjerke (64)
+OL,14,ke 23.12. 18:07 Teivo (02)F      Toto75
+OL,15,          19:30 Bolln{s (50)F    Toto75
+OL,16,          13:20 Axevalla (55)B   Toto5
+OL,17,          17:30 Jarlsberg (67)F  Toto65
+OL,18,to 24.12. 12:00 Skive (61)F      Toto64
+OL,19,pe 25.12. 14:30 Um}ker (50)F     Toto75
+OL,20,la 26.12. 13:00 Vermo (01)F      Toto75
+OL,21,          14:30 Solvalla (50)F   Toto75
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]MGV{listartit Jyv{skyl{(08)22.12G 2/5
+OL,3,F3. l{ht|
+OL,4,  10 Ariel         Ku19.12. 18,4   7 211
+OL,5,F5. l{ht|
+OL,6,   3 Tootsie Lane  Tk18.12.     ahpl  67
+OL,7,   4 Don't Be Shy  Tk18.12. 18,2a  8 153
+OL,8,   6 Ready To Race Ku19.12. 14,0a  4  79
+OL,9,F6. l{ht|
+OL,10,   1 Stonecapes Un H 16.12. 15,8a  6 293
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,48 +51,22 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]MGV{listartit Jokimaa (03) 21.12G 2/5
-OL,3,F2. l{ht|
-OL,4,   1 Mimas         T 15.12. 35,0   1  91
-OL,5,   9 Kulkurin [ss{ T 15.12. 40,9   8 628
-OL,6,   9 Kulkurin [ss{ Tk18.12. 41,1x  8 246
-OL,7,F3. l{ht|
-OL,8,   6 Duo De La Vie H 16.12. 18,1a  1  33
-OL,9,   7 Sisu Sun      H 16.12. 16,5a  3  98
-OL,10,F4. l{ht|
-OL,11,   1 BWT J Sonofan T 15.12. 18,2a  9  57
-OL,12,F5. l{ht|
-OL,13,   7 Velshede      Tk18.12. 18,0a  6  66
-OL,14,F6. l{ht|
-OL,15,   3 Brutal Match  H 16.12. 15,7a  5 402
-OL,16,   9 Birchwood Bea Tk18.12. 16,5a  1  12
-OL,17,F7. l{ht|
-OL,18,   9 Vahvistus     H 16.12. 28,8a  7 262
-OL,19,  14 Midas         H 16.12. 28,7a  5 343
-OL,20,  16 Aron Fritz    H 16.12. 29,3a  9 518
-OL,21,K
-OL,22,K
-OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Jokimaa (03) 21.12G 3/5
-OL,3,F8. l{ht|
-OL,4,   1 Premi{r Tooma T 15.12. 13,8a  4 374
-OL,5,  12 Royal Luca    T 15.12. 13,1a  2  39
-OL,6,F9. l{ht|
-OL,7,   2 Mitch Match   Tk18.12. 16,6a  1  19
-OL,8,K
-OL,9,FRata:GHYVA_TALVIRATA
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
+OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 3/5
+OL,3,F4.l{ht| T5-1       F5.l{ht| T5-2
+OL,4, Kylm{veriset        L{mminveriset
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Tuikun T{hti     G1 Benzema
+OL,7, G2 Ikuinen Vappu    G2 Ms Fiery
+OL,8, G3 Tuhti-Patruuna   G3 Tootsie Lane
+OL,9, G4 Sonipes          G4 Don't Be Shy
+OL,10, G5 Patun Kunkku     G5 Instant Valley
+OL,11, G6 Boscon Jupiter   G6 Ready To Race
+OL,12, G7 Cantriina        G7 Love Windysine
+OL,13, G8 Hetken Onni
 OL,14,K
 OL,15,K
 OL,16,K
@@ -81,48 +81,48 @@ PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 21.12G 4/5
-OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
-OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2140 m     Tasoitusajo 2140 m
-OL,6, G1 King of Dreams   G1 Kirassi
-OL,7, G2 Napoleon Fortis  G2 Pilehile
-OL,8, G3 Brutal Match     G3 Calviiri
-OL,9, G4 Revenge Vici     G4 Kes{-Kohu
-OL,10, G5 Grainfield Canno G5 Oiva Veikko
-OL,11, G6 Tropic Thunder   G6 Lemmen Sisu
-OL,12, G7 Maleficent River G7 Tervatar
-OL,13, G8 Heartbreaker     G8 Novan Varjolilja
-OL,14, G9 Birchwood Beast  G9 Vahvistus  F2160
-OL,15,                    G10 Riksun Ukaasi
-OL,16,                    G11 Muksva
-OL,17,                    G12 B. Uljas
-OL,18,                    G13 Voe Nellus
-OL,19,                    G14 Midas
-OL,20,                    G15 Kaukomieli
-OL,21,                    A16 Aron Fritz
+OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 4/5
+OL,3,F6.l{ht| T5-3       F7.l{ht| T5-4
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Stonecapes Unity G1 Grainfield Rocky
+OL,7, G2 Hot Lane         G2 EL Niagara
+OL,8, G3 Francoise S.H.   G3 Ewe's Wileda
+OL,9, G4 Royal Eagle      G4 Blaze
+OL,10, G5 Lorenzo Coger    G5 Just Like Fire
+OL,11, G6 Red Caviar       G6 Lady Felicia
+OL,12, G7 Beaver Creek     G7 Grace Ann
+OL,13, G8 Bullet Caviar    G8 L.R. Blue Moon
+OL,14,                     G9 Stonecapes Xande
+OL,15,                    G10 Wise Fund
+OL,16,                    G11 Quarantine Wurst
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46905
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 21.12G 5/5
-OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Premi{r Tooma    G1 Hall of Hearts
-OL,7, A2 Gary la Marc     G2 Mitch Match
-OL,8, G3 Rocky Cobbler    A3 Black Cash
-OL,9, G4 Miking           G4 Aurora Blu
-OL,10, G5 Al's Starlicious G5 Roberto Classico
-OL,11, G6 Stonecapes Yoda  G6 Winona
-OL,12, G7 Valnes Phenix*   G7 April O'Neil
-OL,13, A8 Bushmills        G8 Enriggio Index
-OL,14, G9 Com Rolf         G9 For Pleasure F.
-OL,15,G10 Readly Eagle    G10 Helmi Sky
-OL,16,G11 Estelle Travian G11 Paris Fortis
-OL,17,G12 Royal Luca      A12 Gratulations
+OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 5/5
+OL,3,F8.l{ht| T5-5
+OL,4, L{mminveriset
+OL,5, Ryhm{ajo 2140 m
+OL,6, G1 Huehuetenango
+OL,7, G2 Viking Salt
+OL,8, A3 Kyoto De Lou
+OL,9, G4 Giulietta Zet*
+OL,10, G5 Mission Impossib
+OL,11, G6 The Big Hope
+OL,12, G7 The Dzeison
+OL,13, G8 Cold Heart
+OL,14, G9 Shackhills Flash
+OL,15,G10 Lex Lord
+OL,16,G11 Picasso K{h|
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

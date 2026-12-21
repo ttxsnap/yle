@@ -3,34 +3,7 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/7
-OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fma klo 17.58           sivuilla 480,481
-OL,5,G 2 TPS - K{rp{t, J{{kiekko
-OL,6,K
-OL,7,Fma klo 18.28
-OL,8,G 3 Sport - Tappara, J{{kiekko
-OL,9,K
-OL,10,Fma klo 18.58
-OL,11,G 4 Trabzonspor - Kocaelispor, Jalkapall
-OL,12,K
-OL,13,Fma klo 20.43
-OL,14,G 5 Fribourg - Langnau, J{{kiekko
-OL,15,K
-OL,16,Fma klo 20.58
-OL,17,G 6 Toronto - Washington, J{{kiekko
-OL,18,K
-OL,19,Fma klo 21.58
-OL,20,G 7 Chelsea - Aston Villa, Jalkapallo
-OL,21,G 8 Athletic - Betis, Jalkapallo
-OL,22,K
-OL,23,K
-PN,47602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/7
+OL,1,D]G          P[IV[N VEDOT         G 1/5
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fti klo 01.58           sivuilla 480,481
@@ -46,8 +19,35 @@ OL,13,K
 OL,14,Fti klo 20.43
 OL,15,G 1 Lugano - Ambri-Piotta, J{{kiekko
 OL,16,K
-OL,17,K
-OL,18,K
+OL,17,Fti klo 20.58
+OL,18,G 2 Notts County - Blackpool FC, Jalkapa
+OL,19,K
+OL,20,Fti klo 21.58
+OL,21,G 3 Inter - Lazio, Jalkapallo
+OL,22,K
+OL,23,K
+PN,47602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 2/5
+OL,2,K
+OL,3,CTULOSVETO             Fkertoimet
+OL,4,Fti klo 22.43           sivuilla 480,481
+OL,5,G 4 Sporting CP - Estoril, Jalkapallo
+OL,6,K
+OL,7,Fke klo 01.58
+OL,8,G 5 NY Rangers - New Jersey, J{{kiekko
+OL,9,G 6 Tampa Bay - St.Louis, J{{kiekko
+OL,10,K
+OL,11,Fke klo 02.58
+OL,12,G 7 Dallas - Calgary, J{{kiekko
+OL,13,K
+OL,14,CMONIVETO              F     kertoimet
+OL,15,Fti klo 01.58                sivulla 482
+OL,16,G10 NHL-Moniveto
+OL,17,G    Florida - St.Louis
+OL,18,G    Vegas - Carolina
 OL,19,K
 OL,20,K
 OL,21,K
@@ -57,34 +57,7 @@ PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/7
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fma klo 17.58                sivulla 482
-OL,5,G 8 Liiga-Moniveto
-OL,6,G    TPS - K{rp{t
-OL,7,G    Sport - Tappara
-OL,8,CBonusrahaa - 20 000 e lis{t{{n
-OL,9,Cjakosummaan.
-OL,10,K
-OL,11,Fma klo 21.58
-OL,12,G 9 Futismoniveto
-OL,13,G    Chelsea - Aston Villa
-OL,14,G    Athletic - Betis
-OL,15,G    FC Famalicao - FC Porto
-OL,16,K
-OL,17,Fti klo 01.58
-OL,18,G10 NHL-Moniveto
-OL,19,G    Florida - St.Louis
-OL,20,G    Vegas - Carolina
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/7
+OL,1,D]G          P[IV[N VEDOT         G 3/5
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fti klo 20.58                sivulla 482
@@ -107,11 +80,11 @@ OL,20,G 3 Futismoniveto
 OL,21,G    Olympiakos - A.E.K.
 OL,22,G    Arbroath - Inverness CT
 OL,23,G    Ayr U - GreenockMorton
-PN,47605
-SC,0005
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/7
+OL,1,D]G          P[IV[N VEDOT         G 4/5
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fke klo 20.43                sivulla 482
@@ -134,57 +107,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47606
-SC,0006
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/7
+OL,1,D]G          P[IV[N VEDOT         G 5/5
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
 OL,5,G 5 Mestari
 OL,6,K
-OL,7,CSUPERTRIPLA           F     kertoimet
-OL,8,Fma klo 18.45                sivulla 485
-OL,9,G 1 Pujottelu miehet - Alta Badia
-OL,10,G    Voittaja
-OL,11,G    2. sija
-OL,12,G    3. sija
+OL,7,CP[IV[N TRIO           F     kertoimet
+OL,8,Fti klo 21.00                sivulla 487
+OL,9,G 2 Puoliaika/lopputulos
+OL,10,G    Inter - Lazio
+OL,11,G    Barnet - Leicester
+OL,12,G    Notts County - Blackpool FC
 OL,13,K
-OL,14,CP[IV[N TRIO           F     kertoimet
-OL,15,Fma klo 22.00                sivulla 487
-OL,16,G 1 Puoliaika/lopputulos
-OL,17,G    Chelsea - Aston Villa
-OL,18,G    Athletic - Betis
-OL,19,G    FC Famalicao - FC Porto
+OL,14,Fke klo 02.00
+OL,15,G 3 Otteluiden maalim{{r{t
+OL,16,G    Detroit - Toronto
+OL,17,G    Dallas - Calgary
+OL,18,G    Anaheim - Vegas
+OL,19,K
 OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47607
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/7
-OL,2,K
-OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fti klo 21.00                sivulla 487
-OL,5,G 2 Puoliaika/lopputulos
-OL,6,G    Inter - Lazio
-OL,7,G    Barnet - Leicester
-OL,8,G    Notts County - Blackpool FC
-OL,9,K
-OL,10,Fke klo 02.00
-OL,11,G 3 Otteluiden maalim{{r{t
-OL,12,G    Detroit - Toronto
-OL,13,G    Dallas - Calgary
-OL,14,G    Anaheim - Vegas
-OL,15,K
-OL,16,Fma klo 18.00
-OL,17,G 5 Otteluiden maalim{{r{t
-OL,18,G    TPS - K{rp{t
-OL,19,G    Sport - Tappara
-OL,20,G    Toronto - Washington
 OL,21,K
 OL,22,K
 OL,23,K

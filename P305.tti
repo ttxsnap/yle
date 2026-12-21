@@ -1,48 +1,20 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Maanantai 21.12.
 OL,3,S##########^Q###########################
-OL,4, 16.00GSchjerfbeck New YorkissaETBAC>359
-OL,5, 17.00GRuby ja toivomuskaivoG(7)BAC>359
-OL,6, 17.42GStr|ms|n joulukalenteriBAC>359
-OL,7, 17.45GLivet - suomenruotsalaisia
-OL,8,      GtarinoitaBAC>356
-OL,9, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,10, 18.00GBUU-klubbenBA
-OL,11, 18.20GKl|suksen joulukalenteriG(S)BA
-OL,12, 18.25GHiekkarannallaG(S)BAC>360
-OL,13, 18.30GAikamatka 2G(7)BA
-OL,14, 19.00GKyl{kanavan valtakuntaBAC>360
-OL,15, 19.21GSvenskfinland runtBAC>356
-OL,16, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,17, 19.45GKuusiG(7)ETBAC>360
-OL,18, 20.00GLyran ja Akademen -
-OL,19,      Gjoulukonsertti 2025C>360
-OL,20, 21.00GEfter NioFAC>360
-OL,21, 22.00GYh{ hengiss{G(12)BAC>360
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Maanantai 21.12.
-OL,3,R##########^W###########################
-OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,5, 19.45GKuusiG(7)ETBAC>360
-OL,6, 20.00GLyran ja Akademen -
-OL,7,      Gjoulukonsertti 2025C>360
-OL,8, 21.00GEfter NioFAC>360
-OL,9, 22.00GYh{ hengiss{G(12)BAC>360
-OL,10, 22.50GSolsidan - Onnea onkimassaG(S)
-OL,11,      C>360
-OL,12, 23.12GSolsidan - Onnea onkimassaG(S)BA
-OL,13,      C>360
+OL,4, 22.50GSolsidan - Onnea onkimassaG(S)BA
+OL,5,      C>360
+OL,6, 23.12GSolsidan - Onnea onkimassaG(S)
+OL,7,      C>360
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -51,5 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -11,15 +11,15 @@ OL,5, SaiPa      31 17  4  2  8 105- 69  61
 OL,6, JYP        32 16  4  4  8  97- 78  60
 OL,7,FJukurit    35 14  6  2 13  88- 82  56
 OL,8,FK-Espoo    35 14  3  6 12 103- 88  54
-OL,9,FHIFK       33 14  3  4 12  95- 91  52
-OL,10,FTPS        33 14  4  2 13  91- 93  52
-OL,11,FK{rp{t     34 11  5  7 11  91-103  50
-OL,12,F[ss{t      35 15  1  2 17  78- 92  49
-OL,13,FTappara    32 13  2  6 11  81- 79  49
+OL,9,FK{rp{t     35 12  5  7 11  94-104  53
+OL,10,FHIFK       33 14  3  4 12  95- 91  52
+OL,11,FTPS        34 14  4  2 14  92- 96  52
+OL,12,FTappara    33 13  2  7 11  83- 82  50
+OL,13,F[ss{t      35 15  1  2 17  78- 92  49
 OL,14,FHPK        34 13  4  0 17  80- 87  47
 OL,15,GPelicans   33 13  1  4 15  83- 82  45
 OL,16,GKalPa      34 12  2  4 16  84- 91  44
-OL,17,FSport      32  8  5  5 14  63- 88  39
+OL,17,FSport      33  8  6  5 14  66- 90  41
 OL,18,FJokerit    34  7  4  6 17  87-112  35
 OL,19,FKooKoo     34  5  3  3 23  77-130  24
 OL,20,K
@@ -32,26 +32,26 @@ PS,8140
 CT,8,T
 OL,1,B]D J[[KIEKKO   ]G  SM-LIIGA      G 2/4
 OL,2,T#######################################
-OL,3,B21.12.
-OL,4, TPS          - K{rp{t      F18.00
-OL,5, Sport        - Tappara     F18.30
-OL,6,K
-OL,7,B26.12.
-OL,8, Jukurit      - SaiPa       F17.00
-OL,9, KalPa        - HIFK        F17.00
-OL,10, K-Espoo      - Pelicans    F17.00
-OL,11, K{rp{t       - JYP         F17.00
-OL,12, TPS          - [ss{t       F17.00
-OL,13, Sport        - Lukko       F17.00
-OL,14, Tappara      - KooKoo      F17.00
-OL,15, Jokerit      - HPK         F17.00
-OL,16,K
-OL,17,B28.12.
-OL,18, K-Espoo      - Tappara     F17.30
-OL,19, JYP          - HIFK        F18.30
-OL,20, KooKoo       - K{rp{t      F18.30
-OL,21, Lukko        - KalPa       F18.30
-OL,22, SaiPa        - Pelicans    F18.30
+OL,3,B26.12.
+OL,4, Jukurit      - SaiPa       F17.00
+OL,5, KalPa        - HIFK        F17.00
+OL,6, K-Espoo      - Pelicans    F17.00
+OL,7, K{rp{t       - JYP         F17.00
+OL,8, TPS          - [ss{t       F17.00
+OL,9, Sport        - Lukko       F17.00
+OL,10, Tappara      - KooKoo      F17.00
+OL,11, Jokerit      - HPK         F17.00
+OL,12,K
+OL,13,B28.12.
+OL,14, K-Espoo      - Tappara     F17.30
+OL,15, JYP          - HIFK        F18.30
+OL,16, KooKoo       - K{rp{t      F18.30
+OL,17, Lukko        - KalPa       F18.30
+OL,18, SaiPa        - Pelicans    F18.30
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,22303
 SC,0003
@@ -66,19 +66,19 @@ OL,6,FIiro Pakarinen     IFK 32 11+19=30  16
 OL,7,FAndrej Sustr       JUK 35  1+29=30   4
 OL,8,GNiko Huuhtanen     IFK 31 11+18=29  20
 OL,9,GJacob Hayhurst     JUK 35 10+19=29   7
-OL,10,FLukas Wernblom     TPS 27 15+12=27  -4
-OL,11,FJere V{is{nen      K-E 33 12+15=27  13
-OL,12,FAlexander Forslund JOK 34 12+15=27  -9
-OL,13,FAntti Saarela      LUK 31 11+16=27   9
-OL,14,GAlex Beaucage      LUK 34 14+12=26   7
-OL,15,GLukas Jasek        ILV 21 12+14=26  17
-OL,16,GAarne Intonen      SAI 31 11+15=26   3
-OL,17,GJens L||ke         ILV 31  9+17=26  11
-OL,18,GBrian Kramer       SAI 31  4+22=26   5
-OL,19,GSanteri Airola     SAI 28  4+22=26  11
-OL,20,FValtteri Ojantakan JYP 32 17+ 8=25   0
-OL,21,FLukas Haudum       TPS 32  8+17=25  -6
-OL,22,GVincent Marleau    IFK 30 10+14=24   2
+OL,10,FLukas Wernblom     TPS 28 16+12=28  -5
+OL,11,GJere V{is{nen      K-E 33 12+15=27  13
+OL,12,GAlexander Forslund JOK 34 12+15=27  -9
+OL,13,GAntti Saarela      LUK 31 11+16=27   9
+OL,14,FAlex Beaucage      LUK 34 14+12=26   7
+OL,15,FLukas Jasek        ILV 21 12+14=26  17
+OL,16,FAarne Intonen      SAI 31 11+15=26   3
+OL,17,FJens L||ke         ILV 31  9+17=26  11
+OL,18,FLukas Haudum       TPS 33  8+18=26  -7
+OL,19,FRoni Hirvonen      K[R 35  8+18=26   1
+OL,20,FBrian Kramer       SAI 31  4+22=26   5
+OL,21,FSanteri Airola     SAI 28  4+22=26  11
+OL,22,GValtteri Ojantakan JYP 32 17+ 8=25   0
 OL,23,K
 PN,22304
 SC,0004
@@ -87,9 +87,9 @@ CT,8,T
 OL,1,D]G SM-LIIGAN MAALIVAHDIT         G 4/4
 OL,2,                       BOT T%     PMK
 OL,3,GMantas Armalis     ILV 26 93.64  1.53
-OL,4,GMasi H{rk|nen      SPO 25 92.46  2.07
-OL,5,GChristian Heljanko TAP 22 91.91  1.98
-OL,6,GSami Rajaniemi     K-E 11 91.85  2.00
+OL,4,GMasi H{rk|nen      SPO 26 92.43  2.07
+OL,5,GSami Rajaniemi     K-E 11 91.85  2.00
+OL,6,GChristian Heljanko TAP 23 91.81  2.02
 OL,7,GPatrik Bartosak    PEL  9 91.67  1.57
 OL,8,GJesper Myrenberg   JUK 28 91.52  2.04
 OL,9,GRoope Taponen      [SS 12 91.49  2.28

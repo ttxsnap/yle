@@ -22,30 +22,6 @@ OL,20, p{ihteiden k{ytt|{ tai jos ohjelma voi
 OL,21, muuten aiheuttaa ahdistusta.
 OL,23,F]DTeksti-TV:n hakemisto s. 196-199 >>>
 PN,52602
-SC,0001
-PS,8140
-CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
-OL,2,Vj5$ C
-OL,3,V*/%MCLapsille sopimattomat ohjelmat
-OL,6,      Voimaan 1.1.2012 tulleen
-OL,7,      kuvaohjelmalain my|t{ ohjelmien
-OL,8,      ik{rajamerkinn{t muuttuivat.
-OL,10, Kaikki luokitellut ohjelmat merkit{{n
-OL,11,A7, 12, 16GtaiA18Gvuoden ik{rajalla tai
-OL,12,BSG-merkinn{ll{ sopivaksi kaikenik{i-
-OL,13, sille. Lis{ksi ohjelmissa t{ytyy olla
-OL,14, symboli, joka kertoo perusteen ik{-
-OL,15,B560GKuurojen Liiton aluety|     B12.12.
-OL,16,B561GKuurojen Palvelus{{ti|
-OL,17,B563GKuurojen Urheiluliitto     B
-OL,18,B564GViittomakieliset uutiset
-OL,19,B565GMikaela & ThomasB566GChabla-palvelu
-OL,20,B567FKuurojen ja viittomakielisten
-OL,21,G   Ftotuus- ja sovintoprosessi  B17.12.
-OL,22,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,G   CIlmoitusosoite kunkin sivun alussa
-PN,52603
 SC,0002
 PS,8140
 CT,8,T
@@ -68,7 +44,7 @@ OL,18, ei ole merkint|j{k{{n.
 OL,20, Ik{rajamerkint{ on aina osoitus siit{,
 OL,21, ett{ ohjelman haitallisuus on arvioitu.
 OL,23,F]  DTeksti-TV:n ohjelmaopas s. 350 >>>
-PN,52604
+PN,52603
 SC,0003
 PS,8140
 CT,8,T

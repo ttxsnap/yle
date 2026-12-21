@@ -1,77 +1,20 @@
 DE,Yle TV1 HD
-PN,30101
+PN,30100
 SC,0000
 PS,8140
-CT,8,T
 OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 16.54GYle Uutiset viittomakielell{BA
-OL,5, 17.00GYle Uutiset 17.00ETBA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,7, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,10, 18.30GPeltsin toinen luontoETBAC>352
-OL,11, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,12,      C>352
-OL,13, 20.00GMuisti: Kuka keksi Afrikan T{hden
-OL,14,      ETC>352
-OL,15, 20.29GYle Uutiset 20.30ETFA
-OL,16, 20.53GUrheiluruutuFA
-OL,17, 21.00GA-studioETFAC>356
-OL,18, 21.36GHulluus kyl{ss{ETBAC>352
-OL,19, 23.10GLe bureau, vakoojaverkostoG(7)
-OL,20,      C>352
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Maanantai 21.12.
-OL,3,Q#########^S############################
-OL,4, 16.00GSuomen historian myytit:
-OL,5,      GTalvisotaETC>351
-OL,6, 16.45GYle Uutiset selkosuomeksiBA
-OL,7, 16.50GNovosti YleBA
-OL,8, 16.54GYle Uutiset viittomakielell{BA
-OL,9, 17.00GYle Uutiset 17.00ETBA
-OL,10, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,11, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,12, 18.00GYle Uutiset 18.00ETFA
-OL,13, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,14, 18.30GPeltsin toinen luontoETBAC>352
-OL,15, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,16,      C>352
-OL,17, 20.00GMuisti: Kuka keksi Afrikan T{hden
-OL,18,      ETC>352
-OL,19, 20.29GYle Uutiset 20.30ETFA
-OL,20, 20.53GUrheiluruutuFA
-OL,21, 21.00GA-studioETFAC>356
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30103
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Maanantai 21.12.
-OL,3,Q#########^S############################
-OL,4, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,5,      C>352
-OL,6, 20.00GMuisti: Kuka keksi Afrikan T{hden
-OL,7,      ETC>352
-OL,8, 20.29GYle Uutiset 20.30ETFA
-OL,9, 20.53GUrheiluruutuFA
-OL,10, 21.00GA-studioETFAC>356
-OL,11, 21.36GHulluus kyl{ss{ETBAC>352
-OL,12, 23.10GLe bureau, vakoojaverkostoG(7)
-OL,13,      C>352
+OL,4, 21.37GHulluus kyl{ss{ETBAC>352
+OL,5, 23.11GLe bureau, vakoojaverkostoG(7)
+OL,6,      C>352
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -80,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

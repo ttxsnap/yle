@@ -5,6 +5,33 @@ PS,8140
 CT,8,T
 OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
 OL,2,K
+OL,3,BTestaa tietosi asemavisassa: vain
+OL,4,Btodellinen joukkoliikenteen tuntija
+OL,5,Btiet{{ kaikki 11 keskeist{ asemaa
+OL,6,GSuomessa tehd{{n joulun aikaan yli
+OL,7,Gmiljoona bussi- ja junamatkaa. Testaa,
+OL,8,Gtunnistatko eri kaupunkien asemat
+OL,9,Gkuvien perusteella.
+OL,10,FJoulu on yksi joukkoliikenteen
+OL,11,Fvilkkaimpia ajankohtia syysloman,
+OL,12,Fp{{si{isen ja juhannuksen ohella.
+OL,13,GVR:n mukaan viime vuonna joulukuussa
+OL,14,Gtehtiin yhteens{ 1,3 miljoonaa
+OL,15,Gjunamatkaa, joista suurin osa sijoittui
+OL,16,Gjoulun tienoille. My|s
+OL,17,Gkaukoliikenteess{ bussimatkoja tehd{{n
+OL,18,Gjouluna satoja tuhansia.
+OL,19,FJoulun suosiota selitt{{ osin Lapin
+OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
+OL,21,Fett{ junaliikenteess{. Erityisesti
+OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
+OL,23,Ftalvikauden aikana.
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
+OL,2,K
 OL,3,BAuto vai julkiset? Yle otti kisan
 OL,4,BJoensuusta Ouluun
 OL,5,GYleisen uskomuksen mukaan Suomessa on
@@ -26,11 +53,11 @@ OL,20,Fett{ automatkat voivat hidastua, koska
 OL,21,Fteit{ ei ole varaa korjata.
 OL,22,K
 OL,23,K
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 3/5
 OL,2,K
 OL,3,BMies kuoli ulosajossa Pieks{m{ell{
 OL,4,GAuto p{{tyi ojaan ja t|rm{si puuhun
@@ -53,11 +80,11 @@ OL,20,Fhieman ennen iltaseitsem{{.
 OL,21,GPoliisi tutkii ulosajoa muun muassa
 OL,22,Gkuolemansyyn selvitt{misen{.
 OL,23,K
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 3/5
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BSuomen tuulivoima takkuaa nyt, kun
 OL,4,Blavat j{{tyv{t - kestoa on vaikeaa
@@ -81,11 +108,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDHPOhydACOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 4/5
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BMikkeli antoi vanhan s{hk|laitoksen
 OL,4,Bnuorille - pian b{ndit treenaavat
@@ -109,31 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOhyDQbOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          LAUANTAI   G 5/5
-OL,2,K
-OL,3,BJumalanpalveluksissakin hy|dynnet{{n
-OL,4,Bteko{ly{ - Savonlinnassa saarna k{{ntyy
-OL,5,Byli sadalle kielelle
-OL,6,GJumalanpalveluksia tulkataan teko{lyn
-OL,7,Gavulla jo ainakin yksitt{isiss{
-OL,8,Gseurakunnissa Suomessa. Se palvelee
-OL,9,Gerikielisi{ ja kuulorajoitteisia
-OL,10,Gihmisi{.
-OL,11,FSavonlinnan tuomiokirkossa voi ensi
-OL,12,Fsunnuntaista alkaen kuunnella
-OL,13,Fjumalanpalveluksen yli sadalla eri
-OL,14,Fkielell{.
-OL,15,GJumalanpalveluksen samanaikaisen
-OL,16,Gtulkkauksen tai tekstik{{nn|ksen hoitaa
-OL,17,Gteko{ly, joka k{{nt{{ puheen muutaman
-OL,18,Gsekunnin viiveell{.
-OL,19,FPalvelun avulla kirkossak{vij{ voi
-OL,20,Fseurata jumalanpalvelusta tekstin{ tai
-OL,21,Fkuunnella sit{ kuulokkeiden kautta
-OL,22,Fvalitsemallaan kielell{.
-OL,23,K
-OL,26,@lDEJOh

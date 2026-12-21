@@ -3,27 +3,27 @@ PN,34900
 SC,0000
 PS,8140
 OL,1,G       CRadiot: Nyt ja seuraavaksi
-OL,2,G Suomi B17.07 Radio Suomen Alkuilta - A
-OL,3,G        18.00 Yle Uutiset
-OL,4,G        18.02 Radio Suomen Musiikki-ilt
-OL,5,G Radio B17.35 Keinuva talo - Mika Kauha
-OL,6,G 1      18.35 Hengellisen musiikin toiv
-OL,7,G        18.50 Iltahartaus
-OL,8,G YleX  B17.00 YleX Ilta: Riina Lehtola
-OL,9,G        20.00 YleX Vaihtoehto: Raine La
-OL,10,G        22.00 YleX Aamu: Parhaat palat
-OL,11,G Klass B14.00 P{iv{klassinen
-OL,12,G        18.30 Iltaklassinen
-OL,13,G Vega  B17.38 Vegatoppen utmanarna
-OL,14,G        18.00 Yle Nyheter
-OL,15,G        18.03 Musikpodden
-OL,16,G X3M   B17.00 Supernova
-OL,17,G        18.00 X3M Nonstop
-OL,18,G        19.00 X3M Dag
+OL,2,G Suomi B23.40 Y|radio
+OL,3,G        00.00 Yle Uutiset
+OL,4,G        00.02 Y|radio - toiveiden y| -
+OL,5,G Radio B23.40 Y|klassinen
+OL,6,G 1      06.30 Hartaita s{veli{
+OL,7,G        06.50 Aamuhartaus
+OL,8,G YleX  B23.00 YleX Iltap{iv{: Parhaat p
+OL,9,G        06.00 YleX Aamu: Aikku ja Mellu
+OL,10,G        08.00 Viki ja K|pi Show
+OL,11,G Klass B23.40 Y|klassinen
+OL,12,G        06.30 Aamuklassinen
+OL,13,G Vega  B23.39 Vega Musik
+OL,14,G        00.00 Nattklassiskt
+OL,15,G        06.00 Yle Nyheter, v{der- och s
+OL,16,G X3M   B22.10 Yle Vega
+OL,17,G        00.00 Nattklassiskt
+OL,18,G        06.00 X3M Nonstop
 OL,19,G Sami  B07.00 Yle S}mi idit - iideed -
 OL,20,G        07.30 Yle Oddasat S}pmi
-OL,21,G Mondo B15.00 BBC in English.
-OL,22,G        18.00 ERR eesti keeles.
+OL,21,G Mondo B22.00 BBC in English.
+OL,22,G        00.00 BBC in English.
 OL,23,G       ELis{{ radio-ohjelmista 339-350
 OL,24,
 OL,26,@{DJTrpYOyaOy|DJTOyUOy\rp

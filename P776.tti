@@ -1,90 +1,9 @@
 DE,Yle TV1 HD
 PN,77601
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.25 SandstrandenB(S)ET
-OL,5,GVilse. Bror och Marie tar en promenad
-OL,6,Gp} sandstranden, men vinden sopar igen
-OL,7,Gderas fotsp}r s} att de inte l{ngre kan
-OL,8,Gse var de kom ifr}n. D} f}r Bror syn p}
-OL,9,Gett sandbi som han kan leka med och som
-OL,10,Gkan visa dem v{gen hem.
-OL,11,A---------------------------------------
-OL,12,BKl. 19.00 Lokal-TV LandET
-OL,13,G6/6. Fukt, fasa och berserk i Vasa. Ett
-OL,14,Gkrism|te om fuktskadan sp}rar ur n{r
-OL,15,GH}kan blir p}hoppad av alla.
-OL,16,GH{lsoskr{ck och tunga familjeminnen
-OL,17,Gskakar kanalen. H}kan och Anders drar
-OL,18,Gtill Vasa f|r att sl} allt i spillror.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 19.45 GranenA(7)
-OL,5,GMarco best{mmer sig f|r att stj{la en
-OL,6,Gjulgran fr}n sin grannes skog, men
-OL,7,Gplanerna om en fridfull jul g}r i kras
-OL,8,Gn{r han blir ertappad mitt i st|lden.
-OL,9,GProduktion: Herman Karlsson. (Finland
-OL,10,G2024)
-OL,11,A---------------------------------------
-OL,12,BKl. 20.00 Julkonsert med Lyran och
-OL,13,BAkademen 2025ET
-OL,14,GAkademiska Damk|ren Lyran och
-OL,15,GAkademiska S}ngf|reningen bjuder p}
-OL,16,Gjulst{mning i Johanneskyrkan i
-OL,17,GHelsingfors. Konserten dirigeras av
-OL,18,GRiku Laurikka och Elisa Huovinen. ]rets
-OL,19,Gsolist {r organisten Aleksanteri
-OL,20,GWallius. (R)
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77603
-SC,0003
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 21.00 Efter NioET
-OL,5,GNico Lingman bryter mot normer, Anna
-OL,6,GLillkung utforskar sin adhd-diagnos,
-OL,7,GThomas Lundin om matsvinn och rester
-OL,8,Gefter jul, Elize Ryd om juls}ngen till
-OL,9,Gminnet av hennes bror, julgubben kommer
-OL,10,Gp} bes|k. Parad Media.
-OL,11,A---------------------------------------
-OL,12,BKl. 22.00 Still BreathingA(12)
-OL,13,GS{song 2, 8/8. Abiturienten. Det
-OL,14,Gbr}dskar f|r en abiturient som har
-OL,15,Gblivit kritiskt sjuk efter en fest.
-OL,16,GJoakim uppt{cker att Samuel {r borta.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 22.50 SolsidanB(S)ET
@@ -105,5 +24,61 @@ OL,18,Gsom pl|tsligt Ove och Anette med flera
 OL,19,Gvill vara med p}. Mickan oroar sig |ver
 OL,20,Gsitt tal till Viktor som hon inte
 OL,21,Griktigt f}r till. (R)
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,77602
+SC,0001
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 22.00 Still BreathingA(12)
+OL,5,GS{song 2, 8/8. Abiturienten. Det
+OL,6,Gbr}dskar f|r en abiturient som har
+OL,7,Gblivit kritiskt sjuk efter en fest.
+OL,8,GJoakim uppt{cker att Samuel {r borta.
+OL,9,A---------------------------------------
+OL,10,BKl. 22.50 SolsidanB(S)ET
+OL,11,GS{song 8, 8/10: Gameface. Fredde blir
+OL,12,G}ldersnojig och sk|nhetsopererar
+OL,13,Gansiktet. Alex har ett dilemma: dottern
+OL,14,GWilma vill inte leka med kompisen
+OL,15,GMillie, men Alex vill g{rna umg}s med
+OL,16,GMillies pappa. Mickan f}r en roll i
+OL,17,Gpj{sen som Anna h}ller p} att repetera.
+OL,18,G(R)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77603
+SC,0002
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 23.12 SolsidanB(S)ET
+OL,5,GS{song 8, 9/10: Studenten. Fredde och
+OL,6,GMickan ordnar studentmottagning f|r
+OL,7,Gsonen Viktor. Alex har k|pt en present
+OL,8,Gsom pl|tsligt Ove och Anette med flera
+OL,9,Gvill vara med p}. Mickan oroar sig |ver
+OL,10,Gsitt tal till Viktor som hon inte
+OL,11,Griktigt f}r till. (R)
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774

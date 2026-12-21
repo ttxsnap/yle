@@ -1,76 +1,18 @@
 DE,Yle TV1 HD
-PN,32301
+PN,32300
 SC,0000
 PS,8140
-CT,8,T
 OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Maanantai 21.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 15.45GMatkalla sukulaisten luo Haminaan
-OL,6,      G(S)BA
-OL,7, 16.00GNimip{iv{onnittelu: 21.12.
-OL,8, 16.01GJoulukalenteri: J{{t{v{ seikkailu
-OL,9,      G(S)ET
-OL,10, 16.20GViipurin henkiETBA
-OL,11, 16.45GSuomen historian myytit:
-OL,12,      GTalvisotaET
-OL,13, 17.30GFokusG(12)ETBA
-OL,14, 17.55GFokusG(12)ETBA
-OL,15, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,16, 18.45GKaipuu maalleBA
-OL,17, 19.03GSvenskfinland runtBA
-OL,18, 19.12GKuusiG(7)ETBA
-OL,19, 19.29GYle Uutiset 20.30ETFA
-OL,20, 19.53GUrheiluruutuFA
-OL,21, 20.00GSuomiLOVEETBA
-OL,22, 21.15GHulluus kyl{ss{ETBA
-OL,23,D]G    Lis{tietoja sivullaG326
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,32302
-SC,0001
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
-OL,2,G]DTV FINLANDD]G   Maanantai 21.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 15.00GHaave V{limerest{G(S)ET
-OL,6, 15.45GMatkalla sukulaisten luo Haminaan
-OL,7,      G(S)BA
-OL,8, 16.00GNimip{iv{onnittelu: 21.12.
-OL,9, 16.01GJoulukalenteri: J{{t{v{ seikkailu
-OL,10,      G(S)ET
-OL,11, 16.20GViipurin henkiETBA
-OL,12, 16.45GSuomen historian myytit:
-OL,13,      GTalvisotaET
-OL,14, 17.30GFokusG(12)ETBA
-OL,15, 17.55GFokusG(12)ETBA
-OL,16, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,17, 18.45GKaipuu maalleBA
-OL,18, 19.03GSvenskfinland runtBA
-OL,19, 19.12GKuusiG(7)ETBA
-OL,20, 19.29GYle Uutiset 20.30ETFA
-OL,21, 19.53GUrheiluruutuFA
-OL,22, 20.00GSuomiLOVEETBA
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32303
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Maanantai 21.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 18.45GKaipuu maalleBA
-OL,6, 19.03GSvenskfinland runtBA
-OL,7, 19.12GKuusiG(7)ETBA
-OL,8, 19.29GYle Uutiset 20.30ETFA
-OL,9, 19.53GUrheiluruutuFA
-OL,10, 20.00GSuomiLOVEETBA
-OL,11, 21.15GHulluus kyl{ss{ETBA
+OL,5, 21.15GHulluus kyl{ss{ETBA
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -82,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,35601
-SC,0001
+PN,35600
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Sj5$A]CAjankohtaisohjelmat     Ma 21.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.45 Teema & Fem Livet -
-OL,5,Bsuomenruotsalaisia tarinoita
-OL,6,GKun maailma oli raunioina, p{iv{nvalon
-OL,7,Gn{ki kokonainen sukupolvi radikaaleja
-OL,8,Grauhanpuolustajia. Karjaalainen B|rje
-OL,9,GMattsson lukeutuu niihin, jotka ovat
-OL,10,Gvalmiita nousemaan barrikadeille omien
-OL,11,Gvakaumustensa puolesta. H{n haluaa
-OL,12,Guskoa, ett{ er{{n{ p{iv{n{ maailma ei
-OL,13,Gole en{{ liekeiss{.
-OL,14,A---------------------------------------
-OL,15,BKlo 19.21 Teema & Fem Svenskfinland
-OL,16,Brunt
-OL,17,GMikael Rosenstr|m korjasi vuosikaudet
-OL,18,Gpolkupy|ri{, mutta sitten h{n kaipasi
-OL,19,Gmuutosta el{m{{ns{. H{nen unelmansa
-OL,20,Gmajatalon is{nnyydest{ alkaa k{yd{
-OL,21,Gtoteen. Alanvaihto ei kuitenkaan suju
-OL,22,Gaina k{den k{{nteess{.
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$A]CAjankohtaisohjelmat     Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.00 TV1 A-studioET
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
