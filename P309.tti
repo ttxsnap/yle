@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Sunnuntai 20.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Maanantai 21.12.
 OL,3,R#########^W############################
-OL,4,G18.55GPoliisit 24/7
-OL,5,G19.30GPoliisit 24/7
-OL,6,G20.00GNFL LIVE: New York Giants -
-OL,7,G     GCleveland Browns
-OL,8,G23.30GErikoisjoukot
-OL,9,G00.30GRanuan kummit
-OL,10,G01.00GRanuan kummit
-OL,11,G01.30GRanuan kummit
-OL,12,G02.00GRata auki
-OL,13,G03.00GRata auki
+OL,4,G09.00GFarmi Suomi
+OL,5,G10.30GFarmi Suomi
+OL,6,G12.00GAustralian rajalla
+OL,7,G12.30GSuuri seikkailu
+OL,8,G14.00GSuomen huutokauppakeisari
+OL,9,G15.00GAlaskan j{{lentokentt{
+OL,10,G16.00GSuomen tulli (S)
+OL,11,G16.30GSuomen tulli (S)
+OL,12,G17.00GBurgerimiehet kes{lomalla
+OL,13,G18.00GPoliisit 2017 (S)
+OL,14,G18.30GPoliisit 2017 (S)
+OL,15,G19.00GTulossa: ERNA HUSKO #NOFILTER
+OL,16,G19.05GKuppilat kuntoon, Gordon Ramsay!
+OL,17,G20.05GSami Kieksi - Digihuijaukset
+OL,18,G20.55GTulossa: Raskasta Joulua 2026
+OL,19,G21.00GGhostbusters: Afterlife (12)
+OL,20,G23.20GTulossa: Poliisit 24/7
+OL,21,G23.25GRanuan kummit
+OL,22,G23.55GRanuan kummit
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Maanantai 21.12.
+OL,3,R#########^W############################
+OL,4,G21.00GGhostbusters: Afterlife (12)
+OL,5,G23.20GTulossa: Poliisit 24/7
+OL,6,G23.25GRanuan kummit
+OL,7,G23.55GRanuan kummit
+OL,8,G00.25GKuppilat kuntoon, Gordon Ramsay!
+OL,9,G01.20GPoliisit 2017 (S)
+OL,10,G01.50GPoliisit 2017 (S)
+OL,11,G02.20GPoliisit 2017 (S)
+OL,12,G02.50GPoliisit 2017 (S)
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300

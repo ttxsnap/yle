@@ -84,34 +84,7 @@ PN,46104
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G           USA:N RAVIT         G 4/14
-OL,2,K
-OL,3,B    NO VOITTAJA      AIKA  2. 3.
-OL,4,  1.  8 Kalik        G       3  6
-OL,5,  2.  3 Itza Lock    G       6  2
-OL,6,  3.  2 Rudi         G       3  6
-OL,7,  4.  1 The Big ThiefG       7  6
-OL,8,  5.  6 Sassy Sof    G       2  7
-OL,9,  6.  2 Smoky Road   G       4  5
-OL,10, B7.  2 Damavand     B       8  1
-OL,11, B8.  4 Game for It  B       5  3
-OL,12, B9.  1 Tank         B       2  4
-OL,13,B10.
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20, B7. G1,41 F-        B9. G2,99 F5 6 7
-OL,21, B8. G5,58 F-       B10.
-OL,22,K
-OL,23,BT4: 2-4-1G18,60 e
-PN,46105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 5/14
+OL,1,D]G        VINCENNESIN RAVIT      G 4/14
 OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,3, 1. 11 Origine Caste G       7  6  36,80
 OL,4, 2.  1 Noire Intense G    a  3  8  16,50
@@ -134,11 +107,11 @@ OL,20,  3. G2,50 F1       G8.G10,40 F-
 OL,21,  4. G9,00 F2 13    G9.G49,40 F-
 OL,22,  5. G6,10 F-
 OL,23,K
-PN,46106
-SC,0006
+PN,46105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 6/14
+OL,1,D]G        VINCENNESIN RAVIT      G 5/14
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.
 OL,4, 1. 11 ORIGINE CASTE G14,6   7  6
@@ -161,11 +134,11 @@ OL,20, B6.     G F-        B8.     G F-
 OL,21, B7.     G F-        B9.     G F-
 OL,22,K
 OL,23,BT4: 14-7-4-2G982,40 e
-PN,46107
-SC,0007
+PN,46106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G        PONTCHATEAUN RAVIT     G 7/14
+OL,1,D]G        PONTCHATEAUN RAVIT     G 6/14
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1. 12 Kiwi De Conne G16,7   7  1  50,70
@@ -188,11 +161,11 @@ OL,20,  2. G7,10 F-       G6. G5,20 F1
 OL,21,  3. G8,80 F-       G7. G2,40 F-
 OL,22,  4.G15,00 F6       G8. G3,30 F-
 OL,23,K
-PN,46108
-SC,0008
+PN,46107
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      PONT DE VIVAUXIN RAVIT   G 8/14
+OL,1,D]G      PONT DE VIVAUXIN RAVIT   G 7/14
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  4 Nova Ken*     G      14  9  71,40
@@ -215,11 +188,11 @@ OL,20,  2. G3,60 F-       G6. G9,40 F-
 OL,21,  3. G7,00 F-       G7. G3,10 F-
 OL,22,  4. G6,40 F-       G8. G6,50 F-
 OL,23,K
-PN,46109
-SC,0009
+PN,46108
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         DORTMUNDIN RAVIT      G 9/14
+OL,1,D]G         DORTMUNDIN RAVIT      G 8/14
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  3 Sturm*        G06,3   6  7   5,60
@@ -242,11 +215,11 @@ OL,20,  1. G2,30 F4       G4. G5,40 F-
 OL,21,  2. G8,60 F-       G5. G3,10 F-
 OL,22,  3. G5,50 F-
 OL,23,K
-PN,46110
-SC,0010
+PN,46109
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G               RAVIT           G10/14
+OL,1,D]G               RAVIT           G 9/14
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.Gklo 19.44
@@ -269,11 +242,11 @@ OL,20,  1.                G4. G3,30 F-
 OL,21,  2. G2,70 F-       G5. G4,40 F-
 OL,22,  3. G4,40 F5
 OL,23,K
-PN,46111
-SC,0011
+PN,46110
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G11/14
+OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G10/14
 OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
 OL,3,B1  4 Maestro Lund*  B    a  9  7   4,54
 OL,4,                         CTroikka 176,19
@@ -296,11 +269,11 @@ OL,20,B3. G6,30 F-        B7. G1,72 F-
 OL,21,B4.G14,00 F-
 OL,22,BT5: 2-4-9-4-2G171,20 e
 OL,23,BT4:4-5-2-4G151,30 eFDuo:G81,26
-PN,46112
-SC,0012
+PN,46111
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G12/14
+OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G11/14
 OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
 OL,3,K
 OL,4, 8  2 Homerun*      Gm       4  7   8,37
@@ -323,11 +296,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46113
-SC,0013
+PN,46112
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G13/14
+OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G12/14
 OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
 OL,3,F65G1  2 Horg Faxen* G    a  3  6   4,52
 OL,4,                          CTroikka 67,74
@@ -350,11 +323,11 @@ OL,20, 3. G1,37 F-        B7. G2,08 F-
 OL,21,B4. G1,48 F-
 OL,22,FT65:F6:G7,60 eF5:G- e
 OL,23,K
-PN,46114
-SC,0014
+PN,46113
+SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G14/14
+OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G13/14
 OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
 OL,3,K
 OL,4,B8  3 Oh Mein Papa*  B       6  1   4,53
@@ -377,3 +350,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+PN,46114
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G           USA:N RAVIT         G14/14
+OL,2,K
+OL,3,B    NO VOITTAJA      AIKA  2. 3.
+OL,4,  1.  8 Kalik        G       3  6
+OL,5,  2.  3 Itza Lock    G       6  2
+OL,6,  3.  2 Rudi         G       3  6
+OL,7,  4.  1 The Big ThiefG       7  6
+OL,8,  5.  6 Sassy Sof    G       2  7
+OL,9,  6.  2 Smoky Road   G       4  5
+OL,10, B7.  2 Damavand     B       8  1
+OL,11, B8.  4 Game for It  B       5  3
+OL,12, B9.  1 Tank         B       2  4
+OL,13,B10.  2 Noah's RoadstB       6  8
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
+OL,19,K
+OL,20, B7. G1,41 F-        B9. G2,99 F5 6 7
+OL,21, B8. G5,58 F-       B10. G5,90 F4
+OL,22,K
+OL,23,BT4: 2-4-1-2G105,10 e

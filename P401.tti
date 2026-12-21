@@ -3,49 +3,49 @@ PN,40101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/4
-OL,2,D]S$.-b  GIlmatieteen laitos 20.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 1/3
+OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GS{{ on pilvist{, ja suuressa osassa
-OL,7,Gmaata sataa lunta, vett{ tai tihkua,
-OL,8,Gpaikoin my|s j{{t{v{{ tihkua.
-OL,9,GAamup{iv{ll{ uusi sadealue saapuu
-OL,10,Glounaasta.
+OL,6,GS{{ on pilvist{ ja maan etel{osassa
+OL,7,Gsumuista. Aamup{iv{ll{ lounaasta saapuu
+OL,8,Gsadealue.
+OL,9,K
+OL,10,GOdotettavissa huomisaamuun asti:
 OL,11,K
-OL,12,GOdotettavissa huomisiltaan asti:
-OL,13,K
-OL,14,FMaan etel{osassa:GPilvist{, monin
-OL,15,Gpaikoin utua tai sumua. Paikoin vesi-
-OL,16,Gtai tihkusadetta, pohjoisessa my|s
-OL,17,Gr{nt{sadetta. Y|ll{ ja aamulla
-OL,18,Gtilap{isesti enimm{kseen poutaa, mutta
-OL,19,Gaamup{iv{ll{ j{lleen lounaasta alkaen
-OL,20,Gsadetta. L{mp|tila on 0...+5 astetta.
-OL,21,GHeikkoa tai kohtalaista kaakkoistuulta.
+OL,12,FMaan etel{osassa:GPilvist{, monin
+OL,13,Gpaikoin utua tai sumua. Aluksi
+OL,14,Genimm{kseen poutaa, mutta aamup{iv{ll{
+OL,15,Glounaasta alkaen sadetta. Y|ll{ paikoin
+OL,16,Gpoutaantuvaa ja l{nness{ sumua.
+OL,17,GL{mp|tila on 0...+5 astetta. Heikkoa
+OL,18,Gtai kohtalaista kaakkoistuulta.
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,40102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/4
-OL,2,D]S$.-b  GIlmatieteen laitos 20.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 2/3
+OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FMaan keskiosassa:GPilvist{ ja monin
-OL,7,Gpaikoin lumi- tai r{nt{sadetta, paikoin
-OL,8,Gj{{t{v{{ tihkua. Etel{st{ alkaen utua
-OL,9,Gtai sumua sek{ paikoin v{h{n
-OL,10,Gvesisadetta, iltap{iv{ll{ yleisemmin.
-OL,11,GL{mp|tila on -1...+2 astetta. Heikkoa
-OL,12,Gtai kohtalaista kaakkoistuulta.
+OL,6,FMaan keskiosassa:GPilvist{ ja alueen
+OL,7,Getel{osassa utua tai sumua. Paikoin
+OL,8,Gv{h{n vesisadetta, iltap{iv{ll{
+OL,9,Gyleisemmin. Illalla l{nnest{ alkaen
+OL,10,Glumisadetta. L{mp|tila on -1...+2
+OL,11,Gastetta. Heikkoa tai kohtalaista
+OL,12,Gkaakkoistuulta.
 OL,13,K
 OL,14,FMaan pohjoisosassa:GPilvist{ ja paikoin
 OL,15,Gheikkoa lumisadetta tai j{{t{v{{
-OL,16,Gtihkua. Iltap{iv{ll{ yleisesti
+OL,16,Gtihkusadetta. Iltap{iv{ll{ yleisesti
 OL,17,Gvesisadetta, Lapissa sade tulee lumena.
 OL,18,GL{mp|tila on +1...-5 astetta. Heikkoa
 OL,19,Gtai kohtalaista etel{npuoleista tuulta,
@@ -57,9 +57,9 @@ PN,40103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/4
-OL,2,D]S$.-b  GIlmatieteen laitos 20.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 3/3
+OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GSatakunnan, Kanta-H{meen, P{ij{t-
@@ -71,39 +71,12 @@ OL,11,Govat eritt{in liukkaita, koska niill{
 OL,12,Golevan j{{n p{{ll{ on vett{.
 OL,13,K
 OL,14,CLiikennes{{ p{{teill{ l{hivuorokauden
-OL,15,Caikana:GAjokeli on huono aluksi Keski-
-OL,16,GSuomen, Etel{-Savon, Pohjois-Savon ja
-OL,17,GPohjois-Karjalan maakunnissa lumi- tai
-OL,18,Gr{nt{sateen vuoksi.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,40104
-SC,0004
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 4/4
-OL,2,D]S$.-b  GIlmatieteen laitos 20.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
-OL,4,WW +/o//!
-OL,5,K
-OL,6,GAjokeli muuttuu huonoksi iltap{iv{ll{
-OL,7,GKeski-Suomen, Pohjois-Savon, Etel{-
-OL,8,GPohjanmaan, Pohjanmaan, Keski-
-OL,9,GPohjanmaan, Pohjois-Pohjanmaan ja
-OL,10,GKainuun maakunnissa sek{ Lapin
-OL,11,Gmaakunnassa lukuun ottamatta
-OL,12,GEnonteki|n, Inarin ja Utsjoen kuntia
-OL,13,Glumi- tai r{nt{sateen vuoksi.
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,15,Caikana:GAjokeli muuttuu huonoksi
+OL,16,Giltap{iv{st{ alkaen Keski-Suomen,
+OL,17,GPohjois-Savon, Etel{-Pohjanmaan,
+OL,18,GPohjanmaan, Keski-Pohjanmaan, Pohjois-
+OL,19,GPohjanmaan ja Kainuun maakunnissa sek{
+OL,20,GLapin maakunnassa lukuun ottamatta
+OL,21,GEnonteki|n, Inarin ja Utsjoen kuntia
+OL,22,Glumi- tai r{nt{sateen vuoksi.
 OL,23,K

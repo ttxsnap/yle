@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         Su 20.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Valoon p{in
-OL,5,GKiireet|n ja lempe{ musiikkihetki
-OL,6,Gviikonloppuun. Juontajana on Markus
-OL,7,GTurunen.
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,4,BKlo 06.05 Radio Suomen Aamu -
+OL,5,BPirkkalainen ja Yl|nen
+OL,6,GParasta huomenta! Sanna ja Matti
+OL,7,Gkoostavat joka arkiaamu t{ydellisen
+OL,8,Gaamiaisen: asiaa, ilmi|it{ ja huumoria
+OL,9,Graikkaalla musiikilla h|ystettyn{.
+OL,10,A---------------------------------------
+OL,11,BKlo 07.07 Radio Suomen Aamu -
+OL,12,BPirkkalainen ja Yl|nen
+OL,13,GParasta huomenta! Sanna ja Matti
+OL,14,Gkoostavat joka arkiaamu t{ydellisen
+OL,15,Gaamiaisen: asiaa, ilmi|it{ ja huumoria
+OL,16,Graikkaalla musiikilla h|ystettyn{.
+OL,17,A---------------------------------------
+OL,18,BKlo 09.06 Koko Suomen Radio
+OL,19,GJuontajina ovat Janne Jauhiainen ja
+OL,20,GPauliina Puurila. WhatsApp -viesti
+OL,21,Gstudioon 040 14 55 666.
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.02 Koko Suomen Radio
+OL,5,GJuontajina ovat Janne Jauhiainen ja
+OL,6,GPauliina Puurila. WhatsApp -viesti
+OL,7,Gstudioon 040 14 55 666.
+OL,8,A---------------------------------------
+OL,9,BKlo 11.02 Koko Suomen Radio
+OL,10,GJuontajina ovat Janne Jauhiainen ja
+OL,11,GPauliina Puurila. WhatsApp -viesti
+OL,12,Gstudioon 040 14 55 666.
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +53,143 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.09 Radio Suomen Alkuilta - Anna
+OL,5,BKer{nen
+OL,6,GKahden tunnin suorassa l{hetyksess{
+OL,7,Gnautitaan monipuolisesta musiikista,
+OL,8,Gajankohtaisista liikennetiedoista ja
+OL,9,Gp{iv{n puheenaiheista rennolla
+OL,10,Gotteella. Hypp{{ mukaan miss{ ja
+OL,11,Gmilloin vain - autossa, kotona tai
+OL,12,Gty|paikalla. L{het{ viesti studioon
+OL,13,GWhatsAppilla numeroon 040 1455 666.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@sDGNOh
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.07 Radio Suomen Alkuilta - Anna
+OL,5,BKer{nen
+OL,6,GKahden tunnin suorassa l{hetyksess{
+OL,7,Gnautitaan monipuolisesta musiikista,
+OL,8,Gajankohtaisista liikennetiedoista ja
+OL,9,Gp{iv{n puheenaiheista rennolla
+OL,10,Gotteella. Hypp{{ mukaan miss{ ja
+OL,11,Gmilloin vain - autossa, kotona tai
+OL,12,Gty|paikalla. L{het{ viesti studioon
+OL,13,GWhatsAppilla numeroon 040 1455 666.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@sDGNOh
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.02 Radio Suomen Musiikki-ilta -
+OL,5,BUuden musiikin joulu!
+OL,6,GJoulu on taas, joulu on taas, ja
+OL,7,GMusiikki-illan kattilat ovat t{ynn{
+OL,8,Guutta joulumusiikkia! Musiikki-illan
+OL,9,Gkolmituntisessa spesiaalissa Jyrki
+OL,10,GHakanen laittaa pataan porisemaan ison
+OL,11,Gkourallisen tuoreita joulukappaleita.
+OL,12,GMutta l|ytyyk| t{m{n vuoden uusista
+OL,13,Gjoulubiiseist{ sellaisia manteleita,
+OL,14,Gjotka soivat viel{ tulevinakin
+OL,15,Gjouluina?
+OL,16,GVieraana ohjelmassa on kaksi uuden
+OL,17,Gjoululevyn julkaissutta artistia.
+OL,18,GEnsin haastatteluun saapuu uransa
+OL,19,Gensimm{isen joulualbumin julkaissut
+OL,20,GIlta, joka nauhoitti "Hyv{{ joulua" -
+OL,21,Glevyns{ immersiivisell{
+OL,22,Gtallennusmenetelm{ll{ Oulunkyl{n
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@lDSfOh|DKVO]cO]
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.02 Radio Suomen Musiikki-ilta -
+OL,5,BVieraana Ilta
+OL,6,GHaastatteluun saapuu uransa ensimm{isen
+OL,7,Gjoulualbumin julkaissut Ilta, joka
+OL,8,Gnauhoitti "Hyv{{ joulua" -levyns{
+OL,9,Gimmersiivisell{ tallennusmenetelm{ll{
+OL,10,GOulunkyl{n puukirkossa. Mit{ se
+OL,11,Gtarkoittaa ja millaista oli tehd{
+OL,12,Gjoululevy{ keskell{ kes{{ kirkossa? Ja
+OL,13,Gkuinka Ilta suhtautuu joulun
+OL,14,Gkristilliseen ydinsanomaan?
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@lDSfOhpdEKO]XO]
+PN,34807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Sj5$Q]CYle Radio Suomi         Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.03 Radio Suomen Musiikki-ilta -
+OL,5,BVieraana JP Lepp{luoto
+OL,6,GMusiikki-illan haastatteluun saapuu
+OL,7,Gmetallimusiikin konkari, jolle joulu ei
+OL,8,Gole mik{{n vieras sesonki. Laulaja JP
+OL,9,GLepp{luoto julkaisi juuri oman ja
+OL,10,Gvarsin riisutun joululevyns{ "Joulu
+OL,11,GPohjolassa". Oman levyn ja
+OL,12,Gkonserttikiertueen lis{ksi Lepp{luoto
+OL,13,Gon mukana my|s suositulla Raskasta
+OL,14,Gjoulua -kiertueella. Kuinka artisti
+OL,15,Gmoisesta joulukiireest{ selvi{{, kun
+OL,16,Gh{n on lis{ksi ollut joulukuussa
+OL,17,Glaulamassa my|s Y|-yhtyeen keikoilla?
+OL,18,A---------------------------------------
+OL,19,BKlo 23.40 Y|radio
+OL,20,GLaura Haikala
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@lDSfOhrDO^O]sdEKO]

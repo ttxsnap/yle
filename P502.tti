@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 1/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
+OL,2,K
+OL,3,BMies kuoli ulosajossa Pieks{m{ell{
+OL,4,GNuorehko mies kuoli henkil|auton
+OL,5,Gulosajossa Pieks{m{en Vehmaskyl{ss{
+OL,6,Gsunnuntai-iltana.
+OL,7,FPoliisin mukaan Pieks{m{en suunnasta
+OL,8,Ftullut auto suistui tielt{ kantatie
+OL,9,F72:lla noin kilometri ennen Virtasalmen
+OL,10,Fristeyst{ ja p{{tyi kulkusuunnassaan
+OL,11,Fvasemmalle ojaan kyljelleen. Kuljettaja
+OL,12,Foli autossa yksin.
+OL,13,GPoliisi sai ilmoituksen onnettomuudesta
+OL,14,Ghieman ennen iltaseitsem{{.
+OL,15,FPoliisi tutkii ulosajoa
+OL,16,Fliikenneturvallisuuden vaarantamisena.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BSuomen tuulivoima takkuaa nyt, kun
 OL,4,Blavat j{{tyv{t - kestoa on vaikeaa
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDHPOhydACOh
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 2/5
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BMikkeli antoi vanhan s{hk|laitoksen
 OL,4,Bnuorille - pian b{ndit treenaavat
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOhyDQbOh
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          LAUANTAI   G 3/5
+OL,1,D]GEtel{-Savo          LAUANTAI   G 4/5
 OL,2,K
 OL,3,BJumalanpalveluksissakin hy|dynnet{{n
 OL,4,Bteko{ly{ - Savonlinnassa saarna k{{ntyy
@@ -83,11 +110,11 @@ OL,21,Fkuunnella sit{ kuulokkeiden kautta
 OL,22,Fvalitsemallaan kielell{.
 OL,23,K
 OL,26,@lDEJOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 4/5
+OL,1,D]GEtel{-Savo          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BJukurit-Jokerit-ottelu jouduttiin
 OL,4,Bkeskeytt{m{{n - syyn{ Jokeri-fanien
@@ -111,31 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kDDHOhldGOOhuDDHOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BEtel{savolaismiehelle ehdotonta
-OL,4,Bvankeutta t|rke{st{ lapsenraiskauksesta
-OL,5,B- tuomittu aiemmin Mikkelin Siekkil{n
-OL,6,Byliajosta
-OL,7,GEtel{-Savon k{r{j{oikeus tuomitsi 33-
-OL,8,Gvuotiaan miehen tekoaikaan 15-vuotiaan
-OL,9,Glapsen t|rke{st{ raiskauksesta.
-OL,10,FEtel{-Savon k{r{j{oikeus on tuominnut
-OL,11,F33-vuotiaan miehen
-OL,12,Fvankeusrangaistukseen t|rke{st{
-OL,13,Flapsenraiskauksesta ja kulkuneuvon
-OL,14,Fkuljettamisesta oikeudetta.
-OL,15,GSyytt{j{n mukaan mies oli v{kisin
-OL,16,Gsukupuoliyhteydess{ tapahtuma-aikaan
-OL,17,G15-vuotiaan lapsen kanssa. Raiskaus
-OL,18,Gtapahtui miehen vanhassa asunnossa
-OL,19,GMikkeliss{ huhtikuussa 2026.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@md@AOh

@@ -3,9 +3,9 @@ PN,40301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 1/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 1/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
 OL,6,GVaroitukset merialueilla
@@ -14,95 +14,95 @@ OL,8,GEi varoituksia.
 OL,9,K
 OL,10,GS{{ennuste seuraavalle 24 tunnille
 OL,11,K
-OL,12,GY|ll{ etel{st{ saapuu etel{iselle
-OL,13,GIt{merelle matalapaine, joka liikkuu
-OL,14,Gp{iv{n aikana Selk{merelle.
-OL,15,K
-OL,16,FSuomenlahden it{osa:GEtel{n ja kaakon
-OL,17,Gv{list{ tuulta 4-8 m/s. Aamulla
-OL,18,Gvoimistuvaa tuulta, aamup{iv{st{ alkaen
-OL,19,G8-13 m/s. Iltap{iv{st{ alkaen paikoin
-OL,20,Gvesisadetta, muuten hyv{ n{kyvyys.
-OL,21,K
-OL,22,K
+OL,12,GEtel{isell{ It{merell{ on matalapaine,
+OL,13,Gjoka liikkuu p{iv{n aikana
+OL,14,GSelk{merelle. Norjanmerell{ on toinen
+OL,15,Gmatalapaine.
+OL,16,K
+OL,17,FSuomenlahden it{osa:GVoimistuvaa
+OL,18,Getel{tuulta, aluksi 5-7 m/s,
+OL,19,Gaamup{iv{st{ alkaen 8-13 m/s. Aamulla
+OL,20,Gpaikoin sumua. Iltap{iv{st{ alkaen
+OL,21,Gpaikoin vesisadetta, joka muuttuu
+OL,22,Gtihkusateeksi, muuten hyv{ n{kyvyys.
 OL,23,K
 PN,40302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 2/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 2/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSuomenlahden l{nsiosa:GV{hitellen
-OL,7,Gvoimistuvaa etel{n ja kaakon v{list{
-OL,8,Gtuulta, aluksi 3-7 m/s, aamup{iv{st{
-OL,9,Galkaen 8-13 m/s, illalla ylimmill{{nC15
-OL,10,Cm/s.GP{iv{ll{ ja illalla paikoin
-OL,11,Gvesisadetta, muuten hyv{ n{kyvyys.
-OL,12,K
-OL,13,FPohjois-It{meren it{osa:GV{hitellen
-OL,14,Gvoimistuvaa etel{n ja kaakon v{list{
-OL,15,Gtuulta, aluksi 5-8 m/s, aamup{iv{st{
-OL,16,GalkaenC9-14 m/s.GAamusta alkaen paikoin
-OL,17,Gvesisadetta, muuten hyv{ n{kyvyys.
-OL,18,K
-OL,19,FPohjois-It{meren l{nsiosa:
-OL,20,GKaakkoistuulta 4-8 m/s. Illalla v{h{n
-OL,21,Gvoimistuvaa l{nteen k{{ntyv{{ tuulta 7-
-OL,22,G9 m/s. Aamuy|st{ alkaen paikoin
-OL,23,Gvesisadetta, muuten hyv{ n{kyvyys.
+OL,6,FSuomenlahden l{nsiosa:GEtel{n ja kaakon
+OL,7,Gv{list{ tuulta 6-11 m/s. Iltap{iv{ll{
+OL,8,Gnopeasti voimistuvaa tuulta 7-12 m/s,
+OL,9,Gylimmill{{nC15 m/s.GIllasta alkaen
+OL,10,Gheikkenev{{ tuulta, iltay|st{ alkaen
+OL,11,Glounaaseen k{{ntyv{{ tuulta, aamuy|ll{
+OL,12,G7-11 m/s. Aamulla paikoin sumua.
+OL,13,GAamup{iv{st{ alkaen paikoin
+OL,14,Gvesisadetta, muuten hyv{ n{kyvyys.
+OL,15,K
+OL,16,FPohjois-It{meren it{osa:GEtel{n ja
+OL,17,Gkaakon v{list{ tuultaC9-14 m/s.GIllasta
+OL,18,Galkaen v{hitellen heikkenev{{ l{nteen
+OL,19,Gk{{ntyv{{ tuulta, iltay|ll{ 6-10 m/s.
+OL,20,GAamup{iv{st{ alkaen paikoin
+OL,21,Gvesisadetta, muuten hyv{ n{kyvyys.
+OL,22,K
+OL,23,K
 PN,40303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 3/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 3/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FAhvenanmeri:GId{n ja kaakon v{list{
-OL,7,Gtuulta 4-8 m/s. Iltap{iv{st{ alkaen
-OL,8,Gvoimistuvaa l{nnen ja luoteen v{lille
-OL,9,Gk{{ntyv{{ tuulta, illalla 5-9 m/s.
-OL,10,GKeskiy|st{ alkaen paikoin vesisadetta,
-OL,11,Gmuuten hyv{ n{kyvyys.
-OL,12,K
-OL,13,FSaaristomeri:GVoimistuvaa
-OL,14,Gkaakkoistuulta, aluksi 2-5 m/s,
-OL,15,Gaamuy|st{ alkaen 4-9 m/s, illalla
-OL,16,Gylimmill{{n 11 m/s. Illalla lounaan
-OL,17,Gpuolelle k{{ntyv{{ tuulta. Aamuy|st{
-OL,18,Galkaen paikoin vesisadetta, muuten hyv{
-OL,19,Gn{kyvyys.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,6,FPohjois-It{meren l{nsiosa:
+OL,7,GKaakkoistuulta 3-7 m/s, ylimmill{{n 9
+OL,8,Gm/s. Iltap{iv{st{ alkaen l{nteen
+OL,9,Gk{{ntyv{{ tuulta. Aluksi paikoin
+OL,10,Gvesisadetta, muuten hyv{ n{kyvyys.
+OL,11,K
+OL,12,FAhvenanmeri:GKaakkoistuulta 3-7 m/s.
+OL,13,GIltap{iv{st{ alkaen v{hitellen
+OL,14,Gvoimistuvaa l{nnen ja luoteen v{lille
+OL,15,Gk{{ntyv{{ tuulta, iltay|ll{ 5-9 m/s.
+OL,16,GVesisadetta, muuten hyv{ n{kyvyys.
+OL,17,K
+OL,18,FSaaristomeri:GEtel{n ja kaakon v{list{
+OL,19,Gtuulta 4-9 m/s, ylimmill{{n 11 m/s.
+OL,20,GIllasta alkaen heikkenev{{ l{nteen
+OL,21,Gk{{ntyv{{ tuulta, aamuy|ll{ 3-7 m/s.
+OL,22,GAamusta alkaen paikoin vesisadetta,
+OL,23,Gmuuten hyv{ n{kyvyys.
 PN,40304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 4/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 4/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSelk{meren etel{osa:GV{hitellen
-OL,7,Gvoimistuvaa kaakkoistuulta, aluksi 1-4
-OL,8,Gm/s, aamuy|ll{ 5-9 m/s. Aamup{iv{st{
-OL,9,Galkaen heikkenev{{ tuulta, illalla 4-8
-OL,10,Gm/s. Paikoin vesisadetta, muuten hyv{
-OL,11,Gn{kyvyys.
-OL,12,K
-OL,13,FSelk{meren pohjoisosa:GEtel{n ja kaakon
-OL,14,Gv{list{ tuulta 4-8 m/s. Aamusta alkaen
-OL,15,Gheikkenev{{ tuulta, illalla 1-5 m/s.
-OL,16,GPaikoin vesisadetta, muuten hyv{
-OL,17,Gn{kyvyys.
-OL,18,K
-OL,19,K
+OL,6,FSelk{meren etel{osa:GHeikkenev{{
+OL,7,Gkaakkoistuulta 5-9 m/s, illalla
+OL,8,Gylimmill{{n 9 m/s luoteeseen k{{ntyv{{
+OL,9,Gtuulta. Paikoin vesisadetta, muuten
+OL,10,Ghyv{ n{kyvyys.
+OL,11,K
+OL,12,FSelk{meren pohjoisosa:GV{hitellen
+OL,13,Gheikkenev{{ etel{n ja kaakon v{list{
+OL,14,Gtuulta, aluksi 5-8 m/s, illalla 1-5
+OL,15,Gm/s. Iltay|st{ alkaen voimistuvaa
+OL,16,Gpohjoisen ja luoteen v{lille k{{ntyv{{
+OL,17,Gtuulta, aamuy|ll{ 4-6 m/s. Paikoin
+OL,18,Gvesisadetta, joka muuttuu
+OL,19,Gtihkusateeksi. Huono n{kyvyys.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -111,26 +111,26 @@ PN,40305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 5/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 5/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FMerenkurkku:GEtel{n ja kaakon v{list{
-OL,7,Gtuulta 3-7 m/s. Aamusta alkaen
-OL,8,Gheikkenev{{ tuulta, illalla suunnaltaan
-OL,9,Gvaihtelevaa tuulta 1-5 m/s. Aamuy|st{
-OL,10,Galkaen paikoin vesi- tai r{nt{sadetta,
-OL,11,Gmuuten hyv{ n{kyvyys.
-OL,12,K
-OL,13,FPer{meren etel{osa:GEtel{tuulta 4-8
-OL,14,Gm/s. Aamup{iv{st{ alkaen heikkenev{{
-OL,15,Gtuulta, illalla tilap{isesti
-OL,16,Gsuunnaltaan vaihtelevaa tuulta 2-5 m/s.
-OL,17,GAamuy|st{ alkaen paikoin vesi- tai
-OL,18,Gr{nt{sadetta, muuten hyv{ n{kyvyys.
-OL,19,K
-OL,20,K
+OL,6,FMerenkurkku:GHeikkenev{{
+OL,7,Gkaakkoistuulta, aluksi 4-7 m/s, illalla
+OL,8,Gpohjoisen ja luoteen v{lille k{{ntyv{{
+OL,9,Gtuulta 0-3 m/s. Iltay|st{ alkaen
+OL,10,Gvoimistuvaa tuulta, aamuy|ll{ 4-7 m/s.
+OL,11,GAamup{iv{st{ alkaen paikoin vesi- tai
+OL,12,Gr{nt{sadetta. Huono n{kyvyys.
+OL,13,K
+OL,14,FPer{meren etel{osa:GHeikkenev{{ etel{n
+OL,15,Gja kaakon v{list{ tuulta, aluksi 6-8
+OL,16,Gm/s, illalla 2-5 m/s. Iltay|st{ alkaen
+OL,17,Gvoimistuvaa l{nnen puolelle k{{ntyv{{
+OL,18,Gtuulta, aamuy|ll{ 5-9 m/s. Aamup{iv{st{
+OL,19,Galkaen paikoin vesi- tai r{nt{sadetta.
+OL,20,GHuono n{kyvyys.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -138,50 +138,23 @@ PN,40306
 SC,0006
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 6/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
+OL,1,FSH ` IG                          G 6/6
+OL,2,F] Q~4 D Ilmatieteen laitos 21.12.
+OL,3,D] W5 G Meris{{ennuste klo 5.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FPer{meren pohjoisosa:GEtel{tuulta 5-8
-OL,7,Gm/s. Aamup{iv{st{ alkaen heikkenev{{
-OL,8,Gtuulta, illalla 1-5 m/s. Paikoin vesi-
-OL,9,Gtai r{nt{sadetta, enimm{kseen hyv{
-OL,10,Gn{kyvyys.
-OL,11,K
-OL,12,FSaimaa:GEtel{n ja kaakon v{list{ tuulta
-OL,13,G1-4 m/s. Aamuy|st{ alkaen v{hitellen
-OL,14,Gvoimistuvaa tuulta, illalla 4-8 m/s.
-OL,15,GAluksi paikoin heikkoa vesi- tai
-OL,16,Glumisadetta. Maanantaina aamuy|ll{
-OL,17,Gsumua.
-OL,18,K
-OL,19,GS{{tiedotus 2 vrk merenkulkijoille
-OL,20,G20.12.2026 klo 19
-OL,21,K
-OL,22,K
-OL,23,K
-PN,40307
-SC,0007
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 7/7
-OL,2,F] Q~4 D Ilmatieteen laitos 20.12.
-OL,3,D] W5 G Meris{{ennuste klo 21.00
-OL,4,Q  "##
-OL,5,K
-OL,6,GOdotettavissa maanantai-illasta
-OL,7,Gtiistai-iltaan:  Suomenlahti, Pohjois-
-OL,8,GIt{meri ja Saaristomeri:
-OL,9,GEtel{npuoleista tuulta alleC14 m/s.
-OL,10,GY|st{ alkaen tuuli heikkenee ja k{{ntyy
-OL,11,Gl{nnen puolelle, p{iv{ll{
-OL,12,Gtodenn{k|isimmin heikkoa tuulta.
+OL,6,FPer{meren pohjoisosa:GEtel{n ja kaakon
+OL,7,Gv{list{ tuulta 6-9 m/s. Iltap{iv{st{
+OL,8,Galkaen heikkenev{{ tuulta, aamuy|ll{ 1-
+OL,9,G5 m/s. Huomenna aamuy|ll{ voimistuvaa
+OL,10,Gluoteen puolelle k{{ntyv{{ tuulta 5-8
+OL,11,Gm/s. Aamusta alkaen paikoin r{nt{- tai
+OL,12,Gvesisadetta, muuten hyv{ n{kyvyys.
 OL,13,K
-OL,14,FAhvenanmeri ja Pohjanlahti:GPohjoisen
-OL,15,Gja l{nnen v{list{ tuulta alle 10 m/s.
-OL,16,GAamulla tuuli heikkenee, p{iv{ll{
-OL,17,Gtodenn{k|isimmin heikkoa tuulta.
+OL,14,FSaimaa:GEtel{n ja kaakon v{list{ tuulta
+OL,15,G3-7 m/s. Aamulla sumua.
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

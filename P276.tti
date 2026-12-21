@@ -21,7 +21,7 @@ OL,15,K
 OL,16,FRunkosarjassa pelataan 22 kierrosta
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 275
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,27 +32,27 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV A    G 2/8
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GRaPy         - LrNMKY       B85-84
-OL,5,GHuima        - Pantterit    B105-76
-OL,6,K
-OL,7,Bsu 3.1.2027
-OL,8,GKarkkila     - LrNMKY       Fklo 16.00
-OL,9,GRaPy         - Pyrint| A    Fklo 17.00
-OL,10,GHNMKY        - ACO Basket   Fklo 17.00
-OL,11,GPantterit    - Kobrat       Fklo 17.00
-OL,12,K
-OL,13,Bto 7.1.2027
-OL,14,GLrNMKY       - Huima        Fklo 18.30
-OL,15,GJBA          - Pantterit    Fklo 18.30
-OL,16,GPyrint| A    - Karkkila     Fklo 19.00
-OL,17,K
-OL,18,Bpe 8.1.2027
-OL,19,GACO Basket   - RaPy         Fklo 18.30
-OL,20,GKobrat       - HBA          Fklo 18.30
-OL,21,GToPo         - HNMKY        Fklo 18.30
-OL,22,B         Otteluseuranta s. 275
-OL,23,K
+OL,3,Bsu 3.1.2027
+OL,4,GKarkkila     - LrNMKY       Fklo 16.00
+OL,5,GRaPy         - Pyrint| A    Fklo 17.00
+OL,6,GHNMKY        - ACO Basket   Fklo 17.00
+OL,7,GPantterit    - Kobrat       Fklo 17.00
+OL,8,K
+OL,9,Bto 7.1.2027
+OL,10,GLrNMKY       - Huima        Fklo 18.30
+OL,11,GJBA          - Pantterit    Fklo 18.30
+OL,12,GPyrint| A    - Karkkila     Fklo 19.00
+OL,13,K
+OL,14,Bpe 8.1.2027
+OL,15,GACO Basket   - RaPy         Fklo 18.30
+OL,16,GKobrat       - HBA          Fklo 18.30
+OL,17,GToPo         - HNMKY        Fklo 18.30
+OL,18,K
+OL,19,Bke 13.1.2027
+OL,20,GHBA          - HNMKY        Fklo 18.30
+OL,21,K
+OL,22,Bpe 15.1.2027
+OL,23,GJBA          - Kobrat       Fklo 18.30
 PN,27603
 SC,0003
 PS,8140
@@ -75,7 +75,7 @@ OL,15,FRunkosarjassa pelataan 20 kierrosta
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 275
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -86,25 +86,25 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN I DIV B    G 4/8
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GPeU-Basket   - KB Academy   B79-75
+OL,3,Bto 7.1.2027
+OL,4,GKTP          - HyPo         Fklo 18.30
 OL,5,K
-OL,6,Bto 7.1.2027
-OL,7,GKTP          - HyPo         Fklo 18.30
-OL,8,K
-OL,9,Bpe 8.1.2027
-OL,10,GBC Nokia     - PuHu         Fklo 18.30
-OL,11,GRaiders      - TuNMKY       Fklo 19.00
-OL,12,K
-OL,13,Bsu 10.1.2027
-OL,14,GHonka II     - KB Academy   Fklo 17.00
-OL,15,GPeU-Basket   - Pajulahti    Fklo 17.00
+OL,6,Bpe 8.1.2027
+OL,7,GBC Nokia     - PuHu         Fklo 18.30
+OL,8,GRaiders      - TuNMKY       Fklo 19.00
+OL,9,K
+OL,10,Bsu 10.1.2027
+OL,11,GHonka II     - KB Academy   Fklo 17.00
+OL,12,GPeU-Basket   - Pajulahti    Fklo 17.00
+OL,13,K
+OL,14,Bke 13.1.2027
+OL,15,GPajulahti    - Honka II     Fklo 18.30
 OL,16,K
-OL,17,Bke 13.1.2027
-OL,18,GPajulahti    - Honka II     Fklo 18.30
-OL,19,K
+OL,17,Bpe 15.1.2027
+OL,18,GTuNMKY       - PeU-Basket   Fklo 18.30
+OL,19,GPuHu         - Ura Basket   Fklo 20.00
 OL,20,K
-OL,21,B         Otteluseuranta s. 275
+OL,21,K
 OL,22,K
 OL,23,K
 PN,27605
@@ -131,7 +131,7 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,B         Otteluseuranta s. 275
+OL,21,K
 OL,22,K
 OL,23,K
 PN,27606
@@ -142,25 +142,25 @@ OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 6/8
 OL,2,K
 OL,3,BLOHKO A
 OL,4,K
-OL,5,Bsu 20.12.
-OL,6,GToPo II      - LePy         B79-80
-OL,7,GHuima        - Pyrint| A    B58-75
-OL,8,GEBT II       - Honka II     B101-47
-OL,9,K
-OL,10,Bpe 8.1.2027
-OL,11,GTuNMKY       - Honka II     Fklo 18.30
-OL,12,GHNMKY        - Puhuttaret   Fklo 19.30
-OL,13,K
-OL,14,Bsu 10.1.2027
-OL,15,GToPo II      - HNMKY        Fklo 14.00
-OL,16,GEBT II       - Huima        Fklo 17.00
-OL,17,GPantterit    - Pyrint| A    Fklo 17.00
-OL,18,GPuhuttaret   - LePy         Fklo 17.00
-OL,19,K
-OL,20,Bpe 15.1.2027
-OL,21,GPuhuttaret   - Honka II     Fklo 17.30
-OL,22,K
-OL,23,B         Otteluseuranta s. 275
+OL,5,Bpe 8.1.2027
+OL,6,GTuNMKY       - Honka II     Fklo 18.30
+OL,7,GHNMKY        - Puhuttaret   Fklo 19.30
+OL,8,K
+OL,9,Bsu 10.1.2027
+OL,10,GToPo II      - HNMKY        Fklo 14.00
+OL,11,GEBT II       - Huima        Fklo 17.00
+OL,12,GPantterit    - Pyrint| A    Fklo 17.00
+OL,13,GPuhuttaret   - LePy         Fklo 17.00
+OL,14,K
+OL,15,Bpe 15.1.2027
+OL,16,GPuhuttaret   - Honka II     Fklo 17.30
+OL,17,K
+OL,18,Bsu 17.1.2027
+OL,19,GPyrint| A    - EBT II       Fklo 12.00
+OL,20,GHonka II     - ToPo II      Fklo 14.00
+OL,21,GHuima        - TuNMKY       Fklo 14.00
+OL,22,GLePy         - Pantterit    Fklo 17.00
+OL,23,K
 PN,27607
 SC,0007
 PS,8140
@@ -185,7 +185,7 @@ OL,17,FRunkosarjassa pelataan 20 kierrosta
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,B         Otteluseuranta s. 275
+OL,21,K
 OL,22,K
 OL,23,K
 PN,27608
@@ -196,22 +196,22 @@ OL,1,B]DKORIPALLO ]GNAISTEN I DIVISIOONG 8/8
 OL,2,K
 OL,3,BLOHKO B
 OL,4,K
-OL,5,Bsu 20.12.
-OL,6,GKataja       - BC Nokia II  B47-87
-OL,7,GVilpas       - PeKa A       B54-58
-OL,8,GHyPo         - Feeniks      B84-82
-OL,9,GTikS         - Kouvot       B75-72
-OL,10,K
-OL,11,Bla 2.1.2027
-OL,12,GVilpas       - Feeniks      Fklo 12.00
-OL,13,K
-OL,14,Bsu 3.1.2027
-OL,15,GTikS         - PeKa A       Fklo 14.00
-OL,16,GJBA          - Kouvot       Fklo 15.00
-OL,17,K
-OL,18,Bke 6.1.2027
-OL,19,GKataja       - Catz         Fklo 13.30
-OL,20,GBC Nokia II  - Lemkem       Fklo 18.30
-OL,21,GHyPo         - JBA          Fklo 18.30
-OL,22,K
-OL,23,B         Otteluseuranta s. 275
+OL,5,Bla 2.1.2027
+OL,6,GVilpas       - Feeniks      Fklo 12.00
+OL,7,K
+OL,8,Bsu 3.1.2027
+OL,9,GTikS         - PeKa A       Fklo 14.00
+OL,10,GJBA          - Kouvot       Fklo 15.00
+OL,11,K
+OL,12,Bke 6.1.2027
+OL,13,GKataja       - Catz         Fklo 13.30
+OL,14,GBC Nokia II  - Lemkem       Fklo 18.30
+OL,15,GHyPo         - JBA          Fklo 18.30
+OL,16,K
+OL,17,Bsu 10.1.2027
+OL,18,GCatz         - BC Nokia II  Fklo 15.00
+OL,19,GKouvot       - Kataja       Fklo 15.00
+OL,20,GPeKa A       - JBA          Fklo 15.00
+OL,21,GLemkem       - HyPo         Fklo 17.00
+OL,22,GFeeniks      - TikS         Fklo 17.00
+OL,23,K

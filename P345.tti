@@ -1,23 +1,51 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Su 20.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.55 Ykk|skolumni: Tieteen
-OL,5,Bhy|dytt|myydest{ meuhkaavat kriitikot
-OL,6,Bovat oikeassa, vaikka eiv{t sit{ itse
-OL,7,Bymm{rr{k{{n
-OL,8,GVain j{lkiviisas osaa erotella
-OL,9,Ghy|dyllisen ja hy|dytt|m{n tutkimuksen
-OL,10,Gtoisistaan, ja silloinkin kannattaa
-OL,11,Gmalttaa v{hint{{n sata vuotta,
-OL,12,Gkosmologian emeritusprofessori Kari
-OL,13,GEnqvist toteaa.
+OL,4,BKlo 06.30 Hartaita s{veli{
+OL,5,GTuntematon: Profeetat aikanaan (virsi
+OL,6,G934) (Sanna Vuolteenaho, laulu, Pekka
+OL,7,GSil`n, nokkahuilu, Eero Palviainen,
+OL,8,Gluuttu, ja Elisa Sepp{nen,
+OL,9,Gly|m{soittimet).
+OL,10,K
+OL,11,GTuntematon: Iloitse, kaikki kansa
+OL,12,G(virsi 10) (RKK/Tarja Viitanen, ja
+OL,13,GPertti Eerola, urut).
 OL,14,K
-OL,15,K
-OL,16,K
+OL,15,GSmith (sov. Syrj{niemi): Herrani
+OL,16,Gsuuruutta nyt ylist{n (virsi 753)
+OL,17,G(Reisj{rven kristillisen opiston
+OL,18,Gnuorten kuoro ja sekakuoro/Susanna
+OL,19,GP|yht{ri).
+OL,20,K
+OL,21,GT. Kuusisto: Nuori neitsyt Maria (virsi
+OL,22,G53) (Oulaisten Nuorisokuoro/Tapani
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 06.50 Aamuhartaus
+OL,5,G"T{ss{ olen -joulukalenteri: 4 p{iv{{
+OL,6,Gjouluun"
+OL,7,GT{ss{ olen -joulukalenterissa
+OL,8,Guskontodialogin asiantuntija Pekka Y.
+OL,9,GHiltunen puhuu Jeesuksesta, jonka
+OL,10,Gkuninkuus ei ole t{st{ maailmasta.
+OL,11,GJesajan kirjasta lukee Krista Kosonen.
+OL,12,G(Jes. 9:5)
+OL,13,K
+OL,14,GJoulukuun arkiaamuissa kuullaan
+OL,15,Gmeditatiivisia T{ss{ olen -hartauksia
+OL,16,Gjoulukalenterina.
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +53,166 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 07.06 Aamusoitto
+OL,5,GLiszt: Paimenet seimen {{rell{ (Roland
+OL,6,GP|ntinen, piano).
+OL,7,K
+OL,8,GLalande: Joulusinfonia (Harmonia Nova -
+OL,9,Gork./Didier Bouture).
+OL,10,K
+OL,11,GK|hler: Nu t{ndas tusen juleljus (Jonas
+OL,12,GKaufmann, tenori, ja Cologne Studio Big
+OL,13,GBand/Wieland Reissmann).
+OL,14,K
+OL,15,GTuntematon: In dulci Jubilo (Nyt
+OL,16,Gilovirtt{ veisaten) (Andrew Lawrence-
+OL,17,GKing, barokkiharppu).
+OL,18,K
+OL,19,GRauch: Sonaatti kolmelle viululle ja
+OL,20,Gcontinuolle n:o 10 A-duuri (Pastorella)
+OL,21,G(Bojan Cicic, viulu, ja The Illyria
+OL,22,GConsort).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GAnderson: Sleigh ride (The Ronettes).
+OL,6,GRea: Driving home for Christmas (Chris
+OL,7,GRea).
+OL,8,GBlum: Kuljen taas kotiinp{in (Tapani
+OL,9,GKansa).
+OL,10,GArefeldt: Nu {r julen }ter h{r (Alice
+OL,11,GBabs).
+OL,12,GGullmar/Morris: Tomten blott {r vaken
+OL,13,G(Harry Brandelius).
+OL,14,GKansans{v./Francker: Ding-dong-ding
+OL,15,G(Laila Kinnunen, Nora Brockstedt, Lill-
+OL,16,GBabs ja Dario Campeotto).
+OL,17,GMaasalo: Joulun kellot (Harmony
+OL,18,GSisters).
+OL,19,GPierpont: Kulkuset (Brita Koivunen).
+OL,20,GChinn/Chapman: Lonely this Christmas
+OL,21,G(Mud).
+OL,22,GDavis: In the ghetto (Elvis Presley).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Virtasen taloushistoria:
+OL,5,BVauvoille osakkeita valtiolta?
+OL,6,GMiksi kaikille vauvoille pit{isi avata
+OL,7,Gosaketili? Ja miksi valtion pit{isi
+OL,8,Glahjoittaa niihin omia osakkeitaan?
+OL,9,GVieraina ovat Suomen Osakes{{st{j{t
+OL,10,Gry:n puheenjohtaja Jussi Koskinen ja
+OL,11,Gtoimitusjohtaja Karri Salmi
+OL,12,A---------------------------------------
+OL,13,BKlo 11.00 V{lilevyj{: Joululevyj{
+OL,14,Btehd{{n yh{!
+OL,15,GUusien joululevyjen kuuntelu on kuin
+OL,16,Gpaketteja avaisi: Saattaa saada ihanan
+OL,17,Gyll{tyksen, ja vaikkei saisikaan niin
+OL,18,Gajatus on t{rkein. Toimittajana Kare
+OL,19,GEskola.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.57 P{iv{n mietelause ja Turun
+OL,5,Btuomiokirkon kello ly| 12
+OL,6,GKanteletar
+OL,7,K
+OL,8,GLukijana on Joni Timonen.
+OL,9,A---------------------------------------
+OL,10,BKlo 12.05 El{v{ historia: [l{ mene
+OL,11,Bliian my|h{{n saunaan! - tonttujen
+OL,12,Bhurja historia
+OL,13,GKIlttien joulutonttujen esivanhemmat
+OL,14,Golivat hurjaa porukkaa. Kansanperinteen
+OL,15,Gtontut ja haltijat suojelivat taloa ja
+OL,16,Gsen v{ke{, mutta suuttuessaan ne
+OL,17,Gpolttivat saunan, heitteliv{t
+OL,18,Ghuonekaluja tai l|ylyttiv{t huonosti
+OL,19,Gk{ytt{ytyv{n hengilt{.
+OL,20,GHaastateltavina Heikki Saure ja Kaarina
+OL,21,GKoski. Toimittaja Kaisa Pulakka.
+OL,22,G[{nisuunnittelu Katja Kostiainen.
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@sDLXOh
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.00 Politiikkaradio: Suomen
+OL,5,Btalousennusteet
+OL,6,GSuomen talous kasvaakin aiemmin
+OL,7,Gennustettua hitaammin. Haastattelussa
+OL,8,GSAK:n p{{ekonomisti Patrizio Laina ja
+OL,9,GEtlan p{{ekonomisti Jenni P{{kk|nen.
+OL,10,GToimittajana on Linda Pelkonen.
+OL,11,A---------------------------------------
+OL,12,BKlo 13.30 Yksi on hyv{{ seuraa
+OL,13,GMakaroff: Ketun joululaulu (Rajaton).
+OL,14,K
+OL,15,A---------------------------------------
+OL,16,BKlo 13.35 Aitiovieras: Maanantaimuseo -
+OL,17,BV{est|nsuojamuseo
+OL,18,GMaanataimuseo -sarjassa Martko
+OL,19,GMIettinen vierailee joulukaudella taas
+OL,20,Gviidess{, erilaisessa museossa. Nyt
+OL,21,Gvuorossa V{est|nsuojelumuseo.
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Musiikkiaitio: Arkihuolesi
+OL,5,Bkaikki heit{
+OL,6,GJuontajana Miia Lahti. L{hde mukaan
+OL,7,Gmusiikin maailmankiertueelle.
+OL,8,GL{hetyksess{ mukana my|s
+OL,9,Gkulttuurikokemuksia ja kurkistuksia
+OL,10,Gkonserttien kulisseihin.
+OL,11,K
+OL,12,K
+OL,13,GConnick: The Happy Elf (Harry Connick,
+OL,14,GJr.).
+OL,15,K
+OL,16,GKansans{v. (Englanti): God rest ye
+OL,17,Gmerry gentlemen (Ezra Collective).
+OL,18,K
+OL,19,GSting, MacMaster: Christmas at sea
+OL,20,G(Sting).
+OL,21,K
+OL,22,GLithenius: Nu str}r jul vid sn|ig port
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346

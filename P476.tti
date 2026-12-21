@@ -6,26 +6,26 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 1/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fsu klo 23.58           sivuilla 480,481
-OL,5,G22 Winnipeg - Dallas, J{{kiekko
+OL,4,Fma klo 09.58           sivuilla 480,481
+OL,5,G 1 Macarthur FC - Central Coast, Jalkap
 OL,6,K
-OL,7,Fma klo 00.58
-OL,8,G23 CLE Cavaliers - UTA Jazz, Koripallo
+OL,7,Fma klo 17.58
+OL,8,G 2 TPS - K{rp{t, J{{kiekko
 OL,9,K
-OL,10,Fma klo 02.58
-OL,11,G24 Colorado - Seattle, J{{kiekko
+OL,10,Fma klo 18.28
+OL,11,G 3 Sport - Tappara, J{{kiekko
 OL,12,K
-OL,13,Fma klo 09.58
-OL,14,G 1 Macarthur FC - Central Coast, Jalkap
+OL,13,Fma klo 18.58
+OL,14,G 4 Trabzonspor - Kocaelispor, Jalkapall
 OL,15,K
-OL,16,Fma klo 17.58
-OL,17,G 2 TPS - K{rp{t, J{{kiekko
+OL,16,Fma klo 20.43
+OL,17,G 5 Fribourg - Langnau, J{{kiekko
 OL,18,K
-OL,19,Fma klo 18.28
-OL,20,G 3 Sport - Tappara, J{{kiekko
+OL,19,Fma klo 20.58
+OL,20,G 6 Toronto - Washington, J{{kiekko
 OL,21,K
-OL,22,Fma klo 18.58
-OL,23,G 4 Trabzonspor - Kocaelispor, Jalkapall
+OL,22,Fma klo 21.58
+OL,23,G 7 Chelsea - Aston Villa, Jalkapallo
 PN,47602
 SC,0002
 PS,8140
@@ -33,22 +33,22 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 2/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fma klo 20.43           sivuilla 480,481
-OL,5,G 5 Fribourg - Langnau, J{{kiekko
+OL,4,Fma klo 21.58           sivuilla 480,481
+OL,5,G 8 Athletic - Betis, Jalkapallo
 OL,6,K
-OL,7,Fma klo 20.58
-OL,8,G 6 Toronto - Washington, J{{kiekko
+OL,7,Fti klo 01.58
+OL,8,G 9 Florida - St.Louis, J{{kiekko
 OL,9,K
-OL,10,Fma klo 21.58
-OL,11,G 7 Chelsea - Aston Villa, Jalkapallo
-OL,12,G 8 Athletic - Betis, Jalkapallo
-OL,13,K
-OL,14,Fti klo 01.58
-OL,15,G 9 Florida - St.Louis, J{{kiekko
-OL,16,K
-OL,17,Fti klo 04.58
-OL,18,G10 Vegas - Carolina, J{{kiekko
-OL,19,K
+OL,10,Fti klo 04.58
+OL,11,G10 Vegas - Carolina, J{{kiekko
+OL,12,K
+OL,13,CMONIVETO              F     kertoimet
+OL,14,Fma klo 17.58                sivulla 482
+OL,15,G 8 Liiga-Moniveto
+OL,16,G    TPS - K{rp{t
+OL,17,G    Sport - Tappara
+OL,18,CBonusrahaa - 20 000 e lis{t{{n
+OL,19,Cjakosummaan.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -60,24 +60,24 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 3/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fsu klo 23.58                sivulla 482
-OL,5,G 7 NHL-Moniveto
-OL,6,G    Winnipeg - Dallas
-OL,7,G    Edmonton - Anaheim
-OL,8,K
-OL,9,Fma klo 17.58
-OL,10,G 8 Liiga-Moniveto
-OL,11,G    TPS - K{rp{t
-OL,12,G    Sport - Tappara
-OL,13,CBonusrahaa - 20 000 e lis{t{{n
-OL,14,Cjakosummaan.
-OL,15,K
-OL,16,K
-OL,17,Fma klo 21.58
-OL,18,G 9 Futismoniveto
-OL,19,G    Chelsea - Aston Villa
-OL,20,G    Athletic - Betis
-OL,21,G    FC Famalicao - FC Porto
+OL,4,Fma klo 21.58                sivulla 482
+OL,5,G 9 Futismoniveto
+OL,6,G    Chelsea - Aston Villa
+OL,7,G    Athletic - Betis
+OL,8,G    FC Famalicao - FC Porto
+OL,9,K
+OL,10,Fti klo 01.58
+OL,11,G10 NHL-Moniveto
+OL,12,G    Florida - St.Louis
+OL,13,G    Vegas - Carolina
+OL,14,K
+OL,15,Fti klo 20.58
+OL,16,G 1 Futismoniveto
+OL,17,G    Inter - Lazio
+OL,18,G    Barnet - Leicester
+OL,19,G    Sporting CP - Estoril
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,47604
@@ -87,24 +87,24 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 4/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fti klo 01.58                sivulla 482
-OL,5,G10 NHL-Moniveto
-OL,6,G    Florida - St.Louis
-OL,7,G    Vegas - Carolina
-OL,8,K
-OL,9,Fti klo 20.58
-OL,10,G 1 Futismoniveto
-OL,11,G    Inter - Lazio
-OL,12,G    Barnet - Leicester
-OL,13,G    Sporting CP - Estoril
+OL,4,Fke klo 01.58                sivulla 482
+OL,5,G 2 NHL-Moniveto
+OL,6,G    NY Rangers - New Jersey
+OL,7,G    Dallas - Calgary
+OL,8,G    Anaheim - Vegas
+OL,9,CBonusrahaa - 15 000 e jaetaan
+OL,10,Ct{ysosumien kesken.
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,Fke klo 01.58
-OL,16,G 2 NHL-Moniveto
-OL,17,G    NY Rangers - New Jersey
-OL,18,G    Dallas - Calgary
-OL,19,G    Anaheim - Vegas
-OL,20,CBonusrahaa - 15 000 e jaetaan
-OL,21,Ct{ysosumien kesken.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,47605
@@ -141,17 +141,17 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 6/6
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fma klo 00.00                sivulla 487
-OL,5,G 7 Otteluiden maalim{{r{t
-OL,6,G    Winnipeg - Dallas
-OL,7,G    Edmonton - Anaheim
-OL,8,G    Colorado - Seattle
+OL,4,Fma klo 18.00                sivulla 487
+OL,5,G 5 Otteluiden maalim{{r{t
+OL,6,G    TPS - K{rp{t
+OL,7,G    Sport - Tappara
+OL,8,G    Toronto - Washington
 OL,9,K
-OL,10,Fma klo 18.00
-OL,11,G 5 Otteluiden maalim{{r{t
-OL,12,G    TPS - K{rp{t
-OL,13,G    Sport - Tappara
-OL,14,G    Toronto - Washington
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

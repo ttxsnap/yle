@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B23.11 Linnamurhat (12)
-OL,3,G       00.02 Ulkolinja: Eurooppa valmis
-OL,4,G       07.00 Historia: Amerikan vallank
-OL,5,G       08.00 Yle Uutiset 8.00
-OL,6,G TV2  B23.30 [l{ koske! (12)
-OL,7,G       00.00 Paratiisi (12)
-OL,8,G       06.20 Meid{n maamme - V}rt land:
-OL,9,G       06.50 Pikku Kakkonen
+OL,2,G TV1  B07.00 Historia: Amerikan vallank
+OL,3,G       08.00 Yle Uutiset 8.00
+OL,4,G       08.05 Prisma: Dinosaurusten j{lj
+OL,5,G       08.54 Hiljaa, hiljaa
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land:
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 21.12.
+OL,9,G       06.52 Fantti Musikantti (S)
 OL,10,G TeemaB08.12 BUU-klubben
 OL,11,G Fem   08.33 Lumiunelmia (7)
 OL,12,G       08.47 Muumilaakso (7)
 OL,13,G       09.10 Lucian p{iv{n aamu 2026
-OL,14,G MTV3 B23.05 Elokuva: Huonot naiset
-OL,15,G       01.00 Pit{{k| olla huolissaan?
-OL,16,G 4    B22.40 Amazing Race Suomi
-OL,17,G       00.35 Operaatio Napoleon (16)
-OL,18,G SUB  B22.50 Elokuva: Takaa-ajajat
-OL,19,G       01.10 Siskoni on noita
-OL,20,G Jim  B23.30 Erikoisjoukot
-OL,21,G       00.30 Ranuan kummit
-OL,22,G Ava  B23.50 Murha paratiisissa
-OL,23,G       00.45 Doc: ADHD vai ei?
+OL,14,G MTV3 B06.15 Aamus{{
+OL,15,G       06.25 Huomenta Suomi
+OL,16,G 4    B06.00 Bing
+OL,17,G       06.05 Muumilaakson tarinoita
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.05 Monchhichi
+OL,20,G Jim  B09.00 Farmi Suomi
+OL,21,G       10.30 Farmi Suomi
+OL,22,G Ava  B03.10 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

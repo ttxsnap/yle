@@ -1,30 +1,191 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Su 20.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.56 Str|ms|n joulukalenteri
-OL,5,GArjen hy|rin{ unohtuu, kun mukissa
-OL,6,Gjoulu maistuu.
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,BKlo 7.00 Historia: Amerikan
+OL,5,BvallankumousA(12)
+OL,6,G1/6. Vapauden puolesta (1754-1775).
+OL,7,GBritannian verot ja rajoitukset
+OL,8,Glis{{v{t siirtokuntien vastarintaa.
+OL,9,GBostonin teekutsut ja Lexingtonin
+OL,10,Glaukaukset johtavat avoimeen sotaan ja
+OL,11,Gyhdist{v{t kolmetoista siirtokuntaa
+OL,12,Gyhteiseen rintamaan. (U)
+OL,13,A---------------------------------------
+OL,14,BKlo 8.05 Prisma: Dinosaurusten j{ljill{
+OL,15,A(7)ET
+OL,16,GKausi 1, 2/6. Spinosaurus. Pohjois-
+OL,17,GAfrikan maisemissa sata miljoonaa
+OL,18,Gvuotta sitten Spinosaurus johdattaa
+OL,19,Gpoikasensa halki petojen hallitseman
+OL,20,Gmaan kohti ruokaa. Matkan varrella
+OL,21,Gperhe kohtaa hengenvaarallisia uhkia,
+OL,22,Gvain vahvimmat selvi{v{t perille. (U)
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.54 Hiljaa, hiljaaET
+OL,5,GHiljaa, hiljaa. Kuvia, muistoja ja
+OL,6,Gjoulun kajoa. Selma Savolainen, Max
+OL,7,GZenger ja Toomas Keski-S{ntti
+OL,8,Gtulkitsevat uuden version tutusta
+OL,9,Gjoululaulusta. Ohjaus Joonas Josefsson.
+OL,10,A---------------------------------------
+OL,11,BKlo 9.05 Kaipuu maalle
+OL,12,GKausi 3, 1/6. Liikaa miettiv{t asuvat
+OL,13,Grivitalossa. Amandan unelmatalo
+OL,14,Gilmestyy yht{kki{ myyntiin. Se, ett{
+OL,15,Gtalo on valtava, tuoksahtaa
+OL,16,Gummehtuneelta ja sijaitsee sadan
+OL,17,Gkilometrin p{{ss{, ei ole Amandalle
+OL,18,Gongelma.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.25 Anna laulu lahjaksi: Jouluy|
+OL,5,Bjuhlay|ET
+OL,6,GAnna laulu lahjaksi -konsertin
+OL,7,Gorkesteri Espoo Gig Band esitt{{
+OL,8,GJouluy|, juhlay| -kappaleen. Kappalessa
+OL,9,Glaulavat b{ndin j{senet Osmo Ikonen,
+OL,10,GJepa Lambert ja Teri Mantere.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.30 Puoli seitsem{n irtiET
+OL,13,GKauden p{{tt{v{ erikoisl{hetys
+OL,14,GNurmij{rven M{rki|nj{rvelt{. Luvassa
+OL,15,Gtalviuintia, saunan ikiaikaisia
+OL,16,Gperinteit{ ja perinnesaunottaja Laura
+OL,17,GFoonin opastuksella kurkistus
+OL,18,Gsuomalaisen saunakulttuurin saloihin.
+OL,19,GJuontajina Mikko Kek{l{inen ja Minja
+OL,20,GVaris.
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.05 La Promesa - Salaisuuksien
+OL,5,BkartanoA(7)
+OL,6,GKausi 3, 244/250. Nurkkaan ajettu.
+OL,7,GJanan katoaminen her{tt{{ huolta l{hes
+OL,8,Gjokaisessa mutta yksi iloitsee salaa,
+OL,9,Gtosin Cruzin riemu saa pian kolauksen.
+OL,10,GRomulo ja Petra ottavat kunnolla
+OL,11,Gyhteen. Marialla on kuumat paikat.
+OL,12,A---------------------------------------
+OL,13,BKlo 12.00 EgenlandET
+OL,14,GKausi 2, 8/8. Alpo Koivum{ki teki
+OL,15,GKauhajoelle savannin, Pentti Kronqvist
+OL,16,GPietarsaareen arktisen museon. After
+OL,17,GEight on tarjonnut Pietarsaaren
+OL,18,Gnuorille t|it{, kahvia & keikkoja yli
+OL,19,G30 vuotta. Yli-Sokojalla on Suomen
+OL,20,Gpienin kivikirkko.
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+OL,26,@rDABrwsDFLrt
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.30 Rikoksen aakkosetA(12)
+OL,5,GKausi 3, 6/6. Kerro se kukkasin.
+OL,6,GVapautetun vangin ruumis l|ytyy
+OL,7,Gistumassa portailla, vierell{{n
+OL,8,Gkukkakimppu ja pieni kangaspussi. Mit{
+OL,9,GLouise opiskelijoidensa kanssa saa
+OL,10,Gtapauksesta selville?
+OL,11,A---------------------------------------
+OL,12,BKlo 13.25 Nukkekauppias ja kaunis
+OL,13,BLilithB(S)ET
+OL,14,GTarina diktatuurivaltiossa asuvasta
+OL,15,Gnukkekauppiaasta, jonka ep{ill{{n
+OL,16,Golevan anarkisti ja k{tkev{n pommeja
+OL,17,Gnukkeihinsa. O: Jack Witikka. N: Martti
+OL,18,GKatajisto, Hillevi Lagerstam, Heikki
+OL,19,GSavolainen. T: SF. (1955) (Mv) (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.35 Viipurin henkiET
+OL,5,GDokumentti viipurilaisen ravintola
+OL,6,GEspil{n tilanteesta v. 2018. Viipuri on
+OL,7,Gkuulunut vuoroin Ruotsiin, Ven{j{{n ja
+OL,8,GSuomeen. Ravintola Espil{ oli kaupungin
+OL,9,Ghuviel{m{n keskus etenkin vapulta
+OL,10,Galkaneena kes{sesonkina. (2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 15.00 Kadonneet perij{t
+OL,13,G4/5: Kuollut ennen aikojaan. Er{s
+OL,14,Gnainen kuoli asunnossaan yksin ja ilman
+OL,15,Gyhteytt{ perheeseens{. Perint||n
+OL,16,Goikeutettuja sukulaisia etsitt{ess{ k{y
+OL,17,Gilmi, ett{ naisen is{ll{ oli ollut
+OL,18,Genemm{n kuin yksi perhe.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35107
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.00 Suomen historian myytit:
+OL,5,BTalvisotaET
+OL,6,GSyntyik| kuuluisa talvisodan henki kuin
+OL,7,Gtaikaiskusta? Kuinka
+OL,8,Gsuomalaissotilaiden v{liset j{nnitteet
+OL,9,Gvaikuttivat rintamalla? Ja mit{
+OL,10,Gtapahtui yhdelle isois{lle? (2009)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 17.10 Joulukaupan mysteeritA(7)
+OL,13,GKausi 1, 1/6. Kuusitilan murha 1/2.
+OL,14,GJoulukaupan omistaja Emily Lane
+OL,15,Gpaljastaa salaiset kykyns{, kun h{nen
+OL,16,Gyst{v{ns{ joutuu murhasta ep{illyksi.
+OL,17,GEtsiv{ Sam Wilner selviytyy joulun
+OL,18,Gajasta tytt{rens{ Violetin kanssa.
+OL,19,A---------------------------------------
+OL,20,BKlo 17.51 Str|ms|n joulukalenteri
+OL,21,GJos kuusesta viel{ t{hti puuttuu,
+OL,22,Gpaperirulla koristeeksi muuttuu!
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352

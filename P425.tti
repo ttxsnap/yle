@@ -5,11 +5,11 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 1/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D05:25 Riika      BT358
-OL,4,D]G06:00 Helsinki   AY270
-OL,5,D]G12:20 Helsinki   AY644
-OL,6,F]D15:30 Riika      BT356
-OL,7,F]D23:30 Malm|      FTL323
+OL,3,F]D06:00 Helsinki   AY270  Suljett
+OL,4,D]G12:20 Helsinki   AY644  Arvioit 12:35
+OL,5,D]G15:30 Riika      BT356
+OL,6,F]D23:30 Malm|      FTL323
+OL,7,F]D05:25 Riika      BT358
 OL,8,D]G
 OL,9,D]G
 OL,10,F]D
@@ -32,10 +32,10 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 2/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY269  Arvioit 01:44
-OL,4,F]D00:55 Riika      BT357
-OL,5,F]D11:55 Oulu       AY644
-OL,6,D]G14:50 Riika      BT355
+OL,3,D]G11:55 Oulu       AY644
+OL,4,F]D14:50 Riika      BT355
+OL,5,F]D00:20 Helsinki   AY269
+OL,6,D]G00:55 Riika      BT357
 OL,7,D]G
 OL,8,F]D
 OL,9,F]D
@@ -59,14 +59,14 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 3/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D05:25 Riika      BT360
-OL,4,D]G06:00 Helsinki   AY230
+OL,3,F]D05:25 Riika      BT360  L{hteny 05:24
+OL,4,D]G06:00 Helsinki   AY230  Suljett
 OL,5,D]G06:20 Tukholma   SK4231
 OL,6,F]D11:55 Helsinki   AY654
 OL,7,F]D16:15 Maarianham HP286
 OL,8,D]G16:55 Tukholma   SK2727
 OL,9,D]G17:00 Gr.Canaria DK1352
-OL,10,F]D
+OL,10,F]D05:25 Riika      BT360
 OL,11,F]D
 OL,12,D]G
 OL,13,D]G
@@ -86,13 +86,13 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 4/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G23:55 Tukholma   SK2720 Arvioit 23:54
-OL,4,F]D00:20 Helsinki   AY229  Arvioit 00:32
-OL,5,F]D00:50 Riika      BT359
-OL,6,D]G11:30 Tukholma   AY654
-OL,7,D]G11:30 Maarianham HP285
-OL,8,F]D15:30 Gr.Canaria DK1353
-OL,9,F]D16:25 Tukholma   SK2728
+OL,3,D]G11:30 Tukholma   AY654
+OL,4,F]D11:30 Maarianham HP285
+OL,5,F]D15:30 Gr.Canaria DK1353
+OL,6,D]G16:25 Tukholma   SK2728
+OL,7,D]G23:55 Tukholma   SK2720
+OL,8,F]D00:20 Helsinki   AY229
+OL,9,F]D00:50 Riika      BT359
 OL,10,D]G
 OL,11,D]G
 OL,12,F]D
@@ -113,13 +113,13 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 4/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G23:55 Tukholma   SK2720 Arvioit 23:55
-OL,4,F]D00:20 Helsinki   AY229  Arvioit 00:32
-OL,5,F]D00:50 Riika      BT359
-OL,6,D]G11:30 Maarianham HP285
-OL,7,D]G11:30 Tukholma   AY654
-OL,8,F]D15:30 Gr.Canaria DK1353
-OL,9,F]D16:25 Tukholma   SK2728
+OL,3,D]G11:30 Maarianham HP285
+OL,4,F]D11:30 Tukholma   AY654
+OL,5,F]D15:30 Gr.Canaria DK1353
+OL,6,D]G16:25 Tukholma   SK2728
+OL,7,D]G23:55 Tukholma   SK2720
+OL,8,F]D00:20 Helsinki   AY229
+OL,9,F]D00:50 Riika      BT359
 OL,10,D]G
 OL,11,D]G
 OL,12,F]D
@@ -135,76 +135,22 @@ OL,21,F]D
 OL,22,D]G
 OL,23,D]G
 PN,42506
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         TURKU                 G 4/6
-OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G23:55 Tukholma   SK2720 Arvioit 23:55
-OL,4,F]D00:20 Helsinki   AY229  Arvioit 00:32
-OL,5,F]D00:50 Riika      BT359
-OL,6,D]G11:30 Tukholma   AY654
-OL,7,D]G11:30 Maarianham HP285
-OL,8,F]D15:30 Gr.Canaria DK1353
-OL,9,F]D16:25 Tukholma   SK2728
-OL,10,D]G
-OL,11,D]G
-OL,12,F]D
-OL,13,F]D
-OL,14,D]G
-OL,15,D]G
-OL,16,F]D
-OL,17,F]D
-OL,18,D]G
-OL,19,D]G
-OL,20,F]D
-OL,21,F]D
-OL,22,D]G
-OL,23,D]G
-PN,42507
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         TURKU                 G 4/6
-OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G23:55 Tukholma   SK2720 Arvioit 23:53
-OL,4,F]D00:20 Helsinki   AY229  Arvioit 00:32
-OL,5,F]D00:50 Riika      BT359
-OL,6,D]G11:30 Maarianham HP285
-OL,7,D]G11:30 Tukholma   AY654
-OL,8,F]D15:30 Gr.Canaria DK1353
-OL,9,F]D16:25 Tukholma   SK2728
-OL,10,D]G
-OL,11,D]G
-OL,12,F]D
-OL,13,F]D
-OL,14,D]G
-OL,15,D]G
-OL,16,F]D
-OL,17,F]D
-OL,18,D]G
-OL,19,D]G
-OL,20,F]D
-OL,21,F]D
-OL,22,D]G
-OL,23,D]G
-PN,42508
 SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D14:00 Dalaman    T7ZEUS
-OL,4,D]G14:45 Dalaman    GN106
-OL,5,D]G15:00 Tukholma   GN118  L{hteny
-OL,6,F]D05:35 Helsinki   AY450
-OL,7,F]D07:00 Helsinki   AY448
-OL,8,D]G08:55 Helsinki   AY434
-OL,9,D]G10:55 Tampere    AY644
-OL,10,F]D14:20 Helsinki   AY438
-OL,11,F]D16:55 Gr.Canaria JTD802
-OL,12,D]G17:45 Helsinki   AY444
-OL,13,D]G22:15 Helsinki   AY456
+OL,3,F]D05:35 Helsinki   AY450  L{hteny 05:29
+OL,4,D]G07:00 Helsinki   AY448
+OL,5,D]G08:55 Helsinki   AY434
+OL,6,F]D10:55 Tampere    AY644
+OL,7,F]D14:20 Helsinki   AY438
+OL,8,D]G16:55 Gr.Canaria JTD802
+OL,9,D]G17:45 Helsinki   AY444
+OL,10,F]D22:15 Helsinki   AY456
+OL,11,F]D05:35 Helsinki   AY450
+OL,12,D]G
+OL,13,D]G
 OL,14,F]D
 OL,15,F]D
 OL,16,D]G
@@ -215,20 +161,20 @@ OL,20,D]G
 OL,21,D]G
 OL,22,C  HELSINKI-VANTAA s. 426-427
 OL,23,B  Lis{{:Fwww.finavia.fi
-PN,42509
+PN,42507
 SC,0006
 PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 6/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G23:45 Helsinki   AY447  LaskeutE23:36
-OL,4,F]D01:05 Helsinki   AY449
-OL,5,F]D08:15 Helsinki   AY433
-OL,6,D]G10:30 Helsinki   AY435
-OL,7,D]G13:40 Helsinki   AY437
-OL,8,F]D15:50 Gr.Canaria JTD801
-OL,9,F]D17:05 Helsinki   AY443
-OL,10,D]G21:35 Helsinki   AY455
+OL,3,D]G08:15 Helsinki   AY433
+OL,4,F]D10:30 Helsinki   AY435
+OL,5,F]D13:40 Helsinki   AY437
+OL,6,D]G15:50 Gr.Canaria JTD801
+OL,7,D]G17:05 Helsinki   AY443
+OL,8,F]D21:35 Helsinki   AY455
+OL,9,F]D01:05 Helsinki   AY449
+OL,10,D]G
 OL,11,D]G
 OL,12,F]D
 OL,13,F]D

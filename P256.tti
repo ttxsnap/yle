@@ -23,7 +23,7 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,B         Otteluseuranta s. 255
+OL,21,K
 OL,22,K
 OL,23,K
 PN,25602
@@ -32,27 +32,27 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GMIEHET/1-SARJA    G 2/4
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GOsVa         - Sampo        B3-0
-OL,5,GVantaa Ducks - Kiisto       B3-0
-OL,6,GIsku-Veikot  - Kuortane     B3-0
-OL,7,GJankko       - PuMa         B3-0
+OL,3,Bsu 3.1.2027
+OL,4,GSampo        - Isku         Fklo 15.00
+OL,5,GIsku-Veikot  - Jankko       Fklo 16.00
+OL,6,GPuMa         - P{Lu         Fklo 17.00
+OL,7,GKiisto       - OsVa         Fklo 17.00
 OL,8,K
-OL,9,Bsu 3.1.2027
-OL,10,GSampo        - Isku         Fklo 15.00
-OL,11,GIsku-Veikot  - Jankko       Fklo 16.00
-OL,12,GPuMa         - P{Lu         Fklo 17.00
-OL,13,GKiisto       - OsVa         Fklo 17.00
-OL,14,K
-OL,15,Bke 6.1.2027
-OL,16,GHuki JKL     - P{Lu         Fklo 15.30
-OL,17,GIsku         - Isku-Veikot  Fklo 16.00
-OL,18,K
-OL,19,Bto 7.1.2027
-OL,20,GVantaa Ducks - PuMa         Fklo 18.30
+OL,9,Bke 6.1.2027
+OL,10,GHuki JKL     - P{Lu         Fklo 15.30
+OL,11,GIsku         - Isku-Veikot  Fklo 16.00
+OL,12,K
+OL,13,Bto 7.1.2027
+OL,14,GVantaa Ducks - PuMa         Fklo 18.30
+OL,15,K
+OL,16,Bla 9.1.2027
+OL,17,GKuortane     - Kiisto       Fklo 14.00
+OL,18,GLempo-Volley - Jankko       Fklo 15.00
+OL,19,GHuki JKL     - Isku-Veikot  Fklo 15.30
+OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B         Otteluseuranta s. 255
+OL,23,K
 PN,25603
 SC,0003
 PS,8140
@@ -77,7 +77,7 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,B         Otteluseuranta s. 255
+OL,21,K
 OL,22,K
 OL,23,K
 PN,25604
@@ -86,24 +86,24 @@ PS,8140
 CT,8,T
 OL,1,B]DLENTOPALLO ]GNAISET/1-SARJA    G 4/4
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GPuMa HVA     - TuUL         B3-1
-OL,5,GPuWo         - Lempo-Volley B0-3
-OL,6,GTsemppi-82   - Pyrint|      B0-3
-OL,7,GNJ Akatemia  - LP Viesti Ak B1-3
-OL,8,K
-OL,9,Bla 2.1.2027
-OL,10,GPuWo         - NJ Akatemia  Fklo 15.00
+OL,3,Bla 2.1.2027
+OL,4,GPuWo         - NJ Akatemia  Fklo 15.00
+OL,5,K
+OL,6,Bsu 3.1.2027
+OL,7,GIsku         - PuMa HVA     Fklo 15.00
+OL,8,GTsemppi-82   - NJ Akatemia  Fklo 15.00
+OL,9,GJoen Juju    - LP Vampula   Fklo 17.00
+OL,10,GPyrint|      - TuUL         Fklo 17.00
 OL,11,K
-OL,12,Bsu 3.1.2027
-OL,13,GIsku         - PuMa HVA     Fklo 15.00
-OL,14,GTsemppi-82   - NJ Akatemia  Fklo 15.00
-OL,15,GJoen Juju    - LP Vampula   Fklo 17.00
-OL,16,GPyrint|      - TuUL         Fklo 17.00
-OL,17,K
+OL,12,Bke 6.1.2027
+OL,13,GPuMa HVA     - Tsemppi-82   Fklo 14.00
+OL,14,GPuWo         - Joen Juju    Fklo 15.00
+OL,15,GLempo-Volley - Er{          Fklo 15.00
+OL,16,GLP Vampula   - Pyrint|      Fklo 17.00
+OL,17,GLP Viesti Ak - TuUL         Fklo 17.00
 OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,19,Bla 9.1.2027
+OL,20,GPuMa HVA     - PuWo         Fklo 13.00
+OL,21,GTuUL         - Joen Juju    Fklo 15.00
 OL,22,K
-OL,23,B         Otteluseuranta s. 255
+OL,23,K

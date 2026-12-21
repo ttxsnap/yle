@@ -21,7 +21,7 @@ OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 273
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GNAISTEN KORISLIIGA G 2/4
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GKouvottaret  - ViVe         B103-70
-OL,5,K
-OL,6,Bla 9.1.2027
-OL,7,GToPo         - Pyrint|      Fklo 15.00
-OL,8,GViVe         - HBA          Fklo 16.00
-OL,9,GBC Nokia     - Kouvottaret  Fklo 17.00
-OL,10,GPeKa         - Honka        Fklo 17.00
-OL,11,K
-OL,12,Bke 13.1.2027
-OL,13,GBC Nokia     - EBT          Fklo 18.30
-OL,14,GHonka        - Pyrint|      Fklo 18.30
-OL,15,GToPo         - HBA          Fklo 18.30
-OL,16,GPeKa         - Kouvottaret  Fklo 18.30
+OL,3,Bla 9.1.2027
+OL,4,GToPo         - Pyrint|      Fklo 15.00
+OL,5,GViVe         - HBA          Fklo 16.00
+OL,6,GBC Nokia     - Kouvottaret  Fklo 17.00
+OL,7,GPeKa         - Honka        Fklo 17.00
+OL,8,K
+OL,9,Bke 13.1.2027
+OL,10,GBC Nokia     - EBT          Fklo 18.30
+OL,11,GHonka        - Pyrint|      Fklo 18.30
+OL,12,GToPo         - HBA          Fklo 18.30
+OL,13,GPeKa         - Kouvottaret  Fklo 18.30
+OL,14,K
+OL,15,Bpe 15.1.2027
+OL,16,GHBA          - BC Nokia     Fklo 18.30
 OL,17,K
-OL,18,Bpe 15.1.2027
-OL,19,GHBA          - BC Nokia     Fklo 18.30
-OL,20,K
-OL,21,B         Otteluseuranta s. 273
+OL,18,Bla 16.1.2027
+OL,19,GEBT          - ViVe         Fklo 17.00
+OL,20,GKouvottaret  - ToPo         Fklo 17.00
+OL,21,GPyrint|      - PeKa         Fklo 17.00
 OL,22,K
 OL,23,K
 PN,27403

@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Sunnuntai 20.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Maanantai 21.12.
 OL,3,S##########^Q###########################
-OL,4, 21.46GValokuvaajan sielunmessuG(12)BA
-OL,5,      C>360
-OL,6, 23.06GJoulukonsertti Eva Weel Skramin
-OL,7,      GseurassaBAC>360
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,4, 08.12GBUU-klubbenFA
+OL,5, 08.33GLumiunelmiaG(S)
+OL,6, 08.47GMuumilaaksoG(S)BAC>359
+OL,7, 09.10GLucian p{iv{n aamu 2026BAC>359
+OL,8, 09.31GMaatilallisen verta suonissaBA
+OL,9,      C>359
+OL,10, 10.01GJoulu kuninkaallisessa
+OL,11,      Gkuparikeitti|ss{C>359
+OL,12, 10.30GTiett|m{n taipaleen takana -
+OL,13,      GjouluBAC>359
+OL,14, 11.30GMetten jouluC>359
+OL,15, 12.00GSo this is ChristmasG(S)BAC>359
+OL,16, 13.23GHaave V{limerest{G(S)ETC>359
+OL,17, 14.06GKoti-ik{v{G(7)BAC>359
+OL,18, 15.00GLa Promesa - Salaisuuksien
+OL,19,      Gkartano (12)G(7)FAC>359
+OL,20, 16.00GSchjerfbeck New YorkissaETBAC>359
+OL,21, 17.00GRuby ja toivomuskaivoG(7)BAC>359
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Maanantai 21.12.
+OL,3,R##########^W###########################
+OL,4, 17.42GStr|ms|n joulukalenteriBAC>359
+OL,5, 17.45GLivet - suomenruotsalaisia
+OL,6,      GtarinoitaBAC>356
+OL,7, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,8, 18.00GBUU-klubbenFA
+OL,9, 18.20GKl|suksen joulukalenteriG(S)BA
+OL,10, 18.25GHiekkarannallaG(S)BAC>360
+OL,11, 18.30GAikamatka 2G(7)FA
+OL,12, 19.00GKyl{kanavan valtakuntaBAC>360
+OL,13, 19.21GSvenskfinland runtBAC>356
+OL,14, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,15, 19.45GKuusiG(7)ETBAC>360
+OL,16, 20.00GLyran ja Akademen -
+OL,17,      Gjoulukonsertti 2025C>360
+OL,18, 21.00GEfter NioFAC>360
+OL,19, 22.00GYh{ hengiss{G(12)BAC>360
+OL,20, 22.50GSolsidan - Onnea onkimassaG(S)
+OL,21,      C>360
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
