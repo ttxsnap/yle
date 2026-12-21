@@ -12,20 +12,20 @@ OL,6,CRaisiontie. Merkitt{v{{ haittaa
 OL,7,Cmolempiin ajosuuntiin.G
 OL,8,K
 OL,9,GTienrakennus
-OL,10,GTekniikkasillakkeen asennus
+OL,10,GLiikenteen siirto kiertotielle
 OL,11,K
-OL,12,GKiertotie k{yt|ss{
-OL,13,GKatuverkkoa k{ytt{v{ kiertotie:
-OL,14,GKiertotie Naantalin suuntaan: E18 Turun
-OL,15,Gkeh{tie-E8 Rauman valtatie-E63
-OL,16,GSuikkilantie-185 Naantalintie
-OL,17,GKiertotie Helsingin suuntaan: E18 Turun
-OL,18,Gkeh{tie- Raisionkaari-192 Kustavintie-
-OL,19,GE8 Rauman valtatie-E18 Turun keh{tie
-OL,20,K
-OL,21,GAjankohta: 13.07.2026 - 31.12.2026.
-OL,22,GTy|aika: ke-to 22:00-06:00
-OL,23,K
+OL,12,GTie on suljettu liikenteelt{
+OL,13,GKevyen liikenteen v{yl{
+OL,14,Gsuljettu/kavennettu
+OL,15,GKiertotie k{yt|ss{
+OL,16,GKatuverkkoa k{ytt{v{ kiertotie:
+OL,17,GNaantalista Helsingin suuntaan: E18-
+OL,18,GRaisionkaari- 192, kustavintie-E8
+OL,19,GRaumantie-E18
+OL,20,GHelsingist{ Naantalin suuntaan: E18-E8
+OL,21,GRaumantie-E63 Suikkilantie-185
+OL,22,GNaantalintie
+OL,23,GTy|koneita liikenteen seassa
 PN,41702
 SC,0002
 PS,8140

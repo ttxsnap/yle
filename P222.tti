@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,22200
-SC,0000
+PN,22201
+SC,0001
 PS,8140
-OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 20.12.   1/1
-OL,2,T#######################################
-OL,3, Jokerit - SaiPa   B   4-7 (1-3,1-0,2-4)
-OL,4,K
-OL,5,F04.41F0-1 Fridrich (Emanuelsson,Air) yv
-OL,6,F11.09F0-2 Tauslahti (Kramer,Hokkanen)
-OL,7,B12.03B1-2 Kallio (Juolevi,Pulli)
-OL,8,F16.47F1-3 Siikanen (Perttu,Intonen) yv
-OL,9,B34.50B2-3 Rask (H{nnik{inen,Nikkanen)
-OL,10,F48.15F2-4 Salminen (Perttu,Zezelj)
-OL,11,B48.29B3-4 Pulli (Nikkanen)
-OL,12,F50.16F3-5 Siikanen (Perttu,Palmu) yv
-OL,13,B54.46B4-5 Forslund (Curry)
-OL,14,F55.47F4-6 Intonen (Airola,Fridrich) yv
-OL,15,F57.27F4-7 Klintrup (Trejbal) av
-OL,16,K
-OL,17,GMaalivahdit       Yleis|{: 8239
-OL,18,BKarhunen           8+ 9+ 2 = 19
-OL,19,FPiiroinen          9+11+11 = 31
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+CT,8,T
+OL,1,D]G   TPS     - K{rp{t            G 1/2
+OL,2,R#######################################
+OL,3,BTPS
+OL,4,F   M{kiniemi / Ruusu
+OL,5,GWernblom     Haudum       St}l lyren{s
+OL,6,G     Friman       Rafkin
+OL,7,FMunkki       Yliniemi     Koivu
+OL,8,F     Lehtonen     Salin
+OL,9,GM{{tt{       Paajanen     Pikkarainen
+OL,10,G     Binner       Landen
+OL,11,FUusikartano  Kuru         Kallio
+OL,12,F     Orelma       Tuhkala
+OL,13,K
+OL,14,BK{rp{t
+OL,15,F       Rubin / Vedenp{{
+OL,16,GOkany        Tikka        E Erholtz
+OL,17,G     Tichacek     Paaso
+OL,18,FKylm{l{      Koivistoinen Kantner
+OL,19,F     Lepp{nen     Rissanen
+OL,20,GP{kkil{      Hirvonen     Fortier
+OL,21,G     Salmela      Loponen
+OL,22,FS|derlund    T|rnqvist    Ratinen
+OL,23,F     Hermonen     Rautio
+PN,22202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G   Sport   - Tappara           G 2/2
+OL,2,R#######################################
+OL,3,BSport
+OL,4,F    H{rk|nen / Ortio
+OL,5,GHarrison     Palve        Granath
+OL,6,G     Koivisto     Johnsson
+OL,7,FPietil{      Sundstr|m    Heikkinen
+OL,8,F     ]kerstr|m    Ervasti
+OL,9,GNieminen     Grainger     Walther
+OL,10,G     B~rger       Valtanen
+OL,11,FTimonen      Str}ka       Bertrand
+OL,12,F     Lev{nen      V{nninen
+OL,13,K
+OL,14,BTappara
+OL,15,F    Heljanko / Metsola
+OL,16,GRautiainen   Rauhala      Blichfeld
+OL,17,G     Je Mattila   Pulkkinen
+OL,18,FHaapala      Ju Mattila   Simontaival
+OL,19,F     Tuulola      Strandell
+OL,20,GWi}          Sallinen     Noiva
+OL,21,G     Kivist|      Kulonummi
+OL,22,FVanhatalo    Pavel        Nyk{nen
+OL,23,F     I R{s{nen

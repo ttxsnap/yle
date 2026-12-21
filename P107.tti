@@ -1,30 +1,57 @@
 DE,Yle TV1 HD
-PN,10700
+PN,10701
 SC,0000
 PS,8140
-OL,1,D]GKOTIMAA         YLE  SUNNUNTAI
+CT,8,T
+OL,1,D]GKOTIMAA         YLE  MAANANTAI
 OL,2,K
-OL,3,CMNuoret moittivat ty|llisyyspalveluita
+OL,3,CMYleistuen hakemisessa h{iri|it{
+OL,5,K
+OL,6,GKelan yleistuen ja yleisen asumistuen
+OL,7,Ghakemisessa on maanantaina ollut
+OL,8,Gh{iri|it{. Asia vahvistetaan Ylelle
+OL,9,GKelan viestinn{st{.
+OL,10,K
+OL,11,GTy|tt|myysajan ilmoituksen tallennus
+OL,12,Gei onnistu osalla asiakkaista. H{iri|
+OL,13,Galkoi puoleny|n aikaan, ja sen syyt{
+OL,14,K
+OL,15,G- My|s sis{maan puolella, kuten
+OL,16,GTampereen ja H{meenlinnan seudulla,
+OL,17,Glunta voi olla jonkin verran. Siell{
+OL,18,Gmaisema ei ole kuitenkaan kauniin
+OL,19,Gvalkea, Lohtander sanoo.
+OL,20,K
+OL,21,GEtel{-Suomen joulusta tulee lauha ja
+OL,22,Gharmaa. L{mp|tila pysyy ennusteen
+OL,23,Gmukaan l{hell{ nollaa.
+PN,10702
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GKOTIMAA         YLE  MAANANTAI
+OL,2,K
+OL,3,CMYleistuen hakemisessa h{iri|it{
 OL,4,
 OL,5,K
-OL,6,GSuomen ty|llisyyspalvelut saavat
-OL,7,Gkritiikki{. Ylen kyselyyn vastanneet
-OL,8,Gnuoret ty|tt|m{t kokevat j{{v{ns{
-OL,9,Gyksin ty|nhaussa.
+OL,6,GKelan yleistuen ja yleisen asumistuen
+OL,7,Ghakemisessa on maanantaina ollut
+OL,8,Gh{iri|it{. Asia vahvistetaan Ylelle
+OL,9,GKelan viestinn{st{.
 OL,10,K
-OL,11,GHe kaipaisivat yleisohjeiden ja
-OL,12,Gvalvonnan sijaan henkil|kohtaista
-OL,13,Gapua. Osa vastaajista pit{{ palveluja
-OL,14,Gsekavina tai jopa turhina.
+OL,11,GTy|tt|myysajan ilmoituksen tallennus
+OL,12,Gei onnistu osalla asiakkaista. H{iri|
+OL,13,Galkoi puoleny|n aikaan, ja sen syyt{
+OL,14,Gselvitet{{n parhaillaan.
 OL,15,K
-OL,16,GTy|llisyyspalveluiden omissa
-OL,17,Gkyselyiss{ asiakkaat ovat p{{osin
-OL,18,Gtyytyv{isi{ palveluun.
+OL,16,GJos ilmoituksen tekeminen ei toimi,
+OL,17,GKela ohjeistaa j{tt{m{{n ilmoituksen
+OL,18,GOmakelan viestill{.
 OL,19,K
-OL,20,GSuomessa on yli 110 000 ty|t|nt{ alle
-OL,21,G35-vuotiasta. Ylen kyselyyn vastasi
-OL,22,Guseita kymmeni{ nuoria.
-OL,23,K
+OL,20,GKelan l{hett{m{n tiedotteen mukaan
+OL,21,Gtavoitteena on, ett{ virheilmoituksen
+OL,22,Gsaavat asiakkaat ehtiv{t tekem{{n
+OL,23,Gilmoituksen viel{ t{m{n p{iv{n aikana.
 OL,24,
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF

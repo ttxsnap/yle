@@ -6,25 +6,25 @@ CT,8,T
 OL,1,A]GRadio   G]                     D 1/2
 OL,2,A]GX3M     G]D    M}ndag 21.12.
 OL,3,Q#########^W############################
-OL,4, 07.00GX3M Morgon
-OL,5, 11.00GX3M Dag
-OL,6, 13.00GX3M Eftermiddag Remix
-OL,7, 17.00GSupernova
-OL,8, 18.00GX3M Nonstop
-OL,9, 19.00GX3M Dag
-OL,10, 21.00G20-N}nting: Nya tatueringar och
-OL,11,      Ggamla traditioner
-OL,12, 22.10GYle Vega
-OL,13,K
-OL,14,     B  Tisdag 22.12.B
-OL,15, 00.00GNattklassiskt
-OL,16, 06.00GX3M Nonstop
-OL,17, 07.00GX3M Morgon
-OL,18, 11.00GX3M Dag
-OL,19, 13.00GX3M Eftermiddag Remix
-OL,20, 17.00GSupernova
-OL,21, 18.00GX3M Nonstop
-OL,22, 19.00GX3M Dag
+OL,4, 13.00GX3M Eftermiddag Remix
+OL,5, 17.00GSupernova
+OL,6, 18.00GX3M Nonstop
+OL,7, 19.00GX3M Dag
+OL,8, 21.00G20-N}nting: Nya tatueringar och
+OL,9,      Ggamla traditioner
+OL,10, 22.10GYle Vega
+OL,11,K
+OL,12,     B  Tisdag 22.12.B
+OL,13, 00.00GNattklassiskt
+OL,14, 06.00GX3M Nonstop
+OL,15, 07.00GX3M Morgon
+OL,16, 11.00GX3M Dag
+OL,17, 13.00GX3M Eftermiddag Remix
+OL,18, 17.00GSupernova
+OL,19, 18.00GX3M Nonstop
+OL,20, 19.00GX3M Dag
+OL,21, 21.00GX3M Metall
+OL,22, 22.00GYle Vega
 OL,23,G]D    Nyheter 700
 PN,77802
 SC,0002
@@ -33,16 +33,16 @@ CT,8,T
 OL,1,A]GRadio   G]                     D 2/2
 OL,2,A]GX3M     G]D    Tisdag 22.12.
 OL,3,Q#########^W############################
-OL,4, 21.00GX3M Metall
-OL,5, 22.00GYle Vega
-OL,6,K
-OL,7,     B  Onsdag 23.12.B
-OL,8, 00.00GNattklassiskt
-OL,9, 06.00GX3M Nonstop
-OL,10, 07.00GX3M Morgon
-OL,11,K
-OL,12,K
-OL,13,K
+OL,4, 00.00GNattklassiskt
+OL,5, 06.00GX3M Nonstop
+OL,6, 07.00GX3M Morgon
+OL,7, 18.00GX3M Nonstop
+OL,8, 19.00GX3M DagBA
+OL,9, 21.00GX3M MetallBA
+OL,10, 22.00GYle Vega
+OL,11, 00.00GNattklassiskt
+OL,12, 06.00GX3M Nonstop
+OL,13, 07.00GX3M MorgonFA
 OL,14,K
 OL,15,K
 OL,16,K

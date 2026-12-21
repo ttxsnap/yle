@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30801
-SC,0001
+PN,30800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 1/2
+OL,1,F]G        B]                   D   1/1
 OL,2,F]DSUB     B]DD   Maanantai 21.12.
 OL,3,V#########^R############################
-OL,4,G10.45GEi saa nauraa
-OL,5,G11.10GEi saa nauraa
-OL,6,G11.35GJulkkisten tietotoimisto
-OL,7,G12.00GSuurmestari
-OL,8,G12.50GPanttilainaamo
-OL,9,G13.15GLiikennepoliisit UK
-OL,10,G14.10GT{m{ on t{m{
-OL,11,G14.55GKuokkavieras Kataja
-OL,12,G15.50GJulkkisten tietotoimisto
-OL,13,G16.15GOta rahat ja juokse
-OL,14,G17.05GLiikennepoliisit UK
-OL,15,G18.00GPilanp{iten
-OL,16,G18.10GThe Joulukalenteri
-OL,17,G18.30GMasked Singer Suomi
-OL,18,G20.00GSuurmestari UK
-OL,19,G21.00GElokuva: Hot Shots! - kaikkien
-OL,20,G     Gelokuvien {iti
-OL,21,G22.35GRikospaikka
-OL,22,G23.35GLauma
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 2/2
-OL,2,F]DSUB     B]DD   Maanantai 21.12.
-OL,3,V#########^R############################
-OL,4,G21.00GElokuva: Hot Shots! - kaikkien
-OL,5,G     Gelokuvien {iti
-OL,6,G22.35GRikospaikka
-OL,7,G23.35GLauma
-OL,8,G00.25GSomething Undone
-OL,9,G00.50GSomething Undone
-OL,10,G01.15GSanansaattajat
-OL,11,G02.00GPit{{k| olla huolissaan?
-OL,12,G02.45GStadi vs. Lande
-OL,13,G03.30GStadi vs. Lande
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,4,G16.15GOta rahat ja juokse
+OL,5,G17.05GLiikennepoliisit UK
+OL,6,G18.00GPilanp{iten
+OL,7,G18.10GThe Joulukalenteri
+OL,8,G18.30GMasked Singer Suomi
+OL,9,G20.00GSuurmestari UK
+OL,10,G21.00GElokuva: Hot Shots! - kaikkien
+OL,11,G     Gelokuvien {iti
+OL,12,G22.35GRikospaikka
+OL,13,G23.35GLauma
+OL,14,G00.25GSomething Undone
+OL,15,G00.50GSomething Undone
+OL,16,G01.15GSanansaattajat
+OL,17,G02.00GPit{{k| olla huolissaan?
+OL,18,G02.45GStadi vs. Lande
+OL,19,G03.30GStadi vs. Lande
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,F]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

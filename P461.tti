@@ -1,366 +1,202 @@
 DE,Yle TV1 HD
 PN,46101
-SC,0000
+SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G        CASABLANCAN RAVIT
+OL,1,D]G          JOKIMAAN RAVIT       G 1/8
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1.Gklo 12.05
+OL,4, 1.Gklo 18.07
 OL,5, 2.
 OL,6, 3.
 OL,7, 4.
 OL,8, 5.
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
+OL,9,B6.
+OL,10,B7.
+OL,11,               poissa   /CTroikka
+OL,12,B8.FDuo-1
+OL,13,B9.FDuo-2
 OL,14,K
 OL,15,K
 OL,16,K
-OL,17, Voittajakertoimet jaFpoissaolleet:
+OL,17,BT4:nGvoittajakertoimet jaFpoissaolleet:
 OL,18,K
-OL,19,  1.                G4.
-OL,20,  2.                G5.
-OL,21,  3.
-OL,22,K
-OL,23,K
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,D]G         KAUSTISEN RAVIT       G 1/14
-OL,2,K
-OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1.  1 YourtimewillcoG19,5   2  5  20,63
-OL,5, 2. 10 Vallankumous  G34,4   6  1  32,64
-OL,6, 3.  3 Cash Or CreditG15,9a  2  1   5,63
-OL,7,B4.  4 Kapa o Pango  B17,3a  2  6   3,84
-OL,8,B5.  7 Crazy Good I.DB16,6a  2  6  14,77
-OL,9,B6.F 3 Ewe's Wincent B17,3   6  1  14,13
-OL,10,B7.F 2 Ramiro Bo     B14,7a  5  8   6,39
-OL,11,                poissa - /CTroikka 82,40
-OL,12, 8.  5 KultaprinsessaG32,7   9  6   8,89
-OL,13,K
-OL,14,K
-OL,15, Voittajakertoimet jaFpoissaolleet:
-OL,16,K
-OL,17,  1. G2,77 F-       B5. G5,56 F-
-OL,18,  2. G8,09 F-       B6.G13,57 F-
-OL,19,  3. G3,48 F-       B7. G5,60 F-
-OL,20, B4. G4,30 F9       G8. G2,14 F-
+OL,19, B6.                 B8.
+OL,20, B7.                 B9.
 OL,21,K
-OL,22,BT4: 4-7-3-2G340,30 e
-OL,23,FP{iv{n Duo -kerroin:G86,02
-PN,46103
+OL,22,BT4:
+OL,23,FP{iv{n Duo -kerroin:G
+PN,46102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G       G[VLEN TOTO75-RAVIT     G 2/14
-OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
-OL,3,    1  6 Rihan Boko* G19,9   3  9   8,21
-OL,4,                         CTroikka 136,93
-OL,5,    2  6 Lets be LawGm17,9   3  1  91,97
-OL,6,                         CTroikka 405,61
-OL,7,    3  7 Miranda Uni G17,3a  6  2   4,71
-OL,8,                          CTroikka 53,94
-OL,9,F75G4  1 Inga Fler*  G32,4   9  8  10,08
-OL,10,                         CTroikka 283,77
-OL,11,F75G5  9 Umbesi*     G14,8a  1  5  30,28
-OL,12,                         CTroikka 341,12
-OL,13,F75G6  9 Rey Padre B G17,8a  5  3   5,82
-OL,14,                          CTroikka 25,27
-OL,15,F75B7  4 Wallich*    B18,5   7  5   4,57
-OL,16,                          CTroikka 98,52
+OL,1,D]G         DEAUVILLEN RAVIT      G 2/8
+OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
+OL,3, 1.  3 Quiet King*   G       8  6  43,40
+OL,4,                                    1,10
+OL,5,                                    1,00
+OL,6, 2.  1 Little Havana*G      11  2   5,70
+OL,7, 3.  4 Adventura*    G       5  1  79,60
+OL,8, 4. 12 Papille D'ArgeG       3  2  39,40
+OL,9,                                   10,50
+OL,10,                                    1,00
+OL,11, 5. 11 Larlib*       G       2 13  67,80
+OL,12, 6.
+OL,13, 7.
+OL,14, 8.
+OL,15, 9.
+OL,16,K
 OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18,K
-OL,19, 1. G1,67 F5        G5. G1,94 F-
-OL,20, 2. G5,12 F4        G6. G1,39 F4 8
-OL,21, 3. G1,83 F-        B7. G1,65 F2 11
-OL,22, 4. G2,71 F-
+OL,18,  1. G4,20 F4 15    G6.
+OL,19,  2. G2,80 F-       G7.
+OL,20,  3. G9,30 F-       G8.
+OL,21,  4. G7,30 F6       G9.
+OL,22,  5. G8,90 F-
 OL,23,K
-PN,46104
+PN,46103
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G       G[VLEN TOTO75-RAVIT     G 3/14
-OL,2,   B   NO VOITTAJA    AIKA  2. 3.   KK
-OL,3,K
-OL,4,F75 B8  3 Florenz G.*B16,1   8  2  32,64
-OL,5,                         CTroikka 193,87
-OL,6,K
-OL,7,F75 B9F10 Holdup*    B15,0a  1  3  23,67
-OL,8,                         CTroikka 171,21
-OL,9,K
-OL,10,F75B10F11 Lannem SokkB30,8   4  1   5,69
-OL,11,                         CTroikka 342,07
-OL,12,K
-OL,13,K
+OL,1,D]G      CAGNES-SUR-MERIN RAVIT   G 3/8
+OL,2,K
+OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
+OL,4, 1. 11 Night Knight* G14,9  10  4   2,20
+OL,5,                                    1,30
+OL,6,                                    1,00
+OL,7, 2.
+OL,8, 3.
+OL,9, 4.
+OL,10, 5.
+OL,11, 6.
+OL,12, 7.
+OL,13, 8.
 OL,14,K
 OL,15,K
 OL,16,K
-OL,17,K
-OL,18, Voittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20,B8. G2,33 F-       B10. G3,02 F-
-OL,21,B9. G4,52 F4 5
-OL,22,FT75:F7:G23,60 eF6:G- eF5:G- e
-OL,23,BT4:4-3-10-11G13,90 eFDuo:G13,36
-PN,46105
+OL,17, Voittajakertoimet jaFpoissaolleet:
+OL,18,K
+OL,19,  1. G2,30 F13      G5.
+OL,20,  2.                G6.
+OL,21,  3.                G7.
+OL,22,  4.                G8.
+OL,23,K
+PN,46104
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 4/14
-OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,3, 1. 11 Origine Caste G       7  6  36,80
-OL,4, 2.  1 Noire Intense G    a  3  8  16,50
-OL,5, 3. 11 Nikita Des ChGm      10 12   9,50
-OL,6,                                    3,10
-OL,7,                                    1,00
-OL,8, 4.  7 Kheo Vivancie G11,6   8 14  57,60
-OL,9,                                   11,00
-OL,10,                                    1,00
-OL,11, 5.  5 Mellow Speed*Gm       4  1  25,40
-OL,12, 6. 14 Le Billet Ver G      18 17  10,40
-OL,13, 7.  7 L'Ecrin D'Or*Gm      10 11  10,40
-OL,14, 8.  4 Karambar*     G       1  5   9,40
-OL,15, 9.  2 Mirakalu Mana G      10  7 267,40
-OL,16,K
-OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18,  1. G4,80 F-       G6. G5,90 F-
-OL,19,  2. G5,50 F-       G7. G5,80 F-
-OL,20,  3. G2,50 F1       G8.G10,40 F-
-OL,21,  4. G9,00 F2 13    G9.G49,40 F-
-OL,22,  5. G6,10 F-
-OL,23,K
-PN,46106
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 5/14
+OL,1,D]G      CAGNES-SUR-MERIN RAVIT   G 4/8
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.
-OL,4, 1. 11 ORIGINE CASTE G14,6   7  6
-OL,5, 2.  1 NOIRE INTENSE G11,7a  3  8
-OL,6, 3. 11 NIKITA DES CHGm13,8  10 12
-OL,7, 4.  7 KHEO VIVANCIE G11,6   8 14
-OL,8, 5.  5 MELLOW SPEED*Gm11,4   4  1
-OL,9,B6. 14 LE BILLET VER B12,4  18 17
-OL,10,B7.  7 L'ECRIN D'OR*Bm11,7  10 11
-OL,11,B8.  4 KARAMBAR*     B12,4   1  5
-OL,12,B9.  2 MIRAKALU MANA B12,5  10  7
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20, B6.     G F-        B8.     G F-
-OL,21, B7.     G F-        B9.     G F-
-OL,22,K
-OL,23,BT4: 14-7-4-2G982,40 e
-PN,46107
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G        PONTCHATEAUN RAVIT     G 6/14
-OL,2,K
-OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1. 12 Kiwi De Conne G16,7   7  1  50,70
-OL,5, 2.  7 Magalie Du DoGm16,1  11 15  55,00
-OL,6, 3. 12 Nougat Aldo*  G16,5   5 11  50,10
-OL,7, 4.  9 Mutine De L'I G14,7   1 13  44,20
-OL,8,                                    1,10
-OL,9,                                    1,00
-OL,10, 5. 14 Damisela*    Gm13,6   1  5  56,40
-OL,11, 6.  4 Kansas Djob*  G15,1  14  9  43,90
-OL,12,                                   11,60
-OL,13,                                    1,00
-OL,14, 7.  4 Mon Prestige  G17,7   9 12   7,20
-OL,15, 8.  6 Jalna Du Gers G15,9   3  9   6,40
-OL,16,K
-OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18,K
-OL,19,  1. G5,00 F-       G5. G6,30 F-
-OL,20,  2. G7,10 F-       G6. G5,20 F1
-OL,21,  3. G8,80 F-       G7. G2,40 F-
-OL,22,  4.G15,00 F6       G8. G3,30 F-
-OL,23,K
-PN,46108
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G      PONT DE VIVAUXIN RAVIT   G 7/14
-OL,2,K
-OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1.  4 Nova Ken*     G      14  9  71,40
-OL,5, 2.  6 Pump Pump CityG       2  7  13,00
-OL,6, 3.  2 Salalah*      G       1  4  13,70
-OL,7, 4.  9 Nuevo Quartz* G       6  3  77,40
-OL,8, 5.  5 Pardo Bay*    G       2  8   3,30
-OL,9, 6.  7 Al Habisset*  G       4  6  21,90
-OL,10, 7.  3 Senorito*     G       1  8   5,80
-OL,11, 8.  3 Trophy Winner*G       6  1  21,10
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18,K
-OL,19,  1.G12,50 F-       G5. G4,10 F-
-OL,20,  2. G3,60 F-       G6. G9,40 F-
-OL,21,  3. G7,00 F-       G7. G3,10 F-
-OL,22,  4. G6,40 F-       G8. G6,50 F-
-OL,23,K
-PN,46109
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G         DORTMUNDIN RAVIT      G 8/14
-OL,2,K
-OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1.  3 Sturm*        G06,3   6  7   5,60
-OL,5,                                    2,10
-OL,6,                                    1,00
-OL,7, 2.  7 Lion Hunter*  G06,0   4  3   8,60
-OL,8, 3.  5 Storm And ConqG10,6   2  9   8,60
-OL,9, 4.  2 Commander AtkiG05,1   1  7   5,70
-OL,10, 5. 10 Areyousure*   G06,6   8  2  56,40
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18, Voittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20,  1. G2,30 F4       G4. G5,40 F-
-OL,21,  2. G8,60 F-       G5. G3,10 F-
-OL,22,  3. G5,50 F-
-OL,23,K
-PN,46110
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G               RAVIT           G 9/14
-OL,2,K
-OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
-OL,4, 1.Gklo 19.44
-OL,5, 2.  3 Cala Nuri*    G       6  2  15,20
-OL,6, 3.  6 Venancio*     G       2  3      -
-OL,7,            CTroikka: useita yhdistelmi{
-OL,8, 4.  9 Numismatic*   G       8  1   3,30
-OL,9, 5.  5 Angelicada*   G       8  9 125,30
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18, Voittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20,  1.                G4. G3,30 F-
-OL,21,  2. G2,70 F-       G5. G4,40 F-
-OL,22,  3. G4,40 F5
-OL,23,K
-PN,46111
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G10/14
-OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
-OL,3,B1  4 Maestro Lund*  B    a  9  7   4,54
-OL,4,                         CTroikka 176,19
-OL,5,B2  5 Lemmy*         B    a  3  2   2,95
-OL,6,                          CTroikka 59,73
-OL,7,B3F 2 Giantstone*    B       1  4  28,96
-OL,8,                         CTroikka 404,51
-OL,9,B4F 4 Petit Piton BokB    a  6  8  19,43
-OL,10,                         CTroikka 291,27
-OL,11,B5  9 Morgan*        B    a 11  5  84,81
-OL,12,                        CTroikka 1269,91
-OL,13,B6  4 Make Me Giggle*B    a  3  6   4,34
-OL,14,                          CTroikka 12,41
-OL,15,B7  2 Kong Sebastian*B       3  6  16,78
-OL,16,                         CTroikka 112,30
-OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18,B1. G3,64 F3        B5. G4,87 F-
-OL,19,B2. G1,59 F-        B6. G1,43 F-
-OL,20,B3. G6,30 F-        B7. G1,72 F-
-OL,21,B4.G14,00 F-
-OL,22,BT5: 2-4-9-4-2G171,20 e
-OL,23,BT4:4-5-2-4G151,30 eFDuo:G81,26
-PN,46112
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G      CHARLOTTENLUNDIN RAVIT   G11/14
-OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
-OL,3,K
-OL,4, 8  2 Homerun*      Gm       4  7   8,37
-OL,5,                          CTroikka 37,84
-OL,6,K
-OL,7, 9  2 Kryptonite Zon G      13  1  52,60
-OL,8,                         CTroikka 694,47
-OL,9,K
-OL,10,K
-OL,11,K
+OL,4,B1. 11 NIGHT KNIGHT* B14,9  10  4
+OL,5,B2.
+OL,6,B3.
+OL,7,B4.
+OL,8, 5.
+OL,9, 6.
+OL,10, 7.
+OL,11, 8.
 OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
 OL,16, Voittajakertoimet jaFpoissaolleet:
 OL,17,K
-OL,18, 8. G5,48 F8        G9. G8,32 F6
-OL,19,K
-OL,20,K
-OL,21,K
+OL,18, B1.     G F13      G5.
+OL,19, B2.                G6.
+OL,20, B3.                G7.
+OL,21, B4.                G8.
 OL,22,K
-OL,23,K
-PN,46113
-SC,0012
+OL,23,BT4: 11G5,80 e
+PN,46105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G12/14
-OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
-OL,3,F65G1  2 Horg Faxen* G    a  3  6   4,52
-OL,4,                          CTroikka 67,74
-OL,5,F65G2 12 Born in BiriG    a  4  9   3,63
-OL,6,                          CTroikka 38,20
-OL,7,F65G3  5 Breili JervaG       4 14  10,31
-OL,8,                         CTroikka 101,27
-OL,9,F65B4  8 Brostile R.*B    a  6  5   3,84
-OL,10,                          CTroikka 24,60
-OL,11,F65B5  1 Sitje Bork* B    a  6 10  33,81
-OL,12,                         CTroikka 284,21
-OL,13,F65B6  2 Teknovinn S.B    a  3  9   6,31
-OL,14,                          CTroikka 74,64
-OL,15,   B7  4 Nadal B.R.* B    a  2  5   1,88
-OL,16,                          CTroikka 12,62
+OL,1,D]G         ARGENTANIN RAVIT      G 5/8
+OL,2,K
+OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
+OL,4, 1. 14 Jim Du Palais G       8 15 462,30
+OL,5, 2.  8 Norwood Des V G17,6   6 11   5,70
+OL,6, 3.  8 Maya De Vau*  G      16  9  35,50
+OL,7, 4. 16 Kenobi D'HerfGm       3 13  34,60
+OL,8, 5.  3 Khoust*       G      13 17  31,00
+OL,9,                                    7,40
+OL,10,                                    1,00
+OL,11, 6. 13 Minnesota*    G       5 10   7,50
+OL,12, 7. 15 Lupin Du Rib* G15,7   2  3  26,50
+OL,13, 8.  7 Joker Castilu G      11  9  11,10
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17, Voittajakertoimet jaFpoissaolleet:
-OL,18, 1. G2,94 F-        B5. G1,34 F4
-OL,19, 2. G2,03 F3        B6. G4,19 F8
-OL,20, 3. G1,37 F-        B7. G2,08 F-
-OL,21,B4. G1,48 F-
-OL,22,FT65:F6:G7,60 eF5:G- e
+OL,18,K
+OL,19,  1.G17,40 F-       G5. G6,90 F1
+OL,20,  2. G1,80 F-       G6. G2,30 F-
+OL,21,  3.G10,70 F-       G7. G4,30 F-
+OL,22,  4. G3,50 F-       G8. G8,70 F-
 OL,23,K
-PN,46114
-SC,0013
+PN,46106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     JARLSBERGIN TOTO65-RAVIT  G13/14
+OL,1,D]G        CASABLANCAN RAVIT      G 6/8
+OL,2,K
+OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
+OL,4, 1.  3 Calice Fal*   G07,8   4  2   3,50
+OL,5, 2.  7 Makheyra*     G06,9   3  2   8,40
+OL,6, 3.  2 Fayade*       G08,1   7 11 120,00
+OL,7,                                   29,60
+OL,8,                                    1,00
+OL,9, 4.  9 Bachar El GhabG12,9  11  3 594,60
+OL,10, 5. 11 M'Ententu*    G05,5   1  5  34,10
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18, Voittajakertoimet jaFpoissaolleet:
+OL,19,K
+OL,20,  1. G1,90 F-       G4.G26,40 F-
+OL,21,  2. G4,00 F-       G5.G12,30 F-
+OL,22,  3. G8,20 F12
+OL,23,K
+PN,46107
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G            ]BYN RAVIT         G 7/8
+OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
+OL,3,B1  2 Kiss My I.D.*  B14,3a  5  8  22,99
+OL,4,                         CTroikka 245,91
+OL,5,B2  2 Denniz Popp*   B15,0a  7 10  13,29
+OL,6,                         CTroikka 432,18
+OL,7,B3F10 Sefyr Lane*    B14,1a 12  7   6,48
+OL,8,                         CTroikka 112,40
+OL,9,B4F 5 King of TwilighB13,5a  9  2 136,51
+OL,10,                        CTroikka 2809,95
+OL,11,B5  8 Otto the Eagle*B16,3a  6  4 177,51
+OL,12,                        CTroikka 1310,62
+OL,13,B6  7 Monero L.L.*   B15,9a  6  4  66,63
+OL,14,                         CTroikka 700,83
+OL,15,B7  4 Knock Out SimonB14,3a 10  5  68,81
+OL,16,                         CTroikka 408,39
+OL,17, Voittajakertoimet jaFpoissaolleet:
+OL,18,K
+OL,19,B1. G5,68 F1        B5.G12,78 F-
+OL,20,B2.G19,51 F1 3      B6. G3,70 F5
+OL,21,B3. G3,54 F5        B7. G3,52 F2
+OL,22,B4.G26,57 F7 10
+OL,23,BT4:2-2-10-5G3287,60 eFDuo:G70,09
+PN,46108
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G            ]BYN RAVIT         G 8/8
 OL,2,B  NO VOITTAJA        AIKA  2. 3.   KK
 OL,3,K
-OL,4,B8  3 Oh Mein Papa*  B       6  1   4,53
-OL,5,                          CTroikka 41,24
+OL,4,B8  1 Savage Love*   B16,4  14  3  10,25
+OL,5,                         CTroikka 163,23
 OL,6,K
 OL,7,K
 OL,8,K
@@ -370,39 +206,12 @@ OL,11,K
 OL,12,K
 OL,13, Voittajakertoimet jaFpoissaolleet:
 OL,14,K
-OL,15,B8. G8,42 F-
+OL,15,B8. G3,44 F-
 OL,16,K
-OL,17,BT5: 8-1-2-4-3G36,70 e
+OL,17,BT5: 5-8-7-4-1G3081,70 e
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46115
-SC,0014
-PS,8140
-CT,8,T
-OL,1,D]G           USA:N RAVIT         G14/14
-OL,2,K
-OL,3,B    NO VOITTAJA      AIKA  2. 3.
-OL,4,  1.  8 Kalik        G       3  6
-OL,5,  2.  3 Itza Lock    G       6  2
-OL,6,  3.  2 Rudi         G       3  6
-OL,7,  4.  1 The Big ThiefG       7  6
-OL,8,  5.  6 Sassy Sof    G       2  7
-OL,9,  6.  2 Smoky Road   G       4  5
-OL,10, B7.  2 Damavand     B       8  1
-OL,11, B8.  4 Game for It  B       5  3
-OL,12, B9.  1 Tank         B       2  4
-OL,13,B10.  2 Noah's RoadstB       6  8
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20, B7. G1,41 F-        B9. G2,99 F5 6 7
-OL,21, B8. G5,58 F-       B10. G5,90 F4
-OL,22,K
-OL,23,BT4: 2-4-1-2G105,10 e

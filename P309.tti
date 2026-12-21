@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30901
-SC,0001
+PN,30900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 1/2
+OL,1,B]D        G]                   D   1/1
 OL,2,B]DJIM     G]D    Maanantai 21.12.
 OL,3,R#########^W############################
-OL,4,G10.30GFarmi Suomi
-OL,5,G12.00GAustralian rajalla
-OL,6,G12.30GSuuri seikkailu
-OL,7,G14.00GSuomen huutokauppakeisari
-OL,8,G15.00GAlaskan j{{lentokentt{
-OL,9,G16.00GSuomen tulli (S)
-OL,10,G16.30GSuomen tulli (S)
-OL,11,G17.00GBurgerimiehet kes{lomalla
-OL,12,G18.00GPoliisit 2017 (S)
-OL,13,G18.30GPoliisit 2017 (S)
-OL,14,G19.00GTulossa: ERNA HUSKO #NOFILTER
-OL,15,G19.05GKuppilat kuntoon, Gordon Ramsay!
-OL,16,G20.05GSami Kieksi - Digihuijaukset
-OL,17,G20.55GTulossa: Raskasta Joulua 2026
-OL,18,G21.00GGhostbusters: Afterlife (12)
-OL,19,G23.20GTulossa: Poliisit 24/7
-OL,20,G23.25GRanuan kummit
-OL,21,G23.55GRanuan kummit
-OL,22,G00.25GKuppilat kuntoon, Gordon Ramsay!
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 2/2
-OL,2,B]DJIM     G]D    Maanantai 21.12.
-OL,3,R#########^W############################
-OL,4,G21.00GGhostbusters: Afterlife (12)
-OL,5,G23.20GTulossa: Poliisit 24/7
-OL,6,G23.25GRanuan kummit
-OL,7,G23.55GRanuan kummit
-OL,8,G00.25GKuppilat kuntoon, Gordon Ramsay!
-OL,9,G01.20GPoliisit 2017 (S)
-OL,10,G01.50GPoliisit 2017 (S)
-OL,11,G02.20GPoliisit 2017 (S)
-OL,12,G02.50GPoliisit 2017 (S)
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4,G16.30GSuomen tulli (S)
+OL,5,G17.00GBurgerimiehet kes{lomalla
+OL,6,G18.00GPoliisit 2017 (S)
+OL,7,G18.30GPoliisit 2017 (S)
+OL,8,G19.00GTulossa: ERNA HUSKO #NOFILTER
+OL,9,G19.05GKuppilat kuntoon, Gordon Ramsay!
+OL,10,G20.05GSami Kieksi - Digihuijaukset
+OL,11,G20.55GTulossa: Raskasta Joulua 2026
+OL,12,G21.00GGhostbusters: Afterlife (12)
+OL,13,G23.20GTulossa: Poliisit 24/7
+OL,14,G23.25GRanuan kummit
+OL,15,G23.55GRanuan kummit
+OL,16,G00.25GKuppilat kuntoon, Gordon Ramsay!
+OL,17,G01.20GPoliisit 2017 (S)
+OL,18,G01.50GPoliisit 2017 (S)
+OL,19,G02.20GPoliisit 2017 (S)
+OL,20,G02.50GPoliisit 2017 (S)
 OL,21,K
 OL,22,K
-OL,23,G]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

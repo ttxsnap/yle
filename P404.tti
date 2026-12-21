@@ -2,29 +2,29 @@ DE,Yle TV1 HD
 PN,40400
 SC,0000
 PS,8140
-OL,1,D]GS{{ rannikkoasemilla  21.12. klo 11
+OL,1,D]GS{{ rannikkoasemilla  21.12. klo 17
 OL,2,K
-OL,3,FHaapas.   F  3FSEF 9GIsokari G  3GSEG 8
-OL,4,GKotka     G  3GSEG 6FKylm{pihF  3FSEF 6
-OL,5,FOrrengr.  F  3FSEF10GTahkol. G  3GSEG 5
-OL,6,GEm{salo   G  3GSEG10FS{lgrundF  2FSEF 4
-OL,7,FKalb}dagr.F  3FSEF 9GBredsk{rG  2GSEG 3
-OL,8,GHarmaja   G  4GSEG 7FValass. F  2FSEF 4
-OL,9,FB}gask{r  F  4FSEF 7GTankar  G  1GSEG 4
-OL,10,GRussar|   G  4GSEG11FUlkokallF  2FSEF 7
-OL,11,FUt|       F  5FSEF10GVihre{s.G  1GSEG 5
-OL,12,GVilsandi  G  5GSEG 6FMarjan. F  1FSEF 7
-OL,13,FGotska S  F  6F SF 4GKemi I  G  2G SG 8
-OL,14,GKumlinge  G  4GSEG 7FAjos    F  1F SF 7
-OL,15,FNyhamn    F  5FSEF 6G        G   G  G
-OL,16,GM{rket    G  4GSEG 3F        F   F  F
+OL,3,FHaapas.   F  4FSEF12GIsokari G  4GSEG 7
+OL,4,GKotka     G  4G SG 6FKylm{pihF  1F EF 5
+OL,5,FOrrengr.  F  4F SF10GTahkol. G  0G EG 3
+OL,6,GEm{salo   G  4G SG 7FS{lgrundF  0FSEF 4
+OL,7,FKalb}dagr.F  5F SF 8GBredsk{rG  1G EG 2
+OL,8,GHarmaja   G  4G SG 8FValass. F  1FSEF 3
+OL,9,FB}gask{r  F  5F SF 8GTankar  G  1G EG 5
+OL,10,GRussar|   G  5G SG14FUlkokallF  2F EF 6
+OL,11,FUt|       F  6F SF10GVihre{s.G  2GSEG 5
+OL,12,GVilsandi  G  6G SG 7FMarjan. F  1FSEF 4
+OL,13,FGotska S  F  5F WF 3GKemi I  G  1GSEG 7
+OL,14,GKumlinge  G  5G SG 4FAjos    F  1FSEF 7
+OL,15,FNyhamn    F  4FNWF 5G        G   G  G
+OL,16,GM{rket    G  4GNWG 6F        F   F  F
 OL,17,K
 OL,18,GMERIVEDEN KORKEUS (teoreett. keskivesi)
-OL,19,FKemi   F   5FKaskin.F   6FHanko   F   0
-OL,20,GOulu   G   2GM{ntyl.G   1GHelsinkiG -11
-OL,21,FRaahe  F   1FRauma  F   3FPorvoo  F -10
-OL,22,GPietarsG   6GTurku  G   1GHamina  G -13
-OL,23,FVaasa  F   7FF|gl|  F   1F        F
+OL,19,FKemi   F   8FKaskin.F   7FHanko   F   7
+OL,20,GOulu   G   5GM{ntyl.G   6GHelsinkiG   0
+OL,21,FRaahe  F   4FRauma  F   9FPorvoo  F   0
+OL,22,GPietarsG   9GTurku  G  11GHamina  G  -1
+OL,23,FVaasa  F   7FF|gl|  F   7F        F
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

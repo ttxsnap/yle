@@ -9,12 +9,12 @@ OL,4,ma 21.12. 18:07 Jokimaa (03)
 OL,5,          14:55 Deauville (79)
 OL,6,          17:32 Cagnes-Sur- (77)
 OL,7,          17:32 Cagnes sur  (47)
-OL,8,          12:51 Argentan (76)
-OL,9,          12:05 Casablanca (78)
-OL,10,          19:37 Santiago (84)
-OL,11,          19:20 F{rjestad (51)F  Toto64
-OL,12,          13:20 ]by (55)B        Toto5
-OL,13,          19:55 Forus (67)F      Toto65
+OL,8,          19:37 Santiago (84)
+OL,9,          19:20 F{rjestad (51)F  Toto64
+OL,10,          19:55 Forus (67)F      Toto65
+OL,11,          12:51 Argentan (76)
+OL,12,          12:05 Casablanca (78)
+OL,13,          13:20 ]by (55)B        Toto5
 OL,14,K
 OL,15,K
 OL,16,K
@@ -62,9 +62,9 @@ OL,5,  12 Royal Luca    T 15.12. 13,1a  2  39
 OL,6,F9. l{ht|
 OL,7,   2 Mitch Match   Tk18.12. 16,6a  1  19
 OL,8,K
-OL,9,FOhjastajanvaihdokset:
-OL,10,  L{ht|  4 nro  8 ajaa Olli Koivunen
-OL,11,  L{ht|  7 nro 16 ajaa Jukka Torvinen
+OL,9,FRata:GHYVA_TALVIRATA
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -100,7 +100,7 @@ OL,17,                    G12 B. Uljas
 OL,18,                    G13 Voe Nellus
 OL,19,                    G14 Midas
 OL,20,                    G15 Kaukomieli
-OL,21,                    G16 Aron Fritz
+OL,21,                    A16 Aron Fritz
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46905

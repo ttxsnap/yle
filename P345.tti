@@ -1,91 +1,8 @@
 DE,Yle TV1 HD
-PN,34501
-SC,0001
+PN,34500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 10.00 Virtasen taloushistoria:
-OL,5,BVauvoille osakkeita valtiolta?
-OL,6,GMiksi kaikille vauvoille pit{isi avata
-OL,7,Gosaketili? Ja miksi valtion pit{isi
-OL,8,Glahjoittaa niihin omia osakkeitaan?
-OL,9,GVieraina ovat Suomen Osakes{{st{j{t
-OL,10,Gry:n puheenjohtaja Jussi Koskinen ja
-OL,11,Gtoimitusjohtaja Karri Salmi
-OL,12,A---------------------------------------
-OL,13,BKlo 11.00 V{lilevyj{: Joululevyj{
-OL,14,Btehd{{n yh{!
-OL,15,GUusien joululevyjen kuuntelu on kuin
-OL,16,Gpaketteja avaisi: Saattaa saada ihanan
-OL,17,Gyll{tyksen, ja vaikkei saisikaan niin
-OL,18,Gajatus on t{rkein. Toimittajana Kare
-OL,19,GEskola.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 11.57 P{iv{n mietelause ja Turun
-OL,5,Btuomiokirkon kello ly| 12
-OL,6,GKanteletar
-OL,7,K
-OL,8,GLukijana on Joni Timonen.
-OL,9,A---------------------------------------
-OL,10,BKlo 12.05 El{v{ historia: [l{ mene
-OL,11,Bliian my|h{{n saunaan! - tonttujen
-OL,12,Bhurja historia
-OL,13,GKIlttien joulutonttujen esivanhemmat
-OL,14,Golivat hurjaa porukkaa. Kansanperinteen
-OL,15,Gtontut ja haltijat suojelivat taloa ja
-OL,16,Gsen v{ke{, mutta suuttuessaan ne
-OL,17,Gpolttivat saunan, heitteliv{t
-OL,18,Ghuonekaluja tai l|ylyttiv{t huonosti
-OL,19,Gk{ytt{ytyv{n hengilt{.
-OL,20,GHaastateltavina Heikki Saure ja Kaarina
-OL,21,GKoski. Toimittaja Kaisa Pulakka.
-OL,22,G[{nisuunnittelu Katja Kostiainen.
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,26,@sDLXOh
-PN,34503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.00 Politiikkaradio: Suomen
-OL,5,Btalousennusteet
-OL,6,GSuomen talous kasvaakin aiemmin
-OL,7,Gennustettua hitaammin. Haastattelussa
-OL,8,GSAK:n p{{ekonomisti Patrizio Laina ja
-OL,9,GEtlan p{{ekonomisti Jenni P{{kk|nen.
-OL,10,GToimittajana on Linda Pelkonen.
-OL,11,A---------------------------------------
-OL,12,BKlo 13.30 Yksi on hyv{{ seuraa
-OL,13,GMakaroff: Ketun joululaulu (Rajaton).
-OL,14,K
-OL,15,A---------------------------------------
-OL,16,BKlo 13.35 Aitiovieras: Maanantaimuseo -
-OL,17,BV{est|nsuojamuseo
-OL,18,GMaanataimuseo -sarjassa Martko
-OL,19,GMIettinen vierailee joulukaudella taas
-OL,20,Gviidess{, erilaisessa museossa. Nyt
-OL,21,Gvuorossa V{est|nsuojelumuseo.
-OL,22,K
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.00 Musiikkiaitio: Arkihuolesi
@@ -108,3 +25,6 @@ OL,20,G(Sting).
 OL,21,K
 OL,22,GLithenius: Nu str}r jul vid sn|ig port
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

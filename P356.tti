@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,35600
-SC,0000
+PN,35601
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Sj5$A]CAjankohtaisohjelmat     Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.45 Teema & Fem Livet -
@@ -25,6 +26,30 @@ OL,20,Gmajatalon is{nnyydest{ alkaa k{yd{
 OL,21,Gtoteen. Alanvaihto ei kuitenkaan suju
 OL,22,Gaina k{den k{{nteess{.
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Sj5$A]CAjankohtaisohjelmat     Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.00 TV1 A-studioET
+OL,5,GKuusi SM-liigan suurta seuraa
+OL,6,Gsuunnittelee uutta j{{kiekkoliigaa
+OL,7,GSuomeen. Miksi ne haluavat irtautua
+OL,8,Gnykyliigasta, ja toteutuuko uusi sarja?
+OL,9,GKeskustelemassa irtaantuvien joukosta
+OL,10,GKiekko-Espoon osaomistaja Timo Ahopelto
+OL,11,Gja nykyisen SM-liigan hallituksen
+OL,12,Gpuheenjohtaja Jyrki Sepp{. Korkein
+OL,13,Ghallinto-oikeus kumosi hallituksen
+OL,14,Gilmastosuunnitelman. Mist{ on kyse ja
+OL,15,Gmit{ ilmastotavoitteille pit{isi tehd{?
+OL,16,GStudiossa ymp{rist|- ja
+OL,17,Gilmastoministeri Sari Multala (kok.) ja
+OL,18,Gkansanedustaja Krista Mikkonen (vihr.).
+OL,19,GJuontajana Sakari Sirkkanen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

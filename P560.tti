@@ -3,7 +3,7 @@ PN,56001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,K
@@ -30,7 +30,7 @@ PN,56002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,K
@@ -57,7 +57,7 @@ PN,56003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,EIina Uhlenius
@@ -84,7 +84,7 @@ PN,56004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,EJuha OksanenC
@@ -111,7 +111,7 @@ PN,56005
 SC,0005
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,FSIVU P[IVITET[[N SYKSYLL[!C
@@ -138,7 +138,7 @@ PN,56006
 SC,0006
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,EJenni \sterlundC
@@ -165,7 +165,7 @@ PN,56007
 SC,0007
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,ESusanna Helminen
 OL,4,GVastuualueCEtel{-Savo ja Keski-Suomi
@@ -192,7 +192,7 @@ PN,56008
 SC,0008
 PS,8140
 CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,EAsta Tikkanen
 OL,4,CPohjois-Pohjanmaa, Keski-Pohjanmaa
@@ -202,51 +202,24 @@ OL,7,Fasta.tikkanen(a)kuurojenliitto.fi
 OL,8,K
 OL,9,K
 OL,10,K
-OL,11,KSYKSYN 2026 palvelup{iv{t:
+OL,11,KJoululomallaC18.12.-3.1.
 OL,12,K
-OL,13,FOULUGIsokatu 47/4.krs
-OL,14,GKloC9-11GjaC12-15,Gvaraa aika viestill{
-OL,15,CMaanantait:C12.10.,9.11.GjaC7.12.
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17,FSEIN[JOKIGj{rjest|talo,Ruukint.1,3.krs
-OL,18,KKloC13-17,Gvaraa aika viestill{
-OL,19,CKe 11.11.GjaCke 9.12.K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K                          AJATKUU ->
+OL,22,K
 OL,23,K
 PN,56009
 SC,0009
 PS,8140
 CT,8,T
-OL,1,K                                 G 9/10
-OL,2,EAsta Tikkanen
-OL,3,CPohjois-Pohjanmaa, Keski-Pohjanmaa
-OL,4,CEtel{-Pohjanmaa,Pohjanmaa ja Kainuu
-OL,5,K
-OL,6,FVAASAGj{rjest|talo, Korsholman-
-OL,7,Kpuistikko 44, 2.krs
-OL,8,GKloC10-16,Gvaraa aika viestill{
-OL,9,CTo 12.11.GjaCto 10.12.
-OL,10,K
-OL,11,FKOKKOLAGViittomakielinen kohtaamis-
-OL,12,Gpaikka Kokkolan seurakuntakeskuksen
-OL,13,GToivonpaikassa, vuorotellen viittoma-
-OL,14,Gkielisen papinFMerja SaukkosenGkanssa.
-OL,15,CMaanantaisin klo 13.30-15.30K
-OL,16,C26.10.FAstaK
-OL,17,C30.11.FMarja
-OL,18,KLis{ksi tapaamiset Kokkolanseudun
-OL,19,Gviittomakieliset yhdistyksen kanssa
-OL,20,BKULMA-kahvilassa
-OL,21,CKe 25.11.: Klo 12-15
-OL,22,K
-OL,23,K
-PN,56010
-SC,0010
-PS,8140
-CT,8,T
-OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,1,U,,,,,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
 OL,2,CKUUROJEN LIITON ALUETY\NTEKIJ[T
 OL,3,K
 OL,4,CUusimaa, Kanta-H{me, Kymenlaakso

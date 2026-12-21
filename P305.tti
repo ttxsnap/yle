@@ -6,24 +6,24 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/2
 OL,2,C]A    Fem  A]C   Maanantai 21.12.
 OL,3,S##########^Q###########################
-OL,4, 10.30GTiett|m{n taipaleen takana -
-OL,5,      GjouluBAC>359
-OL,6, 11.30GMetten jouluC>359
-OL,7, 12.00GSo this is ChristmasG(S)BAC>359
-OL,8, 13.23GHaave V{limerest{G(S)ETC>359
-OL,9, 14.06GKoti-ik{v{G(7)BAC>359
-OL,10, 15.00GLa Promesa - Salaisuuksien
-OL,11,      Gkartano (12)G(7)BAC>359
-OL,12, 16.00GSchjerfbeck New YorkissaETBAC>359
-OL,13, 17.00GRuby ja toivomuskaivoG(7)BAC>359
-OL,14, 17.42GStr|ms|n joulukalenteriBAC>359
-OL,15, 17.45GLivet - suomenruotsalaisia
-OL,16,      GtarinoitaBAC>356
-OL,17, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,18, 18.00GBUU-klubbenBA
-OL,19, 18.20GKl|suksen joulukalenteriG(S)BA
-OL,20, 18.25GHiekkarannallaG(S)BAC>360
-OL,21, 18.30GAikamatka 2G(7)BA
+OL,4, 16.00GSchjerfbeck New YorkissaETBAC>359
+OL,5, 17.00GRuby ja toivomuskaivoG(7)BAC>359
+OL,6, 17.42GStr|ms|n joulukalenteriBAC>359
+OL,7, 17.45GLivet - suomenruotsalaisia
+OL,8,      GtarinoitaBAC>356
+OL,9, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,10, 18.00GBUU-klubbenBA
+OL,11, 18.20GKl|suksen joulukalenteriG(S)BA
+OL,12, 18.25GHiekkarannallaG(S)BAC>360
+OL,13, 18.30GAikamatka 2G(7)BA
+OL,14, 19.00GKyl{kanavan valtakuntaBAC>360
+OL,15, 19.21GSvenskfinland runtBAC>356
+OL,16, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,17, 19.45GKuusiG(7)ETBAC>360
+OL,18, 20.00GLyran ja Akademen -
+OL,19,      Gjoulukonsertti 2025C>360
+OL,20, 21.00GEfter NioFAC>360
+OL,21, 22.00GYh{ hengiss{G(12)BAC>360
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30502
@@ -33,18 +33,18 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Maanantai 21.12.
 OL,3,R##########^W###########################
-OL,4, 19.00GKyl{kanavan valtakuntaBAC>360
-OL,5, 19.21GSvenskfinland runtBAC>356
-OL,6, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,7, 19.45GKuusiG(7)ETBAC>360
-OL,8, 20.00GLyran ja Akademen -
-OL,9,      Gjoulukonsertti 2025C>360
-OL,10, 21.00GEfter NioFAC>360
-OL,11, 22.00GYh{ hengiss{G(12)BAC>360
-OL,12, 22.50GSolsidan - Onnea onkimassaG(S)
+OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,5, 19.45GKuusiG(7)ETBAC>360
+OL,6, 20.00GLyran ja Akademen -
+OL,7,      Gjoulukonsertti 2025C>360
+OL,8, 21.00GEfter NioFAC>360
+OL,9, 22.00GYh{ hengiss{G(12)BAC>360
+OL,10, 22.50GSolsidan - Onnea onkimassaG(S)
+OL,11,      C>360
+OL,12, 23.12GSolsidan - Onnea onkimassaG(S)BA
 OL,13,      C>360
-OL,14, 23.12GSolsidan - Onnea onkimassaG(S)BA
-OL,15,      C>360
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
