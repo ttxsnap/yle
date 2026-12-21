@@ -3,7 +3,62 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 1/5
+OL,1,D]GLappi               MAANANTAI  G 1/5
+OL,2,K
+OL,3,BLapin turistikohteessa riehuu
+OL,4,Bvatsatautiepidemia - osa sairastuneista
+OL,5,Bturisteista joutui j{{m{{n Suomeen
+OL,6,GVatsatautiepidemian oireet viittaavat
+OL,7,Gnorovirukseen, mutta taudin aiheuttajaa
+OL,8,Gei ole vahvistettu. Suurin osa
+OL,9,Gsairastuneista on lapsia.
+OL,10,FKemij{rvell{ sijaitsevan Suomutunturin
+OL,11,Fhiihtokeskuksen turisteja vaivaa
+OL,12,Fvatsatautiepidemia, joka on joulukuun
+OL,13,Faikana sairastuttanut arviolta sata
+OL,14,Fihmist{.
+OL,15,GKoillis-Lapin ymp{rist|terveydenhuollon
+OL,16,Gjohtava terveystarkastaja Elina
+OL,17,GKostamovaara vahvistaa asian
+OL,18,Gs{hk|postilla Ylelle.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDJTOh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               MAANANTAI  G 2/5
+OL,2,K
+OL,3,BProfessorikin yll{ttyi: Rovaniemi uhkaa
+OL,4,Bsopimussakolla vuokratonteilla olevia
+OL,5,Btaloyhti|it{, joissa on lyhytvuokrausta
+OL,6,GRovaniemen kaupunki on l{hett{nyt
+OL,7,Gkymmeni{ ilmoituksia sopimussakosta
+OL,8,Gkiinteist|ille, jotka omistavat
+OL,9,Gasuinrakennuksen kaupungin
+OL,10,Gvuokratontilla.
+OL,11,FRovaniemen kaupunki on keksinyt uuden
+OL,12,Fkeinon hillit{ lyhytvuokrausta. Se
+OL,13,Fuhkaa sopimussakoilla kaupungin
+OL,14,Fvuokratonteilla olevia taloyhti|it{,
+OL,15,Fjoissa kaupungin mukaan harjoitetaan
+OL,16,Flyhytvuokrausta.
+OL,17,GKaupunki perustelee sopimussakkoja
+OL,18,Gmaanvuokralailla, jossa se katsoo
+OL,19,Gvuokralaisen k{ytt{v{n tonttia
+OL,20,Gmaanvuokrasopimuksen ja asemakaavan
+OL,21,Gvastaisesti.
+OL,22,K
+OL,23,K
+PN,50803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GLappi               SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,B"Tunsin itseni hyvin pieneksi" -
 OL,4,Bkapteeni Markku Soini ajoi Kemin
@@ -27,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kd@AO]^O]`Oh
-PN,50802
-SC,0002
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 2/5
+OL,1,D]GLappi               SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BMatkustajille karu yll{tys
 OL,4,BHaaparannassa: jatkoyhteys ei odottanut
@@ -54,11 +109,11 @@ OL,20,Gtulevasta junasta p{{see Haaparannan
 OL,21,Gasemalla k{tev{sti Ruotsin puolella
 OL,22,Gkulkevaan junaan ja p{invastoin.
 OL,23,K
-PN,50803
-SC,0003
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 3/5
+OL,1,D]GLappi               SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BJoulupukin tarina ei saa rakoilla -
 OL,4,BRovaniemen pukit koulutetaan vastaamaan
@@ -82,58 +137,3 @@ OL,21,Feri paikassa kohdatun pukin puheissa
 OL,22,Folla ristiriitaisuuksia.
 OL,23,K
 OL,26,@kdQcOh
-PN,50804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 4/5
-OL,2,K
-OL,3,BTuristibussi ajoi ojaan Rovaniemell{
-OL,4,GPoliisin mukaan kyydiss{ oli 27
-OL,5,Gmatkustajaa.
-OL,6,FRovaniemell{ turistibussi suistui
-OL,7,Flauantaina ojaan Rovaniemen
-OL,8,Fetel{puolella.
-OL,9,GPelastuslaitos sai h{lytyksen suuresta
-OL,10,Gtieliikenneonnettomuudesta kello 12.43.
-OL,11,FOnnettomuuden takia valtatie 4 eli
-OL,12,FKemintie oli noin kahden tunnin ajan
-OL,13,Fsuljettu liikenteelt{ Valajaskosken ja
-OL,14,FPet{j{isen v{lill{.
-OL,15,GOulun poliisilaitoksen johtokeskuksesta
-OL,16,Gkerrottiin, ett{ Rovaniemelt{ Kemin
-OL,17,Gsuuntaan matkalla olleen bussin
-OL,18,Gkyydiss{ oli 27 matkustajaa.
-OL,19,FEnsihoito k{vi onnettomuuspaikalla,
-OL,20,Fmutta Lapin pelastuslaitoksen mukaan
-OL,21,Floukkaantuneita ei ollut.
-OL,22,K
-OL,23,K
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 5/5
-OL,2,K
-OL,3,BMajoitushuijaus toi turistit Tarja
-OL,4,BTommolan kotiovelle - kyseess{
-OL,5,Bjokatalvinen ilmi|
-OL,6,GNorvaj{rven tapaus ei ole ainoa
-OL,7,Glaatuaan, kerrotaan Lapin poliisista.
-OL,8,GSamaan varaussivustoon liittyen on
-OL,9,Gtehty kolme rikosilmoitusta Lapissa
-OL,10,Gt{n{ vuonna.
-OL,11,FTarja Tommolan omakotitalon ovelle
-OL,12,Fkoputettiin Rovaniemen Norvaj{rvell{
-OL,13,Fillalla kahdeksan aikaan. Oven takana
-OL,14,Foli vuokralaisia, jotka olivat tulossa
-OL,15,Fy|ksi Tommolan taloon.
-OL,16,GYll{tys oli suuri, sill{ Tommola ei
-OL,17,Gtiennyt talonsa olevan vuokralla, mutta
-OL,18,Gosoite Sunny Haven -nimisess{
-OL,19,Gvuokrakohteessa oli oikein.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldJUOh

@@ -3,7 +3,34 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         SUNNUNTAI  G 1/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 1/5
+OL,2,K
+OL,3,BVR:n ratapihaty|ntekij{t Kotkassa ja
+OL,4,BHaminassa meniv{t lakkoon
+OL,5,GProtestina j{rjestett{v{ll{ lakolla
+OL,6,Gpyrit{{n vaikuttamaan VR:n
+OL,7,Gmuutosneuvotteluihin.
+OL,8,FVR:n ratapihaty|ntekij{t Kotkassa ja
+OL,9,FHaminassa ovat menneet spontaaniin
+OL,10,Fprotestilakkoon. Lakko alkoi aamulla
+OL,11,Fviidelt{. Sen on ilmoitettu jatkuvan
+OL,12,FHaminassa kello 14.15 asti ja Kotkassa
+OL,13,Fkello 20.10 asti.
+OL,14,GLakko koskee joitain kymmeni{
+OL,15,Gty|ntekij|it{. Lakkovaroitus annettiin
+OL,16,Gaamuy|ll{.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BSiniset valot saivat vilkkua vuosia
 OL,4,Bsuojateiden laidoilla ymp{ri maata -
@@ -27,11 +54,11 @@ OL,21,Fvalojen palaa loppuun.
 OL,22,K
 OL,23,K
 OL,26,@lDRdOh
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 2/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BHaminaan ja Lappeenrantaan nousee uusia
 OL,4,Bkasarmeja taistelutavan muuttuessa -
@@ -55,11 +82,11 @@ OL,21,FMaasotakoulun johtaja eversti Timo
 OL,22,FH{nninen.
 OL,23,K
 OL,26,@lDRdOhmd@AO]PO]yd@AOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 3/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 4/5
 OL,2,K
 OL,3,BKouvolan ratsastuskeskuksen uusi
 OL,4,Bomistaja jatkaa ratsastustunteja -
@@ -83,11 +110,11 @@ OL,21,Gomistajaa. Yrityksen tavoitteena on
 OL,22,Galoittaa toimintansa Suursuolla ensi
 OL,23,Gkes{n{.
 OL,26,@lDQbOh
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 4/5
+OL,1,D]GKymenlaakso         PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPuolustusministeri H{kk{nen aikoo
 OL,4,Bselvitt{{ Zsar-kaupat: "Alue on
@@ -111,31 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDLXO]mDO^O]
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         PERJANTAI  G 5/5
-OL,2,K
-OL,3,BAfrikkalaisen sikaruton
-OL,4,B"puskurivy|hyke" laajeni Kaakkois-
-OL,5,BSuomessa
-OL,6,GRuokavirasto on laajentanut
-OL,7,Glis{rajoitusvy|hykett{ t{ll{ viikolla
-OL,8,Gtodettujen uusien tartuntatapausten
-OL,9,Gtakia. Uudella vy|hykkeell{ on v{h{n
-OL,10,Grajoituksia.
-OL,11,FRuokavirasto on laajentanut
-OL,12,Flis{rajoitusvy|hykett{ Kaakkois-
-OL,13,FSuomessa afrikkalaisen sikaruton
-OL,14,Flevi{misen torjumiseksi.
-OL,15,GLis{rajoitusvy|hyke toimii
-OL,16,Gpuskurialueena tartuntavy|hykkeen ja
-OL,17,Gmuun Suomen v{lill{.
-OL,18,GLis{rajoitusvy|hykkeell{ ei ole todettu
-OL,19,Gafrikkalaista sikaruttoa, mutta alueen
-OL,20,Gtarkoitus on ehk{ist{ sikaruton
-OL,21,Glevi{minen uusille alueille.
-OL,22,K
-OL,23,K
-OL,26,@ld@AO]PO]

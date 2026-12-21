@@ -1,58 +1,30 @@
 DE,Yle TV1 HD
-PN,40601
+PN,40600
 SC,0000
 PS,8140
-CT,8,T
 OL,1,T~}4F]DIlmatieteen laitos: s{{ t{n{{n
-OL,2,Tj5$D]G21.12. klo 05.45  selitteet s.419
-OL,3,T*/%      C  klo 06    klo 12    klo 18
-OL,4,GHelsinki   +4pi SE4  +4vs SE5  +4vs  S5
-OL,5,GHki-Vanta  +2pi SE2  +3pi SE4  +3pi  S4
-OL,6,BJoensuu    +0pi  S4  +1pi SE4  +1pi SE6
-OL,7,BJyv{skyl{  +1vs  S3  +1pi SE3  +1rs SE4
-OL,8,GKajaani    +0pi  S3  +0pi  S3  +0vs SE4
-OL,9,GKokkola    +1pi  S3  +1pi SE3  +2vs SE3
-OL,10,BKuopio     +0pi  S3  +0pi SE3  +1vs SE4
-OL,11,BKuusamo    -2pi  S3  -2pi  S3  -1pi SE4
-OL,12,GLahti      +2pi SE3  +2pi SE5  +2vs SE5
-OL,13,GLappeenra  +1pi  S3  +1pi SE4  +2vs  S5
-OL,14,BMikkeli    +1pi SE2  +1pi SE3  +1vs SE4
-OL,15,BOulu       +0pi  S4  +1pi  S5  +1vs SE5
-OL,16,GPori       +2pi SE3  +3vs SE4  +2vs SE3
-OL,17,GRovaniemi  -1pi  S3  +0pi  S3  +0pi SE2
-OL,18,BSein{joki  +1pi  S2  +2vs SE3  +1vs SE2
-OL,19,BSodankyl{  -1Ls  S3  -1pi  S4  +0pi  S4
-OL,20,GTampere    +2pi SE3  +3pi SE6  +2vs SE5
-OL,21,GTurku      +4pi SE4  +4vs SE4  +4vs  S4
-OL,22,BUtsjoki    -1pi  S5  -1pi  S7  +0pi  S6
-OL,23,BVaasa      +1pi SE3  +2vs  E3  +1vs  S3
+OL,2,Tj5$D]G21.12. klo 11.45  selitteet s.419
+OL,3,T*/%      C  klo 12    klo 18    klo 00
+OL,4,GHelsinki   +4pi SE4  +4vs  S6  +5vs SW9
+OL,5,GHki-Vanta  +3pi SE4  +3vs  S4  +5vs SW5
+OL,6,BJoensuu    +1pi SE4  +1pi SE6  +2vs  S6
+OL,7,BJyv{skyl{  +1vs SE3  +1vs SE4  +1vs  S4
+OL,8,GKajaani    +0pi  S3  +0vs SE4  +1rs  S3
+OL,9,GKokkola    +1pi SE3  +1vs SE2  +0Ls SW1
+OL,10,BKuopio     +0pi SE3  +1vs SE4  +0vs  S4
+OL,11,BKuusamo    -1pi  S3  -1vs  S3  +0Ls SE4
+OL,12,GLahti      +2vs SE6  +2vs SE5  +3vs  S4
+OL,13,GLappeenra  +1pi SE3  +2vs SE5  +2vs  S5
+OL,14,BMikkeli    +1pi SE3  +1vs SE4  +2pi  S3
+OL,15,BOulu       +1pi  S5  +1vs SE5  +1rs SE3
+OL,16,GPori       +3vs SE4  +1vs SE3  +2vs NW1
+OL,17,GRovaniemi  +0pi  S3  +0Ls SE2  +0Ls  E1
+OL,18,BSein{joki  +2vs SE3  +1rs SE2  +0Ls  S1
+OL,19,BSodankyl{  -1vs  S4  +0pi  S3  -1Ls  S1
+OL,20,GTampere    +2vs SE5  +2vs SE4  +2vs SE3
+OL,21,GTurku      +3vs SE4  +4vs  S4  +4pi  W4
+OL,22,BUtsjoki    -1Ls  S7  +0pi  S6  -2pi SW4
+OL,23,BVaasa      +2vs  E3  +2vs  S2  +0Ls  W2
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,40602
-SC,0000
-PS,8140
-CT,8,T
-OL,1,T~}4F]DIlmatieteen laitos: s{{ t{n{{n
-OL,2,Tj5$D]G21.12. klo 05.45  selitteet s.419
-OL,3,T*/%      C  klo 06    klo 12    klo 18
-OL,4,GHelsinki   +4pi SE4  +4vs SE5  +4vs  S5
-OL,5,GHki-Vanta  +2pi SE2  +3pi SE4  +3pi  S4
-OL,6,BJoensuu    +0pi  S4  +1pi SE4  +1pi SE6
-OL,7,BJyv{skyl{  +1vs  S3  +1pi SE3  +1rs SE4
-OL,8,GKajaani    +0pi  S3  +0pi  S3  +0vs SE4
-OL,9,GKokkola    +1pi  S3  +1pi SE3  +2vs SE3
-OL,10,BKuopio     +0pi  S3  +0pi SE3  +1vs SE4
-OL,11,BKuusamo    -2pi  S3  -2pi  S3  -1pi SE4
-OL,12,GLahti      +2pi SE3  +2pi SE5  +2vs SE5
-OL,13,GLappeenra  +1pi  S3  +1pi SE4  +2vs  S5
-OL,14,BMikkeli    +1pi SW2  +1pi NE2  +0Ls SW2
-OL,15,BOulu       -1pi NW2  +0pi  S4  -1pi  E2
-OL,16,GPori       +2pi SW1  +1pi SE2  +1pi  W1
-OL,17,GRovaniemi  -4pp NW1  -1pi  S4  -1pi  S2
-OL,18,BSein{joki  +0pi SW1  +0pi  S3  -1pi NE0
-OL,19,BSodankyl{  -7se  S1  -2pi  S4  -2pi  S3
-OL,20,GTampere    +3pi SW2  +1pi  E2  +1pi NW2
-OL,21,GTurku      +4pi SW1  +2pi NE2  +2pi  N1
-OL,22,BUtsjoki    -3se  W4  -7pi  S5  -6pi  S3
-OL,23,BVaasa      +0pi SW1  +1pi  S4  +1pi  S2

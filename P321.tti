@@ -40,7 +40,7 @@ OL,7, 15.20GJoulu TapiolassaG(S)ETBA
 OL,8, 16.50GNovosti YleFA
 OL,9, 16.55GYle Uutiset viittomakielell{FA
 OL,10, 17.00GYle Uutiset 17.00ETFA
-OL,11, 17.10GJoulukaupan mysteeritG(7)FA
+OL,11, 17.10GJoulukaupan mysteeritG(7)BA
 OL,12, 17.52GSylvian joululauluETBA
 OL,13, 17.55GJouluntoivotusETBA
 OL,14, 18.00GYle Uutiset 18.00ETFA
@@ -75,7 +75,7 @@ OL,15, 10.00GJumalanpalvelusETFA
 OL,16, 11.00GRistinmies ja min{ - Jeesus
 OL,17,      GNasaretilaisen tarinaETBA
 OL,18, 12.00GOopperan ja baletin jouluETFA
-OL,19, 13.20GJoulukaupan mysteeritG(7)FA
+OL,19, 13.20GJoulukaupan mysteeritG(7)BA
 OL,20, 14.05GKaivopuiston kaunis ReginaG(7)ET
 OL,21,      C>358
 OL,22, 15.50GKarin suomalaisetETBA
@@ -90,7 +90,7 @@ OL,3,Q#########^S############################
 OL,4, 16.50GNovosti YleFA
 OL,5, 16.55GYle Uutiset viittomakielell{FA
 OL,6, 17.00GYle Uutiset 17.00ETFA
-OL,7, 17.10GJoulukaupan mysteeritG(7)FA
+OL,7, 17.10GJoulukaupan mysteeritG(7)BA
 OL,8, 17.51GEgenlandin matkakohteetETBA
 OL,9, 18.00GYle Uutiset 18.00ETFA
 OL,10, 18.10GEdelfelt PariisissaETBA
@@ -132,7 +132,7 @@ OL,18,      GUlla?ETBA
 OL,19, 13.05GSininen laulu: Suomen taiteiden
 OL,20,      GtarinaET
 OL,21, 14.05GKeisarinnan hovineitoETFA
-OL,22, 15.00GHistoria: Stonehengen arvoitusFA
+OL,22, 15.00GHistoria: Stonehengen arvoitusBA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32106
 SC,0006
@@ -229,7 +229,7 @@ OL,7, 10.05GLa Promesa - Salaisuuksien
 OL,8,      GkartanoG(S)BA
 OL,9, 11.00GJumalanpalvelusETFA
 OL,10, 12.00GEgenlandETBA
-OL,11, 12.30GJoulukaupan mysteeritG(7)FA
+OL,11, 12.30GJoulukaupan mysteeritG(7)BA
 OL,12, 13.11GKaksi hauskaa vekkuliaG(S)ETBA
 OL,13, 14.38GTulossa: Olin nahjuksen vaimoG(S)
 OL,14,      ET
@@ -240,7 +240,7 @@ OL,18, 16.46GDigitreenitETBA
 OL,19, 16.50GNovosti YleFA
 OL,20, 16.55GYle Uutiset viittomakielell{FA
 OL,21, 17.00GYle Uutiset 17.00ETFA
-OL,22, 17.10GJoulukaupan mysteeritG(12)FA
+OL,22, 17.10GJoulukaupan mysteeritG(12)BA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32110
 SC,0010

@@ -27,6 +27,33 @@ OL,21,Gn{t eiv{t kerro. Tarkista HD-viritti-
 OL,22,Gmen sis{ltyminen laitteeseen myyj{lt{.
 OL,23,A]GCTeksti-tv netiss{:Fyle.fi/teksti-tv
 PN,58502
+SC,0001
+PS,8140
+CT,8,T
+OL,1,Q~}4Q ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Qj5$C Siirtym{ pelk{st{{n HD-kanaviin
+OL,3,Q*/%C
+OL,4,GPerusmuotoiset eli SD-l{hetykset ovat
+OL,5,Kp{{ttyneet Ylen tv-kanavilla sek{
+OL,6,Gkaupallisilla kanavilla. Viimeisetkin
+OL,7,Gkanavat toteuttivat muutoksenC30.6.2025
+OL,8,K
+OL,9,GJatkossa kaikki tv-kanavat l{hetet{{n
+OL,10,Gainoastaan ter{v{piirto- eli HD-
+OL,11,Glaadulla. Muutos koskee sek{ antenni-
+OL,12,K
+OL,13,GGVastaanottoon riitt{{ UHF-antenni ja
+OL,14,GGter{v{piirtol{hetysten katseluun tar-
+OL,15,GGvitset Antenna Ready HD-vastaanottimen
+OL,16,G (joko television tai digisovittimen).
+OL,17,K
+OL,18,  HD-kanaviin siirtyminen toteutui 2025
+OL,19,G kes{ll{. Mik{li HD-kanavat eiv{t n{y
+OL,20,G automaattisesti,Bvastaanotin saattaa
+OL,21,GBvaatia kanavien uudelleenhaun tai
+OL,22,B tehdasasetusten palauttamisen.
+OL,23,A]GC    Siirtym{ HD-kanaviin s. 585 >>>
+PN,58503
 SC,0002
 PS,8140
 CT,8,T
@@ -53,7 +80,7 @@ OL,20,GViimeisin Ylen solmima sopimus antenni-
 OL,21,Gjakelusta verkko-operaattori Digitan
 OL,22,Gkanssa ylt{{ vuoteen 2029 saakka.
 OL,23,A]GCOhjelmatekstityssivutF330 ja 450
-PN,58503
+PN,58504
 SC,0003
 PS,8140
 CT,8,T
@@ -80,7 +107,7 @@ OL,20,G Fwww.testatutlaitteet.fi
 OL,21,BYlen ohjelmat my|s:Fyle.fi/areena
 OL,22,BTeksti-tv netiss{:Fyle.fi/teksti-tv
 OL,23,A]CYleisohje kanavahaun tekemiseen 586
-PN,58504
+PN,58505
 SC,0004
 PS,8140
 CT,8,T

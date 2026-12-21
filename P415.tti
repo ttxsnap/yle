@@ -263,6 +263,33 @@ OL,9,GKaapelity|
 OL,10,GIlmajohto
 OL,11,K
 OL,12,GArvioitu viivytys (minuutteina): 5 min
+OL,13,GAjoneuvorajoitteet purettavissa
+OL,14,Gerikoiskuljetuksia varten
+OL,15,GNopeusrajoitus: 50 km/h
+OL,16,GMatka, jolla nopeusrajoitus voimassa:
+OL,17,G500 m
+OL,18,K
+OL,19,GAjankohta: 15.12.2026 - 31.12.2026.
+OL,20,GTy|aika: ma-su 00:00-06:00, 09:00-
+OL,21,G15:00, 17:30-23:59
+OL,22,K
+OL,23,GFintraffic Tieliikennekeskus
+PN,41511
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G10/16
+OL,2,K
+OL,3,CTie 4, eli Ivalontie, Sodankyl{.
+OL,4,CTarkempi paikka: Paikasta Peurasuvanto
+OL,5,C13,2 km, vaikutusalue 5,5 km, suuntaan
+OL,6,CLohijoen silta. Haittaa molempiin
+OL,7,Cajosuuntiin.G
+OL,8,K
+OL,9,GKaapelity|
+OL,10,GIlmajohto
+OL,11,K
+OL,12,GArvioitu viivytys (minuutteina): 5 min
 OL,13,GArvioitu viivytys ruuhka-aikana
 OL,14,G(minuutteina): 5 min
 OL,15,GLiikenne ohjataan kaksisuuntaisena
@@ -274,7 +301,7 @@ OL,20,G19:00
 OL,21,GAjokaista kavennettu ty|maan kohdalla
 OL,22,GTy|koneita liikenteen seassa
 OL,23,GAjoneuvorajoitteet purettavissa
-PN,41511
+PN,41512
 SC,0011
 PS,8140
 CT,8,T
@@ -301,7 +328,7 @@ OL,20,K
 OL,21,GAjankohta: 08.06.2026 - 14.09.2029.
 OL,22,GTy|aika: ma-pe 06:00-22:00
 OL,23,K
-PN,41512
+PN,41513
 SC,0012
 PS,8140
 CT,8,T
@@ -329,7 +356,7 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41513
+PN,41514
 SC,0013
 PS,8140
 CT,8,T
@@ -356,7 +383,7 @@ OL,20,K
 OL,21,GAjankohta: 02.12.2026 - 31.01.2027.
 OL,22,GTy|aika: ma-pe 07:00-20:00
 OL,23,K
-PN,41514
+PN,41515
 SC,0014
 PS,8140
 CT,8,T
@@ -383,7 +410,7 @@ OL,20,K
 OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
-PN,41515
+PN,41516
 SC,0015
 PS,8140
 CT,8,T
@@ -410,7 +437,7 @@ OL,20,G800 m
 OL,21,K
 OL,22,GAjankohta: 20.07.2026 - 31.05.2029.
 OL,23,GTy|aika: ma-su 00:00-23:59
-PN,41516
+PN,41517
 SC,0016
 PS,8140
 CT,8,T

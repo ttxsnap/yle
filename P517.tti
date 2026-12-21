@@ -3,7 +3,34 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           SUNNUNTAI  G 1/5
+OL,1,D]GSatakunta           MAANANTAI  G 1/5
+OL,2,K
+OL,3,BAuto vai julkiset? Yle otti kisan
+OL,4,BJoensuusta Ouluun
+OL,5,GYleisen uskomuksen mukaan Suomessa on
+OL,6,Gvaikea liikkua id{st{ l{nteen ilman
+OL,7,Gautoa. Onko se totta? Otimme selv{{, ja
+OL,8,Gkaksi tutkijaa yll{ttyi tuloksista.
+OL,9,FSelvitimme, kuinka hyvin joukkoliikenne
+OL,10,Ftoimii It{- ja L{nsi-Suomen v{lisill{
+OL,11,Fmatkoilla autoon verrattuna.
+OL,12,GJouluna kysymys on erityisen
+OL,13,Gajankohtainen, kun moni matkustaa
+OL,14,Gsukulaisten luokse. Kyse on kuitenkin
+OL,15,Gisommasta asiasta kuin lomaliikenteen
+OL,16,Gsujuvuudesta.
+OL,17,FJoukkoliikenteen kehitt{minen on osa
+OL,18,FHiilineutraali Suomi 2035 -tavoitetta.
+OL,19,FV{yl{virasto on puolestaan varoittanut,
+OL,20,Fett{ automatkat voivat hidastua, koska
+OL,21,Fteit{ ei ole varaa korjata.
+OL,22,K
+OL,23,K
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BKolarissa Huittisissa loukkaantuneiden
 OL,4,Bvillisikojen j{ljitys jatkuu - sikojen
@@ -27,11 +54,11 @@ OL,21,Gkertoo komisario Kirsi Koskinen
 OL,22,GLounais-Suomen poliisilaitokselta.
 OL,23,K
 OL,26,@lDO^OhqDEJOh
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           LAUANTAI   G 2/5
+OL,1,D]GSatakunta           LAUANTAI   G 3/5
 OL,2,K
 OL,3,BPoliisi varoittaa loukkaantuneista
 OL,4,Bvillisioista Alastaron ja Huittisten
@@ -54,11 +81,11 @@ OL,20,Gel{imille.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           LAUANTAI   G 3/5
+OL,1,D]GSatakunta           LAUANTAI   G 4/5
 OL,2,K
 OL,3,BPotilastietoj{rjestelm{n h{iri|t saatu
 OL,4,Bkorjattua Satakunnan
@@ -81,11 +108,11 @@ OL,20,FH{iri|n syy ei ole viel{ selvill{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 4/5
+OL,1,D]GSatakunta           PERJANTAI  G 5/5
 OL,2,K
 OL,3,BPotilastietoj{rjestelm{ss{ h{iri|it{
 OL,4,BSatakunnan hyvinvointialueella
@@ -107,31 +134,4 @@ OL,19,FHyvinvointialue kertoo, ett{ se on
 OL,20,Fohjeistanut henkil|st|{ ottamaan
 OL,21,Ftarvittaessa varaj{rjestelyt k{ytt||n.
 OL,22,K
-OL,23,K
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           PERJANTAI  G 5/5
-OL,2,K
-OL,3,BPoliisi: Suden mets{styksess{ on
-OL,4,Btiedossa yksi ep{ilty h{irint{tapaus
-OL,5,GLounais-Suomen alueella on seitsem{n
-OL,6,Gsutta kaatamatta kiinti|m{{r{st{.
-OL,7,FLounais-Suomen poliisin tietoon on
-OL,8,Ftullut yksi ep{ilty suden mets{styksen
-OL,9,Fh{irint{tapaus. Tapaus on sattunut
-OL,10,FVarsinais-Suomen puolella.
-OL,11,GLounais-Suomen poliisin komisario Jarmo
-OL,12,GSalon mukaan asiasta on tehty
-OL,13,Grikosilmoitus.
-OL,14,FPoliisi ei kerro asiasta enemp{{ t{ss{
-OL,15,Fvaiheessa, koska asian selvittely on
-OL,16,Falkuvaiheessa.
-OL,17,GSuden kiinti|mets{stys on poliisin
-OL,18,Gmukaan sujunut Lounais-Suomessa t{h{n
-OL,19,Gmenness{ hyvin.
-OL,20,FPoliisi on valvonut suden mets{styst{
-OL,21,Fjoulukuun alusta saakka, eik{ esiin ole
-OL,22,Fnoussut erityisi{ ongelmia.
 OL,23,K

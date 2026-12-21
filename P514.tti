@@ -3,7 +3,34 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        LAUANTAI   G 1/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 1/5
+OL,2,K
+OL,3,BAuto vai julkiset? Yle otti kisan
+OL,4,BJoensuusta Ouluun
+OL,5,GYleisen uskomuksen mukaan Suomessa on
+OL,6,Gvaikea liikkua id{st{ l{nteen ilman
+OL,7,Gautoa. Onko se totta? Otimme selv{{, ja
+OL,8,Gkaksi tutkijaa yll{ttyi tuloksista.
+OL,9,FSelvitimme, kuinka hyvin joukkoliikenne
+OL,10,Ftoimii It{- ja L{nsi-Suomen v{lisill{
+OL,11,Fmatkoilla autoon verrattuna.
+OL,12,GJouluna kysymys on erityisen
+OL,13,Gajankohtainen, kun moni matkustaa
+OL,14,Gsukulaisten luokse. Kyse on kuitenkin
+OL,15,Gisommasta asiasta kuin lomaliikenteen
+OL,16,Gsujuvuudesta.
+OL,17,FJoukkoliikenteen kehitt{minen on osa
+OL,18,FHiilineutraali Suomi 2035 -tavoitetta.
+OL,19,FV{yl{virasto on puolestaan varoittanut,
+OL,20,Fett{ automatkat voivat hidastua, koska
+OL,21,Fteit{ ei ole varaa korjata.
+OL,22,K
+OL,23,K
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        LAUANTAI   G 2/5
 OL,2,K
 OL,3,BJoulukukista ei tingit{, vaikka talous
 OL,4,Bkirist{{ - kuusi kymmenest{
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOh
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 2/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 3/5
 OL,2,K
 OL,3,BAnalyysi: Suomessa saa tunnustamalla
 OL,4,Banteeksi jopa j{rjest{ytyneeseen
@@ -54,11 +81,11 @@ OL,20,Frahanpesusta ja t|rke{st{ petoksesta.
 OL,21,FTuomitut ovat p{{tekij|it{ laajassa
 OL,22,Ftalousrikosten kokonaisuudessa, jonka
 OL,23,Fpoliisi on nimennyt Case Crookiksi.
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 3/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 4/5
 OL,2,K
 OL,3,BH{t{keskuksen piti tarjota kaikille
 OL,4,Bopiskelijoille vakituinen virka -
@@ -82,11 +109,11 @@ OL,21,FKuukausi sitten kaikki muuttui.
 OL,22,K
 OL,23,K
 OL,26,@ldPaOh
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 4/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 5/5
 OL,2,K
 OL,3,BVideo n{ytt{{, miten pitk{n matkan
 OL,4,Byliajon uhri roikkui auton katolla -
@@ -110,31 +137,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDRdOh
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKokenut rikostutkija selvitti suuren
-OL,4,Bpetosvyyhdin ja kritisoi nyt
-OL,5,Blains{{d{nt|{: "Talousrikollisuus
-OL,6,Bkannattaa"
-OL,7,GRikoskomisario Janne Kyll|nen on
-OL,8,Gtutkinut pitk{{n ammattimaista
-OL,9,Grikollisuutta It{-Suomessa. H{nen
-OL,10,Gmielest{{n talousrikostuomiot ovat
-OL,11,Gliian kevyit{.
-OL,12,FT|rkeist{ talousrikoksista saattaa
-OL,13,FSuomessa p{{st{ runsaan kahden vuoden
-OL,14,Ftuomiolla, vaikka rikoshy|ty nousisi
-OL,15,Fmiljooniin euroihin.
-OL,16,GRikoskomisario Janne Kyll|sen mielest{
-OL,17,Gse on ongelma.
-OL,18,F- N{ytt{{ silt{, ett{ l{het{mme
-OL,19,Frikollisille viestin, ett{ t{llainen
-OL,20,Frikollisuus kannattaa. Jos
-OL,21,Fmaksimituomiot ovat suhteellisen pieni{
-OL,22,Fja rikoshy|ty suuri, se ruokkii
-OL,23,Fymp{rist|{ rikollisille.
-OL,26,@mDHPO]nDEJO]zd@AOh

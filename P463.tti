@@ -3,22 +3,22 @@ PN,46301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat G{vle (54)   20.12G 1/4
-OL,3,F4.l{ht| T75-1      F5.l{ht| T75-2
-OL,4, Kylm{veriset        L{mminveriset
-OL,5, Tasoitusajo 1640 m  Ryhm{ajo 1640 m
-OL,6, G1 Inga Fler*       G1 Comeati Mei*
-OL,7, G2 Klack Mira*      G2 Joners Majah*
-OL,8, G3 Sansl|sa Lykkan* G3 Unique Love*
-OL,9, G4 Lesja LekkeF1660 G4 K.O.Donna*
-OL,10, G5 Myllk{rrs Jenny* G5 J.K.Fortuna*
-OL,11, G6 L.Q.Wessla*      G6 Dealer Face*
-OL,12, G7 Feseth Astrid*   G7 I Will Rock You*
-OL,13, G8 Skogs P{rla*     G8 Hambras Etype*
-OL,14, G9 Norma H.L.*      G9 Umbesi*
-OL,15,G10 Klack Jossa*    G10 Whysoserious*
-OL,16,                    G11 Golden Charly*
-OL,17,                    G12 Easy Action*
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 1/4
+OL,3,F3.l{ht| T75-1      F4.l{ht| T75-2
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 2100 m
+OL,6, G1 Perfect Steel    G1 Cullervo
+OL,7, G2 Primary Reason   G2 Veleija
+OL,8, G3 Starhead Girl    G3 Pennosen Kroisos
+OL,9, G4 Erna's Prince    G4 Vettel
+OL,10, G5 Stickman         G5 Varjotuli
+OL,11, G6 Shackhills Giant G6 Isosalon Iisi
+OL,12, G7 Por Glam Rock    G7 Petsku
+OL,13, G8 Chip And Charge  G8 Kilunteri
+OL,14, G9 Glamour Valley   G9 Sulevi
+OL,15,G10 Red Hot Piri    G10 Hel{hdys
+OL,16,G11 Rim Bay RabicanoG11 Helmi Aleksantra
+OL,17,G12 Quentin Ale     G12 Taika-Teflon
 OL,18,K
 OL,19,K
 OL,20,K
@@ -29,25 +29,25 @@ PN,46302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat G{vle (54)   20.12G 2/4
-OL,3,F6.l{ht| T75-3      F7.l{ht| T75-4
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 2/4
+OL,3,F5.l{ht| T75-3      F6.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Tasoitusajo 2140 m
-OL,6, G1 Identical Chip*  G1 Ekas Paganini*
-OL,7, G2 Credence T.P.*   A2 Feels Cool*
-OL,8, G3 Chiraz*          G3 Dr Nora*
-OL,9, A4 Isola Bella*     G4 Wallich*
-OL,10, G5 Lucky Lasse*     G5 Firewind*  F2160
-OL,11, G6 Lillemor*        G6 Donovan T.P.*
-OL,12, G7 Bransbys Konrad* G7 Mademoiselle*
-OL,13, A8 Sky Power*       G8 Master K.*
-OL,14, G9 Rey Padre Boko*  G9 Vandamme*
-OL,15,G10 Kilja H.T.V.*   G10 Erdogan*
-OL,16,G11 Look Who's TalkiA11 Kissing Moment*
-OL,17,G12 Jasmine Godiva* G12 Persos Last Date
-OL,18,                    G13 Mission Complete
-OL,19,                    G14 Knuff*
-OL,20,                    G15 Lore Lane*
+OL,5, Ryhm{ajo 2600 m     Ryhm{ajo 1600 m
+OL,6, G1 Athletic Ace     G1 Madrero
+OL,7, G2 Bebeto Mania     G2 I Love You Sisu*
+OL,8, G3 Windlucky        G3 Sands Gangster
+OL,9, G4 Callela Albatros G4 Truly Easy
+OL,10, G5 Pinerocks Erik   G5 Indigo Sisu
+OL,11, G6 Rim Bay Weasel   G6 Ken's Carlos
+OL,12, G7 Bueno Tie        G7 Dragons Bar
+OL,13, A8 Maranell         G8 Winter Oak
+OL,14, G9 Riksu's Vaiana   G9 Eventful Swamp
+OL,15,G10 Divine Winger
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,25 +55,25 @@ PN,46303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat G{vle (54)   20.12G 3/4
-OL,3,F8.l{ht| T75-5      F9.l{ht| T75-6
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Tasoitusajo 2140 m  Ryhm{ajo 1640 m
-OL,6, G1 Joyful Argos*    G1 Tomoe Gozen*
-OL,7, G2 Los del Rio Sisu G2 Choupette*
-OL,8, G3 Florenz G.*      G3 Crazyandwild*
-OL,9, G4 Legal Eagle Sisu A4 Cujo*
-OL,10, G5 Andragathos*     A5 Atlantico*
-OL,11, G6 Mellby Melon*    G6 Spirit W.J.*
-OL,12, G7 Lord Tobin*      G7 Kipling Sautreui
-OL,13, G8 Wilander*        G8 Krut*
-OL,14, G9 Oryx H}leryF2160 G9 Perfect Dream*
-OL,15,G10 Spader*         G10 Holdup*
-OL,16,G11 Viva la Vida FacG11 Isla Tortuga*
-OL,17,G12 Global Easy RideG12 Hot Blaze*
-OL,18,G13 Noa Transs R.*
-OL,19,G14 Perpetuate*
-OL,20,G15 Mr Birkenstock*
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 3/4
+OL,3,F7.l{ht| T75-5      F8.l{ht| T75-6
+OL,4, Kylm{veriset        L{mminveriset
+OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 2100 m
+OL,6, G1 Pase Kev{t|n     G1 Empress Boogie
+OL,7, G2 Steffe           G2 Life On Mars
+OL,8, G3 Mergel           G3 Lady Godiva
+OL,9, G4 Laurilan Jokeri  G4 Grainfield Rocky
+OL,10, G5 Cirilla          G5 Incredible Comet
+OL,11, G6 Humu-Liisa       G6 Global Ginger
+OL,12, G7 Teijan Romeo     G7 Allure d'Ulan
+OL,13, G8 Annan            G8 Luck's Easy
+OL,14, G9 Tekno Grand*     G9 Saga Wania
+OL,15,G10 Mets{rinteen RamG10 Wishtobeperfect
+OL,16,G11 Bonus Diamant*  G11 Real Rocketman
+OL,17,G12 Vilkkeen Villi  G12 Amazing Secret
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -81,24 +81,24 @@ PN,46304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat G{vle (54)   20.12G 4/4
-OL,3,F10.l{ht| T75-7
-OL,4, Kylm{veriset
-OL,5, Tasoitusajo 2640 m
-OL,6, G1 Kattens Dunder*
-OL,7, G2 H|g Erb{st*
-OL,8, G3 Storskj|blessa*
-OL,9, G4 [ngsson*
-OL,10, G5 H|g Dragen*
-OL,11, G6 Eslas Gubben*
-OL,12, G7 Jocke TabacF2660
-OL,13, G8 Slotts Stark*
-OL,14, G9 Burman*
-OL,15,G10 Grisle Balder G.
-OL,16,G11 Lannem SokkF2680
-OL,17,G12 Birger W.*
-OL,18,G13 Ragnar W.*
-OL,19,G14 Kringlers Lettfo
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 4/4
+OL,3,F9.l{ht| T75-7
+OL,4, L{mminveriset
+OL,5, Tasoitusajo 2100 m
+OL,6, G1 Max di Quattro
+OL,7, G2 Proffs
+OL,8, G3 Rehab
+OL,9, G4 Global BewaF2120
+OL,10, G5 No Limit Royalty
+OL,11, G6 Amazing Player
+OL,12, G7 Goeland d'Haufor
+OL,13, G8 Yolo Savoy
+OL,14, G9 Mr Stahl
+OL,15,G10 Astrum
+OL,16,G11 Heradames
+OL,17,G12 Ciak Bi
+OL,18,G13 Good Morning
+OL,19,G14 Fly By Me
 OL,20,K
 OL,21,K
 OL,22,K

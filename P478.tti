@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 51    G 1/6
+OL,1,D]G     Lauantaivakio 1 KRS 51    G 1/7
 OL,2,B        TULOKSET 19.12.2026
 OL,3,  1 Liverpool    - Tottenham   B  2-1 1
 OL,4,  2 Manchester C - Hull        B  2-1 1
@@ -30,7 +30,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 51    G 2/6
+OL,1,D]G     Lauantaivakio 1 KRS 51    G 2/7
 OL,2,B        TULOKSET 19.12.2026
 OL,3,K
 OL,4,B   Voitonjako:
@@ -58,7 +58,7 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G 15.00 Sunnuntaivakio 2 KRS 51 G 3/6
+OL,1,D]G 15.00 Sunnuntaivakio 2 KRS 51 G 3/7
 OL,2,B        TULOKSET 20.12.2026
 OL,3,  1 Brighton     - Ipswich T   B  4-0 1
 OL,4,  2 Nottingham   - Everton     B  2-1 1
@@ -86,7 +86,7 @@ PN,47804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 4/6
+OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 4/7
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 Arsenal      - Manchester UB  3-2 1
 OL,4,  2 Genoa        - Udinese     B  0-2 2
@@ -114,7 +114,7 @@ PN,47805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G       NFL-Vakio 4 KRS 51      G 5/6
+OL,1,D]G       NFL-Vakio 4 KRS 51      G 5/7
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 NY Giants   - CLE Browns B21-13   1
 OL,4,  2 HOU Texans  - JAX JaguarsB10-16   2
@@ -126,22 +126,51 @@ OL,9,  6 TB Buccanee - NO Saints  B20-32   2
 OL,10,B--------------------------------------
 OL,11,  7 TEN Titans  - IND Colts  B20-14   1
 OL,12,  8 GB Packers   - MIA DolphinsB 28-7 1
-OL,13,  9 ARI Cardinal - NY Jets     B
+OL,13,  9 ARI Cardina - NY Jets    B14-35   2
 OL,14,B--------------------------------------
-OL,15, 10 LV Raiders   - DEN Broncos B
-OL,16, 11 LA Rams      - DAL Cowboys B
-OL,17, 12 MIN Vikings  - DET Lions   B
+OL,15, 10 LV Raiders  - DEN BroncosB30-31   2
+OL,16, 11 LA Rams     - DAL CowboysB30-23   1
+OL,17, 12 MIN Vikings - DET Lions  B24-27   2
 OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,BVoitonjako:G12 oikein           -
+OL,21,G            11 oikein    341,08 E (4)
+OL,22,G            10 oikein      9,96 E
+OL,23,BMinivakio: G7 oikein            -
+OL,26,@}dPaOk~dPaOk
+PN,47806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,G            6 oikein      33,48 EG 6/7
+OL,2,K
+OL,3,K
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47806
-SC,0006
+OL,26,@idPaOk
+PN,47807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 10 KRS 51     G 6/6
+OL,1,D]G      Futisvakio 10 KRS 51     G 7/7
 OL,2,B        TULOKSET 19.12.2026
 OL,3,  1 Lecce        - Inter       B  1-5 2
 OL,4,  2 Bayern M~nch - Werder BremeB  2-0 1

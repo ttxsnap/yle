@@ -13,9 +13,9 @@ OL,7,FDetroit            28 16 12  57,1
 OL,8,FNew York           28 15 13  53,6
 OL,9,BOrlando            27 14 13  51,9
 OL,10,BToronto            28 12 16  42,9
-OL,11,BChicago            28 12 16  42,9
-OL,12,BCleveland          29 12 17  41,4
-OL,13,GIndiana            27 11 16  40,7
+OL,11,BIndiana            28 12 16  42,9
+OL,12,BChicago            28 12 16  42,9
+OL,13,GCleveland          29 12 17  41,4
 OL,14,GBrooklyn           28 10 18  35,7
 OL,15,GWashington         29 10 19  34,5
 OL,16,GCharlotte          27  9 18  33,3
@@ -45,7 +45,7 @@ OL,12,BGolden State       28 15 13  53,6
 OL,13,GPhoenix            28 14 14  50,0
 OL,14,GNew Orleans        30  8 22  26,7
 OL,15,GUtah               30  7 23  23,3
-OL,16,GLA Clippers        26  5 21  19,2
+OL,16,GLA Clippers        27  5 22  18,5
 OL,17,GSacramento         27  4 23  14,8
 OL,18,K
 OL,19,K
@@ -89,22 +89,22 @@ OL,2,K
 OL,3,BPISTEKESKIARVOT (min 8 ottelua)
 OL,4,K
 OL,5,GLuka Doncic               LAL    36,4
-OL,6,GVictor Wembanyama         SAS    32,0
-OL,7,GShai Gilgeous-Alexander   OKC    30,7
-OL,8,GStephen Curry             GSW    28,7
+OL,6,GVictor Wembanyama         SAS    31,9
+OL,7,GShai Gilgeous-Alexander   OKC    30,9
+OL,8,GStephen Curry             GSW    28,9
 OL,9,GScottie Barnes            TOR    28,1
-OL,10,GJayson Tatum              BOS    27,4
-OL,11,GGiannis Antetokounmpo     MIA    27,3
+OL,10,GJayson Tatum              BOS    27,7
+OL,11,GGiannis Antetokounmpo     MIA    27,5
 OL,12,GCooper Flagg              DAL    26,6
-OL,13,GJamal Murray              DEN    26,0
-OL,14,GAustin Reaves             LAL    25,9
-OL,15,GDevin Booker              PHX    25,7
-OL,16,GJalen Brunson             NYK    25,4
-OL,17,GDonovan Mitchell          CLE    25,3
-OL,18,GAnthony Davis             WAS    24,8
+OL,13,GDevin Booker              PHX    26,0
+OL,14,GJamal Murray              DEN    26,0
+OL,15,GAustin Reaves             LAL    25,9
+OL,16,GDonovan Mitchell          CLE    25,4
+OL,17,GJalen Brunson             NYK    25,4
+OL,18,GAnthony Davis             WAS    24,7
 OL,19,GFranz Wagner              ORL    24,7
 OL,20,K
-OL,21,FLauri Markkanen           UTA    16,9
+OL,21,FLauri Markkanen           UTA    17,1
 OL,22,K
 OL,23,K
 PN,27905
@@ -116,21 +116,21 @@ OL,2,K
 OL,3,BLEVYPALLOT (min 8 ottelua)
 OL,4,K
 OL,5,GKarl-Anthony Towns        NYK    13,2
-OL,6,GGiannis Antetokounmpo     MIA    13,0
-OL,7,GDomantas Sabonis          SAC    13,0
-OL,8,GVictor Wembanyama         SAS    12,6
-OL,9,GAnthony Davis             WAS    11,2
-OL,10,GWalker Kessler            LAL    11,1
-OL,11,GDonovan Clingan           POR    11,0
-OL,12,GIsaiah Hartenstein        OKC    10,9
-OL,13,GMoussa Diabate            CHA    10,3
-OL,14,GIvica Zubac               IND    10,2
+OL,6,GDomantas Sabonis          SAC    13,1
+OL,7,GGiannis Antetokounmpo     MIA    12,9
+OL,8,GVictor Wembanyama         SAS    12,5
+OL,9,GAnthony Davis             WAS    11,1
+OL,10,GIsaiah Hartenstein        OKC    11,1
+OL,11,GWalker Kessler            LAL    11,1
+OL,12,GDonovan Clingan           POR    11,0
+OL,13,GIvica Zubac               IND    10,3
+OL,14,GMoussa Diabate            CHA    10,3
 OL,15,GNikola Jokic              DEN    10,2
 OL,16,GRudy Gobert               MIN    10,0
 OL,17,GCameron Boozer            MEM     9,2
 OL,18,GJalen Johnson             ATL     8,9
 OL,19,GJoel Embiid               PHI     8,8
 OL,20,K
-OL,21,FLauri Markkanen           UTA     6,1
+OL,21,FLauri Markkanen           UTA     6,3
 OL,22,K
 OL,23,K

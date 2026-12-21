@@ -3,7 +3,7 @@ PN,34601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.00 Kulttuuriykk|nen: Dyyni-
@@ -30,7 +30,7 @@ PN,34602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.07 Faunin iltap{iv{
@@ -58,35 +58,62 @@ PN,34603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.05 Uutispodcast
-OL,5,GOtsikoiden takana joka arkip{iv{.
-OL,6,A---------------------------------------
-OL,7,BKlo 17.35 Keinuva talo - Mika Kauhanen:
-OL,8,BJoulu svengaa tropiikissa
-OL,9,GJoululaulut t{ytt{v{t ilmatilan t{h{n
-OL,10,Gaikaan vuodesta. Mutta Keinuvassa
-OL,11,Gtalossa valikoima on toisenlainen -
-OL,12,Gkuulemme, kuinka joulu svengaa
-OL,13,Gtropiikissa.
-OL,14,K
-OL,15,GListalla klassikon aseman saaneita
-OL,16,Gjoululauluja ja yll{tt{vi{ vetoja
-OL,17,Gkaikkialta Latinalaisesta Amerikasta.
-OL,18,GKulttuurista taustaa unohtamatta.
-OL,19,GToimittajana Mika Kauhanen.
+OL,5,K
+OL,6,GYhdysvallat ja Israel hy|kk{siv{t
+OL,7,GIraniin helmikuun lopussa. Tavoitteena
+OL,8,Goli nopea sota, jolla maan hallinto
+OL,9,Gvaihdetaan. Iranin hengellinen johtaja
+OL,10,GAli Khamenei kuoli ensimm{isiss{
+OL,11,Ghy|kk{yksiss{, mutta valta ei
+OL,12,Gvaihtunut. Mill{ tavalla Yhdysvaltain
+OL,13,Gja Israelin hy|kk{ys Iraniin on
+OL,14,Gmuuttanut maailmaa? Ent{ mik{ on sodan
+OL,15,Gtilanne juuri nyt? Leonard Wilhelmuksen
+OL,16,Ghaastateltavana L{hi-id{n tutkimuksen
+OL,17,Gprofessori Hannu Juusola.
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-OL,26,@sdQcOh
 PN,34604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
+OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.35 Keinuva talo - Mika Kauhanen:
+OL,5,BJoulu svengaa tropiikissa
+OL,6,GJoululaulut t{ytt{v{t ilmatilan t{h{n
+OL,7,Gaikaan vuodesta. Mutta Keinuvassa
+OL,8,Gtalossa valikoima on toisenlainen -
+OL,9,Gkuulemme, kuinka joulu svengaa
+OL,10,Gtropiikissa.
+OL,11,K
+OL,12,GListalla klassikon aseman saaneita
+OL,13,Gjoululauluja ja yll{tt{vi{ vetoja
+OL,14,Gkaikkialta Latinalaisesta Amerikasta.
+OL,15,GKulttuurista taustaa unohtamatta.
+OL,16,GToimittajana Mika Kauhanen.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+OL,26,@pdQcOh
+PN,34605
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 18.35 Hengellisen musiikin
@@ -109,11 +136,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34605
-SC,0005
+PN,34606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 18.50 Iltahartaus
@@ -136,11 +163,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34606
-SC,0006
+PN,34607
+SC,0007
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 19.03 Talvi-illan taikaa er{maa-
@@ -163,11 +190,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34607
-SC,0007
+PN,34608
+SC,0008
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.31 Tosi tarina: Yst{v{ni Jurek
@@ -190,14 +217,14 @@ OL,20,Gtutustui Antti Tuiskuun, teki h{nen
 OL,21,Gkanssaan musiikkia ja sai aikaan jotain
 OL,22,Guutta ja odottamatonta. Vuosien ajan
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34608
-SC,0008
+PN,34609
+SC,0009
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
 OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.21 Tiedeykk|nen: Gravitaatio -
+OL,4,BKlo 22.24 Tiedeykk|nen: Gravitaatio -
 OL,5,Bmiksi emme putoa avaruuteen?
 OL,6,GGravitaatio eli painovoima on yksi
 OL,7,Gnelj{st{ fysiikan

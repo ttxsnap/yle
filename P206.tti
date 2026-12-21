@@ -1,11 +1,11 @@
 DE,Yle TV1 HD
-PN,20600
-SC,0000
+PN,20601
+SC,0001
 PS,8140
-OL,1,B]DJ[[KIEKKO       D]  GSUNNUNTAI
+CT,8,T
+OL,1,B]DJ[[KIEKKO       D]  GMAANANTAI G 1/3
 OL,2,T#######################################
-OL,3,BMSuomeen yritet{{n uutta kiekkosarjaa
-OL,4,
+OL,3,BMSuomeen puuhataan uutta kiekkosarjaa
 OL,5,K
 OL,6,GKuusi SM-liigaseuraa, HIFK, Jokerit,
 OL,7,GKiekko-Espoo, Tappara, TPS ja JYP,
@@ -25,6 +25,55 @@ OL,20,K
 OL,21,GAlussa sarjassa olisi mukana kahdeksan
 OL,22,Gjoukkuetta ja sarjaan tavoitellaan
 OL,23,Gkymment{ joukkuetta.
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DJ[[KIEKKO       D]  GMAANANTAI G 2/3
+OL,2,T#######################################
+OL,3,BMJ{{kiekkoliitto jyr{hti irtiotosta
+OL,5,K
+OL,6,GSuomen J{{kiekkoliitto on pettynyt
+OL,7,Gkuuden liigaseuran ulostuloon, jossa
+OL,8,Gseurat kertoivat suunnittelevansa
+OL,9,Guutta j{{kiekkosarjaa.
+OL,10,K
+OL,11,GJ{{kiekkoliiton puheenjohtaja Heikki
+OL,12,GHietanen kuvailee hanketta
+OL,13,G"tyrmistytt{v{ksi". Hietanen korostaa,
+OL,14,Gett{ suomalaisen j{{kiekon
+OL,15,Gtulevaisuutta on rakennettava koko
+OL,16,Glajin ehdoilla.
+OL,17,K
+OL,18,G- Suomalainen j{{kiekko on suurempi
+OL,19,Gkuin yksik{{n seura, sarja tai
+OL,20,Gomistaja. Suomalaisen j{{kiekon
+OL,21,Gtulevaisuutta on rakennettava koko
+OL,22,Glajin, ei vain yksitt{isten toimijoiden
+OL,23,Gehdoilla, Hietanen sanoi.
+PN,20603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DJ[[KIEKKO       D]  GMAANANTAI G 3/3
+OL,2,T#######################################
+OL,3,BMLiigan tulopohja vaarassa romuttua
+OL,5,K
+OL,6,GKuuden seuran sunnuntaina julkistama
+OL,7,Gj{{kiekon uusi sarja romuttaisi Liigan
+OL,8,Gtulopohjan, arvioi konsulttiyhti| EY
+OL,9,Gtiedotteessaan.
+OL,10,K
+OL,11,GEY:n mukaan uusi sarja merkitsisi
+OL,12,Gtodenn{k|isesti SM-liigan nykyisten
+OL,13,Gmedia- ja vedonly|ntisopimusten
+OL,14,Gp{{ttymist{ ja alentaisi n{in liiga-
+OL,15,Gosakkeiden arvoa.
+OL,16,K
+OL,17,GEY:n mukaan Suomessa ei ole
+OL,18,Gkaupallisia edellytyksi{ pelata kahta
+OL,19,Gkilpailevaa p{{sarjaa.
+OL,20,K
+OL,21,GJos merkitt{vi{ seuroja irtautuu
+OL,22,GLiigasta, sen yhteisty|sopimukset
+OL,23,Gjoutuvat puntariin.

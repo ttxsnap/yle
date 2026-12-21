@@ -3,75 +3,48 @@ PN,30101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 1/3
+OL,1,A]         C]                   A D 1/2
 OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Amerikan vallankumous
-OL,5,      G(12)BAC>351
-OL,6, 08.00GYle Uutiset 8.00ETFA
-OL,7, 08.05GPrisma: Dinosaurusten j{ljill{
-OL,8,      G(7)ETBAC>351
-OL,9, 08.54GHiljaa, hiljaaETBAC>351
-OL,10, 09.00GYle Uutiset 9.00ETFA
-OL,11, 09.05GKaipuu maalleBAC>351
-OL,12, 09.25GAnna laulu lahjaksi: Jouluy|
-OL,13,      Gjuhlay|ETC>351
-OL,14, 09.30GPuoli seitsem{n irtiETBAC>351
-OL,15, 10.00GYle Uutiset 10.00ETFA
-OL,16, 10.05GLa Promesa - Salaisuuksien
-OL,17,      GkartanoG(7)BAC>351
-OL,18, 11.01GJumalanpalvelusET
-OL,19, 12.00GEgenlandETBAC>351
-OL,20, 12.30GRikoksen aakkosetG(12)BAC>351
-OL,21,K
+OL,4, 10.05GLa Promesa - Salaisuuksien
+OL,5,      GkartanoG(7)BAC>351
+OL,6, 11.01GJumalanpalvelusET
+OL,7, 12.00GEgenlandETBAC>351
+OL,8, 12.30GRikoksen aakkosetG(12)BAC>351
+OL,9, 13.25GNukkekauppias ja kaunis Lilith
+OL,10,      G(S)ETC>357 &351
+OL,11, 14.35GViipurin henkiETBAC>351
+OL,12, 15.00GKadonneet perij{tBAC>351
+OL,13, 16.00GSuomen historian myytit:
+OL,14,      GTalvisotaETC>351
+OL,15, 16.45GYle Uutiset selkosuomeksiFA
+OL,16, 16.50GNovosti YleFA
+OL,17, 16.55GYle Uutiset viittomakielell{FA
+OL,18, 17.00GYle Uutiset 17.00ETFA
+OL,19, 17.10GJoulukaupan mysteeritG(7)BAC>351
+OL,20, 17.51GStr|ms|n joulukalenteriBAC>351
+OL,21, 18.00GYle Uutiset 18.00ETFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 2/3
+OL,1,A]         C]                   A D 2/2
 OL,2,A]CTV1     C]A    Maanantai 21.12.
 OL,3,Q#########^S############################
-OL,4, 13.25GNukkekauppias ja kaunis Lilith
-OL,5,      G(S)ETC>357 &351
-OL,6, 14.35GViipurin henkiETBAC>351
-OL,7, 15.00GKadonneet perij{tBAC>351
-OL,8, 16.00GSuomen historian myytit:
-OL,9,      GTalvisotaETC>351
-OL,10, 16.45GYle Uutiset selkosuomeksiFA
-OL,11, 16.50GNovosti YleFA
-OL,12, 16.55GYle Uutiset viittomakielell{FA
-OL,13, 17.00GYle Uutiset 17.00ETFA
-OL,14, 17.10GJoulukaupan mysteeritG(7)FAC>351
-OL,15, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,16, 18.00GYle Uutiset 18.00ETFA
-OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,18, 18.30GPeltsin toinen luontoETBAC>352
-OL,19, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,20,      C>352
-OL,21, 20.00GMuisti: Kuka keksi Afrikan T{hden
-OL,22,      ETC>352
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
-PN,30103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 3/3
-OL,2,A]CTV1     C]A    Maanantai 21.12.
-OL,3,Q#########^S############################
-OL,4, 20.29GYle Uutiset 20.30ETFA
-OL,5, 20.55GUrheiluruutuFA
-OL,6, 21.00GA-studioETFA
-OL,7, 21.36GHulluus kyl{ss{ETBAC>352
-OL,8, 23.10GLe bureau, vakoojaverkostoG(7)
-OL,9,      C>352
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,5, 18.30GPeltsin toinen luontoETBAC>352
+OL,6, 19.00GVihdoinkin joulu Str|ms|ss{BA
+OL,7,      C>352
+OL,8, 20.00GMuisti: Kuka keksi Afrikan T{hden
+OL,9,      ETC>352
+OL,10, 20.29GYle Uutiset 20.30ETFA
+OL,11, 20.55GUrheiluruutuFA
+OL,12, 21.00GA-studioETFA
+OL,13, 21.36GHulluus kyl{ss{ETBAC>352
+OL,14, 23.10GLe bureau, vakoojaverkostoG(7)
+OL,15,      C>352
 OL,16,K
 OL,17,K
 OL,18,K
@@ -79,4 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]C    TV-ohjelmien hakemisto s.C300
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315

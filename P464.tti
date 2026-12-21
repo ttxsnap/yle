@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,46401
-SC,0001
+PN,46400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]G         KAUSTINEN 20.12.      G 1/2
-OL,2,B]D       TOTO4-PELIN TULOKSET
-OL,3,K
-OL,4,   BL[HT\ NO NIMI              POISSA
-OL,5,  L4/T4-1  4 Kapa o Pango      9
-OL,6,K
-OL,7,  L5/T4-2  7 Crazy Good I.D.   -
-OL,8,K
-OL,9,  L6/T4-3  3 Ewe's Wincent     -
-OL,10,K
-OL,11,  L7/T4-4  2 Ramiro Bo         -
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,BVOITTO-OSUUS
-OL,22, 4-7-3-2: 340,30 e
-OL,23,K
-PN,46402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G         KAUSTINEN 20.12.      G 2/2
+OL,1,D]GJOKIMAA (03)         TILANNE 11:52:20
 OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
-OL,3,    BL4/T4-1 BL5/T4-2 BL6/T4-3 BL7/T4-4
-OL,4, B1       G1       G1       G3       G2
-OL,5, B2      F50      F20       G1      G13
-OL,6, B3       G0       G4       G5      G27
-OL,7, B4      G17      G13       G1       G1
-OL,8, B5       G1       G8       G9      F30
-OL,9, B6       G3      G18      F49       G1
-OL,10, B7       G0      G17       G1       G5
-OL,11, B8       G5      G17      G23      G10
+OL,3,    BL6/T4-1 BL7/T4-2 BL8/T4-3 BL9/T4-4
+OL,4, B1      G25       G4       G7      G14
+OL,5, B2       G3       G1       A0      G23
+OL,6, B3       G6       G0       G1       A0
+OL,7, B4      F42       G0       G1       G5
+OL,8, B5       G5      G32       G0       G4
+OL,9, B6       G0       G1      F43      F51
+OL,10, B7       G2       G1       G0       G2
+OL,11, B8       G0       G5       A0       G1
 OL,12,K
-OL,13, B9       A0       G2       G1      G11
-OL,14,B10      G22                G2
-OL,15,B11                         G8
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FPeli sulkeutuu su 20.12. n. klo 14.10
+OL,13, B9      G18       G8      G26       G0
+OL,14,B10                G2       G2       G0
+OL,15,B11                G0       G2       G0
+OL,16,B12                G1      G18       A0
+OL,17,B13                G4
+OL,18,B14                G4
+OL,19,B15               F37
+OL,20,B16                G0
+OL,21,FPeli sulkeutuu ma 21.12. n. klo 19.55
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    27 695,84 e  F]D    18 002,29 e
+OL,23,D]G     5 620,46 e  F]D     4 159,13 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

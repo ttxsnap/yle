@@ -6,25 +6,25 @@ CT,8,T
 OL,1,F]G        B]                   D D 1/2
 OL,2,F]DSUB     B]DD   Maanantai 21.12.
 OL,3,V#########^R############################
-OL,4,G06.00GMTV s{{kamera
-OL,5,G07.05GMonchhichi
-OL,6,G07.10GMuumilaakson tarinoita
-OL,7,G07.35GMuumilaakson tarinoita
-OL,8,G08.00GKuokkavieras Kataja
-OL,9,G08.50GPit{{k| olla huolissaan?
-OL,10,G09.50GKolmiodraama
-OL,11,G10.45GEi saa nauraa
-OL,12,G11.10GEi saa nauraa
-OL,13,G11.35GJulkkisten tietotoimisto
-OL,14,G12.00GSuurmestari
-OL,15,G12.50GPanttilainaamo
-OL,16,G13.15GLiikennepoliisit UK
-OL,17,G14.10GT{m{ on t{m{
-OL,18,G14.55GKuokkavieras Kataja
-OL,19,G15.50GJulkkisten tietotoimisto
-OL,20,G16.15GOta rahat ja juokse
-OL,21,G17.05GLiikennepoliisit UK
-OL,22,G18.00GPilanp{iten
+OL,4,G10.45GEi saa nauraa
+OL,5,G11.10GEi saa nauraa
+OL,6,G11.35GJulkkisten tietotoimisto
+OL,7,G12.00GSuurmestari
+OL,8,G12.50GPanttilainaamo
+OL,9,G13.15GLiikennepoliisit UK
+OL,10,G14.10GT{m{ on t{m{
+OL,11,G14.55GKuokkavieras Kataja
+OL,12,G15.50GJulkkisten tietotoimisto
+OL,13,G16.15GOta rahat ja juokse
+OL,14,G17.05GLiikennepoliisit UK
+OL,15,G18.00GPilanp{iten
+OL,16,G18.10GThe Joulukalenteri
+OL,17,G18.30GMasked Singer Suomi
+OL,18,G20.00GSuurmestari UK
+OL,19,G21.00GElokuva: Hot Shots! - kaikkien
+OL,20,G     Gelokuvien {iti
+OL,21,G22.35GRikospaikka
+OL,22,G23.35GLauma
 OL,23,B]D    TV-ohjelmien hakemisto s.D300
 PN,30802
 SC,0002
@@ -33,19 +33,19 @@ CT,8,T
 OL,1,F]G        B]                   D D 2/2
 OL,2,F]DSUB     B]DD   Maanantai 21.12.
 OL,3,V#########^R############################
-OL,4,G18.10GThe Joulukalenteri
-OL,5,G18.30GMasked Singer Suomi
-OL,6,G20.00GSuurmestari UK
-OL,7,G21.00GElokuva: Hot Shots! - kaikkien
-OL,8,G     Gelokuvien {iti
-OL,9,G22.35GRikospaikka
-OL,10,G23.35GLauma
-OL,11,G00.25GSomething Undone
-OL,12,G00.50GSomething Undone
-OL,13,G01.15GSanansaattajat
-OL,14,G02.00GPit{{k| olla huolissaan?
-OL,15,G02.45GStadi vs. Lande
-OL,16,G03.30GStadi vs. Lande
+OL,4,G21.00GElokuva: Hot Shots! - kaikkien
+OL,5,G     Gelokuvien {iti
+OL,6,G22.35GRikospaikka
+OL,7,G23.35GLauma
+OL,8,G00.25GSomething Undone
+OL,9,G00.50GSomething Undone
+OL,10,G01.15GSanansaattajat
+OL,11,G02.00GPit{{k| olla huolissaan?
+OL,12,G02.45GStadi vs. Lande
+OL,13,G03.30GStadi vs. Lande
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K

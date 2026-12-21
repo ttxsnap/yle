@@ -3,26 +3,26 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/4
+OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GV{dret {r mulet och i landets s|dra del
-OL,7,Gdimmigt. P} f|rmiddagen ett
-OL,8,Gnederb|rdsomr}de drar in fr}n sydv{st.
+OL,6,GV{dret {r mulet och i st|rsta delen av
+OL,7,Glandet f|rekommer det regn eller
+OL,8,Gsn|fall.
 OL,9,K
-OL,10,FUtsikterna fram till i morgon bitti:G
-OL,11,K
-OL,12,FI landets s|dra del:G
-OL,13,GMulet, p} m}nga h}ll dis eller dimma.
-OL,14,GTill en b|rjan mest uppeh}ll, men p}
-OL,15,Gf|rmiddagen fr}n sydv{st regn. I natt
-OL,16,Glokalt uppklarnande och i v{st dimma.
-OL,17,GTemperaturen {r 0...+5 grader. Svag
-OL,18,Geller m}ttlig sydostlig vind.
-OL,19,K
-OL,20,K
+OL,10,FUtsikterna fram till i morgon
+OL,11,Feftermiddag:G
+OL,12,K
+OL,13,FI landets s|dra och mellersta delar:G
+OL,14,GMulet och fr}n sydv{st allm{nt regn,
+OL,15,Gfr}n och med natten endast lokalt. I
+OL,16,Gomr}dets norra del ocks} sn|blandat
+OL,17,Gregn eller sn|fall. P} m}nga h}ll dis
+OL,18,Geller dimma. Temperaturen {r 0...+5
+OL,19,Ggrader. Svag eller m}ttlig vind omkring
+OL,20,Gsyd, i morgon avtagande.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -30,80 +30,53 @@ PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/4
+OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets mellersta del:G
-OL,7,GMulet och i omr}dets s|dra del dis
-OL,8,Geller dimma. Lokalt n}got regn, p}
-OL,9,Geftermiddagen mera allm{nt. I kv{ll
-OL,10,Gv{sterifr}n sn|fall. Temperaturen {r -
-OL,11,G1...+2 grader. Svag eller m}ttlig
-OL,12,Gsydostlig vind.
-OL,13,K
-OL,14,FI landets norra del:G
-OL,15,GMulet och lokalt l{tt sn|fall eller
-OL,16,Gunderkylt duggregn. P} eftermiddagen
-OL,17,Gallm{nt regn, i Lappland faller
-OL,18,Gnederb|rden i form av sn|. Temperaturen
-OL,19,G{r +1...-6 grader, i norra Lappland
-OL,20,Gkallare. Svag eller m}ttlig vind
-OL,21,Gomkring syd, i norra Lappland {r vinden
-OL,22,Glokalt frisk.
+OL,6,FI landets norra del:G
+OL,7,GMulet och fr}n sydv{st allm{nt sn|fall,
+OL,8,Gi norra Lappland endast lokalt. I
+OL,9,Gomr}dets s|dra del till en b|rjan ocks}
+OL,10,Gregn eller sn|blandat regn. I natt
+OL,11,Geller p} morgonen v{sterifr}n mest
+OL,12,Guppeh}ll och i Lappland uppklarnande.
+OL,13,GTemperaturen {r +1...-5 grader, i
+OL,14,Gmorgon i v{stra och norra Lappland -
+OL,15,G5...-15 grader. Svag eller m}ttlig vind
+OL,16,Gomkring syd, fr}n och med natten mest
+OL,17,Gsvag vind.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,76103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/4
+OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GI landskapen Satakunta, Egentliga
-OL,7,GTavastland, P{ij{nne-Tavastland,
-OL,8,GKymmenedalen, S|dra Karelen, Birkaland,
-OL,9,GMellersta Finland, S|dra Savolax, S|dra
-OL,10,G\sterbotten, \sterbotten och Mellersta
-OL,11,G\sterbotten {r trottoarerna mycket hala
-OL,12,Gp} grund av ett tunt lager vatten
-OL,13,Govanp} isiga ytor.
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76104
-SC,0004
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 4/4
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 21.12. kl. 6
-OL,4,WW +/o//!
-OL,5,K
-OL,6,CTrafikv{dret:G
-OL,7,GV{glaget blir d}ligt fr}n och med
-OL,8,Geftermiddagen i landskapen Mellersta
-OL,9,GFinland, Norra Savolax, S|dra
-OL,10,G\sterbotten, \sterbotten, Mellersta
-OL,11,G\sterbotten, Norra \sterbotten och
-OL,12,GKajanaland och i landskapet Lappland
-OL,13,Gfr}nsett kommunerna Enontekis, Enare
-OL,14,Goch Utsjoki p.g.a. sn|fall eller
-OL,15,Gsn|blandat regn.
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,6,GI landskapen Egentliga Tavastland,
+OL,7,GP{ij{nne-Tavastland, Kymmenedalen och
+OL,8,GS|dra Karelen samt i landets mellersta
+OL,9,Gdel {r trottoarerna mycket hala p}
+OL,10,Ggrund av ett tunt lager vatten ovanp}
+OL,11,Gisiga ytor.
+OL,12,K
+OL,13,CTrafikv{dret:G
+OL,14,GV{glaget blir d}ligt fr}n och med
+OL,15,Geftermiddagen i landskapen Mellersta
+OL,16,GFinland, Norra Savolax, S|dra
+OL,17,G\sterbotten, \sterbotten, Mellersta
+OL,18,G\sterbotten, Norra \sterbotten och
+OL,19,GKajanaland och i landskapet Lappland
+OL,20,Gfr}nsett kommunerna Enontekis, Enare
+OL,21,Goch Utsjoki p.g.a. sn|fall eller
+OL,22,Gsn|blandat regn.
 OL,23,K

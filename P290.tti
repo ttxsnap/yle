@@ -21,7 +21,7 @@ OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 287
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,27 +32,27 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GMIESTEN LIIGA         G 2/12
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GKF Kosova    - Riemu        B6-4
-OL,5,GSoVo         - Vieska       B4-0
-OL,6,K
-OL,7,Bla 2.1.2027
-OL,8,GAkaa         - TPK          Fklo 14.00
-OL,9,K
-OL,10,Bsu 3.1.2027
-OL,11,GVehU         - AS Moon      Fklo 13.00
-OL,12,GSoVo         - KF Kosova    Fklo 15.00
-OL,13,GRiemu        - Vieska       Fklo 15.00
-OL,14,K
-OL,15,Bke 6.1.2027
-OL,16,GAkaa         - AU           Fklo 16.00
-OL,17,K
-OL,18,K
+OL,3,Bla 2.1.2027
+OL,4,GAkaa         - TPK          Fklo 14.00
+OL,5,K
+OL,6,Bsu 3.1.2027
+OL,7,GVehU         - AS Moon      Fklo 13.00
+OL,8,GSoVo         - KF Kosova    Fklo 15.00
+OL,9,GRiemu        - Vieska       Fklo 15.00
+OL,10,K
+OL,11,Bke 6.1.2027
+OL,12,GAkaa         - AU           Fklo 16.00
+OL,13,K
+OL,14,Bla 9.1.2027
+OL,15,GAS Moon      - Vieska       Fklo 14.00
+OL,16,GMad Max      - FC Kemi      Fklo 14.00
+OL,17,GSoVo         - Akaa         Fklo 15.00
+OL,18,GRiemu        - VehU         Fklo 17.00
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B         Otteluseuranta s. 287
+OL,23,K
 PN,29003
 SC,0003
 PS,8140
@@ -102,7 +102,7 @@ OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 288
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -113,27 +113,27 @@ PS,8140
 CT,8,T
 OL,1,B]DFUTSAL ]GNAISTEN LIIGA         G 5/12
 OL,2,K
-OL,3,Bsu 20.12.
-OL,4,GPaRi         - HIFK FS      B4-3 vm
-OL,5,GGFT          - FC Halikko   B2-9
-OL,6,K
-OL,7,Bla 2.1.2027
-OL,8,GFC Sein{joki - Ilves FS     Fklo 13.00
-OL,9,GRiemu        - GFT          Fklo 13.00
-OL,10,GHIFK FS      - PaRi         Fklo 13.00
-OL,11,GRaiFu        - FC Sport     Fklo 13.00
-OL,12,GFC Nokia     - Mad Max      Fklo 13.15
-OL,13,K
-OL,14,Bsu 3.1.2027
-OL,15,GFC Halikko   - FC Sport     Fklo 13.00
-OL,16,K
-OL,17,K
-OL,18,K
+OL,3,Bla 2.1.2027
+OL,4,GFC Sein{joki - Ilves FS     Fklo 13.00
+OL,5,GRiemu        - GFT          Fklo 13.00
+OL,6,GHIFK FS      - PaRi         Fklo 13.00
+OL,7,GRaiFu        - FC Sport     Fklo 13.00
+OL,8,GFC Nokia     - Mad Max      Fklo 13.15
+OL,9,K
+OL,10,Bsu 3.1.2027
+OL,11,GFC Halikko   - FC Sport     Fklo 13.00
+OL,12,K
+OL,13,Bke 6.1.2027
+OL,14,GIlves FS     - HIFK FS      Fklo 13.00
+OL,15,GRiemu        - RaiFu        Fklo 14.00
+OL,16,GPU-62        - FC Nokia     Fklo 14.00
+OL,17,GMad Max      - FC Sein{joki Fklo 16.00
+OL,18,GPaRi         - GFT          Fklo 17.00
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B         Otteluseuranta s. 288
+OL,23,K
 PN,29006
 SC,0006
 PS,8140
@@ -180,14 +180,14 @@ OL,12,FIlves FS       12  4  2  6  33-58  14
 OL,13,FTPK 2          12  2  1  9  40-62   7
 OL,14,FBFF GAZIJE     12  1  2  9  37-81   5
 OL,15,K
-OL,16,Bsu 20.12.
-OL,17,GHauPa        - RaiFu        B7-5
-OL,18,GTPK 2        - TP-49        B1-4
-OL,19,Bla 2.1.2027
-OL,20,GTPK 2        - PJK          Fklo 13.00
-OL,21,GJoSePa       - FC KIISTO    Fklo 16.00
-OL,22,GPato         - FC KurenpojatFklo 18.00
-OL,23,B         Otteluseuranta s. 289
+OL,16,Bla 2.1.2027
+OL,17,GTPK 2        - PJK          Fklo 13.00
+OL,18,GJoSePa       - FC KIISTO    Fklo 16.00
+OL,19,GPato         - FC KurenpojatFklo 18.00
+OL,20,Bsu 3.1.2027
+OL,21,GTP-49        - FC KurenpojatFklo 13.00
+OL,22,GPeto Utd     - Ilves FS     Fklo 18.00
+OL,23,K
 PN,29008
 SC,0008
 PS,8140
@@ -235,13 +235,13 @@ OL,13,BTiPS          10  3  1  6  37-50  10
 OL,14,GTuTo          11  2  1  8  26-52   7
 OL,15,GTPV           11  1  2  8  24-48   5
 OL,16,K
-OL,17,Bsu 20.12.
-OL,18,GEBK          - FC Kiffen    B6-1
-OL,19,Bla 2.1.2027
-OL,20,GPK-09        - EBK          Fklo 13.00
-OL,21,GMU           - TiPS         Fklo 13.00
-OL,22,GFC Kiffen    - PP-70        Fklo 16.00
-OL,23,GTuTo         - RaiFu 2      Fklo 16.30
+OL,17,Bla 2.1.2027
+OL,18,GPK-09        - EBK          Fklo 13.00
+OL,19,GMU           - TiPS         Fklo 13.00
+OL,20,GFC Kiffen    - PP-70        Fklo 16.00
+OL,21,GTuTo         - RaiFu 2      Fklo 16.30
+OL,22,GPPJ          - Pato         Fklo 19.00
+OL,23,K
 PN,29010
 SC,0010
 PS,8140
@@ -287,14 +287,14 @@ OL,11,FVieska        9  3  0  6  33-58   9
 OL,12,BFC Br{nd|p.   9  2  2  5  24-32   8
 OL,13,GAS Moon       9  0  0  9  12-78   0
 OL,14,K
-OL,15,Bsu 20.12.
-OL,16,GLiPK         - AS Moon      B6-3
-OL,17,Bla 9.1.2027
-OL,18,GFC Br{nd|p.  - Vieska       Fklo 13.00
-OL,19,GYll{tys      - FTK-Tornio   Fklo 14.00
-OL,20,GAS Moon      - HauPa        Fklo 18.00
-OL,21,Bsu 10.1.2027
-OL,22,GPaRi/2       - FTK-Tornio   Fklo 13.00
+OL,15,Bla 9.1.2027
+OL,16,GFC Br{nd|p.  - Vieska       Fklo 13.00
+OL,17,GYll{tys      - FTK-Tornio   Fklo 14.00
+OL,18,GAS Moon      - HauPa        Fklo 18.00
+OL,19,Bsu 10.1.2027
+OL,20,GPaRi/2       - FTK-Tornio   Fklo 13.00
+OL,21,K
+OL,22,K
 OL,23,K
 PN,29012
 SC,0012

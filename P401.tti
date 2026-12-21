@@ -5,23 +5,23 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GS{{ on pilvist{ ja maan etel{osassa
-OL,7,Gsumuista. Aamup{iv{ll{ lounaasta saapuu
-OL,8,Gsadealue.
-OL,9,K
-OL,10,GOdotettavissa huomisaamuun asti:
+OL,6,GS{{ on pilvist{ ja suuressa osassa
+OL,7,Gmaata sataa vett{ tai lunta.
+OL,8,K
+OL,9,GOdotettavissa huomiseen iltap{iv{{n
+OL,10,Gasti:
 OL,11,K
-OL,12,FMaan etel{osassa:GPilvist{, monin
-OL,13,Gpaikoin utua tai sumua. Aluksi
-OL,14,Genimm{kseen poutaa, mutta aamup{iv{ll{
-OL,15,Glounaasta alkaen sadetta. Y|ll{ paikoin
-OL,16,Gpoutaantuvaa ja l{nness{ sumua.
-OL,17,GL{mp|tila on 0...+5 astetta. Heikkoa
-OL,18,Gtai kohtalaista kaakkoistuulta.
-OL,19,K
+OL,12,FMaan etel{- ja keskiosassa:GPilvist{ ja
+OL,13,Glounaasta alkaen yleisesti vesisadetta,
+OL,14,Gy|st{ alkaen vain paikoin. Alueen
+OL,15,Gpohjoisosassa my|s r{nt{- tai
+OL,16,Glumisadetta. Monin paikoin utua tai
+OL,17,Gsumua. L{mp|tila on 0...+5 astetta.
+OL,18,GHeikkoa tai kohtalaista etel{npuoleista
+OL,19,Gtuulta, huomenna tuuli heikkenee.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FMaan keskiosassa:GPilvist{ ja alueen
-OL,7,Getel{osassa utua tai sumua. Paikoin
-OL,8,Gv{h{n vesisadetta, iltap{iv{ll{
-OL,9,Gyleisemmin. Illalla l{nnest{ alkaen
-OL,10,Glumisadetta. L{mp|tila on -1...+2
-OL,11,Gastetta. Heikkoa tai kohtalaista
-OL,12,Gkaakkoistuulta.
-OL,13,K
-OL,14,FMaan pohjoisosassa:GPilvist{ ja paikoin
-OL,15,Gheikkoa lumisadetta tai j{{t{v{{
-OL,16,Gtihkusadetta. Iltap{iv{ll{ yleisesti
-OL,17,Gvesisadetta, Lapissa sade tulee lumena.
-OL,18,GL{mp|tila on +1...-5 astetta. Heikkoa
-OL,19,Gtai kohtalaista etel{npuoleista tuulta,
-OL,20,GPohjois-Lapissa tuuli on paikoin
-OL,21,Gnavakkaa.
+OL,6,FMaan pohjoisosassa:GPilvist{ ja
+OL,7,Glounaasta alkaen yleisesti lumisadetta,
+OL,8,GPohjois-Lapissa vain paikoin. Alueen
+OL,9,Getel{osassa aluksi my|s vesi- tai
+OL,10,Gr{nt{sadetta. Y|ll{ tai aamulla
+OL,11,Gl{nnest{ alkaen enimm{kseen poutaa ja
+OL,12,GLapissa selkenev{{. L{mp|tila on +1...-
+OL,13,G5 astetta, huomenna L{nsi- ja Pohjois-
+OL,14,GLapissa -5...-15 astetta. Heikkoa tai
+OL,15,Gkohtalaista etel{npuoleista tuulta,
+OL,16,Gy|st{ alkaen enimm{kseen heikkoa
+OL,17,Gtuulta.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,40103
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GIlmatieteen laitos 21.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GSatakunnan, Kanta-H{meen, P{ij{t-
-OL,7,GH{meen, Kymenlaakson, Etel{-Karjalan,
-OL,8,GPirkanmaan, Keski-Suomen, Etel{-Savon,
-OL,9,GEtel{-Pohjanmaan, Pohjanmaan ja Keski-
-OL,10,GPohjanmaan maakunnissa jalkak{yt{v{t
-OL,11,Govat eritt{in liukkaita, koska niill{
-OL,12,Golevan j{{n p{{ll{ on vett{.
-OL,13,K
-OL,14,CLiikennes{{ p{{teill{ l{hivuorokauden
-OL,15,Caikana:GAjokeli muuttuu huonoksi
-OL,16,Giltap{iv{st{ alkaen Keski-Suomen,
-OL,17,GPohjois-Savon, Etel{-Pohjanmaan,
-OL,18,GPohjanmaan, Keski-Pohjanmaan, Pohjois-
-OL,19,GPohjanmaan ja Kainuun maakunnissa sek{
-OL,20,GLapin maakunnassa lukuun ottamatta
-OL,21,GEnonteki|n, Inarin ja Utsjoen kuntia
-OL,22,Glumi- tai r{nt{sateen vuoksi.
+OL,6,GKanta-H{meen, P{ij{t-H{meen,
+OL,7,GKymenlaakson ja Etel{-Karjalan
+OL,8,Gmaakunnissa sek{ maan keskiosassa
+OL,9,Gjalkak{yt{v{t ovat eritt{in liukkaita,
+OL,10,Gkoska niill{ olevan j{{n p{{ll{ on
+OL,11,Gvett{.
+OL,12,K
+OL,13,CLiikennes{{ p{{teill{ l{hivuorokauden
+OL,14,Caikana:GAjokeli muuttuu huonoksi
+OL,15,Giltap{iv{st{ alkaen Keski-Suomen,
+OL,16,GPohjois-Savon, Etel{-Pohjanmaan,
+OL,17,GPohjanmaan, Keski-Pohjanmaan, Pohjois-
+OL,18,GPohjanmaan ja Kainuun maakunnissa sek{
+OL,19,GLapin maakunnassa lukuun ottamatta
+OL,20,GEnonteki|n, Inarin ja Utsjoen kuntia
+OL,21,Glumi- tai r{nt{sateen vuoksi.
+OL,22,K
 OL,23,K

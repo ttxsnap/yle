@@ -1,8 +1,37 @@
 DE,Yle TV1 HD
-PN,72800
-SC,0000
+PN,72801
+SC,0001
 PS,8140
-OL,1,D]FHUVUDSTADSREGIONENF     TISDAG   1/1
+CT,8,T
+OL,1,D]FHUVUDSTADSREGIONENF     ONSDAG G 1/2
+OL,2,BKorttidsv}rd f|r barn med intellektuell
+OL,3,Bfunktionsneds{ttning l{ggs ner i Esbo:
+OL,4,B"Som ett andra hem f|r sonen"
+OL,5,GFolkh{lsan l{gger ner korttidsv}rden
+OL,6,Gf|r unga med intellektuell
+OL,7,Gfunktionsneds{ttning f|r att ge plats
+OL,8,G}t fler svenskspr}kiga permanenta
+OL,9,Gboenden.
+OL,10,FKortv}rdsverksamheten vid det s}
+OL,11,Fkallade Juniorhemmet i Esbo avslutas i
+OL,12,Fmaj 2027. Juniorhemmet finns i
+OL,13,FFolkh{lsan [ngskulla och erbjuder
+OL,14,Fkorttidsv}rd f|r barn och unga med
+OL,15,Fintellektuell funktionsneds{ttning med
+OL,16,Fbetalf|rbindelse fr}n v{lf{rdsomr}dena.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]F   svenska.yle.fi/huvudstadsregionen
+OL,26,@ld@AO]]O]
+PN,72802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]FHUVUDSTADSREGIONENF     TISDAG G 2/2
 OL,2,BBalkongbranden i Fiskehamnen spreds via
 OL,3,Bstupr|r
 OL,4,GEn inv}nare som grillade p} balkongen
@@ -25,6 +54,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]F   svenska.yle.fi/huvudstadsregionen
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

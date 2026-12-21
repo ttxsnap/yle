@@ -35,20 +35,20 @@ OL,2,K
 OL,3,CTULOSVETO
 OL,4,G20 Atalanta - Napoli         2-2  10,78
 OL,5,G12 Deportivo - Real Madr     0-3   8,95
-OL,6,K
-OL,7,CMONIVETO
-OL,8,G 2 Liverpool - Tottenham     2-1
-OL,9,G   Roma - Juventus           0-3
-OL,10,G   Barcelona - Real Soci     3-0
-OL,11,G   1. voittoluokka             9 594,05
-OL,12,K
-OL,13,G 3 Edmonton - Utah           2-2
-OL,14,G   Winnipeg - Dallas         4-2
-OL,15,G   1. voittoluokka               517,32
+OL,6,G21 MEM Grizzl - PHX Suns  96-105 1759,0
+OL,7,G22 Winnipeg - Dallas         3-5  28,32
+OL,8,G23 CLE Cavali - UTA Jazz 119-115 198,35
+OL,9,G24 Colorado - Seattle        4-4  31,63
+OL,10,K
+OL,11,CMONIVETO
+OL,12,G 2 Liverpool - Tottenham     2-1
+OL,13,G   Roma - Juventus           0-3
+OL,14,G   Barcelona - Real Soci     3-0
+OL,15,G   1. voittoluokka             9 594,05
 OL,16,K
-OL,17,G 4 Jokerit - SaiPa           4-7
-OL,18,G   Chicago - Ottawa          2-5
-OL,19,G   1. voittoluokka             4 050,51
+OL,17,G 3 Edmonton - Utah           2-2
+OL,18,G   Winnipeg - Dallas         4-2
+OL,19,G   1. voittoluokka               517,32
 OL,20,K
 OL,21,K
 OL,22,K
@@ -60,25 +60,25 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
 OL,2,K
 OL,3,CMONIVETO
-OL,4,G 5 Brighton - Ipswich T      4-0
-OL,5,G   Nottingham - Everton      2-1
-OL,6,G   Sunderlan - Crystal P     2-2
-OL,7,G   Arsenal - Mancheste.U     3-2
-OL,8,G   1. voittoluokka            17 997,84
-OL,9,G   2. voittoluokka               118,06
-OL,10,K
-OL,11,G 6 Deportivo - Real Madr     0-3
-OL,12,G   Atalanta - Napoli         2-2
-OL,13,G   Schalk.04 - M|nchengl     2-1
-OL,14,G   1. voittoluokka               385,49
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,G 4 Jokerit - SaiPa           4-7
+OL,5,G   Chicago - Ottawa          2-5
+OL,6,G   1. voittoluokka             4 050,51
+OL,7,K
+OL,8,G 5 Brighton - Ipswich T      4-0
+OL,9,G   Nottingham - Everton      2-1
+OL,10,G   Sunderlan - Crystal P     2-2
+OL,11,G   Arsenal - Mancheste.U     3-2
+OL,12,G   1. voittoluokka            17 997,84
+OL,13,G   2. voittoluokka               118,06
+OL,14,K
+OL,15,G 6 Deportivo - Real Madr     0-3
+OL,16,G   Atalanta - Napoli         2-2
+OL,17,G   Schalk.04 - M|nchengl     2-1
+OL,18,G   1. voittoluokka               385,49
 OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,20,G 7 Winnipeg - Dallas         3-5
+OL,21,G   Edmonton - Anaheim        3-2
+OL,22,G   1. voittoluokka             1 204,15
 OL,23,K
 PN,48804
 SC,0004
@@ -96,13 +96,13 @@ OL,9,G   11 Aikonen 4. er{ss{           19.07
 OL,10,G   Poissa: -
 OL,11,K
 OL,12,CP[IV[N TRIO
-OL,13,G 2 Puoliaika/lopputulos
-OL,14,G   A: Roma - Juventus
-OL,15,G   B: Barcelona - Real Sociedad
-OL,16,G   C: FC Utrecht - SC Heerenveen
-OL,17,G   A: 9 2/2                       87.68
-OL,18,G   B: 1 1/1
-OL,19,G   C: 5 X/X
+OL,13,G 7 Otteluiden maalim{{r{t
+OL,14,G   A: Winnipeg - Dallas
+OL,15,G   B: Edmonton - Anaheim
+OL,16,G   C: Colorado - Seattle
+OL,17,G   A: 8 8 maalia                 350.04
+OL,18,G   B: 5 5 maalia
+OL,19,G   C: 8 8 maalia
 OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
@@ -114,24 +114,24 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 4 Puoliaika/lopputulos
-OL,5,G   A: Arsenal - Manchester U
-OL,6,G   B: Genoa - Udinese
-OL,7,G   C: Alaves - Elche
-OL,8,G   A: 1 1/1                       88.92
-OL,9,G   B: 6 X/2
-OL,10,G   C: 4 X/1
+OL,4,G 2 Puoliaika/lopputulos
+OL,5,G   A: Roma - Juventus
+OL,6,G   B: Barcelona - Real Sociedad
+OL,7,G   C: FC Utrecht - SC Heerenveen
+OL,8,G   A: 9 2/2                       87.68
+OL,9,G   B: 1 1/1
+OL,10,G   C: 5 X/X
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 6 Otteluiden maalim{{r{t
-OL,14,G   A: Jokerit - SaiPa
-OL,15,G   B: Chicago - Ottawa
-OL,16,G   C: Boston - Philadelphia
-OL,17,G   A: 11 11 maalia
-OL,18,G   B: 7 7 maalia
-OL,19,G   C: 5 5 maalia
+OL,13,G 4 Puoliaika/lopputulos
+OL,14,G   A: Arsenal - Manchester U
+OL,15,G   B: Genoa - Udinese
+OL,16,G   C: Alaves - Elche
+OL,17,G   A: 1 1/1                       88.92
+OL,18,G   B: 6 X/2
+OL,19,G   C: 4 X/1
 OL,20,G   Poissa: -
-OL,21,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,21,K
 OL,22,K
 OL,23,K
 PN,48806
@@ -140,26 +140,26 @@ PS,8140
 CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
 OL,2,K
-OL,3,CSUPERTRIPLA
-OL,4,G 1 Hiihto, Miehet 20 km(P) yhteisl{ht|
-OL,5,G   1: Voittaja
-OL,6,G   2: 2. sija
-OL,7,G   3: 3. sija
-OL,8,G   1: 2 Valnes Erik              688.69
-OL,9,G   2: 12 Michelsen Even Solem
-OL,10,G   3: 15 Vika Jonas
+OL,3,CP[IV[N TRIO
+OL,4,G 6 Otteluiden maalim{{r{t
+OL,5,G   A: Jokerit - SaiPa
+OL,6,G   B: Chicago - Ottawa
+OL,7,G   C: Boston - Philadelphia
+OL,8,G   A: 11 11 maalia
+OL,9,G   B: 7 7 maalia
+OL,10,G   C: 5 5 maalia
 OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 2 M{kihyppy naiset - Engelberg
-OL,14,G   1: Voittaja
-OL,15,G   2: 2. sija
-OL,16,G   3: 3. sija
-OL,17,G   1: 4 Ito Yuki                 184.41
-OL,18,G   2: 3 Prevc Nika
-OL,19,G   3: 1 Maruyama Nozomi
-OL,20,G   Poissa: -
-OL,21,K
-OL,22,K
+OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,13,K
+OL,14,CSUPERTRIPLA
+OL,15,G 1 Hiihto, Miehet 20 km(P) yhteisl{ht|
+OL,16,G   1: Voittaja
+OL,17,G   2: 2. sija
+OL,18,G   3: 3. sija
+OL,19,G   1: 2 Valnes Erik              688.69
+OL,20,G   2: 12 Michelsen Even Solem
+OL,21,G   3: 15 Vika Jonas
+OL,22,G   Poissa: -
 OL,23,K
 PN,48807
 SC,0007
@@ -168,23 +168,23 @@ CT,8,T
 OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
 OL,2,K
 OL,3,CSUPERTRIPLA
-OL,4,G 3 M{kihyppy miehet - Engelbe
+OL,4,G 2 M{kihyppy naiset - Engelberg
 OL,5,G   1: Voittaja
 OL,6,G   2: 2. sija
 OL,7,G   3: 3. sija
-OL,8,G   1: 1 Lindvik Marius            94.98
-OL,9,G   2: 8 Embacher Stephan
-OL,10,G   3: 2 Nikaido Ren
+OL,8,G   1: 4 Ito Yuki                 184.41
+OL,9,G   2: 3 Prevc Nika
+OL,10,G   3: 1 Maruyama Nozomi
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,13,G 3 M{kihyppy miehet - Engelbe
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   1: 1 Lindvik Marius            94.98
+OL,18,G   2: 8 Embacher Stephan
+OL,19,G   3: 2 Nikaido Ren
+OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K

@@ -5,32 +5,59 @@ PS,8140
 CT,8,T
 OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
 OL,2,K
-OL,3,BMies kuoli ulosajossa Pieks{m{ell{
-OL,4,GNuorehko mies kuoli henkil|auton
-OL,5,Gulosajossa Pieks{m{en Vehmaskyl{ss{
-OL,6,Gsunnuntai-iltana.
-OL,7,FPoliisin mukaan Pieks{m{en suunnasta
-OL,8,Ftullut auto suistui tielt{ kantatie
-OL,9,F72:lla noin kilometri ennen Virtasalmen
-OL,10,Fristeyst{ ja p{{tyi kulkusuunnassaan
-OL,11,Fvasemmalle ojaan kyljelleen. Kuljettaja
-OL,12,Foli autossa yksin.
-OL,13,GPoliisi sai ilmoituksen onnettomuudesta
-OL,14,Ghieman ennen iltaseitsem{{.
-OL,15,FPoliisi tutkii ulosajoa
-OL,16,Fliikenneturvallisuuden vaarantamisena.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,3,BAuto vai julkiset? Yle otti kisan
+OL,4,BJoensuusta Ouluun
+OL,5,GYleisen uskomuksen mukaan Suomessa on
+OL,6,Gvaikea liikkua id{st{ l{nteen ilman
+OL,7,Gautoa. Onko se totta? Otimme selv{{, ja
+OL,8,Gkaksi tutkijaa yll{ttyi tuloksista.
+OL,9,FSelvitimme, kuinka hyvin joukkoliikenne
+OL,10,Ftoimii It{- ja L{nsi-Suomen v{lisill{
+OL,11,Fmatkoilla autoon verrattuna.
+OL,12,GJouluna kysymys on erityisen
+OL,13,Gajankohtainen, kun moni matkustaa
+OL,14,Gsukulaisten luokse. Kyse on kuitenkin
+OL,15,Gisommasta asiasta kuin lomaliikenteen
+OL,16,Gsujuvuudesta.
+OL,17,FJoukkoliikenteen kehitt{minen on osa
+OL,18,FHiilineutraali Suomi 2035 -tavoitetta.
+OL,19,FV{yl{virasto on puolestaan varoittanut,
+OL,20,Fett{ automatkat voivat hidastua, koska
+OL,21,Fteit{ ei ole varaa korjata.
 OL,22,K
 OL,23,K
 PN,50202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 2/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
+OL,2,K
+OL,3,BMies kuoli ulosajossa Pieks{m{ell{
+OL,4,GAuto p{{tyi ojaan ja t|rm{si puuhun
+OL,5,GVehmaskyl{ss{ sunnuntaina.
+OL,6,FNoin 20-vuotias mikkelil{inen mies
+OL,7,Fkuoli henkil|auton ulosajossa
+OL,8,FPieks{m{en Vehmaskyl{ss{ sunnuntai-
+OL,9,Filtana.
+OL,10,GPoliisin mukaan Pieks{m{en suunnasta
+OL,11,Gtullut auto suistui tielt{ kantatie
+OL,12,G72:lla noin kilometri ennen Virtasalmen
+OL,13,Gristeyst{. Auto p{{tyi kulkusuunnassaan
+OL,14,Gvasemmalle, t|rm{si puuhun ja j{i ojaan
+OL,15,Gkyljelleen.
+OL,16,FKuljettaja oli autossa yksin, eik{
+OL,17,Ftapaukseen liity muita henkil|it{.
+OL,18,GTiell{ oli tapahtuma-aikaan lumisohjoa.
+OL,19,FPoliisi sai ilmoituksen onnettomuudesta
+OL,20,Fhieman ennen iltaseitsem{{.
+OL,21,GPoliisi tutkii ulosajoa muun muassa
+OL,22,Gkuolemansyyn selvitt{misen{.
+OL,23,K
+PN,50203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BSuomen tuulivoima takkuaa nyt, kun
 OL,4,Blavat j{{tyv{t - kestoa on vaikeaa
@@ -54,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDHPOhydACOh
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 3/5
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BMikkeli antoi vanhan s{hk|laitoksen
 OL,4,Bnuorille - pian b{ndit treenaavat
@@ -82,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOhyDQbOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          LAUANTAI   G 4/5
+OL,1,D]GEtel{-Savo          LAUANTAI   G 5/5
 OL,2,K
 OL,3,BJumalanpalveluksissakin hy|dynnet{{n
 OL,4,Bteko{ly{ - Savonlinnassa saarna k{{ntyy
@@ -110,31 +137,3 @@ OL,21,Fkuunnella sit{ kuulokkeiden kautta
 OL,22,Fvalitsemallaan kielell{.
 OL,23,K
 OL,26,@lDEJOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BJukurit-Jokerit-ottelu jouduttiin
-OL,4,Bkeskeytt{m{{n - syyn{ Jokeri-fanien
-OL,5,Bsytytt{m{t soihdut
-OL,6,GHalliin tuli savua n{ht{v{sti Jokerien
-OL,7,Gkannattajien sytytt{mist{ soihduista.
-OL,8,FMikkelin j{{halli tyhjennettiin illalla
-OL,9,Fnoin puolen tunnin ajaksi
-OL,10,Fpaloh{lytyksen vuoksi.
-OL,11,GAutomaattinen paloh{lytys laukesi kello
-OL,12,G20 aikoihin j{{kiekkoliigan
-OL,13,GJukurit-Jokerit-ottelun er{tauolla
-OL,14,Gtoisen er{n j{lkeen.
-OL,15,FYlen paikalla olevan toimittaja Esa
-OL,16,FHuuhkon ottelun j{rjestyksenvalvojalta
-OL,17,Fsaamien tietojen mukaan halliin tuli
-OL,18,Fsavua Jokerien kannattajien
-OL,19,Fsytytt{mist{ soihduista.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@kDDHOhldGOOhuDDHOh

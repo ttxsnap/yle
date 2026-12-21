@@ -3,7 +3,34 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          SUNNUNTAI  G 1/5
+OL,1,D]GKanta-H{me          MAANANTAI  G 1/5
+OL,2,K
+OL,3,BParolassa katolta pudonnut ty|mies ei
+OL,4,Bollut kytkettyn{ turvak|yteen
+OL,5,GPoliisin mukaan kattot|it{ tehneell{
+OL,6,Gmiehell{ oli ollut yll{{n turvavaljaat.
+OL,7,GMies kuoli perjantaina pudottuaan
+OL,8,Gmaahan noin kymmenen metrin matkan.
+OL,9,FLupa- ja valvontaviraston (LVV)
+OL,10,Fty|suojelutarkastajan Mikko M{kel{n
+OL,11,Fmukaan Parolassa katolta pudonneen
+OL,12,Fty|ntekij{n turvavaljaiden turvak|ysi
+OL,13,Fei ollut kiinnitettyn{ valjaisiin.
+OL,14,GTy|suojeluviranomainen on tehnyt
+OL,15,Gkiireellisen tarkastuksen Hattulaan
+OL,16,GParolan yhteiskoulun ty|maalle, jossa
+OL,17,Gtapahtui kuolemaan johtanut
+OL,18,Gty|tapaturma.
+OL,19,FViranomainen kertoo nyt, ett{ se teki
+OL,20,Ftarkastuksen jo perjantaina. LVV kertoi
+OL,21,FYlelle lauantaina, ett{ tarkastus
+OL,22,Ftehd{{n alkuviikosta.
+OL,23,K
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BMatkustaja repi k{sijarrusta 60
 OL,4,Bkilometrin tuntivauhdissa Hollolassa -
@@ -27,11 +54,11 @@ OL,21,Gtapahtumapaikalta.
 OL,22,K
 OL,23,K
 OL,26,@lDSfOh
-PN,50302
-SC,0002
+PN,50303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 2/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 3/5
 OL,2,K
 OL,3,BPeura j{i j{{n vangiksi Hausj{rvell{ -
 OL,4,Bpalomestari: "J{{t{ rikkomalla
@@ -55,11 +82,11 @@ OL,21,Gturvallisesti el{imen luokse.
 OL,22,K
 OL,23,K
 OL,26,@kDSfOhlDGNO]mDQbO]
-PN,50303
-SC,0003
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 3/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 4/5
 OL,2,K
 OL,3,BTy|ntekij{ putosi kuolemaan
 OL,4,Bturvavaljaista huolimatta -
@@ -83,11 +110,11 @@ OL,21,Galiurakoitsijan ty|ntekij{.
 OL,22,K
 OL,23,K
 OL,26,@ldM[Oh
-PN,50304
-SC,0004
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 4/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BYlen tiedot: Parolan
 OL,4,Bonnettomuusty|maalla ollut toistuvia
@@ -110,31 +137,3 @@ OL,20,Gtapahtumia ty|tapaturmana ja selvitt{{
 OL,21,Gk|yden kytkemiseen liittyvi{ seikkoja.
 OL,22,FKyse ei t{m{n hetken tietojen mukaan
 OL,23,Fole rikostutkinnasta, kertoo poliisi.
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BLautakunta torppasi datakeskushankkeen
-OL,4,BRiihim{ell{ - asutuksen l{heisyys
-OL,5,Bratkaisi
-OL,6,GRiihim{en elinvoimalautakunta hylk{si
-OL,7,GToivo Groupin datakeskuksen
-OL,8,Gtonttivarauksen t{p{r{ss{
-OL,9,G{{nestyksess{.
-OL,10,FRiihim{en elinvoimalautakunta torppasi
-OL,11,Fdatakeskushankkeen Juppalan
-OL,12,Fteollisuusalueelle. Lautakunta hylk{si
-OL,13,Fesisopimuksen Kuurakatu 3:ssa
-OL,14,Fsijaitsevan teollisuustontin
-OL,15,Fvaraamisesta Toivo Groupille
-OL,16,Fdatakeskushanketta varten. P{{t|s
-OL,17,Fsyntyi {{nin 6-5.
-OL,18,GElinvoimajohtaja Anna-Riitta Kujala
-OL,19,Gesitti, ett{ tontti varattaisiin
-OL,20,Gyhti|lle 12 kuukaudeksi. Tuona aikana
-OL,21,Gyhti| olisi selvitt{nyt, voiko se
-OL,22,Gtoteuttaa hankkeensa tontille.
-OL,23,K
-OL,26,@ldFMOhydGOOh

@@ -3,80 +3,53 @@ PN,30201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]         G]                    DD 1/3
+OL,1,D]         G]                    DD 1/2
 OL,2,D]GTV2     G]D    Maanantai 21.12.
 OL,3,T#########^W############################
-OL,4, 06.20GMeid{n maamme - V}rt land: It{-
-OL,5,      Gja Pohjois-LappiBAC>353
-OL,6, 06.50GPikku Kakkonen
-OL,7, 06.51GNimip{iv{onnittelu: 21.12.C>353
-OL,8, 06.52GFantti MusikanttiG(S)ETBA
-OL,9, 07.04GMets{n el{imetG(S)ETBAC>353
-OL,10, 07.09GDinotassutG(S)ETC>353
-OL,11, 07.21GNinni ja NestoriG(S)ETC>353
-OL,12, 07.33GPikku Kakkonen
-OL,13, 07.34GPostimies Paten jouluG(S)ETC>353
-OL,14, 07.59GPikku Kakkonen
-OL,15, 08.01GTuuriG(S)ETC>353
-OL,16, 08.09GRyhm{ HauG(S)ETC>353
-OL,17, 08.31GNimip{iv{onnittelu: 21.12.C>353
-OL,18, 08.33GPikku Kakkonen
-OL,19, 08.34GJoulukalenteri: J{{t{v{ seikkailu
-OL,20,      G(S)ETFAC>353
-OL,21, 08.45GVoihan PoniG(7)ETFAC>353
+OL,4, 10.00GEl{m{ni BiisiETBAC>353
+OL,5, 11.30GSeitsem{s taivasETBAC>353
+OL,6, 12.17GVintage-valtakuntaETBAC>353
+OL,7, 12.46GOsta, tuunaa ja myyBAC>353
+OL,8, 13.16GEr{tulillaETC>353
+OL,9, 13.45GTanskalainen maajussiBAC>353
+OL,10, 14.15GMaailman kauneimmat junareititBA
+OL,11,      C>353
+OL,12, 15.00GKauppakaupunkien aarteitaBAC>353
+OL,13, 16.00GUnelmakoti: dokumenttiC>353
+OL,14, 16.30GUnelmakoti Sisiliassa -
+OL,15,      GvintagematkaC>353
+OL,16, 17.00GPikku KakkonenETBA
+OL,17, 17.47GJoulukalenteri: J{{t{v{ seikkailu
+OL,18,      G(S)ETBAC>353
+OL,19, 18.00GEr{tulillaETC>354
+OL,20, 18.28GJoulukalenteri: J{{t{v{ seikkailu
+OL,21,      G(S)ETBAC>354
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]         G]                    DD 2/3
+OL,1,D]         G]                    DD 2/2
 OL,2,D]GTV2     G]D    Maanantai 21.12.
 OL,3,T#########^W############################
-OL,4, 09.07GReino RaitakattiG(S)ETC>353
-OL,5, 09.33GNoelG(S)ETFAC>353
-OL,6, 10.00GEl{m{ni BiisiETBAC>353
-OL,7, 11.30GSeitsem{s taivasETBAC>353
-OL,8, 12.17GVintage-valtakuntaETBAC>353
-OL,9, 12.46GOsta, tuunaa ja myyBAC>353
-OL,10, 13.16GEr{tulillaETC>353
-OL,11, 13.45GTanskalainen maajussiBAC>353
-OL,12, 14.15GMaailman kauneimmat junareititBA
-OL,13,      C>353
-OL,14, 15.00GKauppakaupunkien aarteitaBAC>353
-OL,15, 16.00GUnelmakoti: dokumenttiC>353
-OL,16, 16.30GUnelmakoti Sisiliassa -
-OL,17,      GvintagematkaC>353
-OL,18, 17.00GPikku KakkonenETFA
-OL,19, 17.47GJoulukalenteri: J{{t{v{ seikkailu
-OL,20,      G(S)ETFAC>353
-OL,21, 18.00GEr{tulillaETC>354
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
-PN,30203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 3/3
-OL,2,D]GTV2     G]D    Maanantai 21.12.
-OL,3,T#########^W############################
-OL,4, 18.28GJoulukalenteri: J{{t{v{ seikkailu
-OL,5,      G(S)ETFAC>354
-OL,6, 18.40GAlppihiihdon maailmancup, miesten
-OL,7,      Gpujottelun 1. kierros.FA
-OL,8, 20.15GSuomiLOVEETBAC>354
-OL,9, 21.30GTarinoiden Ruisrock: Terhi
-OL,10,      GKokkonenETC>354
-OL,11, 21.39GTarinoiden Ruisrock: EllinooraET
-OL,12,      C>354
-OL,13, 21.55GAlppihiihdon maailmancup, miesten
-OL,14,      Gpujottelun 2. kierrosFA
-OL,15, 23.01GOlaus ja amerikkalainen unelma
-OL,16,      G(S)ETBAC>354
-OL,17, 23.30GOuto historiaG(12)ETBAC>354
+OL,4, 18.40GAlppihiihdon maailmancup, miesten
+OL,5,      Gpujottelun 1. kierros.FA
+OL,6, 20.15GSuomiLOVEETBAC>354
+OL,7, 21.30GTarinoiden Ruisrock: Terhi
+OL,8,      GKokkonenETC>354
+OL,9, 21.39GTarinoiden Ruisrock: EllinooraET
+OL,10,      C>354
+OL,11, 21.55GAlppihiihdon maailmancup, miesten
+OL,12,      Gpujottelun 2. kierrosFA
+OL,13, 23.01GOlaus ja amerikkalainen unelma
+OL,14,      G(S)ETBAC>354
+OL,15, 23.30GOuto historiaG(12)ETBAC>354
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]G    TV-ohjelmien hakemisto s.G300
+OL,23,G]DTV2 huomennaD311  ylihuomennaD316

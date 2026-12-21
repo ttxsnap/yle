@@ -4,28 +4,29 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/5
-OL,2,C]AYle Radio 1       Sunnuntai 20.12.
+OL,2,C]AYle Radio 1       Maanantai 21.12.
 OL,3,S#######################################
-OL,4, 23.40GY|klassinen
-OL,5,K
-OL,6,     B  Maanantai 21.12.B
-OL,7, 06.30GHartaita s{veli{C>345
-OL,8, 06.50GAamuhartausC>345
-OL,9, 07.00GYle Uutiset ja s{{
-OL,10, 07.06GAamusoittoC>345
-OL,11, 08.00GYle Uutiset ja s{{
-OL,12, 08.07GRadio 1:n aamu
-OL,13, 09.00GYle Uutiset
-OL,14, 09.04GMuistojen bulevardiC>345
-OL,15, 10.00GVirtasen taloushistoria:
-OL,16,      GVauvoille osakkeita valtiolta?
-OL,17,      C>345
-OL,18, 10.55GYksi on hyv{{ seuraa
-OL,19, 11.00GV{lilevyj{: Joululevyj{ tehd{{n
-OL,20,      Gyh{!C>345
-OL,21, 11.57GP{iv{n mietelause ja Turun
-OL,22,      Gtuomiokirkon kello ly| 12C>345
+OL,4, 10.00GVirtasen taloushistoria:
+OL,5,      GVauvoille osakkeita valtiolta?
+OL,6,      C>345
+OL,7, 10.55GYksi on hyv{{ seuraa
+OL,8, 11.00GV{lilevyj{: Joululevyj{ tehd{{n
+OL,9,      Gyh{!C>345
+OL,10, 11.57GP{iv{n mietelause ja Turun
+OL,11,      Gtuomiokirkon kello ly| 12C>345
+OL,12, 12.00GYle Uutiset ja s{{
+OL,13, 12.05GEl{v{ historia: [l{ mene liian
+OL,14,      Gmy|h{{n saunaan! - tonttujen
+OL,15,      Ghurja historiaC>345
+OL,16, 13.00GPolitiikkaradio: Suomen
+OL,17,      GtalousennusteetC>345
+OL,18, 13.30GYksi on hyv{{ seuraaC>345
+OL,19, 13.35GAitiovieras: Maanantaimuseo -
+OL,20,      GV{est|nsuojamuseoC>345
+OL,21, 14.00GMusiikkiaitio: Arkihuolesi kaikki
+OL,22,      Gheit{C>345
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@vDLXOh
 PN,34002
 SC,0002
 PS,8140
@@ -33,27 +34,26 @@ CT,8,T
 OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Maanantai 21.12.
 OL,3,S#######################################
-OL,4, 12.00GYle Uutiset ja s{{
-OL,5, 12.05GEl{v{ historia: [l{ mene liian
-OL,6,      Gmy|h{{n saunaan! - tonttujen
-OL,7,      Ghurja historiaC>345
-OL,8, 13.00GPolitiikkaradio: Suomen
-OL,9,      GtalousennusteetC>345
-OL,10, 13.30GYksi on hyv{{ seuraaC>345
-OL,11, 13.35GAitiovieras: Maanantaimuseo -
-OL,12,      GV{est|nsuojamuseoC>345
-OL,13, 14.00GMusiikkiaitio: Arkihuolesi kaikki
-OL,14,      Gheit{C>345
-OL,15, 15.00GKulttuuriykk|nen: Dyyni-trilogia
-OL,16,      Gon valmis - onko se
-OL,17,      Gtieteisklassikko vai n{ytt{v{
-OL,18,      Gtuote?C>346
-OL,19, 16.00GYle Uutiset ja s{{
-OL,20, 16.07GFaunin iltap{iv{C>346
-OL,21, 17.00GYle Uutiset ja s{{
-OL,22, 17.05GUutispodcastC>346
+OL,4, 15.00GKulttuuriykk|nen: Dyyni-trilogia
+OL,5,      Gon valmis - onko se
+OL,6,      Gtieteisklassikko vai n{ytt{v{
+OL,7,      Gtuote?C>346
+OL,8, 16.00GYle Uutiset ja s{{
+OL,9, 16.07GFaunin iltap{iv{C>346
+OL,10, 17.00GYle Uutiset ja s{{
+OL,11, 17.05GUutispodcastC>346
+OL,12, 17.30GYksi on hyv{{ seuraa
+OL,13, 17.35GKeinuva talo - Mika Kauhanen:
+OL,14,      GJoulu svengaa tropiikissaC>346
+OL,15, 18.35GHengellisen musiikin
+OL,16,      GtoivekonserttiC>346
+OL,17, 18.50GIltahartausC>346
+OL,18, 19.00GYle Uutiset ja s{{
+OL,19, 19.03GTalvi-illan taikaa er{maa-
+OL,20,      Gateljeessa - Visavuoressa Outi
+OL,21,      GPaananen vieraineenC>346
+OL,22, 20.55GYksi on hyv{{ seuraa
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@nDLXOh
 PN,34003
 SC,0003
 PS,8140
@@ -61,27 +61,27 @@ CT,8,T
 OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Maanantai 21.12.
 OL,3,S#######################################
-OL,4, 17.30GYksi on hyv{{ seuraa
-OL,5, 17.35GKeinuva talo - Mika Kauhanen:
-OL,6,      GJoulu svengaa tropiikissaC>346
-OL,7, 18.35GHengellisen musiikin
-OL,8,      GtoivekonserttiC>346
-OL,9, 18.50GIltahartausC>346
-OL,10, 19.00GYle Uutiset ja s{{
-OL,11, 19.03GTalvi-illan taikaa er{maa-
-OL,12,      Gateljeessa - Visavuoressa Outi
-OL,13,      GPaananen vieraineenC>346
-OL,14, 20.55GYksi on hyv{{ seuraa
-OL,15, 21.31GTosi tarina: Yst{v{ni Jurek eli
-OL,16,      Gkuinka musapojasta tuli
-OL,17,      GtuottajasuuruusC>346
-OL,18, 22.21GTiedeykk|nen: Gravitaatio - miksi
-OL,19,      Gemme putoa avaruuteen?C>346
-OL,20, 23.11GMaailmanpolitiikan arkip{iv{{
-OL,21, 23.40GY|klassinen
+OL,4, 21.31GTosi tarina: Yst{v{ni Jurek eli
+OL,5,      Gkuinka musapojasta tuli
+OL,6,      GtuottajasuuruusC>346
+OL,7, 22.24GTiedeykk|nen: Gravitaatio - miksi
+OL,8,      Gemme putoa avaruuteen?C>346
+OL,9, 23.14GMaailmanpolitiikan arkip{iv{{
+OL,10, 23.40GY|klassinen
+OL,11,K
+OL,12,     B  Tiistai 22.12.B
+OL,13, 06.30GHartaita s{veli{
+OL,14, 06.50GAamuhartaus
+OL,15, 07.00GYle Uutiset ja s{{
+OL,16, 07.06GAamusoitto
+OL,17, 08.00GYle Uutiset ja s{{
+OL,18, 08.07GRadio 1:n aamu
+OL,19, 09.00GYle Uutiset
+OL,20, 09.04GMuistojen bulevardi
+OL,21, 10.55GYksi on hyv{{ seuraa
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@zdPaOh
+OL,26,@odPaOh
 PN,34004
 SC,0004
 PS,8140
@@ -89,25 +89,25 @@ CT,8,T
 OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Tiistai 22.12.
 OL,3,S#######################################
-OL,4, 06.30GHartaita s{veli{
-OL,5, 06.50GAamuhartaus
-OL,6, 07.00GYle Uutiset ja s{{
-OL,7, 07.06GAamusoitto
-OL,8, 08.00GYle Uutiset ja s{{
-OL,9, 08.07GRadio 1:n aamu
-OL,10, 09.00GYle Uutiset
-OL,11, 09.04GMuistojen bulevardi
-OL,12, 10.00GSari Valto: Mist{ l|yd{mme
-OL,13,      Gl{sn{olon tuntua t{ss{
-OL,14,      Glevottomassa ajassa?
-OL,15, 10.55GYksi on hyv{{ seuraa
-OL,16, 11.00GKlasariparatiisi: Terve, meren
-OL,17,      Gt{hti
-OL,18, 11.57GP{iv{n mietelause ja Turun
-OL,19,      Gtuomiokirkon kello ly| 12
-OL,20, 12.00GYle Uutiset ja s{{
-OL,21, 13.00GPolitiikkaradio
-OL,22, 13.30GYksi on hyv{{ seuraa
+OL,4, 11.57GP{iv{n mietelause ja Turun
+OL,5,      Gtuomiokirkon kello ly| 12
+OL,6, 12.00GYle Uutiset ja s{{
+OL,7, 12.05GUusiutuva tiede: S{hk|aivoista
+OL,8,      Gteko{lykatastrofiin. ATK:n
+OL,9,      Ghistoria
+OL,10, 12.35GAristoteleen kantap{{: Vain
+OL,11,      Gsuomalaiset lapset tapaavat
+OL,12,      Gjoulupukin
+OL,13, 13.00GPolitiikkaradio
+OL,14, 13.30GYksi on hyv{{ seuraa
+OL,15, 13.35GAitiovieras: "Jouluruokaa tarjoo
+OL,16,      Gkunnon v{ki" - Aitiovieraana
+OL,17,      Gamanuenssi Laika Nevalainen
+OL,18,      GHotelli- ja ravintolamuseosta
+OL,19, 14.00GMusiikkiaitio: Koska meill' on
+OL,20,      Gjoulu?
+OL,21,K
+OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34005
 SC,0005
@@ -116,23 +116,23 @@ CT,8,T
 OL,1,C]C                              AD 5/5
 OL,2,C]AYle Radio 1       Tiistai 22.12.
 OL,3,S#######################################
-OL,4, 13.35GAitiovieras: "Jouluruokaa tarjoo
-OL,5,      Gkunnon v{ki" - Aitiovieraana
-OL,6,      Gamanuenssi Laika Nevalainen
-OL,7,      GHotelli- ja ravintolamuseosta
-OL,8, 14.00GMusiikkiaitio: Koska meill' on
-OL,9,      Gjoulu?
-OL,10, 15.00GKulttuuriykk|nen: Suomalainen
-OL,11,      Gjoulu uudessa englanninkielisess{
-OL,12,      Gsisustuskirjassa, piparkakkujen
-OL,13,      Ghistoria ja ranskalaisen
-OL,14,      Gjoulup|yd{n klassikot
-OL,15, 16.00GYle Uutiset ja s{{
-OL,16, 16.07GFaunin iltap{iv{
-OL,17, 17.00GYle Uutiset ja s{{
-OL,18, 17.05GUutispodcast
-OL,19, 17.30GYksi on hyv{{ seuraa
-OL,20, 17.35GKissankehto - Susanna Vainiola:
-OL,21,      GKultaista joulua tai ainakin
-OL,22,      Gl{{kett{ p{{ns{rkyyn
+OL,4, 15.00GKulttuuriykk|nen: Suomalainen
+OL,5,      Gjoulu uudessa englanninkielisess{
+OL,6,      Gsisustuskirjassa, piparkakkujen
+OL,7,      Ghistoria ja ranskalaisen
+OL,8,      Gjoulup|yd{n klassikot
+OL,9, 16.00GYle Uutiset ja s{{
+OL,10, 16.07GFaunin iltap{iv{
+OL,11, 17.00GYle Uutiset ja s{{
+OL,12, 17.05GUutispodcast
+OL,13, 17.30GYksi on hyv{{ seuraa
+OL,14, 17.35GKissankehto - Susanna Vainiola:
+OL,15,      GKultaista joulua tai ainakin
+OL,16,      Gl{{kett{ p{{ns{rkyyn
+OL,17, 18.35GHartaita s{veli{
+OL,18, 18.50GIltahartaus
+OL,19, 19.00GYle Uutiset ja s{{
+OL,20, 19.02GSanna Marin - miljoonat seuraa:
+OL,21,      GViisikko menee Natoon
+OL,22, 20.00GRomano mirits: Romanimusiikkia,
 OL,23,C]  GGALis{tietoja sivuilla 344-348

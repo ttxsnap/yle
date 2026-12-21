@@ -5,17 +5,17 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/5
 OL,3,  Fpvm      klo rata
-OL,4,su 20.12. 13:07 Kaustinen (15)
-OL,5,          14:48 G{vle (54)F      Toto75
-OL,6,          14:23 Vincennes ( (79)
-OL,7,          14:23 Vincennes (47)
-OL,8,          12:27 Pontchateau (76)
-OL,9,          17:07 Pont De Viv (77)
-OL,10,          11:35 Dortmund (78)
-OL,11,          19:44 San Isidro (84)
-OL,12,          13:45 Charlottenl (61)BToto5
-OL,13,          19:30 Jarlsberg (67)F  Toto65
-OL,14,          19:20 USA (58)
+OL,4,ma 21.12. 18:07 Jokimaa (03)
+OL,5,          14:55 Deauville (79)
+OL,6,          17:32 Cagnes-Sur- (77)
+OL,7,          17:32 Cagnes sur  (47)
+OL,8,          12:51 Argentan (76)
+OL,9,          12:05 Casablanca (78)
+OL,10,          19:37 Santiago (84)
+OL,11,          19:20 F{rjestad (51)F  Toto64
+OL,12,          13:20 ]by (55)B        Toto5
+OL,13,          19:55 Forus (67)F      Toto65
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -62,9 +62,9 @@ OL,5,  12 Royal Luca    T 15.12. 13,1a  2  39
 OL,6,F9. l{ht|
 OL,7,   2 Mitch Match   Tk18.12. 16,6a  1  19
 OL,8,K
-OL,9,FOhjastajanvaihdos:
-OL,10,  L{ht|  7 nro 16 ajaa Jukka Torvinen
-OL,11,K
+OL,9,FOhjastajanvaihdokset:
+OL,10,  L{ht|  4 nro  8 ajaa Olli Koivunen
+OL,11,  L{ht|  7 nro 16 ajaa Jukka Torvinen
 OL,12,K
 OL,13,K
 OL,14,K
@@ -112,13 +112,13 @@ OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
 OL,6, G1 Premi{r Tooma    G1 Hall of Hearts
-OL,7, G2 Gary la Marc     G2 Mitch Match
+OL,7, A2 Gary la Marc     G2 Mitch Match
 OL,8, G3 Rocky Cobbler    A3 Black Cash
 OL,9, G4 Miking           G4 Aurora Blu
 OL,10, G5 Al's Starlicious G5 Roberto Classico
 OL,11, G6 Stonecapes Yoda  G6 Winona
 OL,12, G7 Valnes Phenix*   G7 April O'Neil
-OL,13, G8 Bushmills        G8 Enriggio Index
+OL,13, A8 Bushmills        G8 Enriggio Index
 OL,14, G9 Com Rolf         G9 For Pleasure F.
 OL,15,G10 Readly Eagle    G10 Helmi Sky
 OL,16,G11 Estelle Travian G11 Paris Fortis

@@ -3,7 +3,89 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 1/5
+OL,1,D]GVarsinais-Suomi     MAANANTAI  G 1/5
+OL,2,K
+OL,3,BTarkastuksesta paennut mies osui
+OL,4,Bautolla tullimieheen - poliisi tutkii
+OL,5,Bmurhan yrityksen{
+OL,6,GPoliisin mukaan ep{ilty on otettu
+OL,7,Gkiinni Turun sataman alueelta.
+OL,8,FTurun satamassa ty|skentelev{ tullimies
+OL,9,Fon loukkaantunut vakavasti
+OL,10,Fmaanantaiaamuna ty|teht{viss{.
+OL,11,GAsiasta kertoo Lounais-Suomen poliisi
+OL,12,Gtiedotteessaan.
+OL,13,FPoliisin mukaan tullin
+OL,14,Fajoneuvotarkastukseen ohjattu
+OL,15,Fulkomaalaismies pakeni ajoneuvollaan
+OL,16,Ftarkastushallista ja osui virkateht{v{{
+OL,17,Fsuorittaneeseen tullimieheen. My|s
+OL,18,Ftarkastushalliin tuli vaurioita.
+OL,19,GPoliisin mukaan paennut ulkomaalaismies
+OL,20,Gotettiin my|hemmin kiinni sataman
+OL,21,Galueelta ja h{net on pid{tetty.
+OL,22,K
+OL,23,K
+OL,26,@lDKVOh
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     MAANANTAI  G 2/5
+OL,2,K
+OL,3,BKalliorinteen p{iv{kodin
+OL,4,Bv{ist|tilaratkaisusta suma
+OL,5,Boikaisuvaatimuksia Salossa
+OL,6,GLasten vanhemmat katsovat, ett{
+OL,7,Gv{ist|tilaratkaisulle ei ole esitetty
+OL,8,Griitt{vi{ perusteita ja p{{t|s pit{isi
+OL,9,Gkumota.
+OL,10,FSalon opetuslautakuntaan on tehty
+OL,11,Fkaikkiaan 13 oikaisuvaatimusta Teijossa
+OL,12,Fsijaitsevan Kalliorinteen p{iv{kodin
+OL,13,Fv{ist|tilaj{rjestelyst{. Asialla ovat
+OL,14,Flasten vanhemmat.
+OL,15,GHeid{n mielest{{n ratkaisulle ei ole
+OL,16,Gesitetty riitt{vi{ perusteita ja p{{t|s
+OL,17,Gpit{isi kumota. Taustalla on my|s huoli
+OL,18,Gsiit{, ett{ palvelu ei palaa Teijoon.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     MAANANTAI  G 3/5
+OL,2,K
+OL,3,BAuto vai julkiset? Yle otti kisan
+OL,4,BJoensuusta Ouluun
+OL,5,GYleisen uskomuksen mukaan Suomessa on
+OL,6,Gvaikea liikkua id{st{ l{nteen ilman
+OL,7,Gautoa. Onko se totta? Otimme selv{{, ja
+OL,8,Gkaksi tutkijaa yll{ttyi tuloksista.
+OL,9,FSelvitimme, kuinka hyvin joukkoliikenne
+OL,10,Ftoimii It{- ja L{nsi-Suomen v{lisill{
+OL,11,Fmatkoilla autoon verrattuna.
+OL,12,GJouluna kysymys on erityisen
+OL,13,Gajankohtainen, kun moni matkustaa
+OL,14,Gsukulaisten luokse. Kyse on kuitenkin
+OL,15,Gisommasta asiasta kuin lomaliikenteen
+OL,16,Gsujuvuudesta.
+OL,17,FJoukkoliikenteen kehitt{minen on osa
+OL,18,FHiilineutraali Suomi 2035 -tavoitetta.
+OL,19,FV{yl{virasto on puolestaan varoittanut,
+OL,20,Fett{ automatkat voivat hidastua, koska
+OL,21,Fteit{ ei ole varaa korjata.
+OL,22,K
+OL,23,K
+PN,51804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BKolarissa Huittisissa loukkaantuneiden
 OL,4,Bvillisikojen j{ljitys jatkuu - sikojen
@@ -27,11 +109,11 @@ OL,21,Gkertoo komisario Kirsi Koskinen
 OL,22,GLounais-Suomen poliisilaitokselta.
 OL,23,K
 OL,26,@lDO^OhqDEJOh
-PN,51802
-SC,0002
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 2/5
+OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BTurun taidemuseossa yleis|rynt{ys -
 OL,4,BHugo Simbergist{ tulossa suosituin
@@ -55,85 +137,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdQcOh
-PN,51803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 3/5
-OL,2,K
-OL,3,BV{kivallanteko yksityisasunnossa
-OL,4,BTurussa, yksi henkil| otettu kiinni
-OL,5,GPoliisi sai h{lytyksen
-OL,6,GKivikartanontielle sunnuntaina kello
-OL,7,G02. Esitutkinta asiassa on aloitettu.
-OL,8,FYksityisasunnossa Turun
-OL,9,FKivikartiontiell{ tapahtui poliisin
-OL,10,Fmukaan viime y|n{ v{kivallanteko, jossa
-OL,11,Foli useita osallisia.
-OL,12,GAsunnosta otettiin kiinni yksi henkil|
-OL,13,Grikoksesta ep{iltyn{, mutta poliisi ei
-OL,14,Gtarkenna viel{ rikosnimikkeit{.
-OL,15,FMy|sk{{n tapahtumien kulusta ei voida
-OL,16,Fpoliisin mukaan kertoa t{ss{ vaiheessa
-OL,17,Fenemp{{ ilman, ett{ tutkinta
-OL,18,Fvaarantuisi. Tarkka tapahtumien kulku
-OL,19,Fei ole viel{ selvill{ eik{ osapuolia
-OL,20,Fole kuultu, poliisi tiedottaa.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     LAUANTAI   G 4/5
-OL,2,K
-OL,3,BPoliisi varoittaa loukkaantuneista
-OL,4,Bvillisioista Alastaron ja Huittisten
-OL,5,Balueella
-OL,6,GMets{st{j{t eiv{t saaneet lauantaina
-OL,7,Gkiinni liikenneonnettomuudessa
-OL,8,Gloukkaantuneita sikoja. Loukkaantuneet
-OL,9,Gel{imet voivat olla vaarallisia.
-OL,10,FLounais-Suomen poliisi varoitti
-OL,11,Flauantaina p{iv{ll{ Huittisten ja
-OL,12,FAlastaron rajalla Murron kyl{ss{
-OL,13,Folevasta villisikalaumasta. Usean
-OL,14,Fvillisian lauma oli paikallistettu
-OL,15,FSimulantien ja Kalsinkulmantien v{liin
-OL,16,Fj{{v{{n metsikk||n.
-OL,17,GPoliisin mukaan laumassa on
-OL,18,Gloukkaantuneita el{imi{, jotka voivat
-OL,19,Golla vaarallisia ihmisille ja
-OL,20,Gel{imille.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 5/5
-OL,2,K
-OL,3,BVainajan s{ilytys tulee todenn{k|isesti
-OL,4,Bmaksulliseksi kaikilla
-OL,5,Bhyvinvointialueilla - l{heisi{
-OL,6,Bhaudataan liian hitaasti
-OL,7,GUusi laki mahdollistaa vainajien
-OL,8,Gs{ilytysmaksun ensi vuoden maaliskuusta
-OL,9,Gl{htien. Maksun sis{ltyminen lakiin
-OL,10,Gyhten{ist{{ vaihtelevia k{yt{nt|j{ eri
-OL,11,Galueilla.
-OL,12,FKaikki hyvinvointialueet aikovat
-OL,13,Fsuurella todenn{k|isyydell{ ottaa
-OL,14,Fk{ytt||n vainajien s{ilytysmaksut
-OL,15,Fviimeist{{n ensi vuoden aikana.
-OL,16,GTavoitteena on saada vainajat entist{
-OL,17,Gaikaisemmin s{ilytyksest{ hautaan.
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@mdJUOh

@@ -4,8 +4,8 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 1/4
-OL,2,D]GP|rssis{hk|          21.12. klo 05.50
-OL,3,BHinta nytF11,98 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          21.12. klo 11.50
+OL,3,BHinta nytF14,00 snt/kWhB(sis. ALV:n)
 OL,4,CT{n{{nGklo 00-12 (hinta 15 min v{lein)
 OL,5,G00F 14,82G03F 12,03G06F  9,87G09F 13,40
 OL,6,G  F 14,04G  F 11,30G  F 11,25G  F 13,96
@@ -31,8 +31,8 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 2/4
-OL,2,D]GP|rssis{hk|          21.12. klo 05.50
-OL,3,BHinta nytF11,98 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          21.12. klo 11.50
+OL,3,BHinta nytF14,00 snt/kWhB(sis. ALV:n)
 OL,4,CT{n{{nGklo 12-24 (hinta 15min v{lein)
 OL,5,G12F 14,00G15F 11,30G18F 11,97G21F 11,92
 OL,6,G  F 14,00G  F 12,41G  F 12,23G  F 11,03
@@ -58,8 +58,8 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 3/4
-OL,2,D]GP|rssis{hk|          21.12. klo 05.55
-OL,3,BHinta nytF11,98 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          21.12. klo 11.50
+OL,3,BHinta nytF14,00 snt/kWhB(sis. ALV:n)
 OL,4,CHuomennaGklo 00-12 (hinta 15min v{lein)
 OL,5,G00F 12,66G03F   -  G06F   -  G09F   -
 OL,6,G  F 12,15G  F   -  G  F   -  G  F   -
@@ -85,8 +85,8 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 4/4
-OL,2,D]GP|rssis{hk|          21.12. klo 05.50
-OL,3,BHinta nytF11,98 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          21.12. klo 11.50
+OL,3,BHinta nytF14,00 snt/kWhB(sis. ALV:n)
 OL,4,CHuomennaGklo 12-24 (hinta 15min v{lein)
 OL,5,G12F   -  G15F   -  G18F   -  G21F   -
 OL,6,G  F   -  G  F   -  G  F   -  G  F   -

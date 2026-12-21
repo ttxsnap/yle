@@ -3,7 +3,35 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 1/5
+OL,1,D]GUusimaa             MAANANTAI  G 1/5
+OL,2,K
+OL,3,BPasilan aseman y|sulku rauhoitti y|t -
+OL,4,Bpoliisilla on silti kymmenen teht{v{{
+OL,5,Bp{iv{ss{ Triplaan
+OL,6,GHelsingin poliisipartioilla on
+OL,7,Gkauppakeskus Triplaan asiaa keskim{{rin
+OL,8,Gkymmenen kertaa p{iv{ss{. N{pistykset
+OL,9,Govat tilastok{rjess{.
+OL,10,FPasilan rautatieaseman y|sulku on
+OL,11,Frauhoittanut aseman y|t{.
+OL,12,GAsema suljettiin kokeiluna y|aikaan
+OL,13,Gkello 2-4 syyskuussa 2025, ja viime
+OL,14,Gjoulukuussa siit{ tuli pysyv{ k{yt{nt|.
+OL,15,FSulku on vaikuttanut poliisin teht{viin
+OL,16,Fsiten, ett{ virkavaltaa tarvitaan
+OL,17,Fpaikalle aamukahdeksasta noin kello
+OL,18,F23:een, komisario Andreas Gr|nman
+OL,19,FHelsingin poliisista kertoo.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kDSfOhuDDHOh
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             LAUANTAI   G 2/5
 OL,2,K
 OL,3,BIce Cage t{ytt{{ Suomen isoimmat
 OL,4,Bareenat - kysyimme, mik{ siin{
@@ -27,11 +55,11 @@ OL,21,Gparituhatta katsojaa.
 OL,22,K
 OL,23,K
 OL,26,@ldDIOh
-PN,51602
-SC,0002
+PN,51603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 2/5
+OL,1,D]GUusimaa             LAUANTAI   G 3/5
 OL,2,K
 OL,3,BSuvilahden skeittipuisto saattaa
 OL,4,Bsittenkin s{{sty{, kertoo Mikko
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mdFMO]gO]
-PN,51603
-SC,0003
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 3/5
+OL,1,D]GUusimaa             LAUANTAI   G 4/5
 OL,2,K
 OL,3,BHelsingin kaupunginvaltuutettu Anni
 OL,4,BSinnem{ki ehdolle eduskuntavaaleihin
@@ -82,11 +110,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51604
-SC,0004
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 4/5
+OL,1,D]GUusimaa             LAUANTAI   G 5/5
 OL,2,K
 OL,3,BKaksi kissaa on rauhoittanut kokonaisen
 OL,4,Bluokan Porvoossa - opettaja kertoo,
@@ -110,31 +138,3 @@ OL,21,Gtuoda sit{ useammin.
 OL,22,K
 OL,23,K
 OL,26,@lDIROh{d@AOh
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 5/5
-OL,2,K
-OL,3,BN{ill{ Suomen alueilla on eniten
-OL,4,Bty|tt|myytt{ - Helsingin Kontulassa
-OL,5,Buskotaan, ett{ koulutus ja kannustus
-OL,6,Btehoavat
-OL,7,GTietyt tekij{t yhdist{v{t korkean
-OL,8,Gty|tt|myyden alueita: sijainti kaukana
-OL,9,Gkaupungin keskustasta sek{ asukkaiden
-OL,10,Gpienet tulot ja v{h{inen koulutus.
-OL,11,FTy|tt|myys kasaantuu Suomessa suurten
-OL,12,Fkaupunkien suuriin l{hi|ihin.
-OL,13,GLahden Liipolassa ja Jyv{skyl{n
-OL,14,GHuhtasuolla ty|tt|myysaste on yli 30
-OL,15,Gprosenttia. Oulun Kaukovainiolla ja
-OL,16,GTurun Varissuolla on puolestaan l{hes
-OL,17,G25 prosentin ty|tt|myysasteet.
-OL,18,FTy|tt|myysaste tarkoittaa ty|tt|mien
-OL,19,Fosuutta ty|voimasta.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDGNOh
