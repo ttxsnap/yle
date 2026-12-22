@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,35500
-SC,0000
+PN,35501
+SC,0001
 PS,8140
-OL,1,D]GYLE URHEILUN TULEVAT L[HETYKSET
+CT,8,T
+OL,1,D]GYLE URHEILUN TULEVAT L[HETYKSETG 1/2
 OL,2,K
-OL,3,G     BTiistai 22.12.
-OL,4,F18.40 TV2   GAlppicup: Mc, N pujottelu
-OL,5,F21.40 TV2   GAlppicup: Mc, N pujottelu
+OL,3,K
+OL,4,K     BLauantai 26.12.
+OL,5,F14.45 AreenaGBandy: Naruker{ - Akilles
 OL,6,K
-OL,7,K     BLauantai 26.12.
-OL,8,F14.45 AreenaGBandy: Naruker{ - Akilles
-OL,9,K
-OL,10,K     BMaanantai 28.12.
-OL,11,F14.25 TV2   GM{kihyppy: Mc, N karsinta
-OL,12,F16.10 TV2   GM{kihyppy: Mc, N HS 137
-OL,13,F18.40 TV2   GM{kihyppy: Mc, M karsinta
-OL,14,K     BTiistai 29.12.
-OL,15,F17.25 TV2   GM{kihyppy: Mc, M HS 137
-OL,16,K
-OL,17,G     BTorstai 31.12.
-OL,18,F13.10 TV2   GM{kihyppy: Mc, N karsinta
-OL,19,F14.55 TV2   GM{kihyppy: Mc, N HS 142
-OL,20,F17.25 TV2   GM{kihyppy: Mc, M karsinta
-OL,21,G     BPerjantai 1.1.
-OL,22,F17.25 TV2   GM{kihyppy: Mc, M HS 142
+OL,7,K     BMaanantai 28.12.
+OL,8,F14.25 TV2   GM{kihyppy: Mc, N karsinta
+OL,9,F16.10 TV2   GM{kihyppy: Mc, N HS 137
+OL,10,F18.40 TV2   GM{kihyppy: Mc, M karsinta
+OL,11,K
+OL,12,K     BTiistai 29.12.
+OL,13,F17.25 TV2   GM{kihyppy: Mc, M HS 137
+OL,14,K
+OL,15,G     BTorstai 31.12.
+OL,16,F13.10 TV2   GM{kihyppy: Mc, N karsinta
+OL,17,F14.55 TV2   GM{kihyppy: Mc, N HS 142
+OL,18,F17.25 TV2   GM{kihyppy: Mc, M karsinta
+OL,19,K
+OL,20,G     BPerjantai 1.1.
+OL,21,F17.25 TV2   GM{kihyppy: Mc, M HS 142
+OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GYLE URHEILUN TULEVAT L[HETYKSETG 2/2
+OL,2,K
+OL,3,G     BLauantai 2.1.
+OL,4,F12.20 TV2   GAmpumahiihto: Mc, M 10 km
+OL,5,F15.05 TV2   GAmpumahiihto: Mc, N 7,5 km
+OL,6,F16.45 AreenaGBandy: Akilles - HIFK
+OL,7,K
+OL,8,G     BSunnuntai 3.1.
+OL,9,F12.30 TV2   GAmpumahiihto: Mc, M viesti
+OL,10,F15.10 TV2   GAmpumahiihto: Mc, N viesti
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

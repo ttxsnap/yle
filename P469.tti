@@ -5,72 +5,72 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/5
 OL,3,  Fpvm      klo rata
-OL,4,ti 22.12. 18:07 Jyv{skyl{ (08)B  Toto5
-OL,5,          14:55 Vincennes ( (79)
-OL,6,          14:56 Vincennes (47)
-OL,7,          17:32 Pornichet (77)
-OL,8,          19:37 Mons (84)
-OL,9,          19:20 J{gersro (51)F   Toto64
-OL,10,          20:00 Bjerke (64)
-OL,11,          12:51 Pau (76)
-OL,12,          12:10 Son Pardo (78)
-OL,13,          13:20 Bergs}ker (55)B  Toto5
-OL,14,ke 23.12. 18:07 Teivo (02)F      Toto75
-OL,15,          19:30 Bolln{s (50)F    Toto75
-OL,16,          14:55 Deauville (79)
-OL,17,          12:55 Bordeaux Le (76)
-OL,18,          17:32 Cabourg (77)
-OL,19,          18:20 Gelsenkirch (78)
-OL,20,          13:20 Axevalla (55)B   Toto5
-OL,21,          17:30 Jarlsberg (67)F  Toto65
+OL,4,ke 23.12. 18:07 Teivo (02)F      Toto75
+OL,5,          19:30 Bolln{s (50)F    Toto75
+OL,6,          14:55 Deauville (79)
+OL,7,          12:55 Bordeaux Le (76)
+OL,8,          17:32 Cabourg (77)
+OL,9,          18:20 Gelsenkirch (78)
+OL,10,          13:20 Axevalla (55)B   Toto5
+OL,11,          17:30 Jarlsberg (67)F  Toto65
+OL,12,to 24.12. 11:00 Eskilstuna (55)F Toto65
+OL,13,          12:00 Skive (61)F      Toto64
+OL,14,pe 25.12. 14:30 Um}ker (50)F     Toto75
+OL,15,          18:35 Orkla (67)F      Toto65
+OL,16,la 26.12. 13:00 Vermo (01)F      Toto75
+OL,17,          14:30 Solvalla (50)F   Toto75
+OL,18,          19:36 Bjerke (67)F     Toto65
+OL,19,su 27.12. 13:07 Oulu (17)
+OL,20,          14:30 \rebro (50)F     Toto75
+OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Jyv{skyl{(08)22.12G 2/5
-OL,3,F3. l{ht|
-OL,4,  10 Ariel         Ku19.12. 18,4   7 211
-OL,5,F5. l{ht|
-OL,6,   3 Tootsie Lane  Tk18.12.     ahpl  67
-OL,7,   4 Don't Be Shy  Tk18.12. 18,2a  8 153
-OL,8,   6 Ready To Race Ku19.12. 14,0a  4  79
-OL,9,F6. l{ht|
-OL,10,   1 Stonecapes Un H 16.12. 15,8a  6 293
-OL,11,K
-OL,12,FOhjastajanvaihdokset:
-OL,13,  L{ht|  1 nro  4 ajaa Tino Kev{{nranta
-OL,14,  L{ht|  1 nro  6 ajaa Mikko Ojanper{
-OL,15,  L{ht|  2 nro  8 ajaa Jarmo Saarela
-OL,16,  L{ht|  3 nro  1 ajaa Elina Leinonen
-OL,17,  L{ht|  3 nro  3 ajaa Tiia Vehvil{inen
-OL,18,  L{ht|  4 nro  8 ajaa Jarmo Saarela
-OL,19,  L{ht|  5 nro  7 ajaa Tiia Vehvil{inen
-OL,20,  L{ht|  6 nro  4 ajaa Tuukka Varis
-OL,21,  L{ht|  7 nro  6 ajaa Tommi Kylli{inen
-OL,22,  L{ht|  8 nro  7 ajaa Elina Leinonen
+OL,1,D]MGV{listartit Teivo (02)   23.12G 2/5
+OL,3,F1. l{ht|
+OL,4,   5 Frida Factor  H 16.12. 19,8a  5  87
+OL,5,   7 Beloved Bigwi Tk18.12.      hpl  59
+OL,6,  11 Kevin Collect Tk18.12. 19,7   6 251
+OL,7,F3. l{ht|
+OL,8,  11 Rim Bay Rabic Tk18.12. 18,8a  6  83
+OL,9,F5. l{ht|
+OL,10,   1 Athletic Ace  Tk18.12. 18,0a  3 886
+OL,11,   6 Rim Bay Wease Tk18.12. 19,1a  7 121
+OL,12,   8 Maranell      Tk18.12. 19,9a  8 443
+OL,13,F6. l{ht|
+OL,14,   1 Madrero       Ku19.12. 12,9a  7 422
+OL,15,   2 I Love You Si H 16.12. 15,6a  4 454
+OL,16,   3 Sands Gangste H 16.12. 15,7a  5 683
+OL,17,   5 Indigo Sisu   H 16.12. 15,5a  2 542
+OL,18,   6 Ken's Carlos  H 16.12. 15,2a  1  17
+OL,19,   7 Dragons Bar   H 16.12. 16,0a  9 700
+OL,20,   8 Winter Oak    Tk18.12. 17,5a 10 104
+OL,21,K
+OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 3/5
-OL,3,F4.l{ht| T5-1       F5.l{ht| T5-2
-OL,4, Kylm{veriset        L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Tuikun T{hti     G1 Benzema
-OL,7, G2 Ikuinen Vappu    G2 Ms Fiery
-OL,8, G3 Tuhti-Patruuna   G3 Tootsie Lane
-OL,9, G4 Sonipes          G4 Don't Be Shy
-OL,10, G5 Patun Kunkku     G5 Instant Valley
-OL,11, G6 Boscon Jupiter   G6 Ready To Race
-OL,12, G7 Cantriina        G7 Love Windysine
-OL,13, G8 Hetken Onni
-OL,14,K
+OL,1,D]MGV{listartit Teivo (02)   23.12G 3/5
+OL,3,F7. l{ht|
+OL,4,   1 Pase Kev{t|n  Ku19.12. 25,9   7  16
+OL,5,   3 Mergel        Ku19.12. 25,7   4 399
+OL,6,   9 Tekno Grand*  Ku19.12. 25,3   1 111
+OL,7,F8. l{ht|
+OL,8,   2 Life On Mars  H 16.12.     ahpl 223
+OL,9,   4 Grainfield Ro J 22.12.
+OL,10,F10. l{ht|
+OL,11,   6 Miljan S{ihke H 16.12. 28,4a  4 149
+OL,12,   8 Volsuliina    Ku19.12. 28,5   5  74
+OL,13,  11 Lenkit{r      H 16.12. 29,0a  8 278
+OL,14,  14 Ullabella*    Ku19.12. 29,8x 11 604
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16,FOhjastajanvaihdos:
+OL,17,  L{ht|  2 nro  2 ajaa Elina Leinonen
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,22 +81,22 @@ PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 4/5
-OL,3,F6.l{ht| T5-3       F7.l{ht| T5-4
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Stonecapes Unity G1 Grainfield Rocky
-OL,7, G2 Hot Lane         G2 EL Niagara
-OL,8, G3 Francoise S.H.   G3 Ewe's Wileda
-OL,9, G4 Royal Eagle      G4 Blaze
-OL,10, G5 Lorenzo Coger    G5 Just Like Fire
-OL,11, G6 Red Caviar       G6 Lady Felicia
-OL,12, G7 Beaver Creek     G7 Grace Ann
-OL,13, G8 Bullet Caviar    G8 L.R. Blue Moon
-OL,14,                     G9 Stonecapes Xande
-OL,15,                    G10 Wise Fund
-OL,16,                    G11 Quarantine Wurst
-OL,17,K
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 4/5
+OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 1600 m     Ryhm{ajo 2100 m
+OL,6, G1 Madrero          G1 Pase Kev{t|n
+OL,7, G2 I Love You Sisu* G2 Steffe
+OL,8, G3 Sands Gangster   G3 Mergel
+OL,9, G4 Truly Easy       G4 Laurilan Jokeri
+OL,10, G5 Indigo Sisu      G5 Cirilla
+OL,11, G6 Ken's Carlos     G6 Humu-Liisa
+OL,12, G7 Dragons Bar      G7 Teijan Romeo
+OL,13, G8 Winter Oak       G8 Annan
+OL,14, G9 Eventful Swamp   G9 Tekno Grand*
+OL,15,                    G10 Mets{rinteen Ram
+OL,16,                    G11 Bonus Diamant*
+OL,17,                    A12 Vilkkeen Villi
 OL,18,K
 OL,19,K
 OL,20,K
@@ -107,24 +107,24 @@ PN,46905
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08)22.12G 5/5
-OL,3,F8.l{ht| T5-5
-OL,4, L{mminveriset
-OL,5, Ryhm{ajo 2140 m
-OL,6, G1 Huehuetenango
-OL,7, G2 Viking Salt
-OL,8, A3 Kyoto De Lou
-OL,9, G4 Giulietta Zet*
-OL,10, G5 Mission Impossib
-OL,11, G6 The Big Hope
-OL,12, G7 The Dzeison
-OL,13, G8 Cold Heart
-OL,14, G9 Shackhills Flash
-OL,15,G10 Lex Lord
-OL,16,G11 Picasso K{h|
-OL,17,K
-OL,18,K
-OL,19,K
+OL,1,D]MGL{ht|listat Teivo (02)   23.12G 5/5
+OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Ryhm{ajo 2100 m     Tasoitusajo 2100 m
+OL,6, G1 Empress Boogie   G1 Max di Quattro
+OL,7, G2 Life On Mars     G2 Proffs
+OL,8, G3 Lady Godiva      G3 Rehab
+OL,9, G4 Grainfield Rocky G4 Global BewaF2120
+OL,10, G5 Incredible Comet G5 No Limit Royalty
+OL,11, G6 Global Ginger    G6 Amazing Player
+OL,12, G7 Allure d'Ulan    G7 Goeland d'Haufor
+OL,13, G8 Luck's Easy      A8 Yolo Savoy
+OL,14, G9 Saga Wania       G9 Mr Stahl
+OL,15,G10 Wishtobeperfect G10 Astrum
+OL,16,G11 Real Rocketman  G11 Heradames
+OL,17,G12 Amazing Secret  G12 Ciak Bi
+OL,18,                    G13 Good Morning
+OL,19,                    G14 Fly By Me
 OL,20,K
 OL,21,K
 OL,22,K

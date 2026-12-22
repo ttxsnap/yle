@@ -6,24 +6,24 @@ CT,8,T
 OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/9
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 17.45, vaihto 29303 E
+OL,4,FPelijakauma 23.45, vaihto 32899 E
 OL,5,B                                1  X  2
-OL,6, 1. Newcastle U - Mancheste.CFMG28G25E48
+OL,6, 1. Newcastle U - Mancheste.CFMG27G25E48
 OL,7, 2. Hull        - Liverpool  FMG22G27E51
-OL,8, 3. Fulham      - Brighton   FMG21G23E56
+OL,8, 3. Fulham      - Brighton   FMG20G23E56
 OL,9,B---------------------------------------
-OL,10, 4. Ipswich T   - Brentford  FMG17G21E61
+OL,10, 4. Ipswich T   - Brentford  FMG17G21E62
 OL,11, 5. Tottenham   - BournemouthFME52G26G22
 OL,12, 6. Everton     - Sunderland FME61G22G17
 OL,13,B---------------------------------------
-OL,14, 7. Wolverhampt - Swansea    FME66G21G13
+OL,14, 7. Wolverhampt - Swansea    FME67G20G13
 OL,15, 8. Stoke       - Wrexham      E64G22G14
 OL,16, 9. Lincoln C   - West Bromwi  G16G21E63
 OL,17,B---------------------------------------
-OL,18,10. Charlton    - Southampton  G24G27E49
-OL,19,11. Blackburn   - Birmingham   E35G31G34
-OL,20,12. QPR         - Bristol C    E70G18G12
-OL,21,13. West Ham    - Norwich C    E59G26G16
+OL,18,10. Charlton    - Southampton  G23G27E50
+OL,19,11. Blackburn   - Birmingham   G35G31E35
+OL,20,12. QPR         - Bristol C    E71G18G11
+OL,21,13. West Ham    - Norwich C    E58G25G16
 OL,22,BPelaaminen p{{ttyy la 26.12. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
 OL,26,@ldPaOkDO^Ok
@@ -118,27 +118,27 @@ CT,8,T
 OL,1,D]G      Futisvakio 6 KRS 52      G 5/9
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.55, vaihto 12149 E
+OL,4,FPelijakauma 20.43, vaihto 16783 E
 OL,5,B                                1  X  2
-OL,6, 1. Inter       - Lazio        E41G33G25
-OL,7, 2. SC Braga    - Acade.Viseu  E70G19G10
-OL,8, 3. Sporting CP - Estoril      E84G10G 6
+OL,6, 1. Inter       - Lazio        E44G31G25
+OL,7, 2. SC Braga    - Acade.Viseu  E68G20G12
+OL,8, 3. Sporting CP - Estoril      E82G11G 7
 OL,9,B---------------------------------------
-OL,10, 4. Notts Count - Blackpoo.FC  E60G23G17
-OL,11, 5. Barnet      - Leicester    G19G27E54
-OL,12, 6. Wycombe     - Arsenal U21  E48G29G23
+OL,10, 4. Notts Count - Blackpoo.FC  E55G24G21
+OL,11, 5. Barnet      - Leicester    G20G26E54
+OL,12, 6. Wycombe     - Arsenal U21  E52G26G22
 OL,13,B---------------------------------------
 OL,14, 7. Luton       - Cryst.P U21  E77G14G 9
-OL,15, 8. Taunton T   - Frome T      E43G33G24
+OL,15, 8. Taunton T   - Frome T      E45G31G24
 OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,BPelaaminen p{{ttyy ti 22.12. klo 20.43
-OL,23,BPelinumero 6. Rivihinta 0,10 E
-OL,26,@ldPaOkDO^Ok
+OL,22,K
+OL,23,C            KOHDE SULJETTU
+OL,26,@ldPaOk
 PN,47906
 SC,0006
 PS,8140
@@ -146,27 +146,27 @@ CT,8,T
 OL,1,D]G       NHL-Vakio 7 KRS 52      G 6/9
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.55, vaihto 7880 E
+OL,4,FPelijakauma 23.45, vaihto 11171 E
 OL,5,B                                1  X  2
-OL,6, 1. NY Rangers  - New Jersey FMG26G24E50
-OL,7, 2. Tampa Bay   - St.Louis   FME66G17G17
-OL,8, 3. NY Islander - Boston     FME45G27G28
+OL,6, 1. NY Rangers  - New Jersey FMG25G22E54
+OL,7, 2. Tampa Bay   - St.Louis   FME62G17G21
+OL,8, 3. NY Islander - Boston     FME42G26G31
 OL,9,B---------------------------------------
-OL,10, 4. Columbus    - Montreal   FMG21G21E58
-OL,11, 5. Pittsburgh  - Buffalo    FMG36G28E37
-OL,12, 6. Detroit     - Toronto    FME58G21G21
+OL,10, 4. Columbus    - Montreal   FMG23G22E55
+OL,11, 5. Pittsburgh  - Buffalo    FMG36G26E38
+OL,12, 6. Detroit     - Toronto    FME58G21G22
 OL,13,B---------------------------------------
-OL,14, 7. Dallas      - Calgary    FME75G13G11
-OL,15, 8. Minnesota   - Los Angeles  E73G13G14
-OL,16, 9. Nashville   - Winnipeg     E50G25G25
+OL,14, 7. Dallas      - Calgary    FME75G14G11
+OL,15, 8. Minnesota   - Los Angeles  E72G14G14
+OL,16, 9. Nashville   - Winnipeg     E51G23G26
 OL,17,B---------------------------------------
-OL,18,10. Anaheim     - Vegas        G37G26E37
-OL,19,11. Seattle     - San Jose     E45G23G31
+OL,18,10. Anaheim     - Vegas        G36G25E39
+OL,19,11. Seattle     - San Jose     E43G23G34
 OL,20,K
 OL,21,K
 OL,22,BPelaaminen p{{ttyy ke 23.12. klo 01.58
 OL,23,BPelinumero 7. Rivihinta 0,10 E
-OL,26,@lDP`OkDO^Ok
+OL,26,@ldPaOkDO^Ok
 PN,47907
 SC,0007
 PS,8140
@@ -174,19 +174,19 @@ CT,8,T
 OL,1,D]G      Futisvakio 8 KRS 52      G 7/9
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.55, vaihto 1593 E
+OL,4,FPelijakauma 23.45, vaihto 1912 E
 OL,5,B                                1  X  2
-OL,6, 1. Olympiakos  - A.E.K.       E47G33G20
-OL,7, 2. Portimonens - Lusit.Louro  G22G33E45
-OL,8, 3. CD Tondela  - Benfica B    G18G26E56
+OL,6, 1. Olympiakos  - A.E.K.       E47G34G19
+OL,7, 2. Portimonens - Lusit.Louro  G23G33E44
+OL,8, 3. CD Tondela  - Benfica B    G19G26E56
 OL,9,B---------------------------------------
-OL,10, 4. Arbroath    - Invernes.CT  G34G29E36
+OL,10, 4. Arbroath    - Invernes.CT  G34G30E36
 OL,11, 5. Ayr U       - GreenockMor  E64G23G13
-OL,12, 6. Ross Co     - Montrose     E87G 8G 5
+OL,12, 6. Ross Co     - Montrose     E88G 7G 5
 OL,13,B---------------------------------------
-OL,14, 7. Alloa Athle - East Fife    G32E35G33
-OL,15, 8. Elgin C     - Forfar       E77G15G 9
-OL,16, 9. Stranraer   - Annan Athle  E80G12G 9
+OL,14, 7. Alloa Athle - East Fife    E36G34G30
+OL,15, 8. Elgin C     - Forfar       E76G15G 9
+OL,16, 9. Stranraer   - Annan Athle  E78G12G10
 OL,17,K
 OL,18,K
 OL,19,K
@@ -202,24 +202,24 @@ CT,8,T
 OL,1,D]G       NBA-Vakio 9 KRS 52      G 8/9
 OL,2,K
 OL,3,CBonusrahaa - 5 000 e lis{t{{n t{ysosumi
-OL,4,FPelijakauma 17.55, vaihto 713 E
+OL,4,FPelijakauma 23.45, vaihto 844 E
 OL,5,B                                1  X  2
-OL,6, 1. ATL Hawks   - DET PistonsFMG37G15E47
-OL,7, 2. ORL Magic   - CHA HornetsFME82G 4G15
-OL,8, 3. WSH Wizards - CLE CavalieFMG36G11E53
+OL,6, 1. ATL Hawks   - DET PistonsFMG37G15E48
+OL,7, 2. ORL Magic   - CHA HornetsFME82G 3G15
+OL,8, 3. WSH Wizards - CLE CavalieFMG35G11E54
 OL,9,B---------------------------------------
 OL,10, 4. NY Knicks   - UTA Jazz   FME63G 7G30
-OL,11, 5. PHI 76ers   - HOU RocketsFME69G 9G22
-OL,12, 6. MIA Heat    - CHI Bulls  FME85G 6G10
+OL,11, 5. PHI 76ers   - HOU RocketsFME67G 9G24
+OL,12, 6. MIA Heat    - CHI Bulls  FME82G 6G12
 OL,13,B---------------------------------------
-OL,14, 7. BKN Nets    - SA Spurs   FMG22G11E67
-OL,15, 8. BOS Celtics - POR Trailbl  E70G14G17
+OL,14, 7. BKN Nets    - SA Spurs   FMG22G13E65
+OL,15, 8. BOS Celtics - POR Trailbl  E71G13G16
 OL,16, 9. MEM Grizzli - TOR Raptors  E81G 7G12
 OL,17,B---------------------------------------
-OL,18,10. NO Pelicans - OKC Thunder  E63G 9G27
-OL,19,11. MIL Bucks   - MIN Twolves  G38G15E47
-OL,20,12. PHX Suns    - IND Pacers   E79G 7G14
-OL,21,13. LA Lakers   - DEN Nuggets  E81G 3G16
+OL,18,10. NO Pelicans - OKC Thunder  E60G 9G30
+OL,19,11. MIL Bucks   - MIN Twolves  G36G14E49
+OL,20,12. PHX Suns    - IND Pacers   E81G 7G12
+OL,21,13. LA Lakers   - DEN Nuggets  E80G 3G17
 OL,22,BPelaaminen p{{ttyy to 24.12. klo 01.58
 OL,23,BPelinumero 9. Rivihinta 0,10 E
 OL,26,@ldO_OkDO^Ok
@@ -230,10 +230,10 @@ CT,8,T
 OL,1,D]G       NBA-Vakio 9 KRS 52      G 9/9
 OL,2,K
 OL,3,CBonusrahaa - 5 000 e lis{t{{n t{ysosumi
-OL,4,FPelijakauma 17.55, vaihto 713 E
+OL,4,FPelijakauma 23.45, vaihto 844 E
 OL,5,B                                1  X  2
-OL,6,14. SAC Kings   - DAL Maveric  G40G 7E54
-OL,7,15. LA Clippers - GS Warriors  E71G 5G25
+OL,6,14. SAC Kings   - DAL Maveric  G37G 7E56
+OL,7,15. LA Clippers - GS Warriors  E67G 6G27
 OL,8,K
 OL,9,K
 OL,10,K

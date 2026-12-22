@@ -3,24 +3,24 @@ PN,28401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D18.12.D 1/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D23.12.D 1/3
 OL,2,K
-OL,3, Minnesota      - Vancouver    B    2-0
-OL,4,FPannek        19
-OL,5,FZumwinkle     59
+OL,3, Toronto        - New York       G02.00
+OL,4,K
+OL,5, Vancouver      - Boston         G04.30
 OL,6,K
-OL,7, Hamilton       - San Jose     B vl 3-2
-OL,8,BLaitinen      23FMlynkova      35
-OL,9,FSimpson       47FWheeler       47
-OL,10,EM~ller        65
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
-OL,12, Detroit        - Vancouver    B    2-1
-OL,13,FBorgiel        8FJohansson      5
-OL,14,FJuodikis      57
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
-OL,16, New York       - Ottawa       B    2-0
-OL,17,FKrizova        5
-OL,18,FFillier       58
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
@@ -30,34 +30,7 @@ PN,28402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D20.12.D 2/4
-OL,2,K
-OL,3, Minnesota      - Montreal     B    5-3
-OL,4,FZumwinkle      4BNieminen      17
-OL,5,FMorin         15FMaltais       28
-OL,6,FSwiderski     19FRoque         32
-OL,7,B(Vainikka)
-OL,8,FHymlarova     24
-OL,9,FCogan         46
-OL,10,K
-OL,11, Toronto        - San Jose     B    3-5
-OL,12,FSimms         13FO'Neill       21
-OL,13,FNelson        29FShannon       38
-OL,14,FGentry        50FWheeler       39
-OL,15,                 FConnors       40
-OL,16,                 FShannon       59
-OL,17,K
-OL,18, Seattle        - Las Vegas    B    4-1
-OL,19,FElliott        1FEden          53
-OL,20,FCarpenter      4
-OL,21,FTejralova      9
-OL,22,B(E Nuutinen)
-OL,23,FMurphy        32
-PN,28403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
@@ -80,11 +53,11 @@ OL,20,GLas Vegas     4  1  1  0  2   8-11    5
 OL,21,K
 OL,22,K
 OL,23,K
-PN,28404
-SC,0004
+PN,28403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D      D 4/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/3
 OL,2,K
 OL,3,B23.12.
 OL,4, Toronto       - New York      F02.00

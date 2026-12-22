@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,23501
-SC,0001
+PN,23500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D21.12.D 1/2
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.  1/1
 OL,2,K
-OL,3, Toronto        - Washington   B    0-3
-OL,4,                 FLeonard       27
-OL,5,                 FSourdif       31
-OL,6,                 FProtas        54
-OL,7,K
-OL,8, Florida        - St. Louis    B    5-7
-OL,9,FM Tkachuk      8FButshnevitsh   6
-OL,10,FForsling      16FHolloway      18
-OL,11,FReinhart      33B(Kaskim{ki)
-OL,12,BBarkov        39FNeighbours    19
-OL,13,FVerhaeghe     42FSnuggerud     28
-OL,14,                 FThomas        45
-OL,15,                 FMcMichael     55
-OL,16,                 FParayko       57
-OL,17,K
-OL,18, Philadelphia   - Columbus     B ja 3-4
-OL,19,FDvorak         3FFantilli      28
-OL,20,FKnuble        26FJohnson       48
-OL,21,FKonecny       38FMonahan       59
-OL,22,                 EFantilli      62
-OL,23,K
-PN,23502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D22.12.D 2/2
-OL,2,K
-OL,3, Vancouver      - Utah         B    5-1
-OL,4,FQuillan        7FGuenther      46
-OL,5,FBoeser        25
-OL,6,FKarlsson      38
-OL,7,FLekkerim{ki   44
-OL,8,FRossi         57
-OL,9,K
-OL,10, Vegas          - Carolina     B    4-1
-OL,11,FMarner         2FJarvis        51
-OL,12,FStone          7B(Aho)
-OL,13,FBowman         9
-OL,14,FMarner        59
-OL,15,K
+OL,3, Tampa Bay      - St. Louis      G02.00
+OL,4,K
+OL,5, NY Islanders   - Boston         G02.00
+OL,6,K
+OL,7, NY Rangers     - New Jersey     G02.00
+OL,8,K
+OL,9, Pittsburgh     - Buffalo        G02.00
+OL,10,K
+OL,11, Columbus       - Montreal       G02.00
+OL,12,K
+OL,13, Detroit        - Toronto        G02.00
+OL,14,K
+OL,15, Minnesota      - Los Angeles    G03.00
 OL,16,K
-OL,17,K
+OL,17, Nashville      - Winnipeg       G03.00
 OL,18,K
-OL,19,K
+OL,19, Dallas         - Calgary        G03.00
 OL,20,K
-OL,21,K
+OL,21, Anaheim        - Vegas          G04.30
 OL,22,K
-OL,23,K
+OL,23, Seattle        - San Jose       G04.40
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

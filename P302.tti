@@ -1,49 +1,21 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Tiistai 22.12.
 OL,3,T#########^W############################
-OL,4, 16.30GUnelmakoti Sisiliassa -
-OL,5,      GvintagematkaC>353
-OL,6, 17.00GPikku KakkonenETBA
-OL,7, 17.45GJoulukalenteri: J{{t{v{ seikkailu
-OL,8,      G(S)ETC>353
-OL,9, 17.58GEr{tulillaETC>353
-OL,10, 18.27GJoulukalenteri: J{{t{v{ seikkailu
-OL,11,      G(S)ETC>354
-OL,12, 18.40GAlppihiihdon maailmancup, naisten
-OL,13,      Gpujottelun 1. kierros.FA
-OL,14, 20.15GPirjoG(S)ETBAC>354
-OL,15, 20.20GPastori ja ruma joulukuusi (S)
-OL,16,      G(S)ETBAC>354
-OL,17, 20.50GSolsidan - Onnea onkimassaG(S)BA
-OL,18,      C>354
-OL,19, 21.12GSolsidan - Onnea onkimassaG(S)
-OL,20,      C>354
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Tiistai 22.12.
-OL,3,T#########^W############################
-OL,4, 20.15GPirjoG(S)ETBAC>354
-OL,5, 20.20GPastori ja ruma joulukuusi (S)
-OL,6,      G(S)ETBAC>354
-OL,7, 20.50GSolsidan - Onnea onkimassaG(S)BA
-OL,8,      C>354
-OL,9, 21.12GSolsidan - Onnea onkimassaG(S)
-OL,10,      C>354
-OL,11, 21.40GAlppihiihdon maailmancup, naisten
-OL,12,      Gpujottelun 2. kierros.FA
-OL,13, 22.45GNaapurin poikaG(12)ETBAC>354
-OL,14, 23.45GLinnamurhatG(12)BAC>354
+OL,4, 22.45GNaapurin poikaG(12)ETBAC>354
+OL,5, 23.45GLinnamurhatG(12)BAC>354
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -51,5 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

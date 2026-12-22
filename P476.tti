@@ -3,115 +3,88 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/7
+OL,1,D]G          P[IV[N VEDOT         G 1/5
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fti klo 20.28           sivuilla 480,481
-OL,5,G13 Vilpas - Falco Szombat., Koripallo
-OL,6,K
-OL,7,Fti klo 20.43
-OL,8,G 1 Lugano - Ambri-Piotta, J{{kiekko
-OL,9,K
-OL,10,Fti klo 20.58
-OL,11,G 2 Notts County - Blackpool FC, Jalkapa
-OL,12,K
-OL,13,Fti klo 21.58
-OL,14,G 3 Inter - Lazio, Jalkapallo
-OL,15,K
-OL,16,Fti klo 22.43
-OL,17,G 4 Sporting CP - Estoril, Jalkapallo
-OL,18,K
-OL,19,Fke klo 01.58
-OL,20,G 5 NY Rangers - New Jersey, J{{kiekko
-OL,21,G 6 Tampa Bay - St.Louis, J{{kiekko
-OL,22,K
-OL,23,K
+OL,4,Fke klo 01.58           sivuilla 480,481
+OL,5,G 5 NY Rangers - New Jersey, J{{kiekko
+OL,6,G 6 Tampa Bay - St.Louis, J{{kiekko
+OL,7,K
+OL,8,Fke klo 02.58
+OL,9,G 7 Dallas - Calgary, J{{kiekko
+OL,10,K
+OL,11,Fke klo 05.28
+OL,12,G14 GS Warriors - DAL Mavericks, Koripal
+OL,13,K
+OL,14,Fke klo 19.58
+OL,15,G 9 Olympiakos - A.E.K., Jalkapallo
+OL,16,K
+OL,17,Fke klo 20.43
+OL,18,G10 Lausanne - Ajoie, J{{kiekko
+OL,19,G12 Z~rich - Biel, J{{kiekko
+OL,20,K
+OL,21,Fla klo 16.58
+OL,22,G 1 KalPa - HIFK, J{{kiekko
+OL,23,G 2 Jukurit - SaiPa, J{{kiekko
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/7
+OL,1,D]G          P[IV[N VEDOT         G 2/5
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 02.58           sivuilla 480,481
-OL,5,G 7 Dallas - Calgary, J{{kiekko
-OL,6,K
-OL,7,Fke klo 05.28
-OL,8,G14 GS Warriors - DAL Mavericks, Koripal
-OL,9,K
-OL,10,Fke klo 19.58
-OL,11,G 9 Olympiakos - A.E.K., Jalkapallo
-OL,12,K
-OL,13,Fke klo 20.43
-OL,14,G10 Lausanne - Ajoie, J{{kiekko
-OL,15,G12 Z~rich - Biel, J{{kiekko
-OL,16,K
-OL,17,Fla klo 16.58
-OL,18,G 8 Sport - Lukko, J{{kiekko
+OL,4,Fla klo 16.58           sivuilla 480,481
+OL,5,G 3 K-Espoo - Pelicans, J{{kiekko
+OL,6,G 8 Sport - Lukko, J{{kiekko
+OL,7,K
+OL,8,Fla klo 22.28
+OL,9,G11 Ruotsi U20 - Suomi U20, J{{kiekko
+OL,10,K
+OL,11,CMONIVETO              F     kertoimet
+OL,12,Fke klo 01.58                sivulla 482
+OL,13,G 2 NHL-Moniveto
+OL,14,G    NY Rangers - New Jersey
+OL,15,G    Dallas - Calgary
+OL,16,G    Anaheim - Vegas
+OL,17,CBonusrahaa - 15 000 e jaetaan
+OL,18,Ct{ysosumien kesken.
 OL,19,K
-OL,20,Fla klo 22.28
-OL,21,G11 Ruotsi U20 - Suomi U20, J{{kiekko
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/7
+OL,1,D]G          P[IV[N VEDOT         G 3/5
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fti klo 20.58                sivulla 482
-OL,5,G 1 Futismoniveto
-OL,6,G    Inter - Lazio
-OL,7,G    Barnet - Leicester
-OL,8,G    Sporting CP - Estoril
+OL,4,Fke klo 19.58                sivulla 482
+OL,5,G 3 Futismoniveto
+OL,6,G    Olympiakos - A.E.K.
+OL,7,G    Arbroath - Inverness CT
+OL,8,G    Ayr U - GreenockMorton
 OL,9,K
-OL,10,Fke klo 01.58
-OL,11,G 2 NHL-Moniveto
-OL,12,G    NY Rangers - New Jersey
-OL,13,G    Dallas - Calgary
-OL,14,G    Anaheim - Vegas
-OL,15,CBonusrahaa - 15 000 e jaetaan
-OL,16,Ct{ysosumien kesken.
-OL,17,K
-OL,18,K
-OL,19,Fke klo 19.58
-OL,20,G 3 Futismoniveto
-OL,21,G    Olympiakos - A.E.K.
-OL,22,G    Arbroath - Inverness CT
-OL,23,G    Ayr U - GreenockMorton
-PN,47604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/7
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fke klo 20.43                sivulla 482
-OL,5,G 4 L{tk{moniveto
-OL,6,G    Bern - Fribourg
-OL,7,G    Ambri-Piotta - Davos
-OL,8,K
-OL,9,Fto klo 02.58
-OL,10,G 5 NBA-Moniveto
-OL,11,G    MEM Grizzlies - TOR Raptors
-OL,12,G    LA Lakers - DEN Nuggets
-OL,13,K
+OL,10,Fke klo 20.43
+OL,11,G 4 L{tk{moniveto
+OL,12,G    Bern - Fribourg
+OL,13,G    Ambri-Piotta - Davos
 OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,15,Fto klo 02.58
+OL,16,G 5 NBA-Moniveto
+OL,17,G    MEM Grizzlies - TOR Raptors
+OL,18,G    LA Lakers - DEN Nuggets
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/7
+OL,1,D]G          P[IV[N VEDOT         G 4/5
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -124,8 +97,8 @@ OL,10,G    Voittaja
 OL,11,G    2. sija
 OL,12,G    3. sija
 OL,13,K
-OL,14,Fti klo 18.45
-OL,15,G 2 Naisten pujottelu - Courchevel
+OL,14,Fla klo 20.30
+OL,15,G 3 J{{kiekon U20 MM 2027
 OL,16,G    Voittaja
 OL,17,G    2. sija
 OL,18,G    3. sija
@@ -134,51 +107,24 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47606
-SC,0006
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/7
-OL,2,K
-OL,3,CSUPERTRIPLA           F     kertoimet
-OL,4,Fla klo 20.30                sivulla 485
-OL,5,G 3 J{{kiekon U20 MM 2027
-OL,6,G    Voittaja
-OL,7,G    2. sija
-OL,8,G    3. sija
-OL,9,K
-OL,10,CP[IV[N TRIO           F     kertoimet
-OL,11,Fti klo 21.00                sivulla 487
-OL,12,G 2 Puoliaika/lopputulos
-OL,13,G    Inter - Lazio
-OL,14,G    Barnet - Leicester
-OL,15,G    Notts County - Blackpool FC
-OL,16,K
-OL,17,Fke klo 02.00
-OL,18,G 3 Otteluiden maalim{{r{t
-OL,19,G    Detroit - Toronto
-OL,20,G    Dallas - Calgary
-OL,21,G    Anaheim - Vegas
-OL,22,K
-OL,23,K
-PN,47607
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/7
+OL,1,D]G          P[IV[N VEDOT         G 5/5
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fke klo 20.00                sivulla 487
-OL,5,G 1 Puoliaika/lopputulos
-OL,6,G    Olympiakos - A.E.K.
-OL,7,G    Ayr U - GreenockMorton
-OL,8,G    Arbroath - Inverness CT
+OL,4,Fke klo 02.00                sivulla 487
+OL,5,G 3 Otteluiden maalim{{r{t
+OL,6,G    Detroit - Toronto
+OL,7,G    Dallas - Calgary
+OL,8,G    Anaheim - Vegas
 OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,10,Fke klo 20.00
+OL,11,G 1 Puoliaika/lopputulos
+OL,12,G    Olympiakos - A.E.K.
+OL,13,G    Ayr U - GreenockMorton
+OL,14,G    Arbroath - Inverness CT
 OL,15,K
 OL,16,K
 OL,17,K

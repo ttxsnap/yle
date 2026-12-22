@@ -1,63 +1,8 @@
 DE,Yle TV1 HD
-PN,35201
-SC,0001
+PN,35200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 22.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.30 Peltsin toinen luontoET
-OL,5,GKausi 6, 2/6. Peltsi l{htee
-OL,6,Gmets{st{m{{n t{ydellist{ luontokuvaa
-OL,7,GRiisitunturin kansallispuistoon. Posion
-OL,8,GKorouomassa tulee vastaan Suomen
-OL,9,Gkorkein j{{sein{. Riitt{v{tk| voimat
-OL,10,Gyl|s asti?
-OL,11,A---------------------------------------
-OL,12,BKlo 19.00 Vihdoinkin joulu Str|ms|ss{
-OL,13,GKirjailija Nilla Kjellsdotter rakastaa
-OL,14,Gjoulua ja auttaa Elini{ ja Lenaa
-OL,15,Gkoristelemaan joulukuusen. Emma
-OL,16,GKlingenberg laulaa
-OL,17,Gsuosikkijoululaulujaan ja valmistaa
-OL,18,GMatiaksen ja Paulin kanssa kalaherkkuja
-OL,19,Gjoulup|yt{{n.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 22.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.00 Akuutti: Me ollaan
-OL,5,Belinsiirtolistalla!A(7)ET
-OL,6,GPienet kaksoset Hertta ja Helin{
-OL,7,Gsairastavat synnynn{ist{ ja
-OL,8,Gperinn|llist{ munuaistautia, jonka
-OL,9,Gainoa parantava hoito on elinsiirto. 5-
-OL,10,Gvuotias Venla Iivonen sai uuden
-OL,11,Gmunuaisen is{lt{{n Tuomolta.
-OL,12,A---------------------------------------
-OL,13,BKlo 21.36 Muisti: Juopot rotatET
-OL,14,GAlkon monopoliaikana my|s
-OL,15,Galkoholitutkimus oli voimissaan. Viinan
-OL,16,Gvaikutuksia ja alkoholismin syit{
-OL,17,Gtutkittiin Alkon tutkimuslaboratoriossa
-OL,18,Gmaailmanlaajuisesti t{rke{ss{
-OL,19,Ghankkeessa, juoppojen rottien avulla.
-OL,20,G(U)
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 22.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.05 Vigil - j{inen kuolemaA(16)
@@ -80,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

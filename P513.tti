@@ -5,6 +5,34 @@ PS,8140
 CT,8,T
 OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 1/5
 OL,2,K
+OL,3,BParvekkeella ollut sohva syttyi
+OL,4,Bpalamaan Tuirassa - poliisi tutkii
+OL,5,GTulipalosta koitui savuvahinkoja yhteen
+OL,6,Gparvekkeeseen.
+OL,7,FOulun Tuirassa syttyi palamaan sohva
+OL,8,Fparvekkeella.
+OL,9,GPelastuslaitoksen mukaan Kuivastiell{
+OL,10,Gsijaitsevan kerrostalon viidennen
+OL,11,Gkerroksen parvekkeella oli syttynyt
+OL,12,Gsohva palamaan ja aiheutti tulipalon,
+OL,13,Gjoka rajoittui yhteen parvekkeeseen.
+OL,14,FPohjois-Pohjanmaan pelastuslaitoksen
+OL,15,Fp{ivyst{v{ palomestari Mikko Heikkil{
+OL,16,Fkertoo, ett{ asunnon asukas ei
+OL,17,Floukkaantunut eik{ palo aiheuttanut
+OL,18,Fkuin savuvahinkoa.
+OL,19,G- Tilanne saatiin hallintaan nopeasti,
+OL,20,Gkertoo Heikkil{.
+OL,21,FYksi asunto k{rsi savuvahinkoja.
+OL,22,FPelastuslaitos sai h{lytyksen Tuiraan
+OL,23,Fhiukan ennen kello 21.
+OL,26,@{d@AOh
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 2/5
+OL,2,K
 OL,3,BTietomurto Fimlabin lomakepalveluun
 OL,4,Bkoskee my|s Pohteen asiakkaita -
 OL,5,Bhenkil|tietoja on vaarantunut
@@ -27,11 +55,11 @@ OL,21,Glaboratoriotutkimusten tuloksia eik{
 OL,22,Glaboratoriotietoj{rjestelmi{.
 OL,23,K
 OL,26,@lDP`Oh
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 2/5
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 3/5
 OL,2,K
 OL,3,BTeknologiayhti| Uroksen avainhenkil|it{
 OL,4,Bsyytet{{n t|rkeist{ talousrikoksista
@@ -55,11 +83,11 @@ OL,21,Fpuheenjohtajaa syytet{{n t|rke{st{
 OL,22,Fv{{rennyksest{.
 OL,23,K
 OL,26,@oDGNOh
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 3/5
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 4/5
 OL,2,K
 OL,3,BAila Savolainen sai l{{k{rilt{ puhelun,
 OL,4,Bja lasku tuli per{ss{: "R|yhke{{
@@ -83,11 +111,11 @@ OL,21,Fsummat vaihtelevat
 OL,22,Fhyvinvointialueittain 20 eurosta v{h{n
 OL,23,Fyli 70 euroon.
 OL,26,@lDLXO]mdDIO]
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
 OL,2,K
 OL,3,BKiekkofanit p|yristyiv{t liigan
 OL,4,Bjakautumisesta: "Miksi Kiekko-Espoo tai
@@ -111,31 +139,3 @@ OL,21,Fsuunnitelmien ulkopuolelle j{{v{n
 OL,22,Fseuran kannattajilta.
 OL,23,K
 OL,26,@ldHQO]mdPaO]
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
-OL,2,K
-OL,3,BKalliisiin ruokakauppoihin tullaan
-OL,4,Bhinnasta huolimatta - asiakkaat
-OL,5,Bkertovat miksi
-OL,6,GSuomen kalleimpiin kuuluvista
-OL,7,Gruokakaupoista haetaan ainakin
-OL,8,Gerikoistuotteita, mutta sijaintikin
-OL,9,Gratkaisee.
-OL,10,FSuomen kalleimpiin kuuluvien
-OL,11,Fruokakauppojen korkeita hintoja
-OL,12,Fselitt{v{t ainakin erikoistuotteiden
-OL,13,Fvalikoima ja sijainti, kertovat
-OL,14,Fkauppojen edustajat.
-OL,15,GYle selvitti ruokakauppojen hintaeroja.
-OL,16,GSelvisi, ett{ muun muassa Food Market
-OL,17,GHerkku Helsingiss{ ja K-market
-OL,18,GRukankyl{ Kuusamossa ovat esimerkkej{
-OL,19,Gkeskim{{r{ist{ kalliimmista
-OL,20,Gruokakaupoista.
-OL,21,FRuokakauppojen hintaeroja voi
-OL,22,Ftarkastella t{ss{ jutussa.
-OL,23,K
-OL,26,@ldJUOh

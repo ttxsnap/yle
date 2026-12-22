@@ -1,64 +1,39 @@
 DE,Yle TV1 HD
 PN,36001
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]AYle Teema & Fem         Ti 22.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.24 HiekkarannallaB(S)
-OL,5,G20/26. P||! Bror ja Marie leikkiv{t
-OL,6,Ghiekassa hietakirpun kanssa, joka
-OL,7,Ghypp{{ korkealle aina kun he sanovat
-OL,8,G"p||!" Mutta sitten tapahtuu jotain,
-OL,9,Gmik{ saa my|s Brorin ja Marien
-OL,10,Gponkaisemaan ilmaan.
-OL,11,A---------------------------------------
-OL,12,BKlo 19.00 Henkien valtakunta
-OL,13,G4/4 Meedio yritt{{ ajaa "Pime{n miehen"
-OL,14,Gpois Angelican asunnosta. Juontaja Anna
-OL,15,GLindmania odottaa aikamoinen yll{tys,
-OL,16,Gkun h{n kokeilee lantionpohjan
-OL,17,Gyrttih|yryhoitoa.Tarkoittaako mystinen
-OL,18,Gkokemus sit{, ett{ on hullu? Vai
-OL,19,Gvoidaanko ilmi|t selitt{{
-OL,20,Gtieteellisesti? Juontaja Anna Lindman
-OL,21,Gtutkii henkien valtakuntaa yhdess{
-OL,22,Gpsykologian professori Mats Lekanderin
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,36002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]AYle Teema & Fem         Ti 22.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.45 PianotuntiA(7)
-OL,5,GJapanilaiseen animetyyliin tehty
-OL,6,Glyhyelokuva kahdesta nuoresta ihmisest{
-OL,7,Gvuoden 1941 Helsingiss{. Pianolla
-OL,8,Gsoitettu melodia kietoo heid{n el{m{ns{
-OL,9,Gyhteen samalla kun maailma heid{n
-OL,10,Gymp{rill{{n on tullut hulluksi. (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 20.00 Makari - Sisilian
-OL,13,BmurhamysteeritA(7)
-OL,14,GKausi 4, 4/8. Kuolema keitti|ss{ 2/2.
-OL,15,GSuleima on yh{ autuaan tiet{m{t|n
-OL,16,GSaverion el{m{n isosta mullistuksesta.
-OL,17,GIlman yst{vi{ yhteiselosta Ariannan
-OL,18,Gkanssa ei tulisi mit{{n, mutta
-OL,19,Gpystyv{tk| hek{{n ihmeisiin?
+OL,4,BKlo 22.40 Toive-elokuva: Rare Exports
+OL,5,A(12)ET
+OL,6,GJalmari Helanderin vinksahtaneen
+OL,7,Ghuumorin t{ytt{m{ j{nnitysfantasia ja
+OL,8,Guusi tulkinta joulun myyteist{. T{n{
+OL,9,Gjouluna jokainen uskoo joulupukkiin. N:
+OL,10,GJorma Tommila, Tommi Korpela, Rauno
+OL,11,GJuvonen, Onni Tommila. (2010) (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 0.00 Uusi Kino: UnderdogA(7)ET
+OL,14,GKokeellinen esseemuotoinen dokumentti
+OL,15,Gkoirien ja ihmisten yhteiselosta.
+OL,16,GOhjaus Marjo Levlin (Suomi 2024)
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@tDFLqp
-PN,36003
-SC,0003
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
+SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]AYle Teema & Fem         Ti 22.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.00 Laula minulle ArjaET
@@ -81,11 +56,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,36004
-SC,0004
+PN,36003
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]AYle Teema & Fem         Ti 22.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 0.00 Uusi Kino: UnderdogA(7)ET

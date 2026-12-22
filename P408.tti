@@ -4,79 +4,79 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk  D 1/3
-OL,2,Tj5$D]G22.12. klo 17.45  selitteet s.419
-OL,3,T*/%Cklo 15    KE        TO        PE
-OL,4,GAmsterdam  +9vs SW5 +11pi  W4 +12pi SW3
-OL,5,GAteena    +15vs SE1 +12vs NE2 +13pp  S1
-OL,6,BBarcelona +13se NW1 +15se  W3 +17se  W3
-OL,7,BBelgrad    +8pi NW2  +6pp  W2  +6vs NW4
-OL,8,GBerliini   +3pi SW3  +8vs  W4  +7pp SW1
-OL,9,GBryssel    +9vs SW5 +12pi SW5 +13pi SW3
-OL,10,BBudapest   +6pi NW5  +4vs SW4  +6pp  N2
-OL,11,BBukarest   +7vs  W1  +6vs  W2  +5vs  N1
-OL,12,GDublin    +13pi  W9 +13pi SW7 +14pi SW7
-OL,13,GFrankfurt  +7pp SW4  +9pi SW5 +12pp  W3
-OL,14,BGlasgow    +9vs  W8 +11pi SW7 +11vs SW6
-OL,15,BG|teborg   +4vs  S5  +6pi  W2  +6vs  S5
-OL,16,GIstanbul  +11pi  N4 +11se  N2  +9pi NE5
-OL,17,GKiova      +5pi SE4  +6pi SE2  +3vs NE2
-OL,18,BK||penham  +5vs SW6  +8pi  W5  +6pi  S5
-OL,19,BLas Palma +20pp  N3 +19se SE5 +19se SE6
-OL,20,GLissabon  +16se NE4 +15se NE4 +15se NE3
-OL,21,GLontoo    +12pi  W5 +13pi SW4 +13pi SW4
-OL,22,BMadrid    +11pp  N1 +11se NE2 +13se NE1
-OL,23,BMalaga    +16se NE4 +14pp  E6 +15se SE3
+OL,2,Tj5$D]G22.12. klo 23.45  selitteet s.419
+OL,3,T*/%Cklo 15    TO        PE        LA
+OL,4,GAmsterdam +11pp  W4 +12pi  W4 +10pi SW6
+OL,5,GAteena    +12vs  N2 +12vk NW0 +11vs NE6
+OL,6,BBarcelona +16se  W3 +18se NW3 +16se  W0
+OL,7,BBelgrad    +6pp  W2  +6pi NW3  +5pi NW3
+OL,8,GBerliini   +8vk  W5  +7pi  S2  +9pi SW3
+OL,9,GBryssel   +12pi SW4 +12pi SW3  +9pi SW6
+OL,10,BBudapest   +4vs SW4  +6se NW2  +4se  S0
+OL,11,BBukarest   +7vs  W1  +5vs NW2  +6vs  W2
+OL,12,GDublin    +13pi SW7 +12pi  W2  +7se  W7
+OL,13,GFrankfurt +10vs SW4 +11vs SW4  +9pi SW4
+OL,14,BGlasgow   +11vs SW7  +9pi SW5  +5vk  W4
+OL,15,BG|teborg   +6pi SE1  +6vs  S5  +7vs  S8
+OL,16,GIstanbul  +11pi  N3 +11pi  N3  +9vs  N5
+OL,17,GKiova      +6pi  S2  +3vs NE2  +2pi  N4
+OL,18,BK||penham  +8vs  W6  +7pi  S4  +9pi SW7
+OL,19,BLas Palma +20se SE5 +19se SE6 +18se SE5
+OL,20,GLissabon  +15pi NE4 +15se NE2 +16se  N3
+OL,21,GLontoo    +14vs  W5 +13pi SW4  +8vs NW4
+OL,22,BMadrid    +11se NE1 +13se  E1 +13se SW0
+OL,23,BMalaga    +14se  E5 +15se  E3 +19se  W1
 PN,40802
 SC,0002
 PS,8140
 CT,8,T
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk  D 2/3
-OL,2,Tj5$D]G22.12. klo 17.45  selitteet s.419
-OL,3,T*/%Cklo 15    KE        TO        PE
-OL,4,GMallorca  +13se  N8 +14se NW2 +16se NW3
-OL,5,GMilano     +5pi  W0  +8pp SW1 +10pp  E1
-OL,6,BMoskova    +1pi  S3  -1Ls SE2  -1pi  W1
-OL,7,BNizza     +12pi SW2 +12se SW2 +15pp SW2
-OL,8,GOslo       +4vs  S4  +2pi NE2  +2vs SW1
-OL,9,GPariisi    +9vs SW3 +10pi  S3 +11vs SW2
-OL,10,BPietari    +3pi  S3  +2pi  W1  +3pi SW5
-OL,11,BPraha      +4pi  W4  +7vs  W5  +6pi NW2
-OL,12,GReykjavik  +0rs  E1  +3vs SE6  +2vs S10
-OL,13,GRiika      +5pi  W1  +3pi SE3  +3pi  N0
-OL,14,BRodos     +18piSE11 +20ppSE12 +17vk SW3
-OL,15,BRooma     +12se  N2 +11pp  N1 +13se  E0
-OL,16,GTallinna   +4vs  S1  +3pi SE2  +2pi  S3
-OL,17,GTromssa    +1pi SE5  +0pp SE3  +0Ls  S3
-OL,18,BTukholma   +3pi  S3  +4pi SE2  +4pi SW5
-OL,19,BValletta  +15se  E2 +16se  N6 +16pi NW9
-OL,20,GVarna     +12pi  S2  +8vs NW3  +6vs NW4
-OL,21,GVarsova    +5vs NW3  +3vs  S4  +5pi  N1
-OL,22,BWien       +5pi  W5  +6vs  W9  +7pi NW4
-OL,23,BZ~rich     +4vs  W2  +7vs SW4  +7pi SW1
+OL,2,Tj5$D]G22.12. klo 23.45  selitteet s.419
+OL,3,T*/%Cklo 15    TO        PE        LA
+OL,4,GMallorca  +14se NW4 +17se NW3 +17se  S1
+OL,5,GMilano     +7pp  W1 +10pp  E1  +8se SE1
+OL,6,BMoskova    +1pi  S3  -1Ls SE2  -2pi  W1
+OL,7,BNizza     +12pi SW2 +14pp SW1 +13pp  S1
+OL,8,GOslo       +2pi NE2  +3vs  S3  +4vs SW2
+OL,9,GPariisi   +10pi  S2 +12pi SW2  +9pi SW4
+OL,10,BPietari    +3pi  S3  +2pi  E0  +3vs SW4
+OL,11,BPraha      +7vk  W6  +6pi SW1  +9pi SW3
+OL,12,GReykjavik  +3vs SE6  +2pp  S8  -4pi NE1
+OL,13,GRiika      +4pi  S4  +4pi SE1  +5pi  S5
+OL,14,BRodos     +20piSE12 +17vk  S7 +15vs  S2
+OL,15,BRooma     +11pp  N2 +12pp  E1 +13se NW5
+OL,16,GTallinna   +3pi SE3  +3pi  S3  +5vs SW6
+OL,17,GTromssa    -1pp SE3  -1pi  S2  -1se SE2
+OL,18,BTukholma   +4pi SE2  +5pi  S5  +8pi SW6
+OL,19,BValletta  +16vk  N7 +16vs NW8 +14pp  N7
+OL,20,GVarna      +9vs NW3  +8pi  N4  +6pi  N5
+OL,21,GVarsova    +3vs  S5  +5pi  N2  +4pi  S3
+OL,22,BWien       +7vs  W8  +8se NW5  +4vs SE1
+OL,23,BZ~rich     +6vs  W4  +7pi SW2  +5pi  S0
 PN,40803
 SC,0003
 PS,8140
 CT,8,T
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk  D 3/3
-OL,2,Tj5$D]G22.12. klo 17.45  selitteet s.419
-OL,3,T*/%Cklo 15    KE        TO        PE
-OL,4,GBangkok   +31pi NW2 +33pp  N2 +32pp NE3
-OL,5,GBuenos Ai +28vk NE2 +27vk NE3 +24uk SE6
-OL,6,BDelhi     +22se NE1 +24se SE1 +24pi SE2
-OL,7,BGoa       +30se  W3 +29pi  W4 +29se  W4
-OL,8,GHaifa     +20pi  E6 +23pi  E7 +22se SE4
-OL,9,GHongkong  +21pp  E6 +17se  N6 +15se  N5
-OL,10,BKairo     +26pi  W1 +28pi NW1 +24pi NW2
-OL,11,BKapkaupun +21se  S8 +28se  S2 +29se  W3
-OL,12,GLos Angel +13se  S1 +15pp  W0 +16se  W2
-OL,13,GMexico Ci +25pp  N0 +18vs  E1 +14vs NE1
-OL,14,BMiami     +25uk  S6 +27uk  S6 +17pi  N5
-OL,15,BNairobi   +25uk NE5 +21uk NE6 +24vk NE5
-OL,16,GNew York  +14pi SE4 +17vs  S7  +3se  W6
-OL,17,GPeking     +0pi SE1  -6se NW5  -4se NW3
-OL,18,BRio de Ja +34se  E2 +35se  E3 +35pp  E3
-OL,19,BSingapore +28uk NE4 +30uk NE3 +28uk NE4
-OL,20,GSydney    +19vk  S5 +17vsSW11 +22uk  E4
-OL,21,GTokio     +14se NW2 +10pi  N1  +4rs NW4
-OL,22,BTunis     +14vk NE3 +15se  N4 +16pi  W6
-OL,23,BVancouver  +6pi SE2  +8vk  S4  +9pi SW4
+OL,2,Tj5$D]G22.12. klo 23.45  selitteet s.419
+OL,3,T*/%Cklo 15    TO        PE        LA
+OL,4,GBangkok   +32se NW2 +33pi NE2 +31pi NE3
+OL,5,GBuenos Ai +29pp NE2 +24vs  E8 +27se  W5
+OL,6,BDelhi     +23se  E1 +24se SE1 +24pi SE2
+OL,7,BGoa       +30se  W3 +29pi  W4 +30se  W4
+OL,8,GHaifa     +23pi  E7 +23pp SE4 +18vs NW4
+OL,9,GHongkong  +21se  E5 +17pp  N6 +15se  N6
+OL,10,BKairo     +27pi  W1 +23se  W2 +20se  W2
+OL,11,BKapkaupun +28se SE2 +30se  W3 +19pp NW5
+OL,12,GLos Angel +14se  S1 +15pi  W0 +16pi  W2
+OL,13,GMexico Ci +24pp NE0 +21pi NE1 +15vs  N1
+OL,14,BMiami     +26uk  S5 +27uk  S6 +16pp  N5
+OL,15,BNairobi   +23uk NE6 +23uk NE5 +23uk  E5
+OL,16,GNew York  +14pi SE5 +17vs  S8  +3se  W6
+OL,17,GPeking     -1pi SE1  -6se NW5  -4se SW2
+OL,18,BRio de Ja +33se SE4 +35pp SE3 +36se  E2
+OL,19,BSingapore +27uk NE2 +29uk  E3 +28uk NE4
+OL,20,GSydney    +18vs SW6 +18vs S11 +23vs  E4
+OL,21,GTokio     +14se NW3  +8vs  N2  +4rs NW3
+OL,22,BTunis     +15se NW4 +17pi  W7 +17se NW4
+OL,23,BVancouver  +5vs SE2  +8pp  S3  +9pi  S5

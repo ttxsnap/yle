@@ -1,76 +1,19 @@
 DE,Yle TV1 HD
-PN,30101
+PN,30100
 SC,0000
 PS,8140
-CT,8,T
 OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Tiistai 22.12.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{BA
-OL,5, 17.00GYle Uutiset 17.00ETBA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,7, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,8, 17.54GAnna laulu lahjaksi: AvaruusET
-OL,9,      C>351
-OL,10, 18.00GYle Uutiset 18.00ETFA
-OL,11, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,12, 18.30GPeltsin toinen luontoETBAC>352
-OL,13, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,14,      C>352
-OL,15, 20.00GAkuutti: Me ollaan
-OL,16,      Gelinsiirtolistalla!G(7)ETBAC>352
-OL,17, 20.29GYle Uutiset 20.30ETFA
-OL,18, 20.55GUrheiluruutuFA
-OL,19, 21.00GA-studioETFAC>356
-OL,20, 21.36GMuisti: Juopot rotatETC>352
-OL,21, 23.05GEfter NioBAC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Tiistai 22.12.
-OL,3,Q#########^S############################
-OL,4, 16.50GNovosti YleBA
-OL,5, 16.55GYle Uutiset viittomakielell{BA
-OL,6, 17.00GYle Uutiset 17.00ETBA
-OL,7, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,8, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,9, 17.54GAnna laulu lahjaksi: AvaruusET
-OL,10,      C>351
-OL,11, 18.00GYle Uutiset 18.00ETFA
-OL,12, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,13, 18.30GPeltsin toinen luontoETBAC>352
-OL,14, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,15,      C>352
-OL,16, 20.00GAkuutti: Me ollaan
-OL,17,      Gelinsiirtolistalla!G(7)ETBAC>352
-OL,18, 20.29GYle Uutiset 20.30ETFA
-OL,19, 20.55GUrheiluruutuFA
-OL,20, 21.00GA-studioETFAC>356
-OL,21, 21.36GMuisti: Juopot rotatETC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30103
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Tiistai 22.12.
-OL,3,Q#########^S############################
-OL,4, 20.00GAkuutti: Me ollaan
-OL,5,      Gelinsiirtolistalla!G(7)ETBAC>352
-OL,6, 20.29GYle Uutiset 20.30ETFA
-OL,7, 20.55GUrheiluruutuFA
-OL,8, 21.00GA-studioETFAC>356
-OL,9, 21.36GMuisti: Juopot rotatETC>352
-OL,10, 22.05GVigil - j{inen kuolemaG(16)BA
-OL,11,      C>352
-OL,12, 23.05GEfter NioBAC>352
+OL,4, 22.05GVigil - j{inen kuolemaG(16)BA
+OL,5,      C>352
+OL,6, 23.05GEfter NioBAC>352
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -80,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

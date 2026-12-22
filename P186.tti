@@ -3,15 +3,15 @@ PN,18601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 1/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, 00          78,59 GBP  3 C+0,42  F-1,52
-OL,6, ABEGEMBFI2  23,44 USD 21 C+0,21G      -
-OL,7, ABEMSGDCBI  10,54 EUR 21 C+0,06  F-1,04
-OL,8, ABREMCBI    15,56 EUR 21 C+0,10  F-1,36
-OL,9, ABREMLCDFD  12,64 EUR 21 C+0,09G      -
+OL,6, ABEGEMBFI2  23,44 USD 22 C+0,03G      -
+OL,7, ABEMSGDCBI  10,54 EUR 22 C+0,00  F-1,09
+OL,8, ABREMCBI    15,56 EUR 22 C+0,00  F-1,40
+OL,9, ABREMLCDFD  12,64 EUR 22 C+0,05G      -
 OL,10, ACMACF1     1,26T EUR 30 F-0,60  F-2,56
 OL,11, ACMECIG1    1,15T EUR 21 C+0,04  C+3,81
 OL,12, ACMEUHY1    1,23T EUR 21 C+0,15  C+5,02
@@ -30,7 +30,7 @@ PN,18602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 2/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 3/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 4/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -105,55 +105,55 @@ OL,18, ALGBESGS    1,05T SEK 21 F-0,05  F-0,16
 OL,19, ALXKORSALB  50,29 EUR 18 C+0,16G      -
 OL,20, ALXKORSALI  50,31 EUR 18 C+0,18G      -
 OL,21, ALXKORSALP  50,30 EUR 18 C+0,18G      -
-OL,22, BNYEFUSHYW   0,64 EUR 18 C+0,25G      -
-OL,23, BNYGLSDHYW   1,33 EUR 18 C+0,11G      -
+OL,22, BNYEFUSHYW   0,64 EUR 21 C+0,17G      -
+OL,23, BNYGLSDHYW   1,33 EUR 21 C+0,10G      -
 PN,18605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 5/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, BNYMUSCIFW   0,99 EUR 18 C+0,08G      -
-OL,6, BNYRHOECBW   1,02 EUR 21 C+0,03G      -
+OL,5, BNYMUSCIFW   0,99 EUR 21 C+0,06G      -
+OL,6, BNYRHOECBW   1,02 EUR 22 F-0,10G      -
 OL,7, CARCSHPF    1,31T EUR 10 F-0,19  C+2,87
 OL,8, CARPFSCA   121,01 EUR 12 C+0,05  C+0,46
-OL,9, CLITRABONI   9,77 EUR 21 C+0,09  F-1,57
-OL,10, DANEDHCEWH  13,62 EUR 21 C+0,59  F-1,16
-OL,11, DANGHYBEWH  13,24 EUR 21 C+0,68  F-0,30
-OL,12, DANIEHIGYK   2,08 EUR 21 C+0,11  F-0,50
-OL,13, DANIEHIGYT   1,00 EUR 21 C+0,11  F-3,53
+OL,9, CLITRABONI   9,76 EUR 22 F-0,05  F-1,59
+OL,10, DANEDHCEWH  13,55 EUR 22 F-0,51  F-1,67
+OL,11, DANGHYBEWH  13,18 EUR 22 F-0,45  F-0,75
+OL,12, DANIEHIGYK   2,09 EUR 22 C+0,27  F-0,23
+OL,13, DANIEHIGYT   1,01 EUR 22 C+0,27  F-3,26
 OL,14, DANIEMDEBK   3,13 EUR 21 C+0,28  F-1,69
 OL,15, DANIEMDEBT   1,20 EUR 21 C+0,28  F-4,66
-OL,16, DANIEUCOA   10,17 EUR 18 C+0,07  F-0,34
-OL,17, DANIEUCOBW  10,78 EUR 18 C+0,07  C+0,20
-OL,18, DANIEUCOWA  10,07 EUR 18 C+0,07  F-0,03
+OL,16, DANIEUCOA   10,17 EUR 21 F-0,03  F-0,37
+OL,17, DANIEUCOBW  10,77 EUR 21 F-0,03  C+0,18
+OL,18, DANIEUCOWA  10,07 EUR 21 F-0,03  F-0,06
 OL,19, DANIEUGBIK   1,57 EUR 21 F-0,16  F-0,54
-OL,20, DANIEUYRIK   0,36 EUR 21 F-0,01  C+0,04
-OL,21, DANIEUYRIT   0,14 EUR 21 F-0,01  F-2,97
-OL,22, DANIKKORK    1,99 EUR 21 C+0,08  F-0,33
-OL,23, DANIKKORT    0,80 EUR 21 C+0,08  F-3,35
+OL,20, DANIEUYRIK   0,36 EUR 22 F-0,10  F-0,06
+OL,21, DANIEUYRIT   0,14 EUR 22 F-0,10  F-3,07
+OL,22, DANIKKORK    1,99 EUR 22 F-0,15  F-0,48
+OL,23, DANIKKORT    0,80 EUR 22 F-0,15  F-3,49
 PN,18606
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 6/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, DANINEUTRK  36,48 EUR 21 C+0,02  C+2,46
-OL,6, DANINEUTRT  17,97 EUR 21 C+0,02  F-0,62
-OL,7, DANIOBLIK    0,35 EUR 21 F-0,17  F-0,14
-OL,8, DANIOBLIT    0,13 EUR 21 F-0,17  F-2,14
-OL,9, DANIYKOPK    1,62 EUR 21 C+0,02  C+2,18
-OL,10, DANIYKOPT    1,03 EUR 21 C+0,02  C+0,14
+OL,5, DANINEUTRK  36,39 EUR 22 F-0,24  C+2,21
+OL,6, DANINEUTRT  17,92 EUR 22 F-0,24  F-0,86
+OL,7, DANIOBLIK    0,35 EUR 22 F-0,31  F-0,45
+OL,8, DANIOBLIT    0,13 EUR 22 F-0,31  F-2,44
+OL,9, DANIYKOPK    1,62 EUR 22  G0,00  C+2,17
+OL,10, DANIYKOPT    1,03 EUR 22  G0,00  C+0,13
 OL,11, DANIYKORK   35,00 EUR 21 C+0,02  C+2,42
 OL,12, DANIYKORT   18,09 EUR 21 C+0,02  C+0,38
 OL,13, DANSEMDHCG   1,10 EUR 21 C+0,28  F-1,31
 OL,14, DANSKEKKME  10,88 EUR 10 F-0,27  C+7,09
 OL,15, DANSKEKKMG  12,26 EUR 10 F-0,33  C+7,17
-OL,16, DANSKEPYLH  12,89 EUR 21 C+0,08  C+1,98
+OL,16, DANSKEPYLH  12,88 EUR 22 F-0,08  C+1,90
 OL,17, DNBHYA     137,08 EUR 21 C+0,04  C+3,85
 OL,18, ELVTARGIA    0,10 EUR 21 C+0,06  F-0,51
 OL,19, EQEMCOBO1K 164,28 EUR 21 C+0,03  F-1,85
@@ -165,7 +165,7 @@ PN,18607
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 7/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18608
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 8/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -219,7 +219,7 @@ PN,18609
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G 9/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -246,7 +246,7 @@ PN,18610
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G10/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -273,7 +273,7 @@ PN,18611
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G11/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -289,18 +289,18 @@ OL,13, ICEEFLOATA  69,04 EUR 21 C+0,02  F-0,83
 OL,14, ICEEFLOATB 131,26 EUR 21 C+0,02  C+2,23
 OL,15, ICEEIGRBIA  81,76 EUR 21 F-0,09  C+0,32
 OL,16, ICEEIGRBIB 154,28 EUR 21 F-0,09  C+0,32
-OL,17, INVEMALODE  12,36 EUR 21 C+0,07G      -
-OL,18, INVEMALODS  11,90 USD 21 F-0,01G      -
+OL,17, INVEMALODE  12,37 EUR 22 C+0,07G      -
+OL,18, INVEMALODS  11,90 USD 22 C+0,00G      -
 OL,19, INVETACLOA  21,26 EUR 21 C+0,03G      -
-OL,20, INVGLHIYFC  28,77 USD 21 C+0,28G      -
-OL,21, INVGLHIYFE  24,54 EUR 21 C+0,29G      -
-OL,22, INVGLIGCBH  10,26 EUR 21 C+0,05G      -
-OL,23, INVGLIGCBS  13,12 USD 21 C+0,06G      -
+OL,20, INVGLHIYFC  28,80 USD 22 C+0,10G      -
+OL,21, INVGLHIYFE  24,56 EUR 22 C+0,08G      -
+OL,22, INVGLIGCBH  10,25 EUR 22 F-0,09G      -
+OL,23, INVGLIGCBS  13,11 USD 22 F-0,08G      -
 PN,18612
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G12/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -313,7 +313,7 @@ OL,10, ISHYCORBO    5,62 EUR 21 C+0,15  F-1,63
 OL,11, ISHYCORPBE   6,22 EUR 21 C+0,08  C+0,74
 OL,12, ISHYCORPOE   5,76 EUR 21 C+0,07  F-0,94
 OL,13, ISJPMEMBOE   5,06 EUR 21 C+0,04  F-3,35
-OL,14, JBAIE       13,98 EUR 21 C+0,22  C+0,36
+OL,14, JBAIE       13,97 EUR 22 F-0,07  C+0,29
 OL,15, JFELIQRAAE 115,15 EUR 21 C+0,02  C+1,94
 OL,16, JFEMIGBAEH  93,42 EUR 21 C+0,00  F-3,50
 OL,17, JFEMIGBAIE  54,30 EUR 21 C+0,00  F-8,03
@@ -327,7 +327,7 @@ PN,18613
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G13/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -354,7 +354,7 @@ PN,18614
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G14/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -381,7 +381,7 @@ PN,18615
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G15/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -408,7 +408,7 @@ PN,18616
 SC,0016
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G16/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -435,7 +435,7 @@ PN,18617
 SC,0017
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G17/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -456,30 +456,30 @@ OL,18, JPMTEMAUSD 162,91 USD 21 C+1,00  C+5,12
 OL,19, JPUSDCORPD  73,50 USD  3 C+0,28  F-6,72
 OL,20, JPUSDOLIA  16,83T USD  3 C+0,22  C+3,55
 OL,21, JPUSDUBOAU 127,58 USD 21 F-0,10  C+1,10
-OL,22, LTVAIKUKA   10,87 EUR 18 C+0,09  C+0,98
+OL,22, LTVAIKUKA   10,86 EUR 21 F-0,06  C+1,06
 OL,23, MACSEMLCBI  11,75 EUR 16 C+0,91 C+10,57
 PN,18618
 SC,0018
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G18/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, MACSEMLCBS  11,73 EUR 16 C+0,00G      -
-OL,6, MADNOHYA   135,07 EUR 17 F-0,04  C+2,36
-OL,7, MADNOHYB   138,36 EUR 17 F-0,04  C+2,67
-OL,8, MANDEHIGYD   0,82 EUR 21 C+0,11  F-3,20
-OL,9, MANDEHIGYG   1,12 EUR 21 C+0,11  F-0,19
+OL,6, MADNOHYA   135,14 EUR 18 C+0,05  C+2,35
+OL,7, MADNOHYB   138,43 EUR 18 C+0,05  C+2,66
+OL,8, MANDEHIGYD   0,83 EUR 22 C+0,27  F-2,94
+OL,9, MANDEHIGYG   1,12 EUR 22 C+0,27  C+0,08
 OL,10, MANDEMDEBW   0,86 EUR 21 C+0,28  F-4,35
 OL,11, MANDEUGBID   0,77 EUR 21 F-0,16  F-2,48
 OL,12, MANDEUGBIG   0,96 EUR 21 F-0,16  F-0,58
-OL,13, MANDEUYRID   0,78 EUR 21 F-0,01  F-2,71
-OL,14, MANDEUYRIG   1,05 EUR 21  G0,00  C+0,32
-OL,15, MANDNEUTRD   0,90 EUR 21 C+0,02  F-0,01
-OL,16, MANDNEUTRG   1,19 EUR 21 C+0,02  C+2,87
-OL,17, MANEUHYTRA 103,95 EUR 17 F-0,06G      -
-OL,18, MLFITRI2   117,72 EUR 17 F-0,32  C+1,11
+OL,13, MANDEUYRID   0,78 EUR 22 F-0,10  F-2,81
+OL,14, MANDEUYRIG   1,05 EUR 22 F-0,10  C+0,22
+OL,15, MANDNEUTRD   0,90 EUR 22 F-0,24  F-0,25
+OL,16, MANDNEUTRG   1,19 EUR 22 F-0,24  C+2,62
+OL,17, MANEUHYTRA 104,02 EUR 18 C+0,06G      -
+OL,18, MLFITRI2   117,82 EUR 18 C+0,08  C+1,14
 OL,19, MSINFECBFZ  48,68 EUR 21 F-0,02G      -
 OL,20, MSINFEHYFZ  72,58 EUR 21 C+0,14G      -
 OL,21, MSINFEMDFZ  16,70 USD 21 C+0,18G      -
@@ -489,7 +489,7 @@ PN,18619
 SC,0019
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G19/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -516,7 +516,7 @@ PN,18620
 SC,0020
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G20/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -543,7 +543,7 @@ PN,18621
 SC,0021
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G21/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -570,7 +570,7 @@ PN,18622
 SC,0022
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G22/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -597,7 +597,7 @@ PN,18623
 SC,0023
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G23/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -624,7 +624,7 @@ PN,18624
 SC,0024
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G24/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -651,7 +651,7 @@ PN,18625
 SC,0025
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G25/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -660,7 +660,7 @@ OL,6, NSAASTKORT  11,70 EUR 21  G0,00  F-2,97
 OL,7, NSTRAKOR   139,20 SEK 21 F-0,01  F-0,13
 OL,8, NSVEINKORK 122,36 EUR 21 C+0,19  F-1,18
 OL,9, NSVEINKORT 105,96 EUR 21 C+0,19  F-3,63
-OL,10, NSVEREALIK  15,44 EUR 21 C+0,08  F-0,54
+OL,10, NSVEREALIK  15,43 EUR 22 F-0,08  F-0,90
 OL,11, NYRLAINPLK  29,91 EUR 21 C+0,21  F-2,04
 OL,12, NYRLAINPLT  15,51 EUR 21 C+0,21  F-4,99
 OL,13, OPEMDHACA  195,61 EUR 21 C+0,10  F-2,83
@@ -678,7 +678,7 @@ PN,18626
 SC,0026
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G26/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -705,7 +705,7 @@ PN,18627
 SC,0027
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G27/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -718,13 +718,13 @@ OL,10, PAYGLIGBFE  10,21 EUR 21 F-0,04G      -
 OL,11, PREMDEUIFI  11,64 EUR 17 C+0,00G      -
 OL,12, PRGLOBHYFI  37,87 USD  7 C+0,00G      -
 OL,13, PRHGCAPSFI  11,18 EUR 17 C+0,00G      -
-OL,14, SAMPOBLIK   36,23 EUR 21 F-0,17  F-0,12
-OL,15, SAMPOBLIT   13,90 EUR 21 F-0,17  F-2,12
-OL,16, SAMPOKKORW   1,14 EUR 21 C+0,09  C+0,10
-OL,17, SAMPOOBLID   1,00 EUR 21 F-0,17  F-1,97
-OL,18, SAMPOOBLIW   0,95 EUR 21 F-0,17  F-0,03
-OL,19, SAMPOOBLW    0,97 EUR 21 F-0,17  C+0,04
-OL,20, SAMPOYKOPG   1,17 EUR 21 C+0,02  C+2,30
+OL,14, SAMPOBLIK   36,12 EUR 22 F-0,32  F-0,43
+OL,15, SAMPOBLIT   13,86 EUR 22 F-0,32  F-2,43
+OL,16, SAMPOKKORW   1,14 EUR 22 F-0,15  F-0,05
+OL,17, SAMPOOBLID   0,99 EUR 22 F-0,31  F-2,28
+OL,18, SAMPOOBLIW   0,95 EUR 22 F-0,32  F-0,34
+OL,19, SAMPOOBLW    0,96 EUR 22 F-0,31  F-0,28
+OL,20, SAMPOYKOPG   1,17 EUR 22  G0,00  C+2,30
 OL,21, SAMPOYKOR1   1,02 EUR 21 C+0,02G      -
 OL,22, SAMPOYKOR2   1,00 EUR 21 C+0,02G      -
 OL,23, SAMPOYKOR3   1,02 EUR 21 C+0,02G      -
@@ -732,7 +732,7 @@ PN,18628
 SC,0028
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G28/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -742,13 +742,13 @@ OL,7, SEBCORBIG    1,80 EUR 21 C+0,00  C+0,17
 OL,8, SEBESRHNWC 136,03 EUR 21 C+0,02  C+2,02
 OL,9, SEBEURBDC  164,54 EUR 21 F-0,16  F-0,73
 OL,10, SEBEUROSHO 130,34 EUR 21 C+0,01  C+1,87
-OL,11, SELEUCBIA   20,42 EUR 21 F-0,06  C+0,28
-OL,12, SELEUCBIB    7,18 EUR 21 F-0,07  F-2,77
-OL,13, SELEUROBLA   3,75 EUR 21 F-0,16  F-0,50
-OL,14, SELEUROBLB   1,40 EUR 21 F-0,14  F-3,71
-OL,15, SELIGRAHAA   2,77 EUR 21 C+0,02  C+2,15
-OL,16, SELIGRAHAB   1,00 EUR 21 C+0,02  F-0,91
-OL,17, SELLTEHYA   11,69 EUR 18 C+0,09  C+0,27
+OL,11, SELEUCBIA   20,40 EUR 22 F-0,10  C+0,23
+OL,12, SELEUCBIB    7,18 EUR 22 F-0,10  F-2,82
+OL,13, SELEUROBLA   3,74 EUR 22 F-0,29  F-0,72
+OL,14, SELEUROBLB   1,40 EUR 22 F-0,29  F-3,92
+OL,15, SELIGRAHAA   2,77 EUR 22 C+0,02  C+2,15
+OL,16, SELIGRAHAB   1,00 EUR 22 C+0,02  F-0,91
+OL,17, SELLTEHYA   11,70 EUR 21 C+0,07  C+0,38
 OL,18, SEUROA      33,59 EUR 21 F-0,19  F-0,58
 OL,19, SEUROF      10,28 EUR 21 F-0,19  F-0,33
 OL,20, SHIGHYEA    21,89 EUR 21 C+0,00  C+1,48
@@ -759,13 +759,13 @@ PN,18629
 SC,0029
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G29/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, SKORKOAK    14,33 EUR 21 C+0,00  C+1,18
 OL,6, SKORKOAT     8,97 EUR 21 C+0,00  F-0,35
-OL,7, SLIEUROCBD  19,97 EUR 21 C+0,02  C+0,00
+OL,7, SLIEUROCBD  19,96 EUR 22 F-0,08  F-0,03
 OL,8, SLYHKORA    27,01 EUR 21 C+0,02  C+2,25
 OL,9, SLYHKORF    10,81 EUR 21 C+0,02  C+2,41
 OL,10, SPHYIELDA   46,35 EUR 21 C+0,11  F-1,27
@@ -786,7 +786,7 @@ PN,18630
 SC,0030
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G30/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -796,28 +796,28 @@ OL,7, SPYRLAINAB  91,02 EUR 21 F-0,08  C+0,42
 OL,8, STRGLOCBA  103,12 EUR 21 F-0,02  F-0,96
 OL,9, SYRLAINA    15,29 EUR 21 F-0,04  C+0,76
 OL,10, SYRLAINF    10,87 EUR 21 F-0,04  C+1,01
-OL,11, TA2010BFH   15,41 EUR 18 C+0,12  C+1,56
+OL,11, TA2010BFH   15,40 EUR 21 F-0,09  C+1,32
 OL,12, TAALHYA     94,32 EUR 21 C+0,06  F-0,60
 OL,13, TAALHYB    152,43 EUR 21 C+0,06  C+2,47
 OL,14, TAALHYX      1,14 EUR 21 C+0,07  C+2,73
-OL,15, TAESGBON4A   7,99 EUR 18 C+0,10  F-0,09
-OL,16, TAESGBONA    7,93 EUR 18 C+0,10  F-0,31
-OL,17, TAESGCBO4A  11,06 EUR 18 C+0,08  C+1,28
-OL,18, TAESGCBOA   10,92 EUR 18 C+0,08  C+0,83
-OL,19, TAP2010     22,14 EUR 18 C+0,13  C+4,70
-OL,20, TAPEMDA     12,97 EUR 18 C+0,21  C+3,10
-OL,21, TAPLYHKOR   16,27 EUR 18 C+0,02  C+2,24
-OL,22, TAPPITKOR   17,61 EUR 18 C+0,07  F-0,39
-OL,23, TAPPYKA     15,85 EUR 18 C+0,06  C+2,74
+OL,15, TAESGBON4A   7,95 EUR 21 F-0,49  C+0,35
+OL,16, TAESGBONA    7,89 EUR 21 F-0,49  C+0,11
+OL,17, TAESGCBO4A  11,06 EUR 21 F-0,01  C+1,34
+OL,18, TAESGCBOA   10,92 EUR 21 F-0,02  C+0,88
+OL,19, TAP2010     22,12 EUR 21 F-0,10  C+4,44
+OL,20, TAPEMDA     12,96 EUR 21 F-0,10  C+2,77
+OL,21, TAPLYHKOR   16,27 EUR 21 C+0,01  C+2,25
+OL,22, TAPPITKOR   17,58 EUR 21 F-0,19  F-0,24
+OL,23, TAPPYKA     15,85 EUR 21 F-0,01  C+2,73
 PN,18631
 SC,0031
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G31/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, TAPYRIKOR   16,81 EUR 18 C+0,11  C+0,55
+OL,5, TAPYRIKOR   16,81 EUR 21 F-0,04  C+0,64
 OL,6, TITALIKKO1 101,49 EUR 21 C+0,02  C+1,46
 OL,7, TITKORK1   112,43 EUR 21 C+0,03  F-0,60
 OL,8, TITKORKN   101,16 EUR 31 C+0,00G      -
@@ -840,7 +840,7 @@ PN,18632
 SC,0032
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 22.12. 17:40
+OL,1,D]GRahastojen arvot 22.12. 20:40
 OL,2,D]FKorkorahastot                  G32/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

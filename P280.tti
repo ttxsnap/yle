@@ -1,22 +1,50 @@
 DE,Yle TV1 HD
-PN,28000
-SC,0000
+PN,28001
+SC,0001
 PS,8140
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A22.12.  1/1
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A22.12.D 1/2
 OL,2,K
-OL,3, Davos          - Biel           G20.45
-OL,4,K
-OL,5, Ajoie          - Rapperswil     G20.45
-OL,6,K
-OL,7, Kloten         - ZSC Lions      G20.45
+OL,3, Davos          - Biel         B    4-2
+OL,4,FEgli          22FVermin        25
+OL,5,FZadina        44FAndersson     29
+OL,6,FWaidacher     55
+OL,7,FCorvi         59
 OL,8,K
-OL,9, Lugano         - Ambri-P.       G20.45
-OL,10,K
-OL,11, Zug            - Bern           G20.45
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,9, Ajoie          - Rapperswil   B vl 5-4
+OL,10,FBrown         25FHerzog        19
+OL,11,B(Turkulainen)   FLeipsic       20
+OL,12,FBrown         28FLammer        29
+OL,13,B(Tanus)         FHofer         36
+OL,14,FCavalleri     28
+OL,15,BJ Honka       34
+OL,16,ETanus         65
+OL,17,K
+OL,18, Kloten         - ZSC Lions    B    1-4
+OL,19,FGignac        18FGrant         32
+OL,20,                 FKnak          34
+OL,21,                 FMalgin        51
+OL,22,                 FGruber        53
+OL,23,K
+PN,28002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A22.12.D 2/2
+OL,2,K
+OL,3, Lugano         - Ambri-P.     B vl 3-4
+OL,4,FFazzini        1FKodytek       23
+OL,5,B(Thomson)       FM~ller        27
+OL,6,FZanetti        6FPestoni       49
+OL,7,B(Thomson)       ESchnarr       65
+OL,8,FThurkauf      43
+OL,9,K
+OL,10, Zug            - Bern         B    5-1
+OL,11,FPetrovic       1FRohrbach      47
+OL,12,FRohrer         4
+OL,13,FLeuenberger   18
+OL,14,FEgli          31
+OL,15,FKubalik       45
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

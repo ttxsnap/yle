@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,77801
-SC,0001
+PN,77800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,A]GRadio   G]                     D 1/2
+OL,1,A]GRadio   G]                     D  1/1
 OL,2,A]GX3M     G]D    Tisdag 22.12.
 OL,3,Q#########^W############################
-OL,4, 13.00GX3M Eftermiddag Remix
-OL,5, 17.00GSupernova
-OL,6, 18.00GX3M Nonstop
-OL,7, 19.00GX3M Dag
-OL,8, 21.00GX3M Metall
-OL,9, 22.00GYle Vega
-OL,10,K
-OL,11,     B  Onsdag 23.12.B
-OL,12, 00.00GNattklassiskt
-OL,13, 06.00GX3M Nonstop
-OL,14, 07.00GX3M Morgon
-OL,15, 11.00GX3M Dag
-OL,16, 13.00GX3M Eftermiddag Remix
-OL,17, 17.00GSupernova
-OL,18, 18.00GX3M Nonstop
-OL,19, 19.00GX3M Dag
-OL,20, 21.00GYle Sportens NHL-podd
-OL,21, 21.30GX3M Nonstop
-OL,22, 22.00GYle Vega
-OL,23,G]D    Nyheter 700
-PN,77802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]GRadio   G]                     D 2/2
-OL,2,A]GX3M     G]D    Onsdag 23.12.
-OL,3,Q#########^W############################
-OL,4, 00.00GNattklassiskt
-OL,5, 06.00GX3M Nonstop
-OL,6, 07.00GX3M Morgon Remix
-OL,7, 19.00GX3M DagBA
-OL,8, 21.00GYle Sportens NHL-poddBA
-OL,9, 21.30GX3M Nonstop
-OL,10, 22.00GYle Vega
-OL,11, 00.00GNattklassiskt
-OL,12, 06.00GX3M Nonstop
-OL,13, 07.00GX3M Morgon Remix
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4, 22.00GYle Vega
+OL,5,K
+OL,6,     B  Onsdag 23.12.B
+OL,7, 00.00GNattklassiskt
+OL,8, 06.00GX3M Nonstop
+OL,9, 07.00GX3M Morgon
+OL,10, 11.00GX3M Dag
+OL,11, 13.00GX3M Eftermiddag Remix
+OL,12, 17.00GSupernova
+OL,13, 18.00GX3M Nonstop
+OL,14, 19.00GX3M Dag
+OL,15, 21.00GYle Sportens NHL-podd
+OL,16, 21.30GX3M Nonstop
+OL,17, 22.00GYle Vega
 OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,19,     B  Torsdag 24.12.B
+OL,20, 00.00GNattklassiskt
+OL,21, 06.00GX3M Nonstop
+OL,22, 07.00GX3M Morgon Remix
 OL,23,G]D    Nyheter 700
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

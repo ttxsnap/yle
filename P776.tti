@@ -1,64 +1,39 @@
 DE,Yle TV1 HD
 PN,77601
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.24 SandstrandenB(S)ET
-OL,5,GB|h! Bror och Marie leker i sanden med
-OL,6,Gen sandloppa som hoppar h|gt varje g}ng
-OL,7,Gde s{ger "b|h!". Men s} h{nder n}got
-OL,8,Gsom f}r {ven Bror och Marie att hoppa
-OL,9,Gh|gt.
-OL,10,A---------------------------------------
-OL,11,BKl. 19.00 Andarnas rikeET
-OL,12,G4/4. Ett medium f|rs|ker driva ut
-OL,13,G"M|rkermannen" ur Angelicas bostad. F|r
-OL,14,Gprogramledaren Anna Lindman v{ntar en
-OL,15,Grej{l |verraskning, n{r hon ska prova
-OL,16,Gp} att basta snippan. [r man galen om
-OL,17,Gman har en andlig upplevelse, eller kan
-OL,18,Gfenomenen f|rklaras av vetenskapen?
-OL,19,GAnna utforskar Andarnas rike
-OL,20,Gtillsammans med psykologiprofessor Mats
-OL,21,GLekander. (R)
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 19.45 PianolektionA(7)ET
-OL,5,GI animationskortfilmen Pianolektion
-OL,6,Gfl{tas tv} unga liv samman av melodin
-OL,7,Gfr}n ett piano medan v{rlden blir galen
-OL,8,Grunt dem under andra v{rldskriget.
-OL,9,GPianolektion {r i stil av japansk
-OL,10,Ganime. (R)
+OL,4,BKl. 22.40 \nskefilm: Rare ExportsA(12)
+OL,5,GSp{nningsfantasy sp{ckad med Jalmari
+OL,6,GHelanders kn{ppa humor och en ny
+OL,7,Gtolkning av julmyterna. Den h{r julen
+OL,8,Gtror varenda kotte p} julgubben. S:
+OL,9,GJorma Tommila, Tommi Korpela, Rauno
+OL,10,GJuvonen och Onni Tommila. (2010) (R)
 OL,11,A---------------------------------------
-OL,12,BKl. 20.00 Makari - Sicilianska
-OL,13,BmordmysterierA(7)
-OL,14,GS{song 4, 4/8. D|den i k|ket 2/2.
-OL,15,GSuleima {r lyckligt ovetande om den
-OL,16,Gstora omv{lvningen i Saverios liv. Utan
-OL,17,Gv{nner skulle samlivet med Arianna inte
-OL,18,Gfungera alls, men kan ens de utr{tta
-OL,19,Gmirakel?
+OL,12,BKl. 0.00 Ny film: UnderdogA(7)
+OL,13,GEn experimentell dokument{r i
+OL,14,Gess{format om hundars och m{nniskors
+OL,15,Gliv ihop. Regi: Marjo Levlin (Finland
+OL,16,G2024)
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@tDFLqp
-PN,77603
-SC,0003
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,77602
+SC,0001
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 21.00 Sjung f|r mig Arja!
@@ -81,11 +56,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77604
-SC,0004
+PN,77603
+SC,0002
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 0.00 Ny film: UnderdogA(7)

@@ -1,92 +1,8 @@
 DE,Yle TV1 HD
-PN,34801
-SC,0001
+PN,34800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Sj5$Q]CYle Radio Suomi         Ti 22.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.09 Radio Suomen Alkuilta - Anna
-OL,5,BKer{nen
-OL,6,GKahden tunnin suorassa l{hetyksess{
-OL,7,Gnautitaan monipuolisesta musiikista,
-OL,8,Gajankohtaisista liikennetiedoista ja
-OL,9,Gp{iv{n puheenaiheista rennolla
-OL,10,Gotteella. Hypp{{ mukaan miss{ ja
-OL,11,Gmilloin vain - autossa, kotona tai
-OL,12,Gty|paikalla. L{het{ viesti studioon
-OL,13,GWhatsAppilla numeroon 040 1455 666.
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,26,@sDGNOh
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Sj5$Q]CYle Radio Suomi         Ti 22.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.07 Radio Suomen Alkuilta - Anna
-OL,5,BKer{nen
-OL,6,GKahden tunnin suorassa l{hetyksess{
-OL,7,Gnautitaan monipuolisesta musiikista,
-OL,8,Gajankohtaisista liikennetiedoista ja
-OL,9,Gp{iv{n puheenaiheista rennolla
-OL,10,Gotteella. Hypp{{ mukaan miss{ ja
-OL,11,Gmilloin vain - autossa, kotona tai
-OL,12,Gty|paikalla. L{het{ viesti studioon
-OL,13,GWhatsAppilla numeroon 040 1455 666.
-OL,14,A---------------------------------------
-OL,15,BKlo 18.02 Ihmisten ilta
-OL,16,GJouluruokailta. Jouluruokaperinteet
-OL,17,Gel{v{t murrosta. Kuka sanoo, mit{
-OL,18,Gjoulup|yd{ss{ pit{{ tai saa olla?
-OL,19,GVieraina anarkistimartta Wilma
-OL,20,GSchlizewski ja kokki Sami Garam.
-OL,21,GJuontajina Miia Krause ja Hanna Kataja-
-OL,22,GRahko.
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,26,@sDGNOh
-PN,34803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Sj5$Q]CYle Radio Suomi         Ti 22.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.55 Ihmisten ilta
-OL,5,GIhmisten illassa sukelletaan
-OL,6,Gihmissuhteiden sy|vereihin ja puhutaan
-OL,7,Gihmisten v{listen suhteiden
-OL,8,Gmerkityksest{ el{m{lle ja
-OL,9,Ghyvinvoinnille.
-OL,10,A---------------------------------------
-OL,11,BKlo 19.02 Ihmisten ilta
-OL,12,GIhmisten illassa sukelletaan
-OL,13,Gihmissuhteiden sy|vereihin ja puhutaan
-OL,14,Gihmisten v{listen suhteiden
-OL,15,Gmerkityksest{ el{m{lle ja
-OL,16,Ghyvinvoinnille. Juontajina ovat Hanna
-OL,17,GKataja-Rahko ja Miia Krause.
-OL,18,A---------------------------------------
-OL,19,BKlo 20.03 Radio Suomen Ilta
-OL,20,GHanna Kataja-Rahko ja Miia Krause
-OL,21,K
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CYle Radio Suomi         Ti 22.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.40 Y|radio
@@ -109,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
