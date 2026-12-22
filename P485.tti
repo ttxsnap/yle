@@ -3,8 +3,63 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/2
-OL,2,FKertoimet 05.46, vaihto 2528 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/7
+OL,2,FKertoimet 11.46, vaihto 37 E
+OL,3,BMiesten pujottelu - Madonna Di Campigli
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Pinhei  3 Noel C  2 Meilla   6.11
+OL,7,G 2. 1 Pinhei  2 Meilla  8 Rassat  20.08
+OL,8,G 3. 3 Noel C  1 Pinhei  2 Meilla  20.08
+OL,9,F 4. 8 Rassat  1 Pinhei  2 Meilla  20.08
+OL,10,G 5. 8 Rassat  1 Pinhei  3 Noel C  20.08
+OL,11,G 6. 1 Pinhei  2 Meilla  7 Marcha  23.42
+OL,12,G 7. 1 Pinhei  3 Noel C  8 Rassat  23.42
+OL,13,F 8. 1 Pinhei  8 Rassat  2 Meilla  23.42
+OL,14,G 9. 1 Pinhei  8 Rassat  3 Noel C  23.42
+OL,15,G10. 2 Meilla  1 Pinhei  7 Marcha  23.42
+OL,16,G11. 2 Meilla  1 Pinhei  8 Rassat  23.42
+OL,17,F12. 3 Noel C  1 Pinhei  8 Rassat  23.42
+OL,18,G13. 3 Noel C  8 Rassat  1 Pinhei  23.42
+OL,19,G14. 3 Noel C  8 Rassat  2 Meilla  23.42
+OL,20,G15. 8 Rassat  3 Noel C  1 Pinhei  23.42
+OL,21,F16. 8 Rassat  3 Noel C  2 Meilla  23.42
+OL,22,G17. 1 Pinhei  3 Noel C  4 Hallbe  28.11
+OL,23,BPeliaika p{{ttyy ke 23.12. klo 18.45
+OL,26,@jDN\Ok
+PN,48502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 2/7
+OL,2,K
+OL,3,G18. 1 Pinhei  2 Meilla  3 Noel C  35.13
+OL,4,G19. 3 Noel C  1 Pinhei  4 Hallbe  40.15
+OL,5,F20. 1 Pinhei  3 Noel C  6 McGrat  46.84
+OL,6,G21. 4 Hallbe  1 Pinhei  2 Meilla  56.21
+OL,7,G22. 4 Hallbe  2 Meilla  1 Pinhei  56.21
+OL,8,G23. 1 Pinhei  2 Meilla 10 Kristo  70.26
+OL,9,F24. 1 Pinhei  2 Meilla  4 Hallbe  70.26
+OL,10,G25. 1 Pinhei  2 Meilla  6 McGrat  70.26
+OL,11,G26. 1 Pinhei  3 Noel C 10 Kristo  70.26
+OL,12,G27. 4 Hallbe  1 Pinhei  3 Noel C  93.68
+OL,13,F28. 4 Hallbe  2 Meilla  3 Noel C  93.68
+OL,14,G29. 4 Hallbe  3 Noel C  1 Pinhei  93.68
+OL,15,G30. 4 Hallbe  3 Noel C  2 Meilla  93.68
+OL,16,G31. 1 Pinhei 14 Nef Ta  2 Meilla 140.53
+OL,17,F32. 1 Pinhei 14 Nef Ta  3 Noel C 140.53
+OL,18,G33. 1 Pinhei 14 Nef Ta  6 McGrat 140.53
+OL,19,G34. 1 Pinhei  3 Noel C 16 Muu 3. 140.53
+OL,20,G35. 1 Pinhei  4 Hallbe  3 Noel C 140.53
+OL,21,F36. 2 Meilla 14 Nef Ta  1 Pinhei 140.53
+OL,22,G37. 2 Meilla 14 Nef Ta  3 Noel C 140.53
+OL,23,G38. 2 Meilla 14 Nef Ta  6 McGrat 140.53
+PN,48503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 3/7
+OL,2,FKertoimet 11.46, vaihto 2528 E
 OL,3,BPujottelu miehet - Alta Badia Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -27,11 +82,11 @@ OL,21,F16. 1 Pinhei 11 Meilla 16 Muu 3. 115.86
 OL,22,G17.11 Meilla  9 McGrat  1 Pinhei 117.96
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48502
-SC,0002
+PN,48504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/2
+OL,1,D]G         SUPERTRIPLA 1         G 4/7
 OL,2,K
 OL,3,G18.11 Meilla  9 McGrat  4 Noel C 119.41
 OL,4,G19.11 Meilla  4 Noel C  1 Pinhei 120.15
@@ -54,3 +109,86 @@ OL,20,G35. 9 McGrat  4 Noel C  1 Pinhei 153.26
 OL,21,F36.11 Meilla  4 Noel C  8 Hallbe 154.48
 OL,22,G37. 1 Pinhei 11 Meilla  2 Ax Swa 158.24
 OL,23,G38. 1 Pinhei  4 Noel C 16 Muu 3. 159.54
+PN,48505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 5/7
+OL,2,FKertoimet 11.46, vaihto 271 E
+OL,3,BNaisten pujottelu - Courchevel Osal. 47
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 2 Coltur  3 Rast C  1 Aicher  24.01
+OL,7,G 2. 3 Rast C  1 Aicher  2 Coltur  27.13
+OL,8,G 3. 1 Aicher  3 Rast C  2 Coltur  27.85
+OL,9,F 4. 3 Rast C  2 Coltur  1 Aicher  29.01
+OL,10,G 5. 1 Aicher  2 Coltur  3 Rast C  30.72
+OL,11,G 6. 3 Rast C  1 Aicher  4 Truppe  30.72
+OL,12,G 7. 2 Coltur  1 Aicher  3 Rast C  32.14
+OL,13,F 8. 3 Rast C  1 Aicher  5 Swenn-  32.14
+OL,14,G 9. 1 Aicher  3 Rast C  5 Swenn-  33.16
+OL,15,G10. 3 Rast C  2 Coltur  5 Swenn-  35.41
+OL,16,G11. 3 Rast C  1 Aicher  6 Moltza  36.65
+OL,17,F12. 1 Aicher  3 Rast C  6 Moltza  40.96
+OL,18,G13. 1 Aicher  2 Coltur  5 Swenn-  48.58
+OL,19,G14. 3 Rast C  5 Swenn-  1 Aicher  52.23
+OL,20,G15. 1 Aicher  3 Rast C  4 Truppe  54.97
+OL,21,F16. 2 Coltur  1 Aicher  4 Truppe  58.03
+OL,22,G17. 2 Coltur  3 Rast C  5 Swenn-  58.03
+OL,23,BPeliaika p{{ttyy ti 22.12. klo 18.45
+OL,26,@jdN]Ok
+PN,48506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 6/7
+OL,2,K
+OL,3,G18. 3 Rast C  2 Coltur  4 Truppe  58.03
+OL,4,G19. 1 Aicher  2 Coltur  4 Truppe  65.28
+OL,5,F20. 1 Aicher  4 Truppe  5 Swenn-  65.28
+OL,6,G21. 2 Coltur  3 Rast C  6 Moltza  65.28
+OL,7,G22. 3 Rast C  2 Coltur  6 Moltza  67.39
+OL,8,G23. 2 Coltur  1 Aicher  5 Swenn-  69.63
+OL,9,F24. 3 Rast C  4 Truppe  5 Swenn-  69.63
+OL,10,G25. 3 Rast C  2 Coltur 16 Muu 3.  72.03
+OL,11,G26. 1 Aicher  2 Coltur 16 Muu 3.  77.37
+OL,12,G27. 2 Coltur  3 Rast C  4 Truppe  77.37
+OL,13,F28. 3 Rast C  1 Aicher 16 Muu 3.  77.37
+OL,14,G29. 1 Aicher  2 Coltur  9 Ljutic  80.35
+OL,15,G30. 1 Aicher  2 Coltur  6 Moltza  83.56
+OL,16,G31. 1 Aicher  4 Truppe  6 Moltza  94.96
+OL,17,F32. 2 Coltur  1 Aicher  6 Moltza  94.96
+OL,18,G33. 3 Rast C  1 Aicher  9 Ljutic  94.96
+OL,19,G34. 3 Rast C  4 Truppe  6 Moltza  94.96
+OL,20,G35. 1 Aicher  4 Truppe  3 Rast C 104.45
+OL,21,F36. 2 Coltur  1 Aicher  9 Ljutic 104.45
+OL,22,G37. 3 Rast C  2 Coltur  9 Ljutic 104.45
+OL,23,G38. 3 Rast C  4 Truppe  1 Aicher 104.45
+PN,48507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 7/7
+OL,2,FKertoimet 11.46, vaihto 11 E
+OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 2 Kanada  3 USA U2  1 Suomi    1.66
+OL,7,G 2. 3 USA U2  2 Kanada  1 Suomi    1.66
+OL,8,G 3. 1 Suomi   2 Kanada  3 USA U2  43.12
+OL,9,F 4. 2 Kanada  3 USA U2  4 Ruotsi  43.12
+OL,10,G 5. 3 USA U2  2 Kanada  6 Sveits  43.12
+OL,11,G 6. 3 USA U2  9 Latvia  2 Kanada  43.12
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
+OL,26,@jDN\Ok

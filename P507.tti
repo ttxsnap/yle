@@ -3,7 +3,35 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 1/5
+OL,1,D]GKymenlaakso         TIISTAI    G 1/5
+OL,2,K
+OL,3,BValtio antoi melkein kaksi miljoonaa
+OL,4,Beuroa ampumaradoille - yhdess{ niist{
+OL,5,Bvoi kohta harjoitella droonien
+OL,6,Btorjuntaa
+OL,7,GAmpumaradat ovat viime suosina saaneet
+OL,8,Gvaltiolta runsaasti niin sanottuja
+OL,9,Gjoululahjarahoja. T{n{ vuonna suurin
+OL,10,Gsumma tuli Kouvolan ampumaradalle.
+OL,11,FKouvolaan rakennetaan uusi, yli 60
+OL,12,Fhehtaarin ampumarata, jossa voi
+OL,13,Fharjoitella droonien ampumista alas.
+OL,14,FAmpumaradalle tulee t{t{ varten muun
+OL,15,Fmuassa kuusi haulikkorataa.
+OL,16,GKouvolan ampumaratayhdistyksen
+OL,17,Gpuheenjohtaja Petri Lahdenp{{ sanoo,
+OL,18,Gett{ droonien torjunta otetaan
+OL,19,Gampumaradalla vakavasti. Haulikko voi
+OL,20,Golla viimeinen keino pudottaa pieni{
+OL,21,Gdrooneja
+OL,22,K
+OL,23,K
+OL,26,@lDKVOh
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         MAANANTAI  G 2/5
 OL,2,K
 OL,3,BTestaa tietosi asemavisassa: vain
 OL,4,Btodellinen joukkoliikenteen tuntija
@@ -26,11 +54,11 @@ OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
 OL,21,Fett{ junaliikenteess{. Erityisesti
 OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
 OL,23,Ftalvikauden aikana.
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 2/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 3/5
 OL,2,K
 OL,3,BKotkan ja Haminan ratapihalakko voi
 OL,4,Bedet{ ty|tuomioistuimeen -
@@ -54,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDMZOhmDIRO]ndEKO]zd@AOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 3/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 4/5
 OL,2,K
 OL,3,BKirurgisten aborttien hinnat eriytyv{t
 OL,4,Beri puolilla Suomea - tutkijan mukaan
@@ -82,11 +110,11 @@ OL,21,Fterveytt{. Ne ovat ilmaisia. Uusi maksu
 OL,22,Ftulee voimaan maaliskuun alussa.
 OL,23,K
 OL,26,@ldJUOh
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 4/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 5/5
 OL,2,K
 OL,3,BKooKoon puheenjohtaja h{mmentyi uudesta
 OL,4,Bj{{kiekkosarjasta: "N{ytt{{
@@ -110,31 +138,3 @@ OL,21,Fpelk{st{{n siihen seikkaan, ett{ jo
 OL,22,Fsovittuihin asioihin puututaan kesken
 OL,23,Fkauden, Peltola sanoo.
 OL,26,@lDJTO]mdFMO]|d@AOh
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 5/5
-OL,2,K
-OL,3,BPitk{n kiistan j{lkeen lopettanut
-OL,4,Bkaraokeravintola Jolene palaa Kouvolaan
-OL,5,B- avataan k{velykatu Manskille
-OL,6,GKaraokebaari Jolene avaa uudet tilansa
-OL,7,Gkev{{n aikana.
-OL,8,FKaraokebaari Jolene palaa Kouvolaan.
-OL,9,FJolenen taustayhti| rakentaa tilat
-OL,10,Fk{velykatu Manskin varrelle entisiin
-OL,11,FLehdon tiloihin Kauppalankatu 6:een.
-OL,12,GBaari tulee katutasoon ja
-OL,13,Gkellarikerrokseen.
-OL,14,FPerusajatus pysyy taustayhti|n
-OL,15,FTulikuuman kummun puheenjohtajan Jyri
-OL,16,FKettusen mukaan samana eli esimerkiksi
-OL,17,Fkaraoken laulaminen jatkuu.
-OL,18,GTilat ovat kuitenkin vanhoja tiloja
-OL,19,Gpienemm{t, mink{ takia kaikkia samoja
-OL,20,Gtoimintoja ei en{{ Joleneen mahdu.
-OL,21,F- Hiomme konseptia loppuun astui,
-OL,22,FKettunen sanoo.
-OL,23,K
-OL,26,@md@AOh}d@AOh

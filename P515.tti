@@ -3,7 +3,62 @@ PN,51501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         MAANANTAI  G 1/5
+OL,1,D]GP{ij{t-H{me         TIISTAI    G 1/5
+OL,2,K
+OL,3,BHyvinvointialueiden omistamaan
+OL,4,BFimlabiin on kohdistunut tietomurto
+OL,5,GFimlabin mukaan tietomurto kohdistui
+OL,6,Glomakkeisiin, joissa on asiakkaiden
+OL,7,Ghenkil|tietoja. Murto oli
+OL,8,Gteko{lyavusteinen.
+OL,9,FLaboratorioyhti| Fimlabin s{hk|iseen
+OL,10,Flomakepalveluun on kohdistunut
+OL,11,Fteko{lyavusteinen tietomurto.
+OL,12,GFimlabin mukaan ulkopuolinen taho on
+OL,13,Gp{{ssyt luvattomasti lomakepalvelua
+OL,14,Gtukevaan j{rjestelm{{n ja ladannut
+OL,15,Glomakkeille tallennettuja tietoja.
+OL,16,FLomakkeet sis{lt{v{t asiakkaiden itse
+OL,17,Filmoittamia tietoja. Fimlabin mukaan
+OL,18,Fmuun muassa nimi{, henkil|tunnuksia,
+OL,19,Fyhteystietoja sek{ tilauksiin ja
+OL,20,Fn{ytteenottoon liittyvi{ tietoja.
+OL,21,FLaboratoriotutkimusten tuloksia
+OL,22,Flomakkeilla ei ole.
+OL,23,K
+PN,51502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GP{ij{t-H{me         TIISTAI    G 2/5
+OL,2,K
+OL,3,BVammaisten lasten laitonta erist{mist{
+OL,4,Bja poliisilla uhkailua - t{llaista on
+OL,5,Barki osassa Rinnekotien yksik|ist{
+OL,6,GRinnekodit my|nt{{ rajoittaneensa
+OL,7,Gkehitysvammaisten asukkaiden
+OL,8,Gperusoikeuksia laittomasti. Yhti|n
+OL,9,Gomistaja vaatii korjaavia toimia.
+OL,10,FRinnekotien vammaisten asumisyksik|iss{
+OL,11,Fja sijaishuoltopaikoissa on ollut
+OL,12,Fvakavia ep{kohtia eri puolella Suomea.
+OL,13,FT{m{ k{y ilmi Ylen selvityksest{.
+OL,14,GSuurin osa ep{kohdista koskee
+OL,15,GRinnekotien yksik|it{, joissa asuu
+OL,16,Glapsia.
+OL,17,FYle k{vi l{pi hyvinvointialueiden
+OL,18,Fvalvonta-asiakirjoja kuudestatoista
+OL,19,FRinnekotien yksik|st{ kolmen viime
+OL,20,Fvuoden ajalta.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDLXOh
+PN,51503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GP{ij{t-H{me         MAANANTAI  G 3/5
 OL,2,K
 OL,3,BV{h{varaisten lasten lahjatoiveet
 OL,4,Bher{ttiv{t paheksuntaa: "Miten
@@ -27,11 +82,11 @@ OL,21,Gihmetell{{n ja ehk{ osin paheksutaan,
 OL,22,Gliikkuu niit{ lapsia ja nuoria, jotka
 OL,23,Govat esitt{neet toiveita.
 OL,26,@ldLYO]mDN\O]|d@AOh
-PN,51502
-SC,0002
+PN,51504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         MAANANTAI  G 2/5
+OL,1,D]GP{ij{t-H{me         MAANANTAI  G 4/5
 OL,2,K
 OL,3,BOpaskoira Ellen j{i auton alle Lahdessa
 OL,4,B- onnettomuudesta ei j{{nyt sille
@@ -55,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ld@AOhwd@AOh
-PN,51503
-SC,0003
+PN,51505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GP{ij{t-H{me         SUNNUNTAI  G 3/5
+OL,1,D]GP{ij{t-H{me         SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BHe olivat Suomen ensimm{isi{
 OL,4,Bmusiikkiluokkalaisia - Lahdesta alkoi
@@ -83,59 +138,3 @@ OL,21,Fmusiikkikasvatuksen saavutettavuutta
 OL,22,FSibelius-Akatemiassa tutkinut
 OL,23,Fmusiikinopettaja Hanna Nikkanen.
 OL,26,@lDKVOh
-PN,51504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GP{ij{t-H{me         SUNNUNTAI  G 4/5
-OL,2,K
-OL,3,BMatkustaja repi k{sijarrusta 60
-OL,4,Bkilometrin tuntivauhdissa Hollolassa -
-OL,5,Bep{ilty pakeni koirapartiota kioskin
-OL,6,Btaakse
-OL,7,GPoliisi ep{ilee noin 25-vuotiasta
-OL,8,Gmiest{ t|rke{st{ rattijuopumuksesta ja
-OL,9,Gliikenneturvallisuuden vaarantamisesta.
-OL,10,FPoliisi sai lauantain ja sunnuntain
-OL,11,Fv{lisen{ y|n{ ilmoituksen autosta,
-OL,12,Fjonka matkustajana ollut mies oli
-OL,13,Falkanut riehua ja kiskaissut
-OL,14,Fk{sijarrusta auton ollessa kuudenkympin
-OL,15,Fvauhdissa. Auto pys{htyi keskelle
-OL,16,Ftiet{.
-OL,17,GAutoa kuljettanut nainen poistui
-OL,18,Gpaikalta nopeasti. My|s k{sijarrusta
-OL,19,Gvet{nyt noin 25-vuotias mies j{tti
-OL,20,Gauton ja l{hti juosten pakoon
-OL,21,Gtapahtumapaikalta.
-OL,22,K
-OL,23,K
-OL,26,@lDSfOh
-PN,51505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GP{ij{t-H{me         LAUANTAI   G 5/5
-OL,2,K
-OL,3,BAuto suistui tielt{ Asikkalassa -
-OL,4,Bs{hk|pylv{s katkesi, kuljettaja
-OL,5,Bloukkaantui liev{sti
-OL,6,GHenkil|auto ajautui ulos tielt{
-OL,7,GAsikkalassa lauantaina iltap{iv{ll{.
-OL,8,GKuljettaja selvisi lievin vammoin,
-OL,9,Gmutta rys{yksess{ katkesi s{hk|pylv{s.
-OL,10,FHenkil|auto suistui tielt{ Asikkalassa
-OL,11,Flauantaina iltap{iv{ll{.
-OL,12,FOnnettomuudessa katkesi s{hk|pylv{s,
-OL,13,Fmutta kuljettaja selvisi rys{yksest{
-OL,14,Flievin vammoin.
-OL,15,GAutossa ei ollut kuljettajan lis{ksi
-OL,16,Gmuita, ja h{n p{{si poistumaan itse
-OL,17,Gulos autosta.
-OL,18,FVaikka henkil|vahingot j{iv{t lieviksi,
-OL,19,Fajoneuvo vaurioitui onnettomuudessa
-OL,20,Fpahoin.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@kdPaOh

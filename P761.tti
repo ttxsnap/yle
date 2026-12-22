@@ -3,26 +3,26 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/3
+OL,1, S `"rr(  G                       G 1/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 22.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 22.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GEtt nederb|rdsomr}de |ver Finland drar
-OL,7,Gvidare mot nordost. Det blir
-OL,8,Guppeh}llsv{der, men {nnu molnigt
-OL,9,Gfr}nsett v{stra och norra Lappland.
-OL,10,K
-OL,11,FUtsikterna fram till i morgon bitti:G
+OL,6,GDet {r mest uppeh}llsv{der, men {nnu
+OL,7,Gmolnigt och disigt fr}nsett v{stra och
+OL,8,Gnorra Lappland.
+OL,9,K
+OL,10,FUtsikterna fram till i morgon
+OL,11,Feftermiddag:G
 OL,12,K
 OL,13,FI landets s|dra och mellersta delar:G
-OL,14,GMulet och lokalt regn eller duggregn.
-OL,15,GP} m}nga h}ll dis eller dimma.
-OL,16,GTemperaturen {r 0...+5 grader. Mest
-OL,17,Gsvag vind.
-OL,18,K
-OL,19,K
-OL,20,K
+OL,14,GMulet, i s|der spricker molnt{cket
+OL,15,Glokalt upp. Lokalt l{tt regn eller
+OL,16,Gduggregn. P} m}nga h}ll dis eller
+OL,17,Gdimma. I morgon p} dagen s|derifr}n
+OL,18,Glokalt regn, i |ster {ven sn|fall.
+OL,19,GTemperaturen {r 0...+5 grader. Mest
+OL,20,Gsvag vind.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -30,53 +30,26 @@ PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/3
+OL,1, S `"rr(  G                       G 2/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 22.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 22.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FI landets norra del:G
-OL,7,GMulet och till en b|rjan sn|fall eller
-OL,8,Gbl|tsn|, i v{stra och norra Lappland
-OL,9,Gklart och uppeh}ll. Sm}ningom
-OL,10,Guppklarnande ocks} annanstans.
-OL,11,GTemperaturen {r +1...-5 grader, i
-OL,12,Gv{stra och norra Lappland -5...-15
-OL,13,Ggrader. Mest svag vind.
-OL,14,K
-OL,15,GI landets |stra del och i landskapen
-OL,16,GP{ij{nne-Tavastland och Mellersta
-OL,17,GFinland {r trottoarerna mycket hala p}
-OL,18,Ggrund av ett tunt lager vatten ovanp}
-OL,19,Gisiga ytor.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76103
-SC,0003
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 3/3
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 22.12. kl. 6
-OL,4,WW +/o//!
-OL,5,K
-OL,6,CTrafikv{dret:G
-OL,7,GV{glaget {r d}ligt i f|ljande kommuner
-OL,8,Gi Lappland: Ranua, Posio, Rovaniemi,
-OL,9,GKemij{rvi, Salla, Sodankyl{,
-OL,10,GPelkosenniemi och Savukoski p.g.a.
-OL,11,Gsn|fall.
-OL,12,K
-OL,13,K
-OL,14,K
+OL,7,GMulet och mest uppeh}ll, i v{stra och
+OL,8,Gnorra Lappland klart. I natt s|derifr}n
+OL,9,G|kad molnighet och lokalt l{tt sn|fall
+OL,10,Geller underkylt duggregn. Temperaturen
+OL,11,G{r +1...-5 grader, i v{stra och norra
+OL,12,GLappland i dag -5...-15 grader. Svag
+OL,13,Geller m}ttlig vind omkring v{st, fr}n i
+OL,14,Gnatt vind omkring syd.
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,16,GI landets |stra del och i landskapen
+OL,17,GP{ij{nne-Tavastland och Mellersta
+OL,18,GFinland {r trottoarerna mycket hala p}
+OL,19,Ggrund av ett tunt lager vatten ovanp}
+OL,20,Gisiga ytor.
 OL,21,K
-OL,22,K
-OL,23,K
+OL,22,CTrafikv{dret:G
+OL,23,GI hela landet r}der normalt v{glag.

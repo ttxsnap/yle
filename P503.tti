@@ -3,7 +3,34 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          MAANANTAI  G 1/5
+OL,1,D]GKanta-H{me          TIISTAI    G 1/5
+OL,2,K
+OL,3,BHyvinvointialueiden omistamaan
+OL,4,BFimlabiin on kohdistunut tietomurto
+OL,5,GFimlabin mukaan tietomurto kohdistui
+OL,6,Glomakkeisiin, joissa on asiakkaiden
+OL,7,Ghenkil|tietoja. Murto oli
+OL,8,Gteko{lyavusteinen.
+OL,9,FLaboratorioyhti| Fimlabin s{hk|iseen
+OL,10,Flomakepalveluun on kohdistunut
+OL,11,Fteko{lyavusteinen tietomurto.
+OL,12,GFimlabin mukaan ulkopuolinen taho on
+OL,13,Gp{{ssyt luvattomasti lomakepalvelua
+OL,14,Gtukevaan j{rjestelm{{n ja ladannut
+OL,15,Glomakkeille tallennettuja tietoja.
+OL,16,FLomakkeet sis{lt{v{t asiakkaiden itse
+OL,17,Filmoittamia tietoja. Fimlabin mukaan
+OL,18,Fmuun muassa nimi{, henkil|tunnuksia,
+OL,19,Fyhteystietoja sek{ tilauksiin ja
+OL,20,Fn{ytteenottoon liittyvi{ tietoja.
+OL,21,FLaboratoriotutkimusten tuloksia
+OL,22,Flomakkeilla ei ole.
+OL,23,K
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          MAANANTAI  G 2/5
 OL,2,K
 OL,3,BParolassa katolta pudonnut ty|mies ei
 OL,4,Bollut kytkettyn{ turvak|yteen
@@ -26,11 +53,11 @@ OL,20,Ftarkastuksen jo perjantaina. LVV kertoi
 OL,21,FYlelle lauantaina, ett{ tarkastus
 OL,22,Ftehd{{n alkuviikosta.
 OL,23,K
-PN,50302
-SC,0002
+PN,50303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          SUNNUNTAI  G 2/5
+OL,1,D]GKanta-H{me          SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BMatkustaja repi k{sijarrusta 60
 OL,4,Bkilometrin tuntivauhdissa Hollolassa -
@@ -54,11 +81,11 @@ OL,21,Gtapahtumapaikalta.
 OL,22,K
 OL,23,K
 OL,26,@lDSfOh
-PN,50303
-SC,0003
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 3/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 4/5
 OL,2,K
 OL,3,BPeura j{i j{{n vangiksi Hausj{rvell{ -
 OL,4,Bpalomestari: "J{{t{ rikkomalla
@@ -82,11 +109,11 @@ OL,21,Gturvallisesti el{imen luokse.
 OL,22,K
 OL,23,K
 OL,26,@kDSfOhlDGNO]mDQbO]
-PN,50304
-SC,0004
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          LAUANTAI   G 4/5
+OL,1,D]GKanta-H{me          LAUANTAI   G 5/5
 OL,2,K
 OL,3,BTy|ntekij{ putosi kuolemaan
 OL,4,Bturvavaljaista huolimatta -
@@ -110,30 +137,3 @@ OL,21,Galiurakoitsijan ty|ntekij{.
 OL,22,K
 OL,23,K
 OL,26,@ldM[Oh
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BYlen tiedot: Parolan
-OL,4,Bonnettomuusty|maalla ollut toistuvia
-OL,5,Bpuutteita turvallisuudessa
-OL,6,GSyksyll{ valvoja sanoi yhdelle
-OL,7,Gty|ntekij{lle, ett{ ty|t pit{{
-OL,8,Glopettaa, ellei h{n k{yt{
-OL,9,Gturvavaljaita. Onnettomuudessa
-OL,10,Gmenehtyneell{ miehell{ oli
-OL,11,Gturvavaljaat.
-OL,12,FTy|ntekij{ tippui katolta ja kuoli
-OL,13,Fperjantaina Parolan yhteiskoulun
-OL,14,Frakennusty|maalla Hattulassa.
-OL,15,GPoliisin tiedotteen mukaan kattot|iss{
-OL,16,Gty|skennellyt mies menehtyi pudotessaan
-OL,17,Gmaahan noin kymmenen metrin matkan.
-OL,18,FH{nell{ oli ollut yll{{n turvavaljaat.
-OL,19,GPoliisi kertoo, ett{ se tutkii
-OL,20,Gtapahtumia ty|tapaturmana ja selvitt{{
-OL,21,Gk|yden kytkemiseen liittyvi{ seikkoja.
-OL,22,FKyse ei t{m{n hetken tietojen mukaan
-OL,23,Fole rikostutkinnasta, kertoo poliisi.

@@ -3,7 +3,35 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 1/5
+OL,1,D]GPohjois-Savo        TIISTAI    G 1/5
+OL,2,K
+OL,3,BJoulun s{{ennuste: Pohjois-Savossa
+OL,4,Bsataa lunta, Pohjois-Karjalassa ehk{
+OL,5,Bvetisemp{{
+OL,6,GLunta on Pohjois-Savossa ja Pohjois-
+OL,7,GKarjalassa tyypillinen m{{r{
+OL,8,Gvuodenaikaan n{hden.
+OL,9,FPohjois-Savossa ja Pohjois-Karjalassa
+OL,10,Fon t{ll{ hetkell{ lunta 10-25
+OL,11,Fsenttimetri{ paikasta riippuen, eik{
+OL,12,Flumi ole sulamassa jouluksi.
+OL,13,G- Lumi on aika kosteaa, ja puissa ei
+OL,14,Gv{ltt{m{tt{ ole lunta, sanoo Ylen
+OL,15,Gmeteorologi Aleksi Lohtander.
+OL,16,FLumim{{r{ vastaa alueilla pitk{lti
+OL,17,Ftavanomaisen joulun ajan tilannetta.
+OL,18,FKuopiossa lumen syvyys on t{h{n aikaan
+OL,19,Fvuodesta keskim{{rin 17-18 senttimetri{
+OL,20,Fja Joensuussa reilu 20 senttimetri{.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@rdM[Ohud@AOh{DLXOh
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        MAANANTAI  G 2/5
 OL,2,K
 OL,3,BSiilinj{rvi jatkaa selvityksi{ Kuopion
 OL,4,Bkonservatorion Harjam{en
@@ -26,11 +54,11 @@ OL,20,Fkuntaosuutta pienennet{{n vuosien 2028
 OL,21,Fja 2029 aikana.
 OL,22,K
 OL,23,K
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 2/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 3/5
 OL,2,K
 OL,3,BPoliisi l{hti tutkimaan tappoa Kuopion
 OL,4,BLev{sell{, mutta nyt nelikkoa
@@ -53,11 +81,11 @@ OL,20,Fsyyskuussa, mutta 40-vuotias mies oli
 OL,21,Ftutkintavankeudessa lokakuun loppuun
 OL,22,Fasti ep{iltyn{ taposta.
 OL,23,K
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 3/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 4/5
 OL,2,K
 OL,3,BAuto vai julkiset? Yle otti kisan
 OL,4,BJoensuusta Ouluun
@@ -80,11 +108,11 @@ OL,20,Fett{ automatkat voivat hidastua, koska
 OL,21,Fteit{ ei ole varaa korjata.
 OL,22,K
 OL,23,K
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        LAUANTAI   G 4/5
+OL,1,D]GPohjois-Savo        LAUANTAI   G 5/5
 OL,2,K
 OL,3,BJoulukukista ei tingit{, vaikka talous
 OL,4,Bkirist{{ - kuusi kymmenest{
@@ -108,30 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOh
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 5/5
-OL,2,K
-OL,3,BAnalyysi: Suomessa saa tunnustamalla
-OL,4,Banteeksi jopa j{rjest{ytyneeseen
-OL,5,Brikollisryhm{{n kuulumisen
-OL,6,GVaikka Case Crookin p{{tekij{t
-OL,7,Ghuijasivat satoja vanhuksia ja veiv{t
-OL,8,Guhreiltaan yli 1,4 miljoonaa euroa, he
-OL,9,Gp{{sev{t suhteellisen pienill{
-OL,10,Grangaistuksilla.
-OL,11,FPohjois-Savon k{r{j{oikeus l{hetti
-OL,12,Fkansainv{lisille rikollisryhmille
-OL,13,Fvaarallisen viestin. Suomeen kannattaa
-OL,14,Ftulla tehtailemaan pankkihuijauksia.
-OL,15,GT{{ll{ voi hankkia yli miljoona euroa
-OL,16,Ghuijaamalla vanhuksia, ja rangaistuksen
-OL,17,Griski on vain pari vuotta vankeutta.
-OL,18,FRuotsalainen nainen ja mies saivat yli
-OL,19,Fkahden vuoden tuomiot t|rke{st{
-OL,20,Frahanpesusta ja t|rke{st{ petoksesta.
-OL,21,FTuomitut ovat p{{tekij|it{ laajassa
-OL,22,Ftalousrikosten kokonaisuudessa, jonka
-OL,23,Fpoliisi on nimennyt Case Crookiksi.

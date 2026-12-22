@@ -138,36 +138,36 @@ PN,59106
 SC,0006
 PS,8140
 CT,8,T
-OL,1,COLL LOKAUKSIA 22/12/2026 0350 UTCG 6/7
-OL,2,G1460 21 0900 CLM: HJZU Alerta Pasto.
-OL,3,G1490 21 0830 EQA: HC0171 R Santa Maria,
-OL,4,G1180 21 0630 USA: R Marti Marathon FL
-OL,5,G1320 21 0615 CLM: HJTA R Maria, Medelli
-OL,6,G1120 21 0609 CLM: HJTI Emisora Vox Dei,
-OL,7,G1080 21 0609 CLM: HJAX R Reloj, Medelli
-OL,8,G1300 21 0609 PRU: OBU6X R Candarave, Ll
-OL,9,G 920 21 0607 PRU: OAM2G R Vision, Saman
-OL,10,G1020 21 0607 PRU: OAM7Y R Kinsachata, E
+OL,1,COLL LOKAUKSIA 22/12/2026 0950 UTCG 6/7
+OL,2,A1180 22 0629 USA: R Marti Marathon FL
+OL,3,G1460 21 0900 CLM: HJZU Alerta Pasto.
+OL,4,G1490 21 0830 EQA: HC0171 R Santa Maria,
+OL,5,G1180 21 0630 USA: R Marti Marathon FL
+OL,6,A1140 21 0629 USA: WQBA Miami FL
+OL,7,G1320 21 0615 CLM: HJTA R Maria, Medelli
+OL,8,G1120 21 0609 CLM: HJTI Emisora Vox Dei,
+OL,9,G1080 21 0609 CLM: HJAX R Reloj, Medelli
+OL,10,G1300 21 0609 PRU: OBU6X R Candarave, Ll
 OL,11,G 920 21 0607 PRU: OAM2G R Vision, Saman
-OL,12,G1220 21 0607 PRU: OAX6X R Melodia, Areq
+OL,12,G1020 21 0607 PRU: OAM7Y R Kinsachata, E
 OL,13,G 920 21 0607 PRU: OAM2G R Vision, Saman
-OL,14,G1540 21 0607 CLM: HJZF R Condor, Maniza
-OL,15,G1000 21 0606 CLM: HJAQ La FM, Cartagena
-OL,16,G1200 21 0605 CLM: HJIJ La Voz de Antioq
-OL,17,G1250 21 0604 CLM: HJHS Caracol R, Cucut
-OL,18,G1020 21 0602 PRU: R Kinsachata, Espinar
-OL,19,G1270 21 0559 CLM: HJTX As R, Bucaramang
-OL,20,G1120 21 0550 CLM: HJTI Emisora Vox Dei,
-OL,21,G1120 21 0550 CLM: HJTI Vox Dei, Cucuta
-OL,22,CTnx! ARK ARS JKZ JSN PUL MSO PK
+OL,14,G1220 21 0607 PRU: OAX6X R Melodia, Areq
+OL,15,G 920 21 0607 PRU: OAM2G R Vision, Saman
+OL,16,G1540 21 0607 CLM: HJZF R Condor, Maniza
+OL,17,G1000 21 0606 CLM: HJAQ La FM, Cartagena
+OL,18,G1200 21 0605 CLM: HJIJ La Voz de Antioq
+OL,19,G1250 21 0604 CLM: HJHS Caracol R, Cucut
+OL,20,G1020 21 0602 PRU: R Kinsachata, Espinar
+OL,21,G1270 21 0559 CLM: HJTX As R, Bucaramang
+OL,22,CTnx! PUL ARK ARS JKZ JSN MSO
 OL,23,CL(hde https://log.hard-core-dx.com
-OL,26,@kdRertmdSgrtqdO_rwsdO_rwudO_rwvdM[rw}DQ
-OL,26,AbrzDABp}
+OL,26,@ldRertodSgrtsdO_rwudO_rwwdO_rwxdM[rwDA
+OL,26,ABp}
 PN,59107
 SC,0007
 PS,8140
 CT,8,T
-OL,1,COLL LOKAUKSIA 22/12/2026 0350 UTCG 7/7
+OL,1,COLL LOKAUKSIA 22/12/2026 0950 UTCG 7/7
 OL,2,G 98.6 14 0748 ROU: Romantic FM
 OL,3,G 89.8 23 1235 POL: R RAM, Wroclaw
 OL,4,G 99.3 13 1155 D: rbb Reins Belzig (brb)

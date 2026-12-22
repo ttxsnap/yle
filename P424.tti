@@ -3,7 +3,7 @@ PN,42401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]CIlmanlaatu 22.12. klo 4-5      G 1/2
+OL,1,D]CIlmanlaatu 22.12. klo 10-11    G 1/2
 OL,2,T Ckaupungeissa
 OL,3,K
 OL,4,G C                   FIlmanlaatuluokka
@@ -30,21 +30,21 @@ PN,42402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]CIlmanlaatu 21.12. klo 8.05     G 2/2
+OL,1,D]CIlmanlaatu 22.12. klo 8.04     G 2/2
 OL,2,  Cp{{kaupunkiseudulla
 OL,3,K
-OL,4, klo 16
-OL,5, Ilmanlaadun ennustekartassa saataa
-OL,6, esiinty{ illan kuluessa h{iri|. Seuraa
-OL,7, ilmanlaatutilannetta mittausasemat-
-OL,8, kartasta.
+OL,4, T{n{ aamuna ilma on puhdasta.
+OL,5, Ilmanlaatu on hyv{ koko
+OL,6, p{{kaupunkiseudulla ja muualla
+OL,7, Uudellamaalla.
+OL,8,K
 OL,9,K
-OL,10, klo 8
-OL,11, Ilmansaasteiden pitoisuudet ovat t{n{
-OL,12, aamuna melko matalia. Ilmanlaatu on
-OL,13, HSY:n mittausten mukaan hyv{
-OL,14, p{{kaupunkiseudulla ja muualla
-OL,15, Uudellamaalla.
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

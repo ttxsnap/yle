@@ -6,25 +6,25 @@ CT,8,T
 OL,1,F]G        B]                   D D 1/2
 OL,2,F]DSUB     B]DD   Tiistai 22.12.
 OL,3,V#########^R############################
-OL,4,G06.00GMTV s{{kamera
-OL,5,G07.00GMonchhichi
-OL,6,G07.10GMuumilaakson tarinoita
-OL,7,G07.35GMuumilaakson tarinoita
-OL,8,G08.00GSuurmestari UK
-OL,9,G08.55GKolmiodraama
-OL,10,G09.50GSuomen surkein kuski
-OL,11,G10.40GEi saa nauraa
-OL,12,G11.00GEi saa nauraa
-OL,13,G11.25GEi saa nauraa
-OL,14,G11.50GSuurmestari
-OL,15,G12.35GSalatut el{m{t
-OL,16,G13.00GLiikennepoliisit UK
-OL,17,G13.55GPit{{k| olla huolissaan?
-OL,18,G14.45GSuurmestari UK
-OL,19,G15.35GJulkkisten tietotoimisto
-OL,20,G15.55GOta rahat ja juokse
-OL,21,G16.45GLiikennepoliisit UK
-OL,22,G17.40GSuurmestari UK
+OL,4,G10.40GEi saa nauraa
+OL,5,G11.00GEi saa nauraa
+OL,6,G11.25GEi saa nauraa
+OL,7,G11.50GSuurmestari
+OL,8,G12.35GSalatut el{m{t
+OL,9,G13.00GLiikennepoliisit UK
+OL,10,G13.55GPit{{k| olla huolissaan?
+OL,11,G14.45GSuurmestari UK
+OL,12,G15.35GJulkkisten tietotoimisto
+OL,13,G15.55GOta rahat ja juokse
+OL,14,G16.45GLiikennepoliisit UK
+OL,15,G17.40GSuurmestari UK
+OL,16,G18.40GThe Joulukalenteri
+OL,17,G19.00GJarkko Tammisen maailma
+OL,18,G19.30GNHL-sirkus
+OL,19,G20.00GSuurmestari UK
+OL,20,G21.00GElokuva: Hot Shots! 2 - kaikkien
+OL,21,G     Gjatko-osien {iti
+OL,22,G22.35GMasked Singer Suomi
 OL,23,B]D    TV-ohjelmien hakemisto s.D300
 PN,30802
 SC,0002
@@ -33,19 +33,19 @@ CT,8,T
 OL,1,F]G        B]                   D D 2/2
 OL,2,F]DSUB     B]DD   Tiistai 22.12.
 OL,3,V#########^R############################
-OL,4,G18.40GThe Joulukalenteri
-OL,5,G19.00GJarkko Tammisen maailma
-OL,6,G19.30GNHL-sirkus
-OL,7,G20.00GSuurmestari UK
-OL,8,G21.00GElokuva: Hot Shots! 2 - kaikkien
-OL,9,G     Gjatko-osien {iti
-OL,10,G22.35GMasked Singer Suomi
-OL,11,G23.50GScore: Game Tour
-OL,12,G00.20GKolmosvaihde
-OL,13,G00.45GPit{{k| olla huolissaan?
-OL,14,G01.30GSanansaattajat
-OL,15,G02.15GStadi vs. Lande
-OL,16,G03.05GStadi vs. Lande
+OL,4,G20.00GSuurmestari UK
+OL,5,G21.00GElokuva: Hot Shots! 2 - kaikkien
+OL,6,G     Gjatko-osien {iti
+OL,7,G22.35GMasked Singer Suomi
+OL,8,G23.50GScore: Game Tour
+OL,9,G00.20GKolmosvaihde
+OL,10,G00.45GPit{{k| olla huolissaan?
+OL,11,G01.30GSanansaattajat
+OL,12,G02.15GStadi vs. Lande
+OL,13,G03.05GStadi vs. Lande
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K

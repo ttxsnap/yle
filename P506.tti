@@ -3,7 +3,34 @@ PN,50601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 1/5
+OL,1,D]GKeski-Suomi         TIISTAI    G 1/5
+OL,2,K
+OL,3,BHyvinvointialueiden omistamaan
+OL,4,BFimlabiin on kohdistunut tietomurto
+OL,5,GFimlabin mukaan tietomurto kohdistui
+OL,6,Glomakkeisiin, joissa on asiakkaiden
+OL,7,Ghenkil|tietoja. Murto oli
+OL,8,Gteko{lyavusteinen.
+OL,9,FLaboratorioyhti| Fimlabin s{hk|iseen
+OL,10,Flomakepalveluun on kohdistunut
+OL,11,Fteko{lyavusteinen tietomurto.
+OL,12,GFimlabin mukaan ulkopuolinen taho on
+OL,13,Gp{{ssyt luvattomasti lomakepalvelua
+OL,14,Gtukevaan j{rjestelm{{n ja ladannut
+OL,15,Glomakkeille tallennettuja tietoja.
+OL,16,FLomakkeet sis{lt{v{t asiakkaiden itse
+OL,17,Filmoittamia tietoja. Fimlabin mukaan
+OL,18,Fmuun muassa nimi{, henkil|tunnuksia,
+OL,19,Fyhteystietoja sek{ tilauksiin ja
+OL,20,Fn{ytteenottoon liittyvi{ tietoja.
+OL,21,FLaboratoriotutkimusten tuloksia
+OL,22,Flomakkeilla ei ole.
+OL,23,K
+PN,50602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Suomi         MAANANTAI  G 2/5
 OL,2,K
 OL,3,BTestaa tietosi asemavisassa: vain
 OL,4,Btodellinen joukkoliikenteen tuntija
@@ -26,11 +53,11 @@ OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
 OL,21,Fett{ junaliikenteess{. Erityisesti
 OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
 OL,23,Ftalvikauden aikana.
-PN,50602
-SC,0002
+PN,50603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 2/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 3/5
 OL,2,K
 OL,3,BJyv{skyl{n joulutori ker{si kiitosta -
 OL,4,Berityisesti yht{ asiaa toivottu lis{{
@@ -54,11 +81,11 @@ OL,21,Gpalautetta.
 OL,22,K
 OL,23,K
 OL,26,@kDSfOh
-PN,50603
-SC,0003
+PN,50604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 3/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 4/5
 OL,2,K
 OL,3,BTaas uusi surullinen tapaus - Jyv{skyl{
 OL,4,Bpid{tt{{ seksuaalirikoksista tuomitun
@@ -82,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdN]Oh
-PN,50604
-SC,0004
+PN,50605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 4/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 5/5
 OL,2,K
 OL,3,BKahden henkil|auton v{linen per{{najo
 OL,4,Bhidasti liikennett{ Nelostiell{
@@ -109,31 +136,3 @@ OL,20,Fmutta he eiv{t loukkaantuneet
 OL,21,Fonnettomuudessa.
 OL,22,K
 OL,23,K
-PN,50605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 5/5
-OL,2,K
-OL,3,BJyv{skyl{n ammattikorkeakoulun ylin
-OL,4,Bjohto sai tuomiot ty|syrjinn{st{ -
-OL,5,Bestiv{t et{ty|t vammaiselta
-OL,6,Bty|ntekij{lt{
-OL,7,GKeski-Suomen k{r{j{oikeus antoi
-OL,8,Gnelj{lle ammattikorkeakoulun johtajalle
-OL,9,Gsakkotuomion.
-OL,10,FKeski-Suomen k{r{j{oikeus on antanut
-OL,11,Fnelj{lle Jyv{skyl{n ammattikorkeakoulun
-OL,12,Feli Jamkin johtajalle tuomion
-OL,13,Fty|syrjinn{st{.
-OL,14,GTuomion mukaan ammattikorkeakoulun
-OL,15,Grehtori, hallintojohtaja,
-OL,16,Ghenkil|st|johtaja ja yksi
-OL,17,Gl{hiesihenkil|n{ toiminut henkil|
-OL,18,Golivat ev{nneet vammaiselta
-OL,19,Gty|ntekij{lt{ mahdollisuuden et{t|ihin
-OL,20,Gvuonna 2019.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDQbOh

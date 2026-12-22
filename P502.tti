@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
+OL,1,D]GEtel{-Savo          TIISTAI    G 1/5
+OL,2,K
+OL,3,BHein{vesi antoi luvan rakentaa kymmenen
+OL,4,Btuulivoimalaa Kilpim{elle
+OL,5,GRakentamisehdot t{yttyv{t, kun
+OL,6,Gtuulivoimapuiston osayleiskaava saa
+OL,7,Glainvoiman. Kaavasta on valitettu
+OL,8,Ghallinto-oikeuteen.
+OL,9,FKilpim{en tuulivoimapuistoon saa
+OL,10,Frakentaa kymmenen tuulivoimalaa, p{{tti
+OL,11,FHein{veden tekninen lautakunta. Se
+OL,12,Fmy|nsi OX2 Green Finlandille
+OL,13,Frakentamisluvat yksimielisesti.
+OL,14,GHein{veden tekninen johtaja Mikko
+OL,15,GLuostarinen kertoo, ett{ kunnassa
+OL,16,Ghalutaan edist{{ rakennuslupap{{t|ksi{,
+OL,17,Gvaikka valitusten k{sittely hidastaa
+OL,18,Gtuulivoimahankkeiden toteuttamista.
+OL,19,GN{in tuulivoimapuiston toteuttaja
+OL,20,Gp{{sisi rakentamaan heti, kun kaava saa
+OL,21,Gmahdollisesti lainvoiman.
+OL,22,K
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
 OL,2,K
 OL,3,BTestaa tietosi asemavisassa: vain
 OL,4,Btodellinen joukkoliikenteen tuntija
@@ -26,11 +53,11 @@ OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
 OL,21,Fett{ junaliikenteess{. Erityisesti
 OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
 OL,23,Ftalvikauden aikana.
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 3/5
 OL,2,K
 OL,3,BAuto vai julkiset? Yle otti kisan
 OL,4,BJoensuusta Ouluun
@@ -53,11 +80,11 @@ OL,20,Fett{ automatkat voivat hidastua, koska
 OL,21,Fteit{ ei ole varaa korjata.
 OL,22,K
 OL,23,K
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 3/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 4/5
 OL,2,K
 OL,3,BMies kuoli ulosajossa Pieks{m{ell{
 OL,4,GAuto p{{tyi ojaan ja t|rm{si puuhun
@@ -80,11 +107,11 @@ OL,20,Fhieman ennen iltaseitsem{{.
 OL,21,GPoliisi tutkii ulosajoa muun muassa
 OL,22,Gkuolemansyyn selvitt{misen{.
 OL,23,K
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 4/5
+OL,1,D]GEtel{-Savo          SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BSuomen tuulivoima takkuaa nyt, kun
 OL,4,Blavat j{{tyv{t - kestoa on vaikeaa
@@ -108,31 +135,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDHPOhydACOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 5/5
-OL,2,K
-OL,3,BMikkeli antoi vanhan s{hk|laitoksen
-OL,4,Bnuorille - pian b{ndit treenaavat
-OL,5,Bmaksutta ja kaikki on omissa k{siss{
-OL,6,GNuoret p{{tt{v{t itse, millaiset tilat
-OL,7,Gheille remontoidaan vanhaan
-OL,8,Gs{hk|laitokseen. He my|s vastaavat
-OL,9,Gtilojen py|ritt{misest{.
-OL,10,FMikkeliss{ nuoret ovat saaneet
-OL,11,Fainutlaatuisen mahdollisuuden: he
-OL,12,Fsuunnittelevat itselleen oman
-OL,13,Fkulttuurikeskuksen vanhaan
-OL,14,Fs{hk|laitokseen.
-OL,15,GSellaista Mikkeliss{ on kaivattu, sanoo
-OL,16,GJulius Hihnala.
-OL,17,FS{hkis on tarkoitettu kaikille 13-28-
-OL,18,Fvuotiaille, ja siell{ voi harrastaa
-OL,19,Filmaiseksi muun muassa musiikkia,
-OL,20,Fvalokuvausta ja ompelua.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDEJOhyDQbOh

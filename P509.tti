@@ -3,7 +3,34 @@ PN,50901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          SUNNUNTAI  G 1/5
+OL,1,D]GMeri-Lappi          TIISTAI    G 1/5
+OL,2,K
+OL,3,BOutokumpu hakee l{hes 400
+OL,4,Bkes{ty|ntekij{{ Tornion tehtaille ja
+OL,5,BKemin kaivokselle
+OL,6,GHaku p{{ttyy 31. tammikuuta, mutta osa
+OL,7,Gpaikoista t{ytet{{n jo aiemmin.
+OL,8,FTer{syhti| Outokumpu on aukaissut
+OL,9,Fkes{ty|ntekij|iden haun. Tornion
+OL,10,Ftehtailla ja Kemin kaivoksella t|it{ on
+OL,11,Ftarjolla l{hes 400 kes{ty|ntekij{lle.
+OL,12,GHaku p{{ttyy 31. tammikuuta, mutta osa
+OL,13,Gpaikoista t{ytet{{n jo aiemmin.
+OL,14,FYhti| ty|llist{{ kes{t|ihin sek{
+OL,15,Fkorkeakoulu- ett{ ammattiin
+OL,16,Fopiskelijoita. T|it{ on tarjolla
+OL,17,Ftuotannon prosessi- ja
+OL,18,Fkunnossapitoty|ss{ sek{ ty|njohto-,
+OL,19,Fasiantuntija- ja
+OL,20,Ftoimihenkil|teht{viss{.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,B"Tunsin itseni hyvin pieneksi" -
 OL,4,Bkapteeni Markku Soini ajoi Kemin
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kd@AO]^O]`Oh
-PN,50902
-SC,0002
+PN,50903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          SUNNUNTAI  G 2/5
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BMatkustajille karu yll{tys
 OL,4,BHaaparannassa: jatkoyhteys ei odottanut
@@ -54,11 +81,11 @@ OL,20,Gtulevasta junasta p{{see Haaparannan
 OL,21,Gasemalla k{tev{sti Ruotsin puolella
 OL,22,Gkulkevaan junaan ja p{invastoin.
 OL,23,K
-PN,50903
-SC,0003
+PN,50904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          LAUANTAI   G 3/5
+OL,1,D]GMeri-Lappi          LAUANTAI   G 4/5
 OL,2,K
 OL,3,BUlkomaiset matkailijat t{ytt{v{t Lapin
 OL,4,By|junat
@@ -81,11 +108,11 @@ OL,20,Fel{mys ja t{rke{ osa matkakokemusta.
 OL,21,GY|juna Lappiin on ollut turkkilaisen
 OL,22,GEzgi Turkmenin toivelistalla pitk{{n:
 OL,23,K
-PN,50904
-SC,0004
+PN,50905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          PERJANTAI  G 4/5
+OL,1,D]GMeri-Lappi          PERJANTAI  G 5/5
 OL,2,K
 OL,3,BLentoyhti| siirsi Kemin odottamat
 OL,4,Breittilennot Rovaniemelle -
@@ -109,31 +136,3 @@ OL,21,Fviestinn{st{ kertoo.
 OL,22,K
 OL,23,K
 OL,26,@ldM[OhmDGNO]ndISO]zd@AOh
-PN,50905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          TORSTAI    G 5/5
-OL,2,K
-OL,3,BKemin Teatterin loppuun myytyyn Jope-
-OL,4,Bn{ytelm{{n j{rjestet{{n seitsem{n
-OL,5,Blis{esityst{
-OL,6,GTeatterin mukaan kev{{n j{lkeen
-OL,7,Gn{ytelm{ poistuu lopullisesti Kemin
-OL,8,GTeatterin ohjelmistosta.
-OL,9,FKemin Teatterin Jope - Matkiva kulkuri
-OL,10,F-musiikkikomedialle j{rjestet{{n
-OL,11,Fseitsem{n lis{esityst{. Ne toteutetaan
-OL,12,Fhuhtikuun lopussa kahden per{kk{isen
-OL,13,Fviikon aikana.
-OL,14,GN{yt|ksist{ kuusi avataan myyntiin
-OL,15,G4.1.2027. Seitsem{s esitys on tarkoitus
-OL,16,Gj{rjest{{ vappuaattona. Se tulee
-OL,17,Gmyyntiin my|hemmin, jos aikataululliset
-OL,18,Ghaasteet saadaan purettua.
-OL,19,FLis{n{yt|kset pidet{{n 22.4. kello 19,
-OL,20,F23.4. kello 14 ja 19, 24.4. kello 13,
-OL,21,F26.4. kello 13, 27.4. kello 13.00 ja
-OL,22,F30.4. kello 13.
-OL,23,K
-OL,26,@qDKVOh

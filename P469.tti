@@ -17,12 +17,12 @@ OL,12,          13:20 Bergs}ker (55)B  Toto5
 OL,13,          20:00 Bjerke (64)
 OL,14,ke 23.12. 18:07 Teivo (02)F      Toto75
 OL,15,          19:30 Bolln{s (50)F    Toto75
-OL,16,          13:20 Axevalla (55)B   Toto5
-OL,17,          17:30 Jarlsberg (67)F  Toto65
-OL,18,to 24.12. 12:00 Skive (61)F      Toto64
-OL,19,pe 25.12. 14:30 Um}ker (50)F     Toto75
-OL,20,la 26.12. 13:00 Vermo (01)F      Toto75
-OL,21,          14:30 Solvalla (50)F   Toto75
+OL,16,          14:55 Deauville (79)
+OL,17,          12:55 Bordeaux Le (76)
+OL,18,          17:32 Cabourg (77)
+OL,19,          18:20 Gelsenkirch (78)
+OL,20,          13:20 Axevalla (55)B   Toto5
+OL,21,          17:30 Jarlsberg (67)F  Toto65
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
@@ -39,17 +39,17 @@ OL,8,   6 Ready To Race Ku19.12. 14,0a  4  79
 OL,9,F6. l{ht|
 OL,10,   1 Stonecapes Un H 16.12. 15,8a  6 293
 OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,12,FOhjastajanvaihdokset:
+OL,13,  L{ht|  1 nro  4 ajaa Tino Kev{{nranta
+OL,14,  L{ht|  1 nro  6 ajaa Mikko Ojanper{
+OL,15,  L{ht|  2 nro  8 ajaa Jarmo Saarela
+OL,16,  L{ht|  3 nro  1 ajaa Elina Leinonen
+OL,17,  L{ht|  3 nro  3 ajaa Tiia Vehvil{inen
+OL,18,  L{ht|  4 nro  8 ajaa Jarmo Saarela
+OL,19,  L{ht|  5 nro  7 ajaa Tiia Vehvil{inen
+OL,20,  L{ht|  6 nro  4 ajaa Tuukka Varis
+OL,21,  L{ht|  7 nro  6 ajaa Tommi Kylli{inen
+OL,22,  L{ht|  8 nro  7 ajaa Elina Leinonen
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46903
 SC,0003

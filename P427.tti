@@ -5,105 +5,105 @@ PS,8140
 CT,8,T
 OL,1,F]D         HELSINKI-VANTAA       D 1/4
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G05:15 Shanghai   AY088  LaskeutE05:04
-OL,4,F]D05:30 Osaka      AY068  LaskeutE05:07
-OL,5,F]D05:40 Soul       AY042  LaskeutE05:24
-OL,6,D]G05:45 Singapore  AY132  LaskeutE05:21
-OL,7,D]G05:45 Hong Kong  AY100  LaskeutE05:32
-OL,8,F]D06:00 Melbourne  AY146  L{hesty 05:50
-OL,9,F]D06:25 Tallinna   AY1036 Arvioit 06:21
-OL,10,D]G06:25 Kuopio     AY376  Arvioit 06:11
-OL,11,D]G06:30 Turku      AY230
-OL,12,F]D06:30 Tampere    AY270
-OL,13,F]D06:35 Rovaniemi  AY540  Arvioit 06:39
-OL,14,D]G06:35 Oulu       AY450  Arvioit 06:30
-OL,15,D]G06:45 Pori       RP690
-OL,16,F]D06:50 Tartto     AY1046
-OL,17,F]D06:55 Kokkola/Pi AY396  Arvioit 06:42
-OL,18,D]G07:20 Doha       QR303  Arvioit 07:03
-OL,19,D]G08:20 Riika      BT301
-OL,20,F]D08:35 Tukholma   AY826
-OL,21,F]D08:40 Tallinna   AY1012
-OL,22,D]G08:40 K||penhami AY964
-OL,23,D]G09:15 Maarianham AY212
+OL,3,D]G08:40 Tallinna   AY1012 Peruttu
+OL,4,F]D11:00 Dallas/Ft. AY020  LaskeutE11:00
+OL,5,F]D11:05 Oslo       AY912  LaskeutE10:56
+OL,6,D]G11:10 Kuusamo    AY482  LaskeutE11:15
+OL,7,D]G11:20 Hampuri    AY1422 LaskeutE11:03
+OL,8,F]D11:25 Rovaniemi  D82523 Arvioit 12:45
+OL,9,F]D11:30 K||penhami AY954  LaskeutE11:17
+OL,10,D]G11:35 Varsova C  AY1142 LaskeutE11:19
+OL,11,D]G11:35 Vilna      AY1102 LaskeutE11:13
+OL,12,F]D11:40 Berliini   AY1432 LaskeutE11:26
+OL,13,F]D11:50 Miami      AY008  Arvioit 12:40
+OL,14,D]G11:50 M~nchen    LH2460 LaskeutE11:37
+OL,15,D]G11:50 Ume}       AY312  LaskeutE11:34
+OL,16,F]D12:10 Troms|     AY936  L{hesty 11:51
+OL,17,F]D12:20 Lontoo Hea AY1340 Arvioit 12:19
+OL,18,D]G12:20 Krakova    AY1162 LaskeutE11:49
+OL,19,D]G12:30 Tallinna   AY1020
+OL,20,F]D12:30 Tukholma   AY654
+OL,21,F]D12:50 Oulu       AY644  Arvioit 13:33
+OL,22,D]G12:55 Gdansk     AY1172 Arvioit 12:31
+OL,23,D]G12:55 Shanghai   HO1607 Arvioit 12:34
 PN,42702
 SC,0002
 PS,8140
 CT,8,T
 OL,1,F]D         HELSINKI-VANTAA       D 2/4
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G09:35 Kuopio     AY362
-OL,4,F]D09:55 Oulu       AY434
-OL,5,F]D09:55 Tukholma   AY802
-OL,6,D]G10:05 Tukholma   D82603
-OL,7,D]G10:20 Riika      AY1072
-OL,8,F]D10:25 Rovaniemi  AY532
-OL,9,F]D10:25 Kittil{    AY572
-OL,10,D]G10:35 K||penhami SK1706
-OL,11,D]G10:35 Tukholma   SK702
-OL,12,F]D10:40 Bryssel    AY1550
-OL,13,F]D10:40 Tallinna   AY1014
-OL,14,D]G10:45 Ivalo      AY602
-OL,15,D]G10:45 Pariisi Ch AY1582
-OL,16,F]D10:50 Tukholma   AY804
-OL,17,F]D10:55 G|teborg   AY862
-OL,18,D]G11:00 Dallas/Ft. AY020  Arvioit 10:50
-OL,19,D]G11:00 Istanbul   TK1761
-OL,20,F]D11:05 Oslo       AY912
-OL,21,F]D11:10 Kuusamo    AY482
-OL,22,D]G11:10 Lontoo Sta FR9145
-OL,23,D]G11:20 Hampuri    AY1422
+OL,3,D]G12:55 Frankfurt  VL848  Arvioit 12:58
+OL,4,F]D13:00 Reykjavik  FI342  Arvioit 12:55
+OL,5,F]D13:05 Ateena     A3764  Arvioit 12:50
+OL,6,D]G13:10 Amsterdam  KL1251 Arvioit 13:09
+OL,7,D]G13:15 Istanbul   PC1311 Arvioit 12:41
+OL,8,F]D13:20 Pariisi Ch AF1176 Arvioit 13:03
+OL,9,F]D13:25 Luxembourg AY1316 Arvioit 13:14
+OL,10,D]G13:55 New York J AY016  Arvioit 13:46
+OL,11,D]G13:55 Dubai      EK167  Arvioit 13:32
+OL,12,F]D14:05 M~nchen    AY1402 Arvioit 13:56
+OL,13,F]D14:10 Delhi      AY122  Arvioit 13:20
+OL,14,D]G14:10 Antalya    PC5165 Arvioit 13:25
+OL,15,D]G14:15 D~sseldorf AY1392
+OL,16,F]D14:15 Vaasa      AY314  Arvioit 14:41
+OL,17,F]D14:25 Z~rich     AY1512 Arvioit 14:30
+OL,18,D]G14:25 Stavanger  AY824
+OL,19,D]G14:30 Pariisi Ch AY1572
+OL,20,F]D14:40 Tokio      JL047  Arvioit 14:15
+OL,21,F]D14:40 Troms|     AY542
+OL,22,D]G14:40 Kuusamo    AY486
+OL,23,D]G14:45 Amsterdam  AY1302
 PN,42703
 SC,0003
 PS,8140
 CT,8,T
 OL,1,F]D         HELSINKI-VANTAA       D 3/4
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G11:25 Rovaniemi  D82523
-OL,4,F]D11:30 K||penhami AY954
-OL,5,F]D11:35 Vilna      AY1102
-OL,6,D]G11:35 Varsova C  AY1142
-OL,7,D]G11:40 Berliini   AY1432
-OL,8,F]D11:50 Miami      AY008  Arvioit 12:36
-OL,9,F]D11:50 M~nchen    LH2460
-OL,10,D]G11:50 Ume}       AY312
-OL,11,D]G12:10 Troms|     AY936
-OL,12,F]D12:20 Krakova    AY1162
-OL,13,F]D12:20 Lontoo Hea AY1340
-OL,14,D]G12:30 Tallinna   AY1020
-OL,15,D]G12:30 Tukholma   AY654
-OL,16,F]D12:50 Oulu       AY644
-OL,17,F]D12:55 Frankfurt  VL848
-OL,18,D]G12:55 Shanghai   HO1607 Arvioit 12:30
-OL,19,D]G12:55 Gdansk     AY1172
-OL,20,F]D13:00 Reykjavik  FI342  Arvioit 12:50
-OL,21,F]D13:05 Ateena     A3764
-OL,22,D]G13:10 Amsterdam  KL1251
-OL,23,D]G13:15 Istanbul   PC1311
+OL,3,D]G14:45 Pori       RP694
+OL,4,F]D14:45 Edinburgh  AY1372
+OL,5,F]D14:45 Manchester AY1362
+OL,6,D]G14:45 Dublin     AY1382
+OL,7,D]G14:50 Ivalo      AY604
+OL,8,F]D14:50 Bryssel    AY1542
+OL,9,F]D14:50 Geneve     AY1532 Arvioit 14:47
+OL,10,D]G14:50 Bergen     AY806  Arvioit 15:20
+OL,11,D]G14:50 Tukholma   SK708
+OL,12,F]D14:55 Oslo       AY914
+OL,13,F]D14:55 Praha      AY1222
+OL,14,D]G15:00 Frankfurt  AY1412
+OL,15,D]G15:00 Budapest   AY1252
+OL,16,F]D15:00 Milan Malp AY1752
+OL,17,F]D15:00 Riika      AY1074
+OL,18,D]G15:05 Wien       AY1472
+OL,19,D]G15:05 Tartto     AY1048
+OL,20,F]D15:10 Vilna      AY1104
+OL,21,F]D15:10 Tallinna   AY1022
+OL,22,D]G15:10 Barcelona  AY1654
+OL,23,D]G15:10 Kittil{    AY574
 PN,42704
 SC,0004
 PS,8140
 CT,8,T
 OL,1,F]D         HELSINKI-VANTAA       D 4/4
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G13:20 Pariisi Ch AF1176
-OL,4,F]D13:25 Luxembourg AY1316
-OL,5,F]D13:55 Dubai      EK167
-OL,6,D]G13:55 New York J AY016  Arvioit 13:37
-OL,7,D]G14:05 M~nchen    AY1402
-OL,8,F]D14:10 Delhi      AY122  Arvioit 13:19
-OL,9,F]D14:10 Antalya    PC5165
-OL,10,D]G14:15 D~sseldorf AY1392
-OL,11,D]G14:15 Vaasa      AY314
-OL,12,F]D14:25 Stavanger  AY824
-OL,13,F]D14:25 Z~rich     AY1512
-OL,14,D]G14:30 Pariisi Ch AY1572
-OL,15,D]G14:40 Troms|     AY542
-OL,16,F]D14:40 Kuusamo    AY486
-OL,17,F]D14:40 Tokio      JL047  Arvioit 14:08
-OL,18,D]G14:45 Dublin     AY1382
-OL,19,D]G14:45 Edinburgh  AY1372
-OL,20,F]D14:45 Manchester AY1362
-OL,21,F]D14:45 Amsterdam  AY1302
-OL,22,D]G14:45 Pori       RP694
-OL,23,D]G14:50 Bergen     AY806
+OL,3,D]G15:10 Rooma      AY1762
+OL,4,F]D15:15 Gazipasa   AY1932 Arvioit 15:21
+OL,5,F]D15:15 Lontoo Hea AY1332
+OL,6,D]G15:15 Kuopio     AY366
+OL,7,D]G15:15 Tukholma   AY810
+OL,8,F]D15:20 Oulu       AY438
+OL,9,F]D15:20 Rovaniemi  AY534
+OL,10,D]G15:20 Hampuri    AY1424
+OL,11,D]G15:25 Ume}       AY888
+OL,12,F]D15:25 G|teborg   AY864
+OL,13,F]D15:25 K||penhami SK1712
+OL,14,D]G15:25 Reykjavik  AY992
+OL,15,D]G15:30 Madrid     AY1662 Arvioit 15:43
+OL,16,F]D15:35 K||penhami AY958
+OL,17,F]D15:35 Bangkok    AY142  Arvioit 15:30
+OL,18,D]G15:50 Varsova C  AY1144
+OL,19,D]G16:15 Tukholma   AY812
+OL,20,F]D16:20 Berliini   AY1434
+OL,21,F]D16:25 Rovaniemi  AY546
+OL,22,D]G16:40 Pariisi Ch AF1070
+OL,23,D]G16:45 Istanbul   PC1313
