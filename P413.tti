@@ -3,77 +3,77 @@ PN,41301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 11.49   G 1/3
+OL,1,D]GM    TIES[[ 22.12.2026 17.54   G 1/3
 OL,3,C]D          Pohjoinen Suomi
 OL,4,K
-OL,5, Tie 4  K{rs{m{ki   ilma   0,3 Heik.lumi
-OL,6,                    tie   -0,4 M{rk{
+OL,5, Tie 4  K{rs{m{ki   ilma  -0,9 Heik.sade
+OL,6,                    tie   -0,8 Kuiva
 OL,7,K
-OL,8, Tie 4  Oulu        ilma  -0,7 Pouta
-OL,9,                    tie   -0,3 Vikaa
+OL,8, Tie 4  Oulu        ilma  -2,1 Pouta
+OL,9,                    tie   -1,2 Vikaa
 OL,10,K
-OL,11, Tie 4  Kemi        ilma  -3,6 Pouta
-OL,12,                    tie   -3,7 Kostea
+OL,11, Tie 4  Kemi        ilma  -8,4 Pouta
+OL,12,                    tie   -6,9 Mahd.liuk
 OL,13,K
-OL,14, Tie 4  Rovaniemi   ilma  -3,9 Pouta
+OL,14, Tie 4  Rovaniemi   ilma -10,8 Pouta
 OL,15,                    tie     -  Vikaa
 OL,16,K
-OL,17, Tie 4  Vuoj{rvi    ilma  -7,5 Pouta
-OL,18,                    tie   -5,2 J{inen
+OL,17, Tie 4  Vuoj{rvi    ilma -15,7 Pouta
+OL,18,                    tie  -10,4 J{inen
 OL,19,K
-OL,20, Tie 4  Saariselk{  ilma  -6,2 Pouta
-OL,21,                    tie   -8,6 J{inen
+OL,20, Tie 4  Saariselk{  ilma  -7,7 Pouta
+OL,21,                    tie   -9,4 J{inen
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 11.49   G 2/3
+OL,1,D]GM    TIES[[ 22.12.2026 17.54   G 2/3
 OL,3,C]D          Pohjoinen Suomi
 OL,4,K
-OL,5, Tie970 Nuorgam     ilma  -4,1 Pouta
-OL,6,                    tie   -6,7 Kuura
+OL,5, Tie970 Nuorgam     ilma   1,4 Pouta
+OL,6,                    tie   -5,0 Kuura
 OL,7,K
-OL,8, Tie 5  Pelkosennie ilma  -5,2 Pouta
-OL,9,                    tie   -5,4 J{inen
+OL,8, Tie 5  Pelkosennie ilma -12,2 Pouta
+OL,9,                    tie   -8,8 J{inen
 OL,10,K
-OL,11, Tie 5  Paltamo     ilma   0,0 Pouta
-OL,12,                    tie   -0,3 Kostea
+OL,11, Tie 5  Paltamo     ilma  -1,1 Heik.lumi
+OL,12,                    tie   -0,7 Kuiva
 OL,13,K
-OL,14, Tie 8  Kalajoki    ilma   0,1 Pouta
-OL,15,                    tie   -0,1 Kostea
+OL,14, Tie 8  Kalajoki    ilma  -0,2 Pouta
+OL,15,                    tie   -0,5 Kostea
 OL,16,K
-OL,17, Tie 20 Pudasj{rvi  ilma  -0,3 Pouta
-OL,18,                    tie   -0,8 Mahd.liuk
+OL,17, Tie 20 Pudasj{rvi  ilma  -2,6 Heik.lumi
+OL,18,                    tie   -2,4 Luminen
 OL,19,K
-OL,20, Tie 20 Kuusamo     ilma  -0,5 Pouta
-OL,21,                    tie   -1,3 M{rk{
+OL,20, Tie 20 Kuusamo     ilma  -4,0 Pouta
+OL,21,                    tie   -3,2 Mahd.liuk
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 11.49   G 3/3
+OL,1,D]GM    TIES[[ 22.12.2026 17.54   G 3/3
 OL,3,C]D          Pohjoinen Suomi
 OL,4,K
-OL,5, Tie 21 Ylitornio   ilma  -8,3 Pouta
-OL,6,                    tie   -6,1 J{inen
+OL,5, Tie 21 Ylitornio   ilma -12,4 Pouta
+OL,6,                    tie   -8,9 J{inen
 OL,7,K
-OL,8, Tie 21 Pello       ilma -13,3 Pouta
-OL,9,                    tie   -9,1 Luminen
+OL,8, Tie 21 Pello       ilma -17,9 Pouta
+OL,9,                    tie  -13,2 Kuiva
 OL,10,K
-OL,11, Tie 21 Muonio      ilma -15,4 Pouta
-OL,12,                    tie   -9,0 J{inen
+OL,11, Tie 21 Muonio      ilma -17,8 Heik.lumi
+OL,12,                    tie  -12,2 J{inen
 OL,13,K
-OL,14, Tie 21 Kilpisj{rvi ilma  -3,3 Heik.lumi
+OL,14, Tie 21 Kilpisj{rvi ilma  -6,9 Pouta
 OL,15,                    tie     -
 OL,16,K
-OL,17, Tie 22 Utaj{rvi    ilma  -0,4 Pouta
-OL,18,                    tie   -0,5 M{rk{
+OL,17, Tie 22 Utaj{rvi    ilma  -2,3 Heik.lumi
+OL,18,                    tie   -1,8 J{inen
 OL,19,K
-OL,20, Tie 78 Ranua       ilma  -2,7 Pouta
-OL,21,                    tie   -2,0 Kuiva
+OL,20, Tie 78 Ranua       ilma  -6,8 Pouta
+OL,21,                    tie   -4,8 Kuiva
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi

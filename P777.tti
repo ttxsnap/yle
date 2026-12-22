@@ -6,33 +6,6 @@ CT,8,T
 OL,1,D]GRadio   G]                     D 1/5
 OL,2,D]GVega    G]D    Tisdag 22.12.
 OL,3,T#########^W############################
-OL,4, 10.03GVega F|rmiddag
-OL,5, 11.00GYle Nyheter
-OL,6, 11.03GVega F|rmiddag
-OL,7, 11.30G22.12.2026 Yle Nyheter p} l{tt
-OL,8,      Gsvenska
-OL,9, 11.35GVega F|rmiddag
-OL,10, 12.00GYle Nyheter
-OL,11, 12.03GSlaget - dagens debatt:
-OL,12,      GGatuprotester och d|dshot - vart
-OL,13,      G{r Israel p} v{g?
-OL,14, 12.35GVega Musik
-OL,15, 13.00GYle Nyheter, v{der- och
-OL,16,      Gsj|rapport
-OL,17, 13.13GVega Eftermiddag
-OL,18, 14.00GYle Nyheter
-OL,19, 14.03GVega Eftermiddag
-OL,20, 15.00GYle Nyheter
-OL,21, 15.03GVega Eftermiddag
-OL,22, 16.00GYle Nyheter och sport
-OL,23,G]D    Nyheter 700
-PN,77702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]GRadio   G]                     D 2/5
-OL,2,D]GVega    G]D    Tisdag 22.12.
-OL,3,T#########^W############################
 OL,4, 16.09GVega Eftermiddag
 OL,5, 17.00GYle Nyheter
 OL,6, 17.09GNyhetspoddens inrikes}r 2026:
@@ -53,11 +26,11 @@ OL,20,      Gdel 1/3
 OL,21, 20.36GVega Musik
 OL,22, 21.00GYle Nyheter
 OL,23,G]D    Nyheter 700
-PN,77703
-SC,0003
+PN,77702
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 3/5
+OL,1,D]GRadio   G]                     D 2/5
 OL,2,D]GVega    G]D    Tisdag 22.12.
 OL,3,T#########^W############################
 OL,4, 21.03GDen klassiska konserten:
@@ -80,11 +53,11 @@ OL,20, 06.54GAndrum
 OL,21, 07.00GYle Nyheter
 OL,22, 07.07GVega Morgon
 OL,23,G]D    Nyheter 700
-PN,77704
-SC,0004
+PN,77703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 4/5
+OL,1,D]GRadio   G]                     D 3/5
 OL,2,D]GVega    G]D    Onsdag 23.12.
 OL,3,T#########^W############################
 OL,4, 07.33GVega Morgon
@@ -107,11 +80,11 @@ OL,20, 12.35GVega Musik
 OL,21, 13.00GYle Nyheter, v{der- och
 OL,22,      Gsj|rapport
 OL,23,G]D    Nyheter 700
-PN,77705
-SC,0005
+PN,77704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 5/5
+OL,1,D]GRadio   G]                     D 4/5
 OL,2,D]GVega    G]D    Onsdag 23.12.
 OL,3,T#########^W############################
 OL,4, 13.13GVega Eftermiddag
@@ -122,15 +95,42 @@ OL,8, 15.03GVega Eftermiddag
 OL,9, 16.00GYle Nyheter och sport
 OL,10, 16.09GVega Eftermiddag
 OL,11, 17.00GYle Nyheter
-OL,12, 17.09GNyhetspodden
-OL,13, 17.25GLite klokare
-OL,14, 18.00GYle Nyheter
-OL,15, 18.03GLite klokare
-OL,16, 19.00GYle Nyheter, v{der- och
-OL,17,      Gsj|rapport
-OL,18, 19.15GAftonandakt
-OL,19, 19.22GSpr}ket: Det f}r du kalla din
-OL,20,      Gingifta moster
-OL,21, 19.52GVega Musik
-OL,22, 20.00GYle Nyheter
+OL,12, 17.09GNyhetspoddens utrikes}r 2026:
+OL,13,      GProtestv}g, USA och otrogna
+OL,14,      Gmiljard{rer
+OL,15, 17.25GLite klokare
+OL,16, 18.00GYle Nyheter
+OL,17, 18.03GLite klokare
+OL,18, 19.00GYle Nyheter, v{der- och
+OL,19,      Gsj|rapport
+OL,20, 19.15GAftonandakt
+OL,21, 19.22GSpr}ket: Det f}r du kalla din
+OL,22,      Gingifta moster
+OL,23,G]D    Nyheter 700
+PN,77705
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GRadio   G]                     D 5/5
+OL,2,D]GVega    G]D    Onsdag 23.12.
+OL,3,T#########^W############################
+OL,4, 19.52GVega Musik
+OL,5, 20.00GYle Nyheter
+OL,6, 20.03GL|rdagsg{sten: Jessica Grabowsky
+OL,7, 21.00GYle Nyheter
+OL,8, 21.03GVega Rock
+OL,9, 22.00GYle Nyheter, v{der- och
+OL,10,      Gsj|rapport
+OL,11, 22.15GDisco p} finska: Disco}ret 1975
+OL,12, 23.12GVerkligheten i P3: Malins kamp
+OL,13,      Gf|r uppr{ttelse efter kv{llen hon
+OL,14,      Ginte minns
+OL,15, 23.40GVega Musik
+OL,16,K
+OL,17,     B  Torsdag 24.12.B
+OL,18, 00.00GNattklassiskt
+OL,19, 06.00GLuciamorgon
+OL,20, 06.17GVega julmusik
+OL,21, 07.00GFinlandssvensk julmusik med
+OL,22,      GM}rten - Del 1
 OL,23,G]D    Nyheter 700

@@ -3,7 +3,91 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 1/5
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 1/5
+OL,2,K
+OL,3,BTietomurto Fimlabin lomakepalveluun
+OL,4,Bkoskee my|s Pohteen asiakkaita -
+OL,5,Bhenkil|tietoja on vaarantunut
+OL,6,GTietomurto ei koske
+OL,7,Glaboratoriotutkimusten tuloksia eik{
+OL,8,Glaboratoriotietoj{rjestelmi{. Asia
+OL,9,Gn{ytt{{ koskevan enint{{n noin
+OL,10,Gkahtakymment{ Pohteen asiakasta.
+OL,11,FFimlabin s{hk|iseen lomakepalveluun on
+OL,12,Fkohdistunut tietomurto, jossa
+OL,13,Fulkopuolinen taho on p{{ssyt
+OL,14,Fluvattomasti j{rjestelm{{n ja ladannut
+OL,15,Fsielt{ asiakkaiden t{ytt{mi{
+OL,16,Flomaketietoja. Kyseess{ on erillinen
+OL,17,Fj{rjestelm{, jonka kautta asiakkaat
+OL,18,Fovat voineet tilata
+OL,19,Fn{ytteenottotarvikkeita kotiin.
+OL,20,GTietomurto ei koske
+OL,21,Glaboratoriotutkimusten tuloksia eik{
+OL,22,Glaboratoriotietoj{rjestelmi{.
+OL,23,K
+OL,26,@lDP`Oh
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 2/5
+OL,2,K
+OL,3,BTeknologiayhti| Uroksen avainhenkil|it{
+OL,4,Bsyytet{{n t|rkeist{ talousrikoksista
+OL,5,GNyt nostetut syytteet koskevat
+OL,6,Gep{iltyj{ rikoksia, jotka ajoittuvat
+OL,7,Gvuosille 2019-2021. Osa yhti|t{
+OL,8,Gkoskevista rikostutkinnoista on yh{
+OL,9,Gkesken.
+OL,10,FSyytt{j{t ovat nostaneet syytteet
+OL,11,Fkolmea teknologiayhti| Uros Oy:n
+OL,12,Fhallintoon kuulunutta henkil|{ vastaan,
+OL,13,Ftiedottaa Syytt{j{laitos.
+OL,14,GYhti|n hallituksen entist{
+OL,15,Gpuheenjohtajaa, entist{ hallituksen
+OL,16,Gj{sent{ ja toimitusjohtajaa sek{
+OL,17,Gentist{ talousjohtajaa syytet{{n
+OL,18,Gt|rke{st{ velallisen ep{rehellisyydest{
+OL,19,Gja t|rke{st{ kirjanpitorikoksesta.
+OL,20,FLis{ksi hallituksen entist{
+OL,21,Fpuheenjohtajaa syytet{{n t|rke{st{
+OL,22,Fv{{rennyksest{.
+OL,23,K
+OL,26,@oDGNOh
+PN,51303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 3/5
+OL,2,K
+OL,3,BAila Savolainen sai l{{k{rilt{ puhelun,
+OL,4,Bja lasku tuli per{ss{: "R|yhke{{
+OL,5,Bperint{{"
+OL,6,GHyvinvointialueet korvaavat
+OL,7,Gerikoisl{{k{rin vastaanottoja
+OL,8,Ghoitopuheluilla. Yle selvitti puhelujen
+OL,9,Ghinnat: vaihtelu on suurta, ja
+OL,10,Genimm{ismaksu nousee.
+OL,11,FHyvinvointialueet korvaavat
+OL,12,Fl{{k{rivastaanottoja maksullisilla
+OL,13,Fpuheluilla, ja ne ovat jatkossa entist{
+OL,14,Fkalliimpia.
+OL,15,GYle selvitti erikoissairaanhoidon
+OL,16,Ghoitopuheluk{yt{nt|j{ kaikilta
+OL,17,Ghyvinvointialueilta.
+OL,18,FMaksuja perit{{n yli 18-vuotiaiden
+OL,19,Fhoitopuheluista, jotka vastaavat
+OL,20,Fk{ynti{ l{{k{rin luona. T{ll{ hetkell{
+OL,21,Fsummat vaihtelevat
+OL,22,Fhyvinvointialueittain 20 eurosta v{h{n
+OL,23,Fyli 70 euroon.
+OL,26,@lDLXO]mdDIO]
+PN,51304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 4/5
 OL,2,K
 OL,3,BKiekkofanit p|yristyiv{t liigan
 OL,4,Bjakautumisesta: "Miksi Kiekko-Espoo tai
@@ -27,11 +111,11 @@ OL,21,Fsuunnitelmien ulkopuolelle j{{v{n
 OL,22,Fseuran kannattajilta.
 OL,23,K
 OL,26,@ldHQO]mdPaO]
-PN,51302
-SC,0002
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
 OL,2,K
 OL,3,BKalliisiin ruokakauppoihin tullaan
 OL,4,Bhinnasta huolimatta - asiakkaat
@@ -55,85 +139,3 @@ OL,21,FRuokakauppojen hintaeroja voi
 OL,22,Ftarkastella t{ss{ jutussa.
 OL,23,K
 OL,26,@ldJUOh
-PN,51303
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 3/5
-OL,2,K
-OL,3,BPohde lopetti terveyssosiaality|n kolme
-OL,4,Bvuotta sitten - haavoittuvassa asemassa
-OL,5,Bolevien avun saanti on vaarantunut
-OL,6,GNykyinen malli ei toimi, arvioi
-OL,7,Gtarkastuslautakunta. Pohjois-Pohjanmaan
-OL,8,Ghyvinvointialueen aluevaltuusto
-OL,9,Gkeskusteli vilkkaasti lautakunnan
-OL,10,Graportista.
-OL,11,FPohjois-Pohjanmaan hyvinvointialueen
-OL,12,Fterveyssosiaality|n uudistus ei ole
-OL,13,Fnykyisell{{n onnistunut, Pohteen
-OL,14,Ftarkastuslautakunta arvioi maanantain
-OL,15,Faluevaltuustossa esitt{m{ss{{n
-OL,16,Fraportissa.
-OL,17,GPohde p{{tti syksyll{ 2023 lopettaa
-OL,18,Gterveyssosiaality|n alueellaan. Muilla
-OL,19,Gsuurilla hyvinvointialueilla
-OL,20,Gsosiaality|ntekij|it{ on sairaaloissa
-OL,21,Gedelleen.
-OL,22,K
-OL,23,K
-OL,26,@ldGOOh
-PN,51304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 4/5
-OL,2,K
-OL,3,BVaasalainen teknologiayritys toteuttaa
-OL,4,Bnelj{ akkuvarastohanketta saksalaisen
-OL,5,Benergiasijoittajan kanssa
-OL,6,GProjektit sijoittuvat Pohjanmaalle,
-OL,7,GEtel{-Pohjanmaalle ja Pohjois-
-OL,8,GPohjanmaalle. Niiden yhteiskapasiteetti
-OL,9,Gon 1740 megawattituntia.
-OL,10,FVaasalainen energiateknologiayritys VEO
-OL,11,Ftoteuttaa nelj{
-OL,12,Fakkuenergiavarastointiprojektia
-OL,13,Fyhteisty|ss{ saksalaisen sijoitusyhti|n
-OL,14,FPrime Capitalin kanssa.
-OL,15,GProjektit sijoittuvat Vaasaan,
-OL,16,GMustasaaren Tuovilaan, Teuvalle ja
-OL,17,GPyh{salmeen. Niiden yhteiskapasiteetti
-OL,18,Gon 1740 megawattituntia.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
-OL,2,K
-OL,3,BYksi kuoli ty|tapaturmassa
-OL,4,BHaapaj{rvell{
-OL,5,GTy|tapaturma sattui Haapaj{rvell{
-OL,6,GKopsankankaalla
-OL,7,FYksi henkil| on kuollut ty|tapaturmassa
-OL,8,FHaapaj{rvell{ sunnuntaina, tiedottaa
-OL,9,Fpoliisi.
-OL,10,GTy|tapaturmassa kuoli 1990-luvulla
-OL,11,Gsyntynyt mies. Tapaturma sattui noin
-OL,12,Gyhdeks{n aikaan aamulla.
-OL,13,FKolme ty|ntekij{{ oli valmistautunut
-OL,14,Fsiirt{m{{n maaper{tutkimukseen
-OL,15,Fk{ytett{v{{ timanttiporaa. Laitteiston
-OL,16,Fkuljetuskuntoon laittamisen yhteydess{
-OL,17,Ftimanttiporaan tuli yll{tt{v{
-OL,18,Ftoimintah{iri|.
-OL,19,GTy|ntekij{t yrittiv{t korjata laitetta.
-OL,20,GPoliisin alustavan arvion mukaan
-OL,21,Ginhimillisen virheen takia kaksi
-OL,22,Gty|ntekij{{ j{i puristuksiin
-OL,23,Glaitteeseen.

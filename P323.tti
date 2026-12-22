@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,32301
-SC,0001
+PN,32300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
+OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Tiistai 22.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 09.30GMeid{n maamme - V}rt land:
-OL,6,      GPohjanlahti ja l{nsirannikkoBA
-OL,7, 10.00GVintage-valtakuntaETBA
-OL,8, 10.30GEr{tulillaET
-OL,9, 11.00GMuisti: Kuka keksi Afrikan T{hden
-OL,10,      ET
-OL,11, 13.00GAkallinen miesG(7)ET
-OL,12, 14.50GSeitsem{s taivasETBA
-OL,13, 16.00GNimip{iv{onnittelu: 22.12.
-OL,14, 16.01GJoulukalenteri: J{{t{v{ seikkailu
-OL,15,      G(S)ET
-OL,16, 16.40GKapteeni H||kin seikkailutET
-OL,17, 17.06GVihdoinkin joulu Str|ms|ss{BA
-OL,18, 18.05GKaipuu maalleBA
-OL,19, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,20, 18.50GTarinoiden Ruisrock: EllinooraET
-OL,21, 19.00GAkuutti: Me ollaan
-OL,22,      Gelinsiirtolistalla!G(7)ETBA
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Tiistai 22.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 18.50GTarinoiden Ruisrock: EllinooraET
-OL,6, 19.00GAkuutti: Me ollaan
-OL,7,      Gelinsiirtolistalla!G(7)ETBA
-OL,8, 19.29GYle Uutiset 20.30ETFA
-OL,9, 19.55GUrheiluruutuFA
-OL,10, 20.00GA-studioETBA
-OL,11, 20.35GEfter NioBA
-OL,12, 21.35GSchjerfbeck New YorkissaETBA
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,5, 16.00GNimip{iv{onnittelu: 22.12.
+OL,6, 16.01GJoulukalenteri: J{{t{v{ seikkailu
+OL,7,      G(S)ET
+OL,8, 16.40GKapteeni H||kin seikkailutET
+OL,9, 17.06GVihdoinkin joulu Str|ms|ss{BA
+OL,10, 18.05GKaipuu maalleBA
+OL,11, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,12, 18.50GTarinoiden Ruisrock: EllinooraET
+OL,13, 19.00GAkuutti: Me ollaan
+OL,14,      Gelinsiirtolistalla!G(7)ETBA
+OL,15, 19.29GYle Uutiset 20.30ETFA
+OL,16, 19.55GUrheiluruutuFA
+OL,17, 20.00GA-studioETBA
+OL,18, 20.35GEfter NioBA
+OL,19, 21.35GSchjerfbeck New YorkissaETBA
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

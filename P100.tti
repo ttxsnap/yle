@@ -12,20 +12,20 @@ OL,6,M162 Ty|llisyyden lasku pys{htyi
 OL,7,
 OL,8,M106 Kela:2500 ei saa tukia ennen joulua
 OL,9,
-OL,10,F107 KELAN H[IRI\ OHI
-OL,11,K
+OL,10,M163 STT myy osan toiminnastaan
+OL,11,
 OL,12,M134 Kurdistanin sodanuhka v{istyi
 OL,13,
 OL,14,K
 OL,15,M203 Niskanen j{{ pois Tour de Skilt{
 OL,16,
 OL,17,Vppppppppppppppppppppppppppppppppppppppp
-OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
-OL,19,F]D331 TEKSTITYS     351-352 TV1:SS[
-OL,20,F]D344 Y\KLASSINEN   353-354 TV2:SSA
-OL,21,F]D870DKULUTTAJA    D359-360 YLE TEEMA
-OL,22,D]GFirst Excursions in Teletext 805-806
-OL,23,D]GKelitietoa tien p{{lt{       410-414
+OL,18,F]D331 TEKSTITYS     357-358 ELOKUVAT
+OL,19,F]D348 RADIO SUOMI   801 VIIKKOMAKASIINI
+OL,20,F]D344 Y\KLASSINEN   359-360 YLE TEEMA
+OL,21,F]D599 YHTEYSTIEDOT  860 KANSALAISTAITO
+OL,22,D]GNews in English              190-194
+OL,23,D]GAjatus p{iv{lle                  895D
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
@@ -43,8 +43,8 @@ OL,6,M162 Ty|llisyyden lasku pys{htyi
 OL,7,
 OL,8,M106 Kela:2500 ei saa tukia ennen joulua
 OL,9,
-OL,10,F107 KELAN H[IRI\ OHI
-OL,11,K
+OL,10,M163 STT myy osan toiminnastaan
+OL,11,
 OL,12,M134 Kurdistanin sodanuhka v{istyi
 OL,13,
 OL,14,K
@@ -55,8 +55,8 @@ OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
 OL,19,B]D201 URHEILU  350 RADIOT 470 VEIKKAUS
 OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
 OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
-OL,22,D]GS{{ paikkakunnittain         406-408
-OL,23,D]GTeksti-TV:n joulukalenterit      830
+OL,22,D]GSuklaakakku,ranskalaiset piparit 811
+OL,23,D]GLahjakortti lahjaksi             862
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
@@ -74,20 +74,20 @@ OL,6,M162 Ty|llisyyden lasku pys{htyi
 OL,7,
 OL,8,M106 Kela:2500 ei saa tukia ennen joulua
 OL,9,
-OL,10,F107 KELAN H[IRI\ OHI
-OL,11,K
+OL,10,M163 STT myy osan toiminnastaan
+OL,11,
 OL,12,M134 Kurdistanin sodanuhka v{istyi
 OL,13,
 OL,14,K
 OL,15,M203 Niskanen j{{ pois Tour de Skilt{
 OL,16,
 OL,17,Vppppppppppppppppppppppppppppppppppppppp
-OL,18,F]D331 TEKSTITYS     357-358 ELOKUVAT
-OL,19,F]D348 RADIO SUOMI   801 VIIKKOMAKASIINI
-OL,20,F]D344 Y\KLASSINEN   359-360 YLE TEEMA
-OL,21,F]D599 YHTEYSTIEDOT  860 KANSALAISTAITO
-OL,22,D]GNews in English              190-194
-OL,23,D]GAjatus p{iv{lle                  895D
+OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
+OL,19,F]D331 TEKSTITYS     351-352 TV1:SS[
+OL,20,F]D344 Y\KLASSINEN   353-354 TV2:SSA
+OL,21,F]D870DKULUTTAJA    D359-360 YLE TEEMA
+OL,22,D]GFirst Excursions in Teletext 805-806
+OL,23,D]GKelitietoa tien p{{lt{       410-414
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
@@ -105,8 +105,8 @@ OL,6,M162 Ty|llisyyden lasku pys{htyi
 OL,7,
 OL,8,M106 Kela:2500 ei saa tukia ennen joulua
 OL,9,
-OL,10,F107 KELAN H[IRI\ OHI
-OL,11,K
+OL,10,M163 STT myy osan toiminnastaan
+OL,11,
 OL,12,M134 Kurdistanin sodanuhka v{istyi
 OL,13,
 OL,14,K
@@ -117,8 +117,8 @@ OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
 OL,19,B]D201 URHEILU  350 RADIOT 470 VEIKKAUS
 OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
 OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
-OL,22,D]GSuklaakakku,ranskalaiset piparit 811
-OL,23,D]GLahjakortti lahjaksi             862
+OL,22,D]GS{{ paikkakunnittain         406-408
+OL,23,D]GTeksti-TV:n joulukalenterit      830
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,20401
-SC,0001
+PN,20400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]  DHIIHTO       ] Gyle.fi/urheilG 1/2
+OL,1,B]  DHIIHTOLAJIT   ]   GVALINTOJA
 OL,2,T#######################################
 OL,3,K
-OL,4,BSUOMEN JOUKKUE TOUR DE SKILLE 1.-10.1.
+OL,4,BHIIHT[J[T TOUR DE SKILLE 1.1.-10.1.
 OL,5,K
-OL,6,GJasmi Joensuu
-OL,7,GJohanna Matintalo
-OL,8,GHilla Niemel{
-OL,9,GVilma Nissinen
-OL,10,GTiia Olkkonen
-OL,11,GVilma Ryytty
-OL,12,K
-OL,13,GVille Ahonen
-OL,14,GNiko Anttola
-OL,15,GRistomatti Hakola
-OL,16,GPetteri Koivisto
-OL,17,GEmil Liekari
-OL,18,GRemi Lindholm
-OL,19,GAlexander St}hlberg
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,20402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]  DM[KIHYPPY    ] Gyle.fi/urheilG 2/2
-OL,2,T#######################################
-OL,3,K
-OL,4,BSUOMEN JOUKKUE M[KIVIIKOLLE 28.12.-6.1.
-OL,5,K
-OL,6,GSofia Mattila
-OL,7,GJenny Rautionaho
-OL,8,K
-OL,9,GAntti Aalto
-OL,10,GKasperi Valto
-OL,11,K
-OL,12,K
+OL,6,GVille Ahonen        GJasmi Joensuu
+OL,7,GNiko Anttola        GJohanna Matintalo
+OL,8,GRistomatti Hakola   GHilla Niemel{
+OL,9,GPetteri Koivisto    GVilma Nissinen
+OL,10,GEmil Liekari        GTiia Olkkonen
+OL,11,GRemi Lindholm       GVilma Ryytty
+OL,12,GAlexander St}hlberg
 OL,13,K
 OL,14,K
-OL,15,K
+OL,15,BSUOMEN JOUKKUE M[KIVIIKOLLE 28.12.-6.1.
 OL,16,K
-OL,17,K
-OL,18,K
+OL,17,GAntti Aalto         GSofia Mattila
+OL,18,GKasperi Valto       GJenny Rautionaho
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
