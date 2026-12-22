@@ -11,11 +11,11 @@ OL,5,GBrighton        16  9  3  4  32-11   30
 OL,6,GLiverpool       16  8  5  3  23-16   29
 OL,7,GLeeds           16  7  6  3  22-12   27
 OL,8,GBrentford       16  6  7  3  29-17   25
-OL,9,GNewcastle       16  7  4  5  25-21   25
-OL,10,GHull            16  6  6  4  22-16   24
-OL,11,GChelsea         15  7  2  6  30-27   23
-OL,12,GBournemouth     16  6  5  5  22-22   23
-OL,13,GAston Villa     15  5  7  3  27-23   22
+OL,9,GAston Villa     16  6  7  3  29-23   25
+OL,10,GNewcastle       16  7  4  5  25-21   25
+OL,11,GHull            16  6  6  4  22-16   24
+OL,12,GChelsea         16  7  2  7  30-29   23
+OL,13,GBournemouth     16  6  5  5  22-22   23
 OL,14,GTottenham       16  5  5  6  17-17   20
 OL,15,GNottingham      16  4  6  6  17-21   18
 OL,16,GEverton         16  4  6  6  18-23   18
@@ -59,17 +59,17 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 3/3
 OL,2,K
-OL,3,BMAALIP\RSSI 20.12.
+OL,3,BMAALIP\RSSI 21.12.
 OL,4,K
 OL,5,GErling Haaland              MCI    15
 OL,6,FDominic Calvert-Lewin       LEE    10
 OL,7,GNicolas Jackson             AVL     9
-OL,8,FHarvey Barnes               NEW     8
-OL,9,GAlexander Isak              LIV     7
-OL,10,GBruno Fernandes             MUN     7
-OL,11,GOli McBurnie                HUL     7
-OL,12,GThierno Barry               EVE     7
-OL,13,FAlysson                     AVL     6
+OL,8,FAlysson                     AVL     8
+OL,9,FHarvey Barnes               NEW     8
+OL,10,GAlexander Isak              LIV     7
+OL,11,GBruno Fernandes             MUN     7
+OL,12,GOli McBurnie                HUL     7
+OL,13,GThierno Barry               EVE     7
 OL,14,FEvanilson                   BOU     6
 OL,15,FKai Havertz                 ARS     6
 OL,16,FMarcus Tavernier            BOU     6

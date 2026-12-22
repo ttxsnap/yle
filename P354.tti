@@ -1,30 +1,136 @@
 DE,Yle TV1 HD
-PN,35400
-SC,0000
+PN,35401
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 21.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.01 Olaus ja amerikkalainen
-OL,5,BunelmaB(S)ET
-OL,6,GKausi 1, 3/5. Kympin keskiarvo. Olaus
-OL,7,Gvalmistuu taloustieteiden kandidaatiksi
-OL,8,Ghuipputuloksin, ja juhlaan osallistuu
-OL,9,Gex-tytt|yst{v{ Maddie, jonka kanssa
-OL,10,Gv{lit ovat l{mmenneet. Edess{
-OL,11,Gh{{m|tt{v{t elint{rke{t pudotuspelit.
-OL,12,A---------------------------------------
-OL,13,BKlo 23.30 Outo historiaA(12)ET
-OL,14,G8/8. Onko meit{ kusetettu? Mit{p{ jos
-OL,15,Gse, mit{ luulit tiet{v{si Suomen
-OL,16,Ghistoriasta ei olekaan totta?
-OL,17,GMannerheim sensuroi valokuvia. Simo
-OL,18,GH{yh{st{ rakennettiin myytti.
-OL,19,GK{hvellettiink| L|nnrotin perint|?
+OL,4,BKlo 18.27 Joulukalenteri: J{{t{v{
+OL,5,BseikkailuB(S)ET
+OL,6,G22/24. Pakkasyll{tys. J{{tikkisen
+OL,7,Gsuunnitelma huipentuu, mutta
+OL,8,GV{in|kkinen puuttuu peliin.
+OL,9,GSherlokkinen saa koneensa vihdoin
+OL,10,Gvalmiiksi. Kuvailutulkattu. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 20.15 PirjoB(S)ET
+OL,13,GKausi 3. Pirjoa (Pirjo Heikkil{)
+OL,14,Ghaittaa olla parempi ihminen.
+OL,15,K
+OL,16,GPirjo on mukava ihminen, joka tahtoo
+OL,17,Gmuille hyv{{, mutta t{ysin
+OL,18,Garkip{iv{iset kohtaamiset saavat Pirjon
+OL,19,Gkohdalla kuitenkin odottamattomia
+OL,20,Gk{{nteit{ ja katastrofaalisia
+OL,21,Glopputuloksia. (U)
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.20 Pastori ja ruma joulukuusi
+OL,5,B(S)ET
+OL,6,GLyhytelokuva seurakunnan uudesta
+OL,7,Gpastorista, joka haluaa tuoda hyv{{
+OL,8,Gmielt{ ankeaan marraskuiseen
+OL,9,Gl{hi|maisemaan ja sen asukkaille
+OL,10,Ghankkimalla alueen korkeimman
+OL,11,Gjoulukuusen ostoskeskuksen aukiolle. O:
+OL,12,GMaarit Lalli (2025)
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.50 Solsidan - Onnea onkimassa
+OL,5,B(S)
+OL,6,GKausi 8, 8/10: Gameface. Fredde alkaa
+OL,7,Gpel{t{ vanhenemista ja menee
+OL,8,Gkauneusleikkaukseen. Alex on
+OL,9,Gpulmallisessa tilanteessa: h{nen
+OL,10,Gtytt{rens{ Wilma ei halua leikki{
+OL,11,GMillien kanssa, mutta Alex tahtoisi
+OL,12,Gviett{{ aikaa Millien is{n seurassa.
+OL,13,GMickan saa roolin n{ytelm{ss{, jota
+OL,14,GAnna harjoittelee. (U)
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35404
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.12 Solsidan - Onnea onkimassa
+OL,5,B(S)
+OL,6,GKausi 8, 9/10: Lakkiaiset. Fredde ja
+OL,7,GMickan j{rjest{v{t lakkiaiset pojalleen
+OL,8,GViktorille. Alex on ostanut lahjan,
+OL,9,Gjohon my|s Ove, Anette ja monet muutkin
+OL,10,Ghaluavat {kki{ osallistua. Mickan on
+OL,11,Ghuolissaan puheestaan Viktorille, eik{
+OL,12,Gh{n oikein saa sit{ aikaiseksi. (U)
+OL,13,A---------------------------------------
+OL,14,BKlo 22.45 Naapurin poikaA(12)ET
+OL,15,G4/4. Kohtaaminen. Uusi ja odottamaton
+OL,16,Galku koittaa, kun Linn`a ja Anton
+OL,17,Gvihdoin kohtaavat ja salaisuudet
+OL,18,Gpaljastuvat koko laajuudessaan kaikille
+OL,19,Gosapuolille. Miten el{m{ jatkuu t{st{?
+OL,20,G(U)
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35405
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.45 LinnamurhatA(12)
+OL,5,G1/6. Uusi teht{v{. Palattuaan
+OL,6,GLontooseen, Susan suostuu ottamaan
+OL,7,Gvastaan ty|n, jonka k{sikirjoituksen
+OL,8,Gkeski|ss{ on Atticus P~ndin viimeisin
+OL,9,Gtapaus. T{ll{ kertaa P~nd selvitt{{
+OL,10,Gmysteeri{ kauniilla Korfun saarella
+OL,11,Gvuonna 1955.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

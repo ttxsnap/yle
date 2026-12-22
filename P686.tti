@@ -12,12 +12,12 @@ OL,6,                FPavlidis   rp58
 OL,7,                FEcheverri    65
 OL,8,                FSudakov      86
 OL,9,K
-OL,10,Bklo 22.45
-OL,11,K
-OL,12, Famalicao     - FC Porto     F1-3 (1-3)
-OL,13,FAranda       26FAghehowa     15
-OL,14,                FAghehowa     30
-OL,15,                FSainz        45+2
+OL,10, Famalicao     - FC Porto     B3-4 (1-3)
+OL,11,FAranda       26FAghehowa     15
+OL,12,FAranda       50FAghehowa     30
+OL,13,FAranda       60FSainz        45+2
+OL,14,                FRosario      66
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1,A]CPORTUGALIN LIIGA      B]D      D 2/3
 OL,2,K
-OL,3,GFC Porto        14 13  1  0  34- 9   40
+OL,3,GFC Porto        15 14  1  0  38-12   43
 OL,4,GBenfica         15 13  1  1  46-14   40
 OL,5,GSporting CP     14  9  3  2  31-15   30
 OL,6,GSanta Clara     15  7  5  3  21-13   26
@@ -41,7 +41,7 @@ OL,8,GArouca          15  6  5  4  17-13   23
 OL,9,GBraga           14  6  3  5  19-17   21
 OL,10,GAcademico V     14  6  3  5  18-19   21
 OL,11,GAlverca         15  5  3  7  21-21   18
-OL,12,GFamalicao       14  4  5  5  20-21   17
+OL,12,GFamalicao       15  4  5  6  23-25   17
 OL,13,GNacional        15  5  2  8  15-25   17
 OL,14,GMoreirense      15  4  4  7  18-27   16
 OL,15,GVitoria         15  3  6  6  15-15   15

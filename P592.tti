@@ -3,7 +3,7 @@ PN,59201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/2
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/3
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F22.12.2026 - 22.12.2026
 OL,4,FM{kiluoto, Katajaluoto, Suomenlahti
@@ -30,7 +30,7 @@ PN,59202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/2
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/3
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F3.1.2027 - 4.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -46,6 +46,33 @@ OL,13,GAmpuva joukko-osasto on
 OL,14,GRannikkolaivasto.
 OL,15,GLis{tietoja p. 0299 316 820 ja Meri-VHF
 OL,16,Gkanavalla 16.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/3
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F5.1.2027 - 9.1.2027
+OL,4,FPahkaj{rvi, Kouvola
+OL,5,GPuolustusvoimat ampuu jalkav{en aseilla
+OL,6,GPahkaj{rven ampuma-alueella 5. -
+OL,7,G9.1.2027 kaikkina vuorokauden aikoina.
+OL,8,GVaarallinen alue on koko Pahkaj{rven
+OL,9,Gampuma-alue.
+OL,10,GAmpuva joukko-osasto on Karjalan
+OL,11,Gprikaati.
+OL,12,GLis{tietoja p. 0299 431 630.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K

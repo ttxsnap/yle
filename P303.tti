@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30300
-SC,0000
+PN,30301
+SC,0001
 PS,8140
-OL,1,G]         A]                   G   1/1
-OL,2,G]AMTV3    A]G    Maanantai 21.12.
+CT,8,T
+OL,1,G]         A]                   G G 1/2
+OL,2,G]AMTV3    A]G    Tiistai 22.12.
 OL,3,W#########^Q############################
-OL,4,G22.00GKymmenen Uutiset
-OL,5,G22.20GMilli arvontal{hetys
-OL,6,G22.21GP{iv{n s{{
-OL,7,G22.25GTulosruutu
-OL,8,G22.35GDear England
-OL,9,G23.45GK{rp{t - Pohjoisen kiekkopeto
-OL,10,G00.40GSuomalainen menestysresepti
-OL,11,G01.30GUnelma-asunto auringon alta
-OL,12,G02.20GPutous
-OL,13,K
+OL,4,G06.15GAamus{{
+OL,5,G06.25GHuomenta Suomi
+OL,6,G12.00GEmmerdale
+OL,7,G12.30GKauniit ja rohkeat
+OL,8,G13.00GOstoskanava Myori.fi
+OL,9,G13.30GSuurmestari UK
+OL,10,G14.30GThe Floor Suomi
+OL,11,G16.00GSalatut el{m{t
+OL,12,G16.30GKauniit ja rohkeat
+OL,13,G17.00GViiden j{lkeen
+OL,14,G18.30GEmmerdale
+OL,15,G19.00GSeitsem{n Uutiset
+OL,16,G19.20GP{iv{n s{{
+OL,17,G19.25GTulosruutu
+OL,18,G19.30GSalatut el{m{t
+OL,19,G20.00GStadi vs. Lande
+OL,20,G21.00GBachelor Suomi
+OL,21,G22.00GKymmenen Uutiset
+OL,22,G22.20GMilli arvontal{hetys
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+PN,30302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         A]                   G G 2/2
+OL,2,G]AMTV3    A]G    Tiistai 22.12.
+OL,3,W#########^Q############################
+OL,4,G22.21GP{iv{n s{{
+OL,5,G22.25GTulosruutu
+OL,6,G22.35GNHL-sirkus
+OL,7,G23.05GAsian ytimess{.doc: H{n oli
+OL,8,G     GOlivia
+OL,9,G23.40GDear England
+OL,10,G00.50GMurha paratiisissa jouluerikoinen
+OL,11,G01.40GUnelma-asunto auringon alta
+OL,12,G02.30GBachelor Suomi
+OL,13,G03.15GPutous
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,]A    TV-ohjelmien hakemisto s.A300

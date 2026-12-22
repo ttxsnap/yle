@@ -1,19 +1,74 @@
 DE,Yle TV1 HD
-PN,30100
-SC,0000
+PN,30101
+SC,0001
 PS,8140
-OL,1,A]         C]                   A   1/1
-OL,2,A]CTV1     C]A    Maanantai 21.12.
+CT,8,T
+OL,1,A]         C]                   A D 1/3
+OL,2,A]CTV1     C]A    Tiistai 22.12.
 OL,3,Q#########^S############################
-OL,4, 21.37GHulluus kyl{ss{ETBAC>352
-OL,5, 23.11GLe bureau, vakoojaverkostoG(7)
-OL,6,      C>352
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,4, 07.00GHistoria: Amerikan vallankumous
+OL,5,      G(12)BAC>351
+OL,6, 08.00GYle Uutiset 8.00ETFA
+OL,7, 08.05GPrisma: Dinosaurusten j{ljill{
+OL,8,      G(7)ETBAC>351
+OL,9, 08.55GEn etsi valtaa loistoaETBAC>351
+OL,10, 09.00GYle Uutiset 9.00ETFA
+OL,11, 09.05GKaipuu maalleBAC>351
+OL,12, 09.30GPeltsin toinen luontoETBAC>351
+OL,13, 10.00GYle Uutiset 10.00ETFA
+OL,14, 10.05GLa Promesa - Salaisuuksien
+OL,15,      GkartanoG(7)BAC>351
+OL,16, 11.00GNopeammin, voimakkaammin,
+OL,17,      Gkorkeammalle. Kosti Rasinper{ETBA
+OL,18,      C>351
+OL,19, 11.55GPerjantai-dokkari: Jalmarin
+OL,20,      GjouluvalotETBAC>356
+OL,21, 12.05GTanskalainen maajussiBAC>351
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 2/3
+OL,2,A]CTV1     C]A    Tiistai 22.12.
+OL,3,Q#########^S############################
+OL,4, 12.35GJoulukaupan mysteeritG(7)BAC>351
+OL,5, 13.15GAkallinen miesG(7)ETC>351 &357
+OL,6, 15.02GTulossa: Pieni luutatytt|G(S)ET
+OL,7,      C>351
+OL,8, 15.06GVeljesten keitti|ss{BAC>351
+OL,9, 15.35GKapteeni H||kin seikkailutETC>351
+OL,10, 16.08GA-studioETBAC>356
+OL,11, 16.45GYle Uutiset selkosuomeksiFA
+OL,12, 16.50GNovosti YleFA
+OL,13, 16.55GYle Uutiset viittomakielell{FA
+OL,14, 17.00GYle Uutiset 17.00ETFA
+OL,15, 17.10GJoulukaupan mysteeritG(7)BAC>351
+OL,16, 17.51GStr|ms|n joulukalenteriBAC>351
+OL,17, 17.54GAnna laulu lahjaksi: AvaruusET
+OL,18,      C>351
+OL,19, 18.00GYle Uutiset 18.00ETFA
+OL,20, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,21, 18.30GPeltsin toinen luontoETBAC>352
+OL,22,K
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+PN,30103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 3/3
+OL,2,A]CTV1     C]A    Tiistai 22.12.
+OL,3,Q#########^S############################
+OL,4, 20.00GAkuutti: Me ollaan
+OL,5,      Gelinsiirtolistalla!G(7)ETBAC>352
+OL,6, 20.29GYle Uutiset 20.30ETFA
+OL,7, 20.55GUrheiluruutuFA
+OL,8, 21.00GA-studioETFAC>356
+OL,9, 21.36GMuisti: Juopot rotatETC>352
+OL,10, 22.05GVigil - j{inen kuolemaG(16)BA
+OL,11,      C>352
+OL,12, 23.05GEfter NioBAC>352
 OL,13,K
 OL,14,K
 OL,15,K
@@ -23,8 +78,5 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,A]C    TV-ohjelmien hakemisto s.C300

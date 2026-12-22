@@ -1,20 +1,75 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Maanantai 21.12.
+CT,8,T
+OL,1,E]         G]                   E D 1/3
+OL,2,E]GNELONEN G]E    Tiistai 22.12.
 OL,3,U#########^W############################
-OL,4,G21.00GTOKIO-TAMPERE
-OL,5,G22.00GTulossa: Raskasta Joulua 2026
-OL,6,G22.05GPoliisit 24/7
-OL,7,G22.40GPoliisit 24/7
-OL,8,G23.10GKorisliiga 360
-OL,9,G23.15GBurgerimiehet kes{lomalla
-OL,10,G00.15GUusi el{m{ Floridassa
-OL,11,G01.15GUusi el{m{ Floridassa
-OL,12,G02.15GPoliisit 2022 (7)
-OL,13,K
+OL,4,G06.00GBing
+OL,5,G06.05GMuumilaakson tarinoita
+OL,6,G06.30GSunny Bunnies
+OL,7,G06.35GSunny Bunnies
+OL,8,G06.40GSmurffit
+OL,9,G06.50GLEGO Friends: Uusi luku
+OL,10,G07.00GLEGO Ninjago: Lohik{{rmeiden
+OL,11,G     Gnousu
+OL,12,G07.25GMiraculous: Ladybugin ja Cat
+OL,13,G     GNoirin seikkailut
+OL,14,G07.45GSonic Boom (7)
+OL,15,G08.00GHuvila & Huussi
+OL,16,G09.00GUusi alku etel{ss{
+OL,17,G10.00GMaryn helpot kokkailut
+OL,18,G10.30GJaksa paremmin
+OL,19,G11.00GSuomen huutokauppakeisari
+OL,20,G12.00GT{htiarpa
+OL,21,G13.45GValitut Palat Collection
+OL,22,G14.00GValitut Palat Collection
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/3
+OL,2,E]GNELONEN G]E    Tiistai 22.12.
+OL,3,U#########^W############################
+OL,4,G14.15GValitut Palat Collection
+OL,5,G14.30GValitut Palat Collection
+OL,6,G14.45GValitut Palat Collection
+OL,7,G15.00GMaryn helpot kokkailut
+OL,8,G15.30G100 Places to Be
+OL,9,G15.35G100 Places to Be
+OL,10,G15.40GHuvila & Huussi
+OL,11,G16.40GTulossa: ERNA HUSKO #NOFILTER
+OL,12,G16.45GBurgerimiehet kes{lomalla
+OL,13,G17.45GHelsinkiMission Joulun t{hdet -
+OL,14,G     Gkonsertti
+OL,15,G19.15GPertsa ja Kilu - Faaraon sormus
+OL,16,G     G(7)
+OL,17,G20.55GTulossa elokuvateattereihin:
+OL,18,G     GKyll{ is{ osaa Espanjassa
+OL,19,G21.00GSuomen huutokauppakeisari
+OL,20,G22.00GTOKIO-TAMPERE
+OL,21,G23.00GKorisliiga 360
+OL,22,G23.05GIS esitt{{: Sain sen videolle
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+PN,30403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 3/3
+OL,2,E]GNELONEN G]E    Tiistai 22.12.
+OL,3,U#########^W############################
+OL,4,G20.55GTulossa elokuvateattereihin:
+OL,5,G     GKyll{ is{ osaa Espanjassa
+OL,6,G21.00GSuomen huutokauppakeisari
+OL,7,G22.00GTOKIO-TAMPERE
+OL,8,G23.00GKorisliiga 360
+OL,9,G23.05GIS esitt{{: Sain sen videolle
+OL,10,G23.15GErikoisjoukot
+OL,11,G00.15GUusi el{m{ Floridassa
+OL,12,G01.15GUusi el{m{ Floridassa
+OL,13,G02.15GPoliisit 2022 (7)
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

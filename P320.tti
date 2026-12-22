@@ -3,28 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B23.11 Le bureau, vakoojaverkosto
-OL,3,G       07.00 Historia: Amerikan vallank
-OL,4,G       08.00 Yle Uutiset 8.00
-OL,5,G       08.05 Prisma: Dinosaurusten j{lj
-OL,6,G TV2  B23.30 Outo historia (12)
-OL,7,G       06.20 Meid{n maamme - V}rt land:
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 22.12.
+OL,2,G TV1  B07.00 Historia: Amerikan vallank
+OL,3,G       08.00 Yle Uutiset 8.00
+OL,4,G       08.05 Prisma: Dinosaurusten j{lj
+OL,5,G       08.55 En etsi valtaa loistoa
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land:
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 22.12.
+OL,9,G       06.53 Kuu ja min{ (S)
 OL,10,G TeemaB07.57 BUU-klubben
 OL,11,G Fem   08.18 Lumiunelmia (7)
 OL,12,G       08.32 Tareq Taylorin ruokamatka
 OL,13,G       09.01 Efter Nio
-OL,14,G MTV3 B23.45 K{rp{t - Pohjoisen kiekkop
-OL,15,G       00.40 Suomalainen menestysresept
-OL,16,G 4    B23.15 Burgerimiehet kes{lomalla
-OL,17,G       00.15 Uusi el{m{ Floridassa
-OL,18,G SUB  B23.35 Lauma
-OL,19,G       00.25 Something Undone
-OL,20,G Jim  B23.25 Ranuan kummit
-OL,21,G       23.55 Ranuan kummit
-OL,22,G Ava  B23.45 Murha paratiisissa
-OL,23,G       00.40 Daydreamer
+OL,14,G MTV3 B06.15 Aamus{{
+OL,15,G       06.25 Huomenta Suomi
+OL,16,G 4    B06.00 Bing
+OL,17,G       06.05 Muumilaakson tarinoita
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.00 Monchhichi
+OL,20,G Jim  B09.00 Suomen huutokauppakeisari
+OL,21,G       09.55 100 Places to Be
+OL,22,G Ava  B03.25 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
 OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

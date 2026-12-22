@@ -1,30 +1,272 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 21.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.47 Joulukalenteri: J{{t{v{
-OL,5,BseikkailuB(S)ET
-OL,6,G21/24. Sekasotkuja. V{in|kkinen saa
-OL,7,Gselville mist{ kylmyys on per{isin,
-OL,8,Gmutta joutuukin yll{tt{en itse
-OL,9,Gsyytetyksi. Kuvailutulkattu. (U)i.
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land:
+OL,5,BPohjanlahti ja l{nsirannikko
+OL,6,G3/10. Lent{en yli talvisen ja kes{isen
+OL,7,GPohjanlahden ja l{nsirannikon. Jaksossa
+OL,8,Gmatkataan l{nsirannikkoa etel{{n
+OL,9,GPohjanlahden j{{lakeuksilta talviseen
+OL,10,GRaumaan. Suomalainen slow-tv-
+OL,11,Gohjelmasarja. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 6.51 Nimip{iv{onnittelu: 22.12.
+OL,14,GOnnea, Raafael!
+OL,15,A---------------------------------------
+OL,16,BKlo 6.53 Kuu ja min{B(S)ET
+OL,17,GKuningas Sipuli. Yst{vykset l|yt{v{t
+OL,18,Glorukirjan, jossa on loru kuningas
+OL,19,GPeikosta. Herra Sipuli haluaisi olla
+OL,20,Gyht{ hilpe{ ja iloinen kuin kuningas
+OL,21,GPeikko, ja niinp{ yst{v{t yritt{v{t
+OL,22,Gyhdess{ ilahduttaa h{nt{.
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.32 MuruB(S)ET
+OL,5,GJoulukuusi. Murun kotikaupunkiin on
+OL,6,Gpystytetty kaikille yhteinen
+OL,7,Gjoulukuusi. Pahaksi onneksi sen
+OL,8,Gkoristeet joutuvat hukkateille, mutta
+OL,9,GMuru perheineen yritt{{ korjata
+OL,10,Gtilannetta kaikin tavoin.
+OL,11,A---------------------------------------
+OL,12,BKlo 7.43 Pii ja PojuB(S)ET
+OL,13,GKujeilevat karhut. Pii, Poju ja Molla
+OL,14,Gtapaavat lumisella retkell{{n v{syneen
+OL,15,Gnallevahti Jiirin, joka tarvitsee apua.
+OL,16,GH{nen pit{{ saada karhunpennut
+OL,17,Gp{iv{unille, jotta h{n voi j{rjest{{
+OL,18,Gniille yll{tyspiknikin.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.02 Rossi ja RymyB(S)ET
+OL,5,GJoulu-Rossi matkaan jo k{y. On
+OL,6,Gjouluaatto, ja lumisade l{hestyy! Ent{
+OL,7,Gjos joulupukki ei p{{sek{{n perille?
+OL,8,GRossi yst{vineen ker{{ varmuuden vuoksi
+OL,9,Gleluja lahjaksi kaupungin lapsille.
+OL,10,GSelviytyv{tk| he itse myr{k{n l{pi?
+OL,11,A---------------------------------------
+OL,12,BKlo 8.52 Nimip{iv{onnittelu: 22.12.
+OL,13,GOnnea, Raafael!
+OL,14,A---------------------------------------
+OL,15,BKlo 8.55 Joulukalenteri: J{{t{v{
+OL,16,BseikkailuB(S)ET
+OL,17,G22/24. Pakkasyll{tys. J{{tikkisen
+OL,18,Gsuunnitelma huipentuu, mutta
+OL,19,GV{in|kkinen puuttuu peliin.
+OL,20,GSherlokkinen saa koneensa vihdoin
+OL,21,Gvalmiiksi. Kuvailutulkattu. (U)
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.07 AthleticusB(S)
+OL,5,GTaiji. Nokkavien flamingojen taiji-
+OL,6,Gtunti saa norsun lumoihinsa.
+OL,7,A---------------------------------------
+OL,8,BKlo 9.09 Belfort & LupinB(S)ET
+OL,9,GEliittikoira. Kuninkaan koirat
+OL,10,Gosallistuvat j{ljityskisaan. Tane ja
+OL,11,GPonne ovat innoissaan, mutta Belfortia
+OL,12,Gj{nnitt{{, h{nell{ kun ei ole
+OL,13,Ghajuaistia. Susiyst{v{ Lupin lupautuu
+OL,14,Gauttamaan Belfortia.
+OL,15,A---------------------------------------
+OL,16,BKlo 9.31 Syd{ntalven henkiA(7)ET
+OL,17,GNia joutuu lumimyrskyss{ eroon is{st{{n
+OL,18,Gja p{{tyy keskelle hurjaa ja
+OL,19,Gkoskettavaa seikkailua. Selviyty{kseen
+OL,20,Gh{n joutuu uhrautumaan ja tekem{{n
+OL,21,Gsopimuksen ilke{n hengen kanssa. (The
+OL,22,GGhost of Midwinter, Britannia, 2025)
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 SuomiLOVEET
+OL,5,GKausi 7, jakso 3/5. Lauri T{hk{n
+OL,6,Gtunteikas SuomiLOVE-ilta yst{vien
+OL,7,Gseurassa. Mukana mm. Ismo Alanko ja
+OL,8,GEETU. (U)
+OL,9,A---------------------------------------
+OL,10,BKlo 11.15 Seitsem{s taivasET
+OL,11,GN{kym{t|n lapsi. Ulla Rantasen pitk{
+OL,12,Gtie taiteilijaksi. (2011)(U)
+OL,13,A---------------------------------------
+OL,14,BKlo 12.05 Vintage-valtakuntaET
+OL,15,GK3, 1/10 Uusi kausi, uudet romut.
+OL,16,GUlrika tuo kaupalle 2000-luvun tuulia.
+OL,17,GMiken ja Tompan yst{v{ Mr. Lordi
+OL,18,Gvierailee liikkeell{. Hudsonin
+OL,19,Gpienoismalli tuttuine kuljettajineen
+OL,20,Gihastuttaa romustelijoita. (2020)(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.35 Osta, tuunaa ja myy
+OL,5,G7/8: Trumpetista valaisimeksi. Ilmassa
+OL,6,Gon revanssin tuoksua, kun Freja ja
+OL,7,GJanik kohtaavat j{lleen kirpputorilla.
+OL,8,GPystyyk| Janik tekem{{n trumpetista
+OL,9,Gvalaisimen, ja saako Freja uudelleen
+OL,10,Gverhoillun varavuoteen kaupaksi? (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 13.05 Er{tulillaET
+OL,13,GRautu-unelma. Kev{tauringon
+OL,14,Gl{mmitt{ess{ monet pilkkimiehet
+OL,15,Gsuuntaavat Lappiin kirkasvetisille
+OL,16,Gtunturij{rville. Siiman p{{h{n
+OL,17,Gtavoitellaan upeita rautuja, ja samalla
+OL,18,Gkalastajia hemmotellaan hienoilla
+OL,19,Ger{maael{myksill{. (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.35 Tanskalainen maajussi
+OL,5,GOsa 6/11. Kastanjeg}rdenin
+OL,6,Gkajakkimatka. Frank p{{tt{{ l{hte{
+OL,7,Gperheen kanssa melomaan kajakeilla.
+OL,8,GLapsille on teht{v{ sopivan kokoiset
+OL,9,Gmelat. Frankin yst{v{ opastaa kuinka
+OL,10,Gvoi pyydyst{{ harppuunalla. T: DR,
+OL,11,G2021.
+OL,12,A---------------------------------------
+OL,13,BKlo 14.05 Sunnm|ren kiipeilyperint|
+OL,14,GNorjalaiset ja englantilaiset
+OL,15,Gkiipeilylegendat tavoittelivat
+OL,16,Gaikoinaan L{nsi-Norjan vuorten
+OL,17,Ghuippuja. Nyt kolme nuorta miest{
+OL,18,Gkertoo hurjasta suunnitelmastaan
+OL,19,Gkiivet{ talvella Slogenvuorelle.
+OL,20,GTuotanto: NRK, 2016.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,26,@uDHPo|
+PN,35308
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.00 Kauppakaupunkien aarteita
+OL,5,GKausi 4, 9/10. Tanskalaiset
+OL,6,Gasiantuntijat arvioivat vanhoja
+OL,7,Gesineit{. Kuinka arvokkaita ovat
+OL,8,Gkaksisataa vuotta vanhat linnan tuolit?
+OL,9,GEnt{ mit{ ostajat maksavat Georg
+OL,10,GJensenin suola- ja pippurisirottimista?
+OL,11,G(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 16.00 Unelmakoti: dokumentti
+OL,14,GKausi 2. Ilman alkuper{isosia, osa 1.
+OL,15,GEmmy ja Alexander l|yt{v{t unelmien
+OL,16,Gkodin Ulricehamnista L{nsi-G|tanmaalta.
+OL,17,GKoska Alexanderilta on amputoitu jalat,
+OL,18,Gyksikerroksinen talo tasamaalta olisi
+OL,19,Gsekin ollut hyv{ idea.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35309
+SC,0009
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.30 Unelmakoti Sisiliassa -
+OL,5,Bvintagematka
+OL,6,G5/6. Marie ja Susanne ovat tulleet
+OL,7,GRoomaan! Siell{ heit{ odottaa Malin
+OL,8,GPersson, joka asui aikoinaan 11 vuotta
+OL,9,GTrasteveren kaupunginosassa. Nyt h{n
+OL,10,Ghaluaa n{ytt{{ sisaruksille vanhojen
+OL,11,Gkotinurkkiensa parhaita paloja. Heid{n
+OL,12,Gon tietysti k{yt{v{ Rooman suurimmilla
+OL,13,Gkatumarkkinoilla Porta Portesessa,
+OL,14,Gmutta koettava my|s historiallisen
+OL,15,Gkaupungin helmet Malinin vinkkien
+OL,16,Gavulla. Roomassa vietettyjen p{ivien
+OL,17,Gj{lkeen matka jatkuu kohti etel{{.
+OL,18,GSeuraava pys{hdyspaikka on er{s
+OL,19,Gluostari Napolin ulkopuolella. (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35310
+SC,0010
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.45 Joulukalenteri: J{{t{v{
+OL,5,BseikkailuB(S)ET
+OL,6,G22/24. Pakkasyll{tys. J{{tikkisen
+OL,7,Gsuunnitelma huipentuu, mutta
+OL,8,GV{in|kkinen puuttuu peliin.
+OL,9,GSherlokkinen saa koneensa vihdoin
+OL,10,Gvalmiiksi. Kuvailutulkattu. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 17.58 Er{tulillaET
+OL,13,GHirvestyst{ Helvetin {{rell{.
+OL,14,GHirvijahti, peijaiset ja kaikki siihen
+OL,15,Gliittyv{ ovat edelleen t{rke{ osa
+OL,16,Gsuomalaisen maaseudun el{m{{.
+OL,17,GEr{tulilla seuraa hirvijahtia Pourun
+OL,18,Gkyl{ss{ Visuvedell{. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354

@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Maanantai 21.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Tiistai 22.12.
 OL,3,W#########^U############################
-OL,4,G20.00GEp{tyypillisesti
-OL,5,G21.00GHelsinkiMission Joulun t{hdet -
-OL,6,G     Gkonsertti
-OL,7,G22.30GTulossa: Syke
-OL,8,G22.35GVaatekaapin vallankumous
-OL,9,G23.35GRemppa vai muutto Uusi-Seelanti
-OL,10,G00.35GKiinteist|veljekset: Kohti
+OL,4,G09.00GKiinteist|veljekset: Kohti
+OL,5,G     Gunelmakotia
+OL,6,G10.00GHuvila & Huussi
+OL,7,G11.00GKoti koiralle
+OL,8,G12.00GPetolliset
+OL,9,G13.25GTulossa: Pient{ pintaremonttia
+OL,10,G13.30GMaryn helpot kokkailut
+OL,11,G14.00GKiinteist|veljekset: Kohti
+OL,12,G     Gunelmakotia
+OL,13,G15.00GHuvila & Huussi
+OL,14,G15.55GTulossa: ERNA HUSKO #NOFILTER
+OL,15,G16.00GKoti koiralle UK
+OL,16,G17.00GVaatekaapin vallankumous
+OL,17,G18.00GKiinteist|veljekset: Kohti
+OL,18,G     Gunelmakotia
+OL,19,G18.55GTulossa: The Voice of Finland
+OL,20,G19.00GRemppa vai muutto Suomi
+OL,21,G20.00GHuvila & Huussi
+OL,22,G21.00GTulossa: Syke
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Tiistai 22.12.
+OL,3,W#########^U############################
+OL,4,G20.00GHuvila & Huussi
+OL,5,G21.00GTulossa: Syke
+OL,6,G21.05GVain el{m{{: Joulu
+OL,7,G22.35GTulossa: Raskasta Joulua 2026
+OL,8,G22.40GVaatekaapin vallankumous
+OL,9,G23.40GRemppa vai muutto Suomi
+OL,10,G00.40GKiinteist|veljekset: Kohti
 OL,11,G     Gunelmakotia
 OL,12,G01.35GHuvila & Huussi
-OL,13,G02.35GKoti koiralle UK
-OL,14,G03.40GBrittien |kyimm{t myyntikohteet
+OL,13,G02.30GKoti koiralle UK
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

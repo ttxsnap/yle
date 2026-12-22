@@ -1,29 +1,56 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Maanantai 21.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Tiistai 22.12.
 OL,3,S##########^Q###########################
-OL,4, 22.50GSolsidan - Onnea onkimassaG(S)BA
-OL,5,      C>360
-OL,6, 23.12GSolsidan - Onnea onkimassaG(S)
-OL,7,      C>360
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4, 07.57GBUU-klubbenFA
+OL,5, 08.18GLumiunelmiaG(S)
+OL,6, 08.32GTareq Taylorin ruokamatkaBAC>359
+OL,7, 09.01GEfter NioBAC>359
+OL,8, 10.00GUnelmamatkaC>359
+OL,9, 11.00GVihdoinkin joulu Str|ms|ss{BA
+OL,10,      C>359
+OL,11, 12.00GKino: Hayao Miyazaki ja haikara
+OL,12,      G(7)BAC>359
+OL,13, 14.00GSchjerfbeck New YorkissaETBAC>359
+OL,14, 15.00GLa Promesa - Salaisuuksien
+OL,15,      Gkartano (12)G(7)BAC>359
+OL,16, 15.55GKoti-ik{v{G(7)BAC>359
+OL,17, 16.50GLoynesG(7)BAC>359
+OL,18, 17.20GTuhat sanaa lumelleG(S)BA
+OL,19, 17.51GStr|ms|n joulukalenteriBAC>359
+OL,20, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,21, 18.00GBUU-klubbenFA
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Tiistai 22.12.
+OL,3,R##########^W###########################
+OL,4, 18.19GKl|suksen joulukalenteriG(S)BA
+OL,5, 18.24GHiekkarannallaG(S)BAC>360
+OL,6, 18.30GAikamatka 2G(7)FA
+OL,7, 19.00GHenkien valtakuntaBAC>360
+OL,8, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,9, 19.45GPianotuntiG(7)BAC>360
+OL,10, 20.00GMakari - Sisilian murhamysteerit
+OL,11,      G(7)BAC>360
+OL,12, 21.00GLaula minulle ArjaETBAC>360
+OL,13, 22.40GToive-elokuva: Rare ExportsG(12)
+OL,14,      ETC>360 &357
+OL,15, 00.00GUusi Kino: UnderdogG(7)ETBAC>360
 OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,26,@rDDHqp

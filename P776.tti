@@ -1,75 +1,101 @@
 DE,Yle TV1 HD
 PN,77601
-SC,0000
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 22.50 SolsidanB(S)ET
-OL,5,GS{song 8, 8/10: Gameface. Fredde blir
-OL,6,G}ldersnojig och sk|nhetsopererar
-OL,7,Gansiktet. Alex har ett dilemma: dottern
-OL,8,GWilma vill inte leka med kompisen
-OL,9,GMillie, men Alex vill g{rna umg}s med
-OL,10,GMillies pappa. Mickan f}r en roll i
-OL,11,Gpj{sen som Anna h}ller p} att repetera.
-OL,12,G(R)
-OL,13,A---------------------------------------
-OL,14,BKl. 23.12 SolsidanB(S)ET
-OL,15,GS{song 8, 9/10: Studenten. Fredde och
-OL,16,GMickan ordnar studentmottagning f|r
-OL,17,Gsonen Viktor. Alex har k|pt en present
-OL,18,Gsom pl|tsligt Ove och Anette med flera
-OL,19,Gvill vara med p}. Mickan oroar sig |ver
-OL,20,Gsitt tal till Viktor som hon inte
-OL,21,Griktigt f}r till. (R)
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
-PN,77602
 SC,0001
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 22.00 Still BreathingA(12)
-OL,5,GS{song 2, 8/8. Abiturienten. Det
-OL,6,Gbr}dskar f|r en abiturient som har
-OL,7,Gblivit kritiskt sjuk efter en fest.
-OL,8,GJoakim uppt{cker att Samuel {r borta.
-OL,9,A---------------------------------------
-OL,10,BKl. 22.50 SolsidanB(S)ET
-OL,11,GS{song 8, 8/10: Gameface. Fredde blir
-OL,12,G}ldersnojig och sk|nhetsopererar
-OL,13,Gansiktet. Alex har ett dilemma: dottern
-OL,14,GWilma vill inte leka med kompisen
-OL,15,GMillie, men Alex vill g{rna umg}s med
-OL,16,GMillies pappa. Mickan f}r en roll i
-OL,17,Gpj{sen som Anna h}ller p} att repetera.
-OL,18,G(R)
+OL,4,BKl. 18.24 SandstrandenB(S)ET
+OL,5,GB|h! Bror och Marie leker i sanden med
+OL,6,Gen sandloppa som hoppar h|gt varje g}ng
+OL,7,Gde s{ger "b|h!". Men s} h{nder n}got
+OL,8,Gsom f}r {ven Bror och Marie att hoppa
+OL,9,Gh|gt.
+OL,10,A---------------------------------------
+OL,11,BKl. 19.00 Andarnas rikeET
+OL,12,G4/4. Ett medium f|rs|ker driva ut
+OL,13,G"M|rkermannen" ur Angelicas bostad. F|r
+OL,14,Gprogramledaren Anna Lindman v{ntar en
+OL,15,Grej{l |verraskning, n{r hon ska prova
+OL,16,Gp} att basta snippan. [r man galen om
+OL,17,Gman har en andlig upplevelse, eller kan
+OL,18,Gfenomenen f|rklaras av vetenskapen?
+OL,19,GAnna utforskar Andarnas rike
+OL,20,Gtillsammans med psykologiprofessor Mats
+OL,21,GLekander. (R)
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 19.45 PianolektionA(7)ET
+OL,5,GI animationskortfilmen Pianolektion
+OL,6,Gfl{tas tv} unga liv samman av melodin
+OL,7,Gfr}n ett piano medan v{rlden blir galen
+OL,8,Grunt dem under andra v{rldskriget.
+OL,9,GPianolektion {r i stil av japansk
+OL,10,Ganime. (R)
+OL,11,A---------------------------------------
+OL,12,BKl. 20.00 Makari - Sicilianska
+OL,13,BmordmysterierA(7)
+OL,14,GS{song 4, 4/8. D|den i k|ket 2/2.
+OL,15,GSuleima {r lyckligt ovetande om den
+OL,16,Gstora omv{lvningen i Saverios liv. Utan
+OL,17,Gv{nner skulle samlivet med Arianna inte
+OL,18,Gfungera alls, men kan ens de utr{tta
+OL,19,Gmirakel?
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+OL,26,@tDFLqp
+PN,77603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 21.00 Sjung f|r mig Arja!
+OL,5,GDokument{rfilm om s}ngerskan Arja
+OL,6,GSaijonmaas ovanliga liv och hennes
+OL,7,Gv{nskap med den grekiske komposit|ren
+OL,8,GMikis Theodorakis. Musiken blev hennes
+OL,9,Gvapen i kampen f|r fred och m{nskliga
+OL,10,Gr{ttigheter. (2026)
+OL,11,A---------------------------------------
+OL,12,BKl. 22.40 \nskefilm: Rare ExportsA(12)
+OL,13,GSp{nningsfantasy sp{ckad med Jalmari
+OL,14,GHelanders kn{ppa humor och en ny
+OL,15,Gtolkning av julmyterna. Den h{r julen
+OL,16,Gtror varenda kotte p} julgubben. S:
+OL,17,GJorma Tommila, Tommi Korpela, Rauno
+OL,18,GJuvonen och Onni Tommila. (2010) (R)
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77603
-SC,0002
+PN,77604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Wj5$B]DYle Teema & Fem    M}ndag 21.12.
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Wj5$B]DYle Teema & Fem    Tisdag 22.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 23.12 SolsidanB(S)ET
-OL,5,GS{song 8, 9/10: Studenten. Fredde och
-OL,6,GMickan ordnar studentmottagning f|r
-OL,7,Gsonen Viktor. Alex har k|pt en present
-OL,8,Gsom pl|tsligt Ove och Anette med flera
-OL,9,Gvill vara med p}. Mickan oroar sig |ver
-OL,10,Gsitt tal till Viktor som hon inte
-OL,11,Griktigt f}r till. (R)
+OL,4,BKl. 0.00 Ny film: UnderdogA(7)
+OL,5,GEn experimentell dokument{r i
+OL,6,Gess{format om hundars och m{nniskors
+OL,7,Gliv ihop. Regi: Marjo Levlin (Finland
+OL,8,G2024)
+OL,9,K
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K

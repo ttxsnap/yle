@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30800
-SC,0000
+PN,30801
+SC,0001
 PS,8140
-OL,1,F]G        B]                   D   1/1
-OL,2,F]DSUB     B]DD   Maanantai 21.12.
+CT,8,T
+OL,1,F]G        B]                   D D 1/2
+OL,2,F]DSUB     B]DD   Tiistai 22.12.
 OL,3,V#########^R############################
-OL,4,G21.00GElokuva: Hot Shots! - kaikkien
-OL,5,G     Gelokuvien {iti
-OL,6,G22.35GRikospaikka
-OL,7,G23.35GLauma
-OL,8,G00.25GSomething Undone
-OL,9,G00.50GSomething Undone
-OL,10,G01.15GSanansaattajat
-OL,11,G02.00GPit{{k| olla huolissaan?
-OL,12,G02.45GStadi vs. Lande
-OL,13,G03.30GStadi vs. Lande
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,G06.00GMTV s{{kamera
+OL,5,G07.00GMonchhichi
+OL,6,G07.10GMuumilaakson tarinoita
+OL,7,G07.35GMuumilaakson tarinoita
+OL,8,G08.00GSuurmestari UK
+OL,9,G08.55GKolmiodraama
+OL,10,G09.50GSuomen surkein kuski
+OL,11,G10.40GEi saa nauraa
+OL,12,G11.00GEi saa nauraa
+OL,13,G11.25GEi saa nauraa
+OL,14,G11.50GSuurmestari
+OL,15,G12.35GSalatut el{m{t
+OL,16,G13.00GLiikennepoliisit UK
+OL,17,G13.55GPit{{k| olla huolissaan?
+OL,18,G14.45GSuurmestari UK
+OL,19,G15.35GJulkkisten tietotoimisto
+OL,20,G15.55GOta rahat ja juokse
+OL,21,G16.45GLiikennepoliisit UK
+OL,22,G17.40GSuurmestari UK
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,F]G        B]                   D D 2/2
+OL,2,F]DSUB     B]DD   Tiistai 22.12.
+OL,3,V#########^R############################
+OL,4,G18.40GThe Joulukalenteri
+OL,5,G19.00GJarkko Tammisen maailma
+OL,6,G19.30GNHL-sirkus
+OL,7,G20.00GSuurmestari UK
+OL,8,G21.00GElokuva: Hot Shots! 2 - kaikkien
+OL,9,G     Gjatko-osien {iti
+OL,10,G22.35GMasked Singer Suomi
+OL,11,G23.50GScore: Game Tour
+OL,12,G00.20GKolmosvaihde
+OL,13,G00.45GPit{{k| olla huolissaan?
+OL,14,G01.30GSanansaattajat
+OL,15,G02.15GStadi vs. Lande
+OL,16,G03.05GStadi vs. Lande
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,F]D    TV-ohjelmien hakemisto s.D300

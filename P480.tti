@@ -3,19 +3,19 @@ PN,48001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/8
-OL,2,FKertoimet 23.46,   vaihto          48 E
+OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/6
+OL,2,FKertoimet 05.45,   vaihto          53 E
 OL,3,BLugano      - Ambri-Piotta
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 2   7,39  2- 2   6,16  2- 3  12,32
-OL,6,G 6- 2   7,39  4- 4   6,16  1- 3  18,48
-OL,7,G 4- 2  12,32  3- 3   9,24  2- 4  18,48
-OL,8,F 2- 1  18,48               0- 3  36,96
-OL,9,G 3- 1  18,48               3- 4  36,96
-OL,10,G 4- 3  18,48               3- 5  36,96
-OL,11,G 3- 0  36,96
-OL,12,F 5- 2  36,96
-OL,13,G 5- 3  36,96
+OL,5,G 3- 2   8,16  2- 2   5,83  2- 3  13,60
+OL,6,G 6- 2   8,16  4- 4   6,80  0- 3  20,40
+OL,7,G 4- 2  13,60  3- 3   8,16  1- 3  20,40
+OL,8,F 2- 1  20,40  1- 1  40,81  2- 4  20,40
+OL,9,G 3- 0  20,40               3- 4  40,81
+OL,10,G 3- 1  20,40               3- 5  40,81
+OL,11,G 4- 3  20,40
+OL,12,F 5- 2  40,81
+OL,13,G 5- 3  40,81
 OL,14,K
 OL,15,K
 OL,16,K
@@ -31,13 +31,13 @@ PN,48002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 2  Jalkapallo    G 2/8
-OL,2,FKertoimet 23.46,   vaihto        2,00 E
+OL,1,D]G    TULOSVETO 2  Jalkapallo    G 2/6
+OL,2,FKertoimet 05.44,   vaihto        5,00 E
 OL,3,BNotts County - Blackpool FC
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 2   1,54               2- 3   1,54
-OL,6,K
-OL,7,K
+OL,5,G 2- 0   3,85               0- 3   3,85
+OL,6,G 3- 0   3,85               2- 3   3,85
+OL,7,G 3- 2   3,85
 OL,8,K
 OL,9,K
 OL,10,K
@@ -59,16 +59,16 @@ PN,48003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 3  Jalkapallo    G 3/8
-OL,2,FKertoimet 23.46,   vaihto          25 E
+OL,1,D]G    TULOSVETO 3  Jalkapallo    G 3/6
+OL,2,FKertoimet 05.45,   vaihto          34 E
 OL,3,BInter       - Lazio
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 2- 0   3,20  1- 1   9,62  2- 3   9,62
-OL,6,G 3- 0   3,20  3- 3   9,62  1- 2  19,25
-OL,7,G 3- 1  19,25  0- 0  19,25  1- 3  19,25
-OL,8,F 3- 2  19,25  2- 2  19,25  2- 4  19,25
-OL,9,K
-OL,10,K
+OL,5,G 3- 0   3,74  1- 1  13,09  2- 3  13,09
+OL,6,G 2- 0   4,36  2- 2  13,09  4- 5  17,45
+OL,7,G 5- 4  17,45  3- 3  13,09  0- 3  26,18
+OL,8,F 3- 1  26,18  4- 4  17,45  1- 2  26,18
+OL,9,G 3- 2  26,18  5- 5  17,45  1- 3  26,18
+OL,10,G              0- 0  26,18  2- 4  26,18
 OL,11,K
 OL,12,K
 OL,13,K
@@ -87,13 +87,13 @@ PN,48004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 4  Jalkapallo    G 4/8
-OL,2,FKertoimet 23.46,   vaihto        4,00 E
+OL,1,D]G    TULOSVETO 4  Jalkapallo    G 4/6
+OL,2,FKertoimet 05.45,   vaihto        6,00 E
 OL,3,BSporting CP - Estoril
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 2- 0   3,08  1- 1   3,08  2- 3   3,08
-OL,6,G 3- 2   3,08
-OL,7,K
+OL,5,G 2- 0   4,62  1- 1   4,62  0- 3   4,62
+OL,6,G 3- 0   4,62               2- 3   4,62
+OL,7,G 3- 2   4,62
 OL,8,K
 OL,9,K
 OL,10,K
@@ -115,11 +115,11 @@ PN,48005
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/8
-OL,2,FKertoimet 23.46,   vaihto        3,00 E
+OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/6
+OL,2,FKertoimet 05.45,   vaihto        5,00 E
 OL,3,BNY Rangers  - New Jersey
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   2,31  3- 3   2,31  0- 3   2,31
+OL,5,G 3- 0   1,92  3- 3   3,85  0- 3   1,92
 OL,6,K
 OL,7,K
 OL,8,K
@@ -143,12 +143,12 @@ PN,48006
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/8
-OL,2,FKertoimet 23.46,   vaihto        3,00 E
+OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/6
+OL,2,FKertoimet 05.45,   vaihto        6,00 E
 OL,3,BTampa Bay   - St.Louis
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   2,31  3- 3   2,31  0- 3   2,31
-OL,6,K
+OL,5,G 3- 0   2,31  3- 3   4,62  0- 3   2,31
+OL,6,G 3- 1   4,62
 OL,7,K
 OL,8,K
 OL,9,K
@@ -165,61 +165,5 @@ OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy ke 23.12. klo 01.58
-OL,23,K
-OL,26,@jdSgOk
-PN,48007
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G     TULOSVETO 7  J{{kiekko    G 7/8
-OL,2,FKertoimet 23.46,   vaihto        4,00 E
-OL,3,BDallas      - Calgary
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 0   3,08  3- 3   3,08  0- 3   3,08
-OL,6,G 6- 3   3,08
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy ke 23.12. klo 02.58
-OL,23,K
-OL,26,@jdSgOk
-PN,48008
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 8  Jalkapallo    G 8/8
-OL,2,FKertoimet 23.46,   vaihto        1220 E
-OL,3,BAthletic    - Betis
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 2- 1   8,29  1- 1   7,63  1- 2  14,19
-OL,6,G 1- 0  12,21  2- 2   9,93  0- 1  18,60
-OL,7,G 2- 0  13,71  0- 0  18,71  2- 3  19,77
-OL,8,F 3- 1  17,65  3- 3  41,75  0- 2  25,18
-OL,9,G 3- 2  18,97  4- 4  67,10  1- 3  37,13
-OL,10,G 3- 0  23,31  5- 5 187,89  0- 3  40,84
-OL,11,G 4- 1  34,41  6- 6 313,15  2- 4  62,63
-OL,12,F 4- 2  42,70  7- 7 313,15  3- 4  67,10
-OL,13,G 4- 0  46,97               0- 4  93,94
-OL,14,G 4- 3  62,63               1- 4  93,94
-OL,15,G 5- 1  67,10               4- 5 117,43
-OL,16,F 5- 0 117,43               1- 5 134,21
-OL,17,G 5- 2 117,43               2- 5 134,21
-OL,18,G 5- 3 117,43               3- 5 134,21
-OL,19,G 5- 4 134,21               0- 5 234,86
-OL,20,FMuut  313,15              Muut  313,15
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,C            KOHDE SULJETTU
 OL,23,K
 OL,26,@jdSgOk

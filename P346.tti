@@ -1,30 +1,217 @@
 DE,Yle TV1 HD
-PN,34600
-SC,0000
+PN,34601
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Ma 21.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.24 Tiedeykk|nen: Gravitaatio -
-OL,5,Bmiksi emme putoa avaruuteen?
-OL,6,GGravitaatio eli painovoima on yksi
-OL,7,Gnelj{st{ fysiikan
-OL,8,Gperusvuorovaikutuksesta, mutta se on
-OL,9,Gk{sitt{m{tt|m{n heikko. Koko maapallon
-OL,10,Gpieneen paperiliittimeen aiheuttama
-OL,11,Gvetovoima on heikompi kuin yhden
-OL,12,Gj{{kaappimagneetin siihen kohdistama
-OL,13,Gmagneettinen voima. Silti gravitaatio
-OL,14,Gpit{{ jalkamme Maan pinnalla, Kuun
-OL,15,Gkiert{m{ss{ Maata ja planeetat
-OL,16,Gkiert{m{ss{ Aurinkoa. Miten t{m{ on
-OL,17,Gmahdollista?
-OL,18,GToimittaja on Mari Heikkil{.
+OL,4,BKlo 15.00 Kulttuuriykk|nen: Suomalainen
+OL,5,Bjoulu uudessa englanninkielisess{
+OL,6,Bsisustuskirjassa, piparkakkujen
+OL,7,Bhistoria ja ranskalaisen joulup|yd{n
+OL,8,Bklassikot
+OL,9,GJonna Keinonen on kirjoittanut lukuisia
+OL,10,Gsisustuskirjoja ja uusimmassa teoksessa
+OL,11,Gkeskityt{{n suomalaiseen jouluun
+OL,12,Gvientituotteena. Millaisia joulukoteja
+OL,13,Gh{n on valinnut viet{v{ksi ulkomaille
+OL,14,Gsisustajille? Miksi jouluttamisesta on
+OL,15,Gtullut uusi trendi? Ent{ Novent,
+OL,16,Gjoulukoristelun maltillinen
+OL,17,Galoittaminen jo kuukautta ennen
+OL,18,Gvarsinaista joulukuukautta, mist{ se
+OL,19,Gkertoo? Onko joulusta tullut uusi
+OL,20,Gpakopaikka? Mitk{ ovat ne modernin
+OL,21,Gsuomalaisen joulukodin sisustuksen
+OL,22,Gelementit?
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.07 Faunin iltap{iv{
+OL,5,GSiukonen: Tulo vanhaan kotiin
+OL,6,G(Campanella/Aino Loppela).
+OL,7,K
+OL,8,GRutter: Shepherd's pipe carol (London
+OL,9,GBrass/Roger Harvey).
+OL,10,K
+OL,11,GGjeilo - Holst: In the bleak mid-winter
+OL,12,G(Voces8).
+OL,13,K
+OL,14,GCorrette: Carillon (Kalevi Kiviniemi,
+OL,15,Gurut).
+OL,16,K
+OL,17,GJ.S. Bach: Alttoaaria "Bereite dich,
+OL,18,GZion" teoks. Weihnachts-Oratorium
+OL,19,G(Jouluoratorio) (Anne Sofie von Otter,
+OL,20,Gmezzosopraano, ja Englannin
+OL,21,Gbarokkisolistit/John Eliot Gardiner).
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.05 Uutispodcast
+OL,5,GOtsikoiden takana joka arkip{iv{.
+OL,6,A---------------------------------------
+OL,7,BKlo 17.35 Kissankehto - Susanna
+OL,8,BVainiola: Kultaista joulua tai ainakin
+OL,9,Bl{{kett{ p{{ns{rkyyn
+OL,10,GMiksi sit{ vietet{{n? Mist{ kaikesta se
+OL,11,Grakentuu? Vanhoissa, uusissa ja
+OL,12,Gtulevissa jouluklassikoissa selvitet{{n
+OL,13,Garvoitusta.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-OL,24,
-OL,26,@ldReOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.35 Hartaita s{veli{
+OL,5,GTuntematon: Maa on niin kaunis (virsi
+OL,6,G30) (Tapiolan kuoro ja HKO/Jorma
+OL,7,GPanula).
+OL,8,K
+OL,9,GPohjanmies: Tule rakkaus ihmisrintaan
+OL,10,G(Jorma Hynninen, baritoni, ja Tauno
+OL,11,G[ik{{, urut).
+OL,12,K
+OL,13,GAnonyymi (sov. Breiner): Veni, veni
+OL,14,GEmmanuel (Nicolaus Esterhazy
+OL,15,GSinfonia/Peter Breiner).
+OL,16,K
+OL,17,GAnonyymi: Ave Maria (Terve Maria,
+OL,18,Garmoitettu) (Vox Silentii).
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34605
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.50 Iltahartaus
+OL,5,G"Kaiken olennaisen alkujuurilla"
+OL,6,GDiakoni Marko Pitk{niemi, Katolinen
+OL,7,Gkirkko, Helsingist{ puhuu Sanan lihaksi
+OL,8,Gtulemisesta kristinuskon keskeisen{
+OL,9,Gtapahtumana.
+OL,10,A---------------------------------------
+OL,11,BKlo 19.02 Sanna Marin - miljoonat
+OL,12,Bseuraa: Viisikko menee Natoon
+OL,13,GUkrainan sota ravisuttaa Eurooppaa.
+OL,14,GMarinin hallitus joutuu elint{rke{n
+OL,15,Gp{{t|ksen eteen: liityt{{nk| Natoon vai
+OL,16,Gpysyt{{nk| sotilaallisesti
+OL,17,Gliittoutumattomana? Kes{ll{ Sanna Marin
+OL,18,Gvaihtaa vapaalle ja l{htee Ruisrockiin.
+OL,19,GMiss{ pidet{{n jatkot?
+OL,20,G(ensies. v. 2024)
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34606
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.00 Romano mirits:
+OL,5,BRomanimusiikkia, arabi- ja
+OL,6,Bjuutalaismusiikkia estradilla
+OL,7,GKaari & Roni Martin Goes ROOTS -teos on
+OL,8,Gkuin musiikillinen sulatusuuni, jossa
+OL,9,Garabi-, juutalais- ja romanimusiikki
+OL,10,Gkohtaavat flamencon rytmit ja
+OL,11,Gsuomalaisen jouhikon. Osallistumisesta
+OL,12,Gkertomassa Miritza ja Madiana Lundberg.
+OL,13,GHaastattelijana Mertsi Lindgren.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34607
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.15 Ulkolinja-podcast: Saksan
+OL,5,Bautoteolliosuudessa pel{t{{n Nokia-
+OL,6,Bhetke{
+OL,7,GSaksan autoteollisuus on syv{ss{
+OL,8,Gkriisiss{. S{hk|autot, Kiinan
+OL,9,Gautoteollisuus sek{ Trumpin tullit ovat
+OL,10,Gsaaneet monet Saksassa puhumaan
+OL,11,Gautoteollisuuden v{{j{{m{tt|m{st{
+OL,12,GNokia-hetkest{.
+OL,13,A---------------------------------------
+OL,14,BKlo 20.35 Maailman t{rkein pieni asia:
+OL,15,BSelviytyj{t-ekspertti Tommi Manninen
+OL,16,GTositv-sarja Selviytyj{t on kiehtonut
+OL,17,GTommi Mannista nuoresta l{htien. Sarja
+OL,18,Gopettaa ennen kaikkea sopeutumista, h{n
+OL,19,Gsanoo. Toimittajana Maija Salminen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34608
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,2,Sj5$Q]CYle Radio 1             Ti 22.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.31 Aitiovieras: Maanantaimuseo -
+OL,5,BV{est|nsuojamuseo
+OL,6,GMaanataimuseo -sarjassa Martko
+OL,7,GMIettinen vierailee joulukaudella taas
+OL,8,Gviidess{, erilaisessa museossa. Nyt
+OL,9,Gvuorossa V{est|nsuojelumuseo.
+OL,10,A---------------------------------------
+OL,11,BKlo 21.56 Uudet levyt
+OL,12,GTurunen: Me k{ymme joulun viettohon
+OL,13,G(Ylioppilaskunnan Laulajat/Pasi Hy|kki,
+OL,14,Gja Jukka Perko, saksofoni).
+OL,15,K
+OL,16,GStacey: Johdanto, teema ja nelj{
+OL,17,Gmuunnelmaa ukrainalaisesta
+OL,18,Gkansans{velm{st{ Shtshedryk (Jan
+OL,19,GLehtola, urut).
+OL,20,K
+OL,21,GIkonen: Syd{meni on raskas onnesta
+OL,22,G(Rajaton).
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340

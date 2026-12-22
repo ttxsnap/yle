@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,23500
-SC,0000
+PN,23501
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D21.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D21.12.D 1/2
 OL,2,K
 OL,3, Toronto        - Washington   B    0-3
 OL,4,                 FLeonard       27
 OL,5,                 FSourdif       31
 OL,6,                 FProtas        54
 OL,7,K
-OL,8, Florida        - St. Louis      G02.00
-OL,9,K
-OL,10, Philadelphia   - Columbus       G02.00
-OL,11,K
-OL,12, Vancouver      - Utah           G04.00
-OL,13,K
-OL,14, Vegas          - Carolina       G05.00
+OL,8, Florida        - St. Louis    B    5-7
+OL,9,FM Tkachuk      8FButshnevitsh   6
+OL,10,FForsling      16FHolloway      18
+OL,11,FReinhart      33B(Kaskim{ki)
+OL,12,BBarkov        39FNeighbours    19
+OL,13,FVerhaeghe     42FSnuggerud     28
+OL,14,                 FThomas        45
+OL,15,                 FMcMichael     55
+OL,16,                 FParayko       57
+OL,17,K
+OL,18, Philadelphia   - Columbus     B ja 3-4
+OL,19,FDvorak         3FFantilli      28
+OL,20,FKnuble        26FJohnson       48
+OL,21,FKonecny       38FMonahan       59
+OL,22,                 EFantilli      62
+OL,23,K
+PN,23502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D22.12.D 2/2
+OL,2,K
+OL,3,F04.00 (1-0,2-0,x-x)
+OL,4, Vancouver      - Utah         F    3-0
+OL,5,FQuillan        7
+OL,6,FBoeser        25
+OL,7,FKarlsson      38
+OL,8,K
+OL,9,F05.00 (3-0,x-x,x-x)
+OL,10, Vegas          - Carolina     F    3-0
+OL,11,FMarner         2
+OL,12,FStone          7
+OL,13,FBowman         9
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

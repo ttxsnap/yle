@@ -12,14 +12,14 @@ OL,6,FNew Jersey   37 21  6  0 10 150-103  54
 OL,7,FNY Islanders 36 11  6  7 12 105-104  41
 OL,8,GNY Rangers   37 17  1  3 16 103-117  39
 OL,9,GWashington   34 17  2  0 15 121-112  38
-OL,10,GPhiladelphia 38 13  2  6 17 105-119  36
-OL,11,GColumbus     34  8  8  1 17  93-111  33
+OL,10,GPhiladelphia 39 13  2  7 17 108-123  37
+OL,11,GColumbus     35  8  9  1 17  97-114  35
 OL,12,GPittsburgh   36  7  8  3 18 112-123  33
 OL,13,K
 OL,14,BATLANTIN DIVISIOONA
 OL,15,K
 OL,16,FOttawa       38 20  3  5 10 122-104  51
-OL,17,FFlorida      36 18  3  5 10 119-102  47
+OL,17,FFlorida      37 18  3  5 11 124-109  47
 OL,18,FTampa Bay    36 17  3  4 12 114-109  44
 OL,19,GMontreal     37 12  6  7 12 108-111  43
 OL,20,GBuffalo      36 12  6  5 13 117-118  41
@@ -39,7 +39,7 @@ OL,6,FColorado     36 18  4  5  9 139-102  49
 OL,7,FNashville    36 15  4  7 10 118-108  45
 OL,8,GUtah         38 14  6  5 13 123-125  45
 OL,9,GDallas       35 15  6  2 12 108- 95  44
-OL,10,GSt. Louis    37 16  3  4 14 123-121  42
+OL,10,GSt. Louis    38 17  3  4 14 130-126  44
 OL,11,GWinnipeg     38 14  4  5 15 118-121  41
 OL,12,GChicago      36 10  3  2 21  90-138  28
 OL,13,K
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
-OL,3,B22.12.
-OL,4, Florida       - St. Louis     F02.00
-OL,5, Philadelphia  - Columbus      F02.00
-OL,6, Vancouver     - Utah          F04.00
-OL,7, Vegas         - Carolina      F05.00
-OL,8,K
-OL,9,B23.12.
-OL,10, Tampa Bay     - St. Louis     F02.00
-OL,11, NY Islanders  - Boston        F02.00
-OL,12, NY Rangers    - New Jersey    F02.00
-OL,13, Pittsburgh    - Buffalo       F02.00
-OL,14, Columbus      - Montreal      F02.00
-OL,15, Detroit       - Toronto       F02.00
-OL,16, Minnesota     - Los Angeles   F03.00
-OL,17, Nashville     - Winnipeg      F03.00
-OL,18, Dallas        - Calgary       F03.00
-OL,19, Anaheim       - Vegas         F04.30
-OL,20, Seattle       - San Jose      F04.40
-OL,21,K
-OL,22,B27.12.
-OL,23, Florida       - Tampa Bay     F01.00
+OL,3,B23.12.
+OL,4, Tampa Bay     - St. Louis     F02.00
+OL,5, NY Islanders  - Boston        F02.00
+OL,6, NY Rangers    - New Jersey    F02.00
+OL,7, Pittsburgh    - Buffalo       F02.00
+OL,8, Columbus      - Montreal      F02.00
+OL,9, Detroit       - Toronto       F02.00
+OL,10, Minnesota     - Los Angeles   F03.00
+OL,11, Nashville     - Winnipeg      F03.00
+OL,12, Dallas        - Calgary       F03.00
+OL,13, Anaheim       - Vegas         F04.30
+OL,14, Seattle       - San Jose      F04.40
+OL,15,K
+OL,16,B27.12.
+OL,17, Florida       - Tampa Bay     F01.00
+OL,18, Nashville     - Detroit       F02.00
+OL,19, Carolina      - Pittsburgh    F02.00
+OL,20, Buffalo       - New Jersey    F02.00
+OL,21, Boston        - NY Islanders  F02.00
+OL,22, Montreal      - Toronto       F02.00
+OL,23, Minnesota     - Winnipeg      F02.00
