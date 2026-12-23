@@ -1,30 +1,82 @@
 DE,Yle TV1 HD
-PN,28000
-SC,0000
+PN,28001
+SC,0001
 PS,8140
-OL,1,A]GSVEITSIN J[[KIEKKO    G]A23.12.  1/1
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A23.12.D 1/3
 OL,2,K
-OL,3, Ambri-P.       - Davos          G20.45
-OL,4,K
-OL,5, Bern           - Fribourg       G20.45
-OL,6,K
-OL,7, Geneve-S.      - Kloten         G20.45
-OL,8,K
-OL,9, Rapperswil     - Zug            G20.45
+OL,3, Ambri-P.       - Davos        B    5-1
+OL,4,FJoly           1FGernat        52
+OL,5,FJoly          11
+OL,6,B(Virtanen)
+OL,7,FSchnarr       16
+OL,8,FKodytek       29
+OL,9,FPestoni       34
 OL,10,K
-OL,11, Lausanne       - Ajoie          G20.45
-OL,12,K
-OL,13, SCL Tigers     - Lugano         G20.45
+OL,11, Bern           - Fribourg     B    2-0
+OL,12,FM~ller        36
+OL,13,FF~llemann     38
 OL,14,K
-OL,15, ZSC Lions      - Biel           G20.45
-OL,16,K
-OL,17,K
+OL,15, Geneve-S.      - Kloten       B vl 2-1
+OL,16,FCoultre       24BPuhakka       18
+OL,17,EBozon         65
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,28002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A23.12.D 2/3
+OL,2,K
+OL,3, Rapperswil     - Zug          B    4-9
+OL,4,FPilut         17FEgli          11
+OL,5,FDunner        24FKubalik       18
+OL,6,FDunner        25FStadler       19
+OL,7,FCapaul        30FKubalik       20
+OL,8,                 FTatar         28
+OL,9,                 FSenteler      29
+OL,10,                 FGredig        38
+OL,11,                 FPetrovic      40
+OL,12,                 FKubalik       51
+OL,13,K
+OL,14, Lausanne       - Ajoie        B    0-5
+OL,15,                 FChriste       14
+OL,16,                 B(A Honka,Tanus)
+OL,17,                 BTanus         18
+OL,18,                 B(Turkulainen)
+OL,19,                 FBrown         32
+OL,20,                 FCarr          46
+OL,21,                 FCavalleri     51
+OL,22,K
+OL,23,K
+PN,28003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]GSVEITSIN J[[KIEKKO    G]A23.12.D 3/3
+OL,2,K
+OL,3, SCL Tigers     - Lugano       B ja 4-3
+OL,4,FPetersson     10FMorini         6
+OL,5,B(M{enalanen)    FFazzini       28
+OL,6,FDahl`n        18B(Thomson)
+OL,7,B(Kinnunen)      FM~ller        58
+OL,8,FDahl`n        40
+OL,9,B(Bj|rninen)
+OL,10,EBj|rninen     60
+OL,11,K
+OL,12, ZSC Lions      - Biel         B ja 3-4
+OL,13,BLehtonen      19FHofer          7
+OL,14,FFr|d`n        22FSylveg}rd     27
+OL,15,FKnak          59B(Rajala)
+OL,16,                 FAndersson     36
+OL,17,                 ERajala        62
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

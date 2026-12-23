@@ -1,8 +1,37 @@
 DE,Yle TV1 HD
-PN,71800
-SC,0000
+PN,71801
+SC,0001
 PS,8140
-OL,1,D]FSPORT         INDEXF700 M]NDAG   1/1
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 TISDAG G 1/2
+OL,2,BJVM-feber och ligamyteri - h{r {r
+OL,3,Bjulsnackisarna du ska ha koll p}
+OL,4,GIshockeyligan skakas av
+OL,5,Gutbrytargruppens NHL-dr|mmar -
+OL,6,Gsamtidigt f|rbereder sig Juniorlejonen
+OL,7,Gf|r VM.
+OL,8,FVad ska man riktigt tycka om sextettens
+OL,9,Fplan att skapa en ny inhemsk
+OL,10,Fishockeyliga?
+OL,11,GMan talar b}de om att f|ra den inhemska
+OL,12,Gishockeyn n{rmare NHL och att skapa
+OL,13,Gb{ttre f|ruts{ttningar f|r unga spelare
+OL,14,Gatt utvecklas - utan att bjuda p}
+OL,15,Gkonkreta f|rslag p} hur det ska lyckas.
+OL,16,FSamtidigt f|rbereder sig de existerande
+OL,17,Ffinl{ndska talangerna p} att spela U20-
+OL,18,FVM i Kanada.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]F                svenska.yle.fi/sport
+OL,26,@jDMZOhmDO^OhvdGOOh
+PN,71802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 M]NDAG G 2/2
 OL,2,BAnalys: Tomma hot eller h{nsynsl|st
 OL,3,Bkuppf|rs|k? H{r {r de konkreta
 OL,4,Balternativen f|r ligahockeyns framtid i
@@ -25,6 +54,3 @@ OL,20,Fmodellen.
 OL,21,K
 OL,22,K
 OL,23,D]F                svenska.yle.fi/sport
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

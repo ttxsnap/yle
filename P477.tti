@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/7
+OL,1,D]G         VOITTAJAVETO 1        G 1/5
 OL,2,K
 OL,3,BMJ{{kiekon U20 MM 2027, pistep|rssin vo
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 2/7
+OL,1,D]G         VOITTAJAVETO 5        G 2/5
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -55,33 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/7
-OL,2,K
-OL,3,BMMiesten pujottelu - Madonna Di Campigl
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Pinheiro Braathe 15 Vinatzer Alex
-OL,9,G 2 Meillard Loic    16 Muu voittaja
-OL,10,G 3 Noel Clement
-OL,11,G 4 Hallberg Eduard
-OL,12,G 5 Ax Swartz Fabian
-OL,13,G 6 McGrath Atle Lie
-OL,14,G 7 Marchant Armand
-OL,15,G 8 Rassat Paco
-OL,16,G 9 Muffat-Jeandet V
-OL,17,G10 Kristoffersen He
-OL,18,G11 Matt Michael
-OL,19,G12 Yule Daniel
-OL,20,G13 Amiez Steven
-OL,21,G14 Nef Tanguay
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ke 23.12. klo 18.45.
-PN,47704
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 4/7
+OL,1,D]G         SUPERTRIPLA 3         G 3/5
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -103,37 +77,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
-PN,47705
-SC,0005
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 5/7
-OL,2,K
-OL,3,BM         Puoliaika/lopputulos
-OL,5,K
-OL,6,Bkilpailu 1: Olympiakos - A.E.K.
-OL,7,Bkilpailu 2: Ayr U - GreenockMorton
-OL,8,Bkilpailu 3: Arbroath - Inverness CT
-OL,9,K
-OL,10,G 1 1/1
-OL,11,G 2 1/X
-OL,12,G 3 1/2
-OL,13,G 4 X/1
-OL,14,G 5 X/X
-OL,15,G 6 X/2
-OL,16,G 7 2/1
-OL,17,G 8 2/X
-OL,18,G 9 2/2
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ke 23.12. klo 20.00.
-PN,47706
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 6/7
+OL,1,D]G         P[IV[N TRIO 2         G 4/5
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -155,11 +103,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 17.00.
-PN,47707
-SC,0007
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 7/7
+OL,1,D]G         P[IV[N TRIO 3         G 5/5
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

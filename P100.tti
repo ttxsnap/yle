@@ -3,37 +3,6 @@ PN,10001
 SC,0000
 PS,8140
 CT,8,T
-OL,1,D]Wh hh p
-OL,2,D]W"d&jj,%GTeksti-TV
-OL,3,D]W * *",!
-OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
-OL,5,T#######################################
-OL,6,M107 Drooni tai ohjus ammuttu alas
-OL,7,
-OL,8,F106 MUUSIKKO SAMI PITK[M\ ON KUOLLUT
-OL,9,K
-OL,10,M136 Espanja j{{ pois Euroviisuista 2027
-OL,11,
-OL,12,M137 Zelenskyi armahti suomalaisen
-OL,13,
-OL,14,K
-OL,15,M206 11 liigaseuraa ei l{hde mukaan
-OL,16,
-OL,17,Vppppppppppppppppppppppppppppppppppppppp
-OL,18,F]D331 TEKSTITYS     357-358 ELOKUVAT
-OL,19,F]D348 RADIO SUOMI   801 VIIKKOMAKASIINI
-OL,20,F]D344 Y\KLASSINEN   359-360 YLE TEEMA
-OL,21,F]D599 YHTEYSTIEDOT  860 KANSALAISTAITO
-OL,22,D]GNews in English              190-194
-OL,23,D]GAjatus p{iv{lle                  895D
-OL,24,
-OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10002
-SC,0000
-PS,8140
-CT,8,T
 OL,1,T]Wh hh p
 OL,2,D]W"d&jj,%GTeksti-TV
 OL,3,D]W * *",!
@@ -48,7 +17,7 @@ OL,11,
 OL,12,M137 Zelenskyi armahti suomalaisen
 OL,13,
 OL,14,K
-OL,15,M206 11 liigaseuraa ei l{hde mukaan
+OL,15,M206 Liigan kiistan osapuolet tapaavat
 OL,16,
 OL,17,Rppppppppppppppppppppppppppppppppppppppp
 OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
@@ -61,7 +30,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10003
+PN,10002
 SC,0000
 PS,8140
 CT,8,T
@@ -79,7 +48,7 @@ OL,11,
 OL,12,M137 Zelenskyi armahti suomalaisen
 OL,13,
 OL,14,K
-OL,15,M206 11 liigaseuraa ei l{hde mukaan
+OL,15,M206 Liigan kiistan osapuolet tapaavat
 OL,16,
 OL,17,Vppppppppppppppppppppppppppppppppppppppp
 OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
@@ -92,7 +61,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10004
+PN,10003
 SC,0000
 PS,8140
 CT,8,T
@@ -110,7 +79,7 @@ OL,11,
 OL,12,M137 Zelenskyi armahti suomalaisen
 OL,13,
 OL,14,K
-OL,15,M206 11 liigaseuraa ei l{hde mukaan
+OL,15,M206 Liigan kiistan osapuolet tapaavat
 OL,16,
 OL,17,Rppppppppppppppppppppppppppppppppppppppp
 OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
@@ -119,6 +88,37 @@ OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
 OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
 OL,22,D]GTeksti-TV:n joulukalenterit      830
 OL,23,D]GPunajuurilaatikko, tryffelit     811
+OL,24,
+OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,10004
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]Wh hh p
+OL,2,D]W"d&jj,%GTeksti-TV
+OL,3,D]W * *",!
+OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
+OL,5,T#######################################
+OL,6,M107 Drooni tai ohjus ammuttu alas
+OL,7,
+OL,8,F106 MUUSIKKO SAMI PITK[M\ ON KUOLLUT
+OL,9,K
+OL,10,M136 Espanja j{{ pois Euroviisuista 2027
+OL,11,
+OL,12,M137 Zelenskyi armahti suomalaisen
+OL,13,
+OL,14,K
+OL,15,M206 Liigan kiistan osapuolet tapaavat
+OL,16,
+OL,17,Vppppppppppppppppppppppppppppppppppppppp
+OL,18,F]D331 TEKSTITYS     357-358 ELOKUVAT
+OL,19,F]D348 RADIO SUOMI   801 VIIKKOMAKASIINI
+OL,20,F]D344 Y\KLASSINEN   359-360 YLE TEEMA
+OL,21,F]D599 YHTEYSTIEDOT  860 KANSALAISTAITO
+OL,22,D]GNews in English              190-194
+OL,23,D]GAjatus p{iv{lle                  895D
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

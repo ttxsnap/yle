@@ -3,53 +3,53 @@ PN,46501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GTEIVO (02)      TILANNE 17:54:2G 1/2
-OL,2,D<T>GL[HT\ 7
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B1- 9- 3   G19,3     B1- 2-10   G81,0
-OL,5,  B1- 3- 9   G27,1     B1- 7- 3   G82,8
-OL,6,  B1- 9- 2   G28,5     B9- 3- 2   G83,3
-OL,7,  B1- 9-10   G33,6     B1- 2- 7   G83,7
-OL,8,  B1- 3- 2   G34,5     B1- 7- 9   G84,6
-OL,9,  B9- 1- 3   G35,4     B3- 9- 1   G84,6
-OL,10,  B1- 2- 3   G37,9     B9- 2- 3   G88,1
-OL,11,  B1- 2- 9   G45,8     B1-10- 3   G90,6
-OL,12,  B1- 9- 7   G47,8     B1-10- 9   G93,9
-OL,13,  B9- 1- 2   G49,2     B3- 2- 1   G96,2
-OL,14,  B1- 3-10   G50,6     B1- 9- 8   G97,4
-OL,15,  B9- 3- 1   G50,8     B2- 1- 3  G101,3
-OL,16,  B1- 3- 7   G62,6     B1- 9- 4  G102,6
-OL,17,  B9- 1-10   G66,1     B9- 3-10  G106,3
-OL,18,  B3- 1- 9   G66,3     B2- 3- 1  G106,9
-OL,19,  B9- 1- 7   G71,0     B1- 7-10  G111,6
-OL,20,  B3- 1- 2   G74,0     B9- 1- 8  G114,2
-OL,21,  B9- 2- 1   G79,0     B9- 3- 7  G115,9
+OL,1,D]G       TEIVO 23.12. L[HT\ 7    G 1/2
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  1 Pase Kev{t|n
+OL,7,K
+OL,8,            2.  3 Mergel
+OL,9,K
+OL,10,            3.  7 Teijan Romeo
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A12
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           1- 3- 7: 63,00
 OL,22,K
-OL,23,D]G       VAIHTO     5 500,80 e
+OL,23,D]G       VAIHTO    13 891,83 e
 PN,46502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GTEIVO (02)      TILANNE 17:47:1G 2/2
-OL,2,D<T>GL[HT\ 9
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B6-14- 7   G19,7    B14- 6-10   G66,6
-OL,5,  B6- 7-14   G24,1     B6-13-14   G71,0
-OL,6,  B6-14-10   G26,8     B6-10-13   G71,3
-OL,7,  B6-14- 2   G28,5    B14- 6- 4   G71,3
-OL,8,  B6-14- 4   G29,8     B6-10- 4   G76,8
-OL,9,  B6-14-13   G33,8     B6-10- 9   G76,8
-OL,10,  B6-10-14   G40,1     B6- 4-10   G83,1
-OL,11,  B6- 7-10   G41,8    B14- 6-13   G83,1
-OL,12,  B6- 2-14   G43,0     B6- 4-13   G84,8
-OL,13,  B6- 7- 4   G43,2    B14- 6- 9   G92,6
-OL,14, B14- 6- 7   G43,6     B7- 6-14   G94,1
-OL,15,  B6- 4-14   G44,1     B6- 9-14   G94,7
-OL,16,  B6-14- 9   G44,1     B6-14- 5   G95,4
-OL,17,  B6- 4- 7   G57,2     B6- 7- 2   G99,4
-OL,18,  B6- 7-13   G59,7     B6-13- 7  G101,1
-OL,19,  B6-10- 7   G59,7     B6- 4- 9  G101,9
-OL,20, B14- 7- 6   G64,5     B6-10- 2  G101,9
-OL,21,  B6- 7- 9   G66,6    B14- 4- 6  G101,9
+OL,1,D]G       TEIVO 23.12. L[HT\ 9    G 2/2
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1. 14 Fly By Me
+OL,7,K
+OL,8,            2.  6 Amazing Player
+OL,9,K
+OL,10,            3. 13 Good Morning
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A1,2,8
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,          14- 6-13: 42,44
 OL,22,K
-OL,23,D]G       VAIHTO     2 891,40 e
+OL,23,D]G       VAIHTO     8 862,74 e

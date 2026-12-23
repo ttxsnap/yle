@@ -3,134 +3,107 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/5
+OL,1,D]G          P[IV[N VEDOT         G 1/4
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 19.58           sivuilla 480,481
-OL,5,G 9 Olympiakos - A.E.K., Jalkapallo
-OL,6,G13 ZalgirisKaunas - ValenciaBasket, Kor
+OL,4,Fto klo 02.28           sivuilla 480,481
+OL,5,G17 PHI 76ers - HOU Rockets, Koripallo
+OL,6,G18 NY Knicks - UTA Jazz, Koripallo
 OL,7,K
-OL,8,Fke klo 20.28
-OL,9,G15 K|ln - Augsburg, J{{kiekko
+OL,8,Fto klo 04.58
+OL,9,G19 SEA Torrent N - BOS Fleet N, J{{kiek
 OL,10,K
-OL,11,Fke klo 20.43
-OL,12,G10 Lausanne - Ajoie, J{{kiekko
-OL,13,G12 Z~rich - Biel, J{{kiekko
-OL,14,K
-OL,15,Fke klo 21.43
-OL,16,G16 Ayr U - GreenockMorton, Jalkapallo
-OL,17,K
-OL,18,Fto klo 02.28
-OL,19,G17 PHI 76ers - HOU Rockets, Koripallo
-OL,20,G18 NY Knicks - UTA Jazz, Koripallo
-OL,21,K
-OL,22,Fto klo 04.58
-OL,23,G19 SEA Torrent N - BOS Fleet N, J{{kiek
+OL,11,Fpe klo 03.13
+OL,12,G14 PHI Eagles - HOU Texans, Am. jalkapa
+OL,13,K
+OL,14,Fla klo 16.58
+OL,15,G 1 KalPa - HIFK, J{{kiekko
+OL,16,G 2 Jukurit - SaiPa, J{{kiekko
+OL,17,G 3 K-Espoo - Pelicans, J{{kiekko
+OL,18,G 4 TPS - [ss{t, J{{kiekko
+OL,19,G 5 Jokerit - HPK, J{{kiekko
+OL,20,G 6 Tappara - KooKoo, J{{kiekko
+OL,21,G 7 K{rp{t - JYP, J{{kiekko
+OL,22,G 8 Sport - Lukko, J{{kiekko
+OL,23,K
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/5
+OL,1,D]G          P[IV[N VEDOT         G 2/4
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fpe klo 03.13           sivuilla 480,481
-OL,5,G14 PHI Eagles - HOU Texans, Am. jalkapa
+OL,4,Fla klo 19.28           sivuilla 480,481
+OL,5,G 9 Hull - Liverpool, Jalkapallo
 OL,6,K
-OL,7,Fla klo 16.58
-OL,8,G 1 KalPa - HIFK, J{{kiekko
-OL,9,G 2 Jukurit - SaiPa, J{{kiekko
-OL,10,G 3 K-Espoo - Pelicans, J{{kiekko
-OL,11,G 4 TPS - [ss{t, J{{kiekko
-OL,12,G 5 Jokerit - HPK, J{{kiekko
-OL,13,G 6 Tappara - KooKoo, J{{kiekko
-OL,14,G 7 K{rp{t - JYP, J{{kiekko
-OL,15,G 8 Sport - Lukko, J{{kiekko
-OL,16,K
-OL,17,Fla klo 22.28
-OL,18,G11 Ruotsi U20 - Suomi U20, J{{kiekko
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,7,Fla klo 21.58
+OL,8,G10 Newcastle U - Manchester C, Jalkapal
+OL,9,K
+OL,10,Fla klo 22.28
+OL,11,G11 Ruotsi U20 - Suomi U20, J{{kiekko
+OL,12,K
+OL,13,CMONIVETO              F     kertoimet
+OL,14,Fto klo 02.58                sivulla 482
+OL,15,G 5 NBA-Moniveto
+OL,16,G    MEM Grizzlies - TOR Raptors
+OL,17,G    LA Lakers - DEN Nuggets
+OL,18,K
+OL,19,Fpe klo 23.58
+OL,20,G 6 NBA-Moniveto
+OL,21,G    LA Lakers - PHI 76ers
+OL,22,G    MIN Twolves - OKC Thunder
 OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/5
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fke klo 19.58                sivulla 482
-OL,5,G 3 Futismoniveto
-OL,6,G    Olympiakos - A.E.K.
-OL,7,G    Arbroath - Inverness CT
-OL,8,G    Ayr U - GreenockMorton
-OL,9,K
-OL,10,Fke klo 20.43
-OL,11,G 4 L{tk{moniveto
-OL,12,G    Bern - Fribourg
-OL,13,G    Ambri-Piotta - Davos
-OL,14,K
-OL,15,Fto klo 02.58
-OL,16,G 5 NBA-Moniveto
-OL,17,G    MEM Grizzlies - TOR Raptors
-OL,18,G    LA Lakers - DEN Nuggets
-OL,19,K
-OL,20,Fpe klo 23.58
-OL,21,G 6 NBA-Moniveto
-OL,22,G    LA Lakers - PHI 76ers
-OL,23,G    MIN Twolves - OKC Thunder
-PN,47604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/5
+OL,1,D]G          P[IV[N VEDOT         G 3/4
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
 OL,5,G 5 Mestari
 OL,6,K
 OL,7,CSUPERTRIPLA           F     kertoimet
-OL,8,Fke klo 18.45                sivulla 485
-OL,9,G 1 Miesten pujottelu - Madonna Di Campi
+OL,8,Fla klo 20.30                sivulla 485
+OL,9,G 3 J{{kiekon U20 MM 2027
 OL,10,G    Voittaja
 OL,11,G    2. sija
 OL,12,G    3. sija
 OL,13,K
-OL,14,Fla klo 20.30
-OL,15,G 3 J{{kiekon U20 MM 2027
-OL,16,G    Voittaja
-OL,17,G    2. sija
-OL,18,G    3. sija
-OL,19,K
+OL,14,CP[IV[N TRIO           F     kertoimet
+OL,15,Fla klo 17.00                sivulla 487
+OL,16,G 2 Puoliaika/lopputulos
+OL,17,G    Tottenham - Bournemouth
+OL,18,G    Ipswich T - Brentford
+OL,19,G    Fulham - Brighton
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/5
+OL,1,D]G          P[IV[N VEDOT         G 4/4
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fke klo 20.00                sivulla 487
-OL,5,G 1 Puoliaika/lopputulos
-OL,6,G    Olympiakos - A.E.K.
-OL,7,G    Ayr U - GreenockMorton
-OL,8,G    Arbroath - Inverness CT
+OL,4,Fla klo 20.00                sivulla 487
+OL,5,G 3 Otteluiden maalim{{r{t
+OL,6,G    Tshekki U20 - Norja U20
+OL,7,G    Ruotsi U20 - Suomi U20
+OL,8,G    Kanada U20 - Sveitsi U20
 OL,9,K
-OL,10,Fla klo 17.00
-OL,11,G 2 Puoliaika/lopputulos
-OL,12,G    Tottenham - Bournemouth
-OL,13,G    Ipswich T - Brentford
-OL,14,G    Fulham - Brighton
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
-OL,16,Fla klo 20.00
-OL,17,G 3 Otteluiden maalim{{r{t
-OL,18,G    Tshekki U20 - Norja U20
-OL,19,G    Ruotsi U20 - Suomi U20
-OL,20,G    Kanada U20 - Sveitsi U20
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

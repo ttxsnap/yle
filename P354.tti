@@ -1,63 +1,38 @@
 DE,Yle TV1 HD
 PN,35401
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.00 SuomiLOVEET
-OL,5,GKausi 7, jakso 5/5. Kauden p{{tt{v{n
-OL,6,GSuomiLOVE-illan p{{t{hten{ n{hd{{n
-OL,7,GSANNI yhdess{ mukaan kutsumiensa
-OL,8,Gartistivieraiden kanssa. Mukana mm.
-OL,9,GGasellit. (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 19.15 Er{tulillaET
-OL,12,GVesilinnustus on monipuolinen ja moni-
-OL,13,Gilmeinen jahtimuoto. Er{tulilla l{htee
-OL,14,Gvesilinnustukseen Helsingin edustalle.
-OL,15,G(U)
-OL,16,A---------------------------------------
-OL,17,BKlo 19.45 Joulukalenteri: J{{t{v{
-OL,18,BseikkailuB(S)ET
-OL,19,G23/24. Lahjoista suurin. Joulupukki
-OL,20,Gjakaa lahjat tontuille, jotka saattavat
-OL,21,Gyhdess{ loppuun sen, mik{ j{i kesken
-OL,22,Gkauan sitten. Kuvailutulkattu. (U)
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.00 PoliisiopiskelijatA(7)ET
-OL,5,G8/8. Onnea harjoitteluun, lycka till!
-OL,6,GViimeisiss{ harjoituksissa hiotaan
-OL,7,Gvarmuutta poliisin ty|h|n. Viimein
-OL,8,Gkaulaan ripustetaan poliisin
-OL,9,Gvirkamerkki. Ilmassa on haikeutta, kun
-OL,10,Gtiet erkanevat.
+OL,4,BKlo 22.55 Outo historiaA(12)ET
+OL,5,G8/8. Onko meit{ kusetettu? Mit{p{ jos
+OL,6,Gse, mit{ luulit tiet{v{si Suomen
+OL,7,Ghistoriasta ei olekaan totta?
+OL,8,GMannerheim sensuroi valokuvia. Simo
+OL,9,GH{yh{st{ rakennettiin myytti.
+OL,10,GK{hvellettiink| L|nnrotin perint|?
 OL,11,A---------------------------------------
-OL,12,BKlo 20.30 LinnaA(7)ET
-OL,13,GK3. 5/7. Osastolla sattuneen
-OL,14,Gv{likohtauksen vuoksi Jyrill{ voi olla
-OL,15,Gsiirto korkeamman turvaluokituksen
-OL,16,Gvankilaan. Nelj{tt{ tuomiotaan istuva
-OL,17,GJeremias pohtii, miten vankilavuodet
-OL,18,Gvoisi k{ytt{{ hy|dyllisesti.
+OL,12,BKlo 23.45 R{j{hdysherkk{A(12)ET
+OL,13,GKausi 3, jakso 4/8. Ilman valvontaa.
+OL,14,GKristianin suihkussa tapahtuu jotain
+OL,15,Godottamatonta. Yll{tystuparit
+OL,16,Gher{tt{v{t Janitassa mustasukkaisuutta,
+OL,17,Geik{ Merik{{n peittele tunteitaan.
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35402
+SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.00 Toive-elokuva: MummolaA(7)ET
@@ -80,11 +55,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
+PN,35403
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.45 R{j{hdysherkk{A(12)ET

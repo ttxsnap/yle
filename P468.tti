@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 23.12.    G 1/5
-OL,2,D]GTeivo (02)            18:07 klo 17:54
+OL,2,D]GTeivo (02)            18:07 klo 23:56
 OL,3,K
 OL,4,                   G1. l{ht|A
 OL,5,                   G2. l{ht|A
@@ -18,8 +18,8 @@ OL,12,K
 OL,13,F75-5BT4-2CTro     G7. l{ht|A12
 OL,14,F75-6FT4-3         G8. l{ht|A9
 OL,15,K
-OL,16,F75-7FT4-4CTro     G9. l{ht|A1,8
-OL,17,                  G10. l{ht|A
+OL,16,F75-7FT4-4CTro     G9. l{ht|A1,2,8
+OL,17,                  G10. l{ht|A14
 OL,18,K
 OL,19,K
 OL,20,K
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 23.12.    G 2/5
-OL,2,D]GBolln{s (50)          19:30 klo 17:54
+OL,2,D]GBolln{s (50)          19:31 klo 23:56
 OL,3,K
 OL,4, 1:A8,12             G7:A14
 OL,5, 2:A                 G8:A4
@@ -40,7 +40,7 @@ OL,7, 4:A                G10:A12
 OL,8, 5:A2,6,10,12       G11:A10
 OL,9, 6:A
 OL,10,K
-OL,11,D]GDeauville (79)        14:55 klo 17:54
+OL,11,D]GDeauville (79)        14:55 klo 23:56
 OL,12,K
 OL,13, 1:A8                G6:A
 OL,14, 2:A                 G7:A
@@ -58,41 +58,14 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 23.12.    G 3/5
-OL,2,D]GCabourg (77)          17:32 klo 17:55
+OL,2,D]GCabourg (77)          17:32 klo 23:56
 OL,3,K
 OL,4, 1:A                 G5:A
 OL,5, 2:A                 G6:A
 OL,6, 3:A                 G7:A9
 OL,7, 4:A                 G8:A
 OL,8,K
-OL,9,D]GGelsenkirchen (78)    18:20 klo 17:55
-OL,10,K
-OL,11, 1:A                 G6:A
-OL,12, 2:A                 G7:A
-OL,13, 3:A                 G8:A5,11
-OL,14, 4:A                 G9:A
-OL,15, 5:A
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         POISJ[[NNIT 23.12.    G 4/5
-OL,2,D]GJarlsberg (67)        17:30 klo 17:56
-OL,3,K
-OL,4, 1:A                 G5:A4
-OL,5, 2:A                 G6:A6
-OL,6, 3:A5                G7:A
-OL,7, 4:A
-OL,8,K
-OL,9,D]GBordeaux Le Bouscat (712:55 klo 17:56
+OL,9,D]GBordeaux Le Bouscat (712:55 klo 23:56
 OL,10,K
 OL,11, 1:A                 G5:A
 OL,12, 2:A                 G6:A
@@ -107,12 +80,39 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         POISJ[[NNIT 23.12.    G 4/5
+OL,2,D]GGelsenkirchen (78)    18:20 klo 23:57
+OL,3,K
+OL,4, 1:A                 G6:A
+OL,5, 2:A                 G7:A
+OL,6, 3:A                 G8:A3,5,11
+OL,7, 4:A                 G9:A
+OL,8, 5:A
+OL,9,K
+OL,10,D]GJarlsberg (67)        17:30 klo 23:57
+OL,11,K
+OL,12, 1:A                 G5:A4
+OL,13, 2:A                 G6:A6
+OL,14, 3:A5                G7:A
+OL,15, 4:A
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46805
 SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 23.12.    G 5/5
-OL,2,D]GAxevalla (55)         13:20 klo 17:54
+OL,2,D]GAxevalla (55)         13:20 klo 23:56
 OL,3,K
 OL,4, 1:A                 G5:A
 OL,5, 2:A                 G6:A6

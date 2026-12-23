@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
-OL,2,G]ELiv     E]C    Keskiviikko 23.12.
-OL,3,W#########^U############################
-OL,4,G16.00GKoti koiralle UK
-OL,5,G17.00GHuvila & Huussi
-OL,6,G18.00GIS esitt{{: Sain sen videolle
-OL,7,G18.05GTulossa: The Voice of Finland
-OL,8,G18.10GKiinteist|veljekset: Kohti
-OL,9,G     Gunelmakotia
-OL,10,G19.05GRemppa vai muutto Suomi
-OL,11,G20.00GSyke
-OL,12,G20.30GSyke
-OL,13,G21.00GTulossa: Syke
-OL,14,G21.05GEp{tyypillisesti
-OL,15,G22.05GSofia Bling Bling Dubai
-OL,16,G22.20GSofia Bling Bling Dubai
-OL,17,G22.40GSofia Bling Bling Dubai
-OL,18,G22.55GSofia Bling Bling Dubai
-OL,19,G23.15GRemppa vai muutto Suomi
-OL,20,G00.10GKiinteist|veljekset: Kohti
-OL,21,G     Gunelmakotia
-OL,22,G01.10GHuvila & Huussi
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Keskiviikko 23.12.
 OL,3,W#########^U############################
 OL,4,G21.05GEp{tyypillisesti
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

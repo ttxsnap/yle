@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 1/6
+OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 1/7
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 Arsenal      - Manchester UB  3-2 1
 OL,4,  2 Genoa        - Udinese     B  0-2 2
@@ -31,7 +31,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G       NFL-Vakio 4 KRS 51      G 2/6
+OL,1,D]G       NFL-Vakio 4 KRS 51      G 2/7
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 NY Giants   - CLE Browns B21-13   1
 OL,4,  2 HOU Texans  - JAX JaguarsB10-16   2
@@ -59,7 +59,7 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,G            6 oikein      33,48 EG 3/6
+OL,1,G            6 oikein      33,48 EG 3/7
 OL,2,K
 OL,3,K
 OL,4,K
@@ -87,7 +87,7 @@ PN,47804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 5 KRS 52      G 4/6
+OL,1,D]G      Futisvakio 5 KRS 52      G 4/7
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Chelsea      - Aston Villa B  0-2 2
 OL,4,  2 Athletic     - Betis       B  2-1 1
@@ -115,7 +115,7 @@ PN,47805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 6 KRS 52      G 5/6
+OL,1,D]G      Futisvakio 6 KRS 52      G 5/7
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Inter        - Lazio       B  1-2 2
 OL,4,  2 SC Braga     - Academ.ViseuB  3-2 1
@@ -143,7 +143,7 @@ PN,47806
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G       NHL-Vakio 7 KRS 52      G 6/6
+OL,1,D]G       NHL-Vakio 7 KRS 52      G 6/7
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 NY Rangers   - New Jersey  B  3-2 1
 OL,4,  2 Tampa Bay    - St.Louis    B  1-1 X
@@ -167,3 +167,30 @@ OL,21,BMinivakio: G7 oikein      166,24 E (8)
 OL,22,K
 OL,23,K
 OL,26,@|DQbOk}DQbOk
+PN,47807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G      Futisvakio 8 KRS 52      G 7/7
+OL,2,B        TULOKSET 23.12.2026
+OL,3,  1 Olympiakos   - A.E.K.      B  1-1 X
+OL,4,  2 Portimonense - Lusit. LouroB  1-0 1
+OL,5,  3 CD Tondela   - Benfica B   B
+OL,6,B--------------------------------------
+OL,7,  4 Arbroath     - Inverness CTB  0-1 2
+OL,8,  5 Ayr U        - GreenockMortB  1-0 1
+OL,9,  6 Ross Co      - Montrose    B
+OL,10,B--------------------------------------
+OL,11,  7 Alloa Athlet - East Fife   B
+OL,12,  8 Elgin C      - Forfar      B
+OL,13,  9 Stranraer    - Annan AthletB
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

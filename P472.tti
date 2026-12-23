@@ -3,45 +3,84 @@ PN,47201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          VIKINGLOTTO          G 1/2
+OL,1,D]G          VIKINGLOTTO          G 1/3
 OL,2,K
-OL,3,F              KIERROS 52
+OL,3,F         23.12.2026 KIERROS 52
 OL,4,K
-OL,5,BMSeuraava arvonta keskiviikkona 23.12.
+OL,5,G     P[[NUMEROT: 6,15,31,39,44,48
+OL,6,C   VIKINGNUMERO: 2
 OL,7,K
-OL,8,CM        klo 21.00 veikkaus.fi
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
-OL,13,K
-OL,14,CM           n. 21 000 000 E
-OL,16,K
-OL,17,BMPeliaika p{{ttyy keskiviikkona klo 19.
-OL,19,K
+OL,8,B     PLUSNUMERO: 25
+OL,9,B                             Plusnumero
+OL,10,GVoitonjako       EB          oikein   E
+OL,11,G6C+1             -       B            -
+OL,12,G6       148 973,90 (1)   B            -
+OL,13,G5C+1     10 855,95       B            -
+OL,14,G5         1 144,85       B            -
+OL,15,G4C+1         72,95       B       364,75
+OL,16,G4            34,14       B       170,70
+OL,17,G3C+1         11,45       B        57,25
+OL,18,G3             5,73       B        28,65
+OL,19,BPlusnumero oikein                  5,00
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdM[Ok
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@rDIROkgOk
 PN,47202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G       KESKIVIIKKO-JOKERI      G 2/2
+OL,1,D]G       KESKIVIIKKO-JOKERI      G 2/3
 OL,2,K
 OL,3,F         23.12.2026 KIERROS 52
 OL,4,K
-OL,5,BMSeuraava arvonta keskiviikkona 23.12.
-OL,7,K
-OL,8,BM        klo 21.00 veikkaus.fi
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
+OL,5,B      Voittonumero:G1 5 2 2 2 9C2
+OL,6,K
+OL,7,B      Voitonjako:
+OL,8,G      7 oikein             - E
+OL,9,G      6  "                 - E
+OL,10,G      5  "            500,00 E (6)
+OL,11,G      4  "             50,00 E
+OL,12,G      3  "              6,00 E
+OL,13,G      2  "              3,00 E
+OL,14,B      Tuplaus-voitonjako:
+OL,15,G      7 oikein             - E
+OL,16,G      6  "                 - E
+OL,17,G      5  "          1 000,00 E (2)
+OL,18,G      4  "            100,00 E
+OL,19,G      3  "             12,00 E
+OL,20,G      2  "              6,00 E
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@pDO^OkqDO^OkrDO^OksDO^OktDO^OkuDO^OkwDO
+OL,26,A^OkxDO^OkyDO^OkzDO^Ok{DO^Ok|DO^Ok
+PN,47203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G     KESKIVIIKKO-LOMATONNI     G 3/3
+OL,2,K
+OL,3,F         23.12.2026 KIERROS 52
+OL,4,K
+OL,5,BOikea rivi:GSan Francisco 13
+OL,6,K
+OL,7,BVoitonjako:
+OL,8,K
+OL,9,GKaupunki ja numero
+OL,10,Goikein              1 000,00 E (5)
+OL,11,K
+OL,12,GKaupunki oikein         5,00 E
 OL,13,K
-OL,14,CM             1 000 000 E
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17,BMPeliaika p{{ttyy keskiviikkona klo 19.
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdLYOk
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@rDO^OktDO^Ok

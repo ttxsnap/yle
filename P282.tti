@@ -5,20 +5,20 @@ PS,8140
 CT,8,T
 OL,1,A]GSVEITSI (52 OTTELUA)  G]A      D 1/4
 OL,2,K
-OL,3,FZSC Lions   31 18  6  2  5 120- 78  68
-OL,4,FZug         28 19  1  3  5 105- 59  62
-OL,5,FBern        31 16  5  3  7  99- 84  61
-OL,6,FAmbri-P.    32 14  5  3 10 108- 99  55
-OL,7,FSCL Tigers  33 15  1  4 13 110- 91  51
-OL,8,FGeneve-S.   31 13  3  3 12  79- 93  48
-OL,9,BLausanne    31 11  5  2 13  91- 98  45
-OL,10,BLugano      32 13  1  4 14  95- 98  45
-OL,11,BAjoie       32  8  9  2 13 101-108  44
-OL,12,BFribourg    30 12  2  3 13  87- 73  43
-OL,13,GRapperswil  32  8  2  8 14  83-108  36
-OL,14,GDavos       31  9  3  2 17  73- 93  35
-OL,15,BKloten      32  9  2  2 19  78-115  33
-OL,16,BBiel        30  8  0  4 18  89-121  28
+OL,3,FZSC Lions   32 18  6  3  5 123- 82  69
+OL,4,FZug         29 20  1  3  5 114- 63  65
+OL,5,FBern        32 17  5  3  7 101- 84  64
+OL,6,FAmbri-P.    33 15  5  3 10 113-100  58
+OL,7,FSCL Tigers  34 15  2  4 13 114- 94  53
+OL,8,FGeneve-S.   32 13  4  3 12  81- 94  50
+OL,9,BAjoie       33  9  9  2 13 106-108  47
+OL,10,BLugano      33 13  1  5 14  98-102  46
+OL,11,BLausanne    32 11  5  2 14  91-103  45
+OL,12,BFribourg    31 12  2  3 14  87- 75  43
+OL,13,GRapperswil  33  8  2  8 15  87-117  36
+OL,14,GDavos       32  9  3  2 18  74- 98  35
+OL,15,BKloten      33  9  2  3 19  79-117  34
+OL,16,BBiel        31  8  1  4 18  93-124  30
 OL,17,K
 OL,18,K
 OL,19,K
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,A]GSVEITSIN J[[KIEKKO    G]A      D 2/4
 OL,2,K
-OL,3,B23.12.
-OL,4, Ambri-P.      - Davos         F20.45
-OL,5, Bern          - Fribourg      F20.45
-OL,6, Geneve-S.     - Kloten        F20.45
-OL,7, Rapperswil    - Zug           F20.45
-OL,8, Lausanne      - Ajoie         F20.45
-OL,9, SCL Tigers    - Lugano        F20.45
-OL,10, ZSC Lions     - Biel          F20.45
+OL,3,B02.01.
+OL,4, Geneve-S.     - Bern          F15.00
+OL,5, Ajoie         - Davos         F20.45
+OL,6, Ambri-P.      - Lausanne      F20.45
+OL,7, Biel          - SCL Tigers    F20.45
+OL,8, Kloten        - Fribourg      F20.45
+OL,9, Rapperswil    - Lugano        F20.45
+OL,10, ZSC Lions     - Zug           F20.45
 OL,11,K
-OL,12,B02.01.
-OL,13, Geneve-S.     - Bern          F15.00
-OL,14, Ajoie         - Davos         F20.45
-OL,15, Ambri-P.      - Lausanne      F20.45
-OL,16, Biel          - SCL Tigers    F20.45
-OL,17, Kloten        - Fribourg      F20.45
-OL,18, Rapperswil    - Lugano        F20.45
-OL,19, ZSC Lions     - Zug           F20.45
-OL,20,K
-OL,21,K
+OL,12,B03.01.
+OL,13, Bern          - Kloten        F16.45
+OL,14, Davos         - Biel          F16.45
+OL,15, Fribourg      - Rapperswil    F16.45
+OL,16, Lugano        - Ajoie         F16.45
+OL,17, SCL Tigers    - Ambri-P.      F16.45
+OL,18, Zug           - Geneve-S.     F16.45
+OL,19,K
+OL,20,B04.01.
+OL,21, Lausanne      - ZSC Lions     F20.45
 OL,22,K
 OL,23,K
 PN,28203

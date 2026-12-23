@@ -3,35 +3,7 @@ PN,34001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 1/5
-OL,2,C]AYle Radio 1       Keskiviikko 23.12.
-OL,3,S#######################################
-OL,4, 16.07GFaunin iltap{iv{C>346
-OL,5, 17.00GYle Uutiset ja s{{
-OL,6, 17.05GUutispodcast: Harry Potter on
-OL,7,      Gmiljardibisnes, josta tuli
-OL,8,      Gkulttuurisodan v{lineC>346
-OL,9, 17.30GYksi on hyv{{ seuraa
-OL,10, 17.35GJazzklubi: Jazzklubi tunnelmoi
-OL,11,      GjouluaC>346
-OL,12, 18.35GHartaita s{veli{C>346
-OL,13, 18.50GIltahartausC>346
-OL,14, 19.00GYle Uutiset ja s{{
-OL,15, 19.02GJoululahjavalvojaiset Iiro
-OL,16,      GRantalan seurassaC>346
-OL,17, 22.01GTiedeykk|nen: Lahjan psykologia -
-OL,18,      Gmiksi annamme lahjoja ja kuinka
-OL,19,      Gmokata se pahanp{iv{isestiC>346
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@ydSgOh
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
+OL,1,C]C                              AD 1/4
 OL,2,C]AYle Radio 1       Keskiviikko 23.12.
 OL,3,S#######################################
 OL,4, 22.50GAitiovieras: "Jouluruokaa tarjoo
@@ -54,11 +26,11 @@ OL,20, 09.00GYle Uutiset
 OL,21, 09.04GMuistojen bulevardi
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/4
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 10.00GMarko Gustafsson: K{{nnekohdissa
@@ -81,11 +53,11 @@ OL,20, 14.30GBarokin ajan joulumusiikkia
 OL,21, 15.00GJumalanpalvelus Tampereen
 OL,22,      GMessukyl{n kirkosta
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/4
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 15.45GJoulumusiikkia: Joulu Ainolassa
@@ -109,11 +81,11 @@ OL,21, 22.19GJazzklubi: Jazzklubi tunnelmoi
 OL,22,      Gjoulua
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@pdReOh
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/4
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 23.18GRadio 1 soi
@@ -132,6 +104,33 @@ OL,16,      Gja Markku M{kinen
 OL,17, 11.00GNarrin aamulaulu - T{hti ja
 OL,18,      Git{maan tiet{j{t
 OL,19, 12.00GYle Uutiset ja s{{
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Perjantai 25.12.
+OL,3,S#######################################
+OL,4, 11.00GNarrin aamulaulu - T{hti ja
+OL,5,      Git{maan tiet{j{t
+OL,6, 12.00GYle Uutiset ja s{{
+OL,7, 12.05GTiedeykk|nen: Mit{ on eettinen
+OL,8,      Gkuunteleminen? Kuuntelemisen
+OL,9,      Gtutkimus laajentaa k{sityst{
+OL,10,      Gkuuntelemisesta
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

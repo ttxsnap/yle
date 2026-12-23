@@ -3,101 +3,74 @@ PN,77701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 1/4
+OL,1,D]GRadio   G]                     D 1/3
 OL,2,D]GVega    G]D    Onsdag 23.12.
 OL,3,T#########^W############################
-OL,4, 16.09GVega Eftermiddag
-OL,5, 17.00GYle Nyheter
-OL,6, 17.09GNyhetspoddens utrikes}r 2026:
-OL,7,      GProtestv}g, USA och otrogna
-OL,8,      Gmiljard{rer
-OL,9, 17.25GLite klokare
-OL,10, 18.00GYle Nyheter
-OL,11, 18.03GLite klokare
-OL,12, 19.00GYle Nyheter, v{der- och
-OL,13,      Gsj|rapport
-OL,14, 19.15GAftonandakt
-OL,15, 19.22GSpr}ket: Det f}r du kalla din
-OL,16,      Gingifta moster
-OL,17, 19.52GVega Musik
-OL,18, 20.00GYle Nyheter
-OL,19, 20.03GL|rdagsg{sten: Jessica Grabowsky
-OL,20, 21.00GYle Nyheter
-OL,21, 21.03GVega Rock
-OL,22, 22.15GDisco p} finska: Disco}ret 1975
+OL,4, 22.15GDisco p} finska: Disco}ret 1975
+OL,5, 23.12GVerkligheten i P3: Malins kamp
+OL,6,      Gf|r uppr{ttelse efter kv{llen hon
+OL,7,      Ginte minns
+OL,8, 23.40GVega Musik
+OL,9,K
+OL,10,     B  Torsdag 24.12.B
+OL,11, 00.00GNattklassiskt
+OL,12, 06.00GLuciamorgon
+OL,13, 06.17GVega julmusik
+OL,14, 07.00GFinlandssvensk julmusik med
+OL,15,      GM}rten - Del 1
+OL,16, 08.00GYle Nyheter och sport
+OL,17, 08.05GVega Morgon med
+OL,18,      Gh{lsningskarusellen
+OL,19, 09.00GYle Nyheter
+OL,20, 09.03GVega F|rmiddag med
+OL,21,      Gh{lsningskarusellen
+OL,22, 10.00GYle Nyheter
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 2/4
-OL,2,D]GVega    G]D    Onsdag 23.12.
+OL,1,D]GRadio   G]                     D 2/3
+OL,2,D]GVega    G]D    Torsdag 24.12.
 OL,3,T#########^W############################
-OL,4, 23.12GVerkligheten i P3: Malins kamp
-OL,5,      Gf|r uppr{ttelse efter kv{llen hon
-OL,6,      Ginte minns
-OL,7, 23.40GVega Musik
-OL,8,K
-OL,9,     B  Torsdag 24.12.B
-OL,10, 00.00GNattklassiskt
-OL,11, 06.00GLuciamorgon
-OL,12, 06.17GVega julmusik
-OL,13, 07.00GFinlandssvensk julmusik med
-OL,14,      GM}rten - Del 1
-OL,15, 08.00GYle Nyheter och sport
-OL,16, 08.05GVega Morgon med
-OL,17,      Gh{lsningskarusellen
-OL,18, 09.00GYle Nyheter
-OL,19, 09.03GVega F|rmiddag med
-OL,20,      Gh{lsningskarusellen
-OL,21, 10.00GYle Nyheter
-OL,22, 11.00GYle Nyheter
+OL,4, 10.03GVega F|rmiddag med
+OL,5,      Gh{lsningskarusellen
+OL,6, 11.00GYle Nyheter
+OL,7, 11.03GVega F|rmiddag med
+OL,8,      Gh{lsningskarusellen
+OL,9, 12.10GVega Julmusik
+OL,10, 12.45GV{der- och sj|rapport
+OL,11, 13.00GYle Nyheter
+OL,12, 13.03GVega Eftermiddag Jul
+OL,13, 14.00GYle Nyheter
+OL,14, 14.03GVega Eftermiddag Jul
+OL,15, 15.00GYle Nyheter
+OL,16, 15.03GVega Eftermiddag Jul
+OL,17, 16.00GYle Nyheter
+OL,18, 16.03GFinlandssvensk julmusik med
+OL,19,      GM}rten - Del 2
+OL,20, 17.00GJulb|n
+OL,21, 17.45GVega Musik
+OL,22, 18.00GVegatoppen julspecial
 OL,23,G]D    Nyheter 700
 PN,77703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 3/4
+OL,1,D]GRadio   G]                     D 3/3
 OL,2,D]GVega    G]D    Torsdag 24.12.
 OL,3,T#########^W############################
-OL,4, 11.03GVega F|rmiddag med
-OL,5,      Gh{lsningskarusellen
-OL,6, 12.10GVega Julmusik
-OL,7, 12.45GV{der- och sj|rapport
-OL,8, 13.00GYle Nyheter
-OL,9, 13.03GVega Eftermiddag Jul
-OL,10, 14.00GYle Nyheter
-OL,11, 14.03GVega Eftermiddag Jul
-OL,12, 15.00GYle Nyheter
-OL,13, 15.03GVega Eftermiddag Jul
-OL,14, 16.00GYle Nyheter
-OL,15, 16.03GFinlandssvensk julmusik med
-OL,16,      GM}rten - Del 2
-OL,17, 17.00GJulb|n
-OL,18, 17.45GVega Musik
-OL,19, 18.00GVegatoppen julspecial
-OL,20, 19.00GJulkonsert med Lyran och Akademen
-OL,21, 20.03GKaffekvarnen
-OL,22, 21.00GMusikpodden
-OL,23,G]D    Nyheter 700
-PN,77704
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GRadio   G]                     D 4/4
-OL,2,D]GVega    G]D    Torsdag 24.12.
-OL,3,T#########^W############################
-OL,4, 21.49GVega julnatt
-OL,5,K
-OL,6,     B  Fredag 25.12.B
-OL,7, 05.56GDen klassiska konserten:
-OL,8,      GJulkonsert fr}n Luxemburg
-OL,9, 06.53GJulkonsert med Lyran och Akademen
-OL,10, 07.50GInf|r julottan
-OL,11, 08.00GJulotta
-OL,12,K
-OL,13,K
-OL,14,K
+OL,4, 19.00GJulkonsert med Lyran och Akademen
+OL,5, 20.03GKaffekvarnen
+OL,6, 21.00GMusikpodden
+OL,7, 21.49GVega julnatt
+OL,8,K
+OL,9,     B  Fredag 25.12.B
+OL,10, 05.56GDen klassiska konserten:
+OL,11,      GJulkonsert fr}n Luxemburg
+OL,12, 06.53GJulkonsert med Lyran och Akademen
+OL,13, 07.50GInf|r julottan
+OL,14, 08.00GJulotta
 OL,15,K
 OL,16,K
 OL,17,K

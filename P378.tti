@@ -16,33 +16,6 @@ OL,10,G 4. Yle Uutiset 17.00/ti        504 000
 OL,11,K
 OL,12,G 5. Yle Uutiset alueeltasi/ti   499 000
 OL,13,K
-OL,14,K
-OL,15,FSuosittelemme:
-OL,16,CYle on julkaissut tuhansia tunteja
-OL,17,Ctakavuosien tv- ja radiodraamaa
-OL,18,Csek{ viihdett{ verkkosivuille
-OL,19,C        Fyle.fi/areena
-OL,20,K
-OL,21,R,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,22,G        Fyle.fi/elavaarkisto
-OL,23,R,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-PN,37802
-SC,0001
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$A]GKATSOTUIMMAT / VKO 51 CTV1 G
-OL,3,Q*/%
-OL,4,G 1. Yle Uutiset 20.30/ma        745 000
-OL,5,K
-OL,6,G 2. Urheiluruutu/ma             719 000
-OL,7,K
-OL,8,G 3. Yle Uutiset 18.00/ti        564 000
-OL,9,K
-OL,10,G 4. Yle Uutiset 17.00/ti        504 000
-OL,11,K
-OL,12,G 5. Yle Uutiset alueeltasi/ti   499 000
-OL,13,K
 OL,14,G 6. A-studio/ma                 491 000
 OL,15,K
 OL,16,G 7. El{m{ni Biisi/la            409 000
@@ -53,7 +26,7 @@ OL,20,G 9. Puoli seitsem{n/ma          364 000
 OL,21,K
 OL,22,G10. A-Talk/to                   360 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
-PN,37803
+PN,37802
 SC,0002
 PS,8140
 CT,8,T
@@ -80,7 +53,7 @@ OL,20,G 9. M{kihypyn maailmancup, m/pe 115 000
 OL,21,K
 OL,22,G10. Late Lammas/la              104 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
-PN,37804
+PN,37803
 SC,0003
 PS,8140
 CT,8,T
@@ -107,7 +80,7 @@ OL,20,G 9. Liiga/pe                    309 000
 OL,21,K
 OL,22,G10. Urheiluextra/su             308 000
 OL,23,S]AL{hde:Finnpanel Oy/TV-mittaritutkimus
-PN,37805
+PN,37804
 SC,0004
 PS,8140
 CT,8,T

@@ -1,30 +1,58 @@
 DE,Yle TV1 HD
-PN,69600
-SC,0000
+PN,69601
+SC,0001
 PS,8140
-OL,1,G]ANORJAN LIIGA          A]G
+CT,8,T
+OL,1,G]ANORJAN LIIGA          A]G      G 1/2
 OL,2,K
-OL,3,GBod|/Glimt      30 24  2  4  78-26   74
-OL,4,GViking          30 23  2  5  86-35   71
-OL,5,GRosenborg       30 16  6  8  65-39   54
-OL,6,GLillestr|m      30 16  3 11  43-42   51
-OL,7,GTroms|          30 14  8  8  56-44   50
-OL,8,GMolde           30 13  6 11  72-57   45
-OL,9,GBrann           30 12  3 15  55-52   39
-OL,10,GFredrikstad     30  9  8 13  38-53   35
-OL,11,GSandefjord      30  8 10 12  41-46   34
-OL,12,GSarpsborg       30  9  7 14  36-49   34
-OL,13,GKFUM            30  9  7 14  39-62   34
-OL,14,GV}lerenga       30  9  6 15  49-62   33
-OL,15,GKristiansund    30  9  6 15  39-56   33
-OL,16,BHamarkameratene 30  8  8 14  41-61   32
-OL,17,F]lesund         30  6 10 14  53-70   28
-OL,18,FStart           30  7  4 19  32-69   25
+OL,3,GBod|/Glimt       0  0  0  0   0- 0    0
+OL,4,GBrann            0  0  0  0   0- 0    0
+OL,5,GHaugesund        0  0  0  0   0- 0    0
+OL,6,GFredrikstad      0  0  0  0   0- 0    0
+OL,7,GHamarkameratene  0  0  0  0   0- 0    0
+OL,8,GKFUM             0  0  0  0   0- 0    0
+OL,9,GKristiansund     0  0  0  0   0- 0    0
+OL,10,GLillestr|m       0  0  0  0   0- 0    0
+OL,11,GMolde            0  0  0  0   0- 0    0
+OL,12,GRosenborg        0  0  0  0   0- 0    0
+OL,13,GSandefjord       0  0  0  0   0- 0    0
+OL,14,GSarpsborg        0  0  0  0   0- 0    0
+OL,15,GStr|msgodset     0  0  0  0   0- 0    0
+OL,16,BTroms|           0  0  0  0   0- 0    0
+OL,17,FV}lerenga        0  0  0  0   0- 0    0
+OL,18,FViking           0  0  0  0   0- 0    0
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@kDBDo|rdDIo|wDBDo|xDCFo|
+PN,69602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]ANORJAN LIIGA          A]G      G 2/2
+OL,2,K
+OL,3,B13.03.
+OL,4, Troms|        - Viking       F15.00
+OL,5, Kristiansund  - Lillestr|m   F17.00
+OL,6, V}lerenga     - Bod|/Glimt   F19.00
+OL,7,K
+OL,8,B14.03.
+OL,9, Str|msgodset  - HamarkamerateF15.30
+OL,10, KFUM          - Rosenborg    F18.00
+OL,11, Sandefjord    - Molde        F18.00
+OL,12, Sarpsborg     - Haugesund    F18.00
+OL,13, Fredrikstad   - Brann        F20.15
+OL,14,K
+OL,15,B19.03.
+OL,16, Sandefjord    - Sarpsborg    F20.00
+OL,17,K
+OL,18,B20.03.
+OL,19, Molde         - Lillestr|m   F17.00
+OL,20, Rosenborg     - Kristiansund F19.00
+OL,21,K
+OL,22,B21.03.
+OL,23, Bod|/Glimt    - KFUM         F18.00
+OL,26,@lDCFo|mdLYo|nDJTo|qDBDo|{dLYo|DBDo|
+OL,26,A

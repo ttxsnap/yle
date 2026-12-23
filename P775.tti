@@ -1,37 +1,8 @@
 DE,Yle TV1 HD
-PN,77501
-SC,0001
+PN,77500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Wj5$B]DYle Teema & Fem    Onsdag 23.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 16.00 Makari - Sicilianska
-OL,5,BmordmysterierA(7)
-OL,6,GS{song 4, 4/8. D|den i k|ket 2/2.
-OL,7,GSuleima {r lyckligt ovetande om den
-OL,8,Gstora omv{lvningen i Saverios liv. Utan
-OL,9,Gv{nner skulle samlivet med Arianna inte
-OL,10,Gfungera alls, men kan ens de utr{tta
-OL,11,Gmirakel?
-OL,12,A---------------------------------------
-OL,13,BKl. 17.00 Air Horse OneB(S)
-OL,14,GLegacy {r en h{ststj{rna som lever
-OL,15,Gjetsetliv och flyger businessklass
-OL,16,Gv{rlden |ver. Dokument{ren f|ljer
-OL,17,Ghopph{stens vardag bakom kulisserna.
-OL,18,GRegi: Lasse Linder. (Schweiz/Belgien
-OL,19,G2025)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@lDFLqp
-PN,77502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    Onsdag 23.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 17.25 Kan vi bara f} njutaET
@@ -54,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
