@@ -3,7 +3,62 @@ PN,50901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          TIISTAI    G 1/5
+OL,1,D]GMeri-Lappi          KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BSVT: Poliisi tutkii tuhopolttoa
+OL,4,BHaaparannalla - luhtitalon tulipalossa
+OL,5,Bkaksi vietiin sairaalaan
+OL,6,GTulipalo syttyi tiistain vastaisena
+OL,7,Gy|n{.
+OL,8,FRuotsin yleisradioyhti|n SVT:n mukaan
+OL,9,Fpoliisi tutkii Haaparannalla tiistain
+OL,10,Fvastaisena y|n{ sattunutta
+OL,11,Fpienkerrostalon tulipaloa tuhopolttona.
+OL,12,GEp{iltyj{ ei toistaiseksi ole.
+OL,13,F- On viitteit{ siit{, ett{ palo olisi
+OL,14,Fvoinut saada alkunsa ulkopuolelta,
+OL,15,Fkertoo tutkinnanjohtaja Kimmo Ritj{rvi
+OL,16,FSVT:lle.
+OL,17,GPelastuslaitos sai h{lytyksen tiistaina
+OL,18,Gaamuy|ll{ kello 2.30 Ruotsin aikaa.
+OL,19,FKolme asukasta pelastettiin
+OL,20,Fparvekkeilta tikkaiden avulla.
+OL,21,FPienkerrostalossa on yhteens{ kahdeksan
+OL,22,Fasuntoa.
+OL,23,K
+OL,26,@ldGOOhud@AOh
+PN,50902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BOsa poliisin palveluista siirret{{n
+OL,4,BTorniosta Kemiin
+OL,5,GLupapalvelut ja asetarkastus s{ilyv{t
+OL,6,GTorniossa.
+OL,7,FMeri-Lapissa osa poliisin palveluista
+OL,8,Fsiirret{{n Torniosta Kemiin ensi vuoden
+OL,9,Falusta l{htien. Muutos koskee
+OL,10,Frikosilmoitusten ja l|yt|tavaroiden
+OL,11,Fvastaanottoa.
+OL,12,GLupapalvelut ja asetarkastus s{ilyv{t
+OL,13,GTorniossa.
+OL,14,FPoliisi suosittelee rikosilmoitusten
+OL,15,Ftekemist{ mahdollisuuksien mukaan
+OL,16,Fs{hk|isesti.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          TIISTAI    G 3/5
 OL,2,K
 OL,3,BOutokumpu hakee l{hes 400
 OL,4,Bkes{ty|ntekij{{ Tornion tehtaille ja
@@ -26,11 +81,11 @@ OL,20,Ftoimihenkil|teht{viss{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50902
-SC,0002
+PN,50904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          SUNNUNTAI  G 2/5
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,B"Tunsin itseni hyvin pieneksi" -
 OL,4,Bkapteeni Markku Soini ajoi Kemin
@@ -54,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kd@AO]^O]`Oh
-PN,50903
-SC,0003
+PN,50905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          SUNNUNTAI  G 3/5
+OL,1,D]GMeri-Lappi          SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BMatkustajille karu yll{tys
 OL,4,BHaaparannassa: jatkoyhteys ei odottanut
@@ -81,58 +136,3 @@ OL,20,Gtulevasta junasta p{{see Haaparannan
 OL,21,Gasemalla k{tev{sti Ruotsin puolella
 OL,22,Gkulkevaan junaan ja p{invastoin.
 OL,23,K
-PN,50904
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          LAUANTAI   G 4/5
-OL,2,K
-OL,3,BUlkomaiset matkailijat t{ytt{v{t Lapin
-OL,4,By|junat
-OL,5,GY|junissa matkustaa t{n{ vuonna
-OL,6,Genn{tysm{{r{ kansainv{lisi{
-OL,7,Gmatkailijoita. Yksi suosituimmista on
-OL,8,GRovaniemen y|juna, jonka kyytiin mekin
-OL,9,Ghypp{simme.
-OL,10,FY|juna 273 kiit{{ aamun pimeydess{
-OL,11,Fkohti pohjoista. Kemin kohdalla
-OL,12,Fravintolavaunun t{ytt{{ puheensorina,
-OL,13,Fjosta ei suomen sanaa erota.
-OL,14,GVR:n mukaan junissa matkustaa t{n{
-OL,15,Gvuonna enn{tysm{{r{ ulkomaisia
-OL,16,Gmatkailijoita. Erityisen suosittuja
-OL,17,Govat Lapin y|junat.
-OL,18,F\inen junamatka talviseen Lappiin on
-OL,19,Fmonelle turistille ainutkertainen
-OL,20,Fel{mys ja t{rke{ osa matkakokemusta.
-OL,21,GY|juna Lappiin on ollut turkkilaisen
-OL,22,GEzgi Turkmenin toivelistalla pitk{{n:
-OL,23,K
-PN,50905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          PERJANTAI  G 5/5
-OL,2,K
-OL,3,BLentoyhti| siirsi Kemin odottamat
-OL,4,Breittilennot Rovaniemelle -
-OL,5,Basiantuntija "Merkitt{v{ takaisku Meri-
-OL,6,BLapin matkailulle "
-OL,7,GMeri-Lappi ehti jo iloita ensimm{isest{
-OL,8,Gkansainv{lisest{ reittilentoyhteydest{.
-OL,9,GKauden kynnyksell{ kymmenest{ lennosta
-OL,10,Gkahdeksan siirrettiinkin Rovaniemelle.
-OL,11,FMeri-Lapin odottamia ulkomaan
-OL,12,Freittilentoja Belgian Brysselist{ ei
-OL,13,Flennet{k{{n kuluvana talvena.
-OL,14,GLentoyhti| Brussels Airlines vahvistaa,
-OL,15,Gett{ kymmenest{ lennosta kahdeksan on
-OL,16,Gsiirretty lennett{v{ksi Kemi-Tornion
-OL,17,Gsijasta Rovaniemen lentokent{lle.
-OL,18,F- P{{t|s tehtiin tiiviiss{ yhteisty|ss{
-OL,19,Fbelgialaisten matkanj{rjest{jien
-OL,20,Fkanssa, Joelle Neeb Brussels Airlinesin
-OL,21,Fviestinn{st{ kertoo.
-OL,22,K
-OL,23,K
-OL,26,@ldM[OhmDGNO]ndISO]zd@AOh

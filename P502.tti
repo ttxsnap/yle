@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TIISTAI    G 1/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BJukurit vei joululahjoja Mikkelin
+OL,4,Bkeskussairaalan lastenosastolle
+OL,5,GLapset saivat pehmoleluja ja pelej{.
+OL,6,GLastenosaston henkil|kunnan mukaan
+OL,7,Glahjoitukset ovat t{rkeit{ osaston
+OL,8,Gtoiminnalle.
+OL,9,FMikkelin Jukurien pelaajat, valmentaja
+OL,10,Fja maskotti saivat joulun alla
+OL,11,Finnostuneen vastaanoton Mikkelin
+OL,12,Fkeskussairaalan lastenosastolla.
+OL,13,GJukurit lahjoitti lapsille pehmoleluja
+OL,14,Gja pelej{ sek{ henkil|kunnalle
+OL,15,Gpelilippuja. Lis{ksi kangasniemel{isen
+OL,16,GVeljekset Hokkanen oy:n toimitusjohtaja
+OL,17,GHannu Hokkanen lahjoitti Reino-tossut
+OL,18,Gensimm{isille ensi vuonna syntyville
+OL,19,Gvauvoille.
+OL,20,FApulaisosastonhoitaja Sari Hokkasen
+OL,21,Fmukaan vierailu oli lapsille ja
+OL,22,Fperheille eritt{in mieluisa tapahtuma.
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          TIISTAI    G 2/5
 OL,2,K
 OL,3,BHein{vesi antoi luvan rakentaa kymmenen
 OL,4,Btuulivoimalaa Kilpim{elle
@@ -26,11 +53,11 @@ OL,20,Gp{{sisi rakentamaan heti, kun kaava saa
 OL,21,Gmahdollisesti lainvoiman.
 OL,22,K
 OL,23,K
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 3/5
 OL,2,K
 OL,3,BTestaa tietosi asemavisassa: vain
 OL,4,Btodellinen joukkoliikenteen tuntija
@@ -53,11 +80,11 @@ OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
 OL,21,Fett{ junaliikenteess{. Erityisesti
 OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
 OL,23,Ftalvikauden aikana.
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 3/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 4/5
 OL,2,K
 OL,3,BAuto vai julkiset? Yle otti kisan
 OL,4,BJoensuusta Ouluun
@@ -80,11 +107,11 @@ OL,20,Fett{ automatkat voivat hidastua, koska
 OL,21,Fteit{ ei ole varaa korjata.
 OL,22,K
 OL,23,K
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 4/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 5/5
 OL,2,K
 OL,3,BMies kuoli ulosajossa Pieks{m{ell{
 OL,4,GAuto p{{tyi ojaan ja t|rm{si puuhun
@@ -107,31 +134,3 @@ OL,20,Fhieman ennen iltaseitsem{{.
 OL,21,GPoliisi tutkii ulosajoa muun muassa
 OL,22,Gkuolemansyyn selvitt{misen{.
 OL,23,K
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          SUNNUNTAI  G 5/5
-OL,2,K
-OL,3,BSuomen tuulivoima takkuaa nyt, kun
-OL,4,Blavat j{{tyv{t - kestoa on vaikeaa
-OL,5,Bennustaa
-OL,6,GTurbiinien lapoihin kertyv{ j{{ voi
-OL,7,Ghidastaa tai jopa pys{ytt{{ turbiinin
-OL,8,Gtuotannon.
-OL,9,FSuomen tuulivoimatuotanto sakkaa t{ll{
-OL,10,Fhetkell{ j{{tymisen vuoksi.
-OL,11,GS{hk|p|rssi Nordpoolin
-OL,12,Gmarkkinatiedotteiden mukaan tuulivoimaa
-OL,13,Goli sunnuntai-iltana poissa pelist{
-OL,14,Gnoin 650 megawattia.
-OL,15,FEsimerkiksi Niinim{en ja Lestij{rven
-OL,16,Ftuulipuistot toimivat nyt vain noin
-OL,17,F10-20 prosentin tehoilla
-OL,18,Fmaksimikapasiteetistaan.
-OL,19,GS{{ on lauhtumassa, joten tilanne voi
-OL,20,Ghelpottaa pian.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDHPOhydACOh

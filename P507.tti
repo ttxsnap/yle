@@ -3,7 +3,62 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 1/5
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BPerheiden avuntarve joulun alla on
+OL,4,Bkasvanut selv{sti - yhdistys kaivoi
+OL,5,Bpuuttuvat rahat omasta lompakostaan
+OL,6,GEtenkin diakoniaty|n kautta avustusta
+OL,7,Ghakevien m{{r{ on noussut muun muassa
+OL,8,GKouvolassa ja Lappeenrannassa.
+OL,9,FLapsiperheiden avuntarve on lis{{ntynyt
+OL,10,Fselv{sti Kaakkois-Suomessa. Alueella on
+OL,11,Fpaljon perheit{, jotka voivat j{rjest{{
+OL,12,Fjoulun vain erityisten jouluker{ysten
+OL,13,Ftai seurakuntien diakoniaty|n avulla.
+OL,14,GEsimerkiksi Kouvolan seurakunnan
+OL,15,Gjouluavustuksia on t{n{ vuonna hakenut
+OL,16,Gselv{sti aiempaa enemm{n perheit{ ja
+OL,17,Gyksin el{vi{. Avustusta on hakenut
+OL,18,Gyhteens{ 426 taloutta, joista 129 on
+OL,19,Glapsiperheit{. Viime vuonna hakijoita
+OL,20,Goli noin 340, joten kasvua on noin 25
+OL,21,Gprosenttia.
+OL,22,K
+OL,23,K
+OL,26,@ldISOh
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BKaksi ihmist{ loukkaantui ammuskelussa
+OL,4,BKouvolassa, poliisi on ottanut yhden
+OL,5,Bkiinni
+OL,6,GKaakkois-Suomen poliisin mukaan
+OL,7,Gtapauksesta ei ollut vaaraa
+OL,8,Gulkopuolisille.
+OL,9,FKaksi ihmist{ on loukkaantunut
+OL,10,Fv{kivaltaisessa v{likohtauksessa
+OL,11,Fl{hell{ Kouvolan keskustaa
+OL,12,Fsijaitsevalla kerrostaloalueella.
+OL,13,GPoliisi sai ampumiseen liittyv{n
+OL,14,Gh{lytysteht{v{n Viitakumpuun
+OL,15,GViertolantielle keskiviikkoaamuna kello
+OL,16,G8.15.
+OL,17,FKaakkois-Suomen poliisin mukaan kaksi
+OL,18,Fihmist{ on loukkaantunut ja heid{t on
+OL,19,Fkuljetettu sairaalaan.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         TIISTAI    G 3/5
 OL,2,K
 OL,3,BKTP-Basketin p{{valmentajalta raju
 OL,4,Bv{ite: osa koripalloseuroista peluuttaa
@@ -26,11 +81,11 @@ OL,20,Gmuissa joukkueissa ulkomaalaispelaajat
 OL,21,Gp{{sev{t nopeammin kent{lle kuin KTP:n
 OL,22,Gpelaajat.
 OL,23,K
-PN,50702
-SC,0002
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 2/5
+OL,1,D]GKymenlaakso         TIISTAI    G 4/5
 OL,2,K
 OL,3,BAkvaariotalo Maretariumin allas vuotaa
 OL,4,BKotkassa - silikonisaumat pettiv{t
@@ -54,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOh
-PN,50703
-SC,0003
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 3/5
+OL,1,D]GKymenlaakso         TIISTAI    G 5/5
 OL,2,K
 OL,3,BKaakkois-Suomessa naisten ty|tt|myys
 OL,4,Bkasvaa, miesten laskee
@@ -81,58 +136,3 @@ OL,20,Gmarraskuussa. Naisten ty|tt|myyden
 OL,21,Gkasvu on jatkunut pidemp{{n miesten
 OL,22,Gty|tt|myyden kasvuun verrattuna.
 OL,23,K
-PN,50704
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 4/5
-OL,2,K
-OL,3,BValtio antoi melkein kaksi miljoonaa
-OL,4,Beuroa ampumaradoille - yhdess{ niist{
-OL,5,Bvoi kohta harjoitella droonien
-OL,6,Btorjuntaa
-OL,7,GAmpumaradat ovat viime suosina saaneet
-OL,8,Gvaltiolta runsaasti niin sanottuja
-OL,9,Gjoululahjarahoja. T{n{ vuonna suurin
-OL,10,Gsumma tuli Kouvolan ampumaradalle.
-OL,11,FKouvolaan rakennetaan uusi, yli 60
-OL,12,Fhehtaarin ampumarata, jossa voi
-OL,13,Fharjoitella droonien ampumista alas.
-OL,14,FAmpumaradalle tulee t{t{ varten muun
-OL,15,Fmuassa kuusi haulikkorataa.
-OL,16,GKouvolan ampumaratayhdistyksen
-OL,17,Gpuheenjohtaja Petri Lahdenp{{ sanoo,
-OL,18,Gett{ droonien torjunta otetaan
-OL,19,Gampumaradalla vakavasti. Haulikko voi
-OL,20,Golla viimeinen keino pudottaa pieni{
-OL,21,Gdrooneja
-OL,22,K
-OL,23,K
-OL,26,@lDKVOh
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 5/5
-OL,2,K
-OL,3,BTestaa tietosi asemavisassa: vain
-OL,4,Btodellinen joukkoliikenteen tuntija
-OL,5,Btiet{{ kaikki 11 keskeist{ asemaa
-OL,6,GSuomessa tehd{{n joulun aikaan yli
-OL,7,Gmiljoona bussi- ja junamatkaa. Testaa,
-OL,8,Gtunnistatko eri kaupunkien asemat
-OL,9,Gkuvien perusteella.
-OL,10,FJoulu on yksi joukkoliikenteen
-OL,11,Fvilkkaimpia ajankohtia syysloman,
-OL,12,Fp{{si{isen ja juhannuksen ohella.
-OL,13,GVR:n mukaan viime vuonna joulukuussa
-OL,14,Gtehtiin yhteens{ 1,3 miljoonaa
-OL,15,Gjunamatkaa, joista suurin osa sijoittui
-OL,16,Gjoulun tienoille. My|s
-OL,17,Gkaukoliikenteess{ bussimatkoja tehd{{n
-OL,18,Gjouluna satoja tuhansia.
-OL,19,FJoulun suosiota selitt{{ osin Lapin
-OL,20,Fmatkailun kasvu, joka n{kyy sek{ bussi-
-OL,21,Fett{ junaliikenteess{. Erityisesti
-OL,22,Fy|junat ovat kysyttyj{ joulun ja muun
-OL,23,Ftalvikauden aikana.

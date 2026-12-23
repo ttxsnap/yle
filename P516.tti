@@ -3,7 +3,62 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TIISTAI    G 1/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BVantaan sellimurhan
+OL,4,Bvirkarikossyytteist{ tuomio:
+OL,5,Bturvallisuudesta vastanneelle
+OL,6,Bapulaisjohtajalle sakkoja
+OL,7,GSeitsem{{ vankilan henkil|kunnan
+OL,8,Gedustajaa syytettiin laiminly|nneist{.
+OL,9,GSyytteess{ oli my|s vankilan aiempi
+OL,10,Gjohtaja, jonka syyte hyl{ttiin.
+OL,11,FIt{-Uudenmaan k{r{j{oikeus on antanut
+OL,12,Fratkaisunsa Vantaan vankilan
+OL,13,Fsellimurhan virkarikosep{ilyist{.
+OL,14,GTapauksessa syytettiin nelj{{ vartijaa,
+OL,15,Gyht{ esimiest{, vankilan
+OL,16,Gturvallisuudesta vastannutta
+OL,17,Gapulaisjohtajaa ja Vantaan vankilan
+OL,18,Gjohtajaa. He kiistiv{t syyllisyytens{
+OL,19,Gja vastuunsa.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BAsuntojen hintojen alam{ki jatkuu -
+OL,4,Bvuodessa 2,8 prosentin lasku
+OL,5,GAsuntojen hinnat ovat jatkaneet
+OL,6,Galam{ke{{n marraskuussa, kertoo
+OL,7,GTilastokeskus. Koko maan tasolla
+OL,8,Gvanhojen osakeasuntojen hinnat laskivat
+OL,9,Gvuositasolla 2,8 prosenttia. Lokakuuhun
+OL,10,Gverrattuna laskua oli 1,1 prosenttia.
+OL,11,FHinnat laskivat kuudessa suurimmassa
+OL,12,Fkaupungissa 1,3 prosenttia. Eniten
+OL,13,Fhinnat luisuivat vuositasolla Vantaalla
+OL,14,Fja Turussa, joissa ne laskivat 4,3
+OL,15,Fprosenttia. Suurten kaupunkien
+OL,16,Fulkopuolella kirjattiin 5,4 prosentin
+OL,17,Flasku.
+OL,18,GHelsingiss{ hinnat pitiv{t t{ll{ kertaa
+OL,19,Gpintansa paremmin, ja laskua oli vain
+OL,20,G0,1 prosenttia vuoden takaisesta.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kdQcOh
+PN,51603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             TIISTAI    G 3/5
 OL,2,K
 OL,3,BVanhan ylioppilastalon pelastaminen on
 OL,4,Bpahasti my|h{ss{ aikataulusta -
@@ -27,11 +82,11 @@ OL,21,Gmaanp{{lliset osat erotetaan myynti{
 OL,22,Gvarten. Helsingiss{ t{t{ keinoa on
 OL,23,Gk{ytetty vain kerran aiemmin.
 OL,26,@ldO_Oh
-PN,51602
-SC,0002
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TIISTAI    G 2/5
+OL,1,D]GUusimaa             TIISTAI    G 4/5
 OL,2,K
 OL,3,BHelsingin Tuomaan markkinat rikkoi
 OL,4,Bj{lleen enn{tyksen: jopa 700 000
@@ -55,11 +110,11 @@ OL,21,Gviikon tapahtumana paisunut jopa Suomen
 OL,22,Gsuurimmaksi yleis|tapahtumaksi.
 OL,23,K
 OL,26,@ud@AOh
-PN,51603
-SC,0003
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TIISTAI    G 3/5
+OL,1,D]GUusimaa             TIISTAI    G 5/5
 OL,2,K
 OL,3,BSyytt{j{n mukaan Mira Luodin kertomus
 OL,4,Bon vakuuttava - Amirkhanin puolustus
@@ -83,57 +138,3 @@ OL,21,Fseksuaaliseen tekoon.
 OL,22,K
 OL,23,K
 OL,26,@ldGOOh
-PN,51604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             TIISTAI    G 4/5
-OL,2,K
-OL,3,BHovioikeus palautti Kalasataman
-OL,4,Bhenkirikoksen k{sittelyn
-OL,5,Bk{r{j{oikeuteen menettelyvirheen takia
-OL,6,GHelsingin k{r{j{oikeuden kokoonpano ei
-OL,7,Gollut ehdotonta vankeusrangaistusta
-OL,8,Gtuomitessaan p{{t|svaltainen. Rikos
-OL,9,Gtapahtui elokuussa vuonna 2023.
-OL,10,FHelsingin k{r{j{oikeuden kertaalleen
-OL,11,Fk{sittelem{ henkirikosasia palautuu
-OL,12,Fhovioikeudesta takaisin k{r{j{oikeuden
-OL,13,Fk{sittelyyn.
-OL,14,GK{r{j{oikeus tuomitsi 30-vuotiaan
-OL,15,Gnaisen vuoden ja kahdeksan kuukauden
-OL,16,Gmittaiseen ehdottomaan
-OL,17,Gvankeusrangaistukseen kuluvan vuoden
-OL,18,Galussa.
-OL,19,FTuomio tuli rikoskokonaisuudesta, johon
-OL,20,Fkuuluu t|rke{ kuolemantuottamus. Sek{
-OL,21,Ftuomittu ett{ vakuutusyhti| Pohjola
-OL,22,Fvalittivat tuomiosta Helsingin
-OL,23,Fhovioikeuteen.
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             TIISTAI    G 5/5
-OL,2,K
-OL,3,BSelvitys: Kasvuyritysten ty|ntekij{t
-OL,4,Bnuorempia ja useammin
-OL,5,Bulkomaalaistaustaisia kuin muissa
-OL,6,Byrityksiss{
-OL,7,GKasvuyritykset keskittyv{t voimakkaasti
-OL,8,Gp{{kaupunkiin ja ovat Helsingiss{
-OL,9,Gsuurempia kuin muualla.
-OL,10,FKasvuyrityksiss{ ty|skentelev{t ovat
-OL,11,Fkeskim{{rin noin kaksi vuotta nuorempia
-OL,12,Fja ulkomaalaistaustaisten osuus on
-OL,13,Fkasvuyrityksiss{ suurempi kuin muissa
-OL,14,Fsaman alan yrityksiss{, ilmenee
-OL,15,FHelsingin kaupunginkanslian tuoreesta
-OL,16,Fselvityksest{.
-OL,17,GKasvuyrityksiss{ ty|skentelee enemm{n
-OL,18,Gerityisasiantuntijoita kuin muissa
-OL,19,Gyrityksiss{.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

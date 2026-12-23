@@ -7,24 +7,24 @@ OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 1/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GMIN - LAKG3-9
+OL,5,GSEA - SJSG2-5
 OL,6,K
-OL,7,GM{{tt{      MIN F -   +1  1  -  16.16
-OL,8,GArmia       LAK F1+0   0  1  -  13.48
-OL,9,GHaula       LAK F0+2  -1  1  -  14.08
+OL,7,GKakko       SEA F -   -1  2  -  17.29
+OL,8,K
+OL,9,GANA - VGKG3-1
 OL,10,K
-OL,11,GNSH - WPGG2-3 vl
-OL,12,K
-OL,13,GSaros       NSH F37/39 torj.    65.00
-OL,14,K
-OL,15,GDAL - CGYG5-2
-OL,16,K
-OL,17,GKiviranta   DAL F1+0  +2  4  -  12.54
-OL,18,GHintz       DAL F -   +2  1  4  16.59
-OL,19,GHyry        DAL F -    0  1  -  17.46
-OL,20,GLindell     DAL F -   -1  -  2  19.32
-OL,21,GHeiskanen   DAL F0+1  +1  6  -  22.52
-OL,22,K
+OL,11,GGranlund    ANA F -    0  -  -  17.29
+OL,12,GHusso       ANA F23/24 torj.    60.00
+OL,13,K
+OL,14,GMIN - LAKG3-9
+OL,15,K
+OL,16,GM{{tt{      MIN F -   +1  1  -  16.16
+OL,17,GArmia       LAK F1+0   0  1  -  13.48
+OL,18,GHaula       LAK F0+2  -1  1  -  14.50
+OL,19,K
+OL,20,GNSH - WPGG2-3 vl
+OL,21,K
+OL,22,GSaros       NSH F37/39 torj.    65.00
 OL,23,K
 PN,23602
 SC,0002
@@ -34,23 +34,23 @@ OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 2/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GTBL - STLG1-2 vl
+OL,5,GDAL - CGYG5-2
 OL,6,K
-OL,7,GKaskim{ki   STL F0+1  +1  1  -  13.06
-OL,8,K
-OL,9,GNYI - BOSG5-2
-OL,10,K
-OL,11,GMaccelli    NYI F -    0  1  2  13.09
-OL,12,GJokiharju   BOS F -   -1  1  -  17.53
-OL,13,K
-OL,14,GNYR - NJDG3-2
-OL,15,K
-OL,16,GKorpisalo   NYR F24/26 torj.    60.00
-OL,17,K
-OL,18,GPIT - BUFG3-4
-OL,19,K
-OL,20,GKoivunen    PIT F0+1  +1  3  -  14.24
-OL,21,GHelenius    BUF F -    0  -  -  13.09
+OL,7,GKiviranta   DAL F1+0  +2  3  -  12.54
+OL,8,GHintz       DAL F -   +2  1  4  16.55
+OL,9,GHyry        DAL F -    0  1  -  17.46
+OL,10,GLindell     DAL F -   -1  -  2  19.32
+OL,11,GHeiskanen   DAL F0+1  +1  6  -  22.52
+OL,12,K
+OL,13,GTBL - STLG1-2 vl
+OL,14,K
+OL,15,GKaskim{ki   STL F0+1  +1  1  -  13.06
+OL,16,K
+OL,17,GNYI - BOSG5-2
+OL,18,K
+OL,19,GMaccelli    NYI F -    0  1  2  13.09
+OL,20,GJokiharju   BOS F -   -1  1  -  17.53
+OL,21,K
 OL,22,K
 OL,23,K
 PN,23603
@@ -61,21 +61,21 @@ OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/3
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCBJ - MTLG4-3 ja
+OL,5,GNYR - NJDG3-2
 OL,6,K
-OL,7,GPyyhti{     CBJ F -    0  1  -  17.29
-OL,8,GKapanen     MTL F0+1  +2  1  -  14.24
-OL,9,K
-OL,10,GDET - TORG6-3
-OL,11,K
-OL,12,K
+OL,7,GKorpisalo   NYR F24/26 torj.    60.00
+OL,8,K
+OL,9,GPIT - BUFG3-4
+OL,10,K
+OL,11,GKoivunen    PIT F0+1  +1  3  -  14.24
+OL,12,GHelenius    BUF F -    0  -  -  13.09
 OL,13,K
-OL,14,K
+OL,14,GCBJ - MTLG4-3 ja
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16,GPyyhti{     CBJ F -    0  1  -  17.29
+OL,17,GKapanen     MTL F0+1  +2  1  -  14.24
 OL,18,K
-OL,19,K
+OL,19,GDET - TORG6-3
 OL,20,K
 OL,21,K
 OL,22,K

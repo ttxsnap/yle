@@ -6,24 +6,24 @@ CT,8,T
 OL,1,A]         C]                   A D 1/3
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Amerikan vallankumous
-OL,5,      G(12)BAC>351
-OL,6, 08.00GYle Uutiset 8.00ETFA
-OL,7, 08.05GPrisma: Dinosaurusten j{ljill{
-OL,8,      G(7)ETBAC>351
-OL,9, 09.00GYle Uutiset 9.00ETFA
-OL,10, 09.05GKaipuu maalleBAC>351
-OL,11, 09.30GPeltsin toinen luontoETBAC>351
-OL,12, 10.00GYle Uutiset 10.00ETFA
-OL,13, 10.05GLa Promesa - Salaisuuksien
-OL,14,      GkartanoG(S)BAC>351
-OL,15, 11.04GViimeinen suksimestariETC>351
-OL,16, 11.35GSportlivBA
-OL,17, 11.45GLivet - suomenruotsalaisia
-OL,18,      GtarinoitaBAC>356
-OL,19, 11.55GIt{meren suojelijat Peltsi ja Tom
-OL,20,      ETBAC>351
-OL,21, 12.25GJoulukaupan mysteeritG(7)BAC>351
+OL,4, 10.05GLa Promesa - Salaisuuksien
+OL,5,      GkartanoG(S)BAC>351
+OL,6, 11.04GViimeinen suksimestariETC>351
+OL,7, 11.35GSportlivBA
+OL,8, 11.45GLivet - suomenruotsalaisia
+OL,9,      GtarinoitaBAC>356
+OL,10, 11.55GIt{meren suojelijat Peltsi ja Tom
+OL,11,      ETBAC>351
+OL,12, 12.25GJoulukaupan mysteeritG(7)BAC>351
+OL,13, 13.05GPieni luutatytt|G(7)ETC>357 &351
+OL,14, 14.30GTulossa: Prinsessa RuusunenG(S)ET
+OL,15,      C>351
+OL,16, 14.35GEl{v{ arkisto: Talven viettoa
+OL,17,      GHelsingiss{ETBAC>351
+OL,18, 14.42GMuisti: El{m{{ postikortissaET
+OL,19,      C>351
+OL,20, 15.13GFranciscus ja min{ - Jumalan
+OL,21,      Gk|yh{n tarinaETC>351
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30102
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,A]         C]                   A D 2/3
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
 OL,3,Q#########^S############################
-OL,4, 13.05GPieni luutatytt|G(7)ETC>351 &357
-OL,5, 14.30GTulossa: Prinsessa RuusunenG(S)ET
-OL,6,      C>351
-OL,7, 14.35GEl{v{ arkisto: Talven viettoa
-OL,8,      GHelsingiss{ETBAC>351
-OL,9, 14.42GMuisti: El{m{{ postikortissaET
-OL,10,      C>351
-OL,11, 15.13GFranciscus ja min{ - Jumalan
-OL,12,      Gk|yh{n tarinaETC>351
-OL,13, 16.09GA-studio viittomakielelle
-OL,14,      GtulkattunaETFA
-OL,15, 16.45GYle Uutiset selkosuomeksiFA
-OL,16, 16.50GNovosti YleFA
-OL,17, 16.55GYle Uutiset viittomakielell{FA
-OL,18, 17.00GYle Uutiset 17.00ETFA
-OL,19, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,20, 17.51GStr|ms|n joulukalenteriBAC>351
-OL,21, 18.00GYle Uutiset 18.00ETFA
-OL,22, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,4, 16.09GA-studio viittomakielelle
+OL,5,      GtulkattunaETFA
+OL,6, 16.45GYle Uutiset selkosuomeksiFA
+OL,7, 16.50GNovosti YleFA
+OL,8, 16.55GYle Uutiset viittomakielell{FA
+OL,9, 17.00GYle Uutiset 17.00ETFA
+OL,10, 17.10GJoulukaupan mysteeritG(7)BAC>351
+OL,11, 17.51GStr|ms|n joulukalenteriBAC>351
+OL,12, 18.00GYle Uutiset 18.00ETFA
+OL,13, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,14, 18.30GPeltsin toinen luontoETBAC>352
+OL,15, 19.00GVihdoinkin joulu Str|ms|ss{BA
+OL,16,      C>352
+OL,17, 20.00GJoululauluja Suomen Lucian kanssa
+OL,18,      BAC>352
+OL,19, 20.29GYle Uutiset 20.30ETFA
+OL,20, 20.55GUrheiluruutuFA
+OL,21, 21.05GKaihon Karavaanin jouluETBAC>352
+OL,22, 22.05GSiskonpetiG(7)ETBAC>352
 OL,23,C]ATV1 huomennaA310  ylihuomennaA315
 PN,30103
 SC,0003
@@ -60,18 +60,18 @@ CT,8,T
 OL,1,A]         C]                   A D 3/3
 OL,2,A]CTV1     C]A    Keskiviikko 23.12.
 OL,3,Q#########^S############################
-OL,4, 18.30GPeltsin toinen luontoETBAC>352
-OL,5, 19.00GVihdoinkin joulu Str|ms|ss{BA
-OL,6,      C>352
-OL,7, 20.00GJoululauluja Suomen Lucian kanssa
-OL,8,      BAC>352
-OL,9, 20.29GYle Uutiset 20.30ETFA
-OL,10, 20.55GUrheiluruutuFA
-OL,11, 21.05GKaihon Karavaanin jouluETBAC>352
-OL,12, 22.05GSiskonpetiG(7)ETBAC>352
-OL,13, 22.55GTytt|, joka n{ki joulupukinET
-OL,14,      C>352
-OL,15, 23.25GOikeuden t{hdenG(7)BAC>352
+OL,4, 20.00GJoululauluja Suomen Lucian kanssa
+OL,5,      BAC>352
+OL,6, 20.29GYle Uutiset 20.30ETFA
+OL,7, 20.55GUrheiluruutuFA
+OL,8, 21.05GKaihon Karavaanin jouluETBAC>352
+OL,9, 22.05GSiskonpetiG(7)ETBAC>352
+OL,10, 22.55GTytt|, joka n{ki joulupukinET
+OL,11,      C>352
+OL,12, 23.25GOikeuden t{hdenG(7)BAC>352
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

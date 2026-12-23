@@ -59,60 +59,6 @@ PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
 OL,2,K
-OL,3,F03.00 (3-4,0-4,0-1)
-OL,4, Minnesota      - Los Angeles  F    3-9
-OL,5,FHughes         7FKempe          4
-OL,6,FFoligno       13FLee            9
-OL,7,FBogosian      17BArmia         13
-OL,8,                 B(Haula)
-OL,9,                 FLaferriere    17
-OL,10,                 FKempe         20
-OL,11,                 FByfield       26
-OL,12,                 FPerry         34
-OL,13,                 B(Haula)
-OL,14,                 FPanarin       39
-OL,15,                 FKempe         43
-OL,16,K
-OL,17,F03.00 (0-1,1-1,1-0)
-OL,18, Nashville      - Winnipeg     F    2-2
-OL,19,FO'Reilly      39FConnor         3
-OL,20,FNiederreiter  43FBarron        38
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23504
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
-OL,2,K
-OL,3, Minnesota      - Los Angeles  B    3-9
-OL,4,FHughes         7FKempe          4
-OL,5,FFoligno       13FLee            9
-OL,6,FBogosian      17BArmia         13
-OL,7,                 B(Haula)
-OL,8,                 FLaferriere    17
-OL,9,                 FKempe         20
-OL,10,                 FByfield       26
-OL,11,                 FPerry         34
-OL,12,                 B(Haula)
-OL,13,                 FPanarin       39
-OL,14,                 FKempe         43
-OL,15,K
-OL,16,F03.00 (0-1,1-1,1-0)
-OL,17, Nashville      - Winnipeg     F vl 2-2
-OL,18,FO'Reilly      39FConnor         3
-OL,19,FNiederreiter  43FBarron        38
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23505
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
-OL,2,K
 OL,3, Minnesota      - Los Angeles  B    3-9
 OL,4,FHughes         7FKempe          4
 OL,5,FFoligno       13FLee            9
@@ -134,34 +80,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,23506
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
-OL,2,K
-OL,3,F03.00 (3-4,0-4,0-1)
-OL,4, Minnesota      - Los Angeles  F    3-9
-OL,5,FHughes         7FKempe          4
-OL,6,FFoligno       13FLee            9
-OL,7,FBogosian      17BArmia         13
-OL,8,                 B(Haula)
-OL,9,                 FLaferriere    17
-OL,10,                 FKempe         20
-OL,11,                 FByfield       26
-OL,12,                 FPerry         34
-OL,13,                 B(Haula)
-OL,14,                 FPanarin       39
-OL,15,                 FKempe         43
-OL,16,K
-OL,17,F03.00 (0-1,1-1,1-0)
-OL,18, Nashville      - Winnipeg     F ja 2-2
-OL,19,FO'Reilly      39FConnor         3
-OL,20,FNiederreiter  43FBarron        38
-OL,21,K
-OL,22,K
-OL,23,K
-PN,23507
+PN,23504
 SC,0004
 PS,8140
 CT,8,T
@@ -175,16 +94,16 @@ OL,7,BKiviranta     29
 OL,8,FBenn          39
 OL,9,FB{ck          42
 OL,10,K
-OL,11,F04.30 (2-1,0-0,x-x)
-OL,12, Anaheim        - Vegas        F    2-1
-OL,13,FGauthier       8FHertl         16
-OL,14,FGauthier      15
+OL,11, Anaheim        - Vegas        B    3-1
+OL,12,FGauthier       8FHertl         16
+OL,13,FGauthier      15
+OL,14,FCarlsson      58
 OL,15,K
-OL,16,F04.40 (1-1,0-0,x-x)
-OL,17, Seattle        - San Jose     F    1-1
-OL,18,FStephenson     7FTrouba         8
-OL,19,K
-OL,20,K
-OL,21,K
+OL,16, Seattle        - San Jose     B    2-5
+OL,17,FStephenson     7FTrouba         8
+OL,18,FEberle        24FCelebrini     27
+OL,19,                 FSherwood      38
+OL,20,                 FSmith         56
+OL,21,                 FSherwood      59
 OL,22,K
 OL,23,K

@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 1/5
+OL,1,D]G 18.30 Sunnuntaivakio 3 KRS 51 G 1/6
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 Arsenal      - Manchester UB  3-2 1
 OL,4,  2 Genoa        - Udinese     B  0-2 2
@@ -31,7 +31,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G       NFL-Vakio 4 KRS 51      G 2/5
+OL,1,D]G       NFL-Vakio 4 KRS 51      G 2/6
 OL,2,B        TULOKSET 21.12.2026
 OL,3,  1 NY Giants   - CLE Browns B21-13   1
 OL,4,  2 HOU Texans  - JAX JaguarsB10-16   2
@@ -59,7 +59,7 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,G            6 oikein      33,48 EG 3/5
+OL,1,G            6 oikein      33,48 EG 3/6
 OL,2,K
 OL,3,K
 OL,4,K
@@ -87,7 +87,7 @@ PN,47804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 5 KRS 52      G 4/5
+OL,1,D]G      Futisvakio 5 KRS 52      G 4/6
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Chelsea      - Aston Villa B  0-2 2
 OL,4,  2 Athletic     - Betis       B  2-1 1
@@ -115,11 +115,11 @@ PN,47805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 6 KRS 52      G 5/5
+OL,1,D]G      Futisvakio 6 KRS 52      G 5/6
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Inter        - Lazio       B  1-2 2
 OL,4,  2 SC Braga     - Academ.ViseuB  3-2 1
-OL,5,  3 Sporting CP  - Estoril     B
+OL,5,  3 Sporting CP  - Estoril     B  3-1 1
 OL,6,B--------------------------------------
 OL,7,  4 Notts County - Blackpool FCB  2-2 X
 OL,8,  5 Barnet       - Leicester   B  1-5 2
@@ -128,7 +128,7 @@ OL,10,B--------------------------------------
 OL,11,  7 Luton        - Crysta.P U21B  5-1 1
 OL,12,  8 Taunton T    - Frome T     B  2-2 X
 OL,13,K
-OL,14,K
+OL,14,BVoitonjako:G8 oikein     32,33 E (327)
 OL,15,K
 OL,16,K
 OL,17,K
@@ -138,3 +138,32 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,26,@vDP`Ok
+PN,47806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G       NHL-Vakio 7 KRS 52      G 6/6
+OL,2,B        TULOKSET 23.12.2026
+OL,3,  1 NY Rangers   - New Jersey  B  3-2 1
+OL,4,  2 Tampa Bay    - St.Louis    B  1-1 X
+OL,5,  3 NY Islanders - Boston      B  5-2 1
+OL,6,B--------------------------------------
+OL,7,  4 Columbus     - Montreal    B  3-3 X
+OL,8,  5 Pittsburgh   - Buffalo     B  3-4 2
+OL,9,  6 Detroit      - Toronto     B  6-3 1
+OL,10,B--------------------------------------
+OL,11,  7 Dallas       - Calgary     B  5-2 1
+OL,12,  8 Minnesota    - Los Angeles B  3-9 2
+OL,13,  9 Nashville    - Winnipeg    B  2-2 X
+OL,14,B--------------------------------------
+OL,15, 10 Anaheim      - Vegas       B  3-1 1
+OL,16, 11 Seattle      - San Jose    B  2-5 2
+OL,17,FKohteet 1 - 7 Minivakiota
+OL,18,K
+OL,19,BVoitonjako:G11 oikein            -
+OL,20,G            10 oikein   1 057,10 E (6)
+OL,21,BMinivakio: G7 oikein      166,24 E (8)
+OL,22,K
+OL,23,K
+OL,26,@|DQbOk}DQbOk

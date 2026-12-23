@@ -10,8 +10,8 @@ OL,5,K
 OL,6, Oklahoma     - Detroit     B   117-127
 OL,7,B(32-32, 28-37, 35-35, 22-23)
 OL,8,K
-OL,9, Golden State - Dallas      F    14-17
-OL,10,F(14-17)
+OL,9, Golden State - Dallas      B   118-128
+OL,10,B(32-34, 26-32, 32-37, 28-25)
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,4 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

@@ -3,46 +3,65 @@ PN,85801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/2
-OL,2,Vj5$            F     El{keturva 9.12.
-OL,3,V*/%MCUusi verokortti voimaan 1.1.
-OL,5,      Vuoden 2027 verokortit tulevat
-OL,6,      voimaan 1. tammikuuta.
-OL,8, Jos olet el{kkeell{, el{kkeenmaksaja
-OL,9, saa verokorttisi suoraan Verohallinnol-
-OL,10, ta. Sinun ei tarvitse ilmoittaa
-OL,11, veroprosenttiasi el{kkeenmaksajalle
-OL,12, erikseen.
-OL,14, Tilaa kuitenkin uusi verokortti, jos
-OL,15, el{kkeesi alkoi vasta marras-joulu-
-OL,16, kuussa 2026. Verohallinto ei silloin
-OL,17, ole ehtinyt ottaa el{kkeen tietoja
-OL,18, huomioon vuoden 2027 verokortissa.
+OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/3
+OL,2,Vj5$            F     El{keturva 23.12.
+OL,3,V*/%MCN{in ty|el{kkeet muuttuvat 2027
+OL,5,      Vuonna 2027 alin vanhuusel{keik{
+OL,6,      tulee t{yteen vuonna 1962
+OL,7,      syntyneill{. Heid{n alin
+OL,8,      el{keik{ns{ on 65 vuotta.
+OL,10, El{kkeelle ei kuitenkaan tarvitse j{{d{
+OL,11, heti alimmassa i{ss{. Ty|ss{ jatkaminen
+OL,12, ja el{kkeelle j{{misen siirt{minen
+OL,13, kasvattavat el{kett{.
+OL,15, Vuonna 1965 syntyneet puolestaan
+OL,16, saavuttavat osittaisen vanhuusel{kkeen
+OL,17, (ove) alaik{rajan, joka on 62 vuotta.
+OL,18, Ik{raja seuraa ensimm{ist{ kertaa
+OL,19, ik{luokalle vahvistetun alimman
+OL,20, vanhuusel{kei{n muutoksia.
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]DEl{ketietoaDjoka toinen keskiviikko>>
-OL,26,@wdN]Oh
 PN,85802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Vj5$ CMuuta veroprosenttia tarvittaessa
+OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,2,Vj5$ C1966 syntyneiden el{keik{ selvi{{
 OL,3,V*/%
-OL,4,      Jos tulosi tai v{hennyksesi
-OL,5,      muuttuvat olennaisesti vuoden
-OL,6, aikana, veroprosenttisi voi olla liian
-OL,7, suuri tai pieni.
-OL,9, Jos haluat korottaa vuoden 2027 vero-
-OL,10, prosenttiasi, voit tehd{ korotuksen
-OL,11, itse sen j{lkeen, kun olet saanut
-OL,12, tammikuun el{kkeen. Ilmoita suurempi
-OL,13, veroprosentti suoraan el{kkeenmaksajal-
-OL,14, le. Nopeimmin se k{y yleens{ el{kkeen-
-OL,15, maksajan verkkopalvelussa.
-OL,17, Veroprosentin korotuksella ei ole
-OL,18, kiirett{. Voit muuttaa veroprosenttiasi
-OL,19, milloin haluat vuoden aikana. Jos vero-
-OL,20, prosentti on mielest{si liian suuri,
-OL,21, tilaa uusi verokortti Verohallinnosta.
+OL,4,      Kukin ik{luokka saa tiet{{
+OL,5,      alimman el{keik{ns{ ennen kuin
+OL,6, t{ytt{{ 62 vuotta.
+OL,8, Vuonna 1965 syntyneet olivat ensimm{i-
+OL,9, nen ik{luokka, jonka el{keik{{n suoma-
+OL,10, laisten keskim{{r{inen elinajanodote
+OL,11, vaikutti. Vuonna 1965 syntyneiden
+OL,12, alimmaksi vanhuusel{kei{ksi
+OL,13, vahvistettiin 65 vuotta.
+OL,15, Vuoden 2027 lopussa el{keik{
+OL,16, vahvistetaan vuonna 1966 syntyneille.
+OL,17, Alin vanhuusel{keik{ voi poiketa
+OL,18, edellisest{ vahvistetusta alimmasta
+OL,19, el{kei{st{ enint{{n kaksi kuukautta.
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F]D                         L{hde: Keva
+OL,23,F]D           Kansalaistaito s. 860 >>>
+PN,85803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,V~}4V ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Vj5$ CTy|el{kkeet nousevat 2,6 %
+OL,3,V*/%
+OL,4,      Ty|el{keindeksill{ tarkistetaan
+OL,5,      vuosittain el{kkeit{ ostovoiman
+OL,6, turvaamiseksi. Ty|el{keindeksi korottaa
+OL,7, ty|el{kkeit{ vuodenvaihteessa noin 2,6
+OL,8, prosenttia.
+OL,10, Jos ty|el{ke on esimerkiksi 2000 euroa
+OL,11, kuukaudessa, korotus nostaa brutto-
+OL,12, el{kett{ noin 52 euroa kuukaudessa.
+OL,14, Perustietoa el{kkeist{ ja reitin omaan
+OL,15, ty|el{keotteeseen l|yd{t netist{:
+OL,16,Fwww.ty|el{ke.fi.
+OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,23,F]D             L{hde: El{keturvakeskus

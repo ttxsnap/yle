@@ -5,24 +5,24 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GDet {r mest uppeh}llsv{der, men mulet i
-OL,7,Gst|rsta delen av landet. P} dagen blir
-OL,8,Gdet igen ostadigare.
+OL,6,GV{dret {r ostadigt i landets |stra del
+OL,7,Goch Lappland, i resten av landet {r det
+OL,8,Gmolnigt och mest uppeh}llsv{der.
 OL,9,K
-OL,10,FUtsikterna fram till i morgon bitti:G
-OL,11,K
-OL,12,FI landets s|dra och mellersta delar:G
-OL,13,GMolnigt, p} m}nga h}ll dis eller dimma,
-OL,14,Glokalt ocks} l{tt regn eller duggregn.
-OL,15,GP} dagen i landets s|dra och |stra
-OL,16,Gdelar p} m}nga h}ll regn, i |st ocks}
-OL,17,Gsn|fall. Temperaturen {r -2...+3
-OL,18,Ggrader. Mest svag vind.
-OL,19,K
-OL,20,K
+OL,10,FUtsikterna fram till i morgon
+OL,11,Feftermiddag:G
+OL,12,K
+OL,13,FI landets v{stra del och i Norra
+OL,14,F\sterbotten och Kajanaland:G
+OL,15,GMolnigt, p} m}nga h}ll dis eller dimma,
+OL,16,Glokalt ocks} l{tt regn eller duggregn.
+OL,17,GNattifr}n i Norra \sterbotten och
+OL,18,GKajanaland m|jligt sn|fall.
+OL,19,GTemperaturen {r -2...+3 grader. Mest
+OL,20,Gsvag vind.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -32,26 +32,26 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI norra \sterbotten och Kajanaland:G
-OL,7,GMulet och lokalt dis eller dimma.
-OL,8,GTidvis l{tt sn|fall eller underkylt
-OL,9,Gduggregn. Temperaturen {r 0...-5
-OL,10,Ggrader. Mest svag vind.
-OL,11,K
-OL,12,FI Lappland:G
-OL,13,GUppeh}ll och mulet, tidvis i norra
-OL,14,GLappland spricker molnt{cket upp. P}
-OL,15,Gf|rmiddagen lokalt l{tt sn|fall eller
-OL,16,Gunderkylt duggregn, fr}n eftermiddagen
-OL,17,Gi v{stra Lappland n}got ymnigare
-OL,18,Gsn|fall. I natt mest uppeh}ll.
-OL,19,GTemperaturen {r till en b|rjan -5...-15
-OL,20,Ggrader men stiger p} dagen till +1...-5
-OL,21,Ggrader. Svag eller m}ttlig vind omkring
-OL,22,Gsyd, i norr {r vinden byig p} dagen.
+OL,6,FI landets |stra del:G
+OL,7,GMulet och lokalt dis eller dimma. I
+OL,8,Gomr}dets s|dra del regn, i norr sn|fall
+OL,9,Geller bl|tsn|. Fr}n i morgon bitti mest
+OL,10,Guppeh}ll. Temperaturen {r -1...+3
+OL,11,Ggrader. Mest svag vind.
+OL,12,K
+OL,13,FI Lappland:G
+OL,14,GUppeh}ll och mulet, tidvis i norra
+OL,15,GLappland spricker molnt{cket upp.
+OL,16,GSpeciellt i mellersta Lappland sn|fall.
+OL,17,GNattifr}n mest uppeh}ll. Temperaturen
+OL,18,G{r +1...-5 grader. Svag eller m}ttlig
+OL,19,Gvind omkring syd, i norr {r vinden byig
+OL,20,Gidag.
+OL,21,K
+OL,22,K
 OL,23,K
 PN,76103
 SC,0003
@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CTrafikv{dret:G

@@ -3,7 +3,35 @@ PN,51901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 1/5
+OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BInfluenssakausi kiihtyy jouluviikolla
+OL,4,Bkaikissa pohjalaismaakunnissa
+OL,5,GTartunnat ovat kasvussa kaikissa
+OL,6,Gpohjalaismaakunnissa. Erityisen
+OL,7,Gvoimakkaana tauti jyll{{ Etel{-
+OL,8,GPohjanmaalla.
+OL,9,FKausi-influenssa on haastanut
+OL,10,Fterveydenhuoltoa joulukuussa etenkin
+OL,11,FEtel{-Pohjanmaalla. Taudin levi{minen
+OL,12,Fon kiihtynyt voimakkaasti
+OL,13,Fjouluviikolla, kertoo
+OL,14,Finfektioylil{{k{ri Elina K{rn{.
+OL,15,G- Tartunnat ovat kovassa nousussa, ja
+OL,16,Gniiden odotetaan nousevan yh{. Piikki
+OL,17,Gosuu poikkeuksellisen ik{v{sti
+OL,18,Gjoulunaikaan, K{rn{ sanoo.
+OL,19,FEtel{-Pohjanmaalla jopa 20 prosenttia
+OL,20,Fsairaalassa testatuista on saanut
+OL,21,Fpositiivisen tuloksen influenssa A:sta.
+OL,22,FMy|s koronavirusta on t{ll{ hetkell{
+OL,23,Fliikkeell{.
+OL,26,@wd@AOh
+PN,51902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 2/5
 OL,2,K
 OL,3,BSein{joen koululaiset oppivat
 OL,4,Bensiaputaitoja asukasbudjetin rahoilla
@@ -26,11 +54,11 @@ OL,20,Ftoimimaan ja auttamaan h{t{tilanteissa.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51902
-SC,0002
+PN,51903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 2/5
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 3/5
 OL,2,K
 OL,3,BAtria varautuu joulun ruokasesonkiin
 OL,4,Bkoko vuoden - puolet suomalaisten
@@ -54,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldFMOhwd@AOh
-PN,51903
-SC,0003
+PN,51904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 3/5
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 4/5
 OL,2,K
 OL,3,BKolmas Oma S{{st|pankin hallituksen
 OL,4,Bj{sen tuomittiin sis{piiritiedon
@@ -81,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51904
-SC,0004
+PN,51905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 4/5
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 5/5
 OL,2,K
 OL,3,BK{rjenkosken vanhan sahan alue on
 OL,4,Bpuhdistettu Per{sein{joella
@@ -109,30 +137,3 @@ OL,21,Gaikanaan varastoitu sahatavaraa.
 OL,22,K
 OL,23,K
 OL,26,@vdBEOhwdBEOh
-PN,51905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     MAANANTAI  G 5/5
-OL,2,K
-OL,3,BRekan per{vaunun nosto tukkii tien
-OL,4,BAlaj{rvell{
-OL,5,GOnnettomuus sattui noin 20 kilometri{
-OL,6,GAlaj{rven keskustasta Kyyj{rven
-OL,7,Gsuuntaan.
-OL,8,FRekan per{vaunu on kaatunut tielle
-OL,9,FAlaj{rvell{, hieman ennen Kyyj{rven
-OL,10,Frajaa. Siihen osui my|s yksi
-OL,11,Fhenkil|auto, joka sekin on viel{
-OL,12,Fonnettomuuspaikalla.
-OL,13,GPelastuslaitoksen mukaan yksi henkil|
-OL,14,Gon kuljetettu sairaalaan
-OL,15,Gtarkastettavaksi.
-OL,16,FLiikenne on poikki noin per{vaunun
-OL,17,Fnoston vuoksi noin kello 23:een asti.
-OL,18,FPelastuslaitos ohjaa liikennett{
-OL,19,Fpaikalla.
-OL,20,GRekan per{vaunu oli puutavaralastissa.
-OL,21,GSe on ensin tyhjennett{v{ ennen kuin
-OL,22,Gper{vaunu voidaan nostaa.
-OL,23,K

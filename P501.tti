@@ -3,35 +3,91 @@ PN,50101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 1/5
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 1/5
 OL,2,K
-OL,3,BLomakateus iski lukiolaisiin
-OL,4,BLappeenrannassa - joululoma on lyhyempi
-OL,5,Bkuin monissa muissa kaupungeissa
-OL,6,GEsimerkiksi Etel{-Karjalan kunnissa on
-OL,7,Gt{n{ vuonna lyhyempi joululoma kuin
-OL,8,Gmonilla muilla paikkakunnilla.
-OL,9,FOsa suomalaisista koululaisista
-OL,10,Flomailee joulun alla v{hemm{n kuin
-OL,11,Ftoiset.
-OL,12,GEsimerkiksi l{hes koko Etel{-Karjalassa
-OL,13,Gkoulujen joululoma j{{ lyhyemm{ksi kuin
-OL,14,Gmonilla muilla paikkakunnilla.
-OL,15,FKaikissa muissa Etel{-Karjalan kunnissa
-OL,16,Fpaitsi Ruokolahdella joululoma alkaa
-OL,17,Faatonaattona ja p{{ttyy loppiaiseen.
-OL,18,FJoulun ja uudenvuoden pyhi{ osuu my|s
-OL,19,Fsattumalta viikonlopulle.
-OL,20,GEsimerkiksi naapurimaakunta
-OL,21,GKymenlaakson kuntien kouluissa
-OL,22,Gjoululoma on alkanut joulukuun 20. tai
-OL,23,G21. p{iv{.
-OL,26,@ldHQOh
+OL,3,BTaipalsaaren kunnanjohtaja sai
+OL,4,Bvaltuuston luottamuksen - kaksi
+OL,5,Bvaltuutettua vei p{{t|ksen oikeuteen
+OL,6,GTaipalsaaren kunnanvaltuusto antoi
+OL,7,Gkunnanjohtaja luottamuksen tilap{isen
+OL,8,Gvaliokunnan ehdotuksesta. Valituksessa
+OL,9,Gkritisoidaan tilap{isen valiokunnan
+OL,10,Gty|t{.
+OL,11,FKaksi kunnanvaltuutettua on valittanut
+OL,12,FTaipalsaaren kunnanvaltuuston
+OL,13,Fp{{t|ksest{, joka koski kunnanjohtaja
+OL,14,FKari Kuuramaan luottamusta.
+OL,15,GKuuramaa sai marraskuussa valtuuston
+OL,16,Gluottamuksen {{nin 14-5. Kuusi
+OL,17,Gvaltuutettua {{nesti tyhj{{. Kaksi
+OL,18,Gvaltuutettua oli pois.
+OL,19,FKunnanvaltuutetut Eeva Kurenniemi
+OL,20,F(vihr.) ja Jaana Arponen (Taipalsaari-
+OL,21,Fliike) tekiv{t p{{t|ksest{
+OL,22,Fkunnallisvalituksen It{-Suomen
+OL,23,Fhallinto-oikeuteen.
+OL,26,@ldLYOhxDKVOh
 PN,50102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 2/5
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BPerheiden avuntarve joulun alla on
+OL,4,Bkasvanut selv{sti - yhdistys kaivoi
+OL,5,Bpuuttuvat rahat omasta lompakostaan
+OL,6,GEtenkin diakoniaty|n kautta avustusta
+OL,7,Ghakevien m{{r{ on noussut muun muassa
+OL,8,GKouvolassa ja Lappeenrannassa.
+OL,9,FLapsiperheiden avuntarve on lis{{ntynyt
+OL,10,Fselv{sti Kaakkois-Suomessa. Alueella on
+OL,11,Fpaljon perheit{, jotka voivat j{rjest{{
+OL,12,Fjoulun vain erityisten jouluker{ysten
+OL,13,Ftai seurakuntien diakoniaty|n avulla.
+OL,14,GEsimerkiksi Kouvolan seurakunnan
+OL,15,Gjouluavustuksia on t{n{ vuonna hakenut
+OL,16,Gselv{sti aiempaa enemm{n perheit{ ja
+OL,17,Gyksin el{vi{. Avustusta on hakenut
+OL,18,Gyhteens{ 426 taloutta, joista 129 on
+OL,19,Glapsiperheit{. Viime vuonna hakijoita
+OL,20,Goli noin 340, joten kasvua on noin 25
+OL,21,Gprosenttia.
+OL,22,K
+OL,23,K
+OL,26,@ldISOh
+PN,50103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       TIISTAI    G 3/5
+OL,2,K
+OL,3,BLomakateus iski lukiolaisiin
+OL,4,BLappeenrannassa - joululoma on lyhyempi
+OL,5,Bkuin monissa muissa kaupungeissa
+OL,6,GEsimerkiksi Etel{-Karjalan kunnissa
+OL,7,Gkoululaisilla on t{n{ vuonna lyhyempi
+OL,8,Gjoululoma kuin monilla muilla
+OL,9,Gpaikkakunnilla.
+OL,10,FOsa suomalaisista koululaisista
+OL,11,Flomailee joulun alla v{hemm{n kuin
+OL,12,Ftoiset.
+OL,13,GEsimerkiksi l{hes koko Etel{-Karjalassa
+OL,14,Gkoulujen joululoma j{{ lyhyemm{ksi kuin
+OL,15,Gmonilla muilla paikkakunnilla.
+OL,16,FKaikissa muissa Etel{-Karjalan kunnissa
+OL,17,Fpaitsi Ruokolahdella joululoma alkaa
+OL,18,Faatonaattona ja p{{ttyy loppiaiseen.
+OL,19,FJoulun ja uudenvuoden pyhi{ osuu my|s
+OL,20,Fsattumalta viikonlopulle.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldHQOh
+PN,50104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       TIISTAI    G 4/5
 OL,2,K
 OL,3,BUutinen uudesta liigasta yll{tti
 OL,4,BMestis-seurankin: "Aika riskill{
@@ -55,11 +111,11 @@ OL,21,Gpaikka j{{kiekkokartalla.
 OL,22,K
 OL,23,K
 OL,26,@ldISO]mDDHO]
-PN,50103
-SC,0003
+PN,50105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 3/5
+OL,1,D]GEtel{-Karjala       TIISTAI    G 5/5
 OL,2,K
 OL,3,BKolmas Oma S{{st|pankin hallituksen
 OL,4,Bj{sen tuomittiin sis{piiritiedon
@@ -81,59 +137,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
-PN,50104
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 4/5
-OL,2,K
-OL,3,BImatran kaupunki pelk{{ koskin{yt|sten
-OL,4,Bpuolesta - aikoo valittaa Imatrankosken
-OL,5,Bkalatalousvelvoitteiden muutoksista
-OL,6,GKaupungin n{kemyksen mukaan
-OL,7,GImatrankosken vanhan koskiuoman
-OL,8,Gmahdolliset muutokset voivat vaikuttaa
-OL,9,Gkoskin{yt|sten j{rjest{miseen
-OL,10,Gtulevaisuudessa.
-OL,11,FImatran kaupunki aikoo valittaa Lupa-
-OL,12,Fja valvontaviraston (LVV) p{{t|ksest{,
-OL,13,Fjoka koskee Fortumille m{{r{ttyj{
-OL,14,Fkalatalousvelvoitteita Vuoksessa.
-OL,15,GLupa- ja valvontavirasto m{{r{si
-OL,16,Gmarraskuun lopussa Fortumin kohentamaan
-OL,17,Gkalojen lis{{ntymis- ja elinolosuhteita
-OL,18,GImatrankosken ja Tainionkosken
-OL,19,Gvesivoimalaitosten l{heisyydess{
-OL,20,GVuoksessa Imatralla.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDEJOh
-PN,50105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 5/5
-OL,2,K
-OL,3,BKaakkois-Suomessa naisten ty|tt|myys
-OL,4,Bkasvaa, miesten laskee
-OL,5,GNaisvaltaisten alojen ty|tilanne on
-OL,6,Gheikentynyt samalla, kun miesvaltaiset
-OL,7,Galat ovat piristyneet marraskuussa
-OL,8,G2026, kertoo Kaakkois-Suomen
-OL,9,Gelinvoimakeskuksen ty|llisyyskatsaus.
-OL,10,FTy|tt|mien naisten m{{r{ kasvoi ja
-OL,11,Fty|tt|mien miesten m{{r{ puolestaan
-OL,12,Fpieneni marraskuussa sek{
-OL,13,FKymenlaaksossa ett{ Etel{-Karjalassa
-OL,14,Fviime vuoteen verrattuna. Asia selvi{{
-OL,15,Ftuoreesta Kaakkois-Suomen
-OL,16,Felinvoimakeskuksen
-OL,17,Fty|llisyyskatsauksesta.
-OL,18,GValtakunnallisestikin ty|tt|mien
-OL,19,Gnaisten m{{r{ nousi selv{sti
-OL,20,Gmarraskuussa. Naisten ty|tt|myyden
-OL,21,Gkasvu on jatkunut pidemp{{n miesten
-OL,22,Gty|tt|myyden kasvuun verrattuna.
 OL,23,K

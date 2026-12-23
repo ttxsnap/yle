@@ -3,7 +3,7 @@ PN,81101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/9
+OL,1,V~}4VFVIIKKOMAKASIINIV,,,,,,$,$,((G 1/7
 OL,2,Vj5$ Q<,0     j       (h  (   `0 4
 OL,3,V*/% R5 jh 46ij8!6ih hhj80hh#4u: 7!
 OL,4,     R=,1*p%e:*"d)&$e%jj 5jj#0)p$e0
@@ -11,14 +11,14 @@ OL,5,     R5 *p$ ZV    8d  RYdr: #
 OL,6,    D       ZV 8,0#:
 OL,7,Q    p|||t0 ZVjh i"
 OL,8,Q   x0ZV !6:
-OL,9,Q  `?//% ZV:`%  B*GKasvisborssi
-OL,10,Q  ~/z57u ZV55   B*GKahden kasviksen
-OL,11,Q  ?sl?zo%ZV55   B Gterriini
-OL,12,Q h?h}sq/m4 ZVei   B*GSuklaakakku
-OL,13,Q > zwss2s$ZV*0i  B Gjouluksi
-OL,14,Q(!`5o ZV j  B*GRanskalaiset
-OL,15,Q  jv////  d VZ&  B Gpiparit
-OL,16,Q  j `,)8,,,dB*GMaltan riisi
+OL,9,Q  `?//% ZV:`%  B*GSitruunasilli
+OL,10,Q  ~/z57u ZV55   B*GAppelsiini-
+OL,11,Q  ?sl?zo%ZV55   B Gsellerisalaatti
+OL,12,Q h?h}sq/m4 ZVei   B*GMarinoidut
+OL,13,Q > zwss2s$ZV*0i  B Gherkkusienet
+OL,14,Q(!`5o ZV j  B*GLanttulaatikko
+OL,15,Q  jv////  d VZ&  B*GPunajuurilaatikko
+OL,16,Q  j `,)8,,,dB*GTryffelit
 OL,17,Q  j ~}|||||5B
 OL,18,Q  j? 5
 OL,19,Q   #////g! ko!
@@ -30,198 +30,145 @@ PN,81102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
-OL,2,Vj5$ C       KASVISBORSSI
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Vj5$ C       SITRUUNASILLI
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,G       400   g punajuuria
-OL,5,G         1     porkkana
-OL,6,          1     sipuli
-OL,7,          1     paprika
-OL,8,                |ljy{
-OL,9,          2   l vett{
-OL,10,        250   g ker{kaalia
-OL,11,G         3 rkl tomaattisosetta
-OL,12,G         2     kasvisliemikuutiota
-OL,13,G         2  tl sokeria
-OL,14,G         2 rkl sitruunamehua
-OL,15,G               tarjoiluun smetanaa
-OL,16,CKuori ja raasta juurekset, sipuli ja
-OL,17,Cpaprika. Kuullota niit{ hetki |ljyss{
-OL,18,Cja lis{{ vesi. Keit{ 10 min ja lis{{
-OL,19,Csuikaloitu ker{kaali ja liemikuutiot.
-OL,20,CMausta keitos ja anna kiehua miedolla
-OL,21,Cl{mm|ll{ noin 1 tunti. Tarjoa smetanan
-OL,22,Ckanssa.
-OL,23,F]D Teksti-TV:n joulukalenterit 830 >>>
+OL,4,  G   400  g rasvasillifileit{
+OL,5,        2    sipulia
+OL,6,        1    nippu tilli{
+OL,7,        1    sitruunan suikaloitu kuori
+OL,8,CLiemi:G3    sitruunan puserrettu
+OL,9,              mehu (noin 2 dl)
+OL,10,        2 dl vett{
+OL,11,        2 dl sokeria
+OL,12,G       1    laakerinlehti
+OL,13,G       1 tl valkopippureita
+OL,14,G       3    neilikkaa
+OL,15,CSekoita kaikki liemen ainekset keske-
+OL,16,Cn{{n, kiehauta ja j{{hdyt{ seos. Huuhdo
+OL,17,Csillifileet kylm{ll{ vedell{ ja viipa-
+OL,18,Cloi ne ohuiksi viipaleiksi. Suikaloi
+OL,19,Csipulit. Lado sillinpalat kerroksittain
+OL,20,Csipulin, tillin ja sitruunankuorien
+OL,21,Ckanssa t|lkkiin.CKaada liemi p{{lle ja
+OL,22,Canna maustua vuorokausi ennen tarjoilua
+OL,23,F]D            Joulupikselit s. 830 >>>
 PN,81103
 SC,0003
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
-OL,2,Vj5$C  KAHDEN KASVIKSEN TERRIINI
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Vj5$C  APPELSIINI-SELLERISALAATTI
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,5,G   300   g parsakaalia
-OL,6,G   300   g porkkanoita
-OL,7,G           suolaa
-OL,8,G           vett{
-OL,9,   G  7     kananmunaa
-OL,10,   G  1 rkl perunajauhoja
-OL,11,   G        ripaus mustapippuria
-OL,14,CKastike:
-OL,15,      1  dl majoneesia
-OL,16,      1  dl ranskankermaa
-OL,17,      1  dl hienonnettua ruohosipulia
-OL,18,G           ripaus suolaa ja sokeria
+OL,5, 6     sellerin vartta
+OL,6, 3     appelsiinia
+OL,8,CKastike:
+OL,9, 4 rkl vastapuristettua appelsiinimehua
+OL,10, 1 rkl |ljy{
+OL,11, 1  tl sitruunapippuria
+OL,14,CHuuhdo sellerin varret ja suikaloi ne
+OL,15,Cohuiksi suikaleiksi. Kuori ja leikkaa
+OL,16,Cappelsiinit kalvottomiksi lohkoiksi.
+OL,17,CK{yt{ irtoava mehu kastikkeeseen.
+OL,18,CYhdist{ ainekset ja valmista kastike
+OL,19,Csekoittamalla ainekset sekaisin.
+OL,20,CKaada kastike salaatin p{{lle.
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F] DOhje jatkuu seuraavalla sivulla >>>
+OL,23,F]DUudet ruokavihjeet keskiviikkoisin >>
 PN,81104
 SC,0004
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
-OL,2,Vj5$  CKAHDEN KASVIKSEN TERRIINI
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Vj5$C   MARINOIDUT HERKKUSIENET
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,GPuhdista kasvikset. Keit{ ne erikseen
-OL,5, suolalla maustetussa vedess{. Soseuta
-OL,6, parsakaalit monitoimikoneessa ja lis{{
-OL,7, 4 kananmunaa ja 1/2 rkl perunajauhoja
-OL,8, sek{ ripaus pippuria. Soseuta my|s
-OL,9,Gporkkanat monitoimikoneessa ja lis{{
-OL,10,Gloput kananmunat, perunajauho ja
-OL,11, pippuri.
-OL,12,CVuoraa iso suorakaiteen mallinen vuoka
-OL,13,Ctuorekelmulla. Kaada sen pohjalle
-OL,14,Cpuolet parsakaaliseoksesta. Kaada sen
-OL,15,Cp{{lle porkkanaseos ja loput parsa-
-OL,16,Ckaaliseoksesta. Peit{ vuokaCfoliolla ja
-OL,17,Ckypsenn{ vesihauteessa 175 asteessaG
-OL,18,Cnoin 1 tunti.
-OL,19,GKumoaGj{{htyneen{ ja poista kelmu.
-OL,20,GValmista kastike ja anna sen maustua
-OL,21,Ghetki j{{kaapissa ennen tarjoilua.
-OL,22,GTarjoa terriini kastikkeen kanssa.
-OL,23,F] D         Ajatus p{iv{lle s. 895 >>>
+OL,4, 200   g tuoreita herkkusieni{
+OL,6,CKastike:
+OL,7,   1 rkl viinietikkaa
+OL,8,   1 rkl sitruunamehua
+OL,9,   1     maustemitallinen mustapippuria
+OL,10,G1/2  tl suolaa
+OL,11,G  4 rkl |ljy{
+OL,12,G  1     valkosipulinkynsi
+OL,14,CValmista ensin kastike. Kuori valko-
+OL,15,Csipulinkynsi ja murskaa se |ljyn
+OL,16,Cjoukkoon. Lis{{ seokseen viinietikka,
+OL,17,Csitruunamehu ja mausteet. Sekoita
+OL,18,Chyvin. Puhdista herkkusienet ja viipa-
+OL,19,Cloi ne ohuiksi viipaleiksi. Kaada
+OL,20,Ckastike niiden p{{lle ja anna maustua
+OL,21,Cj{{kaapissa pari tuntia ennen tarjoi-
+OL,22,Clua. Tarjoa alkupalap|yd{ss{.
+OL,23,F]D            Joulupikselit s. 830 >>>
 PN,81105
 SC,0005
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
-OL,2,Vj5$  C  SUKLAAKAKKU JOULUKSI
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Vj5$C       LANTTULAATIKKO
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,CPohja:
-OL,5,         1  dl kaakaojauhetta
-OL,6,     1 1/2  dl vett{
-OL,7,    G  125   g margariinia
-OL,8,     2 1/2  dl sokeria
-OL,9,         2     munaa
-OL,10,         1  dl kermaviili{
-OL,11,         3  dl vehn{jauhoja
-OL,12,         2  tl leivinjauhetta
-OL,13,CT{yte:
-OL,14,G        1  dl aprikoosimarmeladia
-OL,15,    G    1 rkl konjakkia
-OL,16,    G    3  dl hyla-vispikermaa
-OL,18,CKoristelu:
-OL,19,G              tummaa leivontasuklaata
-OL,20,G              hopeakuulia
-OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F]D  Yle Teeman ohjelmat s. 359-360 >>>
+OL,4,  G         1  kg lanttuja
+OL,5,  G               vett{ ja suolaa
+OL,6,  G        50   g voita
+OL,7,  G       1/2  dl mannasuurimoita
+OL,8,  G         4  dl maitoa
+OL,9,  G       1/4  tl valkopippuria
+OL,10,  G       1/2  tl suolaa
+OL,11,  G         1 rkl siirappia
+OL,12,   pinnalle 2 rkl korppujauhoja
+OL,13,CKuori ja paloittele lantut pieniksi
+OL,14,Cpaloiksi. Keit{ lanttupalat suolalla
+OL,15,Cmaustetussa vedess{ kypsiksi. Soseuta
+OL,16,Clanttupalat monitoimikoneessa ja lis{{
+OL,17,Ckoneen k{ydess{ sulatettu voi, manna-
+OL,18,Csuurimot, mausteet ja osa maidosta. Ota
+OL,19,Cseos pois kulhosta ja lis{{ loppu mai-
+OL,20,Cto. Laita seos voideltuun uunivuokaan
+OL,21,Cja ripottele pinnalle korppujauhoja.
+OL,22,CKypsenn{ 200 asteessa noin 45-60 min.
+OL,23,F]DS{{tiedot paikkakunnittain 406-407 >>
 PN,81106
 SC,0006
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
-OL,2,Vj5$C    SUKLAAKAKKU JOULUKSI
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Vj5$C      PUNAJUURILAATIKKO
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4, Valmista pohja. Sekoita kaakaojauhe
-OL,5, veteen ja kaada seos kattilaan.Kiehauta
-OL,6, ja j{{hdyt{. Vaahdota pehme{ rasva ja
-OL,7, sokeri. Lis{{ munat yksitellen hyvin
-OL,8,Gvatkaten. Lis{{ kaakaoliemi,Gkermaviili
-OL,9,Gja kuivat aineet. Sekoita ja kaadaGseos
-OL,10,Gvoideltuun ja korppujauhotettuun kakku-
-OL,11,Gvuokaan. Kypsenn{ 175 asteessa n. 1 h.
-OL,12,GJ{{hdyt{ hetki ennen kumoamista.
-OL,13,CJ{{hdyt{ pohja ja leikkaa se nelj{{n
-OL,14,Cviipaleeseen. Vatkaa kerma kovaksi
-OL,15,Cvaahdoksi. Sekoita aprikoosimarmeladiin
-OL,16,Ckonjakki ja levit{ sit{ kakkupohjalle.
-OL,17,CLevit{ sen p{{lle kermavaahtoa ja t{yt{
-OL,18,Cn{in koko kakku. Voit pakastaa kakun ja
-OL,19,Csulamisen j{lkeen kuorruttaa sen.
-OL,20,GKuorruta kakku sulatetulla suklaalla,
-OL,21,Gkatso pakkauksestaGsulatusohje. Anna
-OL,22,Gsuklaan hieman kovettua ennen tarjoilua
+OL,5,G      500  g raakoja punajuuria
+OL,6,G      100  g sinihomejuustoa
+OL,7,              ripaus rosmariinia
+OL,8,G        4 dl ruokakermaa
+OL,12,CKuori ja raasta punajuuret. Kypsenn{
+OL,13,Cniit{ pelkilt{{n mikroaaltouunissa
+OL,14,Ct{ydell{ teholla noin 10 min. Laita ne
+OL,15,Ckerroksittain voideltuun uunivuokaan
+OL,16,Cmurustetun sinihomejuuston ja
+OL,17,Crosmariinin kanssa. Kaada kerma p{{lle
+OL,18,Cja kypsenn{ 200 asteessa noin 45 min.
+OL,19,CPeit{ foliolla 1/2 tunnin kuluttua,G
+OL,20,Cettei kaikki kerma haihdu pois.
+OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D            Joulupikselit s. 830 >>>
 PN,81107
 SC,0007
 PS,8140
 CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
-OL,2,Vj5$C    RANSKALAISET PIPARIT
+OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Vj5$C          TRYFFELIT
 OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,G       125  g mantelilastuja
-OL,5,        200  g margariinia
-OL,6,          2 dl sokeria
-OL,7,          1 dl vaaleaa siirappia
-OL,8,          2 tl inkiv{{ri{
-OL,9,          2 tl kanelia
-OL,10,          2 tl neilikkaa
-OL,11,G         1 tl soodaa + 2 tl vett{
-OL,12,G    noin 6 dl vehn{jauhoja
-OL,14,CRiko mantelit silpuksi. Vaahdota
-OL,15,Cmargariini ja sokeri. Lis{{ siirappi,
-OL,16,Cmausteet, mantelihakkelus ja sooda
-OL,17,Cvesitilkkaan sekoitettuna. Sekoita
-OL,18,Cjauhot joukkoon. Vaivaa taikina
-OL,19,Cnopeasti leivinp|yd{ll{ jauhojen p{{ll{
-OL,20,Cja jaa se kahteen osaan.
+OL,5,G      75   g tummaa suklaata
+OL,6,G       1 rkl voita
+OL,7,        2 rkl kuohukermaa
+OL,8,G       1 rkl konjakkia tai raastettua
+OL,9,G              appelsiininkuorta
+OL,12,CSulata suklaa vesihauteessa. Kiehauta
+OL,13,Cvoi ja kerma. Kaada seos voimakkaasti
+OL,14,Cvatkaten suklaaseokseen. Mausta
+OL,15,Ckonjakilla tai appelsiininkuorella.
+OL,16,CJ{{hdyt{ seosta hieman ja pursota siit{
+OL,17,Cpieni{ ruusukkeita leivinpaperille ja
+OL,18,Canna kovettua. Voit halutessasi
+OL,19,Cripotella kaakaojauhetta siivil{n l{pi
+OL,20,Ctryffelien p{{lle ennen kovettumista.
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F] DOhje jatkuu seuraavalla sivulla >>>
-PN,81108
-SC,0008
-PS,8140
-CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
-OL,2,Vj5$C    RANSKALAISET PIPARIT
-OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,6,GTee taikinasta noin 5 cm leveit{ ja
-OL,7,G2 cm korkeita tankoja. Kiedo ne folioon
-OL,8,Gja anna niiden kovettua j{{kaapissa
-OL,9,Gpari kolme tuntia.
-OL,12,CLeikkaa taikinatangosta ter{v{ll{
-OL,13,Cveitsell{ ohuita viipaleita. Nosta ne
-OL,14,Cuunipellille leivinpaperin p{{lle.
-OL,15,CKypsenn{ 175-asteisessa uunissa noin
-OL,16,C12 min.
-OL,19,GJ{{hdyt{ piparit leivinpaperilla.G
-OL,20,GS{ilyt{ kannellisessa rasiassa.
-OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,F]DUudet ruokavihjeet keskiviikkoisin >>
-PN,81109
-SC,0009
-PS,8140
-CT,8,T
-OL,1,V~}4V,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
-OL,2,Vj5$C        MALTAN RIISI
-OL,3,V*/%V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4, G        2  dl pitk{jyv{ist{ riisi{
-OL,5,                vett{
-OL,6,                ripaus suolaa
-OL,7, G        1 tlk ranskankermaa
-OL,8, G        2  dl kuohukermaa
-OL,9,          3 rkl sokeria
-OL,10,          1 rkl vaniljasokeria
-OL,11,CLis{ksi:G5  dl pakastevadelmia
-OL,12,          1  dl vett{
-OL,13,          1  dl sokeria
-OL,14,CKeit{ riisit runsaassa suolalla mauste-
-OL,15,Ctussa vedess{ kypsiksi. Valuta hyvin ja
-OL,16,Cj{{hdyt{. Vatkaa kerma vaahdoksi.Sekoi-
-OL,17,Cta riisin joukkoon ranskankerma,sokerit
-OL,18,Cja kerma. J{{hdyt{. Valmista kastike.
-OL,19,CKiehauta vesi ja liuota siihen sokeri.
-OL,20,CSekoita sokeriseos sulatettujen vadel-
-OL,21,Cmien joukkoon ja soseuta kastikkeeksi.
-OL,22,CTarjoa kylm{n{ Maltan riisin kanssa.
 OL,23,F]     DReseptiarkisto: yle.fi/tekstitv

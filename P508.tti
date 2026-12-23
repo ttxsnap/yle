@@ -3,7 +3,89 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 1/5
+OL,1,D]GLappi               KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BSVT: Poliisi tutkii tuhopolttoa
+OL,4,BHaaparannalla - luhtitalon tulipalossa
+OL,5,Bkaksi vietiin sairaalaan
+OL,6,GTulipalo syttyi tiistain vastaisena
+OL,7,Gy|n{.
+OL,8,FRuotsin yleisradioyhti|n SVT:n mukaan
+OL,9,Fpoliisi tutkii Haaparannalla tiistain
+OL,10,Fvastaisena y|n{ sattunutta
+OL,11,Fpienkerrostalon tulipaloa tuhopolttona.
+OL,12,GEp{iltyj{ ei toistaiseksi ole.
+OL,13,F- On viitteit{ siit{, ett{ palo olisi
+OL,14,Fvoinut saada alkunsa ulkopuolelta,
+OL,15,Fkertoo tutkinnanjohtaja Kimmo Ritj{rvi
+OL,16,FSVT:lle.
+OL,17,GPelastuslaitos sai h{lytyksen tiistaina
+OL,18,Gaamuy|ll{ kello 2.30 Ruotsin aikaa.
+OL,19,FKolme asukasta pelastettiin
+OL,20,Fparvekkeilta tikkaiden avulla.
+OL,21,FPienkerrostalossa on yhteens{ kahdeksan
+OL,22,Fasuntoa.
+OL,23,K
+OL,26,@ldGOOhud@AOh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BNyt se varmistui: norovirus sairastutti
+OL,4,Bsata hotellin asiakasta Lapin
+OL,5,Bturistikohteessa
+OL,6,GLapin hyvinvointialueen mukaan
+OL,7,Gnorovirusta voi esiinty{ rypp{in{
+OL,8,Getenkin talvikuukausina.
+OL,9,FKemij{rvell{ Suomutunturin
+OL,10,Fhiihtokeskuksessa matkailijoita
+OL,11,Fvaivannut vatsatautiepidemia on
+OL,12,Fvarmistunut noroviruksen aiheuttamaksi.
+OL,13,GKoillis-Lapin ymp{rist|terveydenhuollon
+OL,14,Gjohtava terveystarkastaja Elina
+OL,15,GKostamovaara vahvistaa asian Ylelle
+OL,16,Gtekstiviestill{.
+OL,17,FYle kertoi tiistaina, ett{ vatsatautiin
+OL,18,Fon sairastunut joulukuun aikana
+OL,19,Farviolta sata turistia, joista
+OL,20,Fenemmist| lapsia.
+OL,21,GKaikki terveystarkastajan tiedossa
+OL,22,Golevat tapaukset liittyv{t Arctic
+OL,23,GCircle Hotellin asiakkaisiin.
+PN,50803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GLappi               KESKIVIIKKOG 3/5
+OL,2,K
+OL,3,BOsa poliisin palveluista siirret{{n
+OL,4,BTorniosta Kemiin
+OL,5,GLupapalvelut ja asetarkastus s{ilyv{t
+OL,6,GTorniossa.
+OL,7,FMeri-Lapissa osa poliisin palveluista
+OL,8,Fsiirret{{n Torniosta Kemiin ensi vuoden
+OL,9,Falusta l{htien. Muutos koskee
+OL,10,Frikosilmoitusten ja l|yt|tavaroiden
+OL,11,Fvastaanottoa.
+OL,12,GLupapalvelut ja asetarkastus s{ilyv{t
+OL,13,GTorniossa.
+OL,14,FPoliisi suosittelee rikosilmoitusten
+OL,15,Ftekemist{ mahdollisuuksien mukaan
+OL,16,Fs{hk|isesti.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GLappi               TIISTAI    G 4/5
 OL,2,K
 OL,3,BSuomun sairastapaukset v{hentyneet -
 OL,4,BYlen haastattelemat matkailijat
@@ -27,11 +109,11 @@ OL,21,Flapsia.
 OL,22,K
 OL,23,K
 OL,26,@kDRdOhwd@AOh
-PN,50802
-SC,0002
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 2/5
+OL,1,D]GLappi               TIISTAI    G 5/5
 OL,2,K
 OL,3,BYle oli kyydiss{, kun ambulanssi
 OL,4,Bv{isteli turistibusseja Rovaniemell{ -
@@ -55,85 +137,3 @@ OL,21,Fensihoitajien turvaan luottaa moni
 OL,22,Fturisti ja se n{kyy my|s ambulanssien
 OL,23,Fteht{viss{.
 OL,26,@lDSfOhwd@AOh
-PN,50803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TIISTAI    G 3/5
-OL,2,K
-OL,3,BLapin k{r{j{oikeus tuomitsi kaksi
-OL,4,Bmiest{ yhdess{ tehdyst{ raiskauksesta
-OL,5,Bkahden ja puolen vuoden vankeuteen
-OL,6,GTuomitut velvoitettiin lis{ksi
-OL,7,Gkorvaamaan uhrille 13 000 euroa
-OL,8,Gkivusta, s{ryst{ ja muusta tilap{isest{
-OL,9,Ghaitasta sek{ k{rsimyksest{.
-OL,10,FLapin k{r{j{oikeus tuomitsi maanantaina
-OL,11,Fvuonna 1981 ja 1983 syntyneet miehet
-OL,12,Fyhdess{ tehdyst{ raiskauksesta.
-OL,13,FKummallekin tuomittiin kahden vuoden ja
-OL,14,Fkuuden kuukauden vankeusrangaistus.
-OL,15,GLis{ksi tuomitut velvoitettiin
-OL,16,Gkorvaamaan uhrille yhteisvastuullisesti
-OL,17,Gkivusta, s{ryst{ ja muusta tilap{isest{
-OL,18,Ghaitasta 6 000 euroa sek{ k{rsimyksest{
-OL,19,G7 000 euroa. Uhrin
-OL,20,Goikeudenk{yntikuluista korvattavaa
-OL,21,Gkertyi l{hes 5 000 euroa.
-OL,22,K
-OL,23,K
-PN,50804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TIISTAI    G 4/5
-OL,2,K
-OL,3,BS{hk|t ovat katkeilleet Lapissa -
-OL,4,BKittil{ss{ enimmill{{n 1600 ilman
-OL,5,Bs{hk|{, Keminmaassa l{hes 1800
-OL,6,GSuurin osa katkoista on saatu
-OL,7,Gkorjattua, mutta seuraava m{rk{
-OL,8,Glumisade on tulossa perjantaina ja se
-OL,9,Gnostaa j{lleen s{hk|katkojen riski{.
-OL,10,FLapissa on ollut s{hk|katkoksia
-OL,11,FKittil{ss{, Rovaniemell{, Pellossa ja
-OL,12,FKeminmaassa viime vuorokauden aikana.
-OL,13,FKatkoja on tullut eniten viime y|n{
-OL,14,Fsataneen m{r{n lumen vuoksi..
-OL,15,G- Kun tykkylunta kertyy reilummin, niin
-OL,16,Gvikoja alkaa tulla. Joko lumen paino
-OL,17,Gpainaa puut linjoille tai aiheuttaa
-OL,18,Gsuoraan rakennevikoja langoille, kertoo
-OL,19,GRovakaira Oy:n verkkojohtaja Jyri
-OL,20,GTiuraniemi.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@kdPaOhwd@AOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TIISTAI    G 5/5
-OL,2,K
-OL,3,BOutokumpu hakee l{hes 400
-OL,4,Bkes{ty|ntekij{{ Tornion tehtaille ja
-OL,5,BKemin kaivokselle
-OL,6,GHaku p{{ttyy 31. tammikuuta, mutta osa
-OL,7,Gpaikoista t{ytet{{n jo aiemmin.
-OL,8,FTer{syhti| Outokumpu on aukaissut
-OL,9,Fkes{ty|ntekij|iden haun. Tornion
-OL,10,Ftehtailla ja Kemin kaivoksella t|it{ on
-OL,11,Ftarjolla l{hes 400 kes{ty|ntekij{lle.
-OL,12,GHaku p{{ttyy 31. tammikuuta, mutta osa
-OL,13,Gpaikoista t{ytet{{n jo aiemmin.
-OL,14,FYhti| ty|llist{{ kes{t|ihin sek{
-OL,15,Fkorkeakoulu- ett{ ammattiin
-OL,16,Fopiskelijoita. T|it{ on tarjolla
-OL,17,Ftuotannon prosessi- ja
-OL,18,Fkunnossapitoty|ss{ sek{ ty|njohto-,
-OL,19,Fasiantuntija- ja
-OL,20,Ftoimihenkil|teht{viss{.
-OL,21,K
-OL,22,K
-OL,23,K

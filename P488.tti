@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G 7 Chelsea - Aston Villa     0-2  25,16
@@ -16,12 +16,12 @@ OL,10,G13 Vilpas - Falco Szomba   88-75 1044,0
 OL,11,G 1 Lugano - Ambri-Piotta     3-3  16,76
 OL,12,G 2 Nott.Coun - Blackp.FC     2-2  12,87
 OL,13,G 3 Inter - Lazio             1-2   9,37
-OL,14,K
-OL,15,CMONIVETO
-OL,16,G 9 Chelsea - Aston Villa     0-2
-OL,17,G   Athletic - Betis          2-1
-OL,18,G   FC Famalic - FC Porto     3-4
-OL,19,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,14,G 4 Sporting CP - Estoril     3-1  11,83
+OL,15,G 5 NY Ranger - New Jerse     3-2  28,03
+OL,16,G 6 Tampa Bay - St.Louis      1-1  30,65
+OL,17,G 7 Dallas - Calgary          5-2  14,14
+OL,18,G14 GS Warrio - DAL Maver 118-128 1427,1
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -30,46 +30,46 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
 OL,2,K
 OL,3,CMONIVETO
-OL,4,G10 Florida - St.Louis        5-7
-OL,5,G   Vegas - Carolina          4-1
-OL,6,G   1. voittoluokka            20 759,11
-OL,7,K
+OL,4,G 9 Chelsea - Aston Villa     0-2
+OL,5,G   Athletic - Betis          2-1
+OL,6,G   FC Famalic - FC Porto     3-4
+OL,7,B Ei osumia, jakosumma jaetaan my|hemmin
 OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,9,G10 Florida - St.Louis        5-7
+OL,10,G   Vegas - Carolina          4-1
+OL,11,G   1. voittoluokka            20 759,11
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,13,G 1 Inter - Lazio             1-2
+OL,14,G   Barnet - Leicester        1-5
+OL,15,G   Sporting CP - Estoril     3-1
+OL,16,G   1. voittoluokka            14 727,13
 OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,18,G 2 NY Ranger - New Jerse     3-2
+OL,19,G   Dallas - Calgary          5-2
+OL,20,G   Anaheim - Vegas           3-1
+OL,21,G   1. voittoluokka            20 134,87
+OL,22,G   2. voittoluokka                56,18
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
 OL,5,K
 OL,6,CP[IV[N TRIO
-OL,7,G 1 Puoliaika/lopputulos
-OL,8,G   A: Chelsea - Aston Villa
-OL,9,G   B: Athletic - Betis
-OL,10,G   C: FC Famalicao - FC Porto
-OL,11,G   A: 9 2/2                      439.71
-OL,12,G   B: 7 2/1
-OL,13,G   C: 9 2/2
+OL,7,G 3 Otteluiden maalim{{r{t
+OL,8,G   A: Detroit - Toronto
+OL,9,G   B: Dallas - Calgary
+OL,10,G   C: Anaheim - Vegas
+OL,11,G   A: 9 9 maalia                 925.69
+OL,12,G   B: 7 7 maalia
+OL,13,G   C: 4 4 maalia
 OL,14,G   Poissa: -
 OL,15,K
 OL,16,K
@@ -84,26 +84,53 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 2 Puoliaika/lopputulos
-OL,5,G   A: Inter - Lazio
-OL,6,G   B: Barnet - Leicester
-OL,7,G   C: Notts County - Blackpool FC
-OL,8,G   A: 9 2/2                      403.65
-OL,9,G   B: 9 2/2
-OL,10,G   C: 2 1/X
+OL,4,G 1 Puoliaika/lopputulos
+OL,5,G   A: Chelsea - Aston Villa
+OL,6,G   B: Athletic - Betis
+OL,7,G   C: FC Famalicao - FC Porto
+OL,8,G   A: 9 2/2                      439.71
+OL,9,G   B: 7 2/1
+OL,10,G   C: 9 2/2
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,CSUPERTRIPLA
-OL,14,G 2 Naisten pujottelu - Courchevel
-OL,15,G   1: Voittaja
-OL,16,G   2: 2. sija
-OL,17,G   3: 3. sija
-OL,18,G   1: 2 Colturi Lara              37.84
-OL,19,G   2: 3 Rast Camille
-OL,20,G   3: 4 Truppe Katharina
-OL,21,G   Poissa: -
+OL,13,G 2 Puoliaika/lopputulos
+OL,14,G   A: Inter - Lazio
+OL,15,G   B: Barnet - Leicester
+OL,16,G   C: Notts County - Blackpool FC
+OL,17,G   A: 9 2/2                      403.65
+OL,18,G   B: 9 2/2
+OL,19,G   C: 2 1/X
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 2 Naisten pujottelu - Courchevel
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 2 Colturi Lara              37.84
+OL,9,G   2: 3 Rast Camille
+OL,10,G   3: 4 Truppe Katharina
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K

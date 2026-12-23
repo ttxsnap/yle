@@ -3,7 +3,33 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 1/4
+OL,1,D]G         VOITTAJAVETO 1        G 1/5
+OL,2,K
+OL,3,BMJ{{kiekon U20 MM 2027, pistep|rssin vo
+OL,5,K
+OL,6,K
+OL,7,G 1 Vanhanen M 16 Hurlbert  31 Lewandows
+OL,8,G 2 Hemming Os 17 Genborg E 32 Sch{fer M
+OL,9,G 3 Suvanto Ol 18 Nilson Er 33 Berzkalns
+OL,10,G 4 Westerg}rd 19 Kranz Lok 34 Klaucans
+OL,11,G 5 Virtanen J 20 Meijer Bo 35 Koblar Ti
+OL,12,G 6 Santala Lu 21 Stockseli 36 Muu voitt
+OL,13,G 7 Reschny Co 22 Benak Ada
+OL,14,G 8 Lawrence T 23 Kucharcik
+OL,15,G 9 Cootes Bra 24 Nestrasil
+OL,16,G10 Zhilkin Di 25 Neuenschw
+OL,17,G11 Desnoyers  26 Sauthier
+OL,18,G12 Wyttenbach 27 Steiner L
+OL,19,G13 Cullen Wya 28 Nemec Ada
+OL,20,G14 McKinney C 29 Tomik Tob
+OL,21,G15 Sanderson  30 Chovan Ja
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
+PN,47702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 5        G 2/5
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -25,11 +51,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
-PN,47702
-SC,0002
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/4
+OL,1,D]G         SUPERTRIPLA 1         G 3/5
 OL,2,K
 OL,3,BMMiesten pujottelu - Madonna Di Campigl
 OL,5,K
@@ -51,11 +77,11 @@ OL,20,G13 Amiez Steven
 OL,21,G14 Nef Tanguay
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ke 23.12. klo 18.45.
-PN,47703
-SC,0003
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/4
+OL,1,D]G         SUPERTRIPLA 3         G 4/5
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -77,11 +103,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
-PN,47704
-SC,0004
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 4/4
+OL,1,D]G         P[IV[N TRIO 1         G 5/5
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K

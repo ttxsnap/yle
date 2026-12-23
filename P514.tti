@@ -3,7 +3,34 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TIISTAI    G 1/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BAutoilija k{{ntyi mopoilijan p{{lle
+OL,4,BIisalmessa tiistai-iltana
+OL,5,GMopon kyydiss{ olleet kaksi nuorta
+OL,6,Gloukkaantuivat onnettomuudessa
+OL,7,Gliev{sti. Poliisi ep{ilee henkil|auton
+OL,8,Gkuljettajaa liikenneturvallisuuden
+OL,9,Gvaarantamisesta.
+OL,10,FMopoilija t|rm{si eteen k{{ntyneen
+OL,11,Fauton kylkeen tiistai-iltana
+OL,12,FIisalmessa.
+OL,13,GMolemmat mopon kyydiss{ olleet nuoret
+OL,14,Gloukkaantuivat liev{sti. Heid{t
+OL,15,Gkuljetettiin sairaalaan tutkittavaksi.
+OL,16,FOnnettomuus sattui Kilpivirrantiell{,
+OL,17,Fkun Teollisuuskadulle k{{ntym{ss{ ollut
+OL,18,Fautoilija t|rm{si Kilpivirrantiet{
+OL,19,Fpitkin ajaneeseen mopoilijaan.
+OL,20,GPoliisi ep{ilee henkil|auton
+OL,21,Gkuljettajaa liikenneturvallisuuden
+OL,22,Gvaarantamisesta.
+OL,23,K
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        TIISTAI    G 2/5
 OL,2,K
 OL,3,BPilkkij{t jo liikkeell{ Kuopiossa -
 OL,4,Bpelastuslaitos k{vi paikalla
@@ -27,11 +54,11 @@ OL,21,Guveavantoja, jotka kertovat j{{n
 OL,22,Gheikkoudesta.
 OL,23,K
 OL,26,@kdQcOh
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TIISTAI    G 2/5
+OL,1,D]GPohjois-Savo        TIISTAI    G 3/5
 OL,2,K
 OL,3,BJoulun s{{ennuste: Pohjois-Savossa
 OL,4,Bsataa lunta, Pohjois-Karjalassa ehk{
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@rdM[Ohud@AOh{DLXOh
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 3/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 4/5
 OL,2,K
 OL,3,BSiilinj{rvi jatkaa selvityksi{ Kuopion
 OL,4,Bkonservatorion Harjam{en
@@ -82,11 +109,11 @@ OL,20,Fkuntaosuutta pienennet{{n vuosien 2028
 OL,21,Fja 2029 aikana.
 OL,22,K
 OL,23,K
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 4/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 5/5
 OL,2,K
 OL,3,BPoliisi l{hti tutkimaan tappoa Kuopion
 OL,4,BLev{sell{, mutta nyt nelikkoa
@@ -108,31 +135,4 @@ OL,19,Ftaposta. 42-vuotias nainen vapautettiin
 OL,20,Fsyyskuussa, mutta 40-vuotias mies oli
 OL,21,Ftutkintavankeudessa lokakuun loppuun
 OL,22,Fasti ep{iltyn{ taposta.
-OL,23,K
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 5/5
-OL,2,K
-OL,3,BAuto vai julkiset? Yle otti kisan
-OL,4,BJoensuusta Ouluun
-OL,5,GYleisen uskomuksen mukaan Suomessa on
-OL,6,Gvaikea liikkua id{st{ l{nteen ilman
-OL,7,Gautoa. Onko se totta? Otimme selv{{, ja
-OL,8,Gkaksi tutkijaa yll{ttyi tuloksista.
-OL,9,FSelvitimme, kuinka hyvin joukkoliikenne
-OL,10,Ftoimii It{- ja L{nsi-Suomen v{lisill{
-OL,11,Fmatkoilla autoon verrattuna.
-OL,12,GJouluna kysymys on erityisen
-OL,13,Gajankohtainen, kun moni matkustaa
-OL,14,Gsukulaisten luokse. Kyse on kuitenkin
-OL,15,Gisommasta asiasta kuin lomaliikenteen
-OL,16,Gsujuvuudesta.
-OL,17,FJoukkoliikenteen kehitt{minen on osa
-OL,18,FHiilineutraali Suomi 2035 -tavoitetta.
-OL,19,FV{yl{virasto on puolestaan varoittanut,
-OL,20,Fett{ automatkat voivat hidastua, koska
-OL,21,Fteit{ ei ole varaa korjata.
-OL,22,K
 OL,23,K

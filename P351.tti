@@ -3,61 +3,7 @@ PN,35101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 7.00 Historia: Amerikan
-OL,5,BvallankumousA(12)
-OL,6,G3/6. Koettelemusten aika (1776-1777).
-OL,7,GBritit valtaavat New Yorkin, ja
-OL,8,GWashingtonin armeija per{{ntyy.
-OL,9,GTrentonin yll{tyshy|kk{ys jouluna 1776
-OL,10,Gnostaa siirtokuntien moraalia ja pit{{
-OL,11,Gvallankumouksen hengiss{. (U)
-OL,12,A---------------------------------------
-OL,13,BKlo 8.05 Prisma: Dinosaurusten j{ljill{
-OL,14,A(7)ET
-OL,15,GKausi 1, 4/6. Albertosaurus. L{nsi-
-OL,16,GKanadan alueella 71 miljoonaa vuotta
-OL,17,Gsitten nuori Albertosaurus, T. rexin
-OL,18,Gnopeampi sukulainen, kamppailee
-OL,19,Gpaikastaan armottomassa laumassa.
-OL,20,GSelviyty{kseen sen on mets{stett{v{
-OL,21,Gsaalista ja haastettava lauman johtaja.
-OL,22,G(U)
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 9.05 Kaipuu maalle
-OL,5,GKausi 3, 3/6. Sigrid af Solf astuu
-OL,6,Gkuvaan. Kimist{ ja Amandasta on tullut
-OL,7,Gvanhempia, mutta rakentaminen jatkuu.
-OL,8,GHe j{rjest{v{t talkoot, vaihtavat
-OL,9,Gvaippoja autossa, ja Amanda verhoilee
-OL,10,Gtuolin Sigridin nukkuessa.
-OL,11,A---------------------------------------
-OL,12,BKlo 9.30 Peltsin toinen luontoET
-OL,13,GKausi 6, 2/6. Peltsi l{htee
-OL,14,Gmets{st{m{{n t{ydellist{ luontokuvaa
-OL,15,GRiisitunturin kansallispuistoon. Posion
-OL,16,GKorouomassa tulee vastaan Suomen
-OL,17,Gkorkein j{{sein{. Riitt{v{tk| voimat
-OL,18,Gyl|s asti?
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 10.05 La Promesa - Salaisuuksien
@@ -80,11 +26,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35104
-SC,0004
+PN,35102
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 11.55 It{meren suojelijat Peltsi ja
@@ -107,11 +53,11 @@ OL,20,Gjoulukuusitilan murhaajan.
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35105
-SC,0005
+PN,35103
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.05 Pieni luutatytt|A(7)ET
@@ -134,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35106
-SC,0006
+PN,35104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.35 El{v{ arkisto: Talven viettoa
@@ -161,11 +107,11 @@ OL,20,GOhjaus Pertti Pesonen.(U)
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35107
-SC,0007
+PN,35105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.13 Franciscus ja min{ - Jumalan
@@ -188,11 +134,11 @@ OL,20,Gvastuuta kaupassa.
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35108
-SC,0008
+PN,35106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.51 Str|ms|n joulukalenteri

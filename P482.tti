@@ -3,7 +3,7 @@ PN,48201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 1        G 1/10
+OL,1,D]G        Futismoniveto 1        G 1/12
 OL,2,FKertoimet 20.58, vaihto 21981 E
 OL,3,B1. Inter - Lazio
 OL,4,B2. Barnet - Leicester
@@ -31,7 +31,7 @@ PN,48202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 1        G 2/10
+OL,1,D]G        Futismoniveto 1        G 2/12
 OL,2,F% jakauma 20.58, vaihto 21981 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
@@ -59,7 +59,7 @@ PN,48203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 2        G 3/10
+OL,1,D]G         NHL-Moniveto 2        G 3/12
 OL,2,FKertoimet 01.58, vaihto 49587 E
 OL,3,B1. NY Rangers - New Jersey
 OL,4,B2. Dallas - Calgary
@@ -87,7 +87,7 @@ PN,48204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         NHL-Moniveto 2        G 4/10
+OL,1,D]G         NHL-Moniveto 2        G 4/12
 OL,2,F% jakauma 01.58, vaihto 49587 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
@@ -115,46 +115,46 @@ PN,48205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 3        G 5/10
-OL,2,FKertoimet 05.45, vaihto 1390 E
+OL,1,D]G        Futismoniveto 3        G 5/12
+OL,2,FKertoimet 11.56, vaihto 5515 E
 OL,3,B1. Olympiakos - A.E.K.
 OL,4,B2. Arbroath - Inverness CT
 OL,5,B3. Ayr U - GreenockMorton
 OL,6,F      1.ott   2.ott   3.ott
-OL,7,G 1.    1- 1    1- 1    1- 1      67
-OL,8,G 2.    2- 1    1- 1    2- 1      93
-OL,9,G 3.    2- 1    1- 1    1- 1     128
-OL,10,F 4.    1- 0    1- 1    1- 1     128
-OL,11,G 5.    1- 1    1- 1    2- 1     129
-OL,12,G 6.    2- 0    2- 0    2- 1     154
-OL,13,G 7.    1- 1    1- 1    1- 0     161
-OL,14,F 8.    1- 1    1- 1    2- 0     174
-OL,15,G 9.    2- 1    1- 1    1- 0     190
-OL,16,G10.    1- 0    1- 1    2- 1     192
-OL,17,G11.    2- 2    1- 1    2- 1     194
-OL,18,F12.    2- 1    2- 1    2- 1     194
-OL,19,G13.    2- 1    1- 2    1- 1     196
-OL,20,G14.    2- 1    1- 1    2- 0     198
-OL,21,G15.    1- 0    1- 1    1- 0     200
-OL,22,F16.    1- 1    1- 0    1- 0     212
+OL,7,G 1.    1- 1    1- 1    1- 1      69
+OL,8,G 2.    2- 1    1- 1    2- 1      94
+OL,9,G 3.    2- 1    1- 1    1- 1     120
+OL,10,F 4.    1- 1    1- 1    2- 1     125
+OL,11,G 5.    2- 1    2- 1    2- 1     151
+OL,12,G 6.    1- 1    2- 1    1- 1     166
+OL,13,G 7.    1- 1    2- 1    2- 1     168
+OL,14,F 8.    2- 1    2- 1    1- 1     175
+OL,15,G 9.    2- 0    1- 1    2- 1     176
+OL,16,G10.    2- 1    1- 2    2- 1     180
+OL,17,G11.    1- 1    1- 1    1- 0     184
+OL,18,F12.    1- 0    1- 1    1- 1     188
+OL,19,G13.    1- 1    1- 2    2- 1     198
+OL,20,G14.    2- 1    1- 1    2- 0     201
+OL,21,G15.    1- 1    1- 0    1- 1     213
+OL,22,F16.    1- 1    1- 2    1- 1     215
 OL,23,BPeliaika p{{ttyy ke 23.12. klo 19.58
 OL,26,@jDO^Ok
 PN,48206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G        Futismoniveto 3        G 6/10
-OL,2,F% jakauma 05.45, vaihto 1390 E
+OL,1,D]G        Futismoniveto 3        G 6/12
+OL,2,F% jakauma 11.56, vaihto 5515 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2  k3 v3
-OL,5,B  0G18G34 G26G29 G16G32
-OL,6,B  1E38E42 E39E42 E38E42
-OL,7,B  2G34G22 G26G24 G34G22
-OL,8,B  3G 8G 2 G 7G 4 G10G 3
-OL,9,B  4G 2G 0 G 1G 1 G 2G 1
-OL,10,B  5G 1G   G 0G 0 G 0G 0
-OL,11,B  6G  G   G  G   G  G
-OL,12,B  7G  G   G  G   G  G
+OL,5,B  0G17G32 G23G24 G15G31
+OL,6,B  1G35E44 E39E40 E35E44
+OL,7,B  2E35G20 G29G27 G34G21
+OL,8,B  3G10G 3 G 8G 7 G13G 3
+OL,9,B  4G 2G 0 G 1G 2 G 3G 1
+OL,10,B  5G 0G 0 G 0G 0 G 0G 0
+OL,11,B  6G  G   G  G   G 0G
+OL,12,B  7G  G 0 G  G   G  G
 OL,13,B  >G  G   G  G   G  G
 OL,14,K
 OL,15,K
@@ -171,48 +171,48 @@ PN,48207
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G        L{tk{moniveto 4        G 7/10
-OL,2,FKertoimet 05.46, vaihto 1400 E
+OL,1,D]G        L{tk{moniveto 4        G 7/12
+OL,2,FKertoimet 11.56, vaihto 4476 E
 OL,3,B1. Bern - Fribourg
 OL,4,B2. Ambri-Piotta - Davos
 OL,5,F         1.ott      2.ott
-OL,6,G 1.       2- 2       2- 2         55
-OL,7,G 2.       4- 2       3- 2         69
-OL,8,G 3.       4- 2       4- 2         71
-OL,9,F 4.       3- 3       3- 3         74
-OL,10,G 5.       4- 2       3- 3         81
-OL,11,G 6.       3- 2       3- 2         90
-OL,12,G 7.       4- 3       3- 3         94
-OL,13,F 8.       4- 3       3- 2        100
-OL,14,G 9.       3- 2       3- 3        103
-OL,15,G10.       3- 3       3- 2        107
-OL,16,G11.       5- 3       3- 3        113
-OL,17,F12.       5- 2       4- 2        114
-OL,18,G13.       4- 2       2- 4        123
-OL,19,G14.       3- 2       4- 2        127
-OL,20,G15.       3- 2       2- 3        128
-OL,21,F16.       3- 3       2- 2        130
-OL,22,G17.       4- 1       3- 3        132
+OL,6,G 1.       2- 2       2- 2         76
+OL,7,G 2.       3- 3       3- 3         82
+OL,8,G 3.       4- 2       3- 2         89
+OL,9,F 4.       4- 2       3- 3         93
+OL,10,G 5.       4- 2       4- 2         94
+OL,11,G 6.       3- 2       3- 2        108
+OL,12,G 7.       4- 3       3- 2        118
+OL,13,F 8.       4- 1       3- 3        122
+OL,14,G 9.       3- 3       3- 2        123
+OL,15,G10.       4- 3       3- 3        123
+OL,16,G11.       3- 2       3- 3        125
+OL,17,F12.       3- 3       4- 2        128
+OL,18,G13.       5- 3       3- 3        133
+OL,19,G14.       4- 3       4- 3        136
+OL,20,G15.       3- 2       4- 2        137
+OL,21,F16.       4- 2       4- 3        150
+OL,22,G17.       5- 2       3- 3        154
 OL,23,BPeliaika p{{ttyy ke 23.12. klo 20.43
 OL,26,@jDO^Ok
 PN,48208
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G        L{tk{moniveto 4        G 8/10
-OL,2,F% jakauma 05.46, vaihto 1400 E
+OL,1,D]G        L{tk{moniveto 4        G 8/12
+OL,2,F% jakauma 11.56, vaihto 4476 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2
-OL,5,B  0G 2G11 G 5G 8
-OL,6,B  1G 7G21 G18G15
-OL,7,B  2G17E29 G21E29
-OL,8,B  3G23G25 E27G24
-OL,9,B  4E27G 9 G19G19
-OL,10,B  5G19G 3 G 7G 3
-OL,11,B  6G 3G 1 G 3G 1
-OL,12,B  7G 2G 0 G 1G 1
-OL,13,B  8G 0G 0 G 0G 0
-OL,14,B  9G  G   G  G
+OL,5,B  0G 2G 9 G 5G 7
+OL,6,B  1G 7G22 G14G17
+OL,7,B  2G17E29 G20E27
+OL,8,B  3G23G25 E25G25
+OL,9,B  4E25G10 G19G16
+OL,10,B  5G19G 4 G10G 6
+OL,11,B  6G 5G 1 G 5G 2
+OL,12,B  7G 2G 0 G 2G 1
+OL,13,B  8G 0G   G 0G 0
+OL,14,B  9G  G   G  G 0
 OL,15,B  >G  G   G  G
 OL,16,K
 OL,17,K
@@ -227,55 +227,111 @@ PN,48209
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         NBA-Moniveto 5        G 9/10
-OL,2,FKertoimet 05.46, vaihto 394 E
+OL,1,D]G         NBA-Moniveto 5        G 9/12
+OL,2,FKertoimet 11.56, vaihto 893 E
 OL,3,B1. MEM Grizzlies - TOR Raptors
 OL,4,B2. LA Lakers - DEN Nuggets
 OL,5,F         1.ott      2.ott
-OL,6,G 1.    110-101    101-106      211
-OL,7,G 2.    109-103     AL-109      211
-OL,8,G 3.    110-111    103-104      220
-OL,9,F 4.    110-101    101-105      230
-OL,10,G 5.    107-111    103-107      240
-OL,11,G 6.    105-111     AL-107      252
-OL,12,G 7.    122-105    101-120      252
-OL,13,F 8.    105-111    103-107      252
-OL,14,G 9.    107-111     AL-107      252
-OL,15,G10.     YL- AL     YL- AL      252
-OL,16,G11.     AL-116    117-105      264
-OL,17,F12.    113-101    113-101      264
-OL,18,G13.    118-112    126-110      264
-OL,19,G14.    110-101    104-104      377
-OL,20,G15.    110-103     AL-104      377
-OL,21,F16.    107- AL     AL-107      406
-OL,22,G17.    120-108     AL-105      480
+OL,6,G 1.    115-101    111-102      290
+OL,7,G 2.    110- AL    102-104      349
+OL,8,G 3.    121-121    121-121      383
+OL,9,F 4.    110-101    101-106      410
+OL,10,G 5.    110-111    103-104      440
+OL,11,G 6.    109-103     AL-109      475
+OL,12,G 7.    107-111    103-107      495
+OL,13,F 8.    110-101    101-105      495
+OL,14,G 9.     YL- AL     YL- AL      516
+OL,15,G10.    105-111     AL-107      540
+OL,16,G11.    105-111    103-107      540
+OL,17,F12.    107-111     AL-107      540
+OL,18,G13.    115-101    111-111      566
+OL,19,G14.    122-105    101-120      566
+OL,20,G15.    119-101    119-101      566
+OL,21,F16.     AL- AL    121- AL      594
+OL,22,G17.    106- AL    124-115      594
 OL,23,BPeliaika p{{ttyy to 24.12. klo 02.58
 OL,26,@jdN]Ok
 PN,48210
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         NBA-Moniveto 5        G10/10
-OL,2,F% jakauma 05.46, vaihto 394 E
+OL,1,D]G         NBA-Moniveto 5        G10/12
+OL,2,F% jakauma 11.45, vaihto 879 E
 OL,3,K
 OL,4,B    k1 v1  k2 v2       k1 v1  k2 v2
-OL,5,B  <G 1E15 G14G 3  B118G 0G 0 G 0G 0
-OL,6,B101G  G14 G 7G 1  B119G 1G 1 G 1G 0
-OL,7,B102G 1G14 E17G 9  B120G 2G 0 G 0G 0
-OL,8,B103G 0G14 G13G14  B121G 3G 0 G 1G 0
-OL,9,B104G 1G 7 G15E15  B122G 3G 0 G 1G 1
-OL,10,B105G 3G 1 G 3G 6  B123G 1G 0 G 1G 0
-OL,11,B106G 0G 1 G 2G10  B124G 1G 0 G 2G 0
-OL,12,B107G15G 2 G 2G 9  B125G  G   G 1G 0
-OL,13,B108G 0G 6 G 3G 4  B126G 0G 0 G 1G 0
-OL,14,B109G16G 3 G 3G 5  B127G 0G 0 G 0G 0
-OL,15,B110E18G 8 G 3G 5  B128G 0G   G  G 0
-OL,16,B111G 1G 8 G 2G 6  B129G  G   G 0G 0
-OL,17,B112G12G 2 G 3G 0  B  >G 2G 0 G 1G 0
-OL,18,B113G 1G 2 G 1G 4
-OL,19,B114G 5G 0 G 1G 1
-OL,20,B115G 5G 0 G 1G 1
-OL,21,B116G 5G 1 G 0G 2
-OL,22,B117G 3G 0 G 1G 2
+OL,5,B  <G 3E17 G13G 5  B118G 1G 0 G 1G 1
+OL,6,B101G 0G13 G 8G 2  B119G 3G 0 G 2G 1
+OL,7,B102G 0G12 E14G 7  B120G 2G 0 G 1G 1
+OL,8,B103G 0G11 G11G10  B121G 4G 0 G 1G 2
+OL,9,B104G 2G 7 G11E12  B122G 3G 0 G 1G 1
+OL,10,B105G 4G 2 G 3G 8  B123G 1G 0 G 2G 1
+OL,11,B106G 0G 2 G 1G 9  B124G 1G 0 G 4G 1
+OL,12,B107G10G 3 G 1G 8  B125G 0G 0 G 1G 0
+OL,13,B108G 1G 6 G 2G 5  B126G 1G 0 G 2G 1
+OL,14,B109G12G 4 G 2G 5  B127G 0G 0 G 2G 1
+OL,15,B110E15G 7 G 2G 3  B128G 0G 0 G 1G 0
+OL,16,B111G 4G 6 G 3G 6  B129G 0G 0 G 1G 0
+OL,17,B112G10G 3 G 3G 1  B  >G 3G 1 G 3G 1
+OL,18,B113G 2G 1 G 1G 2
+OL,19,B114G 6G 1 G 1G 0
+OL,20,B115G 6G 1 G 1G 1
+OL,21,B116G 4G 1 G 1G 2
+OL,22,B117G 2G 0 G 1G 2
 OL,23,BPeliaika p{{ttyy to 24.12. klo 02.58
+OL,26,@jdN]Ok
+PN,48211
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]G         NBA-Moniveto 6        G11/12
+OL,2,FKertoimet 11.45, vaihto 165 E
+OL,3,B1. LA Lakers - PHI 76ers
+OL,4,B2. MIN Twolves - OKC Thunder
+OL,5,F         1.ott      2.ott
+OL,6,G 1.    111-109    117-115      184
+OL,7,G 2.    117-106    116-118      276
+OL,8,G 3.    108-101    118-117      316
+OL,9,F 4.    108-103    118-117      316
+OL,10,G 5.    108-101    118-120      368
+OL,11,G 6.    108-101    103-120      368
+OL,12,G 7.    112-121    116-123      368
+OL,13,F 8.    105-103    118-117      368
+OL,14,G 9.    105-103    103-120      368
+OL,15,G10.    108-101    103-117      368
+OL,16,G11.    108-103    103-120      368
+OL,17,F12.    105-101    103-117      368
+OL,18,G13.    108-103    103-117      368
+OL,19,G14.    105-101    103-120      368
+OL,20,G15.    105-101    118-120      368
+OL,21,F16.    105-103    103-117      368
+OL,22,G17.    105-103    118-120      368
+OL,23,BPeliaika p{{ttyy pe 25.12. klo 23.58
+OL,26,@jdN]Ok
+PN,48212
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G         NBA-Moniveto 6        G12/12
+OL,2,F% jakauma 11.45, vaihto 165 E
+OL,3,K
+OL,4,B    k1 v1  k2 v2       k1 v1  k2 v2
+OL,5,B  <G 1G 1 G  G 6  B118G 5G 0 G 9G 4
+OL,6,B101G 1G12 G 4G    B119G 0G   G 0G
+OL,7,B102G  G10 G  G 1  B120G 0G   G  G 5
+OL,8,B103G 1G12 G 6G 1  B121G  G 0 G  G 0
+OL,9,B104G  G 0 G  G 1  B122G  G 0 G  G 0
+OL,10,B105G 2E16 G 5G 1  B123G 0G 1 G 0G 0
+OL,11,B106G  G 7 G  G    B124G  G   G  G 0
+OL,12,B107G  G 6 G 2G 1  B125G 0G   G 2G 0
+OL,13,B108G11G 3 G 2G    B126G  G   G 0G
+OL,14,B109G  G 8 G  G 9  B127G 0G   G 2G
+OL,15,B110G10G   G  G15  B128G 0G   G  G
+OL,16,B111E16G 8 G  E16  B129G  G   G 2G 0
+OL,17,B112G11G 7 G 1G    B  >G 3G 3 G 7G 0
+OL,18,B113G 8G   G 0G12
+OL,19,B114G12G 5 G12G
+OL,20,B115G 9G 0 G15G14
+OL,21,B116G 6G 0 G15G 5
+OL,22,B117G 3G   E16G 8
+OL,23,BPeliaika p{{ttyy pe 25.12. klo 23.58
 OL,26,@jdN]Ok

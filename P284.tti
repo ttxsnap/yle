@@ -11,10 +11,10 @@ OL,5,FNelson        46FKaltounkova   48
 OL,6,FSpooner       49
 OL,7,FDalton        58
 OL,8,K
-OL,9,F04.30 (0-2,0-0,x-x)
-OL,10, Vancouver      - Boston       F    0-2
-OL,11,                 FNewhook        0
-OL,12,                 FShirley       10
+OL,9, Vancouver      - Boston       B    1-2
+OL,10,FNurse         59FNewhook        0
+OL,11,                 FShirley       10
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -34,8 +34,8 @@ OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
-OL,5,BToronto       5  2  1  1  1  21-13    9
-OL,6,BBoston        4  2  1  0  1  10-8     8
+OL,5,BBoston        5  3  1  0  1  12-9    11
+OL,6,BToronto       5  2  1  1  1  21-13    9
 OL,7,BMontreal      4  2  0  0  2  10-8     6
 OL,8,BNew York      4  2  0  0  2   9-8     6
 OL,9,GOttawa        5  0  2  1  2  10-13    5
@@ -47,7 +47,7 @@ OL,14,K
 OL,15,BSeattle       4  3  0  0  1  16-6     9
 OL,16,BMinnesota     5  3  0  0  2  12-11    9
 OL,17,BDetroit       3  2  0  1  0   9-8     7
-OL,18,BVancouver     4  2  0  0  2   6-6     6
+OL,18,BVancouver     5  2  0  0  3   7-8     6
 OL,19,GSan Jose      6  1  0  2  3  11-21    5
 OL,20,GLas Vegas     4  1  1  0  2   8-11    5
 OL,21,K
