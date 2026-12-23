@@ -4,14 +4,14 @@ SC,0000
 PS,8140
 OL,1,B]DNBA-KORIPALLO         D]G23.12.  1/1
 OL,2,K
-OL,3, Washington   - Toronto         G02.00
-OL,4,K
-OL,5, Oklahoma     - Detroit         G03.00
-OL,6,K
-OL,7, Golden State - Dallas          G05.30
+OL,3, Washington   - Toronto     B   109-102
+OL,4,B(29-21, 25-35, 24-27, 31-19)
+OL,5,K
+OL,6, Oklahoma     - Detroit     B   117-127
+OL,7,B(32-32, 28-37, 35-35, 22-23)
 OL,8,K
-OL,9,K
-OL,10,K
+OL,9, Golden State - Dallas      F    14-17
+OL,10,F(14-17)
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +25,4 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

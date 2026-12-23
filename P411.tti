@@ -3,129 +3,129 @@ PN,41101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 23.48   G 1/5
+OL,1,D]GM    TIES[[ 23.12.2026 05.49   G 1/5
 OL,3,C]D          Etel{inen Suomi
 OL,4,K
-OL,5, Tie 1  Karnainen   ilma   0,7 Pouta
-OL,6,                    tie    1,5 Mahd.liuk
+OL,5, Tie 1  Karnainen   ilma   1,4 Pouta
+OL,6,                    tie    1,8 Mahd.liuk
 OL,7,K
-OL,8, Tie 1  Salo        ilma   0,1 Pouta
-OL,9,                    tie    0,6 Kostea
+OL,8, Tie 1  Salo        ilma   0,8 Pouta
+OL,9,                    tie    1,1 Kuiva
 OL,10,K
-OL,11, Tie 9  Turku       ilma  -0,1 Pouta
-OL,12,                    tie    0,3 M{rk{
+OL,11, Tie 9  Turku       ilma   0,3 Pouta
+OL,12,                    tie    0,5 M{rk{
 OL,13,K
-OL,14, Tie 2  Karkkila    ilma   0,7 Pouta
-OL,15,                    tie    1,1 Mahd.liuk
+OL,14, Tie 2  Karkkila    ilma   1,5 Pouta
+OL,15,                    tie    1,2 Mahd.liuk
 OL,16,K
-OL,17, Tie 2  Humppila    ilma   0,1 Pouta
-OL,18,                    tie    0,0 M{rk{
+OL,17, Tie 2  Humppila    ilma  -0,2 Pouta
+OL,18,                    tie   -0,9 Kuiva
 OL,19,K
 OL,20, Tie 2  Kokem{ki    ilma  -0,1 Pouta
-OL,21,                    tie    0,1 Mahd.liuk
+OL,21,                    tie    0,0 M{rk{
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 23.48   G 2/5
+OL,1,D]GM    TIES[[ 23.12.2026 05.49   G 2/5
 OL,3,C]D          Etel{inen Suomi
 OL,4,K
-OL,5, Tie 2  Pori        ilma   0,1 Pouta
-OL,6,                    tie   -0,1 M{rk{
+OL,5, Tie 2  Pori        ilma   0,2 Pouta
+OL,6,                    tie    0,1 M{rk{
 OL,7,K
-OL,8, Tie 4  Helsinki    ilma   2,6 Pouta
-OL,9,                    tie    2,7 Kostea
+OL,8, Tie 4  Helsinki    ilma   3,2 Pouta
+OL,9,                    tie    3,0 Kostea
 OL,10,K
-OL,11, Tie 3  Hyvink{{    ilma   0,5 Pouta
-OL,12,                    tie    0,7 Kostea
+OL,11, Tie 3  Hyvink{{    ilma   1,4 Heik.sade
+OL,12,                    tie    1,3 M{rk{
 OL,13,K
-OL,14, Tie 3  H{meenlinna ilma  -0,2 Pouta
-OL,15,                    tie    0,6 Kuiva
+OL,14, Tie 3  H{meenlinna ilma   0,3 Pouta
+OL,15,                    tie    0,7 Kostea
 OL,16,K
-OL,17, Tie 12 Tampere     ilma  -0,1 Pouta
-OL,18,                    tie   -0,3 Mahd.liuk
+OL,17, Tie 12 Tampere     ilma  -0,5 Pouta
+OL,18,                    tie   -0,4 Mahd.liuk
 OL,19,K
-OL,20, Tie 4  Kerava      ilma   1,8 Pouta
-OL,21,                    tie    2,6 Kuiva
+OL,20, Tie 4  Kerava      ilma   2,2 Pouta
+OL,21,                    tie    2,6 Kostea
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41103
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 23.48   G 3/5
+OL,1,D]GM    TIES[[ 23.12.2026 05.49   G 3/5
 OL,3,C]D          Etel{inen Suomi
 OL,4,K
-OL,5, Tie 4  M{nts{l{    ilma   0,5 Pouta
-OL,6,                    tie    1,1 Kuiva
+OL,5, Tie 4  M{nts{l{    ilma   1,0 Heik.sade
+OL,6,                    tie    1,3 Kostea
 OL,7,K
-OL,8, Tie 12 Lahti       ilma   0,7 Pouta
-OL,9,                    tie    0,5 Kostea
+OL,8, Tie 12 Lahti       ilma   1,3 Pouta
+OL,9,                    tie    1,0 Kostea
 OL,10,K
-OL,11, Tie 6  Kouvola     ilma   0,5 Pouta
-OL,12,                    tie    0,7 Kuiva
+OL,11, Tie 6  Kouvola     ilma   1,1 Pouta
+OL,12,                    tie    0,8 Kostea
 OL,13,K
-OL,14, Tie 6 Lappeenranta ilma   0,1 Pouta
-OL,15,                    tie    0,6 Kostea
+OL,14, Tie 6 Lappeenranta ilma   1,2 Pouta
+OL,15,                    tie    0,8 Kostea
 OL,16,K
-OL,17, Tie 6  Imatra      ilma   0,5 Pouta
-OL,18,                    tie    0,8 Mahd.liuk
+OL,17, Tie 6  Imatra      ilma   0,8 Pouta
+OL,18,                    tie    0,4 M{rk{
 OL,19,K
-OL,20, Tie 7  Porvoo      ilma   1,9 Pouta
-OL,21,                    tie    2,2 Kuiva
+OL,20, Tie 7  Porvoo      ilma   2,6 Pouta
+OL,21,                    tie    2,6 M{rk{
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41104
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 23.48   G 4/5
+OL,1,D]GM    TIES[[ 23.12.2026 05.49   G 4/5
 OL,3,C]D          Etel{inen Suomi
 OL,4,K
-OL,5, Tie 7  Kotka       ilma   1,6 Pouta
-OL,6,                    tie    1,8 Kostea
+OL,5, Tie 7  Kotka       ilma   2,8 Pouta
+OL,6,                    tie    2,3 Kostea
 OL,7,K
-OL,8, Tie 7  Vaalimaa    ilma   1,0 Pouta
+OL,8, Tie 7  Vaalimaa    ilma   2,2 Pouta
 OL,9,                    tie    1,3 Kostea
 OL,10,K
-OL,11, Tie 8  Eurajoki    ilma  -0,1 Pouta
-OL,12,                    tie    0,0 Kuiva
+OL,11, Tie 8  Eurajoki    ilma   0,1 Pouta
+OL,12,                    tie    0,3 M{rk{
 OL,13,K
-OL,14, Tie 10 Koski Tl.   ilma  -0,3 Pouta
-OL,15,                    tie   -0,9 Mahd.liuk
+OL,14, Tie 10 Koski Tl.   ilma  -0,1 Pouta
+OL,15,                    tie   -0,1 Mahd.liuk
 OL,16,K
-OL,17, Tie 13 Suomenniemi ilma   0,8 Pouta
-OL,18,                    tie    0,2 M{rk{
+OL,17, Tie 13 Suomenniemi ilma   0,4 Pouta
+OL,18,                    tie    0,0 M{rk{
 OL,19,K
-OL,20, Tie 5  M{ntyharju  ilma   0,7 Heik.sade
-OL,21,                    tie    0,0 M{rk{
+OL,20, Tie 5  M{ntyharju  ilma   0,4 Pouta
+OL,21,                    tie   -0,4 Mahd.liuk
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi
 PN,41105
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GM    TIES[[ 22.12.2026 23.48   G 5/5
+OL,1,D]GM    TIES[[ 23.12.2026 05.49   G 5/5
 OL,3,C]D          Etel{inen Suomi
 OL,4,K
-OL,5, Tie 24 Asikkala    ilma  -0,1 Heik.lumi
-OL,6,                    tie   -1,2 J{inen
+OL,5, Tie 24 Asikkala    ilma   0,1 Pouta
+OL,6,                    tie   -0,4 Mahd.liuk
 OL,7,K
-OL,8, Tie 25 Hanko       ilma   2,0 Pouta
-OL,9,                    tie    2,1 Kostea
+OL,8, Tie 25 Hanko       ilma   2,7 Heik.sade
+OL,9,                    tie    2,2 M{rk{
 OL,10,K
-OL,11, Tie 51 Inkoo       ilma   2,1 Pouta
-OL,12,                    tie    2,0 M{rk{
+OL,11, Tie 51 Inkoo       ilma   3,0 Pouta
+OL,12,                    tie    2,5 M{rk{
 OL,13,K
-OL,14, Tie 51 Espoo       ilma   2,8 Pouta
+OL,14, Tie 51 Espoo       ilma   3,4 Pouta
 OL,15,                    tie     -  Vikaa
 OL,16,K
-OL,17, Tie 62 Puumala     ilma   0,8 Pouta
-OL,18,                    tie    0,0 M{rk{
+OL,17, Tie 62 Puumala     ilma   0,3 Pouta
+OL,18,                    tie   -0,2 Mahd.liuk
 OL,19,K
-OL,20, Tie180 Nauvo       ilma   2,1 Pouta
-OL,21,                    tie    1,8 Kostea
+OL,20, Tie180 Nauvo       ilma   2,2 Pouta
+OL,21,                    tie    1,9 M{rk{
 OL,22,K
 OL,23,D]Chttps://liikennetilanne.fintraffic.fi

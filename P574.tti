@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,57400
+PN,57401
 SC,0000
 PS,8140
+CT,8,T
 OL,1,K
 OL,2,K
 OL,3,K
@@ -28,3 +29,30 @@ OL,23,K
 OL,24,
 OL,26,@
 FL,2FF,2FF,2FF,2FF,2FF,2FF
+PN,57402
+SC,0000
+PS,8140
+CT,8,T
+OL,1,K
+OL,2,K
+OL,3,K
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,B580GTekniikan testisivu B584GYle-vero
+OL,12,B582GDigita: radio- ja tv-taajuudet
+OL,13,B583GRadio- ja tv-museo; Tekniikan museo
+OL,14,B585,586FSiirtym{ pelk{st{{n HD-kanaviin
+OL,15,B587GRadiol{hetys lakkaa kaapeliverkossa
+OL,16,B588GDigita: kanavaniput, maksuttoman
+OL,17,G    antennil{hetysverkon n{kyvyys 99,9%
+OL,18,B589GDigisovittimen hankinta, teksti-tv,
+OL,19,B   Gkieliasetukset ym.F* Laitekohtainen
+OL,20,B   FDigi/HD-neuvonta laitevalmistajilta
+OL,21,B599CYhteystiedot    B199CHakemistot
+OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,23,F]E              DYle

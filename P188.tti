@@ -3,27 +3,27 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|          22.12. klo 23.50
+OL,2,D]GP|rssis{hk|          23.12. klo 05.50
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
-OL,4,BHinta nytF7,99 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF9,87 snt/kWh
+OL,4,BHinta nytF3,39 snt/kWhB(sis. ALV:n)
+OL,5,BKeskihinta nytF3,48 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
-OL,7,G00F 11,95G12F 18,82G00F  7,24G12F  4,67
-OL,8,G01F 10,42G13F 18,35G01F  3,84G13F  4,91
-OL,9,G02F 10,88G14F 17,27G02F  3,01G14F  4,97
-OL,10,G03F 10,95G15F 18,82G03F  2,90G15F  5,08
-OL,11,G04F 10,41G16F 18,89G04F  3,14G16F  5,39
-OL,12,G05F 10,80G17F 18,50G05F  3,48G17F  5,74
-OL,13,G06F 10,47G18F 17,10G06F  4,41G18F  6,00
-OL,14,G07F 11,63G19F 18,22G07F  4,50G19F  6,37
-OL,15,G08F 15,25G20F 12,90G08F  4,98G20F  6,66
-OL,16,G09F 17,64G21F 11,04G09F  5,01G21F  5,99
-OL,17,G10F 18,36G22F 13,60G10F  4,81G22F  6,33
-OL,18,G11F 18,42G23F  9,87G11F  4,63G23F  6,65
+OL,7,G00F  7,24G12F  4,67G00F  6,43G12F   -
+OL,8,G01F  3,84G13F  4,91G01F   -  G13F   -
+OL,9,G02F  3,01G14F  4,97G02F   -  G14F   -
+OL,10,G03F  2,90G15F  5,08G03F   -  G15F   -
+OL,11,G04F  3,14G16F  5,39G04F   -  G16F   -
+OL,12,G05F  3,48G17F  5,74G05F   -  G17F   -
+OL,13,G06F  4,41G18F  6,00G06F   -  G18F   -
+OL,14,G07F  4,50G19F  6,37G07F   -  G19F   -
+OL,15,G08F  4,98G20F  6,66G08F   -  G20F   -
+OL,16,G09F  5,01G21F  5,99G09F   -  G21F   -
+OL,17,G10F  4,81G22F  6,33G10F   -  G22F   -
+OL,18,G11F  4,63G23F  6,65G11F   -  G23F   -
 OL,19,K
-OL,20,GKuluvan p{iv{n keskihintaF       14,61
-OL,21,GHuomisen keskihintaF             5,03
-OL,22,G7  vrk:n keskihintaF             11,65
-OL,23,G28 vrk:n keskihintaF             11,41
+OL,20,GKuluvan p{iv{n keskihintaF       5,03
+OL,21,GHuomisen keskihintaF                -
+OL,22,G7  vrk:n keskihintaF             10,99
+OL,23,G28 vrk:n keskihintaF             10,98
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF

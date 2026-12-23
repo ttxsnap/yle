@@ -1,29 +1,82 @@
 DE,Yle TV1 HD
-PN,30200
-SC,0000
+PN,30201
+SC,0001
 PS,8140
-OL,1,D]         G]                    D  1/1
-OL,2,D]GTV2     G]D    Tiistai 22.12.
+CT,8,T
+OL,1,D]         G]                    DD 1/3
+OL,2,D]GTV2     G]D    Keskiviikko 23.12.
 OL,3,T#########^W############################
-OL,4, 22.45GNaapurin poikaG(12)ETBAC>354
-OL,5, 23.45GLinnamurhatG(12)BAC>354
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4, 06.20GMeid{n maamme - V}rt land:
+OL,5,      GPohjanmaa ja H{meBAC>353
+OL,6, 06.50GPikku Kakkonen
+OL,7, 06.51GNimip{iv{onnittelu: 23.12.
+OL,8, 06.53GHau Hau, Piip ja VeliG(S)ETC>353
+OL,9, 07.04GPikku Kakkonen
+OL,10, 07.05GArvaa kuinka paljon sinua
+OL,11,      GrakastanG(S)ETC>353
+OL,12, 07.16GPetran poppooG(S)ETC>353
+OL,13, 07.28GPikku Kakkonen
+OL,14, 07.28GMira ja ViksuG(S)ETBAC>353
+OL,15, 07.35GKaisa ja OlliG(S)ETFAC>353
+OL,16, 07.42GPikku Kakkonen
+OL,17, 07.44GOktonautitG(S)ETC>353
+OL,18, 08.06GNimip{iv{onnittelu: 23.12.
+OL,19, 08.07GPikku Kakkonen
+OL,20, 08.09GJoulukalenteri: J{{t{v{ seikkailu
+OL,21,      G(S)ETC>353
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]         G]                    DD 2/3
+OL,2,D]GTV2     G]D    Keskiviikko 23.12.
+OL,3,T#########^W############################
+OL,4, 08.20GExtreme-futiskikatG(S)ETBAC>353
+OL,5, 08.22GEllun kamutG(S)ETC>353
+OL,6, 08.34GN{in meill{G(S)ETC>353
+OL,7, 08.45GSupernormaaliaG(7)ETBA
+OL,8, 09.07GKorvatunturin joululomaG(S)ETBA
+OL,9,      C>353
+OL,10, 09.31GJoulukirjeG(S)ETC>353
+OL,11, 10.00GSuomiLOVEETBAC>353
+OL,12, 11.15GSeitsem{s taivasETBAC>353
+OL,13, 12.05GVintage-valtakuntaETBAC>353
+OL,14, 12.35GOsta, tuunaa ja myyBAC>353
+OL,15, 13.05GEr{tulillaETBAC>353
+OL,16, 13.35GTanskalaisen maajussin jouluBA
+OL,17,      C>353
+OL,18, 14.35GTiett|m{n taipaleen takana -
+OL,19,      GjouluBAC>353
+OL,20, 15.35GMetsolatG(S)ETC>353
+OL,21, 16.30GSiskonpeti: JouluautoiluG(S)ET
+OL,22,      C>353
+OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+PN,30203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]         G]                    DD 3/3
+OL,2,D]GTV2     G]D    Keskiviikko 23.12.
+OL,3,T#########^W############################
+OL,4, 16.35GK{tev{n em{nn{n juhlatG(S)ETC>353
+OL,5, 17.00GPikku KakkonenETFA
+OL,6, 17.45GJoulukalenteri: J{{t{v{ seikkailu
+OL,7,      G(S)ETC>353
+OL,8, 18.00GSuomiLOVEETBAC>354
+OL,9, 19.15GEr{tulillaETFAC>354
+OL,10, 19.45GJoulukalenteri: J{{t{v{ seikkailu
+OL,11,      G(S)ETC>354
+OL,12, 20.00GPoliisiopiskelijatG(7)ETBAC>354
+OL,13, 20.30GLinnaG(7)ETBAC>354
+OL,14, 21.00GToive-elokuva: MummolaG(7)ETC>354
+OL,15,      C&357
+OL,16, 22.55GOuto historiaG(12)ETBAC>354
+OL,17, 23.45GR{j{hdysherkk{G(12)ETBAC>354
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,D]G    TV-ohjelmien hakemisto s.G300

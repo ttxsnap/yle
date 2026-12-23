@@ -1,11 +1,228 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ti 22.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.58 Er{tulillaET
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land:
+OL,5,BPohjanmaa ja H{me
+OL,6,G4/10. Pohjanmaan ja H{meen upeat
+OL,7,Gmaisemat lintuperspektiivist{ k{sin
+OL,8,Gkes{ll{ ja talvella. Jaksossa matkataan
+OL,9,Gpitkin Pohjanmaan lakeuksia H{meen
+OL,10,Gsyd{meen Tampereelle. Suomalainen slow-
+OL,11,Gtv-ohjelmasarja. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 6.53 Hau Hau, Piip ja VeliB(S)ET
+OL,14,GKer{ilyseikkailu. Ker{t{{n kokoelmia.
+OL,15,GMist{ kaikesta voi tehd{ kokoelman ja
+OL,16,Gmiten niit{ ker{t{{n? Lokillakin on oma
+OL,17,Gkokoelma.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.05 Arvaa kuinka paljon sinua
+OL,5,BrakastanB(S)ET
+OL,6,GKausi 2. Nyyttikestit. Niityn el{imet
+OL,7,Gj{rjest{v{t nyyttikestit. Pikku Pupu ja
+OL,8,GPikku Hiiri ryhtyv{t etsim{{n kesteille
+OL,9,Gpaikkaa, josta Pikku P|ll| on kertonut.
+OL,10,GMutta mist{ l|ytyisi P|ll|n kuvailemaa
+OL,11,Gv{rik{st{ v{lkett{?
+OL,12,A---------------------------------------
+OL,13,BKlo 7.16 Petran poppooB(S)ET
+OL,14,GV{st{r{kkil{n joulu. Petran poppoon
+OL,15,Gpit{isi antaa lahja joulupukille, mutta
+OL,16,Gmink{lainen seikkailu siit{
+OL,17,Gkehkeytyyk{{n?
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.28 Mira ja ViksuB(S)ET
+OL,5,GMikroaaltouuni. Uuni rikkoutuu, ja {iti
+OL,6,Gehdottaa ruoanlaittoa
+OL,7,Gmikroaaltouunilla. Voiko sill{ tehd{
+OL,8,Gmuutakin kuin l{mmitt{{ valmiita
+OL,9,Gannoksia?
+OL,10,A---------------------------------------
+OL,11,BKlo 7.35 Kaisa ja OlliB(S)ET
+OL,12,GMist{ lumi on tehty? Kaisa ja Olli
+OL,13,Griemastuvat, kun maa on aamulla lumen
+OL,14,Gpeitossa. Lumi on kylm{{ ja siin{ on
+OL,15,Ghauska leikki{, mutta mist{ se oikein
+OL,16,Gon tehty?
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.44 OktonautitB(S)ET
+OL,5,GKausi 1. Oktonautit ja
+OL,6,Galbiinoryh{valas. Oktonautit tapaavat
+OL,7,Ghyvin harvinaisen albiinoryh{valaan. /
+OL,8,GOktonautit ja j{ttil{iskalmari.
+OL,9,GKapteeni Valkosen ja Kwaziin kimppuun
+OL,10,Ghy|kk{{ salaper{inen olento.
+OL,11,A---------------------------------------
+OL,12,BKlo 8.09 Joulukalenteri: J{{t{v{
+OL,13,BseikkailuB(S)ET
+OL,14,G23/24. Lahjoista suurin. Joulupukki
+OL,15,Gjakaa lahjat tontuille, jotka saattavat
+OL,16,Gyhdess{ loppuun sen, mik{ j{i kesken
+OL,17,Gkauan sitten. Kuvailutulkattu. (U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.20 Extreme-futiskikatB(S)ET
+OL,5,GLILA. Nappaavatko futiskikat?
+OL,6,GTsekatkaa! Joukkue on Del Toro, ja
+OL,7,Gt{ll{ kertaa kikkailuvuorossa on
+OL,8,GIncudine.
+OL,9,A---------------------------------------
+OL,10,BKlo 8.22 Ellun kamutB(S)ET
+OL,11,GKaahailijakala. Ritu pyyt{{ apua Ellun
+OL,12,Gkamuilta, koska Reetu on mieli maassa
+OL,13,Gmurehtiessaan tyls{{ el{m{{ns{. Ellu
+OL,14,Gkeksii, ett{ Reetua voisi pirist{{
+OL,15,Gajelu kauko-ohjattavalla autolla.
+OL,16,K
+OL,17,A---------------------------------------
+OL,18,BKlo 8.34 N{in meill{B(S)ET
+OL,19,GSuosikkisisko. Lilli haluaisi leikki{
+OL,20,GLaran kanssa koko ajan, mutta pian Lara
+OL,21,Gv{syy lempisiskon rooliin.
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.07 Korvatunturin joululomaB(S)ET
+OL,5,GKun lahjat on jaettu ja tonttujen
+OL,6,Gansaittu loma alkaa, ei Ahkera Artturi
+OL,7,Gosaakaan p{{st{{ irti askareistaan.
+OL,8,GPikkutonttu Myry koirineen ottaa
+OL,9,Gteht{v{kseen varmistaa, ett{ Artturikin
+OL,10,Gmalttaa lomailla. L{mminhenkinen ja
+OL,11,Ghumoristinen tarina perustuu Mauri
+OL,12,GKunnaksen rakastettuun kirjaan
+OL,13,GJoulupukin joululoma. Kunnaksen runsas
+OL,14,Gja yksityiskohtainen maailma her{{
+OL,15,Gt{ss{ 3D-animaatiossa eloon tavalla,
+OL,16,Gjoka puhuttelee niin lapsia kuin
+OL,17,Gaikuisia, sek{ tuo hymyn huulille ja
+OL,18,Gmuistuttaa joulun todellisesta hengest{
+OL,19,G- yhdess{olosta ja toisten
+OL,20,Gymm{rt{misest{. (2025) Kuvailutulkattu.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.31 JoulukirjeB(S)ET
+OL,5,GL{mminhenkinen ja koskettava tarina
+OL,6,Gkahdeksanvuotiaan Henrin yrityksest{
+OL,7,Gpirist{{ yksin{isen naapurin joulua,
+OL,8,Gvaikka t{m{ ei halua kuullakaan joulun
+OL,9,Gjuhlistamisesta.
+OL,10,A---------------------------------------
+OL,11,BKlo 10.00 SuomiLOVEET
+OL,12,GKausi 7, jakso 4/5. Elastinen valtaa
+OL,13,GSuomiLOVEn lavan yhdess{ yst{viens{
+OL,14,Gkanssa. Mukana mm. Egotrippi ja
+OL,15,GTehosekoitin. (U)
+OL,16,A---------------------------------------
+OL,17,BKlo 11.15 Seitsem{s taivasET
+OL,18,GPakene viel{ kun voit! Vieraana
+OL,19,Gnarsistien uhrien asianajaja Markku
+OL,20,GSalo. (2011)(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35308
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.05 Vintage-valtakuntaET
+OL,5,GK3, 2/10 Pienikasvuisten autojen
+OL,6,Gkokoontumisajot. Mike ja Tomppa
+OL,7,Gvierailevat vanhan liiton ker{ilij{n
+OL,8,Gtavarataivaassa. Vkihengat tuovat
+OL,9,Gtavaraa myyntiin ja k{{pi|autojen
+OL,10,Gkokoontumisajot t{ytt{v{t pihapiirin.
+OL,11,G(2020)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 12.35 Osta, tuunaa ja myy
+OL,14,G8/8: Koripallokori.
+OL,15,GHuonekalusuunnittelija Linette ja
+OL,16,Gsomevaikuttaja Sofie tapaavat taas
+OL,17,Gkirpputorilla. Onnistuuko Linette
+OL,18,Gmuuttamaan rautaromun kalliiksi
+OL,19,Gdesigniksi, ja saako Sofie puisen
+OL,20,Gkoripallokorin myydyksi? (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35309
+SC,0009
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.05 Er{tulillaET
 OL,5,GHirvestyst{ Helvetin {{rell{.
 OL,6,GHirvijahti, peijaiset ja kaikki siihen
 OL,7,Gliittyv{ ovat edelleen t{rke{ osa
@@ -25,6 +242,111 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35310
+SC,0010
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.35 Tanskalaisen maajussin joulu
+OL,5,GJouluvalmistelut ovat j{lleen hyv{ss{
+OL,6,Gvauhdissa tanskalaisen maajussin
+OL,7,Gtilalla. Frank nikkaroi joululahjoja,
+OL,8,Gja Johan ja Alma auttavat toisiaan
+OL,9,Gjoulukuusen jalan kanssa. Theresa ja
+OL,10,GFrank valmistavat my|s
+OL,11,Gruusunmarjalik||ri{. Viimeksi lik||ri
+OL,12,Gei ihan onnistunut, joten t{ll{ kertaa
+OL,13,Ghe noudattavat ohjetta tarkalleen. (U)
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35311
+SC,0011
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.35 Tiett|m{n taipaleen takana -
+OL,5,Bjoulu
+OL,6,GTor Evert Johansen on l{hes mahdottoman
+OL,7,Ghaasteen edess{. Vanha maatila on ollut
+OL,8,Gautiona vuosikymmeni{, ja sit{ pidet{{n
+OL,9,Gasumiskelvottomana. T{nne Tor aikoo
+OL,10,Gkuitenkin rakentaa tulevaisuutensa.
+OL,11,GEnsimm{inen tavoite on saada jouluksi
+OL,12,Gl{mmin ja hiiret|n tila. Sen
+OL,13,Gsaavuttaminen ei ole kuitenkaan ihan
+OL,14,Ghelppoa. (U)
+OL,15,A---------------------------------------
+OL,16,BKlo 15.35 MetsolatB(S)ET
+OL,17,GAnnikki ja Antti muistelevat
+OL,18,Glapsuutensa ja nuoruutensa jouluja kun
+OL,19,Gkoko Metsolan perhe viett{{ joulua
+OL,20,GLepp{vaarassa. (1993)(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35312
+SC,0012
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G12/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.30 Siskonpeti: JouluautoiluB(S)
+OL,5,ET
+OL,6,GOn sangen korkeat kierrokset, kun
+OL,7,Gjouluun tunti on aikaa. (U).
+OL,8,A---------------------------------------
+OL,9,BKlo 16.35 K{tev{n em{nn{n juhlatB(S)ET
+OL,10,GJoulu aiheuttaa suurimman stressin,
+OL,11,Gsill{ joulu ei tule istumalla ja
+OL,12,Gkimalleliima on kallista. Kokonaisuus
+OL,13,Gratkaisee. (U)
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35313
+SC,0013
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G13/13
+OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.45 Joulukalenteri: J{{t{v{
+OL,5,BseikkailuB(S)ET
+OL,6,G23/24. Lahjoista suurin. Joulupukki
+OL,7,Gjakaa lahjat tontuille, jotka saattavat
+OL,8,Gyhdess{ loppuun sen, mik{ j{i kesken
+OL,9,Gkauan sitten. Kuvailutulkattu. (U)
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354

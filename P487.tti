@@ -3,63 +3,63 @@ PN,48701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 1/12
-OL,2,FKertoimet 23.46, vaihto 51 E
+OL,1,D]G         P[IV[N TRIO 1         G 1/6
+OL,2,FKertoimet 05.46, vaihto 57 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Olympiakos - A.E.K.
 OL,5,B2.Ayr U - GreenockMorton
 OL,6,B3.Arbroath - Inverness CT
 OL,7,K
 OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1.    8 2/X     7 2/1     2 1/X  27.89
-OL,10,G 2.    5 X/X     1 1/1     5 X/X  39.04
-OL,11,G 3.    1 1/1     1 1/1     6 X/2  48.80
-OL,12,F 4.    1 1/1     1 1/1     9 2/2  48.80
-OL,13,G 5.    4 X/1     1 1/1     6 X/2  48.80
-OL,14,G 6.    4 X/1     4 X/1     6 X/2  48.80
-OL,15,G 7.    1 1/1     1 1/1     1 1/1  65.07
-OL,16,F 8.    1 1/1     1 1/1     8 2/X  65.07
-OL,17,G 9.    1 1/1     4 X/1     6 X/2  65.07
-OL,18,G10.    1 1/1     9 2/2     1 1/1  65.07
-OL,19,G11.    4 X/1     4 X/1     4 X/1  65.07
-OL,20,F12.    9 2/2     1 1/1     1 1/1  65.07
-OL,21,G13.    1 1/1     1 1/1     3 1/2  97.60
-OL,22,G14.    1 1/1     1 1/1     4 X/1  97.60
+OL,9,G 1.    1 1/1     1 1/1     9 2/2  15.65
+OL,10,G 2.    9 2/2     1 1/1     9 2/2  16.85
+OL,11,G 3.    8 2/X     7 2/1     2 1/X  31.30
+OL,12,F 4.    5 X/X     1 1/1     5 X/X  43.81
+OL,13,G 5.    1 1/1     1 1/1     6 X/2  54.77
+OL,14,G 6.    4 X/1     1 1/1     6 X/2  54.77
+OL,15,G 7.    4 X/1     4 X/1     6 X/2  54.77
+OL,16,F 8.    1 1/1     1 1/1     1 1/1  73.02
+OL,17,G 9.    1 1/1     1 1/1     8 2/X  73.02
+OL,18,G10.    1 1/1     4 X/1     6 X/2  73.02
+OL,19,G11.    1 1/1     9 2/2     1 1/1  73.02
+OL,20,F12.    4 X/1     4 X/1     4 X/1  73.02
+OL,21,G13.    9 2/2     1 1/1     1 1/1  73.02
+OL,22,G14.    1 1/1     1 1/1     3 1/2 109.53
 OL,23,BPeliaika p{{ttyy ke 23.12. klo 20.00
 OL,26,@jDN\Ok
 PN,48702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 2/12
+OL,1,D]G         P[IV[N TRIO 1         G 2/6
 OL,2,K
-OL,3,G15.    1 1/1     2 1/X     4 X/1  97.60
-OL,4,F16.    1 1/1     4 X/1     1 1/1  97.60
-OL,5,G17.    1 1/1     4 X/1     3 1/2  97.60
-OL,6,G18.    1 1/1     4 X/1     4 X/1  97.60
-OL,7,G19.    1 1/1     4 X/1     9 2/2  97.60
-OL,8,F20.    1 1/1     6 X/2     4 X/1  97.60
-OL,9,G21.    1 1/1     7 2/1     3 1/2  97.60
-OL,10,G22.    1 1/1     7 2/1     6 X/2  97.60
-OL,11,G23.    2 1/X     1 1/1     3 1/2  97.60
-OL,12,F24.    2 1/X     1 1/1     6 X/2  97.60
-OL,13,G25.    2 1/X     1 1/1     8 2/X  97.60
-OL,14,G26.    2 1/X     2 1/X     3 1/2  97.60
-OL,15,G27.    2 1/X     2 1/X     6 X/2  97.60
-OL,16,F28.    2 1/X     2 1/X     8 2/X  97.60
-OL,17,G29.    2 1/X     7 2/1     3 1/2  97.60
-OL,18,G30.    2 1/X     7 2/1     6 X/2  97.60
-OL,19,G31.    2 1/X     7 2/1     8 2/X  97.60
-OL,20,F32.    3 1/2     2 1/X     6 X/2  97.60
-OL,21,G33.    4 X/1     1 1/1     3 1/2  97.60
-OL,22,G34.    4 X/1     1 1/1     4 X/1  97.60
+OL,3,G15.    1 1/1     1 1/1     4 X/1 109.53
+OL,4,F16.    1 1/1     2 1/X     4 X/1 109.53
+OL,5,G17.    1 1/1     4 X/1     1 1/1 109.53
+OL,6,G18.    1 1/1     4 X/1     3 1/2 109.53
+OL,7,G19.    1 1/1     4 X/1     4 X/1 109.53
+OL,8,F20.    1 1/1     4 X/1     9 2/2 109.53
+OL,9,G21.    1 1/1     6 X/2     4 X/1 109.53
+OL,10,G22.    1 1/1     6 X/2     6 X/2 109.53
+OL,11,G23.    1 1/1     7 2/1     3 1/2 109.53
+OL,12,F24.    1 1/1     7 2/1     6 X/2 109.53
+OL,13,G25.    2 1/X     1 1/1     3 1/2 109.53
+OL,14,G26.    2 1/X     1 1/1     6 X/2 109.53
+OL,15,G27.    2 1/X     1 1/1     8 2/X 109.53
+OL,16,F28.    2 1/X     2 1/X     3 1/2 109.53
+OL,17,G29.    2 1/X     2 1/X     6 X/2 109.53
+OL,18,G30.    2 1/X     2 1/X     8 2/X 109.53
+OL,19,G31.    2 1/X     6 X/2     2 1/X 109.53
+OL,20,F32.    2 1/X     7 2/1     3 1/2 109.53
+OL,21,G33.    2 1/X     7 2/1     6 X/2 109.53
+OL,22,G34.    2 1/X     7 2/1     8 2/X 109.53
 OL,23,K
 PN,48703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 3/12
-OL,2,FKertoimet 23.46, vaihto 1028 E
+OL,1,D]G         P[IV[N TRIO 1         G 3/6
+OL,2,FKertoimet 05.46, vaihto 1028 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Chelsea - Aston Villa
 OL,5,B2.Athletic - Betis
@@ -86,7 +86,7 @@ PN,48704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 4/12
+OL,1,D]G         P[IV[N TRIO 1         G 4/6
 OL,2,K
 OL,3,G15.    5 X/X     4 X/1     9 2/2  76.10
 OL,4,F16.    5 X/X     4 X/1     7 2/1  77.60
@@ -113,8 +113,8 @@ PN,48705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 5/12
-OL,2,FKertoimet 23.46, vaihto 944 E
+OL,1,D]G         P[IV[N TRIO 2         G 5/6
+OL,2,FKertoimet 05.46, vaihto 944 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Inter - Lazio
 OL,5,B2.Barnet - Leicester
@@ -141,7 +141,7 @@ PN,48706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 6/12
+OL,1,D]G         P[IV[N TRIO 2         G 6/6
 OL,2,K
 OL,3,G15.    1 1/1     6 X/2     4 X/1  80.73
 OL,4,F16.    6 X/2     9 2/2     1 1/1  80.73
@@ -163,169 +163,4 @@ OL,19,G31.    4 X/1     5 X/X     1 1/1 139.73
 OL,20,F32.    4 X/1     6 X/2     5 X/X 139.73
 OL,21,G33.    6 X/2     9 2/2     4 X/1 139.73
 OL,22,G34.    2 1/X     9 2/2     1 1/1 142.47
-OL,23,K
-PN,48707
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 7/12
-OL,2,FKertoimet 23.46, vaihto 1052 E
-OL,3,BOtteluiden maalim{{r{t        Osal. 477
-OL,4,B1.Detroit - Toronto
-OL,5,B2.Dallas - Calgary
-OL,6,B3.Anaheim - Vegas
-OL,7,K
-OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1. 4 4 maal  6 6 maal  4 4 maal  47.63
-OL,10,G 2. 5 5 maal  4 4 maal  7 7 maal  69.80
-OL,11,G 3. 6 6 maal  6 6 maal  6 6 maal  73.61
-OL,12,F 4. 5 5 maal  5 5 maal  5 5 maal  77.12
-OL,13,G 5. 6 6 maal  5 5 maal  8 8 maal  81.79
-OL,14,G 6. 5 5 maal  6 6 maal  5 5 maal  89.97
-OL,15,G 7. 6 6 maal  5 5 maal  6 6 maal  89.97
-OL,16,F 8. 5 5 maal  6 6 maal  6 6 maal  90.98
-OL,17,G 9. 6 6 maal  7 7 maal  7 7 maal  92.02
-OL,18,G10. 4 4 maal  4 4 maal  4 4 maal  95.26
-OL,19,G11. 5 5 maal  7 7 maal  7 7 maal  99.97
-OL,20,F12. 5 5 maal  5 5 maal  6 6 maal 103.81
-OL,21,G13. 6 6 maal  7 7 maal  6 6 maal 105.16
-OL,22,G14. 6 6 maal  6 6 maal  7 7 maal 107.96
-OL,23,BPeliaika p{{ttyy ke 23.12. klo 02.00
-OL,26,@jDO^Ok
-PN,48708
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 8/12
-OL,2,K
-OL,3,G15. 4 4 maal  5 5 maal  4 4 maal 112.46
-OL,4,F16. 5 5 maal  6 6 maal  7 7 maal 120.86
-OL,5,G17. 4 4 maal  5 5 maal  6 6 maal 126.52
-OL,6,G18. 6 6 maal  6 6 maal  5 5 maal 132.74
-OL,7,G19. 7 7 maal  6 6 maal  7 7 maal 132.74
-OL,8,F20. 7 7 maal  7 7 maal  7 7 maal 137.24
-OL,9,G21. 5 5 maal  7 7 maal  5 5 maal 142.06
-OL,10,G22. 5 5 maal  7 7 maal  6 6 maal 147.22
-OL,11,G23. 5 5 maal  8 8 maal  6 6 maal 147.22
-OL,12,F24. 6 6 maal  7 7 maal  5 5 maal 147.22
-OL,13,G25. 7 7 maal  8 8 maal  7 7 maal 147.22
-OL,14,G26. 6 6 maal  4 4 maal  7 7 maal 149.95
-OL,15,G27. 4 4 maal  5 5 maal  7 7 maal 158.77
-OL,16,F28. 7 7 maal  6 6 maal  6 6 maal 161.95
-OL,17,G29. 8 8 maal  8 8 maal  8 8 maal 161.95
-OL,18,G30. 4 4 maal  6 6 maal  6 6 maal 165.25
-OL,19,G31. 4 4 maal  5 5 maal  5 5 maal 168.69
-OL,20,F32. 6 6 maal  5 5 maal  7 7 maal 172.28
-OL,21,G33. 6 6 maal  7 7 maal  8 8 maal 172.28
-OL,22,G34. 6 6 maal  8 8 maal  7 7 maal 172.28
-OL,23,K
-PN,48709
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G 9/12
-OL,2,FKertoimet 23.46, vaihto 1211 E
-OL,3,BOtteluiden maalim{{r{t        Osal. 477
-OL,4,B1.TPS - K{rp{t
-OL,5,B2.Sport - Tappara
-OL,6,B3.Toronto - Washington
-OL,7,K
-OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1. 5 5 maal  4 4 maal  7 7 maal  55.49
-OL,10,G 2. 4 4 maal  6 6 maal  4 4 maal  62.98
-OL,11,G 3. 6 6 maal  6 6 maal  6 6 maal  66.58
-OL,12,F 4. 5 5 maal  5 5 maal  5 5 maal  79.00
-OL,13,G 5. 5 5 maal  6 6 maal  5 5 maal 100.23
-OL,14,G 6. 4 4 maal  5 5 maal  6 6 maal 101.32
-OL,15,G 7. 5 5 maal  6 6 maal  7 7 maal 103.57
-OL,16,F 8. 6 6 maal  5 5 maal  6 6 maal 103.57
-OL,17,G 9. 5 5 maal  5 5 maal  6 6 maal 107.15
-OL,18,G10. 5 5 maal  5 5 maal  7 7 maal 107.15
-OL,19,G11. 5 5 maal  6 6 maal  6 6 maal 107.15
-OL,20,F12. 6 6 maal  6 6 maal  7 7 maal 110.97
-OL,21,G13. 4 4 maal  6 6 maal  7 7 maal 116.52
-OL,22,G14. 6 6 maal  6 6 maal  5 5 maal 119.51
-OL,23,C            KOHDE SULJETTU
-OL,26,@jDO^Ok
-PN,48710
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G10/12
-OL,2,K
-OL,3,G15. 5 5 maal  3 3 maal  5 5 maal 122.65
-OL,4,F16. 4 4 maal  5 5 maal  7 7 maal 124.29
-OL,5,G17. 6 6 maal  7 7 maal  8 8 maal 124.29
-OL,6,G18. 5 5 maal  5 5 maal  8 8 maal 129.47
-OL,7,G19. 6 6 maal  4 4 maal  7 7 maal 129.47
-OL,8,F20. 4 4 maal  4 4 maal  7 7 maal 131.29
-OL,9,G21. 4 4 maal  5 5 maal  5 5 maal 133.17
-OL,10,G22. 6 6 maal  5 5 maal  7 7 maal 139.13
-OL,11,G23. 7 7 maal  6 6 maal  8 8 maal 139.13
-OL,12,F24. 4 4 maal  4 4 maal  6 6 maal 141.24
-OL,13,G25. 4 4 maal  4 4 maal  4 4 maal 143.41
-OL,14,G26. 6 6 maal  6 6 maal  8 8 maal 143.41
-OL,15,G27. 6 6 maal  5 5 maal  8 8 maal 145.65
-OL,16,F28. 4 4 maal  4 4 maal  5 5 maal 147.96
-OL,17,G29. 4 4 maal  6 6 maal  5 5 maal 147.96
-OL,18,G30. 4 4 maal  7 7 maal  5 5 maal 147.96
-OL,19,G31. 5 5 maal  5 5 maal  4 4 maal 150.35
-OL,20,F32. 6 6 maal  5 5 maal  5 5 maal 150.35
-OL,21,G33. 5 5 maal  4 4 maal  5 5 maal 152.81
-OL,22,G34. 6 6 maal  4 4 maal  5 5 maal 152.81
-OL,23,K
-PN,48711
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 7         G11/12
-OL,2,FKertoimet 23.46, vaihto 682 E
-OL,3,BOtteluiden maalim{{r{t        Osal. 477
-OL,4,B1.Winnipeg - Dallas
-OL,5,B2.Edmonton - Anaheim
-OL,6,B3.Colorado - Seattle
-OL,7,K
-OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1. 6 6 maal  6 6 maal  6 6 maal  57.07
-OL,10,G 2. 4 4 maal  6 6 maal  4 4 maal  66.46
-OL,11,G 3. 5 5 maal  4 4 maal  5 5 maal  72.93
-OL,12,F 4. 8 8 maal  8 8 maal  8 8 maal  76.10
-OL,13,G 5. 5 5 maal  6 6 maal  5 5 maal  80.78
-OL,14,G 6. 8 8 maal  6 6 maal  6 6 maal  84.69
-OL,15,G 7. 6 6 maal  6 6 maal  5 5 maal  88.99
-OL,16,F 8. 6 6 maal  5 5 maal  6 6 maal  90.53
-OL,17,G 9. 4 4 maal  8 8 maal  8 8 maal  95.47
-OL,18,G10. 6 6 maal  7 7 maal  8 8 maal 105.01
-OL,19,G11. 7 7 maal  6 6 maal  5 5 maal 105.01
-OL,20,F12. 5 5 maal  5 5 maal  5 5 maal 109.39
-OL,21,G13. 6 6 maal  7 7 maal  6 6 maal 109.39
-OL,22,G14. 7 7 maal  7 7 maal  7 7 maal 114.14
-OL,23,C            KOHDE SULJETTU
-OL,26,@jdN]Ok
-PN,48712
-SC,0012
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 7         G12/12
-OL,2,K
-OL,3,G15. 6 6 maal  6 6 maal  4 4 maal 116.68
-OL,4,F16. 6 6 maal  5 5 maal  8 8 maal 122.11
-OL,5,G17. 5 5 maal  8 8 maal  6 6 maal 125.02
-OL,6,G18. 7 7 maal  6 6 maal  7 7 maal 125.02
-OL,7,G19. 5 5 maal  6 6 maal  6 6 maal 128.06
-OL,8,F20. 5 5 maal  7 7 maal  5 5 maal 128.06
-OL,9,G21. 6 6 maal  7 7 maal  5 5 maal 128.06
-OL,10,G22. 5 5 maal  6 6 maal  7 7 maal 131.27
-OL,11,G23. 4 4 maal  4 4 maal  4 4 maal 134.63
-OL,12,F24. 6 6 maal  5 5 maal  5 5 maal 134.63
-OL,13,G25. 6 6 maal  6 6 maal  7 7 maal 138.17
-OL,14,G26. 6 6 maal  8 8 maal  6 6 maal 138.17
-OL,15,G27. 6 6 maal  8 8 maal  7 7 maal 138.17
-OL,16,F28. 6 6 maal  4 4 maal  7 7 maal 141.91
-OL,17,G29. 7 7 maal  8 8 maal  7 7 maal 141.91
-OL,18,G30. 6 6 maal  7 7 maal  7 7 maal 145.85
-OL,19,G31. 4 4 maal  5 5 maal  6 6 maal 159.11
-OL,20,F32. 6 6 maal  6 6 maal  8 8 maal 159.11
-OL,21,G33. 7 7 maal  7 7 maal  6 6 maal 164.08
-OL,22,G34. 6 6 maal  5 5 maal  4 4 maal 169.38
 OL,23,K

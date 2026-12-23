@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,30600
+PN,30601
 SC,0000
 PS,8140
+CT,8,T
 OL,1,C]         D]                   F   1/1
 OL,2,C]DAva     D]F    Tiistai 22.12.
 OL,3,S#########^T############################
@@ -28,3 +29,57 @@ OL,23,C]    DTV-ohjelmien hakemisto s.D300
 OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30602
+SC,0001
+PS,8140
+CT,8,T
+OL,1,C]         D]                   F G 1/2
+OL,2,C]DAva     D]F    Keskiviikko 23.12.
+OL,3,S#########^T############################
+OL,4,G06.00GMTV Uutiset Live
+OL,5,G06.45GIholla
+OL,6,G07.10GLemmen viem{{
+OL,7,G08.05GDaydreamer
+OL,8,G09.00GJulkkisten tietotoimisto
+OL,9,G09.20GUnelma-asunto auringon alta
+OL,10,G10.20GEmmerdale
+OL,11,G10.50GOnnela
+OL,12,G11.15GKotoisa
+OL,13,G12.05GSuomalainen menestysresepti
+OL,14,G13.00GMasterChef Suomi
+OL,15,G14.00GUnelma-asunto auringon alta
+OL,16,G14.55GKoko Suomi leipoo
+OL,17,G16.00GLemmen viem{{
+OL,18,G17.10GElokuva: Kirje jouluksi
+OL,19,G19.00GUnelma-asunto auringon alta
+OL,20,G20.00GThe Revenge Club
+OL,21,G21.00GBachelor Suomi
+OL,22,G21.55GMasked Singer Suomi
+OL,23,C]    DTV-ohjelmien hakemisto s.D300
+PN,30603
+SC,0002
+PS,8140
+CT,8,T
+OL,1,C]         D]                   F G 2/2
+OL,2,C]DAva     D]F    Keskiviikko 23.12.
+OL,3,S#########^T############################
+OL,4,G21.00GBachelor Suomi
+OL,5,G21.55GMasked Singer Suomi
+OL,6,G23.15GSiskoni on noita
+OL,7,G00.05GMurha paratiisissa
+OL,8,G00.55GBachelor Suomi
+OL,9,G01.45GThe Revenge Club
+OL,10,G02.30GDaydreamer
+OL,11,G03.20GIholla
+OL,12,G03.40GMTV Uutiset Live
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]    DTV-ohjelmien hakemisto s.D300

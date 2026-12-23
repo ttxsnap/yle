@@ -6,24 +6,24 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Tiistai 22.12.
 OL,3,S#######################################
-OL,4, 21.56GUudet levytC>346
-OL,5, 22.51GKulttuurikokemusC>346
-OL,6, 22.55GRadio 1 soiC>346
-OL,7, 23.40GY|klassinen
-OL,8,K
-OL,9,     B  Keskiviikko 23.12.B
-OL,10, 06.30GHartaita s{veli{
-OL,11, 06.50GAamuhartaus
-OL,12, 07.00GYle Uutiset ja s{{
-OL,13, 07.06GAamusoitto
-OL,14, 08.00GYle Uutiset ja s{{
-OL,15, 08.07GRadio 1:n aamu
-OL,16, 09.00GYle Uutiset
-OL,17, 09.04GMuistojen bulevardi
-OL,18, 10.00GHavaintoja muutoksesta: Joulun
-OL,19,      Gmakuja, tonttuja ja taikaa
-OL,20, 10.50GYksi on hyv{{ seuraa
-OL,21, 11.00GKlassinen kattaus
+OL,4, 23.40GY|klassinen
+OL,5,K
+OL,6,     B  Keskiviikko 23.12.B
+OL,7, 06.30GHartaita s{veli{C>345
+OL,8, 06.50GAamuhartausC>345
+OL,9, 07.00GYle Uutiset ja s{{
+OL,10, 07.06GAamusoittoC>345
+OL,11, 08.00GYle Uutiset ja s{{
+OL,12, 08.07GRadio 1:n aamu
+OL,13, 09.00GYle Uutiset
+OL,14, 09.04GMuistojen bulevardiC>345
+OL,15, 10.00GHavaintoja muutoksesta: Joulun
+OL,16,      Gmakuja, tonttuja ja taikaaC>345
+OL,17, 10.50GYksi on hyv{{ seuraa
+OL,18, 11.00GKlassinen kattausC>345
+OL,19, 11.57GP{iv{n mietelause ja Turun
+OL,20,      Gtuomiokirkon kello ly| 12C>345
+OL,21, 12.00GYle Uutiset ja s{{
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34002
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Keskiviikko 23.12.
 OL,3,S#######################################
-OL,4, 11.57GP{iv{n mietelause ja Turun
-OL,5,      Gtuomiokirkon kello ly| 12
-OL,6, 12.00GYle Uutiset ja s{{
-OL,7, 12.05G12 diktaattoria: Ugandan kauhu
-OL,8,      GMilton Obote
-OL,9, 12.35GMusiikkikamari
-OL,10, 13.00GTiedetrippi: K13J1 Jevonsin
-OL,11,      Gparadoksin vangit
-OL,12, 13.28GYksi on hyv{{ seuraa
-OL,13, 13.35GAitiovieras: Kirjailija, muusikko
-OL,14,      GJarkko Martikainen - hyv{st{
-OL,15,      Gel{m{st{
-OL,16, 14.00GMusiikkiaitio: Tuleppa joulu
-OL,17,      Gjongen kongen
-OL,18, 15.00GKulttuuriykk|nen: V{rien s{{delty
-OL,19,      Gmaailma
-OL,20, 16.00GYle Uutiset ja s{{
-OL,21, 16.07GFaunin iltap{iv{
-OL,22, 17.00GYle Uutiset ja s{{
+OL,4, 12.05G12 diktaattoria: Ugandan kauhu
+OL,5,      GMilton OboteC>345
+OL,6, 12.35GMusiikkikamariC>345
+OL,7, 13.00GTiedetrippi: K13J1 Jevonsin
+OL,8,      Gparadoksin vangitC>345
+OL,9, 13.28GYksi on hyv{{ seuraaC>345
+OL,10, 13.35GAitiovieras: Kirjailija, muusikko
+OL,11,      GJarkko Martikainen - hyv{st{
+OL,12,      Gel{m{st{C>345
+OL,13, 14.00GMusiikkiaitio: Tuleppa joulu
+OL,14,      Gjongen kongenC>345
+OL,15, 15.00GKulttuuriykk|nen: V{rien s{{delty
+OL,16,      GmaailmaC>346
+OL,17, 16.00GYle Uutiset ja s{{
+OL,18, 16.07GFaunin iltap{iv{C>346
+OL,19, 17.00GYle Uutiset ja s{{
+OL,20, 17.05GUutispodcast: Harry Potter on
+OL,21,      Gmiljardibisnes, josta tuli
+OL,22,      Gkulttuurisodan v{lineC>346
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34003
 SC,0003
@@ -60,53 +60,53 @@ CT,8,T
 OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Keskiviikko 23.12.
 OL,3,S#######################################
-OL,4, 17.05GUutispodcast: Harry Potter on
-OL,5,      Gmiljardibisnes, josta tuli
-OL,6,      Gkulttuurisodan v{line
-OL,7, 17.30GYksi on hyv{{ seuraa
-OL,8, 17.35GJazzklubi
-OL,9, 18.35GHartaita s{veli{
-OL,10, 18.50GIltahartaus
-OL,11, 19.00GYle Uutiset ja s{{
-OL,12, 19.02GJoululahjavalvojaiset Iiro
-OL,13,      GRantalan seurassa
-OL,14, 22.01GTiedeykk|nen: Lahjan psykologia -
-OL,15,      Gmiksi annamme lahjoja ja kuinka
-OL,16,      Gmokata se pahanp{iv{isesti
-OL,17, 22.51GAitiovieras: "Jouluruokaa tarjoo
-OL,18,      Gkunnon v{ki" - Aitiovieraana
-OL,19,      Gamanuenssi Laika Nevalainen
-OL,20,      GHotelli- ja ravintolamuseosta
-OL,21,K
-OL,22,K
+OL,4, 17.30GYksi on hyv{{ seuraa
+OL,5, 17.35GJazzklubiC>346
+OL,6, 18.35GHartaita s{veli{C>346
+OL,7, 18.50GIltahartausC>346
+OL,8, 19.00GYle Uutiset ja s{{
+OL,9, 19.02GJoululahjavalvojaiset Iiro
+OL,10,      GRantalan seurassaC>346
+OL,11, 22.01GTiedeykk|nen: Lahjan psykologia -
+OL,12,      Gmiksi annamme lahjoja ja kuinka
+OL,13,      Gmokata se pahanp{iv{isestiC>346
+OL,14, 22.51GAitiovieras: "Jouluruokaa tarjoo
+OL,15,      Gkunnon v{ki" - Aitiovieraana
+OL,16,      Gamanuenssi Laika Nevalainen
+OL,17,      GHotelli- ja ravintolamuseosta
+OL,18,      C>346
+OL,19, 23.20GUlkolinja-podcast: Saksan
+OL,20,      Gautoteolliosuudessa pel{t{{n
+OL,21,      GNokia-hetke{
+OL,22, 23.40GY|klassinen
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@vdSgOh
+OL,26,@sdSgOh
 PN,34004
 SC,0004
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 4/5
-OL,2,C]AYle Radio 1       Keskiviikko 23.12.
+OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
-OL,4, 23.20GUlkolinja-podcast: Saksan
-OL,5,      Gautoteolliosuudessa pel{t{{n
-OL,6,      GNokia-hetke{
-OL,7, 23.40GY|klassinen
-OL,8,K
-OL,9,     B  Torstai 24.12.B
-OL,10, 07.00GYle Uutiset ja s{{
-OL,11, 07.02GAamusoitto
-OL,12, 08.00GYle Uutiset ja s{{
-OL,13, 08.05GAamusoitto
-OL,14, 09.00GYle Uutiset
-OL,15, 09.04GMuistojen bulevardi
-OL,16, 10.00GMarko Gustafsson: K{{nnekohdissa
-OL,17,      GGita Kadambi
-OL,18, 10.53GYksi on hyv{{ seuraa
-OL,19, 11.00GJoulumusiikkia: Lapset ja nuoret
-OL,20,      Glaulavat
-OL,21, 11.50GYksi on hyv{{ seuraa
-OL,22, 11.55GSuomen Turku julistaa joulurauhan
+OL,4, 07.00GYle Uutiset ja s{{
+OL,5, 07.02GAamusoitto
+OL,6, 08.00GYle Uutiset ja s{{
+OL,7, 08.05GAamusoitto
+OL,8, 09.00GYle Uutiset
+OL,9, 09.04GMuistojen bulevardi
+OL,10, 10.00GMarko Gustafsson: K{{nnekohdissa
+OL,11,      GGita Kadambi
+OL,12, 10.53GYksi on hyv{{ seuraa
+OL,13, 11.00GJoulumusiikkia: Lapset ja nuoret
+OL,14,      Glaulavat
+OL,15, 11.25GAitiovieras: Keitti|mestari Kape
+OL,16,      GAihinen laskee kauhan k{dest{{n
+OL,17,      Gjouluna
+OL,18, 11.50GYksi on hyv{{ seuraa
+OL,19, 11.55GSuomen Turku julistaa joulurauhan
+OL,20, 12.10GJoulumusiikkia
+OL,21, 13.00GTaiteilijan joulusaarna:
+OL,22,      GSaarnaajana Atte Kilpinen
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34005
 SC,0005
@@ -115,23 +115,24 @@ CT,8,T
 OL,1,C]C                              AD 5/5
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
-OL,4, 12.10GJoulumusiikkia
-OL,5, 10.00GMarko Gustafsson: K{{nnekohdissa
-OL,6,      GGita KadambiFA
-OL,7, 10.53GYksi on hyv{{ seuraa
-OL,8, 11.00GJoulumusiikkia: Lapset ja nuoret
-OL,9,      GlaulavatFA
-OL,10, 11.25GAitiovieras: Keitti|mestari Kape
-OL,11,      GAihinen laskee kauhan k{dest{{n
-OL,12,      GjoulunaFA
-OL,13, 11.50GYksi on hyv{{ seuraa
-OL,14, 11.55GSuomen Turku julistaa joulurauhan
-OL,15, 12.10GJoulumusiikkiaFA
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4, 13.16GYksi on hyv{{ seuraa
+OL,5, 13.30GKamarikuoro V{rin{n Rauhaa-
+OL,6,      Gjoulukonsertti
+OL,7, 14.30GBarokin ajan joulumusiikkia
+OL,8, 15.00GJumalanpalvelus Tampereen
+OL,9,      GMessukyl{n kirkosta
+OL,10, 15.45GJoulumusiikkia: Joulu Ainolassa
+OL,11, 16.00GYle Uutiset ja s{{
+OL,12, 16.07GFaunin iltap{iv{
+OL,13, 17.00GYle Uutiset ja s{{
+OL,14, 17.05GTuuli Saksalan keidas: Keidas -
+OL,15,      GJoulukortteja Euroopasta
+OL,16, 17.55GYksi on hyv{{ seuraa
+OL,17, 18.00GJouluaaton ehtoopalvelus
+OL,18,      GProfeetta Elian kirkosta
+OL,19,      GHelsingist{
+OL,20, 18.45GTiernapojat
+OL,21, 19.00GYle Uutiset ja s{{
+OL,22, 21.00GHavaintoja muutoksesta: Joulun
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@vdReOh

@@ -3,55 +3,83 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/2
-OL,2,B]D    Fem  G]D   Tisdag 22.12.
+OL,1,B]DYle TeemaG]                    D 1/3
+OL,2,B]D    Fem  G]D   Onsdag 23.12.
 OL,3,R##########^W###########################
-OL,4, 22.40G\nskefilm: Rare ExportsG(12)C>776
-OL,5,K
-OL,6,     B  Onsdag 23.12.B
-OL,7, 00.00GNy film: UnderdogG(7)BAC>776
-OL,8, 07.55GBUU-klubbenETFA
-OL,9, 08.17GSn|dr|mmarG(7)ETBA
-OL,10, 08.31GLasseMajas detektivbyr} - Skuggor
-OL,11,      G|ver VallebyG(7)ET
-OL,12, 09.45GGranenG(7)BA
-OL,13, 10.00GDr|mresan
-OL,14, 11.00G[ntligen jul p} Str|ms|ETBA
-OL,15, 12.00GN|tkn{pparenBA
-OL,16, 13.40GCantores Minores - Jag dr|mde att
-OL,17,      Gjag sj|ngG(S)BA
-OL,18, 15.00GLa Promesa - hemligheternas
-OL,19,      Gherrg}rdG(7)BA
-OL,20, 16.00GMakari - Sicilianska
-OL,21,      GmordmysterierG(7)BA
-OL,22, 17.00GAir Horse OneG(S)BA
+OL,4, 07.55GBUU-klubbenETFA
+OL,5, 08.17GSn|dr|mmarG(7)ETBA
+OL,6, 08.31GLasseMajas detektivbyr} - Skuggor
+OL,7,      G|ver VallebyG(7)ETC>775
+OL,8, 09.45GGranenG(7)BAC>775
+OL,9, 10.00GDr|mresanC>775
+OL,10, 11.00G[ntligen jul p} Str|ms|ETBAC>775
+OL,11, 12.00GN|tkn{pparenBAC>775
+OL,12, 13.40GCantores Minores - Jag dr|mde att
+OL,13,      Gjag sj|ngG(S)BAC>775
+OL,14, 15.00GLa Promesa - hemligheternas
+OL,15,      Gherrg}rdG(7)BAC>775
+OL,16, 16.00GMakari - Sicilianska
+OL,17,      GmordmysterierG(7)BAC>775
+OL,18, 17.00GAir Horse OneG(S)BAC>775
+OL,19, 17.25GKan vi bara f} njutaETBAC>775
+OL,20, 17.51GStr|ms| julkalenderBAC>775
+OL,21, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,22, 18.00GBUU-klubbenETFA
 OL,23,B]D    A = Arenan    L{s mera s.775-776
-OL,26,@|DDHqp
+OL,26,@xDDHqp
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
+OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   Onsdag 23.12.
 OL,3,R##########^W###########################
-OL,4, 17.25GKan vi bara f} njutaETBA
-OL,5, 17.51GStr|ms| julkalenderFA
-OL,6, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,7, 18.00GBUU-klubbenETFA
-OL,8, 18.21GKl|sus julkalenderG(S)ETBA
-OL,9, 18.26GSandstrandenG(S)ETBA
-OL,10, 18.30GTidsresan 2G(12)ETFA
-OL,11, 19.00GLuciamorgon 2026ETBA
-OL,12, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,13, 19.46GResm}l ur Egenland: Historier och
-OL,14,      Gkonstiga ljud p} Karl|BA
-OL,15, 20.00GMakari - Sicilianska
-OL,16,      GmordmysterierG(12)BA
-OL,17, 21.00GFilm: The Grand Budapest Hotel
-OL,18,      G(12)FA
-OL,19, 22.36GSjung f|r mig Arja!BA
-OL,20,K
-OL,21,K
+OL,4, 18.21GKl|sus julkalenderG(S)ETBA
+OL,5, 18.26GSandstrandenG(S)ETBAC>776
+OL,6, 18.30GTidsresan 2G(12)ETFA
+OL,7, 19.00GLuciamorgon 2026ETBAC>776
+OL,8, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,9, 19.46GResm}l ur Egenland: Historier och
+OL,10,      Gkonstiga ljud p} Karl|BAC>776
+OL,11, 20.00GMakari - Sicilianska
+OL,12,      GmordmysterierG(12)BAC>776
+OL,13, 21.00GFilm: The Grand Budapest Hotel
+OL,14,      G(12)FAC>776
+OL,15, 22.36GSjung f|r mig Arja!BAC>776
+OL,16,K
+OL,17,     B  Torsdag 24.12.B
+OL,18, 08.03GBUU-klubbenETFA
+OL,19, 08.25GSn|dr|mmarG(S)ET
+OL,20, 08.40GFilm: Ploey - ett vinter{ventyr
+OL,21,      G(7)ETBA
 OL,22,K
 OL,23,B]D    NyheterD700
-OL,26,@wDDHqp
+OL,26,@sDDHqp
+PN,77403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 3/3
+OL,2,B]D    Fem  G]D   Torsdag 24.12.
+OL,3,R##########^W###########################
+OL,4, 10.00GGudstj{nst: De Vackraste
+OL,5,      GJuls}ngerna i Lapptr{sk kyrkaETFA
+OL,6, 10.55GNorge runtBA
+OL,7, 11.00G[ntligen jul p} Str|ms|ETBA
+OL,8, 12.00G\nskefilm: VagabondvalsenG(7)BA
+OL,9, 13.36G\nskefilm: S} tuktas en manG(S)BA
+OL,10, 15.00GLa Promesa - hemligheternas
+OL,11,      Gherrg}rdG(12)BA
+OL,12, 16.00GMakari - Sicilianska
+OL,13,      GmordmysterierG(12)BA
+OL,14, 17.00GVattnet tr|ttnar under sn|nG(7)BA
+OL,15, 17.05GDet b{sta fr}n Sodankyl{G(S)BA
+OL,16, 17.17GLevande arkiv: VuokattiBA
+OL,17, 17.25GS|ren Vesters tr{dg}rd -
+OL,18,      GJulst{mningBA
+OL,19, 17.53GStr|ms| julkalenderFA
+OL,20, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,21, 18.00GBUU-klubbenETFA
+OL,22, 18.20GKl|sus julkalenderG(S)ETBA
+OL,23,B]D    NyheterD700
+OL,26,@tDDHqpyDDHo|

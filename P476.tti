@@ -3,61 +3,34 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/5
+OL,1,D]G          P[IV[N VEDOT         G 1/4
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 01.58           sivuilla 480,481
-OL,5,G 5 NY Rangers - New Jersey, J{{kiekko
-OL,6,G 6 Tampa Bay - St.Louis, J{{kiekko
-OL,7,K
-OL,8,Fke klo 02.58
-OL,9,G 7 Dallas - Calgary, J{{kiekko
+OL,4,Fke klo 19.58           sivuilla 480,481
+OL,5,G 9 Olympiakos - A.E.K., Jalkapallo
+OL,6,K
+OL,7,Fke klo 20.43
+OL,8,G10 Lausanne - Ajoie, J{{kiekko
+OL,9,G12 Z~rich - Biel, J{{kiekko
 OL,10,K
-OL,11,Fke klo 05.28
-OL,12,G14 GS Warriors - DAL Mavericks, Koripal
-OL,13,K
-OL,14,Fke klo 19.58
-OL,15,G 9 Olympiakos - A.E.K., Jalkapallo
-OL,16,K
-OL,17,Fke klo 20.43
-OL,18,G10 Lausanne - Ajoie, J{{kiekko
-OL,19,G12 Z~rich - Biel, J{{kiekko
-OL,20,K
-OL,21,Fla klo 16.58
-OL,22,G 1 KalPa - HIFK, J{{kiekko
-OL,23,G 2 Jukurit - SaiPa, J{{kiekko
-PN,47602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/5
-OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 16.58           sivuilla 480,481
-OL,5,G 3 K-Espoo - Pelicans, J{{kiekko
-OL,6,G 8 Sport - Lukko, J{{kiekko
-OL,7,K
-OL,8,Fla klo 22.28
-OL,9,G11 Ruotsi U20 - Suomi U20, J{{kiekko
-OL,10,K
-OL,11,CMONIVETO              F     kertoimet
-OL,12,Fke klo 01.58                sivulla 482
-OL,13,G 2 NHL-Moniveto
-OL,14,G    NY Rangers - New Jersey
-OL,15,G    Dallas - Calgary
-OL,16,G    Anaheim - Vegas
-OL,17,CBonusrahaa - 15 000 e jaetaan
-OL,18,Ct{ysosumien kesken.
-OL,19,K
+OL,11,Fla klo 16.58
+OL,12,G 1 KalPa - HIFK, J{{kiekko
+OL,13,G 2 Jukurit - SaiPa, J{{kiekko
+OL,14,G 3 K-Espoo - Pelicans, J{{kiekko
+OL,15,G 4 TPS - [ss{t, J{{kiekko
+OL,16,G 8 Sport - Lukko, J{{kiekko
+OL,17,K
+OL,18,Fla klo 22.28
+OL,19,G11 Ruotsi U20 - Suomi U20, J{{kiekko
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47603
-SC,0003
+PN,47602
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/5
+OL,1,D]G          P[IV[N VEDOT         G 2/4
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fke klo 19.58                sivulla 482
@@ -80,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47604
-SC,0004
+PN,47603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/5
+OL,1,D]G          P[IV[N VEDOT         G 3/4
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -107,24 +80,24 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/5
+OL,1,D]G          P[IV[N VEDOT         G 4/4
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fke klo 02.00                sivulla 487
-OL,5,G 3 Otteluiden maalim{{r{t
-OL,6,G    Detroit - Toronto
-OL,7,G    Dallas - Calgary
-OL,8,G    Anaheim - Vegas
+OL,4,Fke klo 20.00                sivulla 487
+OL,5,G 1 Puoliaika/lopputulos
+OL,6,G    Olympiakos - A.E.K.
+OL,7,G    Ayr U - GreenockMorton
+OL,8,G    Arbroath - Inverness CT
 OL,9,K
-OL,10,Fke klo 20.00
-OL,11,G 1 Puoliaika/lopputulos
-OL,12,G    Olympiakos - A.E.K.
-OL,13,G    Ayr U - GreenockMorton
-OL,14,G    Arbroath - Inverness CT
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

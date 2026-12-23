@@ -5,16 +5,16 @@ PS,8140
 CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D23.12.D 1/3
 OL,2,K
-OL,3, Toronto        - New York       G02.00
-OL,4,K
-OL,5, Vancouver      - Boston         G04.30
-OL,6,K
-OL,7,K
+OL,3, Toronto        - New York     B    4-2
+OL,4,FSpooner       10BHolopainen    26
+OL,5,FNelson        46FKaltounkova   48
+OL,6,FSpooner       49
+OL,7,FDalton        58
 OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,9,F04.30 (0-2,0-0,x-x)
+OL,10, Vancouver      - Boston       F    0-2
+OL,11,                 FNewhook        0
+OL,12,                 FShirley       10
 OL,13,K
 OL,14,K
 OL,15,K
@@ -34,10 +34,10 @@ OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
-OL,5,BBoston        4  2  1  0  1  10-8     8
-OL,6,BNew York      3  2  0  0  1   7-4     6
+OL,5,BToronto       5  2  1  1  1  21-13    9
+OL,6,BBoston        4  2  1  0  1  10-8     8
 OL,7,BMontreal      4  2  0  0  2  10-8     6
-OL,8,BToronto       4  1  1  1  1  17-11    6
+OL,8,BNew York      4  2  0  0  2   9-8     6
 OL,9,GOttawa        5  0  2  1  2  10-13    5
 OL,10,GHamilton      4  0  1  1  2   7-16    3
 OL,11,K
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/3
 OL,2,K
-OL,3,B23.12.
-OL,4, Toronto       - New York      F02.00
-OL,5, Vancouver     - Boston        F04.30
+OL,3,B24.12.
+OL,4, Ottawa        - Detroit       F02.00
+OL,5, Seattle       - Boston        F05.00
 OL,6,K
-OL,7,B24.12.
-OL,8, Ottawa        - Detroit       F02.00
-OL,9, Seattle       - Boston        F05.00
-OL,10,K
-OL,11,B26.12.
-OL,12, Montreal      - Ottawa        F21.00
-OL,13,K
-OL,14,B27.12.
-OL,15, Hamilton      - Toronto       F02.00
-OL,16, Las Vegas     - Boston        F02.00
-OL,17, San Jose      - New York      F23.00
-OL,18,K
-OL,19,B28.12.
-OL,20, Seattle       - Minnesota     F02.00
-OL,21,K
-OL,22,B29.12.
-OL,23, Detroit       - Toronto       F02.00
+OL,7,B26.12.
+OL,8, Montreal      - Ottawa        F21.00
+OL,9,K
+OL,10,B27.12.
+OL,11, Hamilton      - Toronto       F02.00
+OL,12, Las Vegas     - Boston        F02.00
+OL,13, San Jose      - New York      F23.00
+OL,14,K
+OL,15,B28.12.
+OL,16, Seattle       - Minnesota     F02.00
+OL,17,K
+OL,18,B29.12.
+OL,19, Detroit       - Toronto       F02.00
+OL,20,K
+OL,21,B30.12.
+OL,22, Montreal      - Hamilton      F02.00
+OL,23, Las Vegas     - New York      F05.00

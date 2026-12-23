@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/10
-OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Amerikan vallankumous
-OL,5,      G(12)BA
-OL,6, 08.00GPrisma: Dinosaurusten j{ljill{
-OL,7,      G(7)ETBA
-OL,8, 08.50GTuntemani talviBA
-OL,9, 09.00GSuolahden m{kimiehetET
-OL,10, 09.30GPeltsin toinen luontoETBA
-OL,11, 10.00GJumalanpalvelusETFA
-OL,12, 11.00GRistinmies ja min{ - Jeesus
-OL,13,      GNasaretilaisen tarinaETBA
-OL,14, 12.00GOopperan ja baletin jouluETFA
-OL,15, 13.20GJoulukaupan mysteeritG(7)BA
-OL,16, 14.05GKaivopuiston kaunis ReginaG(7)ET
-OL,17,      C>358
-OL,18, 15.45GTulossa: Kaksi hauskaa vekkulia
-OL,19,      G(S)ET
-OL,20, 15.50GKarin suomalaisetETBA
-OL,21, 16.50GNovosti YleFA
+OL,4, 07.00GAnne ja Anders PohjolassaBA
+OL,5, 08.00GEl{m{ Norjan palveluksessaBA
+OL,6, 09.20GEgenlandin matkakohteetETBA
+OL,7, 09.30GRakkaudesta el{m{{nET
+OL,8, 10.00GJumalanpalvelusETBA
+OL,9, 11.15GRistinmies ja min{ - Jeesus
+OL,10,      GNasaretilaisen tarinaETBA
+OL,11, 12.15GTuhkimotarinoita: Mit{ kuuluu,
+OL,12,      GUlla?ETBA
+OL,13, 13.05GSininen laulu: Suomen taiteiden
+OL,14,      GtarinaET
+OL,15, 14.05GKeisarinnan hovineitoETFA
+OL,16, 15.00GHistoria: Stonehengen arvoitusBA
+OL,17, 16.00GRuotsin salaper{inen da VinciBA
+OL,18, 16.50GNovosti YleFA
+OL,19, 16.55GYle Uutiset viittomakielell{FA
+OL,20, 17.00GYle Uutiset 17.00ETFA
+OL,21, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,32102
@@ -31,215 +31,215 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/10
-OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{FA
-OL,5, 17.00GYle Uutiset 17.00ETFA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BA
-OL,7, 17.51GEgenlandin matkakohteetETBA
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.10GEdelfelt PariisissaETBA
-OL,10, 19.06GTaiderikosten tutkijatG(12)BA
-OL,11, 19.53GAnna laulu lahjaksi: Have
-OL,12,      GYourself a Merry Little Christmas
-OL,13, 20.00GLohen paluuETBA
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.45GPer ja Marie - Roxetten tarina
-OL,16,      G(S)BA
-OL,17, 21.35GSiskonpeti: Niina Sirkan
-OL,18,      GjoulutervehdysG(S)ET
-OL,19, 21.36GSiskonpeti: JoulustressiG(S)ET
-OL,20, 21.37GSiskonpeti: Jaanan jouluburnis
-OL,21,      G(S)ET
-OL,22, 21.40GKokkonen KokkosestaETBA
+OL,4, 18.00GYle Uutiset 18.00ETFA
+OL,5, 18.10GUrheiluruutuFA
+OL,6, 18.15GJuuret lumessaBA
+OL,7, 18.45GKarhun maaETBA
+OL,8, 19.42GAgatha Christie: Tommy & Tuppence
+OL,9,      G(12)FA
+OL,10, 20.29GYle Uutiset 20.30ETFA
+OL,11, 20.45GUrheiluruutuFA
+OL,12, 21.00GEl{m{ni Biisi & RSOETFA
+OL,13, 22.40GRoy GraceG(12)BA
+OL,14,K
+OL,15,     B  Sunnuntai 27.12.B
+OL,16, 07.00GKarhun maaETBA
+OL,17, 07.53GEgenlandin matkakohteetETBA
+OL,18, 08.00GHaakon, Norjan uusi kuningasBA
+OL,19, 09.30GRahusen punat{hdetET
+OL,20, 10.00GJumalanpalvelusETFA
+OL,21, 11.00GRistinmies ja min{ - Jeesus
+OL,22,      GNasaretilaisen tarinaETBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32103
 SC,0003
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/10
-OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
 OL,3,Q#########^S############################
-OL,4, 22.40GSyvyyksien arvoitusBA
-OL,5, 23.10GTaru Sormusten herrasta:
-OL,6,      GMahtisormuksetG(12)BA
-OL,7,K
-OL,8,     B  Lauantai 26.12.B
-OL,9, 07.00GAnne ja Anders PohjolassaBA
-OL,10, 08.00GEl{m{ Norjan palveluksessaBA
-OL,11, 09.20GEgenlandin matkakohteetETBA
-OL,12, 09.30GRakkaudesta el{m{{nET
-OL,13, 10.00GJumalanpalvelusETBA
-OL,14, 11.15GRistinmies ja min{ - Jeesus
-OL,15,      GNasaretilaisen tarinaETBA
-OL,16, 12.15GTuhkimotarinoita: Mit{ kuuluu,
-OL,17,      GUlla?ETBA
-OL,18, 13.05GSininen laulu: Suomen taiteiden
-OL,19,      GtarinaET
-OL,20, 14.05GKeisarinnan hovineitoETFA
-OL,21, 15.00GHistoria: Stonehengen arvoitusBA
-OL,22, 16.00GRuotsin salaper{inen da VinciBA
+OL,4, 12.00GRuotsin kuningasparin
+OL,5,      Gkultah{{haastatteluBA
+OL,6, 13.00GUnelmakotiBA
+OL,7, 14.00GAkuutti: Me ollaan
+OL,8,      Gelinsiirtolistalla!G(7)ETBA
+OL,9, 14.30GLintuja (ja ihmisi{)G(S)BA
+OL,10, 15.55GViipurin henkiETBA
+OL,11, 16.20GVillen keitti| 30 minuutissaETBA
+OL,12, 16.50GNovosti YleFA
+OL,13, 16.55GYle Uutiset viittomakielell{FA
+OL,14, 17.00GYle Uutiset 17.00ETFA
+OL,15, 17.10GMurhalaaksoG(7)BA
+OL,16, 18.00GYle Uutiset 18.00ETFA
+OL,17, 18.10GUrheiluruutuFA
+OL,18, 18.15GEr{nk{vij{tETBA
+OL,19, 18.45GFokusG(12)ETBA
+OL,20, 19.14GFokusG(12)ETBA
+OL,21, 19.45GErikoisryhm{ Kitzb~helG(12)BA
+OL,22, 20.29GYle Uutiset 20.30ETFA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32104
 SC,0004
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 4/10
-OL,2,A]CTV1     C]A    Lauantai 26.12.
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
 OL,3,Q#########^S############################
-OL,4, 16.50GNovosti YleFA
-OL,5, 16.55GYle Uutiset viittomakielell{FA
-OL,6, 17.00GYle Uutiset 17.00ETFA
-OL,7, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.10GUrheiluruutuFA
-OL,10, 18.15GJuuret lumessaBA
-OL,11, 18.45GKarhun maaETBA
-OL,12, 19.42GAgatha Christie: Tommy & Tuppence
-OL,13,      G(12)FA
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.45GUrheiluruutuFA
-OL,16, 21.00GEl{m{ni Biisi & RSOETFA
-OL,17, 22.40GRoy GraceG(12)BA
-OL,18,K
-OL,19,     B  Sunnuntai 27.12.B
-OL,20, 07.00GKarhun maaETBA
-OL,21, 07.53GEgenlandin matkakohteetETBA
-OL,22, 08.00GHaakon, Norjan uusi kuningasBA
+OL,4, 20.45GUrheiluruutuFA
+OL,5, 21.00GToive-elokuva: NiskavuoriG(12)ET
+OL,6,      C>358
+OL,7, 22.55GLinnamurhatG(12)BA
+OL,8, 23.45GVapautettu vankilastaG(16)BA
+OL,9,K
+OL,10,     B  Maanantai 28.12.B
+OL,11, 07.00GHistoria: Amerikan vallankumous
+OL,12,      G(12)BA
+OL,13, 08.00GYle Uutiset 8.00ETFA
+OL,14, 08.05GAvara luonto: El{inten perhe-
+OL,15,      Gel{m{{ETBA
+OL,16, 08.55GKirjava luontoBA
+OL,17, 09.00GYle Uutiset 9.00ETFA
+OL,18, 09.05GKaipuu maalleBA
+OL,19, 09.30GPieni rakkaustarinaET
+OL,20, 10.00GYle Uutiset 10.00ETFA
+OL,21, 10.05GLa Promesa - Salaisuuksien
+OL,22,      GkartanoG(S)BA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32105
 SC,0005
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 5/10
-OL,2,A]CTV1     C]A    Sunnuntai 27.12.
+OL,2,A]CTV1     C]A    Maanantai 28.12.
 OL,3,Q#########^S############################
-OL,4, 09.30GRahusen punat{hdetET
-OL,5, 10.00GJumalanpalvelusETFA
-OL,6, 11.00GRistinmies ja min{ - Jeesus
-OL,7,      GNasaretilaisen tarinaETBA
-OL,8, 12.00GRuotsin kuningasparin
-OL,9,      Gkultah{{haastatteluBA
-OL,10, 13.00GUnelmakotiBA
-OL,11, 14.00GAkuutti: Me ollaan
-OL,12,      Gelinsiirtolistalla!G(7)ETBA
-OL,13, 14.30GLintuja (ja ihmisi{)G(S)BA
-OL,14, 15.55GViipurin henkiETBA
-OL,15, 16.20GVillen keitti| 30 minuutissaETBA
-OL,16, 16.50GNovosti YleFA
-OL,17, 16.55GYle Uutiset viittomakielell{FA
-OL,18, 17.00GYle Uutiset 17.00ETFA
-OL,19, 17.10GMurhalaaksoG(7)BA
-OL,20, 18.00GYle Uutiset 18.00ETFA
-OL,21, 18.10GUrheiluruutuFA
-OL,22, 18.15GEr{nk{vij{tETBA
+OL,4, 11.00GJumalanpalvelusETFA
+OL,5, 12.00GEgenlandETBA
+OL,6, 12.30GJoulukaupan mysteeritG(7)BA
+OL,7, 13.11GKaksi hauskaa vekkuliaG(S)ETBA
+OL,8, 14.38GTulossa: Olin nahjuksen vaimoG(S)
+OL,9,      ET
+OL,10, 14.45GEl{v{ arkisto: Lapin postiaETBA
+OL,11, 14.55GKadonneet perij{tBA
+OL,12, 15.55GKieltolaki: NousuETBA
+OL,13, 16.46GDigitreenitETBA
+OL,14, 16.50GNovosti YleFA
+OL,15, 16.55GYle Uutiset viittomakielell{FA
+OL,16, 17.00GYle Uutiset 17.00ETFA
+OL,17, 17.10GJoulukaupan mysteeritG(12)BA
+OL,18, 17.50GKuinka nainen sai housutET
+OL,19, 18.00GYle Uutiset 18.00ETFA
+OL,20, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,21, 18.29GPeltsin toinen luontoETBA
+OL,22, 19.00GHolmberg HolmbergeistaG(S)ETBA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32106
 SC,0006
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 6/10
-OL,2,A]CTV1     C]A    Sunnuntai 27.12.
+OL,2,A]CTV1     C]A    Maanantai 28.12.
 OL,3,Q#########^S############################
-OL,4, 18.45GFokusG(12)ETBA
-OL,5, 19.14GFokusG(12)ETBA
-OL,6, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,7, 20.29GYle Uutiset 20.30ETFA
-OL,8, 20.45GUrheiluruutuFA
-OL,9, 21.00GToive-elokuva: NiskavuoriG(12)ET
-OL,10,      C>358
-OL,11, 22.55GLinnamurhatG(12)BA
-OL,12, 23.45GVapautettu vankilastaG(16)BA
-OL,13,K
-OL,14,     B  Maanantai 28.12.B
-OL,15, 07.00GHistoria: Amerikan vallankumous
-OL,16,      G(12)BA
-OL,17, 08.00GYle Uutiset 8.00ETFA
-OL,18, 08.05GAvara luonto: El{inten perhe-
-OL,19,      Gel{m{{ETBA
-OL,20, 08.55GKirjava luontoBA
-OL,21, 09.00GYle Uutiset 9.00ETFA
-OL,22, 09.05GKaipuu maalleBA
+OL,4, 20.00GVeli-Matti ja ankara {itiETBA
+OL,5, 20.29GYle Uutiset 20.30ETFA
+OL,6, 20.55GUrheiluruutuFA
+OL,7, 21.00GItse asiassa kuultuna: Ben
+OL,8,      GZyskowiczETFA
+OL,9, 22.00GSuuri vainoG(12)ETBA
+OL,10, 22.55GKokkonen KokkosestaETBA
+OL,11, 23.52GLe bureau, vakoojaverkostoG(12)
+OL,12,K
+OL,13,     B  Tiistai 29.12.B
+OL,14, 07.00GHistoria: Euroopan suuret
+OL,15,      GmuuttoliikkeetG(7)ETBA
+OL,16, 08.00GYle Uutiset 8.00ETFA
+OL,17, 08.05GAvara luonto: El{inten perhe-
+OL,18,      Gel{m{{ETBA
+OL,19, 08.57GKirjava luontoBA
+OL,20, 09.00GYle Uutiset 9.00ETFA
+OL,21, 09.05GKaipuu maalleBA
+OL,22, 09.30GPeltsin toinen luontoETBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32107
 SC,0007
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 7/10
-OL,2,A]CTV1     C]A    Maanantai 28.12.
+OL,2,A]CTV1     C]A    Tiistai 29.12.
 OL,3,Q#########^S############################
-OL,4, 09.30GPieni rakkaustarinaET
-OL,5, 10.00GYle Uutiset 10.00ETFA
-OL,6, 10.05GLa Promesa - Salaisuuksien
-OL,7,      GkartanoG(S)BA
-OL,8, 11.00GJumalanpalvelusETFA
-OL,9, 12.00GEgenlandETBA
-OL,10, 12.30GJoulukaupan mysteeritG(7)BA
-OL,11, 13.11GKaksi hauskaa vekkuliaG(S)ETBA
-OL,12, 14.38GTulossa: Olin nahjuksen vaimoG(S)
-OL,13,      ET
-OL,14, 14.45GEl{v{ arkisto: Lapin postiaETBA
-OL,15, 14.55GKadonneet perij{tBA
-OL,16, 15.55GKieltolaki: NousuETBA
-OL,17, 16.46GDigitreenitETBA
+OL,4, 10.00GYle Uutiset 10.00ETFA
+OL,5, 10.05GLa Promesa - Salaisuuksien
+OL,6,      GkartanoG(S)BA
+OL,7, 11.00GHolmberg HolmbergeistaG(S)ETBA
+OL,8, 12.00GTanskalainen maajussiBA
+OL,9, 12.30GJoulukaupan mysteeritG(12)BA
+OL,10, 13.11GOlin nahjuksen vaimoG(7)ET
+OL,11, 14.45GTulossa: Lumikki ja seitsem{n
+OL,12,      Gj{tk{{G(S)ET
+OL,13, 14.50GVuosirenkaitaETBA
+OL,14, 14.55GVeljesten keitti|ss{BA
+OL,15, 15.26GLapsivakoojaETBA
+OL,16, 15.55GKieltolaki: UhoETBA
+OL,17, 16.44GDigitreenitETBA
 OL,18, 16.50GNovosti YleFA
 OL,19, 16.55GYle Uutiset viittomakielell{FA
 OL,20, 17.00GYle Uutiset 17.00ETFA
-OL,21, 17.10GJoulukaupan mysteeritG(12)BA
-OL,22, 17.50GKuinka nainen sai housutET
+OL,21, 17.10GJoulukaupan mysteeritG(7)BA
+OL,22, 17.51GKuinka nainen sai housutET
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32108
 SC,0008
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 8/10
-OL,2,A]CTV1     C]A    Maanantai 28.12.
+OL,2,A]CTV1     C]A    Tiistai 29.12.
 OL,3,Q#########^S############################
 OL,4, 18.00GYle Uutiset 18.00ETFA
 OL,5, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,6, 18.29GPeltsin toinen luontoETBA
-OL,7, 19.00GHolmberg HolmbergeistaG(S)ETBA
-OL,8, 20.00GVeli-Matti ja ankara {itiETBA
-OL,9, 20.29GYle Uutiset 20.30ETFA
-OL,10, 20.55GUrheiluruutuFA
-OL,11, 21.00GItse asiassa kuultuna: Ben
-OL,12,      GZyskowiczETFA
-OL,13, 22.00GSuuri vainoG(12)ETBA
-OL,14, 22.55GKokkonen KokkosestaETBA
-OL,15, 23.52GLe bureau, vakoojaverkostoG(12)
+OL,6, 18.30GPeltsin toinen luontoETBA
+OL,7, 19.00GChydeniukset ChydeniuksestaG(S)ET
+OL,8,      BA
+OL,9, 20.00GVain muutaman gramman t{hdenET
+OL,10, 20.29GYle Uutiset 20.30ETFA
+OL,11, 20.55GUrheiluruutuFA
+OL,12, 21.00GItse asiassa kuultuna: Ralf
+OL,13,      GGothoniETFA
+OL,14, 21.57GSuuri vainoG(12)ETBA
+OL,15, 22.50GEl{m{ni tarinaG(12)BA
 OL,16,K
-OL,17,     B  Tiistai 29.12.B
+OL,17,     B  Keskiviikko 30.12.B
 OL,18, 07.00GHistoria: Euroopan suuret
 OL,19,      GmuuttoliikkeetG(7)ETBA
-OL,20, 08.00GYle Uutiset 8.00ETFA
-OL,21, 08.05GAvara luonto: El{inten perhe-
-OL,22,      Gel{m{{ETBA
+OL,20, 07.54GTarinoita tuntureiltaG(S)ETBA
+OL,21, 08.00GYle Uutiset 8.00ETFA
+OL,22, 08.54GKirjava luontoBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32109
 SC,0009
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 9/10
-OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
-OL,4, 08.57GKirjava luontoBA
-OL,5, 09.00GYle Uutiset 9.00ETFA
-OL,6, 09.05GKaipuu maalleBA
-OL,7, 09.30GPeltsin toinen luontoETBA
-OL,8, 10.00GYle Uutiset 10.00ETFA
-OL,9, 10.05GLa Promesa - Salaisuuksien
-OL,10,      GkartanoG(S)BA
-OL,11, 11.00GHolmberg HolmbergeistaG(S)ETBA
-OL,12, 12.00GTanskalainen maajussiBA
-OL,13, 12.30GJoulukaupan mysteeritG(12)BA
-OL,14, 13.11GOlin nahjuksen vaimoG(7)ET
-OL,15, 14.45GTulossa: Lumikki ja seitsem{n
-OL,16,      Gj{tk{{G(S)ET
-OL,17, 14.50GVuosirenkaitaETBA
-OL,18, 14.55GVeljesten keitti|ss{BA
-OL,19, 15.26GLapsivakoojaETBA
-OL,20, 15.55GKieltolaki: UhoETBA
-OL,21, 16.44GDigitreenitETBA
+OL,4, 09.00GYle Uutiset 9.00ETFA
+OL,5, 09.05GKaipuu maalleBA
+OL,6, 09.30GPeltsin toinen luontoETBA
+OL,7, 10.00GYle Uutiset 10.00ETFA
+OL,8, 10.05GLa Promesa - Salaisuuksien
+OL,9,      GkartanoG(7)BA
+OL,10, 11.00GChydeniukset ChydeniuksestaG(S)ET
+OL,11,      BA
+OL,12, 12.00GTervanpolttajaG(S)ETBA
+OL,13, 12.30GJoulukaupan mysteeritG(7)BA
+OL,14, 13.11GLumikki ja 7 j{tk{{G(S)ETBA
+OL,15, 14.20GEl{v{ arkisto: Bensiini -
+OL,16,      Gliikenteemme elinnesteG(S)ETBA
+OL,17, 14.30GMuisti: Uutinen RissalastaET
+OL,18, 15.00GMiljoonan taalan kierukkaETBA
+OL,19, 15.55GKieltolaki: TuhoETBA
+OL,20, 16.44GN{in kirjaudut Yle Areenan
+OL,21,      Gsovellukseen {lytelevisiollaETBA
 OL,22, 16.50GNovosti YleFA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32110
@@ -247,24 +247,24 @@ SC,0010
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D10/10
-OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
 OL,4, 16.55GYle Uutiset viittomakielell{FA
 OL,5, 17.00GYle Uutiset 17.00ETFA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BA
-OL,7, 17.51GKuinka nainen sai housutET
+OL,6, 17.10GJoulukaupan mysteeritG(12)BA
+OL,7, 17.50GKuinka nainen sai housutET
 OL,8, 18.00GYle Uutiset 18.00ETFA
 OL,9, 18.21GYle Uutiset Uutis-SuomiETFA
 OL,10, 18.30GPeltsin toinen luontoETBA
-OL,11, 19.00GChydeniukset ChydeniuksestaG(S)ET
-OL,12,      BA
-OL,13, 20.00GVain muutaman gramman t{hdenET
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.55GUrheiluruutuFA
-OL,16, 21.00GItse asiassa kuultuna: Ralf
-OL,17,      GGothoniETFA
-OL,18, 21.57GSuuri vainoG(12)ETBA
-OL,19, 22.50GEl{m{ni tarinaG(12)BA
+OL,11, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,12, 20.00GAmerikan JennyETBA
+OL,13, 20.29GYle Uutiset 20.30ETFA
+OL,14, 20.55GUrheiluruutuFA
+OL,15, 21.05GItse asiassa kuultuna: Osmo
+OL,16,      GSoininvaaraETFA
+OL,17, 22.05GSuuri vainoG(12)ETBA
+OL,18, 22.57GBlue Lights - Belfastin poliisit
+OL,19,      G(16)FA
 OL,20,K
 OL,21,K
 OL,22,K

@@ -1,30 +1,190 @@
 DE,Yle TV1 HD
-PN,23500
-SC,0000
+PN,23501
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D23.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 1/4
 OL,2,K
-OL,3, Tampa Bay      - St. Louis      G02.00
-OL,4,K
-OL,5, NY Islanders   - Boston         G02.00
-OL,6,K
-OL,7, NY Rangers     - New Jersey     G02.00
-OL,8,K
-OL,9, Pittsburgh     - Buffalo        G02.00
-OL,10,K
-OL,11, Columbus       - Montreal       G02.00
-OL,12,K
-OL,13, Detroit        - Toronto        G02.00
+OL,3, Tampa Bay      - St. Louis    B vl 1-2
+OL,4,FGuentzel      59FSuter          7
+OL,5,                 B(Kaskim{ki)
+OL,6,                 EMcMichael     65
+OL,7,K
+OL,8, NY Islanders   - Boston       B    5-2
+OL,9,FSchaefer       0FPeterka       20
+OL,10,FSchaefer       2FZacha         46
+OL,11,FMaclean       33
+OL,12,FFinley        35
+OL,13,FHolmstr|m     56
 OL,14,K
-OL,15, Minnesota      - Los Angeles    G03.00
-OL,16,K
-OL,17, Nashville      - Winnipeg       G03.00
-OL,18,K
-OL,19, Dallas         - Calgary        G03.00
+OL,15, NY Rangers     - New Jersey   B    3-2
+OL,16,FTarasenko     24FHughes        30
+OL,17,FDorofejev     30FSilayev       46
+OL,18,FZibanejad     35
+OL,19,K
 OL,20,K
-OL,21, Anaheim        - Vegas          G04.30
+OL,21,K
 OL,22,K
-OL,23, Seattle        - San Jose       G04.40
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+OL,23,K
+PN,23502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 2/4
+OL,2,K
+OL,3, Pittsburgh     - Buffalo      B    3-4
+OL,4,FMcGroarty      1FZellweger      5
+OL,5,B(Koivunen)      FPolin         23
+OL,6,FS|derblom     24FDoan          39
+OL,7,FBlankenburg   34FBenson        52
+OL,8,K
+OL,9, Columbus       - Montreal     B ja 4-3
+OL,10,FSillinger     21FLarkin        19
+OL,11,FProvorov      28B(Kapanen)
+OL,12,FKnies         32FEvans         22
+OL,13,ECoyle         62FBolduc        42
+OL,14,K
+OL,15, Detroit        - Toronto      B    6-3
+OL,16,FDach           1FRoslovic       0
+OL,17,FJohansson     13FMatthews      55
+OL,18,FKasper        35FTavares       57
+OL,19,FCopp          51
+OL,20,FDeBrincat     59
+OL,21,FRaymond       59
+OL,22,K
+OL,23,K
+PN,23503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
+OL,2,K
+OL,3,F03.00 (3-4,0-4,0-1)
+OL,4, Minnesota      - Los Angeles  F    3-9
+OL,5,FHughes         7FKempe          4
+OL,6,FFoligno       13FLee            9
+OL,7,FBogosian      17BArmia         13
+OL,8,                 B(Haula)
+OL,9,                 FLaferriere    17
+OL,10,                 FKempe         20
+OL,11,                 FByfield       26
+OL,12,                 FPerry         34
+OL,13,                 B(Haula)
+OL,14,                 FPanarin       39
+OL,15,                 FKempe         43
+OL,16,K
+OL,17,F03.00 (0-1,1-1,1-0)
+OL,18, Nashville      - Winnipeg     F    2-2
+OL,19,FO'Reilly      39FConnor         3
+OL,20,FNiederreiter  43FBarron        38
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23504
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
+OL,2,K
+OL,3, Minnesota      - Los Angeles  B    3-9
+OL,4,FHughes         7FKempe          4
+OL,5,FFoligno       13FLee            9
+OL,6,FBogosian      17BArmia         13
+OL,7,                 B(Haula)
+OL,8,                 FLaferriere    17
+OL,9,                 FKempe         20
+OL,10,                 FByfield       26
+OL,11,                 FPerry         34
+OL,12,                 B(Haula)
+OL,13,                 FPanarin       39
+OL,14,                 FKempe         43
+OL,15,K
+OL,16,F03.00 (0-1,1-1,1-0)
+OL,17, Nashville      - Winnipeg     F vl 2-2
+OL,18,FO'Reilly      39FConnor         3
+OL,19,FNiederreiter  43FBarron        38
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23505
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
+OL,2,K
+OL,3, Minnesota      - Los Angeles  B    3-9
+OL,4,FHughes         7FKempe          4
+OL,5,FFoligno       13FLee            9
+OL,6,FBogosian      17BArmia         13
+OL,7,                 B(Haula)
+OL,8,                 FLaferriere    17
+OL,9,                 FKempe         20
+OL,10,                 FByfield       26
+OL,11,                 FPerry         34
+OL,12,                 B(Haula)
+OL,13,                 FPanarin       39
+OL,14,                 FKempe         43
+OL,15,K
+OL,16, Nashville      - Winnipeg     B vl 2-3
+OL,17,FO'Reilly      39FConnor         3
+OL,18,FNiederreiter  43FBarron        38
+OL,19,                 EScheifele     65
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23506
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 3/4
+OL,2,K
+OL,3,F03.00 (3-4,0-4,0-1)
+OL,4, Minnesota      - Los Angeles  F    3-9
+OL,5,FHughes         7FKempe          4
+OL,6,FFoligno       13FLee            9
+OL,7,FBogosian      17BArmia         13
+OL,8,                 B(Haula)
+OL,9,                 FLaferriere    17
+OL,10,                 FKempe         20
+OL,11,                 FByfield       26
+OL,12,                 FPerry         34
+OL,13,                 B(Haula)
+OL,14,                 FPanarin       39
+OL,15,                 FKempe         43
+OL,16,K
+OL,17,F03.00 (0-1,1-1,1-0)
+OL,18, Nashville      - Winnipeg     F ja 2-2
+OL,19,FO'Reilly      39FConnor         3
+OL,20,FNiederreiter  43FBarron        38
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23507
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D23.12.D 4/4
+OL,2,K
+OL,3, Dallas         - Calgary      B    5-2
+OL,4,FJohnston       7FMiddleton     33
+OL,5,FRobertson     14FGridin        48
+OL,6,B(Heiskanen)
+OL,7,BKiviranta     29
+OL,8,FBenn          39
+OL,9,FB{ck          42
+OL,10,K
+OL,11,F04.30 (2-1,0-0,x-x)
+OL,12, Anaheim        - Vegas        F    2-1
+OL,13,FGauthier       8FHertl         16
+OL,14,FGauthier      15
+OL,15,K
+OL,16,F04.40 (1-1,0-0,x-x)
+OL,17, Seattle        - San Jose     F    1-1
+OL,18,FStephenson     7FTrouba         8
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

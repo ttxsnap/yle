@@ -3,118 +3,63 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/8
-OL,2,FKertoimet 23.46, vaihto 178 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/6
+OL,2,FKertoimet 05.46, vaihto 198 E
 OL,3,BMiesten pujottelu - Madonna Di Campigli
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Pinhei  3 Noel C  2 Meilla  15.41
-OL,7,G 2. 1 Pinhei  2 Meilla  3 Noel C  15.95
-OL,8,G 3. 4 Hallbe  1 Pinhei  2 Meilla  19.32
-OL,9,F 4. 2 Meilla  1 Pinhei  3 Noel C  26.37
-OL,10,G 5. 1 Pinhei  2 Meilla  4 Hallbe  29.81
-OL,11,G 6. 3 Noel C  1 Pinhei  2 Meilla  32.65
-OL,12,G 7. 1 Pinhei  3 Noel C  4 Hallbe  37.06
-OL,13,F 8. 1 Pinhei  2 Meilla  8 Rassat  39.18
-OL,14,G 9. 1 Pinhei  3 Noel C 10 Kristo  39.18
-OL,15,G10. 1 Pinhei  6 McGrat  2 Meilla  41.56
-OL,16,G11. 1 Pinhei  3 Noel C  8 Rassat  44.24
-OL,17,F12. 3 Noel C  1 Pinhei  4 Hallbe  45.71
-OL,18,G13. 1 Pinhei  2 Meilla  6 McGrat  47.29
-OL,19,G14. 2 Meilla  1 Pinhei  4 Hallbe  47.29
-OL,20,G15. 2 Meilla  3 Noel C  4 Hallbe  47.29
-OL,21,F16. 1 Pinhei  4 Hallbe  3 Noel C  48.98
-OL,22,G17. 1 Pinhei  6 McGrat  3 Noel C  48.98
+OL,6,G 1. 1 Pinhei  3 Noel C  2 Meilla  16.07
+OL,7,G 2. 1 Pinhei  2 Meilla  3 Noel C  16.60
+OL,8,G 3. 4 Hallbe  1 Pinhei  2 Meilla  21.51
+OL,9,F 4. 2 Meilla  1 Pinhei  3 Noel C  26.33
+OL,10,G 5. 1 Pinhei  2 Meilla  4 Hallbe  29.36
+OL,11,G 6. 3 Noel C  1 Pinhei  2 Meilla  34.70
+OL,12,G 7. 1 Pinhei  3 Noel C  4 Hallbe  37.24
+OL,13,F 8. 1 Pinhei  2 Meilla  8 Rassat  41.27
+OL,14,G 9. 1 Pinhei  3 Noel C 10 Kristo  41.27
+OL,15,G10. 1 Pinhei  2 Meilla  6 McGrat  43.63
+OL,16,G11. 1 Pinhei  6 McGrat  2 Meilla  43.63
+OL,17,F12. 1 Pinhei  3 Noel C  8 Rassat  46.27
+OL,18,G13. 2 Meilla  1 Pinhei  4 Hallbe  46.27
+OL,19,G14. 2 Meilla  3 Noel C  4 Hallbe  46.27
+OL,20,G15. 3 Noel C  1 Pinhei  4 Hallbe  47.72
+OL,21,F16. 1 Pinhei  4 Hallbe  3 Noel C  50.90
+OL,22,G17. 1 Pinhei  6 McGrat  3 Noel C  50.90
 OL,23,BPeliaika p{{ttyy ke 23.12. klo 18.45
 OL,26,@jdN]Ok
 PN,48502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/8
+OL,1,D]G         SUPERTRIPLA 1         G 2/6
 OL,2,K
-OL,3,G18. 4 Hallbe  1 Pinhei  3 Noel C  50.79
-OL,4,G19. 1 Pinhei  3 Noel C  6 McGrat  57.14
-OL,5,F20. 1 Pinhei  4 Hallbe  2 Meilla  57.14
-OL,6,G21. 1 Pinhei  8 Rassat  3 Noel C  57.14
-OL,7,G22. 8 Rassat  3 Noel C  1 Pinhei  62.34
-OL,8,G23. 1 Pinhei  6 McGrat  4 Hallbe  65.30
-OL,9,F24. 2 Meilla  6 McGrat  1 Pinhei  65.30
-OL,10,G25. 4 Hallbe  2 Meilla  1 Pinhei  65.30
-OL,11,G26. 1 Pinhei  2 Meilla 10 Kristo  68.57
-OL,12,G27. 3 Noel C  1 Pinhei  6 McGrat  72.18
-OL,13,F28. 1 Pinhei  4 Hallbe  6 McGrat  76.19
-OL,14,G29. 2 Meilla  4 Hallbe  1 Pinhei  76.19
-OL,15,G30. 2 Meilla  3 Noel C  1 Pinhei  80.67
-OL,16,G31. 4 Hallbe  3 Noel C  1 Pinhei  80.67
-OL,17,F32. 2 Meilla  1 Pinhei  8 Rassat  85.71
-OL,18,G33. 2 Meilla  6 McGrat  3 Noel C  85.71
-OL,19,G34. 3 Noel C  1 Pinhei  8 Rassat  85.71
-OL,20,G35. 3 Noel C  4 Hallbe  1 Pinhei  85.71
-OL,21,F36. 1 Pinhei  2 Meilla  7 Marcha  97.96
-OL,22,G37. 1 Pinhei  8 Rassat  2 Meilla  97.96
-OL,23,G38. 2 Meilla  4 Hallbe  3 Noel C  97.96
+OL,3,G18. 1 Pinhei  3 Noel C  6 McGrat  54.53
+OL,4,G19. 4 Hallbe  1 Pinhei  3 Noel C  56.55
+OL,5,F20. 1 Pinhei  4 Hallbe  2 Meilla  58.73
+OL,6,G21. 1 Pinhei  8 Rassat  3 Noel C  58.73
+OL,7,G22. 1 Pinhei  6 McGrat  4 Hallbe  66.39
+OL,8,G23. 2 Meilla  6 McGrat  1 Pinhei  66.39
+OL,9,F24. 1 Pinhei  2 Meilla 10 Kristo  69.41
+OL,10,G25. 8 Rassat  3 Noel C  1 Pinhei  69.41
+OL,11,G26. 2 Meilla  3 Noel C  1 Pinhei  72.71
+OL,12,G27. 3 Noel C  1 Pinhei  6 McGrat  72.71
+OL,13,F28. 4 Hallbe  2 Meilla  1 Pinhei  72.71
+OL,14,G29. 1 Pinhei  4 Hallbe  6 McGrat  76.35
+OL,15,G30. 2 Meilla  4 Hallbe  1 Pinhei  76.35
+OL,16,G31. 2 Meilla  1 Pinhei  8 Rassat  84.83
+OL,17,F32. 2 Meilla  6 McGrat  3 Noel C  84.83
+OL,18,G33. 4 Hallbe  3 Noel C  1 Pinhei  89.82
+OL,19,G34. 1 Pinhei  8 Rassat  2 Meilla  95.43
+OL,20,G35. 2 Meilla  4 Hallbe  3 Noel C  95.43
+OL,21,F36. 3 Noel C  1 Pinhei  8 Rassat  95.43
+OL,22,G37. 3 Noel C  4 Hallbe  1 Pinhei  95.43
+OL,23,G38. 2 Meilla  1 Pinhei  6 McGrat 101.79
 PN,48503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/8
-OL,2,FKertoimet 23.46, vaihto 2528 E
-OL,3,BPujottelu miehet - Alta Badia Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Pinhei  4 Noel C 11 Meilla  39.97
-OL,7,G 2. 1 Pinhei  4 Noel C  9 McGrat  43.84
-OL,8,G 3. 1 Pinhei 11 Meilla  9 McGrat  46.90
-OL,9,F 4. 1 Pinhei  9 McGrat  4 Noel C  48.06
-OL,10,G 5. 1 Pinhei 11 Meilla  4 Noel C  48.66
-OL,11,G 6. 1 Pinhei 11 Meilla  8 Hallbe  52.46
-OL,12,G 7. 1 Pinhei  4 Noel C  8 Hallbe  54.67
-OL,13,F 8. 1 Pinhei  9 McGrat 11 Meilla  61.21
-OL,14,G 9. 1 Pinhei  8 Hallbe  4 Noel C  72.63
-OL,15,G10.11 Meilla  1 Pinhei  4 Noel C  75.15
-OL,16,G11.11 Meilla  1 Pinhei  9 McGrat  81.78
-OL,17,F12. 1 Pinhei  9 McGrat  8 Hallbe  88.47
-OL,18,G13. 4 Noel C  1 Pinhei 11 Meilla 101.38
-OL,19,G14.11 Meilla  4 Noel C  9 McGrat 110.59
-OL,20,G15.11 Meilla  1 Pinhei  8 Hallbe 111.86
-OL,21,F16. 1 Pinhei 11 Meilla 16 Muu 3. 115.86
-OL,22,G17.11 Meilla  9 McGrat  1 Pinhei 117.96
-OL,23,C            KOHDE SULJETTU
-OL,26,@jDO^Ok
-PN,48504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 4/8
-OL,2,K
-OL,3,G18.11 Meilla  9 McGrat  4 Noel C 119.41
-OL,4,G19.11 Meilla  4 Noel C  1 Pinhei 120.15
-OL,5,F20. 1 Pinhei  4 Noel C  2 Ax Swa 123.97
-OL,6,G21. 1 Pinhei  8 Hallbe 11 Meilla 125.57
-OL,7,G22. 9 McGrat  1 Pinhei 11 Meilla 127.22
-OL,8,G23. 9 McGrat 11 Meilla  8 Hallbe 131.51
-OL,9,F24. 9 McGrat 11 Meilla  1 Pinhei 142.07
-OL,10,G25. 9 McGrat  4 Noel C 11 Meilla 142.07
-OL,11,G26. 9 McGrat  1 Pinhei  4 Noel C 143.12
-OL,12,G27. 4 Noel C  1 Pinhei  9 McGrat 145.25
-OL,13,F28. 4 Noel C  9 McGrat 11 Meilla 145.25
-OL,14,G29. 1 Pinhei  8 Hallbe  9 McGrat 146.35
-OL,15,G30. 9 McGrat 11 Meilla  4 Noel C 147.46
-OL,16,G31. 8 Hallbe 11 Meilla  9 McGrat 148.58
-OL,17,F32.11 Meilla  8 Hallbe  1 Pinhei 149.72
-OL,18,G33.11 Meilla  9 McGrat  8 Hallbe 152.06
-OL,19,G34. 1 Pinhei  4 Noel C  6 Marcha 153.26
-OL,20,G35. 9 McGrat  4 Noel C  1 Pinhei 153.26
-OL,21,F36.11 Meilla  4 Noel C  8 Hallbe 154.48
-OL,22,G37. 1 Pinhei 11 Meilla  2 Ax Swa 158.24
-OL,23,G38. 1 Pinhei  4 Noel C 16 Muu 3. 159.54
-PN,48505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 5/8
-OL,2,FKertoimet 23.46, vaihto 2880 E
+OL,1,D]G         SUPERTRIPLA 2         G 3/6
+OL,2,FKertoimet 05.46, vaihto 2880 E
 OL,3,BNaisten pujottelu - Courchevel Osal. 47
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -137,11 +82,11 @@ OL,21,F16. 1 Aicher  3 Rast C  5 Swenn-  71.31
 OL,22,G17. 1 Aicher  3 Rast C  4 Truppe  72.00
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48506
-SC,0006
+PN,48504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 6/8
+OL,1,D]G         SUPERTRIPLA 2         G 4/6
 OL,2,K
 OL,3,G18. 2 Coltur  4 Truppe  1 Aicher  72.95
 OL,4,G19. 2 Coltur  1 Aicher  4 Truppe  77.81
@@ -164,58 +109,58 @@ OL,20,G35. 3 Rast C  2 Coltur  8 Holden 119.87
 OL,21,F36. 2 Coltur  3 Rast C 10 Vlhova 120.53
 OL,22,G37. 3 Rast C  2 Coltur  9 Ljutic 120.53
 OL,23,G38. 1 Aicher  3 Rast C  6 Moltza 126.72
-PN,48507
-SC,0007
+PN,48505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 7/8
-OL,2,FKertoimet 23.46, vaihto 48 E
+OL,1,D]G         SUPERTRIPLA 3         G 5/6
+OL,2,FKertoimet 05.46, vaihto 48 E
 OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Kanada  3 USA U2  1 Suomi    5.94
-OL,7,G 2. 3 USA U2  2 Kanada  1 Suomi    6.13
-OL,8,G 3. 2 Kanada  3 USA U2  4 Ruotsi  10.83
-OL,9,F 4. 2 Kanada  3 USA U2  5 Tshekk  10.83
-OL,10,G 5. 2 Kanada  4 Ruotsi  5 Tshekk  12.27
-OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  16.73
-OL,12,G 7. 2 Kanada  4 Ruotsi  3 USA U2  20.45
-OL,13,F 8. 3 USA U2  2 Kanada  5 Tshekk  20.45
-OL,14,G 9. 3 USA U2  2 Kanada  4 Ruotsi  23.00
-OL,15,G10. 2 Kanada  5 Tshekk  4 Ruotsi  26.29
-OL,16,G11. 3 USA U2  4 Ruotsi  5 Tshekk  26.29
-OL,17,F12. 3 USA U2  5 Tshekk  2 Kanada  30.67
-OL,18,G13. 3 USA U2  5 Tshekk  4 Ruotsi  30.67
-OL,19,G14. 1 Suomi   2 Kanada  3 USA U2  61.34
-OL,20,G15. 2 Kanada  1 Suomi   5 Tshekk  61.34
-OL,21,F16. 2 Kanada  4 Ruotsi  1 Suomi   61.34
-OL,22,G17. 3 USA U2  4 Ruotsi  1 Suomi   61.34
+OL,6,G 1. 2 Kanada  3 USA U2  1 Suomi    5.80
+OL,7,G 2. 3 USA U2  2 Kanada  1 Suomi    6.19
+OL,8,G 3. 2 Kanada  3 USA U2  4 Ruotsi  10.92
+OL,9,F 4. 2 Kanada  3 USA U2  5 Tshekk  10.92
+OL,10,G 5. 2 Kanada  4 Ruotsi  5 Tshekk  12.37
+OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  16.87
+OL,12,G 7. 2 Kanada  4 Ruotsi  3 USA U2  20.62
+OL,13,F 8. 3 USA U2  2 Kanada  5 Tshekk  20.62
+OL,14,G 9. 3 USA U2  2 Kanada  4 Ruotsi  23.20
+OL,15,G10. 2 Kanada  5 Tshekk  4 Ruotsi  26.51
+OL,16,G11. 3 USA U2  4 Ruotsi  5 Tshekk  26.51
+OL,17,F12. 3 USA U2  5 Tshekk  2 Kanada  30.93
+OL,18,G13. 3 USA U2  5 Tshekk  4 Ruotsi  30.93
+OL,19,G14. 1 Suomi   2 Kanada  3 USA U2  61.86
+OL,20,G15. 2 Kanada  1 Suomi   5 Tshekk  61.86
+OL,21,F16. 2 Kanada  4 Ruotsi  1 Suomi   61.86
+OL,22,G17. 3 USA U2  4 Ruotsi  1 Suomi   61.86
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jDN\Ok
-PN,48508
-SC,0008
+PN,48506
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 8/8
+OL,1,D]G         SUPERTRIPLA 3         G 6/6
 OL,2,K
-OL,3,G18. 2 Kanada  1 Suomi   3 USA U2  92.02
-OL,4,G19. 2 Kanada  1 Suomi   4 Ruotsi  92.02
-OL,5,F20. 2 Kanada  5 Tshekk  1 Suomi   92.02
-OL,6,G21. 3 USA U2  1 Suomi   5 Tshekk  92.02
-OL,7,G22. 3 USA U2  2 Kanada  6 Sveits  92.02
-OL,8,G23. 4 Ruotsi  2 Kanada  6 Sveits  92.02
-OL,9,F24. 1 Suomi   2 Kanada  4 Ruotsi 184.03
-OL,10,G25. 1 Suomi   3 USA U2  2 Kanada 184.03
-OL,11,G26. 1 Suomi   3 USA U2  4 Ruotsi 184.03
-OL,12,G27. 1 Suomi   4 Ruotsi  2 Kanada 184.03
-OL,13,F28. 1 Suomi   4 Ruotsi  3 USA U2 184.03
-OL,14,G29. 1 Suomi   5 Tshekk  9 Latvia 184.03
-OL,15,G30. 2 Kanada  1 Suomi   6 Sveits 184.03
-OL,16,G31. 2 Kanada  1 Suomi   7 Slovak 184.03
-OL,17,F32. 2 Kanada  3 USA U2  6 Sveits 184.03
-OL,18,G33. 2 Kanada  3 USA U2  7 Slovak 184.03
-OL,19,G34. 2 Kanada  4 Ruotsi  6 Sveits 184.03
-OL,20,G35. 2 Kanada  4 Ruotsi  7 Slovak 184.03
-OL,21,F36. 2 Kanada  5 Tshekk  6 Sveits 184.03
-OL,22,G37. 2 Kanada  5 Tshekk  7 Slovak 184.03
-OL,23,G38. 2 Kanada  7 Slovak  1 Suomi  184.03
+OL,3,G18. 2 Kanada  1 Suomi   3 USA U2  92.79
+OL,4,G19. 2 Kanada  1 Suomi   4 Ruotsi  92.79
+OL,5,F20. 2 Kanada  5 Tshekk  1 Suomi   92.79
+OL,6,G21. 3 USA U2  1 Suomi   5 Tshekk  92.79
+OL,7,G22. 3 USA U2  2 Kanada  6 Sveits  92.79
+OL,8,G23. 3 USA U2  5 Tshekk  1 Suomi   92.79
+OL,9,F24. 4 Ruotsi  2 Kanada  6 Sveits  92.79
+OL,10,G25. 1 Suomi   2 Kanada  4 Ruotsi 185.57
+OL,11,G26. 1 Suomi   3 USA U2  2 Kanada 185.57
+OL,12,G27. 1 Suomi   3 USA U2  4 Ruotsi 185.57
+OL,13,F28. 1 Suomi   4 Ruotsi  2 Kanada 185.57
+OL,14,G29. 1 Suomi   4 Ruotsi  3 USA U2 185.57
+OL,15,G30. 1 Suomi   5 Tshekk  9 Latvia 185.57
+OL,16,G31. 2 Kanada  1 Suomi   6 Sveits 185.57
+OL,17,F32. 2 Kanada  1 Suomi   7 Slovak 185.57
+OL,18,G33. 2 Kanada  3 USA U2  6 Sveits 185.57
+OL,19,G34. 2 Kanada  3 USA U2  7 Slovak 185.57
+OL,20,G35. 2 Kanada  4 Ruotsi  6 Sveits 185.57
+OL,21,F36. 2 Kanada  4 Ruotsi  7 Slovak 185.57
+OL,22,G37. 2 Kanada  5 Tshekk  6 Sveits 185.57
+OL,23,G38. 2 Kanada  5 Tshekk  7 Slovak 185.57

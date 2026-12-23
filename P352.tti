@@ -1,30 +1,109 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 22.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Vigil - j{inen kuolemaA(16)
-OL,5,GKausi 3, 6/6. Ratkaisun hinta. Amy ja
-OL,6,GKirsten joutuu tekem{{n l{hes
-OL,7,Gmahdottomilta tuntuvia valintoja
-OL,8,Gyritt{ess{{n selvitt{{ perimm{isen
-OL,9,Gtotuuden. Onko katastrofi en{{
-OL,10,Gestett{viss{?
-OL,11,A---------------------------------------
-OL,12,BKlo 23.05 Efter Nio
-OL,13,GNico Lingman rikkoo normeja, Anna
-OL,14,GLillkung pohtii ADHD-diagnoosiaan,
-OL,15,GThomas Lundin kertoo ruokah{vikin
-OL,16,Gv{hent{misest{, Elize Ryd muistelee
-OL,17,Gvelje{{n joululaulussa ja joulupukki
-OL,18,Gvierailee. Parad Media.
+OL,4,BKlo 18.30 Peltsin toinen luontoET
+OL,5,GKausi 6, 3/6. Taimenen ja hauen
+OL,6,Grakkaus. Peltsi ja Osmo osallistuvat
+OL,7,Gkalastuskisaan. Helsingin
+OL,8,GKalamaratonissa pit{{ saada
+OL,9,Gvuorokaudessa mahdollisimman monta
+OL,10,Gkalalajia. Kuinka pitk{lle riitt{{
+OL,11,GOsmon kalastusinto?
+OL,12,A---------------------------------------
+OL,13,BKlo 19.00 Vihdoinkin joulu Str|ms|ss{
+OL,14,GUlkomaantoimittaja Antti Kuronen
+OL,15,Gvalmistaa Matiaksen ja Paulin kanssa
+OL,16,Goman suosikkinsa joulup|yt{{n ja
+OL,17,Gkertoo, miten h{n rentoutuu. Artisti
+OL,18,GIda Elina esitt{{ joulupoppia
+OL,19,Gkanteleella ja Lena tekee juhlavan
+OL,20,Gkattauksen.
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.00 Joululauluja Suomen Lucian
+OL,5,Bkanssa
+OL,6,GJoululauluja Suomen Lucia 2026 Alisha
+OL,7,GPotrykusin kanssa. Ohjelma on
+OL,8,Gtallennettu Lucia-kruunajaisista
+OL,9,GHelsingin tuomiokirkossa 13.12.2026.
+OL,10,GKruunajaiskonsertissa esiintyv{t Lucia-
+OL,11,Gkuoro Jannike Sandstr|min johdolla sek{
+OL,12,GKottbyn peruskoulun musiikkiluokkien
+OL,13,Glapsikuoro Helsingist{ Anna Schultzin
+OL,14,Gjohdolla. Yhteisty|ss{ Folkh{lsanin
+OL,15,Gkanssa.
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.05 Kaihon Karavaanin jouluET
+OL,5,GKaihon Karavaani solisteinaan Ky|sti
+OL,6,GM{kimattila ja Bess tarjoavat Ylen
+OL,7,GStudio 2:ssa kuvatussa konsertissa
+OL,8,Gjouluisia klassikkoja meilt{ ja
+OL,9,Gmaailmalta viidell{ kielell{ laulettuna
+OL,10,Gsek{ aivan uusia joululauluja. Luvassa
+OL,11,Gon jouluiloa ja hartautta sopivassa
+OL,12,Gsuhteessa Kaihon Karavaanin kerrassaan
+OL,13,Gvastustamattomalla otteella.
+OL,14,A---------------------------------------
+OL,15,BKlo 22.05 SiskonpetiA(7)ET
+OL,16,GMusta joulu. Siskonpedin joulussa
+OL,17,Ghaisee vahva gl|gi, pipari ja
+OL,18,Gjoulupukin henki. (2017)(U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.55 Tytt|, joka n{ki joulupukinET
+OL,5,GKun maalaispappilan kotikutoiset
+OL,6,Gjoulutavat t|rm{siv{t Jyv{skyl{n
+OL,7,Gseminaarin kuusijuhlaan, syntyi
+OL,8,Gsuomalainen joulu. O: Esa Sironen
+OL,9,G(2007) (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 23.25 Oikeuden t{hdenA(7)
+OL,12,G4/4. Hukatut vuodet. Osa uhreista
+OL,13,Gjatkaa taistelua saadakseen tekij{n
+OL,14,Glopullisesti pois kadulta. Se vaatii
+OL,15,Gvaltavaa henkist{ kanttia ja raastaa
+OL,16,Gsyv{lt{. Mit{ hyyt{v{st{
+OL,17,Gennakkotapauksesta j{{ lopulta k{teen?
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
