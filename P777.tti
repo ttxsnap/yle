@@ -3,61 +3,34 @@ PN,77701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 1/5
+OL,1,D]GRadio   G]                     D 1/4
 OL,2,D]GVega    G]D    Onsdag 23.12.
 OL,3,T#########^W############################
-OL,4, 10.03GVega F|rmiddag
-OL,5, 11.00GYle Nyheter
-OL,6, 11.03GVega F|rmiddag
-OL,7, 11.30GYle Nyheter p} l{tt svenska
-OL,8, 11.35GVega F|rmiddag
-OL,9, 12.00GYle Nyheter
-OL,10, 12.03GSlaget - dagens debatt
-OL,11, 12.35GVega Musik
-OL,12, 13.00GYle Nyheter, v{der- och
+OL,4, 16.09GVega Eftermiddag
+OL,5, 17.00GYle Nyheter
+OL,6, 17.09GNyhetspoddens utrikes}r 2026:
+OL,7,      GProtestv}g, USA och otrogna
+OL,8,      Gmiljard{rer
+OL,9, 17.25GLite klokare
+OL,10, 18.00GYle Nyheter
+OL,11, 18.03GLite klokare
+OL,12, 19.00GYle Nyheter, v{der- och
 OL,13,      Gsj|rapport
-OL,14, 13.13GVega Eftermiddag
-OL,15, 14.00GYle Nyheter
-OL,16, 14.03GVega Eftermiddag
-OL,17, 15.00GYle Nyheter
-OL,18, 15.03GVega Eftermiddag
-OL,19, 16.00GYle Nyheter och sport
-OL,20, 16.09GVega Eftermiddag
-OL,21, 17.00GYle Nyheter
-OL,22,K
+OL,14, 19.15GAftonandakt
+OL,15, 19.22GSpr}ket: Det f}r du kalla din
+OL,16,      Gingifta moster
+OL,17, 19.52GVega Musik
+OL,18, 20.00GYle Nyheter
+OL,19, 20.03GL|rdagsg{sten: Jessica Grabowsky
+OL,20, 21.00GYle Nyheter
+OL,21, 21.03GVega Rock
+OL,22, 22.15GDisco p} finska: Disco}ret 1975
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 2/5
-OL,2,D]GVega    G]D    Onsdag 23.12.
-OL,3,T#########^W############################
-OL,4, 17.09GNyhetspoddens utrikes}r 2026:
-OL,5,      GProtestv}g, USA och otrogna
-OL,6,      Gmiljard{rer
-OL,7, 17.25GLite klokare
-OL,8, 18.00GYle Nyheter
-OL,9, 18.03GLite klokare
-OL,10, 19.00GYle Nyheter, v{der- och
-OL,11,      Gsj|rapport
-OL,12, 19.15GAftonandakt
-OL,13, 19.22GSpr}ket: Det f}r du kalla din
-OL,14,      Gingifta moster
-OL,15, 19.52GVega Musik
-OL,16, 20.00GYle Nyheter
-OL,17, 20.03GL|rdagsg{sten: Jessica Grabowsky
-OL,18, 21.00GYle Nyheter
-OL,19, 21.03GVega Rock
-OL,20, 22.00GYle Nyheter, v{der- och
-OL,21,      Gsj|rapport
-OL,22, 22.15GDisco p} finska: Disco}ret 1975
-OL,23,G]D    Nyheter 700
-PN,77703
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GRadio   G]                     D 3/5
+OL,1,D]GRadio   G]                     D 2/4
 OL,2,D]GVega    G]D    Onsdag 23.12.
 OL,3,T#########^W############################
 OL,4, 23.12GVerkligheten i P3: Malins kamp
@@ -80,11 +53,11 @@ OL,20,      Gh{lsningskarusellen
 OL,21, 10.00GYle Nyheter
 OL,22, 11.00GYle Nyheter
 OL,23,G]D    Nyheter 700
-PN,77704
-SC,0004
+PN,77703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 4/5
+OL,1,D]GRadio   G]                     D 3/4
 OL,2,D]GVega    G]D    Torsdag 24.12.
 OL,3,T#########^W############################
 OL,4, 11.03GVega F|rmiddag med
@@ -107,11 +80,11 @@ OL,20, 19.00GJulkonsert med Lyran och Akademen
 OL,21, 20.03GKaffekvarnen
 OL,22, 21.00GMusikpodden
 OL,23,G]D    Nyheter 700
-PN,77705
-SC,0005
+PN,77704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 5/5
+OL,1,D]GRadio   G]                     D 4/4
 OL,2,D]GVega    G]D    Torsdag 24.12.
 OL,3,T#########^W############################
 OL,4, 21.49GVega julnatt

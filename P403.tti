@@ -5,7 +5,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 1/5
 OL,2,F] Q~4 D Ilmatieteen laitos 23.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
 OL,6,GVaroitukset merialueilla
@@ -19,12 +19,12 @@ OL,13,Gmatalapaine l{hestyy Suomenlahtea
 OL,14,Getel{st{ ja liikkuu y|ll{ maan
 OL,15,Git{osaan.
 OL,16,K
-OL,17,FSuomenlahden it{osa:GId{n ja kaakon
-OL,18,Gv{list{ tuulta 5-9 m/s. Illasta alkaen
-OL,19,Getel{n puolelle k{{ntyv{{ tuulta,
-OL,20,Gaamuy|ll{ l{nnen puolelle k{{ntyv{{
-OL,21,Gtuulta. Paikoin vesisadetta, muuten
-OL,22,Ghyv{ n{kyvyys.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,40302
 SC,0002
@@ -32,24 +32,24 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 2/5
 OL,2,F] Q~4 D Ilmatieteen laitos 23.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSuomenlahden l{nsiosa:
-OL,7,GKoillisenpuoleista tuulta 3-7 m/s.
-OL,8,GIllalla suunnaltaan vaihtelevaa tuulta,
-OL,9,Giltay|ll{ luoteistuulta, aamuy|ll{
-OL,10,Gtilap{isesti suunnaltaan vaihtelevaa
-OL,11,Gtuulta. Hyv{ n{kyvyys.
-OL,12,K
-OL,13,FPohjois-It{meren it{osa:
-OL,14,GKoillisenpuoleista tuulta 3-7 m/s.
-OL,15,GIltap{iv{ll{ pohjoiseen k{{ntyv{{
-OL,16,Gtuulta. Illasta alkaen v{hitellen
-OL,17,Gvoimistuvaa lounaan puolelle k{{ntyv{{
-OL,18,Gtuulta, aamuy|ll{ 5-9 m/s. Hyv{
-OL,19,Gn{kyvyys.
-OL,20,K
+OL,6,FSuomenlahden it{osa:GEtel{npuoleista
+OL,7,Gtuulta 4-8 m/s. Iltay|st{ alkaen l{nnen
+OL,8,Gja lounaan v{lille k{{ntyv{{ tuulta.
+OL,9,GAamuy|st{ alkaen v{hitellen heikkenev{{
+OL,10,Gtuulta, iltap{iv{ll{ 1-3 m/s. Aluksi
+OL,11,Gpaikoin vesisadetta. Torstaina
+OL,12,Giltap{iv{ll{ paikoin sumua, muuten hyv{
+OL,13,Gn{kyvyys.
+OL,14,K
+OL,15,FSuomenlahden l{nsiosa:GSuunnaltaan
+OL,16,Gvaihtelevaa tuulta 2-6 m/s, ylimmill{{n
+OL,17,G8 m/s. Iltay|st{ alkaen l{nnenpuoleista
+OL,18,Gtuulta, aamup{iv{ll{ etel{n puolelle
+OL,19,Gk{{ntyv{{ tuulta. Torstaina
+OL,20,Giltap{iv{ll{ paikoin sumua.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -59,26 +59,26 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 3/5
 OL,2,F] Q~4 D Ilmatieteen laitos 23.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FPohjois-It{meren l{nsiosa:GSuunnaltaan
-OL,7,Gvaihtelevaa tuulta 1-4 m/s. Illasta
-OL,8,Galkaen voimistuvaa etel{tuulta,
-OL,9,Gaamuy|ll{ 6-9 m/s. Hyv{ n{kyvyys.
-OL,10,K
-OL,11,FAhvenanmeri:GEtel{tuulta 2-5 m/s.
-OL,12,GAamup{iv{st{ alkaen v{hitellen
-OL,13,Gvoimistuvaa tuulta, aamuy|ll{ 5-9 m/s.
-OL,14,GY|ll{ paikoin vesikuuroja, enimm{kseen
-OL,15,Ghyv{ n{kyvyys.
+OL,6,FPohjois-It{meren it{osa:GSuunnaltaan
+OL,7,Gvaihtelevaa tuulta 2-5 m/s. Illasta
+OL,8,Galkaen voimistuvaa lounaanpuoleista
+OL,9,Gtuulta, aamuy|ll{ etel{{n k{{ntyv{{
+OL,10,Gtuulta 6-10 m/s. Hyv{ n{kyvyys.
+OL,11,K
+OL,12,FPohjois-It{meren l{nsiosa:GV{hitellen
+OL,13,Gvoimistuvaa etel{tuulta, aluksi 1-3
+OL,14,Gm/s, aamuy|st{ alkaen 5-10 m/s. Hyv{
+OL,15,Gn{kyvyys.
 OL,16,K
-OL,17,FSaaristomeri:GSuunnaltaan vaihtelevaa
-OL,18,Gtuulta 1-4 m/s. Illasta alkaen
-OL,19,Gv{hitellen voimistuvaa tuulta,
-OL,20,Giltay|st{ alkaen etel{npuoleista
-OL,21,Gtuulta, aamuy|ll{ 4-8 m/s. Hyv{
-OL,22,Gn{kyvyys.
+OL,17,FAhvenanmeri:GVoimistuvaa etel{tuulta,
+OL,18,Galuksi 2-4 m/s, aamuy|st{ alkaen 4-8
+OL,19,Gm/s. Illalla paikoin sumua.
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,40304
 SC,0004
@@ -86,26 +86,26 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 4/5
 OL,2,F] Q~4 D Ilmatieteen laitos 23.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSelk{meren etel{osa:GEtel{tuulta 4-8
-OL,7,Gm/s. Hyv{ n{kyvyys.
-OL,8,K
-OL,9,FSelk{meren pohjoisosa:GEtel{tuulta 7-11
-OL,10,Gm/s. Aamup{iv{st{ alkaen heikkenev{{
-OL,11,Gtuulta, aamuy|ll{ 5-7 m/s. Hyv{
-OL,12,Gn{kyvyys.
-OL,13,K
-OL,14,FMerenkurkku:GEtel{tuulta 6-11 m/s.
-OL,15,GAamup{iv{st{ alkaen heikkenev{{ tuulta,
-OL,16,Gaamuy|ll{ 4-7 m/s. Hyv{ n{kyvyys.
+OL,6,FSaaristomeri:GSuunnaltaan vaihtelevaa
+OL,7,Gtuulta 0-4 m/s. Illasta alkaen
+OL,8,Gv{hitellen voimistuvaa tuulta,
+OL,9,Giltay|ll{ etel{npuoleista tuulta,
+OL,10,Gaamuy|ll{ etel{n ja kaakon v{lille
+OL,11,Gk{{ntyv{{ tuulta 3-7 m/s, ylimmill{{n 9
+OL,12,Gm/s. Iltay|st{ alkaen paikoin
+OL,13,Gvesikuuroja, muuten hyv{ n{kyvyys.
+OL,14,K
+OL,15,FSelk{meren etel{osa:GEtel{tuulta 5-9
+OL,16,Gm/s. Hyv{ n{kyvyys.
 OL,17,K
-OL,18,FPer{meren etel{osa:GEtel{tuulta 7-12
-OL,19,Gm/s. Iltap{iv{st{ alkaen v{hitellen
-OL,20,Gheikkenev{{ tuulta, aamuy|ll{ 5-9 m/s.
-OL,21,GIltap{iv{ll{ paikoin tihkusadetta,
-OL,22,Genimm{kseen hyv{ n{kyvyys.
+OL,18,FSelk{meren pohjoisosa:GEtel{tuulta 6-10
+OL,19,Gm/s. Hyv{ n{kyvyys.
+OL,20,K
+OL,21,FMerenkurkku:GEtel{n ja kaakon v{list{
+OL,22,Gtuulta 5-10 m/s. Hyv{ n{kyvyys.
 OL,23,K
 PN,40305
 SC,0005
@@ -113,24 +113,24 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 5/5
 OL,2,F] Q~4 D Ilmatieteen laitos 23.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FPer{meren pohjoisosa:GEtel{tuulta 8-13
-OL,7,Gm/s. Iltap{iv{st{ alkaen v{hitellen
-OL,8,Gheikkenev{{ tuulta, aamuy|ll{ 5-9 m/s.
-OL,9,GPaikoin tihkusadetta, muuten hyv{
-OL,10,Gn{kyvyys.
-OL,11,K
-OL,12,FSaimaa:GKaakkoistuulta 1-5 m/s.
-OL,13,GAamup{iv{st{ alkaen vesisadetta, muuten
-OL,14,Ghyv{ n{kyvyys.
+OL,6,FPer{meren etel{osa:GV{hitellen
+OL,7,Gheikkenev{{ etel{tuulta, aluksi 7-11
+OL,8,Gm/s, aamusta alkaen 4-7 m/s. Hyv{
+OL,9,Gn{kyvyys.
+OL,10,K
+OL,11,FPer{meren pohjoisosa:GV{hitellen
+OL,12,Gheikkenev{{ etel{tuulta, aluksi 8-12
+OL,13,Gm/s, aamuy|st{ alkaen 4-8 m/s. Hyv{
+OL,14,Gn{kyvyys.
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,16,FSaimaa:GId{n ja kaakon v{list{ tuulta
+OL,17,G1-5 m/s. Aamuy|st{ alkaen etel{{n
+OL,18,Gk{{ntyv{{ tuulta, iltap{iv{ll{ l{nnen
+OL,19,Gja lounaan v{lille k{{ntyv{{ tuulta.
+OL,20,GAluksi paikoin vesi- tai r{nt{sadetta.
+OL,21,GTorstaina iltap{iv{ll{ paikoin sumua,
+OL,22,Gmuuten hyv{ n{kyvyys.
 OL,23,K

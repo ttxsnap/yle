@@ -6,27 +6,27 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/2
 OL,2,C]A    Fem  A]C   Keskiviikko 23.12.
 OL,3,S##########^Q###########################
-OL,4, 10.00GUnelmamatkaC>359
-OL,5, 11.00GVihdoinkin joulu Str|ms|ss{BA
-OL,6,      C>359
-OL,7, 12.00GP{hkin{ns{rkij{BAC>359
-OL,8, 13.40GCantores Minores - N{in unta ett{
-OL,9,      GlauloinG(S)ETBAC>359
-OL,10, 15.00GLa Promesa - Salaisuuksien
-OL,11,      Gkartano (12)G(7)BAC>359
-OL,12, 16.00GMakari - Sisilian murhamysteerit
-OL,13,      G(7)BAC>359
-OL,14, 17.00GAir Horse OneG(S)BAC>359
-OL,15, 17.25GMakuja ja mietteit{BAC>359
-OL,16, 17.51GStr|ms|n joulukalenteriBAC>359
-OL,17, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,18, 18.00GBUU-klubbenBA
-OL,19, 18.21GKl|suksen joulukalenteriG(S)BA
-OL,20, 18.26GHiekkarannallaG(S)BAC>360
-OL,21, 18.30GAikamatka 2G(12)BA
+OL,4, 16.00GMakari - Sisilian murhamysteerit
+OL,5,      G(7)BAC>359
+OL,6, 17.00GAir Horse OneG(S)BAC>359
+OL,7, 17.25GMakuja ja mietteit{BAC>359
+OL,8, 17.51GStr|ms|n joulukalenteriBAC>359
+OL,9, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,10, 18.00GBUU-klubbenBA
+OL,11, 18.21GKl|suksen joulukalenteriG(S)BA
+OL,12, 18.26GHiekkarannallaG(S)BAC>360
+OL,13, 18.30GAikamatka 2G(12)BA
+OL,14, 19.00GLucian p{iv{n aamu 2026BAC>360
+OL,15, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,16, 19.46GEgenlandin matkakohteet:
+OL,17,      GTarinoita ja outoja {{ni{
+OL,18,      GHailuodossaETBAC>360
+OL,19, 20.00GMakari - Sisilian murhamysteerit
+OL,20,      G(12)BAC>360
+OL,21,K
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@tDDHqp
+OL,26,@lDDHqp{DDHqp
 PN,30502
 SC,0002
 PS,8140
@@ -34,17 +34,17 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Keskiviikko 23.12.
 OL,3,R##########^W###########################
-OL,4, 19.00GLucian p{iv{n aamu 2026BAC>360
-OL,5, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,6, 19.46GEgenlandin matkakohteet:
-OL,7,      GTarinoita ja outoja {{ni{
-OL,8,      GHailuodossaETBAC>360
-OL,9, 20.00GMakari - Sisilian murhamysteerit
-OL,10,      G(12)BAC>360
-OL,11, 21.00GKino: The Grand Budapest Hotel
-OL,12,      G(12)BAC>360 &357
-OL,13, 22.36GLaula minulle ArjaETBAC>360
-OL,14,K
+OL,4, 18.30GAikamatka 2G(12)BA
+OL,5, 19.00GLucian p{iv{n aamu 2026BAC>360
+OL,6, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,7, 19.46GEgenlandin matkakohteet:
+OL,8,      GTarinoita ja outoja {{ni{
+OL,9,      GHailuodossaETBAC>360
+OL,10, 20.00GMakari - Sisilian murhamysteerit
+OL,11,      G(12)BAC>360
+OL,12, 21.00GKino: The Grand Budapest Hotel
+OL,13,      G(12)BAC>360 &357
+OL,14, 22.36GLaula minulle ArjaETBAC>360
 OL,15,K
 OL,16,K
 OL,17,K
@@ -54,4 +54,4 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
-OL,26,@qDDHqp
+OL,26,@rDDHqp

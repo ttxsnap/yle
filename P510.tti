@@ -3,35 +3,90 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 1/5
+OL,1,D]GPirkanmaa           KESKIVIIKKOG 1/5
 OL,2,K
-OL,3,BTampereen kirjasto poisti kirjan ensi
-OL,4,Bkertaa teko{lyn k{yt|n takia - tekij{
-OL,5,Bkokee koko alan hy|k{nneen h{nt{
-OL,6,Bvastaan
-OL,7,GSuomessa kirja-alan toimijoiden kesken
-OL,8,Gei ole sovittu, miten teko{lyn k{ytt|
-OL,9,Gtulisi kirjaan merkit{. Sari Sp}ra
-OL,10,Gkertoi k{yt|st{, mutta lukijat
-OL,11,Gsuuttuivat silti.
-OL,12,FTeko{lyn avulla loihditut kakkukuvat
-OL,13,Fjohtivat ruokakirjailija Sari Sp}ran
-OL,14,FKuivakakkukirjan poistamiseen Tampereen
-OL,15,Fkaupunginkirjastosta.
-OL,16,GKokoelmasta vastaava palvelup{{llikk|
-OL,17,GIsmo Santala vahvistaa, ett{ Tampereen
-OL,18,Gkirjastoista poistettiin nyt ensi
-OL,19,Gkertaa kirja teko{lyn k{yt|n takia.
-OL,20,FErikoisen tapauksesta tekee se, ett{
-OL,21,Fkirja on julkaistu jo vuonna 2024,
-OL,22,Fmutta keskustelu virisi vasta nyt.
+OL,3,BEl{inl{{k{riaseman murtomiesten mukaan
+OL,4,Bl{hti Yl|j{rvell{ monenlaisia el{inten
+OL,5,Bl{{kkeit{
+OL,6,GMaanantaiaamuna tapahtuneen rikoksen
+OL,7,Gtutkinta on edennyt ripe{sti. Poliisi
+OL,8,Gei kerro, ep{ill{{nk| samoja miehi{
+OL,9,Gmy|s aseman syyskuisesta murrosta.
+OL,10,FPoliisi on edistynyt Yl|j{rven Kurussa
+OL,11,Fsijaitsevan el{inl{{k{riaseman murron
+OL,12,Ftutkinnassa. Ep{illyt tekij{t saatiin
+OL,13,Fmaanantaiaamuna nopeasti kiinni, ja he
+OL,14,Fmy|s tunnustivat tekonsa.
+OL,15,GEp{iltyn{ on kolme
+OL,16,Gvieraspaikkakuntalaista alle 30-
+OL,17,Gvuotiasta miest{. Tutkinnanjohtaja
+OL,18,GMarko Peltonen ei kommentoi sit{,
+OL,19,Govatko miehet poliisille entuudestaan
+OL,20,Gtuttuja.
+OL,21,K
+OL,22,K
 OL,23,K
-OL,26,@lDO^Oh
 PN,51002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 2/5
+OL,1,D]GPirkanmaa           KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BRiisipuuron myynti aiheutti {l{k{n
+OL,4,BTampereen joulutorista - nyt kaupunki
+OL,5,Bselvitt{{, suositaanko torilla
+OL,6,Bl{hipiiri{
+OL,7,GJoulutorin ohjausryhm{n puheenjohtaja
+OL,8,Gon tapahtuman tuottajan yst{v{, ja
+OL,9,Gtorin ainoa riisipuuron myyj{ on
+OL,10,Gtuottajan puoliso. Kaupunki selvitt{{
+OL,11,Gasiaa.
+OL,12,FTampereen kaupunki selvitt{{
+OL,13,Fjoulutoriin liittyvi{
+OL,14,Festeellisyysep{ilyj{.
+OL,15,GJoulupuuron myyntiin kietoutuva vyyhti
+OL,16,Gsai alkunsa viikonloppuna Aamulehden
+OL,17,Guutisoinnista, jossa yritt{j{ syytti
+OL,18,Gtapahtuman tuottajaa Rami Lehtist{
+OL,19,Gl{hipiirins{ suosimisesta.
+OL,20,FYlen tietojen mukaan joulutorin
+OL,21,Fohjausryhm{n puheenjohtaja Saara
+OL,22,FSaarteinen on Lehtisen yst{v{.
+OL,23,K
+OL,26,@lDLXOh
+PN,51003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,2,K
+OL,3,BKirjasto poisti kakkukirjan
+OL,4,Bteko{lykuvien takia - kirjailija kokee,
+OL,5,Bett{ h{nt{ rangaistaan avoimuudesta
+OL,6,GSuomessa kirja-alan toimijoiden kesken
+OL,7,Gei ole sovittu, miten teko{lyn k{ytt|
+OL,8,Gtulisi kirjaan merkit{. Sari Sp}ra
+OL,9,Gkertoi k{yt|st{, mutta lukijat
+OL,10,Gsuuttuivat silti.
+OL,11,FTeko{lyn avulla loihditut kakkukuvat
+OL,12,Fjohtivat ruokakirjailija Sari Sp}ran
+OL,13,FKuivakakkukirjan poistamiseen Tampereen
+OL,14,Fkaupunginkirjastosta.
+OL,15,GKokoelmasta vastaava palvelup{{llikk|
+OL,16,GIsmo Santala vahvistaa, ett{ Tampereen
+OL,17,Gkirjastoista poistettiin nyt ensi
+OL,18,Gkertaa kirja teko{lyn k{yt|n takia.
+OL,19,FErikoisen tapauksesta tekee se, ett{
+OL,20,Fkirja on julkaistu jo vuonna 2024,
+OL,21,Fmutta keskustelu virisi vasta nyt.
+OL,22,K
+OL,23,K
+OL,26,@ldJUOh
+PN,51004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 4/5
 OL,2,K
 OL,3,BTapparan ilmoitettiin osallistuvan
 OL,4,Buuteen sarjaan, mutta taustayhti|
@@ -55,11 +110,11 @@ OL,21,FKiekko-Espoo, Tappara, TPS ja JYP
 OL,22,Faikovat perustaa uuden j{{kiekkosarjan,
 OL,23,Fjoka k{ynnistyisi jo syksyll{ 2027.
 OL,26,@mDEJOhLO]ndFMO]sd@AO]SO]yd@AOh
-PN,51003
-SC,0003
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,1,D]GPirkanmaa           TIISTAI    G 5/5
 OL,2,K
 OL,3,BTampere avasi kes{ty|haun
 OL,4,Benn{tysaikaisin jo ennen joulua -
@@ -83,59 +138,3 @@ OL,21,Fkertoo tiedotteessa.
 OL,22,GEnnen joulua avautuneessa haussa on
 OL,23,Gavoinna 42 kes{ty|paikkaa.
 OL,26,@ldPaOhzd@AOh
-PN,51004
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 4/5
-OL,2,K
-OL,3,BTeko{lyavusteinen tietomurto Fimlabiin
-OL,4,B- tekij{ ei ole harrastelija, sanoo
-OL,5,Btoimitusjohtaja
-OL,6,GHyvinvointialueiden omistaman Fimlabin
-OL,7,Gmukaan tietomurto kohdistui
-OL,8,Glomakkeisiin, joissa on asiakkaiden
-OL,9,Ghenkil|tietoja.
-OL,10,FLaboratorioyhti| Fimlabin s{hk|iseen
-OL,11,Flomakepalveluun on kohdistunut
-OL,12,Fteko{lyavusteinen tietomurto.
-OL,13,GFimlabin mukaan ulkopuolinen taho on
-OL,14,Gp{{ssyt luvattomasti lomakepalvelua
-OL,15,Gtukevaan j{rjestelm{{n ja ladannut
-OL,16,Glomakkeille tallennettuja tietoja.
-OL,17,FLomakkeet sis{lt{v{t asiakkaiden itse
-OL,18,Filmoittamia tietoja. Fimlabin mukaan ne
-OL,19,Fovat muun muassa nimi{,
-OL,20,Fhenkil|tunnuksia, yhteystietoja sek{
-OL,21,Ftilauksiin ja n{ytteenottoon liittyvi{
-OL,22,Ftietoja. Laboratoriotutkimusten
-OL,23,Ftuloksia lomakkeilla ei ole.
-OL,26,@ld@AOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 5/5
-OL,2,K
-OL,3,BEl{inklinikalle murtauduttiin jo toisen
-OL,4,Bkerran Yl|j{rven Kurussa - nyt poliisi
-OL,5,Bsai tekij{t kiinni
-OL,6,GKlinikalta varastettiin muun muassa
-OL,7,Gl{{keaineita. Teosta ep{ill{{n kolmea
-OL,8,Galle 30-vuotiasta miest{.
-OL,9,FYl|j{rven Kurussa sijaitsevalle
-OL,10,Fel{inl{{k{riasemalle murtauduttiin
-OL,11,Fvarhain maanantaiaamuna, tiedottaa
-OL,12,FSis{-Suomen poliisi.
-OL,13,GEl{inklinikalta anastettiin
-OL,14,Gl{{keaineita sek{ muuta irtainta
-OL,15,Gomaisuutta.
-OL,16,FYlen tietojen mukaan kyse on Haukivet-
-OL,17,Fel{inl{{k{riasemasta, jonne
-OL,18,Fmurtauduttiin viimeksi syyskuussa.
-OL,19,FTuolloin klinikalta varastettiin
-OL,20,FEuthasol-valmistetta, jota k{ytet{{n
-OL,21,Fel{inten lopettamiseen.
-OL,22,K
-OL,23,K
-OL,26,@lDMZOh

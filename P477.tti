@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/5
+OL,1,D]G         VOITTAJAVETO 1        G 1/7
 OL,2,K
 OL,3,BMJ{{kiekon U20 MM 2027, pistep|rssin vo
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 2/5
+OL,1,D]G         VOITTAJAVETO 5        G 2/7
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -55,7 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/5
+OL,1,D]G         SUPERTRIPLA 1         G 3/7
 OL,2,K
 OL,3,BMMiesten pujottelu - Madonna Di Campigl
 OL,5,K
@@ -81,7 +81,7 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 4/5
+OL,1,D]G         SUPERTRIPLA 3         G 4/7
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -107,7 +107,7 @@ PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 5/5
+OL,1,D]G         P[IV[N TRIO 1         G 5/7
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -129,3 +129,55 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ke 23.12. klo 20.00.
+PN,47706
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 2         G 6/7
+OL,2,K
+OL,3,BM         Puoliaika/lopputulos
+OL,5,K
+OL,6,Bkilpailu 1: Tottenham - Bournemouth
+OL,7,Bkilpailu 2: Ipswich T - Brentford
+OL,8,Bkilpailu 3: Fulham - Brighton
+OL,9,K
+OL,10,G 1 1/1
+OL,11,G 2 1/X
+OL,12,G 3 1/2
+OL,13,G 4 X/1
+OL,14,G 5 X/X
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 26.12. klo 17.00.
+PN,47707
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G 7/7
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Tshekki U20 - Norja U20
+OL,7,Bkilpailu 2: Ruotsi U20 - Suomi U20
+OL,8,Bkilpailu 3: Kanada U20 - Sveitsi U20
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.00.

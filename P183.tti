@@ -3,24 +3,24 @@ PN,18301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 1/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, ICEEMSTINA 170,05 EUR 21 C+1,48 C+15,89
-OL,6, ICEEMSTINB 354,69 EUR 21 C+1,48 C+20,38
-OL,7, ICEEUSTINA 160,65 EUR 21 C+0,28  C+8,20
-OL,8, ICEEUSTINB 383,94 EUR 21 C+0,28 C+12,66
-OL,9, ICEFINEQ   298,74 EUR 21 C+0,98 C+12,45
-OL,10, ICEFINET   169,52 EUR 21 C+0,98  C+8,07
-OL,11, ICEFROMARA 154,11 EUR 21 C+0,22 C+13,62
-OL,12, ICEFROMARB 307,23 EUR 21 C+0,21 C+20,79
-OL,13, ICEGUTENEA 188,43 EUR 21 F-0,56 C+10,69
-OL,14, ICEGUTENEB 482,92 EUR 21 F-0,56 C+15,74
-OL,15, ICEJASTINA 142,37 EUR 21 C+1,55 C+19,35
-OL,16, ICEJASTINB 292,77 EUR 21 C+1,55 C+23,98
-OL,17, ICEUSSTINA 344,37 EUR 21 C+0,37 C+13,35
-OL,18, ICEUSSTINB 703,73 EUR 21 C+0,37 C+18,10
+OL,5, ICEEMSTINA 167,44 EUR 22 F-1,54 C+13,40
+OL,6, ICEEMSTINB 349,24 EUR 22 F-1,54 C+17,79
+OL,7, ICEEUSTINA 161,87 EUR 22 C+0,76  C+9,22
+OL,8, ICEEUSTINB 386,86 EUR 22 C+0,76 C+13,72
+OL,9, ICEFINEQ   299,53 EUR 22 C+0,27 C+12,35
+OL,10, ICEFINET   169,97 EUR 22 C+0,27  C+7,97
+OL,11, ICEFROMARA 154,61 EUR 22 C+0,32 C+13,70
+OL,12, ICEFROMARB 308,21 EUR 22 C+0,32 C+20,88
+OL,13, ICEGUTENEA 188,29 EUR 22 F-0,08 C+10,42
+OL,14, ICEGUTENEB 482,55 EUR 22 F-0,08 C+15,45
+OL,15, ICEJASTINA 142,92 EUR 22 C+0,39 C+19,00
+OL,16, ICEJASTINB 293,91 EUR 22 C+0,39 C+23,62
+OL,17, ICEUSSTINA 343,14 EUR 22 F-0,36 C+12,73
+OL,18, ICEUSSTINB 701,21 EUR 22 F-0,36 C+17,45
 OL,19, INVEMAEQFE  19,53 EUR 22 F-1,41G      -
 OL,20, INVEMAEQFS  19,93 USD 22 F-1,43G      -
 OL,21, INVGLEQINS  18,46 USD 22 C+0,00G      -
@@ -30,7 +30,7 @@ PN,18302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 2/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 3/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 4/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 5/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18306
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 6/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18307
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 7/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18308
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 8/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -219,7 +219,7 @@ PN,18309
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G 9/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -246,7 +246,7 @@ PN,18310
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G10/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -273,7 +273,7 @@ PN,18311
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G11/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -300,7 +300,7 @@ PN,18312
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G12/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -318,16 +318,16 @@ OL,15, MANDGLOTEG   6,19 EUR 22 F-1,95 C+30,07
 OL,16, MANDMEDILD   1,70 EUR 22 C+0,43 C+12,22
 OL,17, MANDMEDILG   2,55 EUR 22 C+0,42 C+17,10
 OL,18, MANNOAOEFI 122,26 EUR 17 C+0,71  C+9,53
-OL,19, MLSTAMIF1  575,35 EUR 18 C+0,88 C+22,34
-OL,20, MLSTAMIF2  580,21 EUR 18 C+0,90 C+22,42
-OL,21, MLSTAMIF3  582,27 EUR 18 C+0,93 C+23,01
-OL,22, MLSTAMIFS  589,38 EUR 18 C+0,97 C+23,46
-OL,23, MLSTAMIS1  153,19 EUR 18 C+0,97 C+22,18
+OL,19, MLSTAMIF1  576,81 EUR 21 C+0,25 C+22,63
+OL,20, MLSTAMIF2  581,70 EUR 21 C+0,26 C+22,71
+OL,21, MLSTAMIF3  583,78 EUR 21 C+0,26 C+23,30
+OL,22, MLSTAMIFS  590,98 EUR 21 C+0,27 C+23,76
+OL,23, MLSTAMIS1  153,59 EUR 21 C+0,26 C+22,48
 PN,18313
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G13/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -354,7 +354,7 @@ PN,18314
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G14/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -381,7 +381,7 @@ PN,18315
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G15/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -408,7 +408,7 @@ PN,18316
 SC,0016
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G16/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -435,7 +435,7 @@ PN,18317
 SC,0017
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G17/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -444,16 +444,16 @@ OL,6, NMAAILMAK    1,11 EUR 22 F-0,06 C+21,77
 OL,7, NMAAILMAT    0,65 EUR 22 F-0,07 C+19,37
 OL,8, NNAEK       34,66 EUR 22 F-0,25 C+17,53
 OL,9, NNAET       28,04 EUR 22 F-0,25 C+13,97
-OL,10, NNGLOI125A 179,21 EUR 21 C+0,54 C+16,66
+OL,10, NNGLOI125A 178,34 EUR 22 F-0,48 C+15,72
 OL,11, NNIDXDAN1  306,75 DKK 22 C+0,95 C+13,75
-OL,12, NNIDXEMA   159,64 EUR 21 C+1,56 C+14,84
-OL,13, NNIDXEURA  185,71 EUR 21 C+0,31 C+10,28
-OL,14, NNIDXGLBA  242,85 EUR 21 C+0,38 C+16,71
+OL,12, NNIDXEMA   156,44 EUR 22 F-2,00 C+11,89
+OL,13, NNIDXEURA  186,70 EUR 22 C+0,53 C+11,10
+OL,14, NNIDXGLBA  241,95 EUR 22 F-0,37 C+16,07
 OL,15, NNIDXNOR1  354,63 NOK 22 C+1,20 C+30,15
 OL,16, NNIDXSUOM1 358,39 EUR 22 C+0,52 C+14,29
 OL,17, NNIDXSVER1 869,94 SEK 22 C+0,50 C+18,06
-OL,18, NNIDXTECA  274,61 EUR 21 C+0,42 C+23,65
-OL,19, NNIDXUSAA  275,02 EUR 21 C+0,31 C+18,55
+OL,18, NNIDXTECA  269,65 EUR 22 F-1,81 C+21,21
+OL,19, NNIDXUSAA  273,09 EUR 22 F-0,70 C+17,46
 OL,20, NNINSELEFA  10,44 EUR 22 C+0,57G      -
 OL,21, NNSMASWEIA 115,91 SEK 22 C+0,72 C+15,85
 OL,22, NORAVKASTA  5,49T NOK 22 C+0,81 C+21,86
@@ -462,7 +462,7 @@ PN,18318
 SC,0018
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G18/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -478,10 +478,10 @@ OL,13, NORGLOBDI   26,07 EUR 22 C+0,42 C+19,55
 OL,14, NORGLOBDIG  43,57 EUR 22 C+0,42 C+24,25
 OL,15, NORLASSTEA 149,49 EUR 22 F-1,78G      -
 OL,16, NORLASSTEB 154,32 EUR 22 F-1,78G      -
-OL,17, NORLBPEEMP 193,21 EUR 21 C+1,43G      -
-OL,18, NORLBPEJSP 163,78 EUR 21 C+1,41G      -
-OL,19, NORLBPESEQ 195,59 EUR 21 C+0,32G      -
-OL,20, NORLBPGSCP 245,46 EUR 21 C+0,29G      -
+OL,17, NORLBPEEMP 190,36 EUR 22 F-1,47G      -
+OL,18, NORLBPEJSP 164,59 EUR 22 C+0,50G      -
+OL,19, NORLBPESEQ 197,13 EUR 22 C+0,79G      -
+OL,20, NORLBPGSCP 245,16 EUR 22 F-0,12G      -
 OL,21, NORLECHSEP 213,14 EUR 22 F-1,78G      -
 OL,22, NORLECHSEQ 214,80 EUR 22 F-1,78G      -
 OL,23, NORLEEMSUQ 139,75 EUR 22 F-1,37G      -
@@ -489,7 +489,7 @@ PN,18319
 SC,0019
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G19/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -497,8 +497,8 @@ OL,5, NORLEEUSE1  10,42 EUR 23 C+0,00G      -
 OL,6, NORLEGDSE1  11,48 USD 23 C+0,00G      -
 OL,7, NORLEGLSU1  11,66 USD 23 C+0,00G      -
 OL,8, NORLEMPEUQ 116,75 EUR 22 F-0,03G      -
-OL,9, NORLENASUQ 216,40 EUR 21 C+0,31G      -
-OL,10, NORLENHEUP 211,13 EUR 21 C+0,27G      -
+OL,9, NORLENASUQ 215,62 EUR 22 F-0,36G      -
+OL,10, NORLENHEUP 212,26 EUR 22 C+0,54G      -
 OL,11, NORLGDIVE  209,87 EUR 22 F-0,11G      -
 OL,12, NORLGLCLIQ 135,74 EUR 22 C+0,36G      -
 OL,13, NORLGLLISP  14,80 EUR 22 C+1,24G      -
@@ -516,7 +516,7 @@ PN,18320
 SC,0020
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G20/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -543,7 +543,7 @@ PN,18321
 SC,0021
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G21/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -570,7 +570,7 @@ PN,18322
 SC,0022
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 23.12. 11:40
+OL,1,D]GRahastojen arvot 23.12. 17:40
 OL,2,D]FOsakerahastot I-N             G22/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

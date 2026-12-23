@@ -1,18 +1,73 @@
 DE,Yle TV1 HD
-PN,28300
-SC,0000
+PN,28301
+SC,0001
 PS,8140
-OL,1,D]GCHL-J[[KIEKKO         B]D
+CT,8,T
+OL,1,D]GCHL-J[[KIEKKO         B]D15.12.D 1/3
+OL,2,K
+OL,3,BPUOLIV[LIER[T
+OL,4,K
+OL,5, Pardubice      - Eisb{ren     B    7-4
+OL,6,FKaut           6FTiffels       28
+OL,7,FMandat         7FDamiani       43
+OL,8,FPoulicek      14FH|rdler       53
+OL,9,FMandat        21FFoudy         55
+OL,10,FTourigny      22
+OL,11,FKostalek      48
+OL,12,FKondelik      59
+OL,13,K
+OL,14,CYhteismaalit 10-11
+OL,15,K
+OL,16, Skellefte}     - Fribourg     B    4-0
+OL,17,FPudas          0
+OL,18,FBergqvist      1
+OL,19,FAagaard       34
+OL,20,FForsfj{ll     51
+OL,21,K
+OL,22,CYhteismaalit 7-0
+OL,23,K
+PN,28302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GCHL-J[[KIEKKO         B]D15.12.D 2/3
+OL,2,K
+OL,3,BPUOLIV[LIER[T
+OL,4,K
+OL,5, K|lner Haie    - Fr|lunda     B    2-3
+OL,6,BKemil{inen    17BPuistola      10
+OL,7,FAubry         33FFagemo        37
+OL,8,                 B(Puistola)
+OL,9,                 FClarke        39
+OL,10,K
+OL,11,CYhteismaalit 4-9
+OL,12,K
+OL,13, Davos          - Mannheim     B    2-3
+OL,14,FLemieux       29FPlachta       24
+OL,15,FAsplund       39FBrown         48
+OL,16,                 FMattinen      58
+OL,17,K
+OL,18,CYhteismaalit 3-7
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,28303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GCHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
 OL,3,BV[LIER[T
 OL,4,K
 OL,5,B12.01.
-OL,6,GMannheim       - Eisb{ren     G19.00
-OL,7,GFr|lunda       - Skellefte}   G19.00
+OL,6, Mannheim       - Eisb{ren     G20.00
+OL,7, Fr|lunda       - Skellefte}   G20.00
 OL,8,K
 OL,9,B19.01.
-OL,10,GEisb{ren       - Mannheim     G19.00
-OL,11,GSkellefte}     - Fr|lunda     G19.00
+OL,10, Eisb{ren       - Mannheim     G20.00
+OL,11, Skellefte}     - Fr|lunda     G20.00
 OL,12,K
 OL,13,K
 OL,14,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

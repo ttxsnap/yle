@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Keskiviikko 23.12.
 OL,3,T#########^W############################
-OL,4, 10.00GSuomiLOVEETBAC>353
-OL,5, 11.15GSeitsem{s taivasETBAC>353
-OL,6, 12.05GVintage-valtakuntaETBAC>353
-OL,7, 12.35GOsta, tuunaa ja myyBAC>353
-OL,8, 13.05GEr{tulillaETBAC>353
-OL,9, 13.35GTanskalaisen maajussin jouluBA
-OL,10,      C>353
-OL,11, 14.35GTiett|m{n taipaleen takana -
-OL,12,      GjouluBAC>353
-OL,13, 15.35GMetsolatG(S)ETC>353
-OL,14, 16.30GSiskonpeti: JouluautoiluG(S)ET
-OL,15,      C>353
-OL,16, 16.35GK{tev{n em{nn{n juhlatG(S)ETC>353
-OL,17, 17.00GPikku KakkonenETBA
-OL,18, 17.45GJoulukalenteri: J{{t{v{ seikkailu
-OL,19,      G(S)ETC>353
-OL,20, 18.00GSuomiLOVEETBAC>354
-OL,21, 19.15GEr{tulillaETFAC>354
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Keskiviikko 23.12.
-OL,3,T#########^W############################
-OL,4, 19.45GJoulukalenteri: J{{t{v{ seikkailu
-OL,5,      G(S)ETC>354
-OL,6, 20.00GPoliisiopiskelijatG(7)ETBAC>354
-OL,7, 20.30GLinnaG(7)ETBAC>354
-OL,8, 21.00GToive-elokuva: MummolaG(7)ETC>354
-OL,9,      C&357
-OL,10, 22.55GOuto historiaG(12)ETBAC>354
-OL,11, 23.45GR{j{hdysherkk{G(12)ETBAC>354
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4, 16.35GK{tev{n em{nn{n juhlatG(S)ETC>353
+OL,5, 17.00GPikku KakkonenETBA
+OL,6, 17.45GJoulukalenteri: J{{t{v{ seikkailu
+OL,7,      G(S)ETC>353
+OL,8, 18.00GSuomiLOVEETBAC>354
+OL,9, 19.15GEr{tulillaETFAC>354
+OL,10, 19.45GJoulukalenteri: J{{t{v{ seikkailu
+OL,11,      G(S)ETC>354
+OL,12, 20.00GPoliisiopiskelijatG(7)ETBAC>354
+OL,13, 20.30GLinnaG(7)ETBAC>354
+OL,14, 21.00GToive-elokuva: MummolaG(7)ETC>354
+OL,15,      C&357
+OL,16, 22.55GOuto historiaG(12)ETBAC>354
+OL,17, 23.45GR{j{hdysherkk{G(12)ETBAC>354
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

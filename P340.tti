@@ -6,33 +6,6 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Keskiviikko 23.12.
 OL,3,S#######################################
-OL,4, 10.52GYksi on hyv{{ seuraa
-OL,5, 11.00GKlassinen kattausC>345
-OL,6, 11.57GP{iv{n mietelause ja Turun
-OL,7,      Gtuomiokirkon kello ly| 12C>345
-OL,8, 12.00GYle Uutiset ja s{{
-OL,9, 12.05G12 diktaattoria: Ugandan kauhu
-OL,10,      GMilton OboteC>345
-OL,11, 12.35GMusiikkikamariC>345
-OL,12, 13.00GTiedetrippi: K13J1 Jevonsin
-OL,13,      Gparadoksin vangitC>345
-OL,14, 13.28GYksi on hyv{{ seuraaC>345
-OL,15, 13.35GAitiovieras: Kirjailija, muusikko
-OL,16,      GJarkko Martikainen - hyv{st{
-OL,17,      Gel{m{st{C>345
-OL,18, 14.00GMusiikkiaitio: Tuleppa joulu
-OL,19,      Gjongen kongenC>345
-OL,20, 15.00GKulttuuriykk|nen: V{rien s{{delty
-OL,21,      GmaailmaC>346
-OL,22, 16.00GYle Uutiset ja s{{
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Keskiviikko 23.12.
-OL,3,S#######################################
 OL,4, 16.07GFaunin iltap{iv{C>346
 OL,5, 17.00GYle Uutiset ja s{{
 OL,6, 17.05GUutispodcast: Harry Potter on
@@ -54,11 +27,11 @@ OL,21,K
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@ydSgOh
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Keskiviikko 23.12.
 OL,3,S#######################################
 OL,4, 22.50GAitiovieras: "Jouluruokaa tarjoo
@@ -81,11 +54,11 @@ OL,20, 09.00GYle Uutiset
 OL,21, 09.04GMuistojen bulevardi
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 10.00GMarko Gustafsson: K{{nnekohdissa
@@ -108,11 +81,11 @@ OL,20, 14.30GBarokin ajan joulumusiikkia
 OL,21, 15.00GJumalanpalvelus Tampereen
 OL,22,      GMessukyl{n kirkosta
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 15.45GJoulumusiikkia: Joulu Ainolassa
@@ -129,10 +102,37 @@ OL,14, 18.45GTiernapojat
 OL,15, 19.00GYle Uutiset ja s{{
 OL,16, 19.03GKonsertti: J.S: Bachin
 OL,17,      GJouluoratorio
-OL,18, 21.00GHavaintoja muutoksesta: Joulun
-OL,19,      Gmakuja, tonttuja ja taikaa
-OL,20, 21.52GAitiovieras: Kirjailija, muusikko
-OL,21,      GJarkko Martikainen - hyv{st{
-OL,22,      Gel{m{st{
+OL,18, 20.53GRadio 1 soi
+OL,19, 21.00GHavaintoja muutoksesta: Joulun
+OL,20,      Gmakuja, tonttuja ja taikaa
+OL,21, 22.19GJazzklubi: Jazzklubi tunnelmoi
+OL,22,      Gjoulua
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@pdReOh
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Torstai 24.12.
+OL,3,S#######################################
+OL,4, 23.18GRadio 1 soi
+OL,5, 23.23GTaiteilijan joulusaarna:
+OL,6,      GSaarnaajana Atte Kilpinen
+OL,7, 23.40GJouluaaton Y|klassinen
+OL,8,K
+OL,9,     B  Perjantai 25.12.B
+OL,10, 07.56GTervetuloa jumalanpalvelukseen
+OL,11, 08.00GJumalanpalvelus Pyh{n Katariinan
+OL,12,      Gkirkosta Turusta
+OL,13, 09.00GYle Uutiset
+OL,14, 09.04GMuistojen bulevardi
+OL,15, 10.00GTaiteilijatapaaminen: Mari Palo
+OL,16,      Gja Markku M{kinen
+OL,17, 11.00GNarrin aamulaulu - T{hti ja
+OL,18,      Git{maan tiet{j{t
+OL,19, 12.00GYle Uutiset ja s{{
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]  GGALis{tietoja sivuilla 344-348

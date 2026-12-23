@@ -8,11 +8,11 @@ OL,3,  Fpvm      klo rata
 OL,4,ke 23.12. 18:07 Teivo (02)F      Toto75
 OL,5,          19:30 Bolln{s (50)F    Toto75
 OL,6,          14:55 Deauville (79)
-OL,7,          12:55 Bordeaux Le (76)
-OL,8,          17:32 Cabourg (77)
-OL,9,          18:20 Gelsenkirch (78)
-OL,10,          13:20 Axevalla (55)B   Toto5
-OL,11,          17:30 Jarlsberg (67)F  Toto65
+OL,7,          17:32 Cabourg (77)
+OL,8,          18:20 Gelsenkirch (78)
+OL,9,          17:30 Jarlsberg (67)F  Toto65
+OL,10,          12:55 Bordeaux Le (76)
+OL,11,          13:20 Axevalla (55)B   Toto5
 OL,12,to 24.12. 13:11 Vincennes ( (79)
 OL,13,          13:11 Vincennes (47)
 OL,14,          12:53 Pau (76)
@@ -111,7 +111,7 @@ OL,1,D]MGL{ht|listat Teivo (02)   23.12G 5/5
 OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2100 m     Tasoitusajo 2100 m
-OL,6, G1 Empress Boogie   G1 Max di Quattro
+OL,6, G1 Empress Boogie   A1 Max di Quattro
 OL,7, G2 Life On Mars     G2 Proffs
 OL,8, G3 Lady Godiva      G3 Rehab
 OL,9, G4 Grainfield Rocky G4 Global BewaF2120
@@ -119,7 +119,7 @@ OL,10, G5 Incredible Comet G5 No Limit Royalty
 OL,11, G6 Global Ginger    G6 Amazing Player
 OL,12, G7 Allure d'Ulan    G7 Goeland d'Haufor
 OL,13, G8 Luck's Easy      A8 Yolo Savoy
-OL,14, G9 Saga Wania       G9 Mr Stahl
+OL,14, A9 Saga Wania       G9 Mr Stahl
 OL,15,G10 Wishtobeperfect G10 Astrum
 OL,16,G11 Real Rocketman  G11 Heradames
 OL,17,G12 Amazing Secret  G12 Ciak Bi

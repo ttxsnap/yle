@@ -204,16 +204,16 @@ OL,9, 22.25GOptimistin opas planeetalleBA
 OL,10, 23.15GTuntematon suoETBA
 OL,11,K
 OL,12,     B  Tiistai 29.12.B
-OL,13, 00.10GBelzebubsG(7)ETBA
-OL,14, 06.20GMeid{n maamme - V}rt land: Koko
-OL,15,      GSuomiBA
-OL,16, 06.50GPikku Kakkonen
-OL,17, 06.51GNimip{iv{onnittelu: 29.12.FA
-OL,18, 06.52GKuu ja min{G(S)ET
-OL,19, 07.15GMaijuliG(S)ET
-OL,20, 07.20GPikku KakkonenFA
-OL,21, 07.21GRikkeG(S)ETFA
-OL,22, 07.27GTipoG(S)ET
+OL,13, 06.20GMeid{n maamme - V}rt land: Koko
+OL,14,      GSuomiBA
+OL,15, 06.50GPikku Kakkonen
+OL,16, 06.51GNimip{iv{onnittelu: 29.12.FA
+OL,17, 06.52GKuu ja min{G(S)ET
+OL,18, 07.15GMaijuliG(S)ET
+OL,19, 07.20GPikku KakkonenFA
+OL,20, 07.21GRikkeG(S)ETFA
+OL,21, 07.27GTipoG(S)ET
+OL,22, 07.34GPikku Kakkonen
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32209
 SC,0009
@@ -222,25 +222,25 @@ CT,8,T
 OL,1,D]         G]                    DD 9/13
 OL,2,D]GTV2     G]D    Tiistai 29.12.
 OL,3,T#########^W############################
-OL,4, 07.34GPikku Kakkonen
-OL,5, 07.35GMuruG(S)ET
-OL,6, 07.46GPii ja PojuG(S)ET
-OL,7, 07.57GPikku Kakkonen
-OL,8, 07.59GOktonautit ja vesil{isten joulu
-OL,9,      G(S)ET
-OL,10, 08.22GAskarrellaanET
-OL,11, 08.29GRossi ja RymyG(S)ET
-OL,12, 08.40GNimip{iv{onnittelu: 29.12.FA
-OL,13, 08.42GPikku Kakkonen
-OL,14, 08.44GAthleticusG(S)BA
-OL,15, 08.46GBelfort & LupinG(S)ETBA
-OL,16, 09.08GPatu-koiraG(7)ET
-OL,17, 09.31GQuentin Blaken tarinoitaG(S)ETBA
-OL,18, 10.00GRisto R{pp{{j{ ja Liukas Lennart
-OL,19,      G(S)ETBA
-OL,20, 11.20GStanley Tucci ItaliassaBA
-OL,21, 12.00GReinikainenG(S)ETBA
-OL,22, 12.35GSeitsem{s taivasETFA
+OL,4, 07.35GMuruG(S)ET
+OL,5, 07.46GPii ja PojuG(S)ET
+OL,6, 07.57GPikku Kakkonen
+OL,7, 07.59GOktonautit ja vesil{isten joulu
+OL,8,      G(S)ET
+OL,9, 08.22GAskarrellaanET
+OL,10, 08.29GRossi ja RymyG(S)ET
+OL,11, 08.40GNimip{iv{onnittelu: 29.12.FA
+OL,12, 08.42GPikku Kakkonen
+OL,13, 08.44GAthleticusG(S)BA
+OL,14, 08.46GBelfort & LupinG(S)ETBA
+OL,15, 09.08GPatu-koiraG(7)ET
+OL,16, 09.31GQuentin Blaken tarinoitaG(S)ETBA
+OL,17, 10.00GRisto R{pp{{j{ ja Liukas Lennart
+OL,18,      G(S)ETBA
+OL,19, 11.20GStanley Tucci ItaliassaBA
+OL,20, 12.00GReinikainenG(S)ETBA
+OL,21, 12.35GSeitsem{s taivasETFA
+OL,22, 13.25GVintage-valtakuntaETBA
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32210
 SC,0010
@@ -249,24 +249,24 @@ CT,8,T
 OL,1,D]         G]                    DD10/13
 OL,2,D]GTV2     G]D    Tiistai 29.12.
 OL,3,T#########^W############################
-OL,4, 13.25GVintage-valtakuntaETBA
-OL,5, 13.55GIslannin pojat Isossa-
-OL,6,      GBritanniassa
-OL,7, 14.21GEr{tulillaETFA
-OL,8, 14.50GKauppakaupunkien aarteitaBA
-OL,9, 15.50GUnelmakoti: dokumentti
-OL,10, 16.20GUnelmakoti Sisiliassa -
-OL,11,      Gvintagematka
-OL,12, 16.52GKatsojien kesken HoopiETBA
-OL,13, 17.25GM{kihypyn maailmancup, miesten
-OL,14,      Gsuurm{kiFA
-OL,15, 19.30GReinikainenG(S)ETBA
-OL,16, 20.00GReinikainenG(S)ETBA
-OL,17, 20.35GEr{tulillaET
-OL,18, 21.05GYhdysvaltojen mahtava etel{BA
-OL,19, 21.55GSolsidan - Onnea onkimassaG(7)
-OL,20, 22.20GLinnamurhatG(12)BA
-OL,21, 23.10GJengikouluG(12)
+OL,4, 13.55GIslannin pojat Isossa-
+OL,5,      GBritanniassa
+OL,6, 14.21GEr{tulillaETFA
+OL,7, 14.50GKauppakaupunkien aarteitaBA
+OL,8, 15.50GUnelmakoti: dokumentti
+OL,9, 16.20GUnelmakoti Sisiliassa -
+OL,10,      Gvintagematka
+OL,11, 16.52GKatsojien kesken HoopiETBA
+OL,12, 17.25GM{kihypyn maailmancup, miesten
+OL,13,      Gsuurm{kiFA
+OL,14, 19.30GReinikainenG(S)ETBA
+OL,15, 20.00GReinikainenG(S)ETBA
+OL,16, 20.35GEr{tulillaET
+OL,17, 21.05GYhdysvaltojen mahtava etel{BA
+OL,18, 21.55GSolsidan - Onnea onkimassaG(7)
+OL,19, 22.20GLinnamurhatG(12)BA
+OL,20, 23.10GJengikouluG(12)
+OL,21,K
 OL,22,K
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32211

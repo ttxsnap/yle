@@ -3,24 +3,24 @@ PN,18001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 23.12. 11:34  G 1/4
+OL,1,D]GHelsingin P|rssi 23.12. 17:34  G 1/4
 OL,2,D]FVAIHDOT LISTOITTAIN               EUR
 OL,3, OMXH Cap yht.                       n/a
 OL,4, OMXH Large Cap                        0
 OL,5, OMXH Mid Cap                        n/a
 OL,6, OMXH Small Cap                      n/a
 OL,7,D]FTOIMIALAINDEKSIT              MUUTOS%
-OL,8, Energia                6 094,36  F-0,72
-OL,9, Perusteollisuus        1 043,01  C+1,00
-OL,10, Teollisuustuotteet ja  2 416,79  C+1,07
-OL,11, Peruskulutustuotteet   1 430,81  C+0,64
-OL,12, Terveydenhuolto        3 649,42  C+0,65
-OL,13, Tietoliikennepalvelut  4 059,20  C+0,54
-OL,14, Yleishy|dylliset palv  1 119,92  C+0,50
-OL,15, Rahoitus               2 829,30  C+0,97
-OL,16, Teknologia               850,96  F-0,05
-OL,17, Kulutushy|dykkeet      1 082,75  C+0,49
-OL,18, Kiinteist|yhti|t         593,82  C+0,00
+OL,8, Energia                6 097,13  F-0,68
+OL,9, Perusteollisuus        1 050,41  C+1,72
+OL,10, Teollisuustuotteet ja  2 428,29  C+1,55
+OL,11, Peruskulutustuotteet   1 437,54  C+1,12
+OL,12, Terveydenhuolto        3 670,81  C+1,24
+OL,13, Tietoliikennepalvelut  4 096,05  C+1,45
+OL,14, Yleishy|dylliset palv  1 123,82  C+0,85
+OL,15, Rahoitus               2 835,75  C+1,20
+OL,16, Teknologia               858,21  C+0,80
+OL,17, Kulutushy|dykkeet      1 081,29  C+0,36
+OL,18, Kiinteist|yhti|t         600,26  C+1,09
 OL,19,K
 OL,20,K
 OL,21,K
@@ -30,25 +30,25 @@ PN,18002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 23.12. 11:34  G 2/4
+OL,1,D]GHelsingin P|rssi 23.12. 17:34  G 2/4
 OL,2,D]FINDEKSIT                      MUUTOS%
-OL,3, OMX Helsinki          13 093,44  C+0,75
-OL,4, OMX Helsinki Cap       9 770,92  C+0,77
-OL,5, OMX Helsinki 25        6 238,90  C+0,75
-OL,6, OMX Stockholm 30       3 356,66  C+1,12
-OL,7, OMX Copenhagen 20      1 652,19  C+0,29
-OL,8, OMX Nordic 40          2 688,95  C+0,86
+OL,3, OMX Helsinki          13 152,33  C+1,20
+OL,4, OMX Helsinki Cap       9 813,09  C+1,20
+OL,5, OMX Helsinki 25        6 268,92  C+1,23
+OL,6, OMX Stockholm 30       3 371,49  C+1,57
+OL,7, OMX Copenhagen 20      1 660,23  C+0,77
+OL,8, OMX Nordic 40          2 702,95  C+1,38
 OL,9,D]FENITEN VAIHDETUT OSAKKEET         EUR
-OL,10, Nordea Bank                       6,42M
-OL,11, Nokia                             6,09M
-OL,12, Upm-Kymmene Corp                   2,3M
-OL,13, Neste                             2,14M
-OL,14, Konecranes                        2,12M
-OL,15, Stora Enso R                      1,51M
-OL,16, Sampo 'A'                         1,46M
-OL,17, W{rtsil{                          1,43M
-OL,18, Kone                              1,33M
-OL,19, Valmet                             1,2M
+OL,10, Nokia                            20,24M
+OL,11, Nordea Bank                      17,09M
+OL,12, Neste                             6,32M
+OL,13, Sampo 'A'                         5,82M
+OL,14, Upm-Kymmene Corp                  5,66M
+OL,15, Stora Enso R                      5,12M
+OL,16, W{rtsil{                          4,73M
+OL,17, Kone                              4,37M
+OL,18, Konecranes                         3,9M
+OL,19, Valmet                            3,44M
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,53 +57,53 @@ PN,18003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 23.12. 11:34  G 3/4
+OL,1,D]GHelsingin P|rssi 23.12. 17:34  G 3/4
 OL,2,D]F10 nousijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Kesla A         B11:20G   29680  C+9,59
-OL,5,   4,00    4,06    3,76     4,16    4,00
-OL,6, Koskisen        B11:33G   11224  C+4,38
-OL,7,   8,08    8,10    7,76     8,18    8,10
-OL,8, Biohit B        B11:32G   55534  C+4,14
-OL,9,  1,735   1,765    1,67    1,765    1,76
-OL,10, Nurminen LogistiB11:14G    5938  C+3,61
-OL,11,   0,43   0,435    0,42     0,43    0,43
-OL,12, Scanfil         B11:04G    3955  C+3,56
-OL,13,  12,72   12,80   12,74    12,80   12,80
-OL,14, Orthex          B11:30G    2087  C+3,07
-OL,15,   4,30    4,37    4,30     4,37    4,37
-OL,16, SRV Yhtiot      B11:29G   47123  C+2,70
-OL,17,   7,56    7,64    7,40     7,62    7,62
-OL,18, Endomines FinlanB11:32G   84956  C+2,49
-OL,19,   6,97    6,99    6,90     7,11    6,99
-OL,20, Kempower        B11:34G  375507  C+2,45
-OL,21,  4,998    5,01    4,88    5,015    5,01
-OL,22, GRK Infra       B11:33G  164875  C+2,19
-OL,23,  20,90   21,05   20,55    21,15   21,00
+OL,4, Nurminen LogistiB17:33G   72674  C+8,43
+OL,5,  0,444    0,45    0,42    0,452    0,45
+OL,6, SRV Yhtiot      B17:29G  131935  C+5,93
+OL,7,   7,84    7,90    7,40     7,90    7,86
+OL,8, Koskisen        B17:26G   26690  C+5,67
+OL,9,   8,04    8,20    7,76     8,22    8,20
+OL,10, Alisa Bank      B17:32G    5807  C+5,56
+OL,11, 0,0894   0,095   0,089    0,095   0,095
+OL,12, Robit           B17:19G   35487  C+5,41
+OL,13,  1,155    1,17    1,11    1,175    1,17
+OL,14, Orthex          B17:26G   37707  C+4,72
+OL,15,   4,37    4,44    4,30     4,44    4,44
+OL,16, Mets{ Board A   B17:32G   57719  C+4,39
+OL,17,   3,08    3,12    2,96     3,12    3,09
+OL,18, Kesla A         B17:32G   48926  C+4,38
+OL,19,   3,81    3,93    3,76     4,16    3,81
+OL,20, Endomines FinlanB17:34G  290130  C+3,81
+OL,21,   7,01    7,08    6,88     7,11    7,08
+OL,22, Ilkka Oyj       B17:11G   34642  C+3,78
+OL,23,   3,81    3,84    3,72     3,84    3,84
 PN,18004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GHelsingin P|rssi 23.12. 11:34  G 4/4
+OL,1,D]GHelsingin P|rssi 23.12. 17:34  G 4/4
 OL,2,D]F10 laskijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Wetteri         B10:25G    2682  F-7,14
-OL,5,  0,061  0,0636  0,0596   0,0642  0,0598
-OL,6, Suominen        B10:36G    1685  F-4,94
-OL,7,   0,39   0,396   0,384     0,40   0,385
-OL,8, Rebl Group      B11:04G    2990  F-3,55
-OL,9,  0,815    0,83   0,815     0,83   0,815
-OL,10, Digitalist GroupB11:32G    1390  F-2,56
-OL,11,   1,12    1,14   1,135     1,17    1,14
-OL,12, Siili Solutions B11:34G   13465  F-2,41
-OL,13,   2,44    2,48    2,43     2,51    2,43
-OL,14, Eezy            B11:31G   28167  F-2,38
-OL,15,  0,123   0,126  0,1225   0,1295   0,123
-OL,16, United Bankers  B11:29G    6560  F-2,38
-OL,17,  20,50   20,60   20,50    20,50   20,50
-OL,18, ]landsbanken A  B11:06G    2290  F-2,18
-OL,19,  44,90   45,80   44,90    45,00   44,90
-OL,20, Solteq          B11:23G    2323  F-2,13
-OL,21,   0,23   0,235    0,23     0,23    0,23
-OL,22, Tulikivi A      B11:08G    2229  F-1,74
-OL,23,  0,451   0,458   0,451    0,458   0,451
+OL,4, Honkarakenne B  B17:01G   25589  F-4,29
+OL,5,   2,24    2,32    2,23     2,33    2,23
+OL,6, Digitalist GroupB16:39G   12133  F-3,85
+OL,7,   1,12   1,125   1,125     1,17   1,125
+OL,8, United Bankers  B17:07G   28642  F-3,81
+OL,9,  20,30   20,80   20,10    20,80   20,20
+OL,10, Wetteri         B15:27G    9112  F-3,73
+OL,11,  0,062  0,0634  0,0596   0,0642   0,062
+OL,12, Investors House B17:14G   18038  F-2,05
+OL,13,   2,39    2,40    2,39     2,46    2,39
+OL,14, Panostaja       B17:31G    8185  F-1,93
+OL,15,  0,355   0,375   0,355    0,365   0,355
+OL,16, Tulikivi A      B15:28G    6250  F-1,74
+OL,17,  0,452   0,457   0,451    0,458   0,451
+OL,18, Solteq          B17:31G    3939  F-1,70
+OL,19,   0,23   0,231    0,23    0,236   0,231
+OL,20, SSH Com SecurityB17:33G  114822  F-1,47
+OL,21,   2,69    2,72    2,69    2,795    2,69
+OL,22, Reaktor Group   B17:04G   48636  F-1,32
+OL,23,   6,72    6,76    6,70     6,84    6,75

@@ -1,50 +1,22 @@
 DE,Yle TV1 HD
-PN,30801
-SC,0001
+PN,30800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 1/2
+OL,1,F]G        B]                   D   1/1
 OL,2,F]DSUB     B]DD   Keskiviikko 23.12.
 OL,3,V#########^R############################
-OL,4,G10.45GEi saa nauraa
-OL,5,G11.10GEi saa nauraa
-OL,6,G11.35GSuurmestari
-OL,7,G12.25GSalatut el{m{t
-OL,8,G12.50GLiikennepoliisit UK
-OL,9,G13.45GT{m{ on t{m{
-OL,10,G14.30GSuurmestari UK
-OL,11,G15.25GJulkkisten tietotoimisto
-OL,12,G15.50GOta rahat ja juokse
-OL,13,G16.40GNHL-sirkus
-OL,14,G17.05GLiikennepoliisit UK
-OL,15,G18.10GJarkko Tammisen maailma
-OL,16,G18.40GThe Joulukalenteri
-OL,17,G19.00GHarjunp{{
-OL,18,G20.35GVinti|t
-OL,19,G21.00GElokuva: Wallander: Salaisuus
-OL,20,G22.45GElokuva: A Day to Die
-OL,21,G00.40GSiskoni on noita
-OL,22,G01.25GSanansaattajat
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 2/2
-OL,2,F]DSUB     B]DD   Keskiviikko 23.12.
-OL,3,V#########^R############################
-OL,4,G18.40GThe Joulukalenteri
-OL,5,G19.00GHarjunp{{
-OL,6,G20.35GVinti|t
-OL,7,G21.00GElokuva: Wallander: Salaisuus
-OL,8,G22.45GElokuva: A Day to Die
-OL,9,G00.40GSiskoni on noita
-OL,10,G01.25GSanansaattajat
-OL,11,G02.10GPit{{k| olla huolissaan?
-OL,12,G02.55GStadi vs. Lande
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4,G16.40GNHL-sirkus
+OL,5,G17.05GLiikennepoliisit UK
+OL,6,G18.10GJarkko Tammisen maailma
+OL,7,G18.40GThe Joulukalenteri
+OL,8,G19.00GHarjunp{{
+OL,9,G20.35GVinti|t
+OL,10,G21.00GElokuva: Wallander: Salaisuus
+OL,11,G22.45GElokuva: A Day to Die
+OL,12,G00.40GSiskoni on noita
+OL,13,G01.25GSanansaattajat
+OL,14,G02.10GPit{{k| olla huolissaan?
+OL,15,G02.55GStadi vs. Lande
 OL,16,K
 OL,17,K
 OL,18,K
@@ -52,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,F]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

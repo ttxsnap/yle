@@ -1,31 +1,40 @@
 {
  "service": "Yle TV1 HD",
  "pid": 49,
- "pages": 479,
- "subpages": 1853,
+ "pages": 478,
+ "subpages": 1825,
  "hex_pages": [],
- "saved": "2026-12-23T09:58:16+0000",
+ "saved": "2026-12-23T15:56:29+0000",
  "header": {
   "page": "100",
-  "raw": "100 YLE TEKSTI-TV 23.12.11:58:01"
+  "raw": "100 YLE TEKSTI-TV 23.12.17:56:11"
  },
- "x26_pages": 461,
+ "x26_pages": 468,
  "rolling_pages": [
   "100",
+  "378",
   "425"
  ],
  "data_pages": {},
  "dvr_overflows": 0,
- "cn_db": 30.56,
+ "cn_db": 30.17,
  "mhz": 290,
  "kept_missing": {
-  "645": {
-   "runs": 3,
-   "last_seen": "2026-12-22T15:58:18+0000"
+  "138": {
+   "runs": 1,
+   "last_seen": "2026-12-23T09:58:16+0000"
   },
-  "647": {
-   "runs": 3,
-   "last_seen": "2026-12-22T15:58:18+0000"
+  "203": {
+   "runs": 1,
+   "last_seen": "2026-12-23T09:58:16+0000"
+  },
+  "204": {
+   "runs": 1,
+   "last_seen": "2026-12-23T09:58:16+0000"
+  },
+  "218": {
+   "runs": 1,
+   "last_seen": "2026-12-23T09:58:16+0000"
   }
  }
 }
