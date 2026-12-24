@@ -1,76 +1,19 @@
 DE,Yle TV1 HD
-PN,30101
+PN,30100
 SC,0000
 PS,8140
-CT,8,T
 OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Torstai 24.12.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{BA
-OL,5, 17.00GYle Uutiset 17.00ETBA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,7, 17.52GSylvian joululauluETBAC>351
-OL,8, 17.55GJouluntoivotusETBAC>351
-OL,9, 18.00GYle Uutiset 18.00ETFA
-OL,10, 18.10GEl{v{ arkisto: JouluvalkoETBA
-OL,11,      C>352
-OL,12, 18.30GLumilinnaG(S)ETC>352
-OL,13, 19.00GOopperan ja baletin jouluETBA
-OL,14,      C>352
-OL,15, 20.20GTuntemani talviBAC>352
-OL,16, 20.29GYle Uutiset 20.30ETFA
-OL,17, 20.45GDiandran ja Aarnen kauneimmat
-OL,18,      GjoululaulutETBAC>352
-OL,19, 21.45GSalmi SalmestaETBAC>352
-OL,20, 22.45GClub for Five: JoulunaETBAC>352
-OL,21, 23.45GSvengaava JouluETBAC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Torstai 24.12.
-OL,3,Q#########^S############################
-OL,4, 16.50GNovosti YleBA
-OL,5, 16.55GYle Uutiset viittomakielell{BA
-OL,6, 17.00GYle Uutiset 17.00ETBA
-OL,7, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,8, 17.52GSylvian joululauluETBAC>351
-OL,9, 17.55GJouluntoivotusETBAC>351
-OL,10, 18.00GYle Uutiset 18.00ETFA
-OL,11, 18.10GEl{v{ arkisto: JouluvalkoETBA
-OL,12,      C>352
-OL,13, 18.30GLumilinnaG(S)ETC>352
-OL,14, 19.00GOopperan ja baletin jouluETBA
-OL,15,      C>352
-OL,16, 20.20GTuntemani talviBAC>352
-OL,17, 20.29GYle Uutiset 20.30ETFA
-OL,18, 20.45GDiandran ja Aarnen kauneimmat
-OL,19,      GjoululaulutETBAC>352
-OL,20, 21.45GSalmi SalmestaETBAC>352
-OL,21, 22.45GClub for Five: JoulunaETBAC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30103
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Torstai 24.12.
-OL,3,Q#########^S############################
-OL,4, 19.00GOopperan ja baletin jouluETBA
-OL,5,      C>352
-OL,6, 20.20GTuntemani talviBAC>352
-OL,7, 20.29GYle Uutiset 20.30ETFA
-OL,8, 20.45GDiandran ja Aarnen kauneimmat
-OL,9,      GjoululaulutETBAC>352
-OL,10, 21.45GSalmi SalmestaETBAC>352
-OL,11, 22.45GClub for Five: JoulunaETBAC>352
-OL,12, 23.45GSvengaava JouluETBAC>352
+OL,4, 22.45GClub for Five: JoulunaETBAC>352
+OL,5, 23.45GSvengaava JouluETBAC>352
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -80,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

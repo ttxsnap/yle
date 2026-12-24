@@ -1,82 +1,30 @@
 DE,Yle TV1 HD
-PN,35101
-SC,0001
+PN,35100
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Joulukaupan mysteeritA(7)
-OL,5,GKausi 1, 4/6. Kuorolaisten salaisuudet
-OL,6,G2/2. Kun oudot tapahtumat kuorossa
-OL,7,Glis{{ntyv{t, Emily ja Sam l{hentyv{t
-OL,8,Gty|skennelless{{n yhdess{ syyllisen
-OL,9,Gl|yt{miseksi. Emily auttaa Violetia
-OL,10,Gp{{sem{{n pois tukalasta tilanteesta.
-OL,11,A---------------------------------------
-OL,12,BKlo 17.52 Sylvian joululauluET
-OL,13,GMillainen on ihmeiden talon joulu?
-OL,14,GJoulusadussa n{hd{{n mm. Jemina Haukka,
-OL,15,Guutisankkuri Jussi-Pekka Rantanen,
-OL,16,GBonita-koira ja joulupukki. Muusikot
-OL,17,Gbasso Markus Suihkonen ja pianisti
-OL,18,GNoora Yl|nen. Ohjaus Joonas Josefsson.
-OL,19,G(U)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.55 JouluntoivotusET
-OL,5,GJouluntoivotus. Hiljaa, hiljaa,
-OL,6,Gtaivahalla s{teillen. Selma Savolainen,
-OL,7,GMax Zenger ja Toomas Keski-S{ntti
-OL,8,Gtulkitsevat uuden version tutusta
-OL,9,Gjoululaulusta.
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,BKlo 17.52 Sylvian joululauluET
+OL,5,GMillainen on ihmeiden talon joulu?
+OL,6,GJoulusadussa n{hd{{n mm. Jemina Haukka,
+OL,7,Guutisankkuri Jussi-Pekka Rantanen,
+OL,8,GBonita-koira ja joulupukki. Muusikot
+OL,9,Gbasso Markus Suihkonen ja pianisti
+OL,10,GNoora Yl|nen. Ohjaus Joonas Josefsson.
+OL,11,G(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 17.55 JouluntoivotusET
+OL,14,GJouluntoivotus. Hiljaa, hiljaa,
+OL,15,Gtaivahalla s{teillen. Selma Savolainen,
+OL,16,GMax Zenger ja Toomas Keski-S{ntti
+OL,17,Gtulkitsevat uuden version tutusta
+OL,18,Gjoululaulusta.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
-OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.55 JouluntoivotusET
-OL,5,GJouluntoivotus. Hiljaa, hiljaa,
-OL,6,Gtaivahalla s{teillen. Selma Savolainen,
-OL,7,GMax Zenger ja Toomas Keski-S{ntti
-OL,8,Gtulkitsevat uuden version tutusta
-OL,9,Gjoululaulusta.
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

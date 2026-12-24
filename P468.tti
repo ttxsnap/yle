@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 24.12.    G 1/4
-OL,2,D]GEskilstuna (55)       11:00 klo 17:57
+OL,2,D]GEskilstuna (55)       11:00 klo 23:53
 OL,3,K
 OL,4,F65-1     CTro     G1. l{ht|A
 OL,5,F65-2     CTro     G2. l{ht|A
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 24.12.    G 2/4
-OL,2,D]GVincennes (FR) (79)   13:11 klo 17:56
+OL,2,D]GVincennes (FR) (79)   13:11 klo 23:54
 OL,3,K
 OL,4, 1:A                 G6:A
 OL,5, 2:A                 G7:A1
@@ -39,7 +39,7 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A                 G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GVincennes (47)        13:17 klo 17:56
+OL,10,D]GVincennes (47)        13:17 klo 23:54
 OL,11,K
 OL,12, 1:A                 G6:A
 OL,13, 2:A                 G7:A1
@@ -58,19 +58,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 24.12.    G 3/4
-OL,2,D]GMons (77)             16:10 klo 17:57
+OL,2,D]GPau (76)              12:53 klo 23:52
 OL,3,K
 OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A4,9              G8:A
+OL,5, 2:A                 G6:A6
+OL,6, 3:A7                G7:A
+OL,7, 4:A3                G8:A11
 OL,8,K
-OL,9,D]GSon Pardo (78)        17:35 klo 17:57
+OL,9,D]GMons (77)             16:10 klo 23:52
 OL,10,K
-OL,11, 1:A                 G4:A
-OL,12, 2:A                 G5:A
-OL,13, 3:A
-OL,14,K
+OL,11, 1:A                 G5:A
+OL,12, 2:A                 G6:A
+OL,13, 3:A                 G7:A
+OL,14, 4:A4,9              G8:A
 OL,15,K
 OL,16,K
 OL,17,K
@@ -85,19 +85,19 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 24.12.    G 4/4
-OL,2,D]GPau (76)              12:53 klo 17:57
+OL,2,D]GSon Pardo (78)        17:35 klo 23:53
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A6
-OL,6, 3:A7                G7:A
-OL,7, 4:A3                G8:A11
-OL,8,K
-OL,9,D]GSkive (61)            12:01 klo 17:57
-OL,10,K
-OL,11, 1:A3                G5:A1,7
-OL,12, 2:A                 G6:A
-OL,13, 3:A6,12             G7:A
-OL,14, 4:A2                G8:A
+OL,4, 1:A                 G4:A
+OL,5, 2:A                 G5:A
+OL,6, 3:A
+OL,7,K
+OL,8,D]GSkive (61)            12:01 klo 23:53
+OL,9,K
+OL,10, 1:A3                G5:A1,7
+OL,11, 2:A                 G6:A
+OL,12, 3:A6,12             G7:A
+OL,13, 4:A2                G8:A
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

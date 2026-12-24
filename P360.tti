@@ -1,64 +1,38 @@
 DE,Yle TV1 HD
 PN,36001
+SC,0000
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
+OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.47 Sodankyl{n parhaatB(S)ET
+OL,5,G1/4. Bill Forsyth & Kyl{n sankari
+OL,6,G(1983). Sodankyl{ss{ 2016 vierailleen
+OL,7,GBill Forsythin elokuva on mainio
+OL,8,Gymp{rist|kysymyksi{kin k{sittelev{
+OL,9,Gkomedia. Teksasilainen yhti| haluaa
+OL,10,Gostaa kauniin merenrantakyl{n
+OL,11,Gjalostamolleen.
+OL,12,A---------------------------------------
+OL,13,BKlo 22.57 So this is ChristmasB(S)
+OL,14,GVuoden taianomaisin aika - mutta joulun
+OL,15,Galla ilo ja kipu kulkevat k{si k{dess{.
+OL,16,GPieni irlantilaiskaupunki valmistautuu
+OL,17,Gjouluun, ja osa kamppailee sen tuoman
+OL,18,Gstressin ja odotusten kanssa. O. Ken
+OL,19,GWardrop (Irlanti, 2023)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.25 HiekkarannallaB(S)
-OL,5,G22/26. Hiekkakakkuja. Bror haluaa tehd{
-OL,6,Gyht{ hienoja hiekkakakkuja kuin Marie,
-OL,7,Gmutta se on kovin vaikeaa. Onneksi
-OL,8,Gkekseli{s Bror l|yt{{ pian uuden
-OL,9,Ghauskan tavan leikki{.
-OL,10,A---------------------------------------
-OL,11,BKlo 19.05 Joululauluja Suomen Lucian
-OL,12,Bkanssa
-OL,13,GJoululauluja Suomen Lucia 2026 Alisha
-OL,14,GPotrykusin kanssa. Ohjelma on
-OL,15,Gtallennettu Lucia-kruunajaisista
-OL,16,GHelsingin tuomiokirkossa 13.12.2026.
-OL,17,GKruunajaiskonsertissa esiintyv{t Lucia-
-OL,18,Gkuoro Jannike Sandstr|min johdolla sek{
-OL,19,GKottbyn peruskoulun musiikkiluokkien
-OL,20,Glapsikuoro Helsingist{ Anna Schultzin
-OL,21,Gjohdolla. Yhteisty|ss{ Folkh{lsanin
-OL,22,Gkanssa.
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,36002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.40 Hemmalive joulu
-OL,5,GArtistit Tomas ja Maria H|glund, Mikael
-OL,6,GSvarvar sek{ Maja Mannila ovat
-OL,7,Gkokoontuneet Kansjerfin
-OL,8,GKulttuuritilalle Bromarviin esitt{m{{n
-OL,9,Gtunnelmallisia kappaleita ja pohtimaan
-OL,10,Gel{m{{ ja joulun merkityst{ itselleen.
-OL,11,GTuotanto: Perfect Monday Media, 2020.
-OL,12,G(U)
-OL,13,A---------------------------------------
-OL,14,BKlo 20.00 Makari - Sisilian
-OL,15,BmurhamysteeritA(12)
-OL,16,GKausi 4, 6/8. Paholaisen tanssiinkutsu
-OL,17,G2/2. Totuus ei pala tulessakaan ja paha
-OL,18,Gsaa palkkansa, mutta joskus se ottaa
-OL,19,Gkoville. Kun Arianna hankkiutuu
-OL,20,Ghankaluuksiin, onko Saveriosta h{nelle
-OL,21,Gtueksi?
-OL,22,K
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@vDFLqp
-PN,36003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.00 Kino: Kyl{n sankariB(S)
@@ -81,11 +55,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,36004
-SC,0004
+PN,36003
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.57 So this is ChristmasB(S)

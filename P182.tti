@@ -3,7 +3,7 @@ PN,18201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  1/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -24,18 +24,18 @@ OL,18, FFJAPANES   60,17 USD 23 F-1,07  F-0,81
 OL,19, FFLATINAM   49,98 USD 23 C+0,62  F-8,23
 OL,20, FFVALUA    239,41 EUR 23 C+0,94G      -
 OL,21, FFVALUE     58,55 USD 23 C+0,52 C+13,21
-OL,22, FIEREMERME  10,53 EUR 22 F-1,52G      -
-OL,23, FIEREMERMU  11,26 USD 22 F-1,58G      -
+OL,22, FIEREMERME  10,49 EUR 23 F-0,33G      -
+OL,23, FIEREMERMU  11,19 USD 23 F-0,64G      -
 PN,18202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  2/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, FIEREMSELC  19,61 USD 22 C+0,25G      -
-OL,6, FIEREMSELE  18,32 EUR 22 C+0,31G      -
+OL,5, FIEREMSELC  19,62 USD 23 C+0,05G      -
+OL,6, FIEREMSELE  18,39 EUR 23 C+0,35G      -
 OL,7, FIMMONDOA   21,07 EUR 22 F-0,43  F-0,71
 OL,8, FIN2030    197,89 EUR 22 C+0,28  C+5,91
 OL,9, FIN2030B   117,88 EUR 22 C+0,29  C+7,55
@@ -57,7 +57,7 @@ PN,18203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  3/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  4/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  5/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 17:40
+OL,1,D]GRahastojen arvot 24.12. 20:40
 OL,2,D]FOsakerahastot F-H             G  6/6
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

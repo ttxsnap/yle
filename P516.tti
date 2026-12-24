@@ -3,7 +3,61 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 1/5
+OL,1,D]GUusimaa             TORSTAI    G 1/5
+OL,2,K
+OL,3,BHelsingiss{ Suursuon sairaalassa paloi,
+OL,4,Btoistakymment{ evakuoitiin
+OL,5,GPelastuslaitokselta kerrottiin Ylelle,
+OL,6,Gett{ noin kymmenen ihmisen tila
+OL,7,Gtarkistettiin.
+OL,8,FHelsingiss{ Suursuon sairaalan
+OL,9,Fkatutasossa paloi torstai-iltana,
+OL,10,Fkertoo pelastuslaitos.
+OL,11,GPelastuslaitoksen mukaan palo on
+OL,12,Gsammutettu ja kiinteist|n tuuletus on
+OL,13,Gk{ynniss{.
+OL,14,FKaikkiaan 16 henkil|{ evakuoitiin
+OL,15,Fviereisiin osastoihin, joihin savu ei
+OL,16,Flevinnyt.
+OL,17,GOsa potilaista altistui savulle.
+OL,18,GPelastuslaitokselta kerrottiin Ylelle,
+OL,19,Gett{ heist{ noin kymmenen ihmisen tila
+OL,20,Gtarkistettiin.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             TORSTAI    G 2/5
+OL,2,K
+OL,3,BHelsingiss{ uinuu tuntematon T||l|n
+OL,4,Bjatke
+OL,5,GHelsinki kaavoittaa asumista Kivel{n
+OL,6,Gsairaala-alueelle. Asukkaat
+OL,7,Ghuolestuivat senioritalon purkamisesta.
+OL,8,FHelsingiss{ on vapautumassa
+OL,9,Fharvinainen, historiallinen kohde
+OL,10,Fasuntorakentamiselle.
+OL,11,GHelsingin kaupunki suunnittelee T||l|n
+OL,12,GKivel{n sairaala-alueen muuttamista
+OL,13,Gasuinalueeksi, kun iso osa
+OL,14,Gsairaalatoiminnoista siirtyy p{{osin
+OL,15,Guuteen Laakson yhteissairaalaan.
+OL,16,FKaupunki haluaa muuttaa Kivel{ss{
+OL,17,Fvapautuvia sairaalarakennuksia
+OL,18,Ferityisesti asuink{ytt||n. V{lj{sti
+OL,19,Frakennettua korttelia on my|s tarkoitus
+OL,20,Ft{ydent{{ uusilla asuintaloilla.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BTHL: Influenssaepidemian huippu kenties
 OL,4,Bk{sill{ - muista n{m{ ohjeet, jos
@@ -27,11 +81,11 @@ OL,21,Finfluenssa todetaan nyt noin puolella
 OL,22,Fniist{ potilaista, joilta on otettu
 OL,23,Fhengitystieinfektiotesti.
 OL,26,@ldDIOhwd@AOh
-PN,51602
-SC,0002
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 2/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BKiekko-Vantaa menetti suurimman
 OL,4,Bomistajansa, ja heti per{{n iski toinen
@@ -55,11 +109,11 @@ OL,21,FNiemi oli kuollut t{ysin yll{tt{en
 OL,22,Fedellisen{ p{iv{n{.
 OL,23,K
 OL,26,@mdCGOh
-PN,51603
-SC,0003
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 3/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BSuomalainen ohjelmistoyritys Basware
 OL,4,Btietomurron kohteena
@@ -83,58 +137,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@xd@AO]VO]
-PN,51604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BVantaan sellimurhan
-OL,4,Bvirkarikossyytteist{ tuomio:
-OL,5,Bturvallisuudesta vastanneelle
-OL,6,Bapulaisjohtajalle sakkoja
-OL,7,GSeitsem{{ vankilan henkil|kunnan
-OL,8,Gedustajaa syytettiin laiminly|nneist{.
-OL,9,GSyytteess{ oli my|s vankilan aiempi
-OL,10,Gjohtaja, jonka syyte hyl{ttiin.
-OL,11,FIt{-Uudenmaan k{r{j{oikeus on antanut
-OL,12,Fratkaisunsa Vantaan vankilan
-OL,13,Fsellimurhan virkarikosep{ilyist{.
-OL,14,GTapauksessa syytettiin nelj{{ vartijaa,
-OL,15,Gyht{ esimiest{, vankilan
-OL,16,Gturvallisuudesta vastannutta
-OL,17,Gapulaisjohtajaa ja Vantaan vankilan
-OL,18,Gjohtajaa. He kiistiv{t syyllisyytens{
-OL,19,Gja vastuunsa.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BAsuntojen hintojen alam{ki jatkuu -
-OL,4,Bvuodessa 2,8 prosentin lasku
-OL,5,GAsuntojen hinnat ovat jatkaneet
-OL,6,Galam{ke{{n marraskuussa, kertoo
-OL,7,GTilastokeskus. Koko maan tasolla
-OL,8,Gvanhojen osakeasuntojen hinnat laskivat
-OL,9,Gvuositasolla 2,8 prosenttia. Lokakuuhun
-OL,10,Gverrattuna laskua oli 1,1 prosenttia.
-OL,11,FHinnat laskivat kuudessa suurimmassa
-OL,12,Fkaupungissa 1,3 prosenttia. Eniten
-OL,13,Fhinnat luisuivat vuositasolla Vantaalla
-OL,14,Fja Turussa, joissa ne laskivat 4,3
-OL,15,Fprosenttia. Suurten kaupunkien
-OL,16,Fulkopuolella kirjattiin 5,4 prosentin
-OL,17,Flasku.
-OL,18,GHelsingiss{ hinnat pitiv{t t{ll{ kertaa
-OL,19,Gpintansa paremmin, ja laskua oli vain
-OL,20,G0,1 prosenttia vuoden takaisesta.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@kdQcOh

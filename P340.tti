@@ -3,35 +3,7 @@ PN,34001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 1/5
-OL,2,C]AYle Radio 1       Torstai 24.12.
-OL,3,S#######################################
-OL,4, 16.07GFaunin iltap{iv{C>346
-OL,5, 17.00GYle Uutiset ja s{{
-OL,6, 17.05GTuuli Saksalan keidas: Keidas -
-OL,7,      GJoulukortteja EuroopastaC>346
-OL,8, 17.55GYksi on hyv{{ seuraa
-OL,9, 18.00GJouluaaton ehtoopalvelus
-OL,10,      GProfeetta Elian kirkosta
-OL,11,      GHelsingist{C>346
-OL,12, 18.45GTiernapojatC>346
-OL,13, 19.00GYle Uutiset ja s{{
-OL,14, 19.03GKonsertti: J.S: Bachin
-OL,15,      GJouluoratorioC>346
-OL,16, 20.53GRadio 1 soiC>346
-OL,17, 21.00GHavaintoja muutoksesta: Joulun
-OL,18,      Gmakuja, tonttuja ja taikaaC>346
-OL,19, 21.52GAitiovieras: Kirjailija, muusikko
-OL,20,      GJarkko Martikainen - hyv{st{
-OL,21,      Gel{m{st{C>346
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@ndReOh
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
+OL,1,C]C                              AD 1/4
 OL,2,C]AYle Radio 1       Torstai 24.12.
 OL,3,S#######################################
 OL,4, 22.19GJazzklubi: Jazzklubi tunnelmoi
@@ -54,11 +26,11 @@ OL,20,      Git{maan tiet{j{t
 OL,21, 12.00GYle Uutiset ja s{{
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/4
 OL,2,C]AYle Radio 1       Perjantai 25.12.
 OL,3,S#######################################
 OL,4, 12.05GTiedeykk|nen: Mit{ on eettinen
@@ -81,11 +53,11 @@ OL,20,      Gtoiveita
 OL,21, 17.00GYle Uutiset ja s{{
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/4
 OL,2,C]AYle Radio 1       Perjantai 25.12.
 OL,3,S#######################################
 OL,4, 17.05GN{ist{ joululevyist{ en luovu:
@@ -109,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@xdReOh
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/4
 OL,2,C]AYle Radio 1       Lauantai 26.12.
 OL,3,S#######################################
 OL,4, 08.00GYle Uutiset ja s{{

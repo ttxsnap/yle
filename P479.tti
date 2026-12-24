@@ -6,15 +6,15 @@ CT,8,T
 OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/12
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 17.45, vaihto 99826 E
+OL,4,FPelijakauma 23.45, vaihto 103728 E
 OL,5,B                                1  X  2
-OL,6, 1. Newcastle U - Mancheste.CFMG24G24E52
-OL,7, 2. Hull        - Liverpool  FMG18G22E60
+OL,6, 1. Newcastle U - Mancheste.CFMG23G24E52
+OL,7, 2. Hull        - Liverpool  FMG18G23E60
 OL,8, 3. Fulham      - Brighton   FMG20G25E55
 OL,9,B---------------------------------------
-OL,10, 4. Ipswich T   - Brentford  FMG17G20E63
-OL,11, 5. Tottenham   - BournemouthFME47G27G26
-OL,12, 6. Everton     - Sunderland FME56G26G18
+OL,10, 4. Ipswich T   - Brentford  FMG16G20E64
+OL,11, 5. Tottenham   - BournemouthFME48G27G26
+OL,12, 6. Everton     - Sunderland FME57G26G18
 OL,13,B---------------------------------------
 OL,14, 7. Wolverhampt - Swansea    FME68G19G13
 OL,15, 8. Stoke       - Wrexham      E53G26G21
@@ -22,11 +22,11 @@ OL,16, 9. Lincoln C   - West Bromwi  G19G24E57
 OL,17,B---------------------------------------
 OL,18,10. Charlton    - Southampton  G23G26E51
 OL,19,11. Blackburn   - Birmingham   G30G28E42
-OL,20,12. QPR         - Bristol C    E65G20G15
+OL,20,12. QPR         - Bristol C    E66G20G15
 OL,21,13. West Ham    - Norwich C    E59G24G17
 OL,22,BPelaaminen p{{ttyy la 26.12. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
-OL,26,@ldPaOkDO^Ok
+OL,26,@lDQbOkDO^Ok
 PN,47902
 SC,0002
 PS,8140
@@ -34,21 +34,21 @@ CT,8,T
 OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 2/12
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 17.45, vaihto 3994 E
+OL,4,FPelijakauma 23.45, vaihto 4157 E
 OL,5,B                                1  X  2
-OL,6, 1. Coventry C  - Chelsea    FMG13G23E65
+OL,6, 1. Coventry C  - Chelsea    FMG13G22E65
 OL,7, 2. Mancheste.U - Nottingham FME47G28G25
 OL,8, 3. Crystal P   - Arsenal    FMG 9G15E77
 OL,9,B---------------------------------------
-OL,10, 4. KRC Genk    - Lommel SK  FME76G17G 8
-OL,11, 5. KAA Gent    - Royal AntweFME73G16G12
+OL,10, 4. KRC Genk    - Lommel SK  FME76G17G 7
+OL,11, 5. KAA Gent    - Royal AntweFME72G16G12
 OL,12, 6. KV Mechelen - Zulte WaregFMG34G25E41
 OL,13,B---------------------------------------
 OL,14, 7. Santa Clara - Estrela    FME68G22G10
-OL,15, 8. Cremonese   - Ascoli       E45G35G20
-OL,16, 9. V. Entella  - Benevento    G12G18E69
+OL,15, 8. Cremonese   - Ascoli       E45G36G20
+OL,16, 9. V. Entella  - Benevento    G12G18E70
 OL,17,B---------------------------------------
-OL,18,10. S~dtirol    - Carrarese    E46G37G17
+OL,18,10. S~dtirol    - Carrarese    E45G37G18
 OL,19,11. Cesena      - Pisa         G28G31E41
 OL,20,12. Sampdoria   - Hella.Veron  E49G31G20
 OL,21,K
@@ -62,15 +62,15 @@ CT,8,T
 OL,1,D]G      Liiga-Vakio 4 KRS 52     G 3/12
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 549 E
+OL,4,FPelijakauma 23.45, vaihto 602 E
 OL,5,B                                1  X  2
 OL,6, 1. K{rp{t      - JYP          E39G25G37
-OL,7, 2. KalPa       - HIFK         E44G15G41
-OL,8, 3. Jokerit     - HPK          E42G21G37
+OL,7, 2. KalPa       - HIFK         E43G16G41
+OL,8, 3. Jokerit     - HPK          E43G21G36
 OL,9,B---------------------------------------
-OL,10, 4. TPS         - [ss{t        E54G19G27
-OL,11, 5. Jukurit     - SaiPa        G17G19E64
-OL,12, 6. Sport       - Lukko        G17G14E68
+OL,10, 4. TPS         - [ss{t        E54G18G27
+OL,11, 5. Jukurit     - SaiPa        G17G20E63
+OL,12, 6. Sport       - Lukko        G17G14E69
 OL,13,B---------------------------------------
 OL,14, 7. Tappara     - KooKoo       E78G 8G14
 OL,15, 8. K-Espoo     - Pelicans     E52G16G32
@@ -258,24 +258,24 @@ CT,8,T
 OL,1,D]G      NFL-Vakio 10 KRS 52      G10/12
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 1520 E
+OL,4,FPelijakauma 23.45, vaihto 1806 E
 OL,5,B                                1  X  2
 OL,6, 1. CHI Bears   - GB Packers FME74G 9G17
-OL,7, 2. DEN Broncos - BUF Bills  FMG42G15E43
-OL,8, 3. SEA Seahawk - LA Rams    FME74G 8G18
+OL,7, 2. DEN Broncos - BUF Bills  FMG41G16E43
+OL,8, 3. SEA Seahawk - LA Rams    FME76G 7G17
 OL,9,B---------------------------------------
-OL,10, 4. IND Colts   - CIN BengalsFMG23G 4E73
+OL,10, 4. IND Colts   - CIN BengalsFMG22G 5E73
 OL,11, 5. MIN Vikings - WSH CommandFME80G 7G13
-OL,12, 6. NY Jets     - NE PatriotsFMG29G 8E63
+OL,12, 6. NY Jets     - NE PatriotsFMG29G 9E62
 OL,13,B---------------------------------------
-OL,14, 7. NO Saints   - ARI CardinaFME62G 8G30
-OL,15, 8. BAL Ravens  - CLE Browns   G36G 9E55
+OL,14, 7. NO Saints   - ARI CardinaFME63G 8G29
+OL,15, 8. BAL Ravens  - CLE Browns   G36G 9E54
 OL,16, 9. PIT Steeler - CAR Panther  G30G 6E64
 OL,17,B---------------------------------------
-OL,18,10. MIA Dolphin - LA Chargers  G34G 9E57
-OL,19,11. ATL Falcons - TB Buccanee  G23G 7E69
-OL,20,12. LV Raiders  - TEN Titans   E73G 7G20
-OL,21,13. KC Chiefs   - SF 49ers     E46G 9G46
+OL,18,10. MIA Dolphin - LA Chargers  G35G 8E57
+OL,19,11. ATL Falcons - TB Buccanee  G23G 7E70
+OL,20,12. LV Raiders  - TEN Titans   E74G 7G19
+OL,21,13. KC Chiefs   - SF 49ers     G44G 9E47
 OL,22,BPelaaminen p{{ttyy pe 25.12. klo 19.58
 OL,23,BPelinumero 10. Rivihinta 0,10 E
 OL,26,@lDP`OkdO_Ok
@@ -286,10 +286,10 @@ CT,8,T
 OL,1,D]G      NFL-Vakio 10 KRS 52      G11/12
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 1520 E
+OL,4,FPelijakauma 23.45, vaihto 1806 E
 OL,5,B                                1  X  2
-OL,6,14. DAL Cowboys - JAX Jaguars  G31G 8E60
-OL,7,15. DET Lions   - NY Giants    E84G 5G11
+OL,6,14. DAL Cowboys - JAX Jaguars  G30G 8E62
+OL,7,15. DET Lions   - NY Giants    E83G 6G11
 OL,8,K
 OL,9,K
 OL,10,K
@@ -314,23 +314,23 @@ CT,8,T
 OL,1,D]G      NBA-Vakio 11 KRS 52      G12/12
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 1132 E
+OL,4,FPelijakauma 23.45, vaihto 1318 E
 OL,5,B                                1  X  2
-OL,6, 1. BOS Celtics - MIA Heat   FME54G10G36
-OL,7, 2. LA Lakers   - PHI 76ers  FME73G14G13
-OL,8, 3. MIN Twolves - OKC ThunderFME45G12G43
+OL,6, 1. BOS Celtics - MIA Heat   FME55G11G34
+OL,7, 2. LA Lakers   - PHI 76ers  FME73G13G14
+OL,8, 3. MIN Twolves - OKC ThunderFME46G12G41
 OL,9,B---------------------------------------
-OL,10, 4. GS Warriors - DEN NuggetsFME53G13G34
-OL,11, 5. WSH Wizards - POR TrailblFMG41G12E47
-OL,12, 6. ATL Hawks   - CHA HornetsFME53G12G35
+OL,10, 4. GS Warriors - DEN NuggetsFME52G14G35
+OL,11, 5. WSH Wizards - POR TrailblFMG42G12E46
+OL,12, 6. ATL Hawks   - CHA HornetsFME54G12G34
 OL,13,B---------------------------------------
-OL,14, 7. UTA Jazz    - IND Pacers FME52G12G36
+OL,14, 7. UTA Jazz    - IND Pacers FME51G13G36
 OL,15, 8. BKN Nets    - NO Pelicans  E80G 9G11
 OL,16, 9. ORL Magic   - TOR Raptors  E68G12G20
 OL,17,B---------------------------------------
-OL,18,10. DAL Maveric - PHX Suns     E43G17G40
+OL,18,10. DAL Maveric - PHX Suns     E45G16G39
 OL,19,11. CHI Bulls   - DET Pistons  G37G11E52
-OL,20,12. LA Clippers - MEM Grizzli  G22G18E59
+OL,20,12. LA Clippers - MEM Grizzli  G23G17E60
 OL,21,K
 OL,22,BPelaaminen p{{ttyy pe 25.12. klo 21.28
 OL,23,BPelinumero 11. Rivihinta 0,10 E

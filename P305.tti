@@ -1,48 +1,19 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Torstai 24.12.
 OL,3,S##########^Q###########################
-OL,4, 16.00GMakari - Sisilian murhamysteerit
-OL,5,      G(12)BAC>359
-OL,6, 17.00GVesi v{syy lumen alleG(7)ETBA
-OL,7,      C>359
-OL,8, 17.05GSodankyl{n parhaatG(S)ETBAC>359
-OL,9, 17.17GEl{v{ arkisto: VuokattiETBAC>359
-OL,10, 17.25GS|ren Vesterin puutarha -
-OL,11,      GJoulutunnelmaBAC>359
-OL,12, 17.53GStr|ms|n joulukalenteriBAC>359
-OL,13, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,14, 18.00GBUU-klubbenBA
-OL,15, 18.20GKl|suksen joulukalenteriG(S)BA
-OL,16, 18.25GHiekkarannallaG(S)BAC>360
-OL,17, 18.30GAikamatka 2G(7)BA
-OL,18, 19.05GJoululauluja Suomen Lucian kanssa
-OL,19,      BAC>360
-OL,20, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,21, 19.40GHemmalive jouluBAC>360
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@lDDHqprDDHo|
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Torstai 24.12.
-OL,3,R##########^W###########################
-OL,4, 19.05GJoululauluja Suomen Lucian kanssa
-OL,5,      BAC>360
-OL,6, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,7, 19.40GHemmalive jouluBAC>360
-OL,8, 20.00GMakari - Sisilian murhamysteerit
-OL,9,      G(12)BAC>360
-OL,10, 21.00GKino: Kyl{n sankariG(S)C>360 &357
-OL,11, 22.47GSodankyl{n parhaatG(S)ETBAC>360
-OL,12, 22.57GSo this is ChristmasG(S)BAC>360
+OL,4, 22.47GSodankyl{n parhaatG(S)ETBAC>360
+OL,5, 22.57GSo this is ChristmasG(S)BAC>360
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -52,6 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
-OL,26,@pDDHqp
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

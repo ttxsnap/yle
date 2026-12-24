@@ -5,24 +5,24 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/2
 OL,2,D]S$.-b  GIlmatieteen laitos 24.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 12
+OL,3,D]Wx||}0 GS{{tiedotus klo 22
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GS{{ on pilvist{ ja utuista koko maassa.
 OL,7,GPohjoisessa on pikkupakkasta, muuten
 OL,8,Gollaan plusasteilla.
 OL,9,K
-OL,10,GOdotettavissa huomiseen iltap{iv{{n
-OL,11,Gasti:
-OL,12,K
-OL,13,FMaan etel{- ja keskiosassa:GPilvist{
-OL,14,Gsek{ utuista, paikoin sumua. Aluksi
-OL,15,Glounaassa paikoin vesikuuroja, muualla
-OL,16,Gl{hinn{ tihkua. Iltaa kohden
-OL,17,Gpoutaisempaa, mutta yh{ p{{osin
-OL,18,Gpilvist{ ja utuista. L{mp|tila on +4 ja
-OL,19,G-2 asteen v{lill{. Enimm{kseen heikkoa
-OL,20,Gtuulta.
+OL,10,GOdotettavissa huomisiltaan asti:
+OL,11,K
+OL,12,FMaan etel{- ja keskiosassa:GPilvist{
+OL,13,Gsek{ utuista, paikoin sumua. Aluksi
+OL,14,Gmonin paikoin sadekuuroja tai
+OL,15,Gtihkusadetta. Maan keskiosassa paikoin
+OL,16,Gmy|s v{h{ist{ lumisadetta. Iltaa kohti
+OL,17,Gl{nnest{ alkaen vesi- tai r{nt{sadetta.
+OL,18,GL{mp|tila on +4 ja -2 asteen v{lill{.
+OL,19,GHeikkoa tuulta, p{iv{ll{ l{nness{
+OL,20,Gkohtalaista etel{tuulta.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -32,16 +32,16 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/2
 OL,2,D]S$.-b  GIlmatieteen laitos 24.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 12
+OL,3,D]Wx||}0 GS{{tiedotus klo 22
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FMaan pohjoisosassa:GEnimm{kseen
-OL,7,Gpilvist{ ja poutaa, l{hinn{ paikoin
-OL,8,Gheikkoa lumisadetta tai j{{t{v{{
-OL,9,Gtihkusadetta. L{mp|tila on t{n{{n 0...-
-OL,10,G10 ja huomenna +1...-5 astetta. Heikkoa
-OL,11,Gtuulta, huomenna voimistuvaa
-OL,12,Getel{npuoleista tuulta.
+OL,6,FMaan pohjoisosassa:GPilvist{ ja paikoin
+OL,7,Gheikkoa lumisadetta tai j{{t{v{{
+OL,8,Gtihkusadetta. Iltaa kohti l{nnest{
+OL,9,Galkaen lumi- tai r{nt{sadetta.
+OL,10,GL{mp|tila on 0...-10, p{iv{ll{ +1...-5
+OL,11,Gastetta. Pohjoisesta alkaen v{hitellen
+OL,12,Gvoimistuvaa etel{npuoleista tuulta.
 OL,13,K
 OL,14,CLiikennes{{ p{{teill{ l{hivuorokauden
 OL,15,Caikana:GAjokeli muuttuu huonoksi

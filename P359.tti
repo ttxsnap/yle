@@ -1,52 +1,23 @@
 DE,Yle TV1 HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.00 Makari - Sisilian
-OL,5,BmurhamysteeritA(12)
-OL,6,GKausi 4, 5/8. Paholaisen tanssiinkutsu
-OL,7,G1/2. Kuin kotona ei olisi kyllin
-OL,8,Ghuolia, Randone pyyt{{ Saveriolta apua.
-OL,9,GKotimuseota pit{v{ nainen pelk{{, ett{
-OL,10,Gtalossa on k{yty salaa. T{st{ sukeutuu
-OL,11,Gongelmia roppakaupalla.
-OL,12,A---------------------------------------
-OL,13,BKlo 17.00 Vesi v{syy lumen alleA(7)ET
-OL,14,GKuvafantasia hyv{n ja pahan
-OL,15,Gtaistelusta. Mukana Tapiolan kuoro.
-OL,16,GK{sik. ja ohj. Finn Lyckoberg. R: Vesa
-OL,17,GVierikko, Helmi Pet{j{, Arthur Bergman.
-OL,18,G(1993) (U)
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@lDFLqp
-PN,35902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.05 Sodankyl{n parhaatB(S)ET
-OL,5,G1/4. Bill Forsyth & Kyl{n sankari
-OL,6,G(1983). Sodankyl{ss{ 2016 vierailleen
-OL,7,GBill Forsythin elokuva on mainio
-OL,8,Gymp{rist|kysymyksi{kin k{sittelev{
-OL,9,Gkomedia. Teksasilainen yhti| haluaa
-OL,10,Gostaa kauniin merenrantakyl{n
-OL,11,Gjalostamolleen.
-OL,12,A---------------------------------------
-OL,13,BKlo 17.17 El{v{ arkisto: VuokattiET
-OL,14,GMatkailijoita hiiht{m{ss{ Vuokatin
-OL,15,Ghiihtokeskuksessa Sotkamossa. Tuotanto:
-OL,16,GAho & Soldan. (1937)
+OL,4,BKlo 17.55 Yle Nyheter TV-nytt 17.55
+OL,5,GViimeisimm{t uutiset, uutisanalyysit ja
+OL,6,Greportaasit ruotsinkieliselt{
+OL,7,Grannikkoseudulta, muualta Suomesta ja
+OL,8,Gmaailmalta.
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -54,31 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,35903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
-OL,2,Qj5$S]AYle Teema & Fem         To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.25 S|ren Vesterin puutarha -
-OL,5,BJoulutunnelma
-OL,6,GJoulu tekee tuloaan Thiseen. S|ren
-OL,7,Gviritt{ytyy tunnelmaan askartelemalla
-OL,8,Gmarjoista adventtikranssin ja luomalla
-OL,9,Gpuutarhaan suuren tuliveistoksen. H{n
-OL,10,Gneuvoo, miten puutarhan antimista voi
-OL,11,Gloihtia taianomaisen joulup|yd{n. S|ren
-OL,12,Gvierailee my|s Yenin luona, jonka
-OL,13,Gvihannesviljelm{ kantaa hedelm{{ ymp{ri
-OL,14,Gvuoden. Tuoreita vihanneksia voi ker{t{
-OL,15,Gjopa jouluaattona. (U)
-OL,16,A---------------------------------------
-OL,17,BKlo 17.53 Str|ms|n joulukalenteri
-OL,18,GViimein saapui p{iv{ odotettu, on koti
-OL,19,Gjo juhlaan koristeltu. Gl|gi on kuumaa,
-OL,20,Glumi hiutailee. Hyv{n joulun toivotus
-OL,21,Gkaikille.
-OL,22,K
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@lDFLo|ndO_o|sDRdo|
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

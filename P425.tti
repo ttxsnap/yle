@@ -113,15 +113,15 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D07:45 Rovaniemi  GN126  L{hteny
-OL,4,D]G11:30 Brno       IFA151
-OL,5,D]G17:45 Helsinki   AY444  L{hteny 17:41
-OL,6,F]D22:15 Helsinki   AY456
-OL,7,F]D08:55 Helsinki   AY434
-OL,8,D]G10:50 Kittil{    GN158
-OL,9,D]G10:55 Tampere    AY644
-OL,10,F]D14:20 Helsinki   AY438
-OL,11,F]D17:45 Helsinki   AY444
+OL,3,F]D08:55 Helsinki   AY434
+OL,4,D]G10:50 Kittil{    GN158
+OL,5,D]G10:55 Tampere    AY644
+OL,6,F]D14:20 Helsinki   AY438
+OL,7,F]D17:45 Helsinki   AY444
+OL,8,D]G22:15 Helsinki   AY456
+OL,9,D]G
+OL,10,F]D
+OL,11,F]D
 OL,12,D]G
 OL,13,D]G
 OL,14,F]D
@@ -141,11 +141,11 @@ CT,8,T
 OL,1,D]G         OULU                  G 6/6
 OL,2,F]D        Saapuvat/Arrivals
 OL,3,D]G16:15 Rovaniemi  GN157
-OL,4,F]D21:35 Helsinki   AY455
-OL,5,F]D08:15 Helsinki   AY433
-OL,6,D]G10:30 Helsinki   AY435
-OL,7,D]G13:40 Helsinki   AY437
-OL,8,F]D17:05 Helsinki   AY443
+OL,4,F]D08:15 Helsinki   AY433
+OL,5,F]D10:30 Helsinki   AY435
+OL,6,D]G13:40 Helsinki   AY437
+OL,7,D]G17:05 Helsinki   AY443
+OL,8,F]D21:35 Helsinki   AY455
 OL,9,F]D
 OL,10,D]G
 OL,11,D]G
