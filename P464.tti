@@ -1,34 +1,5 @@
 DE,Yle TV1 HD
 PN,46401
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]G        ESKILSTUNA 24.12.       L
-OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
-OL,3,    BL3/T4-1 BL4/T4-2 BL5/T4-3 BL6/T4-4
-OL,4, B1      G14       G1       G5      G17
-OL,5, B2       G2       G0       G1       G6
-OL,6, B3      G26       G1       G1       G1
-OL,7, B4      F36       G7       G3      G26
-OL,8, B5       G2      F30      G21      G12
-OL,9, B6       G1       G5       G6       G1
-OL,10, B7       G0       G1      F47      F27
-OL,11, B8       G3      G28       G0       G1
-OL,12,K
-OL,13, B9       G0      G18       G1       G1
-OL,14,B10      G16       G7       A0       G2
-OL,15,B11       G0       G0      G15       G0
-OL,16,B12       G0       G1       A1       G6
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,FPeli sulkeutuu to 24.12. n. klo 11.33
-OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    40 308,54 e  F]D    30 231,41 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46402
 SC,0001
 PS,8140
 CT,8,T
@@ -38,11 +9,11 @@ OL,3,K
 OL,4,   BL[HT\ NO NIMI              POISSA
 OL,5,  L3/T4-1  3 Tesoro Unico*     -
 OL,6,K
-OL,7,  L4/T4-2                      -
+OL,7,  L4/T4-2  9 Philippe Pheloppe -
 OL,8,K
-OL,9,  L5/T4-3                      10,12
+OL,9,  L5/T4-3  7 Global Game*      10,12
 OL,10,K
-OL,11,  L6/T4-4                      -
+OL,11,  L6/T4-4  1 Beauty Evo*       -
 OL,12,K
 OL,13,K
 OL,14,K
@@ -53,9 +24,9 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,BVOITTO-OSUUS
-OL,22,K
+OL,22, 3-9-7-1: 40,80 e
 OL,23,K
-PN,46403
+PN,46402
 SC,0002
 PS,8140
 CT,8,T

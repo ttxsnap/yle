@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 1/5
+OL,1,D]GEtel{-Savo          TORSTAI    G 1/5
+OL,2,K
+OL,3,BKangasniemell{ suojeltiin seitsem{n
+OL,4,Bhehtaaria 130-vuotiasta mets{{
+OL,5,Byksityisill{ lahjoitusrahoilla
+OL,6,GParemman luonnon puolesta -s{{ti| osti
+OL,7,Gluonnontilaisen mets{tilan
+OL,8,Gykistyishenkil|lt{. Alueeseen kuuluu
+OL,9,Gmonipuolista mets{{ ja 450 metri{
+OL,10,Grantaviivaa.
+OL,11,FKangasniemell{, Puulan rannalla on nyt
+OL,12,Fuusi suojeltu mets{alue.
+OL,13,GParemman luonnon puolesta -s{{ti| osti
+OL,14,Gseitsem{n hehtaarin kokoisen mets{tilan
+OL,15,Ghiljattain suojellakseen sen. Alueella
+OL,16,Gon 130-vuotiasta mets{{, 450 metri{
+OL,17,GPuulan rantaa, luonnontilainen suo ja
+OL,18,Gmonipuolista mets{luontoa.
+OL,19,FS{{ti| sai Kangasniemen mets{tilasta
+OL,20,Fvinkin alun perin It{-Suomen
+OL,21,Felinvoimakeskukselta, joka oli
+OL,22,Fhuomannut tilan ja toivonut sen
+OL,23,Fsuojelua.
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BM{ntyharju aikoo lakkauttaa Keinulan ja
 OL,4,BKuuttilan p{iv{kodit
@@ -26,11 +53,11 @@ OL,20,Fp{iv{koti.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 2/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BH{t{majoituksen tarve kasvaa
 OL,4,Bjuhlapyhin{ - Eloisa lis{{ jouluksi
@@ -54,11 +81,11 @@ OL,21,FDegerlund kertoo, ett{ valmiutta
 OL,22,Fnostetaan aiempien vuosien kokemusten
 OL,23,Fkautta.
 OL,26,@ldFMOh
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,B[iti ja veli n{kiv{t, kun nuori mies
 OL,4,Bpuukotettiin hengilt{ p{{tt{j{isiltana
@@ -82,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@md@AOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BJukurit vei joululahjoja Mikkelin
 OL,4,Bkeskussairaalan lastenosastolle
@@ -108,31 +135,4 @@ OL,19,Gvauvoille.
 OL,20,FApulaisosastonhoitaja Sari Hokkasen
 OL,21,Fmukaan vierailu oli lapsille ja
 OL,22,Fperheille eritt{in mieluisa tapahtuma.
-OL,23,K
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          TIISTAI    G 5/5
-OL,2,K
-OL,3,BHein{vesi antoi luvan rakentaa kymmenen
-OL,4,Btuulivoimalaa Kilpim{elle
-OL,5,GRakentamisehdot t{yttyv{t, kun
-OL,6,Gtuulivoimapuiston osayleiskaava saa
-OL,7,Glainvoiman. Kaavasta on valitettu
-OL,8,Ghallinto-oikeuteen.
-OL,9,FKilpim{en tuulivoimapuistoon saa
-OL,10,Frakentaa kymmenen tuulivoimalaa, p{{tti
-OL,11,FHein{veden tekninen lautakunta. Se
-OL,12,Fmy|nsi OX2 Green Finlandille
-OL,13,Frakentamisluvat yksimielisesti.
-OL,14,GHein{veden tekninen johtaja Mikko
-OL,15,GLuostarinen kertoo, ett{ kunnassa
-OL,16,Ghalutaan edist{{ rakennuslupap{{t|ksi{,
-OL,17,Gvaikka valitusten k{sittely hidastaa
-OL,18,Gtuulivoimahankkeiden toteuttamista.
-OL,19,GN{in tuulivoimapuiston toteuttaja
-OL,20,Gp{{sisi rakentamaan heti, kun kaava saa
-OL,21,Gmahdollisesti lainvoiman.
-OL,22,K
 OL,23,K

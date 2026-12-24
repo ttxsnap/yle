@@ -3,28 +3,27 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.05 Ekumeeninen joulu
-OL,3,G       11.55 Suomen Turku julistaa joul
-OL,4,G       12.10 Str|ms|n joulukalenteri
-OL,5,G       12.15 Ikiomaksi
-OL,6,G TV2  B11.28 Lumiukko (S)
-OL,7,G       11.55 Joulukalenteri: J{{t{v{ se
-OL,8,G       12.10 Kadonnut: Joulupukki -elok
-OL,9,G       13.40 Lumiukko ja lumikoira (S)
-OL,10,G TeemaB11.00 Vihdoinkin joulu Str|ms|ss
-OL,11,G Fem   12.00 Toive-elokuva: Kulkurin va
-OL,12,G       13.36 Toive-elokuva: Vaimoke (S)
-OL,13,G       15.00 La Promesa - Salaisuuksien
-OL,14,G MTV3 B10.30 The Floor Suomi: VIP
-OL,15,G       12.00 Emmerdale
-OL,16,G 4    B10.35 Vain el{m{{: Joulu
-OL,17,G       11.55 Vain el{m{{: Joulu
-OL,18,G SUB  B11.25 Panttilainaamo
-OL,19,G       11.55 Suurmestari
-OL,20,G Jim  B11.05 Kapen keitti|kaappaus
-OL,21,G       12.00 Australian rajalla
-OL,22,G Ava  B11.15 Kotoisa
-OL,23,G       12.10 Supernanny Suomi
-OL,24,
+OL,2,G TV1  B17.55 Jouluntoivotus
+OL,3,G       18.00 Yle Uutiset 18.00
+OL,4,G       18.10 El{v{ arkisto: Jouluvalko
+OL,5,G       18.30 Lumilinna (S)
+OL,6,G TV2  B16.35 Lahjat esiin! (S)
+OL,7,G       18.00 Kaunotar ja kulkuri (S)
+OL,8,G       19.15 El{m{ni Biisi
+OL,9,G       20.35 Siskonpeti (7)
+OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
+OL,11,G Fem   18.00 BUU-klubben
+OL,12,G       18.20 Kl|suksen joulukalenteri (
+OL,13,G       18.25 Hiekkarannalla (S)
+OL,14,G MTV3 B17.40 Muumilaakson tarinoita
+OL,15,G       18.05 Muumilaakson tarinoita
+OL,16,G 4    B17.40 Kyll{ is{ osaa (7)
+OL,17,G       19.20 Tulossa: The Voice of Finl
+OL,18,G SUB  B16.10 JouluMielelle-hyv{ntekev{i
+OL,19,G       18.10 Jarkko Tammisen maailma
+OL,20,G Jim  B17.55 Tulossa: Raskasta Joulua 2
+OL,21,G       18.00 Poliisit 2017 (S)
+OL,22,G Ava  B17.15 Elokuva: Rakkautta ja joul
+OL,23,G       19.00 Unelma-asunto auringon alt
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

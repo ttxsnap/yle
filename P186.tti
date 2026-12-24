@@ -3,7 +3,7 @@ PN,18601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 1/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -30,7 +30,7 @@ PN,18602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 2/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 3/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 4/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 5/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18606
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 6/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18607
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 7/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18608
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 8/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -219,7 +219,7 @@ PN,18609
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G 9/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -246,7 +246,7 @@ PN,18610
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G10/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -273,14 +273,14 @@ PN,18611
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G11/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, FOAAACLOFE  1,19T EUR 30 C+0,32C+102 88
 OL,6, FODYNACREA  1,33T EUR 30 F-0,15C+103 41
 OL,7, GLHYCORPBE   5,84 EUR 23 C+0,12  F-0,72
-OL,8, GLSUSRETB   10,98 USD 22 F-0,09  C+0,83
+OL,8, GLSUSRETB   10,97 USD 23 F-0,09  C+0,64
 OL,9, HFINCAAU   233,20 USD 23 C+0,02  C+2,68
 OL,10, HOVIPKORPA 100,06 EUR 22  G0,00G      -
 OL,11, HOVIPKORPI 100,09 EUR 22  G0,00G      -
@@ -300,7 +300,7 @@ PN,18612
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G12/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -327,7 +327,7 @@ PN,18613
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G13/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -354,7 +354,7 @@ PN,18614
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G14/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -381,7 +381,7 @@ PN,18615
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G15/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -408,7 +408,7 @@ PN,18616
 SC,0016
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G16/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -435,7 +435,7 @@ PN,18617
 SC,0017
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G17/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -462,7 +462,7 @@ PN,18618
 SC,0018
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G18/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -489,7 +489,7 @@ PN,18619
 SC,0019
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G19/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -516,7 +516,7 @@ PN,18620
 SC,0020
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G20/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -543,7 +543,7 @@ PN,18621
 SC,0021
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G21/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -570,7 +570,7 @@ PN,18622
 SC,0022
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G22/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -597,7 +597,7 @@ PN,18623
 SC,0023
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G23/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -624,7 +624,7 @@ PN,18624
 SC,0024
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G24/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -651,7 +651,7 @@ PN,18625
 SC,0025
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G25/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -678,7 +678,7 @@ PN,18626
 SC,0026
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G26/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -700,21 +700,21 @@ OL,19, OPYRLAI3A  216,56 EUR 22 F-0,08  C+0,25
 OL,20, OPYRLAIA   215,23 EUR 22 F-0,08  F-0,03
 OL,21, OPYRLAIB   100,47 EUR 22 F-0,08  F-3,06
 OL,22, PALSQESDI1  52,28 EUR 23 C+0,01G      -
-OL,23, PAYABRBOFE  11,34 EUR 22 C+0,01G      -
+OL,23, PAYABRBOFE  11,35 EUR 23 C+0,04G      -
 PN,18627
 SC,0027
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G27/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, PAYABRBOFU  14,66 USD 22 C+0,01G      -
-OL,6, PAYEMERBFE  22,07 EUR 22 F-0,04G      -
-OL,7, PAYEMERBFU  41,78 USD 22 F-0,07G      -
-OL,8, PAYGLHYBFE  11,67 EUR 22 C+0,01G      -
-OL,9, PAYGLHYBFU  38,18 USD 22 C+0,02G      -
-OL,10, PAYGLIGBFE  10,21 EUR 22 F-0,05G      -
+OL,5, PAYABRBOFU  14,67 USD 23 C+0,06G      -
+OL,6, PAYEMERBFE  22,12 EUR 23 C+0,19G      -
+OL,7, PAYEMERBFU  41,79 USD 23 C+0,04G      -
+OL,8, PAYGLHYBFE  11,68 EUR 23 C+0,12G      -
+OL,9, PAYGLHYBFU  38,23 USD 23 C+0,13G      -
+OL,10, PAYGLIGBFE  10,20 EUR 23 F-0,02G      -
 OL,11, PREMDEUIFI  11,64 EUR 17 C+0,00G      -
 OL,12, PRGLOBHYFI  37,87 USD  7 C+0,00G      -
 OL,13, PRHGCAPSFI  11,18 EUR 17 C+0,00G      -
@@ -732,16 +732,16 @@ PN,18628
 SC,0028
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G28/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, SAMPOYKORD   1,02 EUR 22 F-0,02  C+0,08
 OL,6, SAMPOYKOWG   1,17 EUR 22 F-0,02  C+2,59
-OL,7, SEBCORBIG    1,80 EUR 22 F-0,11  C+0,06
-OL,8, SEBESRHNWC 136,02 EUR 22 F-0,01  C+2,00
-OL,9, SEBEURBDC  164,11 EUR 22 F-0,26  F-0,86
-OL,10, SEBEUROSHO 130,33 EUR 22 F-0,01  C+1,85
+OL,7, SEBCORBIG    1,80 EUR 23 C+0,00  F-0,06
+OL,8, SEBESRHNWC 136,03 EUR 23 C+0,00  C+1,99
+OL,9, SEBEURBDC  163,89 EUR 23 F-0,14  F-1,26
+OL,10, SEBEUROSHO 130,33 EUR 23 C+0,00  C+1,84
 OL,11, SELEUCBIA   20,40 EUR 23 C+0,00  C+0,11
 OL,12, SELEUCBIB    7,18 EUR 23 C+0,00  F-2,95
 OL,13, SELEUROBLA   3,74 EUR 23 F-0,13  F-1,14
@@ -759,7 +759,7 @@ PN,18629
 SC,0029
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G29/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -786,7 +786,7 @@ PN,18630
 SC,0030
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G30/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -813,7 +813,7 @@ PN,18631
 SC,0031
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G31/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -840,7 +840,7 @@ PN,18632
 SC,0032
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FKorkorahastot                  G32/32
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

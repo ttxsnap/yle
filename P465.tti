@@ -111,53 +111,53 @@ PN,46505
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GESKILSTUNA (55) TILANNE 11:51:4G 5/6
-OL,2,D<T>GL[HT\ 5         L[HT\\N AIKAAF8GMIN
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B7-11- 5   G20,8     B7- 1- 4   G86,1
-OL,5,  B7- 5-11   G23,1     B7- 5- 3   G94,7
-OL,6,  B7- 5- 1   G33,9     B7-11- 9   G99,2
-OL,7,  B7-11- 1   G36,9     B5-11- 7   G99,7
-OL,8,  B7- 5- 6   G37,7     B7-11- 3  G101,3
-OL,9,  B7-11- 6   G39,9     B7- 5- 9  G102,2
-OL,10, B11- 7- 5   G51,5     B7- 4- 1  G102,5
-OL,11,  B5- 7-11   G54,6    B11- 7- 6  G108,6
-OL,12,  B7- 1- 5   G58,8     B7- 6- 1  G108,9
-OL,13,  B7-11- 4   G60,1     B3- 5- 1  G131,0
-OL,14,  B7- 1-11   G62,3    B11- 7- 4  G135,4
-OL,15,  B7- 5- 4   G66,0     B7- 4- 5  G138,1
-OL,16,  B7- 1- 6   G67,9     B5- 7- 6  G143,9
-OL,17,  B5- 7- 1   G69,4    B11- 5- 1  G144,4
-OL,18, B11- 5- 7   G74,5     B5-11- 1  G146,1
-OL,19,  B7- 6- 5   G78,2     B7- 1- 9  G147,9
-OL,20, B11- 7- 1   G79,4    B11- 1- 7  G149,3
-OL,21,  B7- 6-11   G84,3    B11- 1- 5  G156,3
+OL,1,D]G    ESKILSTUNA 24.12. L[HT\ 5  G 5/6
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  7 Global Game*
+OL,7,K
+OL,8,            2. 11 Occhipinti*
+OL,9,K
+OL,10,            3.  5 Bj|rkhagas Nova*
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A10,12
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           7-11- 5: 22,15
 OL,22,K
-OL,23,D]G       VAIHTO     2 592,47 e
+OL,23,D]G       VAIHTO     9 534,65 e
 PN,46506
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GESKILSTUNA (55) TILANNE 11:51:4G 6/6
-OL,2,D<T>GL[HT\ 6
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B7- 1- 4   G20,4     B1- 7- 5   G88,5
-OL,5,  B7- 1- 5   G34,6     B7- 2- 4   G92,0
-OL,6,  B7- 4- 1   G35,5     B7- 4- 2   G94,9
-OL,7,  B5- 1- 2   G42,5     B1- 7- 2   G96,8
-OL,8,  B1- 7- 4   G43,2     B2- 7- 1   G99,0
-OL,9,  B4- 7- 1   G50,1     B4- 1- 5  G107,1
-OL,10,  B7- 4- 5   G50,4     B7- 5- 1  G107,6
-OL,11,  B1- 2- 4   G59,9     B1- 7-12  G107,9
-OL,12,  B1- 4- 7   G60,0     B1-12- 7  G108,8
-OL,13,  B7- 1- 2   G61,1     B7- 4-12  G109,1
-OL,14,  B4- 1- 7   G61,3     B4- 1- 2  G117,6
-OL,15,  B5- 4- 7   G64,2     B4- 5- 7  G126,4
-OL,16,  B5- 7- 4   G66,0    B12- 7- 4  G128,3
-OL,17,  B7- 5- 4   G67,6     B4- 2- 7  G128,4
-OL,18,  B7- 1-12   G77,2     B1- 5- 7  G129,6
-OL,19,  B4- 7- 5   G81,3     B7- 2- 5  G130,4
-OL,20,  B7- 2- 1   G87,3     B1- 4- 5  G131,4
-OL,21,  B4- 7- 2   G87,4     B5- 7- 1  G132,3
+OL,1,D]G    ESKILSTUNA 24.12. L[HT\ 6  G 6/6
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  1 Beauty Evo*
+OL,7,K
+OL,8,            2.  4 O.M.Hazebrouck*
+OL,9,K
+OL,10,            3.  7 Husar Brick*
+OL,11,K
+OL,12,K
+OL,13,          Poissa: -
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           1- 4- 7: 70,74
 OL,22,K
-OL,23,D]G       VAIHTO     2 803,51 e
+OL,23,D]G       VAIHTO    17 953,96 e

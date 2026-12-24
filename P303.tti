@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,30301
-SC,0001
+PN,30300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         A]                   G G 1/2
+OL,1,G]         A]                   G   1/1
 OL,2,G]AMTV3    A]G    Torstai 24.12.
 OL,3,W#########^Q############################
-OL,4,G10.30GThe Floor Suomi: VIP
-OL,5,G12.00GEmmerdale
-OL,6,G12.30GKauniit ja rohkeat
-OL,7,G13.00GOstoskanava Vitadora.fi
-OL,8,G13.30GRace Across The World Suomi
-OL,9,G15.05GSalatut el{m{t
-OL,10,G15.30GKauniit ja rohkeat
-OL,11,G16.00GEmmerdale
-OL,12,G16.30GMuumilaakson tarinoita
-OL,13,G16.50GMuumilaakson tarinoita
-OL,14,G17.15GMuumilaakson tarinoita
-OL,15,G17.40GMuumilaakson tarinoita
-OL,16,G18.05GMuumilaakson tarinoita
-OL,17,G18.30GMuumilaakson tarinoita
-OL,18,G19.00GSeitsem{n Uutiset
-OL,19,G19.10GSamu Sirkan joulutervehdys 2026
-OL,20,G20.20GElokuva: T{ydellinen joulu
-OL,21,G22.00GMilli arvontal{hetys
-OL,22,G22.05GDear England
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-PN,30302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         A]                   G G 2/2
-OL,2,G]AMTV3    A]G    Torstai 24.12.
-OL,3,W#########^Q############################
-OL,4,G19.00GSeitsem{n Uutiset
-OL,5,G19.10GSamu Sirkan joulutervehdys 2026
-OL,6,G20.20GElokuva: T{ydellinen joulu
-OL,7,G22.00GMilli arvontal{hetys
-OL,8,G22.05GDear England
-OL,9,G23.15GK{mppikset
-OL,10,G00.10GPit{{k| olla huolissaan?
-OL,11,G00.55GPutous
-OL,12,G02.10GThank God, s{ tulit!
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4,G16.50GMuumilaakson tarinoita
+OL,5,G17.15GMuumilaakson tarinoita
+OL,6,G17.40GMuumilaakson tarinoita
+OL,7,G18.05GMuumilaakson tarinoita
+OL,8,G18.30GMuumilaakson tarinoita
+OL,9,G19.00GSeitsem{n Uutiset
+OL,10,G19.10GSamu Sirkan joulutervehdys 2026
+OL,11,G20.20GElokuva: T{ydellinen joulu
+OL,12,G22.00GMilli arvontal{hetys
+OL,13,G22.05GDear England
+OL,14,G23.15GK{mppikset
+OL,15,G00.10GPit{{k| olla huolissaan?
+OL,16,G00.55GPutous
+OL,17,G02.10GThank God, s{ tulit!
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,]A    TV-ohjelmien hakemisto s.A300
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

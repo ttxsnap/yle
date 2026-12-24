@@ -3,7 +3,7 @@ PN,18701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  1/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -30,7 +30,7 @@ PN,18702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  2/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  3/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -84,7 +84,7 @@ PN,18704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  4/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  5/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -133,12 +133,12 @@ OL,19, SBBUILDC   127,52 EUR 30 C+0,92  C+1,91
 OL,20, SBPROPA     76,19 EUR 30 C+2,83 F-10,29
 OL,21, SBPROPB     79,38 EUR 30 C+2,91 F-10,00
 OL,22, SBPROPC     86,54 EUR 30 C+3,11  F-9,26
-OL,23, SEBLIPREQ  543,82 EUR 21 C+1,16  C+3,37
+OL,23, SEBLIPREQ  541,84 EUR 22 F-0,37  C+2,06
 PN,18706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  6/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  7/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18708
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 24.12. 11:40
+OL,1,D]GRahastojen arvot 24.12. 17:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  8/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

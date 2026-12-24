@@ -3,34 +3,7 @@ PN,34601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
-OL,2,Sj5$Q]CYle Radio 1             To 24.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 15.00 Jumalanpalvelus Tampereen
-OL,5,BMessukyl{n kirkosta
-OL,6,GLiturgina seurakuntapastori Laura
-OL,7,GSuokas. Saarnaajina pastori Laura
-OL,8,GSuokas ja pastori Janne H{kkinen.
-OL,9,GKanttorina Hanna Kataja. Urkurina Katja
-OL,10,GRantavaara. Yhteislaulut: Kauneimmat
-OL,11,Gjoululaulut -vihkosta nro 11, Joulupuu
-OL,12,Gon rakennettu, nro 19, Enkeli taivaan
-OL,13,Glausui n{in; Virsi 21:1,2,10, nro 1, En
-OL,14,Getsi valtaa, loistoa ja nro 26, Maa on
-OL,15,Gniin kaunis; Virsi 30.
-OL,16,A---------------------------------------
-OL,17,BKlo 15.45 Joulumusiikkia: Joulu
-OL,18,BAinolassa
-OL,19,GSibelius: Fem juls}nger (Viisi
-OL,20,Gjoululaulua) (Tom Krause, baritoni, ja
-OL,21,GIrwin Gage, piano).
-OL,22,K
-OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.07 Faunin iltap{iv{
@@ -53,11 +26,11 @@ OL,20,GKansans{v.: Kolmen kuninkaan marssi
 OL,21,G(Zagros Ensemble).
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34603
-SC,0003
+PN,34602
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.05 Tuuli Saksalan keidas: Keidas
@@ -81,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
 OL,26,@md@AOh
-PN,34604
-SC,0004
+PN,34603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 18.45 Tiernapojat
@@ -109,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
 OL,26,@xdN]rz{DABrz
-PN,34605
-SC,0005
+PN,34604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 20.53 Radio 1 soi
@@ -136,11 +109,11 @@ OL,20,Gs{ilyyk| joku ruokaperinne tai rituaali
 OL,21,Gvuosisadasta toiseen, muuttuuko se tai
 OL,22,Ghiipuuko kokonaan?
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34606
-SC,0006
+PN,34605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 21.52 Aitiovieras: Kirjailija,

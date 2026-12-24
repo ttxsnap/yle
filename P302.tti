@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Torstai 24.12.
 OL,3,T#########^W############################
-OL,4, 08.00GJoulupukin kuuma linjaETBA
-OL,5, 11.28GLumiukkoG(S)C>353
-OL,6, 11.55GJoulukalenteri: J{{t{v{ seikkailu
-OL,7,      G(S)ETC>353
-OL,8, 12.10GKadonnut: Joulupukki -elokuvaG(S)
-OL,9,      ET
-OL,10, 13.40GLumiukko ja lumikoiraG(S)ETC>353
-OL,11, 14.05GTalvipihan jouluG(S)ETBA
-OL,12, 15.55GTaimi, joulupuun tarinaG(S)ETBA
-OL,13,      C>353
-OL,14, 16.21GTanskalaisen maajussin vihjeit{BA
-OL,15,      C>353
-OL,16, 16.28GTonttuBAC>353
-OL,17, 16.31GYle Live: Club for Five & Petteri
-OL,18,      GPunakuonoETC>353
-OL,19, 16.35GLahjat esiin!G(S)ET
-OL,20, 18.00GKaunotar ja kulkuriG(S)ETBAC>354
-OL,21,      C&357
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Torstai 24.12.
-OL,3,T#########^W############################
-OL,4, 19.15GEl{m{ni BiisiETBAC>354
-OL,5, 20.35GSiskonpetiG(7)ETC>354
-OL,6, 21.25GKummelin jouluG(7)ETBAC>354
-OL,7, 22.05GSiskonpeti: Jaanan jouluburnis
-OL,8,      G(S)ETC>354
-OL,9, 22.10GHormonit!G(7)ETBAC>354
-OL,10, 22.55GR{j{hdysherkk{G(16)ETBAC>354
-OL,11, 23.20GOlaus ja amerikkalainen unelma
-OL,12,      G(S)ETBAC>354
-OL,13, 23.50GEi nimi miest{ pahennaG(S)ETBA
-OL,14,      C>354
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4, 16.35GLahjat esiin!G(S)ET
+OL,5, 18.00GKaunotar ja kulkuriG(S)ETBAC>354
+OL,6,      C&357
+OL,7, 19.15GEl{m{ni BiisiETBAC>354
+OL,8, 20.35GSiskonpetiG(7)ETC>354
+OL,9, 21.25GKummelin jouluG(7)ETBAC>354
+OL,10, 22.05GSiskonpeti: Jaanan jouluburnis
+OL,11,      G(S)ETC>354
+OL,12, 22.10GHormonit!G(7)ETBAC>354
+OL,13, 22.55GR{j{hdysherkk{G(16)ETBAC>354
+OL,14, 23.20GOlaus ja amerikkalainen unelma
+OL,15,      G(S)ETBAC>354
+OL,16, 23.50GEi nimi miest{ pahennaG(S)ETBA
+OL,17,      C>354
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

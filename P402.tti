@@ -4,48 +4,48 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,VpppppppppppppppppppppppppppppppppG 1/3
-OL,2,D]MGS{{ maa-asemilla 24.12. klo 7 LF1/3
+OL,2,D]MGS{{ maa-asemilla 24.12. klo 15LF1/3
 OL,4,V#######################################
-OL,5,CHelsinki     C  2C  WC 1CPILVIST[
-OL,6,GHki-Vantaa   G  0G  SG 1GMELK.PILVIST[
-OL,7,CTurku        C  2C SEC 2CHEIK.VESIKUUR
-OL,8,GMaarianhaminaG  4G  SG 4GHEIK.VESIKUUR
-OL,9,CPori         C  0C SEC 2CPILVIST[
-OL,10,GKankaanp{{   G  0G  SG 1GSUMUA
-OL,11,CTampere      C  0C SWC 2CPILVIST[
-OL,12,GJokioinen    G  0G SEG 2GSUMUA
-OL,13,CLahti        C  1C --C -CPILVIST[
-OL,14,GLappeenranta G  2G SWG 2GSUMUA
-OL,15,CVarkaus      C  0C --C 0CHEIK.LUMISAD
-OL,16,GIlomantsi    G  1G  SG 2GHEIK.VESISAD
-OL,17,CJoensuu      C  0C SEC 2CHEIK.VESISAD
-OL,18,GKuopio       G  0G NWG 1GHEIK.R[NT[SAD
-OL,19,CViitasaari   C  0C --C 0CPILVIST[
-OL,20,GJyv{skyl{    G  0G --G 0GSUMUA
-OL,21,C[ht{ri       C  0C --C -CPILVIST[
-OL,22,GKauhava      G  0G --G 0GUTUA
-OL,23,CVaasa        C  0C SEC 2CMELK.PILVIST[
+OL,5,CHelsinki     C  4C  SC 3CHEIK.VESISAD
+OL,6,GHki-Vantaa   G  4G  SG 3GHEIK.VESIKUUR
+OL,7,CTurku        C  5C SEC 1CHEIK.VESISAD
+OL,8,GMaarianhaminaG  4G  SG 2GHEIK.VESISAD
+OL,9,CPori         C  2C SEC 3CUTUA
+OL,10,GKankaanp{{   G  1G SEG 2GHEIK.VESIKUUR
+OL,11,CTampere      C  1C SEC 2CHEIK.R[NT[SAD
+OL,12,GJokioinen    G  3G  SG 2GHEIK.VESISAD
+OL,13,CLahti        C  1C --C -CSUMUA
+OL,14,GLappeenranta G  1G SWG 2GPILVIST[
+OL,15,CVarkaus      C  0C  SC 2CPILVIST[
+OL,16,GIlomantsi    G  1G  SG 2GUTUA
+OL,17,CJoensuu      C  0C SWC 2CPILVIST[
+OL,18,GKuopio       G  0G  SG 1GUTUA
+OL,19,CViitasaari   C  0C  SC 1CSUMUA
+OL,20,GJyv{skyl{    G  0G SEG 1GHEIK.LUMIKUUR
+OL,21,C[ht{ri       C  0C --C -CUTUA
+OL,22,GKauhava      G  0G  EG 1GSUMUA
+OL,23,CVaasa        C  0C  EC 2CMELK.PILVIST[
 PN,40202
 SC,0002
 PS,8140
 CT,8,T
 OL,1,VpppppppppppppppppppppppppppppppppG 2/3
-OL,2,D]MGS{{ maa-asemilla 24.12. klo 7 LF2/3
+OL,2,D]MGS{{ maa-asemilla 24.12. klo 15LF2/3
 OL,4,V#######################################
-OL,5,GYlivieska    G -1G  SG 1GUTUA
-OL,6,CKajaani      C  0C SEC 1CPILVIST[
-OL,7,GOulu         G -3G SEG 1GHEIK.LUMIKUUR
-OL,8,CPudasj{rvi   C -4C NEC 1CHEIK.LUMISAD
-OL,9,GSuomussalmi  G -1G --G 0GSUMUA
-OL,10,CKuusamo      C -6C  WC 1CPILVIST[
-OL,11,GRovaniemi    G -4G SEG 2GPILVIST[
-OL,12,CPello        C  0C  SC 2CPILVIST[
-OL,13,GSalla        G -5G  SG 3GPILVIST[
-OL,14,CSodankyl{    C -3C  SC 2CHEIK.LUMISAD
-OL,15,GKittil{      G -2G  SG 3GPILVIST[
-OL,16,CKilpisj{rvi  C-10C SEC 4CSELKE[[
-OL,17,GInari        G -2G SWG 1GHEIK.LUMIKUUR
-OL,18,CUtsjoki      C -5C  NC 1CPILVIST[
+OL,5,GYlivieska    G -1G SEG 1GHEIK.VESISAD
+OL,6,CKajaani      C  0C SEC 1CHEIK.LUMISAD
+OL,7,GOulu         G -3G  EG 1GSUMUA
+OL,8,CPudasj{rvi   C -4C  NC 1CMELK.PILVIST[
+OL,9,GSuomussalmi  G -1G  EG 1GSUMUA
+OL,10,CKuusamo      C -9C NWC 1CMELK.PILVIST[
+OL,11,GRovaniemi    G -5G SEG 1GPILVIST[
+OL,12,CPello        C -2C SEC 3CPILVIST[
+OL,13,GSalla        G -6G SEG 1GPILVIST[
+OL,14,CSodankyl{    C -4C  SC 2CHEIK.LUMIKUUR
+OL,15,GKittil{      G -4G  SG 3GHEIK.LUMIKUUR
+OL,16,CKilpisj{rvi  C-13C NEC 1CPILVIST[
+OL,17,GInari        G -4G  WG 1GHEIK.LUMISAD
+OL,18,CUtsjoki      C -6C --C 0CPILVIST[
 OL,19,K
 OL,20,F---------------------------------------
 OL,21,FS=etel{ N=pohjoinen W=l{nsi E=it{
@@ -56,25 +56,25 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,VpppppppppppppppppppppppppppppppppG 3/3
-OL,2,D]G   L{mp|tiloja ulkomailla 23.12.
+OL,2,D]G   L{mp|tiloja ulkomailla 24.12.
 OL,3,F]D   Klo 14 Suomen aikaa          3/3
 OL,4,K
-OL,5,CAmsterdam    C  8G  GOslo         G  3
-OL,6,GAteena       G 17G  CPalma de MallC 15
-OL,7,CBelgrad      C  8G  GPariisi      G  8
-OL,8,GBerliini     G  2G  CPietari      C  4
-OL,9,CBryssel      C  8G  GPraha        G  5
-OL,10,GBudapest     G  8G  CReykjavik    C  3
-OL,11,CBukarest     C 10G  GRodos        G 18
-OL,12,GFrankfurt A  G  8G  CRooma        C 15
-OL,13,CIstanbul     C 16G  GTallinna     G  4
-OL,14,GK||penhamina G  5G  CTel Aviv     C 25
-OL,15,CLas Palmas   C 22G  GTokio        G  8
+OL,5,CAmsterdam    C 12G  GOslo         G  2
+OL,6,GAteena       G 12G  CPalma de MallC 16
+OL,7,CBelgrad      C  7G  GPariisi      G  9
+OL,8,GBerliini     G  9G  CPietari      C  3
+OL,9,CBryssel      C 13G  GPraha        G  7
+OL,10,GBudapest     G  5G  CReykjavik    C  1
+OL,11,CBukarest     C  7G  GRodos        G 21
+OL,12,GFrankfurt A  G 10G  CRooma        C 13
+OL,13,CIstanbul     C 14G  GTallinna     G  4
+OL,14,GK||penhamina G  6G  CTel Aviv     C 24
+OL,15,CLas Palmas   C 21G  GTokio        G 10
 OL,16,GLissabon     G  -G  CTromssa      C -1
-OL,17,CLontoo       C 11G  GTukholma     G  2
+OL,17,CLontoo       C 12G  GTukholma     G  4
 OL,18,GMadrid       G  9G  CVarna        C 11
-OL,19,CMalaga       C 19G  GVarsova      G  6
-OL,20,GMoskova      G  2G  CVenetsia     C  8
-OL,21,CNew York     C  8G  GWien         G  9
-OL,22,GNizza        G 14G  CZ~rich       C  4
+OL,19,CMalaga       C 16G  GVarsova      G  4
+OL,20,GMoskova      G  0G  CVenetsia     C  4
+OL,21,CNew York     C 16G  GWien         G  8
+OL,22,GNizza        G 14G  CZ~rich       C  5
 OL,23,K

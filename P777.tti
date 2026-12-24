@@ -3,133 +3,106 @@ PN,77701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 1/5
+OL,1,D]GRadio   G]                     D 1/4
 OL,2,D]GVega    G]D    Torsdag 24.12.
 OL,3,T#########^W############################
-OL,4, 10.03GVega F|rmiddag med
-OL,5,      Gh{lsningskarusellen
-OL,6, 11.00GYle Nyheter
-OL,7, 11.03GVega F|rmiddag med
-OL,8,      Gh{lsningskarusellen
-OL,9, 12.10GVega Julmusik
-OL,10, 12.45GV{der- och sj|rapport
-OL,11, 13.00GYle Nyheter
-OL,12, 13.03GVega Eftermiddag Jul
-OL,13, 14.00GYle Nyheter
-OL,14, 14.03GVega Eftermiddag Jul
-OL,15, 15.00GYle Nyheter
-OL,16, 15.03GVega Eftermiddag Jul
-OL,17, 16.00GYle Nyheter
-OL,18, 16.03GFinlandssvensk julmusik med
-OL,19,      GM}rten - Del 2
-OL,20, 17.00GJulb|n
-OL,21, 17.45GVega Musik
-OL,22, 18.00GVegatoppen julspecial
+OL,4, 16.03GFinlandssvensk julmusik med
+OL,5,      GM}rten - Del 2
+OL,6, 17.00GJulb|n
+OL,7, 17.45GVega Musik
+OL,8, 18.00GVegatoppen julspecial
+OL,9, 19.00GJulkonsert med Lyran och Akademen
+OL,10, 20.03GKaffekvarnen
+OL,11, 21.00GMusikpodden
+OL,12, 21.49GVega julnatt
+OL,13,K
+OL,14,     B  Fredag 25.12.B
+OL,15, 05.56GDen klassiska konserten:
+OL,16,      GJulkonsert fr}n Luxemburg
+OL,17, 06.53GJulkonsert med Lyran och Akademen
+OL,18, 07.50GInf|r julottan
+OL,19, 08.00GJulotta
+OL,20, 09.00GYle Nyheter
+OL,21, 09.03GVega F|rmiddag
+OL,22, 10.00GYle Nyheter
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 2/5
-OL,2,D]GVega    G]D    Torsdag 24.12.
+OL,1,D]GRadio   G]                     D 2/4
+OL,2,D]GVega    G]D    Fredag 25.12.
 OL,3,T#########^W############################
-OL,4, 19.00GJulkonsert med Lyran och Akademen
-OL,5, 20.03GKaffekvarnen
-OL,6, 21.00GMusikpodden
-OL,7, 21.49GVega julnatt
-OL,8,K
-OL,9,     B  Fredag 25.12.B
-OL,10, 05.56GDen klassiska konserten:
-OL,11,      GJulkonsert fr}n Luxemburg
-OL,12, 06.53GJulkonsert med Lyran och Akademen
-OL,13, 07.50GInf|r julottan
-OL,14, 08.00GJulotta
-OL,15, 09.00GYle Nyheter
-OL,16, 09.03GVega F|rmiddag
-OL,17, 10.00GYle Nyheter
-OL,18, 10.03GVega F|rmiddag
-OL,19, 11.00GYle Nyheter
-OL,20, 11.03GVega F|rmiddag
-OL,21, 12.00GYle Nyheter
-OL,22,K
+OL,4, 10.03GVega F|rmiddag
+OL,5, 11.00GYle Nyheter
+OL,6, 11.03GVega F|rmiddag
+OL,7, 12.00GYle Nyheter
+OL,8, 12.03GM{sterverken: N|tkn{pparen bjuder
+OL,9,      Gp} julmagi
+OL,10, 12.25GTove Jansson l{ser sin ber{ttelse
+OL,11,      GGranen
+OL,12, 12.45GV{der- och sj|rapport
+OL,13, 13.00GYle Nyheter
+OL,14, 13.03GVega <3 din ultimata julmusik
+OL,15, 14.00GYle Nyheter
+OL,16, 14.03GVega <3 din ultimata julmusik
+OL,17, 15.00GYle Nyheter
+OL,18, 15.03GVega <3 din ultimata julmusik
+OL,19, 16.00GYle Nyheter och sport
+OL,20, 16.09GVega Eftermiddag Jul
+OL,21, 17.00GYle Nyheter
+OL,22, 17.05GVega Eftermiddag Jul
 OL,23,G]D    Nyheter 700
 PN,77703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 3/5
+OL,1,D]GRadio   G]                     D 3/4
 OL,2,D]GVega    G]D    Fredag 25.12.
 OL,3,T#########^W############################
-OL,4, 12.03GM{sterverken: N|tkn{pparen bjuder
-OL,5,      Gp} julmagi
-OL,6, 12.25GTove Jansson l{ser sin ber{ttelse
-OL,7,      GGranen
-OL,8, 12.45GV{der- och sj|rapport
-OL,9, 13.00GYle Nyheter
-OL,10, 13.03GVega <3 din ultimata julmusik
-OL,11, 14.00GYle Nyheter
-OL,12, 14.03GVega <3 din ultimata julmusik
-OL,13, 15.00GYle Nyheter
-OL,14, 15.03GVega <3 din ultimata julmusik
-OL,15, 16.00GYle Nyheter och sport
-OL,16, 16.09GVega Eftermiddag Jul
-OL,17, 17.00GYle Nyheter
-OL,18, 17.05GVega Eftermiddag Jul
-OL,19, 18.00GYle Nyheter
-OL,20, 18.03GVega Eftermiddag Jul
-OL,21, 19.00GYle Nyheter, v{der- och
-OL,22,      Gsj|rapport
+OL,4, 18.00GYle Nyheter
+OL,5, 18.03GVega Eftermiddag Jul
+OL,6, 19.00GYle Nyheter, v{der- och
+OL,7,      Gsj|rapport
+OL,8, 19.15GAftonandakt
+OL,9, 19.22GTong}van
+OL,10, 20.00GYle Nyheter
+OL,11, 20.03GTong}van
+OL,12, 21.00GYle Nyheter
+OL,13, 21.03GTong}van
+OL,14, 22.00GYle Nyheter, v{der- och
+OL,15,      Gsj|rapport
+OL,16, 22.15GDansbandsfeber: V{rm upp inf|r
+OL,17,      Gjulafton med dansbandens b{sta
+OL,18,      Gjull}tar
+OL,19,K
+OL,20,     B  L|rdag 26.12.B
+OL,21, 00.00GNattklassiskt
+OL,22,K
 OL,23,G]D    Nyheter 700
 PN,77704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 4/5
-OL,2,D]GVega    G]D    Fredag 25.12.
+OL,1,D]GRadio   G]                     D 4/4
+OL,2,D]GVega    G]D    L|rdag 26.12.
 OL,3,T#########^W############################
-OL,4, 19.15GAftonandakt
-OL,5, 19.22GTong}van
-OL,6, 20.00GYle Nyheter
-OL,7, 20.03GTong}van
-OL,8, 21.00GYle Nyheter
-OL,9, 21.03GTong}van
-OL,10, 22.00GYle Nyheter, v{der- och
-OL,11,      Gsj|rapport
-OL,12, 22.15GDansbandsfeber: V{rm upp inf|r
-OL,13,      Gjulafton med dansbandens b{sta
-OL,14,      Gjull}tar
+OL,4, 06.00GFinlandssvensk julmusik med
+OL,5,      GM}rten - Del 1
+OL,6, 06.59GVega Guldjul
+OL,7, 08.00GYle Nyheter
+OL,8, 08.05GKulturpodden: Carola - f|r
+OL,9,      Gkristen f|r popv{rlden och f|r
+OL,10,      Gpoppig f|r kristendomen
+OL,11, 08.41GVega Musik
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
-OL,16,     B  L|rdag 26.12.B
-OL,17, 00.00GNattklassiskt
-OL,18, 06.00GFinlandssvensk julmusik med
-OL,19,      GM}rten - Del 1
-OL,20, 06.59GVega Guldjul
-OL,21, 08.00GYle Nyheter
-OL,22,K
-OL,23,G]D    Nyheter 700
-PN,77705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GRadio   G]                     D 5/5
-OL,2,D]GVega    G]D    Fredag 25.12.
-OL,3,T#########^W############################
-OL,4, 08.05GKulturpodden: Carola - f|r
-OL,5,      Gkristen f|r popv{rlden och f|r
-OL,6,      Gpoppig f|r kristendomen
-OL,7, 08.41GVega Musik
-OL,8, 22.15GDansbandsfeber: V{rm upp inf|r
-OL,9,      Gjulafton med dansbandens b{sta
-OL,10,      Gjull}tarBA
-OL,11, 00.00GNattklassiskt
-OL,12, 06.00GFinlandssvensk julmusik med
-OL,13,      GM}rten - Del 1BA
-OL,14, 06.59GVega Guldjul
-OL,15, 08.00GYle NyheterFA
-OL,16, 08.05GKulturpodden: Carola - f|r
-OL,17,      Gkristen f|r popv{rlden och f|r
-OL,18,      Gpoppig f|r kristendomenFA
-OL,19, 08.41GVega Musik
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

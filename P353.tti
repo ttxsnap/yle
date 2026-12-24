@@ -1,77 +1,22 @@
 DE,Yle TV1 HD
-PN,35301
-SC,0001
+PN,35300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 11.28 LumiukkoB(S)
-OL,5,G(The Snowman) Koskettava tarina
-OL,6,Gpikkupojan ja lumiukon l{mpim{st{
-OL,7,Gyst{vyydest{ ja yhteisist{ leikeist{.
-OL,8,GAnimaatioelokuva Raymond Briggsin
-OL,9,Gkertomuksen mukaan. Kuvailutulkattu.
-OL,10,A---------------------------------------
-OL,11,BKlo 11.55 Joulukalenteri: J{{t{v{
-OL,12,BseikkailuB(S)ET
-OL,13,G24/24. Normaali joulupaniikki.
-OL,14,GJoulupukin muistikirja tuottaa
-OL,15,Gp{{nvaivaa. V{in|kkinen saa arvoisensa
-OL,16,Glahjan. Kuvailutulkattu. (U)
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.40 Lumiukko ja lumikoiraB(S)ET
-OL,5,GLumiukko-tarinan jatko-osa. Ensimm{isen
-OL,6,Gtarinan tavoin katsojan tempaa mukaansa
-OL,7,Gtaianomainen seikkailu, jossa
-OL,8,Gyhdistyv{t rakkaus, menetys sek{
-OL,9,Gyst{vyys. (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 15.55 Taimi, joulupuun tarinaB(S)ET
-OL,12,GOdotuksen ilo on suuri, kun tytt| saa
-OL,13,Gkasvattaa oman joulupuun, Taimin, ihan
-OL,14,Gsiemenest{ asti isois{ns{ maatilalla.
-OL,15,GAlkaa suuri seikkailu, kun Taimin
-OL,16,Gpit{isi p{{st{ jouluksi kotiin.
-OL,17,A---------------------------------------
-OL,18,BKlo 16.21 Tanskalaisen maajussin
-OL,19,Bvihjeit{
-OL,20,GTanskalaisen maajussin tyt{r Alma
-OL,21,Gauttaa tekem{{n t{ydellisen
-OL,22,Gjoulukuusenjalan.
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35303
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
-OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.28 Tonttu
-OL,5,GLilja ja Olli soittavat tuttua
-OL,6,Gjoululaulua, kun tonttu johdattaa
-OL,7,Gheid{t sadunhohtoiseen paikkaan. Lilja
-OL,8,GHaatainen, viulu ja hyr{ily, ja Olli
-OL,9,GOksava, piano, sek{ tonttuna Lilja
-OL,10,GSirkka. Ohjaus Joonas Josefsson.
-OL,11,A---------------------------------------
-OL,12,BKlo 16.31 Yle Live: Club for Five &
-OL,13,BPetteri PunakuonoET
-OL,14,GHuippusuosittu lauluyhtye esitt{{
-OL,15,Grakastetun joululaulun. (U)
+OL,4,BKlo 16.31 Yle Live: Club for Five &
+OL,5,BPetteri PunakuonoET
+OL,6,GHuippusuosittu lauluyhtye esitt{{
+OL,7,Grakastetun joululaulun. (U)
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -80,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
