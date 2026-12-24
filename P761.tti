@@ -3,52 +3,52 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/3
+OL,1, S `"rr(  G                       G 1/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GV{dret {r molnigt och disigt i hela
-OL,7,Glandet. I landets s|dra och mellersta
-OL,8,Gdelar f|rekommer lokalt regn eller
-OL,9,Gsn|fall.
-OL,10,K
-OL,11,FUtsikterna fram till i morgon kv{ll:G
+OL,6,GDet {r molnigt och disigt i hela landet
+OL,7,Gunder julafton. N{rm{st i sydv{st och i
+OL,8,Glandets |stra del f|rekommer lokalt
+OL,9,Gregn eller sn|fall. I norr {r det
+OL,10,Gallm{nt bara n}gra minusgrader, p}
+OL,11,Gannat h}ll {r det plusgrader.
 OL,12,K
-OL,13,FI landets v{stra del och i Norra
-OL,14,F\sterbotten och Kajanaland:G
-OL,15,GMulet, p} m}nga h}ll dis eller dimma,
-OL,16,Glokalt {ven l{tt regn eller duggregn. I
-OL,17,GNorra \sterbotten och Kajanaland lokalt
-OL,18,Gn}got sn|fall. Mot julaftonskv{ll
-OL,19,Gsm}ningom mera uppeh}ll, men
-OL,20,Gfortfarande molnigt samt disigt.
-OL,21,GTemperaturen {r mellan +4 och -4
-OL,22,Ggrader, mildast vid sydkusten. Mest
-OL,23,Gsvag vind.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/3
+OL,1, S `"rr(  G                       G 2/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets |stra del:G
-OL,7,GMulet och lokalt dis eller dimma. I
-OL,8,Gomr}dets s|dra del regn, i norra del
-OL,9,Gsn|fall eller bl|tsn|. P} f|rmiddagen
-OL,10,Gsm}ningom mest uppeh}ll. Temperaturen
-OL,11,G{r -1...+4 grader. Mest svag vind.
-OL,12,K
-OL,13,FI Lappland:G
-OL,14,GMulet och mest uppeh}ll, i norra
-OL,15,GLappland spricker molnt{cket tidvis
-OL,16,Gupp. N{rmast i mellersta Lappland l{tt
-OL,17,Gsn|fall. Temperaturen {r mest 0...-8
-OL,18,Ggrader. Svag eller m}ttlig vind omkring
-OL,19,Gsyd.
+OL,6,FUtsikterna fram till i morgon bitti:G
+OL,7,K
+OL,8,FI landets v{stra del och i Norra
+OL,9,F\sterbotten och Kajanaland:G
+OL,10,GMulet samt disigt, lokalt dimma.
+OL,11,GS{rskilt i sydv{st tidvis regnskurar,
+OL,12,Gp} annat h}ll n{rmast duggregn, i
+OL,13,Gomr}dets norra del n}got sn|fall. Mot
+OL,14,Gjulaftonskv{ll sm}ningom mera uppeh}ll
+OL,15,Goch molnt{cket spricker lokalt upp vid
+OL,16,Gsydkusten, men fortfarande molnigt samt
+OL,17,Gdisigt. Temperaturen {r mellan +4 och -
+OL,18,G4 grader, mildast vid sydkusten. Mest
+OL,19,Gsvag vind.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,9 +57,36 @@ PN,76103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/3
+OL,1, S `"rr(  G                       G 3/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 23.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
+OL,4,WW +/o//!
+OL,5,K
+OL,6,FI landets |stra del:G
+OL,7,GMulet samt disigt och f|rst regn, i
+OL,8,Gomr}dets norra del sn|fall eller
+OL,9,Gbl|tsn|. I f|rmiddag sm}ningom mest
+OL,10,Guppeh}ll. Temperaturen {r -1...+4
+OL,11,Ggrader, fr}n natten omkring noll
+OL,12,Ggrader. Mest svag vind.
+OL,13,K
+OL,14,FI Lappland:G
+OL,15,GMulet och mest uppeh}ll, i norra
+OL,16,GLappland spricker molnt{cket tidvis
+OL,17,Gupp. N{rmast i mellersta Lappland l{tt
+OL,18,Gsn|fall eller underskylt duggregn.
+OL,19,GTemperaturen {r mest 0...-8 grader, i
+OL,20,Gnorra Lappland lokalt kallare. Mest
+OL,21,Gsvag vind omkring syd.
+OL,22,K
+OL,23,K
+PN,76104
+SC,0004
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 4/4
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CTrafikv{dret:G

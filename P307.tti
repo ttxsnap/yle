@@ -1,22 +1,50 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Keskiviikko 23.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Torstai 24.12.
 OL,3,W#########^U############################
-OL,4,G21.05GEp{tyypillisesti
-OL,5,G22.05GSofia Bling Bling Dubai
-OL,6,G22.20GSofia Bling Bling Dubai
-OL,7,G22.40GSofia Bling Bling Dubai
-OL,8,G22.55GSofia Bling Bling Dubai
-OL,9,G23.15GRemppa vai muutto Suomi
-OL,10,G00.10GKiinteist|veljekset: Kohti
-OL,11,G     Gunelmakotia
-OL,12,G01.10GHuvila & Huussi
-OL,13,G02.10GKoti koiralle UK
-OL,14,K
-OL,15,K
+OL,4,G09.00GKiinteist|veljekset: Kohti
+OL,5,G     Gunelmakotia
+OL,6,G10.00G100 Places to Be
+OL,7,G10.05G100 Places to Be
+OL,8,G10.10GHuvila & Huussi
+OL,9,G11.05GKoti koiralle
+OL,10,G12.00GPetolliset
+OL,11,G13.25GTulossa elokuvateattereihin:
+OL,12,G     GKyll{ is{ osaa Espanjassa
+OL,13,G13.30GMaryn helpot kokkailut
+OL,14,G13.55GMaryn helpot kokkailut
+OL,15,G14.20GKiinteist|veljekset: Kohti
+OL,16,G     Gunelmakotia
+OL,17,G15.15GHuvila & Huussi
+OL,18,G16.10GKoti koiralle UK
+OL,19,G17.10GKorkeasaari
+OL,20,G18.05GKiinteist|veljekset: Kohti
+OL,21,G     Gunelmakotia
+OL,22,G19.00GHuvila & Huussi
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Torstai 24.12.
+OL,3,W#########^U############################
+OL,4,G19.55GTulossa: The Voice of Finland
+OL,5,G20.00GHelsinkiMission Joulun t{hdet -
+OL,6,G     Gkonsertti
+OL,7,G21.30GEp{tyypillisesti
+OL,8,G22.25GTulossa: ERNA HUSKO #NOFILTER
+OL,9,G22.30GKumman kaa (S)
+OL,10,G23.00GKumman kaa (S)
+OL,11,G23.30GKumman kaa (S)
+OL,12,G00.00GKiinteist|veljekset: Kohti
+OL,13,G     Gunelmakotia
+OL,14,G01.00GHuvila & Huussi
+OL,15,G01.50GKoti koiralle UK
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

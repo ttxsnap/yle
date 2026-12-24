@@ -5,12 +5,12 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 1/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D16:30 Gr.Canaria JTD804 L{hteny
-OL,4,D]G23:30 Malm|      FTL323
-OL,5,D]G05:25 Riika      BT358
-OL,6,F]D06:00 Helsinki   AY270
-OL,7,F]D12:20 Helsinki   AY644
-OL,8,D]G23:30 Malm|      FTL323
+OL,3,F]D23:30 Malm|      FTL323
+OL,4,D]G05:25 Riika      BT358  L{hteny 05:36
+OL,5,D]G06:00 Helsinki   AY270  Suljett
+OL,6,F]D12:20 Helsinki   AY644
+OL,7,F]D23:30 Malm|      FTL323
+OL,8,D]G05:25 Riika      BT358
 OL,9,D]G
 OL,10,F]D
 OL,11,F]D
@@ -32,9 +32,9 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 2/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY269  Arvioit 00:49
+OL,3,D]G11:55 Oulu       AY644
 OL,4,F]D00:55 Riika      BT357
-OL,5,F]D11:55 Oulu       AY644
+OL,5,F]D
 OL,6,D]G
 OL,7,D]G
 OL,8,F]D
@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 3/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D06:00 Helsinki   AY230
+OL,3,F]D06:00 Helsinki   AY230  L{hteny 05:45
 OL,4,D]G08:40 Gdansk     W61752
 OL,5,D]G11:55 Helsinki   AY654
 OL,6,F]D
@@ -86,9 +86,9 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 4/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY229  Arvioit 00:52
-OL,4,F]D08:05 Gdansk     W61751
-OL,5,F]D11:30 Tukholma   AY654
+OL,3,D]G08:05 Gdansk     W61751
+OL,4,F]D11:30 Tukholma   AY654
+OL,5,F]D
 OL,6,D]G
 OL,7,D]G
 OL,8,F]D
@@ -113,15 +113,15 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D14:00 Bilbao     NJE060
-OL,4,D]G14:00 Bilbao     NJE454
-OL,5,D]G17:20 Biggin Hil GN170  L{hteny
-OL,6,F]D07:45 Rovaniemi  GN126
-OL,7,F]D08:55 Helsinki   AY434
-OL,8,D]G10:55 Tampere    AY644
-OL,9,D]G14:20 Helsinki   AY438
-OL,10,F]D17:45 Helsinki   AY444
-OL,11,F]D22:15 Helsinki   AY456
+OL,3,F]D07:45 Rovaniemi  GN126
+OL,4,D]G08:55 Helsinki   AY434
+OL,5,D]G10:55 Tampere    AY644
+OL,6,F]D14:20 Helsinki   AY438
+OL,7,F]D17:45 Helsinki   AY444
+OL,8,D]G22:15 Helsinki   AY456
+OL,9,D]G
+OL,10,F]D
+OL,11,F]D
 OL,12,D]G
 OL,13,D]G
 OL,14,F]D
@@ -135,33 +135,6 @@ OL,21,D]G
 OL,22,C  HELSINKI-VANTAA s. 426-427
 OL,23,B  Lis{{:Fwww.finavia.fi
 PN,42506
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         OULU                  G 5/6
-OL,2,D]G       L{htev{t/Departures
-OL,3,F]D14:00 Bilbao     NJE454
-OL,4,D]G14:00 Bilbao     NJE060
-OL,5,D]G17:20 Biggin Hil GN170  L{hteny
-OL,6,F]D07:45 Rovaniemi  GN126
-OL,7,F]D08:55 Helsinki   AY434
-OL,8,D]G10:55 Tampere    AY644
-OL,9,D]G14:20 Helsinki   AY438
-OL,10,F]D17:45 Helsinki   AY444
-OL,11,F]D22:15 Helsinki   AY456
-OL,12,D]G
-OL,13,D]G
-OL,14,F]D
-OL,15,F]D
-OL,16,D]G
-OL,17,D]G
-OL,18,F]D
-OL,19,F]D
-OL,20,D]G
-OL,21,D]G
-OL,22,C  HELSINKI-VANTAA s. 426-427
-OL,23,B  Lis{{:Fwww.finavia.fi
-PN,42507
 SC,0006
 PS,8140
 CT,8,T

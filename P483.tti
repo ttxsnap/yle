@@ -3,27 +3,27 @@ PN,48301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/2
-OL,2,FKertoimet 23.56, vaihto 169 E
+OL,1,D]G         VOITTAJAVETO 1        G 1/3
+OL,2,FKertoimet 05.46, vaihto 171 E
 OL,3,BJ{{kiekon U20 MM 2027, pistep|rssin voi
 OL,4,K
-OL,5,G 1.36 Muu voittaja               1.62
-OL,6,G 2.10 Zhilkin Dima (CAN)         2.94
-OL,7,G 3.11 Desnoyers Caleb (CAN)      24.51
-OL,8,F 4. 9 Cootes Braeden (CAN)       24.51
-OL,9,G 5.14 McKinney Cole (USA)        49.01
-OL,10,G 6.24 Nestrasil Vaclav (CZE)     73.52
-OL,11,G 7. 3 Suvanto Oliver             73.52
-OL,12,F 8.12 Wyttenbach Ethan (USA)     147.03
-OL,13,G 9.13 Cullen Wyatt (USA)         147.03
-OL,14,G10.22 Benak Adam (CZE)           147.03
-OL,15,G11.25 Neuenschwander Jonah (SUI) 147.03
-OL,16,F12. 4 Westerg}rd Max             147.03
-OL,17,G13. 5 Virtanen Jeremi            147.03
-OL,18,G14. 6 Santala Luca               147.03
-OL,19,G15. 7 Reschny Cole (CAN)         147.03
-OL,20,F16. 8 Lawrence Tynan (CAN)       147.03
-OL,21,K
+OL,5,G 1.36 Muu voittaja               1.63
+OL,6,G 2.10 Zhilkin Dima (CAN)         2.98
+OL,7,G 3.11 Desnoyers Caleb (CAN)      24.80
+OL,8,F 4. 9 Cootes Braeden (CAN)       24.80
+OL,9,G 5.14 McKinney Cole (USA)        37.19
+OL,10,G 6.24 Nestrasil Vaclav (CZE)     74.39
+OL,11,G 7. 3 Suvanto Oliver             74.39
+OL,12,F 8.12 Wyttenbach Ethan (USA)     148.77
+OL,13,G 9.13 Cullen Wyatt (USA)         148.77
+OL,14,G10. 2 Hemming Oscar              148.77
+OL,15,G11.22 Benak Adam (CZE)           148.77
+OL,16,F12.25 Neuenschwander Jonah (SUI) 148.77
+OL,17,G13. 4 Westerg}rd Max             148.77
+OL,18,G14. 5 Virtanen Jeremi            148.77
+OL,19,G15. 6 Santala Luca               148.77
+OL,20,F16. 7 Reschny Cole (CAN)         148.77
+OL,21,G17. 8 Lawrence Tynan (CAN)       148.77
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jdN]Ok
@@ -31,8 +31,35 @@ PN,48302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 2/2
-OL,2,FKertoimet 23.56, vaihto 793 E
+OL,1,D]G         VOITTAJAVETO 1        G 2/3
+OL,2,K
+OL,3,K
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 5        G 3/3
+OL,2,FKertoimet 05.46, vaihto 793 E
 OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
 OL,5,G 1. 2 Kanada U20                 2.19

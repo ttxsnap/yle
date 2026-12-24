@@ -1,30 +1,273 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Ke 23.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.00 Musiikkiaitio: Tuleppa joulu
-OL,5,Bjongen kongen
-OL,6,GL{hde mukaan musiikin
-OL,7,Gmaailmankiertueelle. L{hetyksess{
-OL,8,Gmukana my|s kulttuurikokemuksia ja
-OL,9,Gkurkistuksia konserttien kulisseihin.
-OL,10,K
-OL,11,K
-OL,12,GGuaraldi, Mendelson: Christmas time is
-OL,13,Ghere (John Legend).
-OL,14,K
-OL,15,GKansans{velm{ Ranska: Ding dong merrily
-OL,16,Gon high (Mariah Hortans, laulu, ja
-OL,17,GMathias Sandberg, kitara).
-OL,18,K
-OL,19,GBlake: Walking in the air (Rajaton).
-OL,20,K
-OL,21,GValo-Myllykangas: Joulusoitto
-OL,22,GKuukusmaassa (Tallari)
+OL,4,BKlo 07.02 Aamusoitto
+OL,5,GRunswick (sov.): Sikerm{ tutuista
+OL,6,Gjoululauluista nelj{lle kontrabassolle.
+OL,7,G(Jorma Katrama, Jiri Parviainen, Jussi
+OL,8,GPesonen ja Bj|rn Malmqvist).
+OL,9,K
+OL,10,GNicolai: Joulualkusoitto (Bambergin
+OL,11,Gsinfonikot ja kuoro, joht. Karl Anton
+OL,12,GRickenbacher).
+OL,13,K
+OL,14,GRathbone: The Oxen (H{rk{) (The
+OL,15,GGesualdo Six/Owain Park).
+OL,16,K
+OL,17,GSchiassi: Andante joulusinfoniasta D-
+OL,18,Gduuri (Ork./Simon Dach).
+OL,19,K
+OL,20,GKember (sov.): Joululauluja pianoduolle
+OL,21,G(Risto Lauriala ja Pentti Kotiranta).
+OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 08.05 Aamusoitto
+OL,5,GKansans{velm{: No onkos tullut kes{
+OL,6,G(Tapiolan kuoro/Erkki Pohjola).
+OL,7,K
+OL,8,GMason: Riemuita saa (Kazuko Shinozaki
+OL,9,Gja Ayako Shinozaki, harppu).
+OL,10,K
+OL,11,GGarcia de Zespedes: Convidando esta la
+OL,12,Gnoche (Anne Azema ja Dana Hanchard,
+OL,13,Gsopraano, Derek Lee Ragin,
+OL,14,Gkontratenori, Richard Duguay, tenori,
+OL,15,GDaniel McCabe, baritoni, sek{ The
+OL,16,GSchola Cantorum of Boston, Les Amis de
+OL,17,Gla Sagesse, The Boston Shawm and
+OL,18,GSackbut Ensemble ja The Boston
+OL,19,GCamerata/Joel Cohen).
+OL,20,K
+OL,21,GKansans{v.: The Wexford carol (Alison
+OL,22,GKrauss, laulu, Yo-Yo Ma, sello, Natalie
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GPierpont: Kulkuset (Brita Koivunen).
+OL,6,GTrenet: Chanson pour Noel (Charles
+OL,7,GTrenet).
+OL,8,GRegney/Shayne: Do you hear what I hear?
+OL,9,G(Bing Crosby).
+OL,10,GTorm`: Joululaulu lieden {{rell{ (Laila
+OL,11,GKinnunen).
+OL,12,GStahl: [nglaklockor (Mayre Sanders).
+OL,13,GHarline: When you wish upon a star
+OL,14,G(Cliff Edwards).
+OL,15,GRodgers: My favorite things (The
+OL,16,GSupremes).
+OL,17,GK{rki: Tonttu katsoo ikkunasta (Vieno
+OL,18,GKekkonen ja Juha Eirto).
+OL,19,GShapiro: Winter weather (Fats Waller).
+OL,20,GBerlin: White Christmas (Louis
+OL,21,GArmstrong).
+OL,22,GHolst: In the bleak mid-winter (Bert
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@nDLXxr
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Marko Gustafsson:
+OL,5,BK{{nnekohdissa Gita Kadambi
+OL,6,GKansallisoopperan ja - baletin
+OL,7,Gp{{johtaja Gita Kadambi on kasvanut
+OL,8,Gkahdessa t{ysin erilaisessa
+OL,9,Gkulttuurissa. Lapsuuden kes{t Kadambi
+OL,10,Gvietti Intian mummolassa is{n suvun
+OL,11,Gluona Bangaloressa. H{nelle suvun
+OL,12,Gyhteis|llisyys ja rakkaus olivat ja
+OL,13,Govat edelleen uskomattoman hieno asia,
+OL,14,Gmutta k{{nt|puolena h{n mainitsee
+OL,15,Gvaltavan kulttuurieron mik{ Suomen ja
+OL,16,GIntian v{lill{ vallitsee.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Joulumusiikkia: Lapset ja
+OL,5,Bnuoret laulavat
+OL,6,GAnonyymi: Gaudete (CandoMini/Viena-
+OL,7,GLeena Kangas, ja Aaro Tolvanen,
+OL,8,Gtamburiini).
+OL,9,K
+OL,10,GVirkhaus: Kilisee kilisee kulkunen
+OL,11,G(Turun konservatorion
+OL,12,Gnuorisokuoro/Anna-Maija Sillanp{{).
+OL,13,K
+OL,14,GP.J. Hannikainen: Joulun kellot (Vox
+OL,15,GAurea/Sanna Salminen).
+OL,16,K
+OL,17,GKansans{velm{: Jouluaatto on nyt
+OL,18,Gherttainen (Gabriel Suovanen, baritoni,
+OL,19,Gsek{ Tapiolan kuoro ja Tapiola
+OL,20,GSinfonietta/Kari Ala-P|ll{nen).
+OL,21,K
+OL,22,GKansans{v.: Kuusen ymp{rill{ (Oulaisten
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.25 Aitiovieras: Keitti|mestari
+OL,5,BKape Aihinen laskee kauhan k{dest{{n
+OL,6,Bjouluna
+OL,7,GMillainen on huippukokin oma joulu
+OL,8,Gsilloin, kun ty|t j{{v{t taakse?
+OL,9,GViritell{{nk| kotikeitti|ss{
+OL,10,Gtrendikk{it{ erikoisuuksia vai
+OL,11,Gluotetaanko lapsuudesta tuttuihin
+OL,12,Gmakuihin? Kape Aihinen paljastaa
+OL,13,GAitiovieraana, miten joulustressi
+OL,14,Gsel{tet{{n, mik{ on h{nen p|yt{ns{
+OL,15,Gehdoton ykk|sherkku ja mist{ se oikea
+OL,16,Gjoulurauha lopulta turkulaiselle
+OL,17,Gkeitti|mestarille syntyy? Jarmo
+OL,18,GLaitaneva haastattelee.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.55 Suomen Turku julistaa
+OL,5,Bjoulurauhan
+OL,6,GJoulurauhan julistus Turun Vanhalta
+OL,7,GSuurtorilta. Julistuksen lukee Turun
+OL,8,Gkaupungin protokollap{{llikk| Mika
+OL,9,GAkkanen.
+OL,10,A---------------------------------------
+OL,11,BKlo 12.10 Joulumusiikkia
+OL,12,GRanta: Taas kaikki kauniit muistot
+OL,13,G(Jorma Hynninen, baritoni, ja Tauno
+OL,14,G[ik{{, urut).
+OL,15,K
+OL,16,GKaski: M|kit nukkuu lumiset (Soile
+OL,17,GIsokoski, sopraano, ja YL/Matti
+OL,18,GHy|kki).
+OL,19,K
+OL,20,GMadetoja: Arkihuolesi kaikki heit{
+OL,21,G(Martti Talvela, basso, ja Pentti
+OL,22,GSavolainen, urut).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.00 Taiteilijan joulusaarna:
+OL,5,BSaarnaajana Atte Kilpinen
+OL,6,GTanssitaiteilija Atte Kilpinen pohtii
+OL,7,Gjoulusaarnassaan uskalluksen, rohkeuden
+OL,8,Gja l{sn{olon merkityst{ ja muistelee
+OL,9,Ghetki{, kun usko itseen oli
+OL,10,Gkoetuksella. Voiko pelon kanssa
+OL,11,Gyst{vysty{, ja miten ottaa askeleita
+OL,12,Gkohti unelmia? Joskus t{ytyy tehd{
+OL,13,Ghyppy tuntemattomaan ja uskoa
+OL,14,Gliikkeeseen, jota ei ole viel{
+OL,15,Gtanssittu.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.30 Kamarikuoro V{rin{n Rauhaa-
+OL,5,Bjoulukonsertti
+OL,6,GKamarikuoro V{rin{n jokavuotiset
+OL,7,GRauhaa-joulukonsertit pidet{{n
+OL,8,Gh{m{r{ss{, vain muutaman kynttil{n
+OL,9,Gvalaisemassa kirkossa. Kauniit, hitaat
+OL,10,Gs{velm{t suovat meditatiivisen
+OL,11,Glepohetken kesken joulukiireiden.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Sj5$Q]CYle Radio 1             To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.30 Barokin ajan joulumusiikkia
+OL,5,GSammartini: Concerto grosso n:o 6 g-
+OL,6,Gmolli (Les Violons du Roy/Bernard
+OL,7,GLabadie).
+OL,8,K
+OL,9,GBessel: Komm du sch|ne Freudenkrone,
+OL,10,Gjoulukantaatti (Dorothea Wagner,
+OL,11,Gsopraano, Birte Kulawik, sopraano,
+OL,12,GDavid Erler, kontratenori, Hans J|rg
+OL,13,GMammel, tenori, ja Matthias Lutze,
+OL,14,Gbasso, sek{ S{chsisches Vocalensemble
+OL,15,Gja Batzdorfer Hofkapelle/Matthias
+OL,16,GJung).
+OL,17,K
+OL,18,GG.J. Werner: Pastoraali D-duuri
+OL,19,G(Joulupastoraali) (Miklos Spanyi, urut,
+OL,20,Gja Capella Savaria/P}l Nemeth, flauto
+OL,21,Gtraverso).
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@|dJUrp

@@ -96,7 +96,7 @@ OL,9,K
 OL,10,F75B10F11 Lover Boy* B14,4   5  3  24,31
 OL,11,                         CTroikka 331,80
 OL,12,K
-OL,13,F75B11F 1 Briskeby PiB    a  7  5   4,02
+OL,13,F75B11F 1 Briskeby PiB24,9a  7  5   4,02
 OL,14,                         CTroikka 121,74
 OL,15,K
 OL,16,K
@@ -104,8 +104,8 @@ OL,17, Voittajakertoimet jaFpoissaolleet:
 OL,18,K
 OL,19,B8. G1,67 F4       B10. G6,75 F12
 OL,20,B9. G3,32 F-       B11. G2,89 F10
-OL,21,BT5:
-OL,22,FT75:
+OL,21,BT5: 13-9-8-11-1G100,60 e
+OL,22,FT75:F7:G1779,50 eF6:G24,30 eF5:G3,20 e
 OL,23,FP{iv{n Duo -kerroin:G22,26
 PN,46105
 SC,0005

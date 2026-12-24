@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,32300
-SC,0000
+PN,32301
+SC,0001
 PS,8140
-OL,1,G]D          D]                 G   1/1
-OL,2,G]DTV FINLANDD]G   Keskiviikko 23.12.
+CT,8,T
+OL,1,G]D          D]                 G G 1/2
+OL,2,G]DTV FINLANDD]G   Torstai 24.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 21.05GKaihon Karavaanin jouluETBA
-OL,6, 22.05GSiskonpetiG(7)ET
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,5, 08.00GVintage-valtakuntaETBA
+OL,6, 08.30GMeid{n maamme - V}rt land:
+OL,7,      GL{ntinen J{rvi-SuomiBA
+OL,8, 09.00GItse asiassa kuultuna: Wille
+OL,9,      GRiekkinenETBA
+OL,10, 09.55GTonttuBA
+OL,11, 10.05GEkumeeninen jouluETFA
+OL,12, 10.55GSuomen Turku julistaa joulurauhan
+OL,13,      ETFA
+OL,14, 11.10GToive-elokuva: Kulkurin valssi
+OL,15,      G(7)ETBA
+OL,16, 12.46GToive-elokuva: Prinsessa Ruusunen
+OL,17,      G(S)ETBA
+OL,18, 14.20GJoulu TapiolassaG(S)ETBA
+OL,19, 16.00GNimip{iv{onnittelu: 24.12.
+OL,20, 16.01GJoulukalenteri: J{{t{v{ seikkailu
+OL,21,      G(S)ET
+OL,22, 16.35GMetsolatG(S)ET
+OL,23,D]G    Lis{tietoja sivullaG326
+PN,32302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]D          D]                 G G 2/2
+OL,2,G]DTV FINLANDD]G   Torstai 24.12.
+OL,3,W###########^T##########################
+OL,4, (CET)
+OL,5, 17.30GVihdoinkin joulu Str|ms|ss{BA
+OL,6, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,7, 18.41GJoululauluja Suomen Lucian kanssa
+OL,8,      BA
+OL,9, 19.10GEl{v{ arkisto: JouluvalkoETBA
+OL,10, 19.29GYle Uutiset 20.30ETFA
+OL,11, 19.45GOopperan ja baletin jouluETBA
+OL,12, 21.05GDiandran ja Aarnen kauneimmat
+OL,13,      GjoululaulutETBA
+OL,14, 22.05GR{j{hdysherkk{G(16)ETBA
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]G    Lis{tietoja sivullaG326
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    Lis{tietoja sivullaD326

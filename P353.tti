@@ -1,22 +1,158 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.45 Joulukalenteri: J{{t{v{
-OL,5,BseikkailuB(S)ET
-OL,6,G23/24. Lahjoista suurin. Joulupukki
-OL,7,Gjakaa lahjat tontuille, jotka saattavat
-OL,8,Gyhdess{ loppuun sen, mik{ j{i kesken
-OL,9,Gkauan sitten. Kuvailutulkattu. (U)
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land:
+OL,5,BL{ntinen J{rvi-Suomi
+OL,6,G5/10. L{ntinen J{rvi-Suomi
+OL,7,Gpaukkupakasessa ja kes{helteiss{
+OL,8,Gilmakuvattuna. Jaksossa matkataan
+OL,9,GLahdesta hyppyrim{ki{ seuraten
+OL,10,GJyv{skyl{n kautta Kuopioon Puijon
+OL,11,Gtornille. Suomalainen slow-tv-
+OL,12,Gohjelmasarja. (U)
+OL,13,A---------------------------------------
+OL,14,BKlo 6.50 Nimip{iv{onnittelu: 24.12.
+OL,15,GOnnea, Aatami, Eeva, Eevi ja Eveliina!
+OL,16,A---------------------------------------
+OL,17,BKlo 6.51 Tilkku ja NukkaB(S)ET
+OL,18,GLahja. Tilkku valmistaa hienon
+OL,19,Gvillaisen haalarin Nukalle, mutta
+OL,20,GNukalla ei ole mit{{n k{sityst{ siit{,
+OL,21,Gmit{ lahjan saaminen merkitsee! Lahjan
+OL,22,Gk{{re on paljon kiinnostavampi.
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 6.56 Ruskea pikkukarhuB(S)ET
+OL,5,GJoulukuusi. Ruskea pikkukarhu
+OL,6,Gkoristelee kotonaan joulukuusta ja
+OL,7,Gylpe{n{ hienosta lopputuloksesta l{htee
+OL,8,Gkutsumaan serkkunsa ihailemaan sit{.
+OL,9,GSerkun luona onkin viel{ hienompi,
+OL,10,Grunsaammin koristeltu kuusi.
+OL,11,A---------------------------------------
+OL,12,BKlo 7.04 MinirekatB(S)ET
+OL,13,GJoulurekka. On joulu, mutta kuusen alla
+OL,14,Gei ole yht{{n lahjaa. Minirekat saavat
+OL,15,Gl{hte{ Joulurekan luokse selvitt{m{{n,
+OL,16,Gmist{ kiikastaa.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.09 Pikkil{n katrasB(S)ET
+OL,5,GJoulupukin tontut. Lumimyrsky est{{
+OL,6,GJoulupukin p{{syn Pikkil{{n, joten
+OL,7,GPikkil{n katraan on toimitettava kaikki
+OL,8,Gjoululahjat aamuun menness{ ymp{ri
+OL,9,Gkyl{{. Viimeinen paketti t{ytyy
+OL,10,Gtoimittaa kyl{n aukiolle.
+OL,11,A---------------------------------------
+OL,12,BKlo 7.23 KotilokouluB(S)ET
+OL,13,GErikoisjakso: Joulukka. Leea viett{{
+OL,14,Gjoulukkaa yst{viens{ ja perheens{
+OL,15,Gkanssa sek{ tapaa uuden serkkunsa.
+OL,16,A---------------------------------------
+OL,17,BKlo 7.46 Joulukalenteri: J{{t{v{
+OL,18,BseikkailuB(S)ET
+OL,19,G24/24. Normaali joulupaniikki.
+OL,20,GJoulupukin muistikirja tuottaa
+OL,21,Gp{{nvaivaa. V{in|kkinen saa arvoisensa
+OL,22,Glahjan. Kuvailutulkattu. (U)
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.28 LumiukkoB(S)
+OL,5,G(The Snowman) Koskettava tarina
+OL,6,Gpikkupojan ja lumiukon l{mpim{st{
+OL,7,Gyst{vyydest{ ja yhteisist{ leikeist{.
+OL,8,GAnimaatioelokuva Raymond Briggsin
+OL,9,Gkertomuksen mukaan. Kuvailutulkattu.
+OL,10,A---------------------------------------
+OL,11,BKlo 11.55 Joulukalenteri: J{{t{v{
+OL,12,BseikkailuB(S)ET
+OL,13,G24/24. Normaali joulupaniikki.
+OL,14,GJoulupukin muistikirja tuottaa
+OL,15,Gp{{nvaivaa. V{in|kkinen saa arvoisensa
+OL,16,Glahjan. Kuvailutulkattu. (U)
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.40 Lumiukko ja lumikoiraB(S)ET
+OL,5,GLumiukko-tarinan jatko-osa. Ensimm{isen
+OL,6,Gtarinan tavoin katsojan tempaa mukaansa
+OL,7,Gtaianomainen seikkailu, jossa
+OL,8,Gyhdistyv{t rakkaus, menetys sek{
+OL,9,Gyst{vyys. (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 15.55 Taimi, joulupuun tarinaB(S)ET
+OL,12,GOdotuksen ilo on suuri, kun tytt| saa
+OL,13,Gkasvattaa oman joulupuun, Taimin, ihan
+OL,14,Gsiemenest{ asti isois{ns{ maatilalla.
+OL,15,GAlkaa suuri seikkailu, kun Taimin
+OL,16,Gpit{isi p{{st{ jouluksi kotiin.
+OL,17,A---------------------------------------
+OL,18,BKlo 16.21 Tanskalaisen maajussin
+OL,19,Bvihjeit{
+OL,20,GTanskalaisen maajussin tyt{r Alma
+OL,21,Gauttaa tekem{{n t{ydellisen
+OL,22,Gjoulukuusenjalan.
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.28 Tonttu
+OL,5,GLilja ja Olli soittavat tuttua
+OL,6,Gjoululaulua, kun tonttu johdattaa
+OL,7,Gheid{t sadunhohtoiseen paikkaan. Lilja
+OL,8,GHaatainen, viulu ja hyr{ily, ja Olli
+OL,9,GOksava, piano, sek{ tonttuna Lilja
+OL,10,GSirkka. Ohjaus Joonas Josefsson.
+OL,11,A---------------------------------------
+OL,12,BKlo 16.31 Yle Live: Club for Five &
+OL,13,BPetteri PunakuonoET
+OL,14,GHuippusuosittu lauluyhtye esitt{{
+OL,15,Grakastetun joululaulun. (U)
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +161,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

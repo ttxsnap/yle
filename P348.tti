@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         Ke 23.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.02 Kohta meill{ on joulu -
-OL,5,BJennyn ja Paavon Tonttutalkoot
-OL,6,GL{hetyksess{ valmistaudutaan
-OL,7,Gjoulunviettoon yhdess{ kuuntelijoiden
-OL,8,Gkanssa. Tonttuina Jenny Lehtinen ja
-OL,9,GPaavo H{iki|.
-OL,10,K
-OL,11,K
-OL,12,K
+OL,4,BKlo 08.05 Manteleita joulupuuroon
+OL,5,GRadio Suomen perinteinen Manteleita
+OL,6,Gjoulupuuroon -l{hetys v{litt{{
+OL,7,Gkuuntelijoiden jouluterveisi{ ja
+OL,8,Gtunnelmia kodista kotiin.
+OL,9,GViestitonttuina toimivat Olli Aimola ja
+OL,10,GMiia Krause. Osallistu l{hetykseen
+OL,11,GWhatsApp -viestein numerossa 040 1455
+OL,12,G666.
+OL,13,A---------------------------------------
+OL,14,BKlo 09.03 Manteleita joulupuuroon
+OL,15,GRadio Suomen perinteinen Manteleita
+OL,16,Gjoulupuuroon -l{hetys v{litt{{
+OL,17,Gkuuntelijoiden jouluterveisi{ ja
+OL,18,Gtunnelmia kodista kotiin.
+OL,19,GViestitonttuina toimivat Olli Aimola ja
+OL,20,GMiia Krause. Osallistu l{hetykseen
+OL,21,GWhatsApp -viestein numerossa 040 1455
+OL,22,G666.
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.03 Manteleita joulupuuroon
+OL,5,GRadio Suomen perinteinen Manteleita
+OL,6,Gjoulupuuroon -l{hetys v{litt{{
+OL,7,Gkuuntelijoiden jouluterveisi{ ja
+OL,8,Gtunnelmia kodista kotiin.
+OL,9,GViestitonttuina toimivat Olli Aimola ja
+OL,10,GMiia Krause. Osallistu l{hetykseen
+OL,11,GWhatsApp -viestein numerossa 040 1455
+OL,12,G666.
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +53,192 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.02 Jouluaatto Radio Suomessa
+OL,5,GJoulurauhan julistaja, Turun kaupungin
+OL,6,Gprotokollap{{llikk| Mika Akkanen kertoo
+OL,7,Gjulistamisen julkisuuden mukanaan
+OL,8,Gtuomista kohtaamisista, tilaisuuden
+OL,9,Ghienos{{d|ist{ ja presidentin
+OL,10,Gvierailusta viime vuonna. H{nt{
+OL,11,Gjututtaa Ari Welling. Studiossa
+OL,12,Gseurananne Olli Aimola ja Miia Krause.
+OL,13,GVoit edelleen l{hett{{ jouluterveisi{
+OL,14,GWhatsApp-numeroomme 040 1455 666.
+OL,15,A---------------------------------------
+OL,16,BKlo 11.55 Suomen Turku julistaa
+OL,17,Bjoulurauhan
+OL,18,GTurun Vanhalta Suurtorilta julistetaan
+OL,19,Gjoulurauha perinteisin menoin
+OL,20,Gkaikkialle Suomeen ja ulkomaillekin.
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.10 Jouluaatto Radio Suomessa
+OL,5,GJouluaaton iltap{iv{ss{ seurananne
+OL,6,GJenny Lehtinen. Osallistu l{hetykseen
+OL,7,GWhatsApp -viestein numerossa 040 1455
+OL,8,G666.
+OL,9,A---------------------------------------
+OL,10,BKlo 12.55 Jouluaatto Radio Suomessa
+OL,11,GJouluaaton iltap{iv{ss{ seurananne
+OL,12,GJenny Lehtinen.
+OL,13,A---------------------------------------
+OL,14,BKlo 13.02 Jouluaatto Radio Suomessa
+OL,15,GJouluaaton iltap{iv{ss{ seurananne
+OL,16,GJenny Lehtinen. Osallistu l{hetykseen
+OL,17,GWhatsApp -viestein numerossa 040 1455
+OL,18,G666.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.02 Jouluaatto Radio Suomessa
+OL,5,GJouluaaton iltap{iv{ss{ seurananne
+OL,6,GJenny Lehtinen. Studiossa piipahtaa
+OL,7,Gmeteorologi Matti Huutonen, joka tulee
+OL,8,Gkertomaan millainen s{{ jouluaattona on
+OL,9,Gluvassa. Saammeko valkoisen joulun, vai
+OL,10,Gj{{v{tk| maisemat harmaiksi ja
+OL,11,Gvetisiksi? Osallistu l{hetykseen
+OL,12,GWhatsApp -viestein numerossa 040 1455
+OL,13,G666.
+OL,14,A---------------------------------------
+OL,15,BKlo 15.02 Jouluaatto Radio Suomessa
+OL,16,GJouluaaton iltap{iv{ss{ seurananne
+OL,17,GJenny Lehtinen. Osallistu l{hetykseen
+OL,18,GWhatsApp -viestein numerossa 040 1455
+OL,19,G666.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.07 Jouluaatto Radio Suomessa:
+OL,5,BKynttil{t syttyv{t haudoilla
+OL,6,GAattoillan h{m{r{ss{ ihmiset
+OL,7,Gkokoontuvat hautausmaille sytytt{m{{n
+OL,8,Gkynttil|it{ l{heistens{ haudoille ja
+OL,9,Grauhoittumaan joulun viettoon. Radio
+OL,10,GSuomessa vieraillaan perinteisesti
+OL,11,Ghautausmailla kynttil|iden syttyess{.
+OL,12,GT{ll{ kertaa sytytt{j{n{ on Reetta
+OL,13,GArvila ja h{n vierailee Pohjois-
+OL,14,GPohjanmaalla Iin Kruununsaaren
+OL,15,Ghautausmaalla. Jouluaaton iltap{iv{ss{
+OL,16,Gseurananne Jenny Lehtinen.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.05 Susanna Vainiolan
+OL,5,Bkissankehtomainen joulu
+OL,6,GSusanna Vainiolan Kissankehdon soivasta
+OL,7,Gjoulupaketista l|ytyy toivebiisej{,
+OL,8,Gvanhoja klassikoita, uudempia
+OL,9,Gtuttavuuksia - ja jotain my|s tuhmille
+OL,10,Glapsille.
+OL,11,A---------------------------------------
+OL,12,BKlo 18.02 Jouluaaton ilmasilta
+OL,13,GJoulutervehdykset tarinoineen
+OL,14,Gv{ritt{v{t aattoiltaa niin Suomessa
+OL,15,Gkuin maailmalla. Juontajina Markus
+OL,16,GTurunen ja Paavo H{iki|.
+OL,17,K
+OL,18,GL{hetyksen aikana voit osallistua
+OL,19,Gl{hett{m{ll{ WhatsApp-viestin numeroon
+OL,20,G+358 40 1455666.
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.55 Jouluaaton ilmasilta
+OL,5,GJoulutervehdykset tarinoineen
+OL,6,Gv{ritt{v{t aattoiltaa niin Suomessa
+OL,7,Gkuin maailmalla. Juontajina Markus
+OL,8,GTurunen ja Paavo H{iki|.
+OL,9,K
+OL,10,GL{hetyksen aikana voit osallistua
+OL,11,Gl{hett{m{ll{ WhatsApp-viestin numeroon
+OL,12,G+358 40 1455666.
+OL,13,A---------------------------------------
+OL,14,BKlo 19.02 Jouluaaton ilmasilta
+OL,15,GJoulutervehdykset tarinoineen
+OL,16,Gv{ritt{v{t aattoiltaa niin Suomessa
+OL,17,Gkuin maailmalla. Juontajina Markus
+OL,18,GTurunen ja Paavo H{iki|.
+OL,19,K
+OL,20,GL{hetyksen aikana voit osallistua
+OL,21,Gl{hett{m{ll{ WhatsApp-viestin numeroon
+OL,22,G+358 40 1455666.
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
+OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.03 Jouluaaton ilmasilta
+OL,5,GJoulutervehdykset tarinoineen
+OL,6,Gv{ritt{v{t aattoiltaa niin Suomessa
+OL,7,Gkuin maailmalla. Juontajina Markus
+OL,8,GTurunen ja Paavo H{iki|.
+OL,9,K
+OL,10,GL{hetyksen aikana voit osallistua
+OL,11,Gl{hett{m{ll{ WhatsApp-viestin numeroon
+OL,12,G+358 40 1455666.
+OL,13,A---------------------------------------
+OL,14,BKlo 21.02 Jouluaaton ilmasilta
+OL,15,GJoulutervehdykset tarinoineen
+OL,16,Gv{ritt{v{t aattoiltaa niin Suomessa
+OL,17,Gkuin maailmalla. Juontajina Markus
+OL,18,GTurunen ja Paavo H{iki|.
+OL,19,K
+OL,20,GL{hetyksen aikana voit osallistua
+OL,21,Gl{hett{m{ll{ WhatsApp-viestin numeroon
+OL,22,G+358 40 1455666.
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342

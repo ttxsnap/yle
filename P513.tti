@@ -3,7 +3,35 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 1/5
+OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 1/5
+OL,2,K
+OL,3,BRaahessa ep{ilty ry|st| - nainen yritti
+OL,4,Bpurra kauppiasta
+OL,5,GPoliisi otti naisen kiinni lyhyen
+OL,6,Gj{ljityksen j{lkeen. Tilanteesta
+OL,7,Gkirjattiin rikosilmoitus ep{illyst{
+OL,8,Gry|st|st{.
+OL,9,FKauppiasta uhattiin v{kivallalla
+OL,10,Fn{pistystilanteen yhteydess{
+OL,11,Fkeskiviikkona Pohjois-Pohjanmaalla
+OL,12,FRaahessa, tiedottaa poliisi.
+OL,13,GKaupassa asioinut henkil| ker{si
+OL,14,Gkaupasta erilaisia elintarvikkeita,
+OL,15,Gpakkasi niit{ reppuun ja k{tki
+OL,16,Gvaatteisiin. Myyj{n menty{ paikalle
+OL,17,Gnainen pakeni juosten ulos.
+OL,18,FKauppias oli tavoittanut naisen
+OL,19,Fl{hist|lt{ ja pyrkinyt ottamaan
+OL,20,Ftavaroita takaisin. Nainen oli
+OL,21,Fyritt{nyt purra tilanteessa, mutta
+OL,22,Fkauppias oli onnistunut v{ist{m{{n.
+OL,23,K
+OL,26,@kdLYOh
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BYlen chatissa keskusteltiin
 OL,4,Basiantuntijoiden kanssa ahdistuksesta
@@ -26,11 +54,11 @@ OL,20,GMist{ l|yt{{ lohtua toivottomuuteen ja
 OL,21,Ghelpotusta ahdistukseen?
 OL,22,K
 OL,23,K
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 2/5
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BMikko Toivanen, 80, asuu putoamispaikan
 OL,4,Bnaapurissa: "En ole aiemmin n{in kovaa
@@ -54,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldFMO]mDHPO]
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 3/5
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BH{vitt{j{ ampui alas ep{illyn droonin
 OL,4,BPohjois-Pohjanmaalla
@@ -81,11 +109,11 @@ OL,20,Fkertoo viestipalvelu X:ss{ olleensa
 OL,21,Fyhteydess{ my|s Ven{j{n
 OL,22,Frajavartiopalveluun.
 OL,23,K
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 4/5
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BPoliisi saanut vahvistuksen
 OL,4,Brasistiselle motiiville Oulun
@@ -109,31 +137,3 @@ OL,21,Gkaikki uhrit olivat
 OL,22,Gulkomaalaistaustaisia.
 OL,23,K
 OL,26,@ud@AOh
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTaiteilijalta ostettiin teos Oulun
-OL,4,Bkulttuurip{{kaupunkivuoteen -
-OL,5,Bihmettelee nyt, mihin kaikkeen 200 000
-OL,6,Beuroa meni
-OL,7,GKritiikki kohdistuu s{{ti||n, joka
-OL,8,Gvastaa Oulun kulttuurip{{kaupunkivuoden
-OL,9,Gtoteutuksesta. Kulttuuris{{ti|n mukaan
-OL,10,Gse on toiminut asianmukaisesti ja
-OL,11,Goikein.
-OL,12,FOulun kulttuurip{{kaupunkivuoden
-OL,13,Fkulisseissa on syntynyt erikoinen
-OL,14,Fv{{nt| julkisen rahan k{yt|st{ ja sen
-OL,15,Fl{pin{kyvyydest{.
-OL,16,GSen osapuolina ovat brittil{inen
-OL,17,Gs{velt{j{, muusikko ja
-OL,18,Gteknologiajohtaja Andrew Melchior sek{
-OL,19,GOulun kulttuuris{{ti|.
-OL,20,FS{{ti| vastaa Oulu 2026 -vuoden
-OL,21,Ftoteuttamisesta ja sen noin 50
-OL,22,Fmiljoonan euron budjetista.
-OL,23,K
-OL,26,@ldN]Oh

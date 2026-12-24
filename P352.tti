@@ -1,29 +1,136 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 23.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.55 Tytt|, joka n{ki joulupukinET
-OL,5,GKun maalaispappilan kotikutoiset
-OL,6,Gjoulutavat t|rm{siv{t Jyv{skyl{n
-OL,7,Gseminaarin kuusijuhlaan, syntyi
-OL,8,Gsuomalainen joulu. O: Esa Sironen
-OL,9,G(2007) (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 23.25 Oikeuden t{hdenA(7)
-OL,12,G4/4. Hukatut vuodet. Osa uhreista
-OL,13,Gjatkaa taistelua saadakseen tekij{n
-OL,14,Glopullisesti pois kadulta. Se vaatii
-OL,15,Gvaltavaa henkist{ kanttia ja raastaa
-OL,16,Gsyv{lt{. Mit{ hyyt{v{st{
-OL,17,Gennakkotapauksesta j{{ lopulta k{teen?
+OL,4,BKlo 18.10 El{v{ arkisto: JouluvalkoET
+OL,5,GMik{ on jouluvalko? Joulutunnelman se
+OL,6,Gainakin tuo. Ohjelmassa kerrotaan t{st{
+OL,7,Gh{m{l{isest{ jouluperinteest{. Ohjaus
+OL,8,GAntero Ruuhonen. (1966)
+OL,9,A---------------------------------------
+OL,10,BKlo 18.30 LumilinnaB(S)ET
+OL,11,GTilannekomiikkaan perustuvassa,
+OL,12,GSavonlinnassa kuvatussa ohjelmassa
+OL,13,Gseikkailevat korjaust|it{ tekev{t
+OL,14,Grakennusmiehet ja aaveet linnan
+OL,15,Ghistoriasta. Esiintyjin{ mm. Simo
+OL,16,GSalminen, Carola, Kai Lind ja The Four
+OL,17,GCats. (1965)
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.00 Oopperan ja baletin jouluET
+OL,5,GKoko perheen joulukonsertissa kuullaan
+OL,6,Grakastetuimpia joululauluja ymp{ri
+OL,7,Gmaailmaa, jammaillaan jazz-b{ndin
+OL,8,Gtahdissa, bailataan diskopallon
+OL,9,Gloisteessa ja herkistyt{{n t{htitaivaan
+OL,10,Galla. Solistina valovoimainen Diandra.
+OL,11,A---------------------------------------
+OL,12,BKlo 20.20 Tuntemani talvi
+OL,13,GTuntemani talvi on luontokuvaajan Riku
+OL,14,GKarjalaisen visuaalinen tarina Suomen
+OL,15,Gkylm{st{ ja lumisesta talvesta, joka on
+OL,16,Gmuuttumassa.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.45 Diandran ja Aarnen kauneimmat
+OL,5,BjoululaulutET
+OL,6,GKnuutilan kartanon h{m{rtyv{ss{ illassa
+OL,7,GDiandra ja Aarne Pelkonen tulkitsevat
+OL,8,Gjoulun kauneimpia lauluja. Illan
+OL,9,Gsolistit ja Ella Kanninen johdattelevat
+OL,10,Gkatsojat joulun rauhaan. Diandraa ja
+OL,11,GAarnea s{est{{ Milla Viljamaan johtama
+OL,12,G8-henkinen jouluinen juhlaorkesteri.
+OL,13,G(2020) (U)
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.45 Salmi SalmestaET
+OL,5,GSanoittaja, musiikkituottaja Topi Salmi
+OL,6,Gkertoo is{st{{n Veikko "Vexi" Salmesta
+OL,7,GArto Nybergin
+OL,8,Ghaastattelemana. Vexi Salmen ura alkoi
+OL,9,GIrwinille kirjoitetuilla sanoituksilla
+OL,10,G1960-luvulla.
+OL,11,GLevyille p{{tyi yli 3000 teksti{.
+OL,12,G(2022)(U)
+OL,13,A---------------------------------------
+OL,14,BKlo 22.45 Club for Five: JoulunaET
+OL,15,GHuippusuosittu lauluyhtye Club for Five
+OL,16,Gesitt{{ studiokonsertissa
+OL,17,Grakastetuimpia joululauluja. Mukana on
+OL,18,Gsek{ klassikoita ett{ uudempia
+OL,19,Gtuttavuuksia. Konsertti taltioitu 2018.
+OL,20,G(U)
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35205
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 24.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.45 Svengaava JouluET
+OL,5,GSvengaavan Joulun t{htin{ loistavat
+OL,6,GMaria Ylip{{, Waltteri Torikka ja Sami
+OL,7,GPitk{m|. Tampere-talon lavalla joulun
+OL,8,Giloisissa tunnelmissa mukana my|s
+OL,9,GTampere Big Band johtajanaan Juha
+OL,10,GUntala. (2017) (U)
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

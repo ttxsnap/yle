@@ -4,87 +4,6 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/6
-OL,2,C]AYle Klassinen     Keskiviikko 23.12.
-OL,3,S#######################################
-OL,4,B23.40GSibelius: En etsi valtaa, loistoa
-OL,5,G(Tom Krause, baritoni, ja Pentti
-OL,6,GSavolainen, urut)
-OL,7,B23.45GC.P.E. Bach: Auf schicke dich
-OL,8,G(Barbara Schlick, sopraano, Hilke
-OL,9,GHelling, altto, Wilfried Jochens,
-OL,10,Gtenori, ja Gotthold Schwarz, basso,
-OL,11,Gsek{ Rheinische Kantorei ja Das Kleine
-OL,12,GKonzert/Hermann Max)
-OL,13,K
-OL,14,      B  Torstai 24.12.B
-OL,15,B00.04GDelius: Sleigh ride (Rekiretki)
-OL,16,G(Lontoon kuninkaallinen FO/Thomas
-OL,17,GBeecham)
-OL,18,B00.10GFarrenc: Variations concertantes
-OL,19,Gsur une m`lodie suisse (Muunnelmia
-OL,20,Gsveitsil{isest{ s{velm{st{) (Winfried
-OL,21,GRademacher, viulu, ja Konstanze
-OL,22,GEickhorst, piano)
-OL,23,K
-PN,33902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/6
-OL,2,C]AYle Klassinen     Torstai 24.12.
-OL,3,S#######################################
-OL,4,B00.20GK|hler: Nyt syttyy valot tuhannet
-OL,5,G(Polyteknikkojen kamarikuoro
-OL,6,GDominante/Seppo Murto sek{ Markku
-OL,7,GHietaharju, urut)
-OL,8,B00.23GLlobet (sov.): Diez canciones
-OL,9,Gpopulares catalanas (David Russell,
-OL,10,Gkitara)
-OL,11,B00.44GHomilius: Ergreifet die Psalter
-OL,12,Gihr christlichen Ch|re (Katja Fischer,
-OL,13,Gsopraano, Martin Petzold, tenori,
-OL,14,GK|rnerscher Sing-Verein, ja Dresdner
-OL,15,GInstrumental-Concert/Peter Kopp).
-OL,16,B01.02GKember (sov.): Joululauluja
-OL,17,Gpianoduolle (Risto Lauriala ja Pentti
-OL,18,GKotiranta)
-OL,19,B01.17GPaganini: Sonaatit viululle ja
-OL,20,Gkitaralle n:o 1-6 op. 2. (Scott St.
-OL,21,GJohn ja Simon Wynberg)
-OL,22,K
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 3/6
-OL,2,C]AYle Klassinen     Torstai 24.12.
-OL,3,S#######################################
-OL,4,B01.43GGebel (nuor.): Jouluoratorio
-OL,5,G(Monica Mauch, sopraano, Kai Wessel,
-OL,6,Gkontratenori, Nico van der Meel,
-OL,7,Gtenori, ja Peter Kooij, basso, sek{
-OL,8,GCantus Thuringia Capella
-OL,9,GThuringia/Bernhard Klapprott)
-OL,10,B02.20GMont`clair: Airs champestres
-OL,11,G(Ensemble Odyssee)
-OL,12,B02.38GTournemire: Joulupalvelus kok.
-OL,13,GL'Orgue mystique (Georges Delvall`e,
-OL,14,Gurut)
-OL,15,B02.47GSchubert: Pianosonaatti n:o 21 B-
-OL,16,Gduuri (Rudolf Serkin)
-OL,17,B03.31GBuxtehude: Toccata d-molli (Olli
-OL,18,GPorthan, urut)
-OL,19,B03.40GTartini: Konsertto D-duuri
-OL,20,G(Mstislav Rostropovitsh, sello, ja St.
-OL,21,GPaulin kamariork./Hugh Wolff)
-OL,22,K
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33904
-SC,0004
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 4/6
 OL,2,C]AYle Klassinen     Torstai 24.12.
 OL,3,S#######################################
 OL,4,B04.00GTelemann: Sarja nokkahuilulle,
@@ -107,11 +26,11 @@ OL,20,GBoskovsky)
 OL,21,B06.02GBeethoven: Diabelli-muunnelmat
 OL,22,G(Friedrich Gulda, piano)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33905
-SC,0005
+PN,33902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/6
+OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Torstai 24.12.
 OL,3,S#######################################
 OL,4,B06.46GMatthias Weckmann: Gegr~sset
@@ -134,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33906
-SC,0006
+PN,33903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 6/6
+OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Torstai 24.12.
 OL,3,S#######################################
 OL,4,B07.10GMattheson: Magnificat a due cori
@@ -162,3 +81,84 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@udHQxr
+PN,33904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 4/6
+OL,2,C]AYle Klassinen     Torstai 24.12.
+OL,3,S#######################################
+OL,4,B07.49GGraupner: Von Gott will ich nicht
+OL,5,Glassen, joulukantaatti (Veronika
+OL,6,GWinter, sopraano, Franz Vitzthum,
+OL,7,Gkontratenori, Jan Kobow, tenori, ja
+OL,8,GMarkus Flaig, basso, sek{ Das Kleine
+OL,9,GKonzert/Hermann Max)
+OL,10,B08.05GRespighi: Vapahtajan syntym{n
+OL,11,Gkiitoslaulu (Britt Marie Aruhn,
+OL,12,Gsopraano, Anne Sofie von Otter,
+OL,13,Gmezzosopraano, Erland Hageg}rd, tenori,
+OL,14,Gsek{ Mikaeli-kamarikuoro ja
+OL,15,Gsoitinyhtye/Anders Eby)
+OL,16,B08.29GCrusell: Divertimento oboelle ja
+OL,17,Gjousikvartetille C-duuri. (Jouko
+OL,18,GTeikari, oboe, Jorma Yl|nen, viulu,
+OL,19,GJuhani Tiainen, viulu, Ahti Pilvi,
+OL,20,Galttoviulu, ja Esko Valsta, sello.)
+OL,21,K
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340
+PN,33905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/6
+OL,2,C]AYle Klassinen     Torstai 24.12.
+OL,3,S#######################################
+OL,4,B08.41GRamirez (sov. Segade - Sanchez):
+OL,5,GNavidad nuestra (Jose Carreras, tenori,
+OL,6,GCoral salve de Laredo -kuoro ja
+OL,7,GSociedad coral de Bilbao -kuoro/Demian
+OL,8,GSanchez sek{ Arsenio Zambrano,
+OL,9,Gcharango, ja Raul Barboza, harmonikka)
+OL,10,B08.59GPalmgren: Rauhanruhtinas
+OL,11,G(Candomino/Esko Kallio).
+OL,12,B09.01GMatthias Weckmann: Gegr~sset
+OL,13,Gseiest du holdselige (Terve
+OL,14,Garmoitettu). (Claire Lefilliatre,
+OL,15,Gsopraano, ja Hans J|rg Mammel, tenori,
+OL,16,Gsek{ Namurin kamarikuoro ja La Fenice -
+OL,17,Gyhtye/Jean Tubery)
+OL,18,B09.08GWhitacre: Lux aurumque
+OL,19,G(Ylioppilaskunnan Laulajat/Pasi Hy|kki)
+OL,20,B09.13GJ. Strauss (nuor.): Keisarivalssi
+OL,21,G(Cincinnati Pops/Erich Kunzel)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340
+PN,33906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 6/6
+OL,2,C]AYle Klassinen     Torstai 24.12.
+OL,3,S#######################################
+OL,4,B09.23GJ. Kuusisto - P. Kuusisto (sov.):
+OL,5,GJoulumielinen potpuri (Jaakko ja Pekka
+OL,6,GKuusisto, viulu)
+OL,7,B09.30GPalestrina: O magnum mysterium
+OL,8,G(Oi suuri mysteeri) (Lumen Valo)
+OL,9,B09.37GVivaldi: Sonaatti B-duuri (David
+OL,10,GRussell, kitara)
+OL,11,B09.48GReutter: Weihnachtskantilene
+OL,12,G(Joulukantilene) (Dietrich Fischer-
+OL,13,GDieskau, baritoni, ja J|rg Demus,
+OL,14,Gpiano)
+OL,15,B10.06GPurcell: Soitinmusiikkia
+OL,16,Gpuolioopp. King Arthur (Freiburgin
+OL,17,Gbarokkiork./Thomas Hengelbrock)
+OL,18,B10.29GVaughan Williams (sov.): Osa
+OL,19,GTalvi kant. Folksongs of the Four
+OL,20,GSeasons (The City of London Choir, ja
+OL,21,GBournemouthin SO/Hilary Davan Wetton)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340

@@ -3,8 +3,8 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/6
-OL,2,FKertoimet 23.56, vaihto 3648 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/4
+OL,2,FKertoimet 05.46, vaihto 3648 E
 OL,3,BMiesten pujottelu - Madonna Di Campigli
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -31,7 +31,7 @@ PN,48502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/6
+OL,1,D]G         SUPERTRIPLA 1         G 2/4
 OL,2,K
 OL,3,G18. 2 Meilla  3 Noel C  6 McGrat  75.11
 OL,4,G19. 1 Pinhei  2 Meilla 10 Kristo  80.49
@@ -58,109 +58,54 @@ PN,48503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 3/6
-OL,2,FKertoimet 23.56, vaihto 2880 E
-OL,3,BNaisten pujottelu - Courchevel Osal. 47
+OL,1,D]G         SUPERTRIPLA 3         G 3/4
+OL,2,FKertoimet 05.46, vaihto 510 E
+OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Coltur  3 Rast C  1 Aicher  30.76
-OL,7,G 2. 3 Rast C  2 Coltur  1 Aicher  31.91
-OL,8,G 3. 2 Coltur  3 Rast C  4 Truppe  37.84
-OL,9,F 4. 3 Rast C  2 Coltur  4 Truppe  39.67
-OL,10,G 5. 2 Coltur  3 Rast C  5 Swenn-  46.89
-OL,11,G 6. 1 Aicher  2 Coltur  3 Rast C  48.53
-OL,12,G 7. 3 Rast C  1 Aicher  4 Truppe  50.29
-OL,13,F 8. 2 Coltur  1 Aicher  3 Rast C  51.45
-OL,14,G 9. 3 Rast C  1 Aicher  2 Coltur  51.94
-OL,15,G10. 3 Rast C  1 Aicher  5 Swenn-  55.44
-OL,16,G11. 2 Coltur  1 Aicher  5 Swenn-  55.72
-OL,17,F12. 1 Aicher  3 Rast C  2 Coltur  57.16
-OL,18,G13. 3 Rast C  2 Coltur  5 Swenn-  57.90
-OL,19,G14. 1 Aicher  2 Coltur  5 Swenn-  62.82
-OL,20,G15. 2 Coltur  3 Rast C  6 Moltza  66.20
-OL,21,F16. 1 Aicher  3 Rast C  5 Swenn-  71.31
-OL,22,G17. 1 Aicher  3 Rast C  4 Truppe  72.00
-OL,23,C            KOHDE SULJETTU
-OL,26,@jDO^Ok
+OL,6,G 1. 2 Kanada  4 Ruotsi  5 Tshekk  12.87
+OL,7,G 2. 2 Kanada  5 Tshekk  4 Ruotsi  13.62
+OL,8,G 3. 2 Kanada  4 Ruotsi  3 USA U2  14.06
+OL,9,F 4. 2 Kanada  4 Ruotsi  1 Suomi   18.08
+OL,10,G 5. 5 Tshekk  4 Ruotsi  2 Kanada  18.08
+OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  20.44
+OL,12,G 7. 4 Ruotsi  2 Kanada  3 USA U2  21.44
+OL,13,F 8. 2 Kanada  5 Tshekk  1 Suomi   22.95
+OL,14,G 9. 5 Tshekk  2 Kanada  3 USA U2  23.08
+OL,15,G10. 4 Ruotsi  2 Kanada  5 Tshekk  23.78
+OL,16,G11. 5 Tshekk  2 Kanada  4 Ruotsi  24.22
+OL,17,F12. 4 Ruotsi  5 Tshekk  3 USA U2  24.37
+OL,18,G13. 4 Ruotsi  5 Tshekk  2 Kanada  24.68
+OL,19,G14. 5 Tshekk  2 Kanada  1 Suomi   25.32
+OL,20,G15. 5 Tshekk  4 Ruotsi  3 USA U2  25.32
+OL,21,F16. 4 Ruotsi  2 Kanada  1 Suomi   25.48
+OL,22,G17. 4 Ruotsi  5 Tshekk  1 Suomi   25.48
+OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
+OL,26,@jdN]Ok
 PN,48504
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 4/6
+OL,1,D]G         SUPERTRIPLA 3         G 4/4
 OL,2,K
-OL,3,G18. 2 Coltur  4 Truppe  1 Aicher  72.95
-OL,4,G19. 2 Coltur  1 Aicher  4 Truppe  77.81
-OL,5,F20. 3 Rast C  2 Coltur  6 Moltza  78.09
-OL,6,G21. 2 Coltur  4 Truppe  3 Rast C  78.64
-OL,7,G22. 3 Rast C  4 Truppe  1 Aicher  82.44
-OL,8,G23. 3 Rast C  4 Truppe  2 Coltur  82.75
-OL,9,F24. 2 Coltur  3 Rast C  7 Elfman  90.89
-OL,10,G25. 3 Rast C  2 Coltur  7 Elfman  94.77
-OL,11,G26. 1 Aicher  2 Coltur  4 Truppe  96.42
-OL,12,G27. 2 Coltur  3 Rast C 16 Muu 3.  97.70
-OL,13,F28. 3 Rast C  2 Coltur 16 Muu 3.  99.00
-OL,14,G29. 2 Coltur  3 Rast C  9 Ljutic 104.61
-OL,15,G30. 3 Rast C  1 Aicher  6 Moltza 104.61
-OL,16,G31. 1 Aicher  3 Rast C 16 Muu 3. 105.10
-OL,17,F32. 2 Coltur  3 Rast C  8 Holden 107.65
-OL,18,G33. 2 Coltur  1 Aicher  9 Ljutic 114.31
-OL,19,G34. 2 Coltur  1 Aicher  6 Moltza 115.50
-OL,20,G35. 3 Rast C  2 Coltur  8 Holden 119.87
-OL,21,F36. 2 Coltur  3 Rast C 10 Vlhova 120.53
-OL,22,G37. 3 Rast C  2 Coltur  9 Ljutic 120.53
-OL,23,G38. 1 Aicher  3 Rast C  6 Moltza 126.72
-PN,48505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 5/6
-OL,2,FKertoimet 23.56, vaihto 504 E
-OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Kanada  4 Ruotsi  5 Tshekk  12.82
-OL,7,G 2. 2 Kanada  5 Tshekk  4 Ruotsi  13.49
-OL,8,G 3. 2 Kanada  4 Ruotsi  3 USA U2  14.02
-OL,9,F 4. 2 Kanada  4 Ruotsi  1 Suomi   17.90
-OL,10,G 5. 5 Tshekk  4 Ruotsi  2 Kanada  17.90
-OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  20.23
-OL,12,G 7. 4 Ruotsi  2 Kanada  3 USA U2  21.70
-OL,13,F 8. 2 Kanada  5 Tshekk  1 Suomi   22.71
-OL,14,G 9. 5 Tshekk  2 Kanada  3 USA U2  22.85
-OL,15,G10. 4 Ruotsi  2 Kanada  5 Tshekk  23.83
-OL,16,G11. 4 Ruotsi  5 Tshekk  3 USA U2  24.12
-OL,17,F12. 5 Tshekk  2 Kanada  4 Ruotsi  24.27
-OL,18,G13. 4 Ruotsi  5 Tshekk  2 Kanada  24.43
-OL,19,G14. 5 Tshekk  2 Kanada  1 Suomi   25.06
-OL,20,G15. 5 Tshekk  4 Ruotsi  3 USA U2  25.06
-OL,21,F16. 4 Ruotsi  2 Kanada  1 Suomi   25.22
-OL,22,G17. 4 Ruotsi  5 Tshekk  1 Suomi   25.22
-OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
-OL,26,@jdN]Ok
-PN,48506
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 6/6
-OL,2,K
-OL,3,G18. 5 Tshekk  4 Ruotsi  1 Suomi   25.89
-OL,4,G19. 3 USA U2  2 Kanada  4 Ruotsi  28.35
-OL,5,F20. 2 Kanada  3 USA U2  4 Ruotsi  28.56
-OL,6,G21. 2 Kanada  3 USA U2  5 Tshekk  34.37
-OL,7,G22. 2 Kanada  3 USA U2  1 Suomi   37.71
-OL,8,G23. 3 USA U2  2 Kanada  5 Tshekk  47.36
-OL,9,F24. 3 USA U2  2 Kanada  1 Suomi   50.44
-OL,10,G25. 3 USA U2  4 Ruotsi  2 Kanada  53.20
-OL,11,G26. 3 USA U2  4 Ruotsi  5 Tshekk  65.83
-OL,12,G27. 3 USA U2  5 Tshekk  4 Ruotsi  65.83
-OL,13,F28. 3 USA U2  5 Tshekk  2 Kanada  71.92
-OL,14,G29. 5 Tshekk  1 Suomi   2 Kanada  77.68
-OL,15,G30. 2 Kanada  4 Ruotsi  6 Sveits  99.59
-OL,16,G31. 4 Ruotsi  3 USA U2  2 Kanada 104.97
-OL,17,F32. 2 Kanada  1 Suomi   4 Ruotsi 117.69
-OL,18,G33. 4 Ruotsi  2 Kanada  6 Sveits 117.69
-OL,19,G34. 2 Kanada  3 USA U2  6 Sveits 129.46
-OL,20,G35. 1 Suomi   2 Kanada  4 Ruotsi 184.95
-OL,21,F36. 2 Kanada  1 Suomi   5 Tshekk 184.95
-OL,22,G37. 3 USA U2  4 Ruotsi  1 Suomi  184.95
-OL,23,G38. 5 Tshekk  3 USA U2  6 Sveits 194.19
+OL,3,G18. 5 Tshekk  4 Ruotsi  1 Suomi   26.16
+OL,4,G19. 3 USA U2  2 Kanada  4 Ruotsi  27.83
+OL,5,F20. 2 Kanada  3 USA U2  4 Ruotsi  28.43
+OL,6,G21. 2 Kanada  3 USA U2  5 Tshekk  34.12
+OL,7,G22. 2 Kanada  3 USA U2  1 Suomi   37.37
+OL,8,G23. 3 USA U2  2 Kanada  5 Tshekk  46.71
+OL,9,F24. 3 USA U2  2 Kanada  1 Suomi   50.96
+OL,10,G25. 3 USA U2  4 Ruotsi  2 Kanada  50.96
+OL,11,G26. 3 USA U2  4 Ruotsi  5 Tshekk  64.33
+OL,12,G27. 3 USA U2  5 Tshekk  4 Ruotsi  66.51
+OL,13,F28. 3 USA U2  5 Tshekk  2 Kanada  72.67
+OL,14,G29. 5 Tshekk  1 Suomi   2 Kanada  78.48
+OL,15,G30. 4 Ruotsi  3 USA U2  2 Kanada  95.71
+OL,16,G31. 2 Kanada  4 Ruotsi  6 Sveits 100.61
+OL,17,F32. 2 Kanada  1 Suomi   4 Ruotsi 112.11
+OL,18,G33. 3 USA U2  4 Ruotsi  1 Suomi  118.91
+OL,19,G34. 4 Ruotsi  2 Kanada  6 Sveits 118.91
+OL,20,G35. 2 Kanada  3 USA U2  6 Sveits 130.80
+OL,21,F36. 1 Suomi   2 Kanada  4 Ruotsi 186.85
+OL,22,G37. 2 Kanada  1 Suomi   5 Tshekk 186.85
+OL,23,G38. 5 Tshekk  3 USA U2  6 Sveits 196.20

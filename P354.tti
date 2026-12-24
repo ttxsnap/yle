@@ -1,84 +1,109 @@
 DE,Yle TV1 HD
 PN,35401
-SC,0000
+SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.55 Outo historiaA(12)ET
-OL,5,G8/8. Onko meit{ kusetettu? Mit{p{ jos
-OL,6,Gse, mit{ luulit tiet{v{si Suomen
-OL,7,Ghistoriasta ei olekaan totta?
-OL,8,GMannerheim sensuroi valokuvia. Simo
-OL,9,GH{yh{st{ rakennettiin myytti.
-OL,10,GK{hvellettiink| L|nnrotin perint|?
+OL,4,BKlo 18.00 Kaunotar ja kulkuriB(S)ET
+OL,5,GHienostunut spanieli Kaunotar ja reipas
+OL,6,Gkatukoira Kulkuri ovat kuin y| ja p{iv{
+OL,7,G- mutta rakastuvat toisiinsa Disneyn
+OL,8,Gl{mminhenkisess{ ja j{nnitt{v{ss{
+OL,9,Ganimaatioklassikossa. (Lady and the
+OL,10,GTramp, USA 1955)
 OL,11,A---------------------------------------
-OL,12,BKlo 23.45 R{j{hdysherkk{A(12)ET
-OL,13,GKausi 3, jakso 4/8. Ilman valvontaa.
-OL,14,GKristianin suihkussa tapahtuu jotain
-OL,15,Godottamatonta. Yll{tystuparit
-OL,16,Gher{tt{v{t Janitassa mustasukkaisuutta,
-OL,17,Geik{ Merik{{n peittele tunteitaan.
-OL,18,K
+OL,12,BKlo 19.15 El{m{ni BiisiET
+OL,13,GJouluisessa erikoisjaksossa
+OL,14,Garvuutellaan joululauluja El{m{ni Biisi
+OL,15,G-solistien kanssa. Kappaleita
+OL,16,Gesitt{m{{n saapuvat Waltteri Torikka,
+OL,17,GSamuli Edelmann, Laura Voutilainen ja
+OL,18,GVesa-Matti Loiri! (U)
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
 PN,35402
-SC,0001
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.00 Toive-elokuva: MummolaA(7)ET
-OL,5,GPurevan humoristinen elokuvadebyytti
-OL,6,Gperhedynamiikasta, yksin{isyydest{ ja
-OL,7,Gyhdess{olosta - kuinka yrit{mme l|yt{{
-OL,8,Gyhteyden, mutta emme aina onnistu
-OL,9,Gsiin{. O: Tia Kouvo (Suomi/Ruotsi,
-OL,10,G2023). Kuvailutulkattu. (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 22.55 Outo historiaA(12)ET
-OL,13,G8/8. Onko meit{ kusetettu? Mit{p{ jos
-OL,14,Gse, mit{ luulit tiet{v{si Suomen
-OL,15,Ghistoriasta ei olekaan totta?
-OL,16,GMannerheim sensuroi valokuvia. Simo
-OL,17,GH{yh{st{ rakennettiin myytti.
-OL,18,GK{hvellettiink| L|nnrotin perint|?
+OL,4,BKlo 20.35 SiskonpetiA(7)ET
+OL,5,GMusta joulu. Siskonpedin joulussa
+OL,6,Ghaisee vahva gl|gi, pipari ja
+OL,7,Gjoulupukin henki. (2017)(U)
+OL,8,A---------------------------------------
+OL,9,BKlo 21.25 Kummelin jouluA(7)ET
+OL,10,GAika karua joulumeininki{ n{in
+OL,11,GKummelihenkeen. Karuu tietoo joulusta
+OL,12,Gja kaikkee sen ymp{rilt{. (U)
+OL,13,A---------------------------------------
+OL,14,BKlo 22.05 Siskonpeti: Jaanan
+OL,15,BjouluburnisB(S)ET
+OL,16,GMilt{ tuntuu viett{{ joulu t|iss{? (U).
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
 PN,35403
-SC,0002
+SC,0003
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Qj5$S]ATV2:n ohjelmia          Ke 23.12.
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.45 R{j{hdysherkk{A(12)ET
-OL,5,GKausi 3, jakso 4/8. Ilman valvontaa.
-OL,6,GKristianin suihkussa tapahtuu jotain
-OL,7,Godottamatonta. Yll{tystuparit
-OL,8,Gher{tt{v{t Janitassa mustasukkaisuutta,
-OL,9,Geik{ Merik{{n peittele tunteitaan.
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,BKlo 22.10 Hormonit!A(7)ET
+OL,5,GKausi 2, 6/8.Oksitosiiniterapiaa.Ennen
+OL,6,Gmuuttoa Elena varmistelee tunteitaan
+OL,7,Gkokeilemalla viel{ seksi{ tuntemattoman
+OL,8,Gkanssa. Kokeilun seurauksena h{n her{{
+OL,9,Gaamulla kommuunista ja t|rm{{
+OL,10,Gpoistuessaan sek{ Lempiin ett{ Onniin.
+OL,11,A---------------------------------------
+OL,12,BKlo 22.55 R{j{hdysherkk{A(16)ET
+OL,13,GKausi 3, jakso 5/8. Ei tarvi puhua.
+OL,14,GKristianin ihastus punnitaan
+OL,15,Gtelttaretkell{. Janitan ja Joonan suhde
+OL,16,Gsaa uusia s{vyj{.
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35404
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Qj5$S]ATV2:n ohjelmia          To 24.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.20 Olaus ja amerikkalainen
+OL,5,BunelmaB(S)ET
+OL,6,GKausi 1, 3/5. Kympin keskiarvo. Olaus
+OL,7,Gvalmistuu taloustieteiden kandidaatiksi
+OL,8,Ghuipputuloksin, ja juhlaan osallistuu
+OL,9,Gex-tytt|yst{v{ Maddie, jonka kanssa
+OL,10,Gv{lit ovat l{mmenneet. Edess{
+OL,11,Gh{{m|tt{v{t elint{rke{t pudotuspelit.
+OL,12,A---------------------------------------
+OL,13,BKlo 23.50 Ei nimi miest{ pahennaB(S)ET
+OL,14,GL{mminhenkisess{ dokumenttielokuvassa:
+OL,15,G"Ei nimi miest{ pahenna" nelj{ Urpoa
+OL,16,Gker{{ntyy pohtimaan nimen merkityst{
+OL,17,Gel{m{ss{{n. Onko urpottelu viel{
+OL,18,Gsalonkikelpoista 2023? O: Karoliina
+OL,19,GGr|ndahl. T: napafilms Oy, 2023.
+OL,20,GKuvailutulkattu.
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
