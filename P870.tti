@@ -10,13 +10,13 @@ OL,5,TC   CKULUTTAJAB
 OL,6,T    T#########
 OL,7,TC851-857FDigitreenit
 OL,8,TC861GTietoa kuluttajan oikeuksista
-OL,9,TC862FLahjakortti lahjaksi
+OL,9,TC862FLahjan vaihto- tai palautusoikeus
 OL,10,TC
-OL,11,TC871GViisi vinkki{ lahjaostoksille
-OL,12,TC872GMilloin peruuttamisoikeus puuttuu
-OL,13,TC873GVerkkokaupan peruuttamisoikeus?
-OL,14,TC874GBlack Friday -tarjous?
-OL,15,TC875GMatkanj{rjest{j{ peruu matkan?
+OL,11,TC871GLahjakortti lahjaksi
+OL,12,TC872GViisi vinkki{ lahjaostoksille
+OL,13,TC873GMilloin peruuttamisoikeus puuttuu
+OL,14,TC874GVerkkokaupan peruuttamisoikeus?
+OL,15,TC875GBlack Friday -tarjous?
 OL,16,TC
 OL,17,TQ )0 Rj}x5  G
 OL,18,TQ?   Sj5V  C801FViikkomakasiinin

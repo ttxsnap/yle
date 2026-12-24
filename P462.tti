@@ -3,53 +3,53 @@ PN,46201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G           TEIVO 23.12.        G 1/2
-OL,2,B]D      TOTO75-PELIN TULOKSET
+OL,1,D]G        ESKILSTUNA 24.12.      G 1/2
+OL,2,B]D      TOTO65-PELIN TULOKSET
 OL,3,K
 OL,4,   BL[HT\ NO NIMI              POISSA
-OL,5, L3/T75-1  7 Por Glam Rock     -
+OL,5, L1/T65-1  2 Ruth Riddle*      -
 OL,6,K
-OL,7, L4/T75-2  1 Cullervo          8
+OL,7, L2/T65-2  2 Stonecapes Ziggy* -
 OL,8,K
-OL,9, L5/T75-3  4 Callela Albatross 8,9
+OL,9, L3/T65-3  3 Tesoro Unico*     -
 OL,10,K
-OL,11, L6/T75-4  1 Madrero           -
+OL,11, L4/T65-4                      -
 OL,12,K
-OL,13, L7/T75-5  1 Pase Kev{t|n      12
+OL,13, L5/T65-5                      10,12
 OL,14,K
-OL,15, L8/T75-6 11 Real Rocketman    9
+OL,15, L6/T65-6                      -
 OL,16,K
-OL,17, L9/T75-7 14 Fly By Me         1,2,8
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,BVOITTO-OSUUS
-OL,22, 7 oikein 899,15 e
-OL,23, 6 oikein   9,23 e
+OL,22,K
+OL,23,K
 PN,46202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G           TEIVO 23.12.        G 2/2
-OL,2,B]D  TOTO75-PELIN PROSENTTIJAKAUMA
-OL,3,    B75-1B75-2B75-3B75-4B75-5B75-6B75-7
-OL,4, B1    G2   G4   G0  G27  F54   G0   A0
-OL,5, B2    G3   G1   G4   G2   G4   G3   A0
-OL,6, B3   G15  G12   G0   G2   G9  G20   G0
-OL,7, B4    G9  G18  F67  F35   G1   G9   G3
-OL,8, B5   G13   G0   G2   G2   G1   G1   G1
-OL,9, B6   F33   G0   G0  G30   G0   G1  F68
-OL,10, B7    G8   G1  G22   G1   G2   G3   G5
-OL,11, B8    G2   A0   A0   G1   G3   G7   A0
+OL,1,D]G        ESKILSTUNA 24.12.      G 2/2
+OL,2,B]D  TOTO65-PELIN PROSENTTIJAKAUMA
+OL,3,    B65-1B65-2B65-3B65-4B65-5B65-6
+OL,4, B1   G19  G25  G13   G1   G3  G19
+OL,5, B2   F50  F32   G1   G0   G1   G9
+OL,6, B3    G1   G5  G21   G0   G0   G1
+OL,7, B4    G9   G3  F42   G6   G2  G24
+OL,8, B5    G2   G9   G1  F40  G22  G11
+OL,9, B6    G1   G9   G0   G3   G3   G1
+OL,10, B7    G1   G1   G0   G1  F52  F26
+OL,11, B8   G11   G5   G4  G28   G0   G1
 OL,12,K
-OL,13, B9    G7   G7   A0   G0  G22   A0   G2
-OL,14,B10    G2  G27   G4        G4  F29   G3
-OL,15,B11    G1  F28             G0  G27   G1
-OL,16,B12    G6   G2             A0   G0   G0
-OL,17,B13                                  G2
-OL,18,B14                                 G16
+OL,13, B9    G2   G3   G0  G15   G2   G0
+OL,14,B10    G0   G0  G16   G4   A0   G2
+OL,15,B11    G3   G7   G0   G0  G14   G0
+OL,16,B12    G1   G0   G0   G1   A1   G7
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
-OL,21,FPeli sulkeutuu ke 23.12. n. klo 19.00
+OL,21,FPeli sulkeutuu to 24.12. n. klo 11.00
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    88 701,97 e  F]D    57 656,28 e
+OL,23,D]G   130 410,31 e  F]D    84 766,67 e

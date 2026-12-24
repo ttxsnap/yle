@@ -1,30 +1,44 @@
 DE,Yle TV1 HD
-PN,87300
-SC,0000
-PS,8140
-OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,(( G
+PN,87301
+SC,0001
+PS,8240
+CT,8,T
+OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/2
 OL,2,Vj5$ F          F
-OL,3,V*/%CMVerkkokaupan peruuttamisoikeus?
-OL,4,
-OL,5,G    BJos kadut verkko-ostostasi,
-OL,6,G    Buseimmilla tuotteilla, my|s
-OL,7,G    Btarjoustuotteilla, on 14 p{iv{n
-OL,8,G    Bperuuttamisoikeus.
-OL,9,K
-OL,10,GMuista perehty{ peruuttamista
-OL,11,Gkoskeviin ehtoihin sek{ tarkistaa
-OL,12,Gtoimituskulut ja mahdolliset palautuk-
-OL,13,Gsesta tai vaihdosta aiheutuvat
-OL,14,Gkustannukset ennen ostop{{t|st{.
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,BLis{{:Fwww.kkv.fiC->GKuluttaja-asiatC->
-OL,20,GTavaratC->GVaihto ja palautusoikeus
-OL,21,K
+OL,3,V*/%MCMilloin peruuttamisoikeus puuttuu?
+OL,5,     BTyypillisimpi{ peruutusoikeuden
+OL,6,     Bulkopuolella olevia palveluita
+OL,7,     Bovat majoitus-,kuljetus- ja vapaa-
+OL,8,     Bajan palvelut, jotka on sovittu
+OL,9,     Btietyksi ajankohdaksi.
+OL,10, Palveluntarjoaja voi rajoittaa n{iden
+OL,11, palveluiden osalta peruutusoikeuden
+OL,12, kokonaankin, mutta palveluntarjoajan
+OL,13, sopimusehdot on aina hyv{ tarkastaa
+OL,14, mahdollisten peruutusehtojen varalta.
+OL,16, Peruuttamisoikeus ei koske my|sk{{n mm.
+OL,17, palvelusopimuksia,joiden osalta palvelu
+OL,18, on kokonaan suoritettu kuluttajan en-
+OL,19, nakkosuostumuksella,mittatilaustavaroi-
+OL,20, ta, nopeasti pilaantuvia tavaroita,
+OL,21, sinet|ityj{ tavaroita, joiden sinetti
+OL,22,Gon avattu.B>>>
+OL,23,F]D Kuukauden kuluttajasivut s. 870 >>>
+PN,87302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Vj5$ CMilloin peruuttamisoikeus puuttuu?
+OL,3,V*/%
+OL,4,B>>>G...peruuttamisoikeus ei koske
+OL,5,     sinet|ityj{ tavaroita, joiden
+OL,6, sinetti on avattu ({{ni- ja kuva-
+OL,7, tallenteet, tietokoneohjelmat sek{
+OL,8, terveys- ja hygieniatuotteet),
+OL,9, autonvuokrausta tai ravintolapalveluja.
+OL,17,BLis{{:Fwww.kkv.fiC->GKuluttaja-asiatC->
+OL,18, VerkkokauppaC->GPeruuttamisoikeus
+OL,19, verkkokaupassa
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D L{hde: Kilpailu- ja kuluttajavirasto
-OL,24,
-OL,26,@
-FL,7FF,7FF,7FF,7FF,7FF,7FF

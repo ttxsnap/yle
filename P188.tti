@@ -3,10 +3,10 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|          24.12. klo 05.50
+OL,2,D]GP|rssis{hk|          24.12. klo 11.50
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
-OL,4,BHinta nytF5,02 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF5,25 snt/kWh
+OL,4,BHinta nytF11,03 snt/kWhB(sis. ALV:n)
+OL,5,BKeskihinta nytF11,25 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
 OL,7,G00F  6,43G12F 11,01G00F  6,23G12F   -
 OL,8,G01F  8,26G13F 11,60G01F   -  G13F   -

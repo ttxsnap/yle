@@ -3,101 +3,47 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/4
+OL,1, S `"rr(  G                       G 1/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GDet {r molnigt och disigt i hela landet
-OL,7,Gunder julafton. N{rm{st i sydv{st och i
-OL,8,Glandets |stra del f|rekommer lokalt
-OL,9,Gregn eller sn|fall. I norr {r det
-OL,10,Gallm{nt bara n}gra minusgrader, p}
-OL,11,Gannat h}ll {r det plusgrader.
-OL,12,K
+OL,6,GDet {r molnigt och disigt i hela
+OL,7,Glandet. I norr {r det n}gra
+OL,8,Gminusgrader, p} annat h}ll {r det
+OL,9,Gplusgrader.
+OL,10,K
+OL,11,FUtsikterna fram till i morgon
+OL,12,Feftermiddag:G
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,14,FI landets s|dra och mellersta delar:G
+OL,15,GMulet samt disigt, lokalt dimma. Till
+OL,16,Gen b|rjan i sydv{ster lokalt
+OL,17,Gregnskurar, p} annat h}ll n{rmast
+OL,18,Gduggregn. Mot kv{ll sm}ningom uppeh}ll,
+OL,19,Gmen fortfarande molnigt samt disigt.
+OL,20,GTemperaturen {r mellan +4 och -2
+OL,21,Ggrader. Mest svag vind.
 OL,22,K
 OL,23,K
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/4
+OL,1, S `"rr(  G                       G 2/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
+OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FUtsikterna fram till i morgon bitti:G
-OL,7,K
-OL,8,FI landets v{stra del och i Norra
-OL,9,F\sterbotten och Kajanaland:G
-OL,10,GMulet samt disigt, lokalt dimma.
-OL,11,GS{rskilt i sydv{st tidvis regnskurar,
-OL,12,Gp} annat h}ll n{rmast duggregn, i
-OL,13,Gomr}dets norra del n}got sn|fall. Mot
-OL,14,Gjulaftonskv{ll sm}ningom mera uppeh}ll
-OL,15,Goch molnt{cket spricker lokalt upp vid
-OL,16,Gsydkusten, men fortfarande molnigt samt
-OL,17,Gdisigt. Temperaturen {r mellan +4 och -
-OL,18,G4 grader, mildast vid sydkusten. Mest
-OL,19,Gsvag vind.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76103
-SC,0003
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 3/4
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
-OL,4,WW +/o//!
-OL,5,K
-OL,6,FI landets |stra del:G
-OL,7,GMulet samt disigt och f|rst regn, i
-OL,8,Gomr}dets norra del sn|fall eller
-OL,9,Gbl|tsn|. I f|rmiddag sm}ningom mest
-OL,10,Guppeh}ll. Temperaturen {r -1...+4
-OL,11,Ggrader, fr}n natten omkring noll
-OL,12,Ggrader. Mest svag vind.
-OL,13,K
-OL,14,FI Lappland:G
-OL,15,GMulet och mest uppeh}ll, i norra
-OL,16,GLappland spricker molnt{cket tidvis
-OL,17,Gupp. N{rmast i mellersta Lappland l{tt
-OL,18,Gsn|fall eller underskylt duggregn.
-OL,19,GTemperaturen {r mest 0...-8 grader, i
-OL,20,Gnorra Lappland lokalt kallare. Mest
-OL,21,Gsvag vind omkring syd.
-OL,22,K
-OL,23,K
-PN,76104
-SC,0004
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 4/4
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 6
-OL,4,WW +/o//!
-OL,5,K
-OL,6,CTrafikv{dret:G
-OL,7,GV{glaget {r d}ligt i landskapen
-OL,8,GMellersta Finland, S|dra Savolax, Norra
-OL,9,GSavolax och Norra Karelen p.g.a.
-OL,10,Gsn|fall eller sn|blandat regn.
-OL,11,K
+OL,6,FI landets norra del:G
+OL,7,GMest mulet och uppeh}ll, n{rmast lokalt
+OL,8,Gl{tta sn|fall eller underskylt
+OL,9,Gduggregn. Temperaturen {r i dag 0...-10
+OL,10,Goch i morgon +1...-5 grader. Svag vind,
+OL,11,Gi morgon tilltagande vind omkring syd.
 OL,12,K
-OL,13,K
-OL,14,K
+OL,13,CTrafikv{dret:G
+OL,14,GI hela landet r}der normalt v{glag.
 OL,15,K
 OL,16,K
 OL,17,K

@@ -3,46 +3,100 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/4
+OL,1,D]G          P[IV[N VEDOT         G 1/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
 OL,4,Fpe klo 03.13           sivuilla 480,481
 OL,5,G14 PHI Eagles - HOU Texans, Am. jalkapa
 OL,6,K
-OL,7,Fla klo 16.58
-OL,8,G 1 KalPa - HIFK, J{{kiekko
-OL,9,G 2 Jukurit - SaiPa, J{{kiekko
-OL,10,G 3 K-Espoo - Pelicans, J{{kiekko
-OL,11,G 4 TPS - [ss{t, J{{kiekko
-OL,12,G 5 Jokerit - HPK, J{{kiekko
-OL,13,G 6 Tappara - KooKoo, J{{kiekko
-OL,14,G 7 K{rp{t - JYP, J{{kiekko
-OL,15,G 8 Sport - Lukko, J{{kiekko
-OL,16,K
-OL,17,Fla klo 19.28
-OL,18,G 9 Hull - Liverpool, Jalkapallo
-OL,19,K
-OL,20,Fla klo 21.58
-OL,21,G10 Newcastle U - Manchester C, Jalkapal
-OL,22,K
-OL,23,K
+OL,7,Fpe klo 18.58
+OL,8,G15 NY Knicks - SA Spurs, Koripallo
+OL,9,K
+OL,10,Fpe klo 19.58
+OL,11,G19 CHI Bears - GB Packers, Am. jalkapal
+OL,12,K
+OL,13,Fpe klo 23.28
+OL,14,G20 DEN Broncos - BUF Bills, Am. jalkapa
+OL,15,K
+OL,16,Fpe klo 23.58
+OL,17,G22 LA Lakers - PHI 76ers, Koripallo
+OL,18,K
+OL,19,Fla klo 14.28
+OL,20,G13 Aston Villa - Leeds U, Jalkapallo
+OL,21,K
+OL,22,Fla klo 16.58
+OL,23,G 1 KalPa - HIFK, J{{kiekko
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/4
+OL,1,D]G          P[IV[N VEDOT         G 2/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 22.28           sivuilla 480,481
-OL,5,G11 Ruotsi U20 - Suomi U20, J{{kiekko
-OL,6,K
-OL,7,CMONIVETO              F     kertoimet
-OL,8,Fpe klo 23.58                sivulla 482
-OL,9,G 6 NBA-Moniveto
-OL,10,G    LA Lakers - PHI 76ers
-OL,11,G    MIN Twolves - OKC Thunder
-OL,12,K
+OL,4,Fla klo 16.58           sivuilla 480,481
+OL,5,G 2 Jukurit - SaiPa, J{{kiekko
+OL,6,G 3 K-Espoo - Pelicans, J{{kiekko
+OL,7,G 4 TPS - [ss{t, J{{kiekko
+OL,8,G 5 Jokerit - HPK, J{{kiekko
+OL,9,G 6 Tappara - KooKoo, J{{kiekko
+OL,10,G 7 K{rp{t - JYP, J{{kiekko
+OL,11,G 8 Sport - Lukko, J{{kiekko
+OL,12,G16 Tottenham - Bournemouth, Jalkapallo
 OL,13,K
+OL,14,Fla klo 19.28
+OL,15,G 9 Hull - Liverpool, Jalkapallo
+OL,16,K
+OL,17,Fla klo 21.58
+OL,18,G10 Newcastle U - Manchester C, Jalkapal
+OL,19,K
+OL,20,Fla klo 22.28
+OL,21,G11 Ruotsi U20 - Suomi U20, J{{kiekko
+OL,22,K
+OL,23,K
+PN,47603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 3/6
+OL,2,K
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fpe klo 23.58                sivulla 482
+OL,5,G 6 NBA-Moniveto
+OL,6,G    LA Lakers - PHI 76ers
+OL,7,G    MIN Twolves - OKC Thunder
+OL,8,K
+OL,9,Fla klo 14.28
+OL,10,G 7 Valioliiga-Moniveto
+OL,11,G    Aston Villa - Leeds U
+OL,12,G    Tottenham - Bournemouth
+OL,13,G    Fulham - Brighton
+OL,14,K
+OL,15,Fla klo 16.58
+OL,16,G 8 Liiga-Moniveto
+OL,17,G    K{rp{t - JYP
+OL,18,G    KalPa - HIFK
+OL,19,G    Jokerit - HPK
+OL,20,G    TPS - [ss{t
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 4/6
+OL,2,K
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fla klo 19.28                sivulla 482
+OL,5,G 9 Futismoniveto
+OL,6,G    Hull - Liverpool
+OL,7,G    Newcastle U - Manchester C
+OL,8,G    Standard Liege - Union SG
+OL,9,K
+OL,10,Fla klo 22.28
+OL,11,G10 U20 MM -Moniveto
+OL,12,G    Ruotsi U20 - Suomi U20
+OL,13,G    Kanada U20 - Sveitsi U20
 OL,14,K
 OL,15,K
 OL,16,K
@@ -53,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47603
-SC,0003
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/4
+OL,1,D]G          P[IV[N VEDOT         G 5/6
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -80,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47604
-SC,0004
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/4
+OL,1,D]G          P[IV[N VEDOT         G 6/6
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fla klo 20.00                sivulla 487

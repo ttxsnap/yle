@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 5 KRS 52      G 1/4
+OL,1,D]G      Futisvakio 5 KRS 52      G 1/6
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Chelsea      - Aston Villa B  0-2 2
 OL,4,  2 Athletic     - Betis       B  2-1 1
@@ -31,7 +31,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 6 KRS 52      G 2/4
+OL,1,D]G      Futisvakio 6 KRS 52      G 2/6
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 Inter        - Lazio       B  1-2 2
 OL,4,  2 SC Braga     - Academ.ViseuB  3-2 1
@@ -59,7 +59,7 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G       NHL-Vakio 7 KRS 52      G 3/4
+OL,1,D]G       NHL-Vakio 7 KRS 52      G 3/6
 OL,2,B        TULOKSET 23.12.2026
 OL,3,  1 NY Rangers   - New Jersey  B  3-2 1
 OL,4,  2 Tampa Bay    - St.Louis    B  1-1 X
@@ -87,7 +87,7 @@ PN,47804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 52      G 4/4
+OL,1,D]G      Futisvakio 8 KRS 52      G 4/6
 OL,2,B        TULOKSET 24.12.2026
 OL,3,  1 Olympiakos   - A.E.K.      B  1-1 X
 OL,4,  2 Portimonense - Lusit. LouroB  1-0 1
@@ -111,3 +111,58 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@xdPaOk
+PN,47805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 5/6
+OL,2,B        TULOKSET 24.12.2026
+OL,3,  1 ATL Hawks   - DET PistonsB129-102 1
+OL,4,  2 ORL Magic   - CHA HornetsB114-129 2
+OL,5,  3 WSH Wizards - CLE CavalieB112-125 2
+OL,6,B--------------------------------------
+OL,7,  4 NY Knicks   - UTA Jazz   B114-127 2
+OL,8,  5 PHI 76ers   - HOU RocketsB97-124  2
+OL,9,  6 MIA Heat    - CHI Bulls  B110-143 2
+OL,10,B--------------------------------------
+OL,11,  7 BKN Nets    - SA Spurs   B90-94   2
+OL,12,  8 BOS Celtics - POR TrailblB90-90   X
+OL,13,  9 MEM Grizzli - TOR RaptorsB141-104 1
+OL,14,B--------------------------------------
+OL,15, 10 NO Pelicans - OKC ThunderB98-108  2
+OL,16, 11 MIL Bucks   - MIN TwolvesB96-104  2
+OL,17, 12 PHX Suns    - IND Pacers B82-111  2
+OL,18, 13 LA Lakers   - DEN NuggetsB110-132 2
+OL,19,B--------------------------------------
+OL,20,FKohteet 1 - 7 Minivakiota
+OL,21,C>>>>>>
+OL,22,K
+OL,23,K
+PN,47806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 6/6
+OL,2,B        TULOKSET 24.12.2026
+OL,3, 14 SAC Kings   - DAL MavericB111-117 2
+OL,4, 15 LA Clippers - GS WarriorsB114-109 1
+OL,5,K
+OL,6,B   Voitonjako:
+OL,7,K
+OL,8,G   14 oikein       203,86 E (14)
+OL,9,G   13 oikein         9,55 E
+OL,10,G   12 oikein              -
+OL,11,G   11 oikein              -
+OL,12,K
+OL,13,B   MiniVakio voitonjako:
+OL,14,K
+OL,15,G   7 oikein         27,96 E (18)
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@pdM[OkqdM[OkwdM[Ok

@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 1         G 1/8
-OL,2,FKertoimet 05.46, vaihto 984 E
+OL,2,FKertoimet 11.46, vaihto 984 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Olympiakos - A.E.K.
 OL,5,B2.Ayr U - GreenockMorton
@@ -59,82 +59,82 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 2         G 3/8
-OL,2,FKertoimet 05.46, vaihto 47 E
+OL,2,FKertoimet 11.46, vaihto 115 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Tottenham - Bournemouth
 OL,5,B2.Ipswich T - Brentford
 OL,6,B3.Fulham - Brighton
 OL,7,K
 OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1.    1 1/1     9 2/2     6 X/2  25.80
-OL,10,G 2.    5 X/X     6 X/2     6 X/2  36.11
-OL,11,G 3.    5 X/X     8 2/X     9 2/2  36.11
-OL,12,F 4.    9 2/2     9 2/2     9 2/2  36.11
-OL,13,G 5.    1 1/1     9 2/2     9 2/2  45.14
-OL,14,G 6.    4 X/1     6 X/2     6 X/2  45.14
-OL,15,G 7.    1 1/1     6 X/2     6 X/2  60.19
-OL,16,F 8.    1 1/1     6 X/2     9 2/2  60.19
-OL,17,G 9.    1 1/1     9 2/2     1 1/1  60.19
-OL,18,G10.    5 X/X     9 2/2     6 X/2  60.19
-OL,19,G11.    5 X/X     9 2/2     9 2/2  60.19
-OL,20,F12.    6 X/2     5 X/X     1 1/1  60.19
-OL,21,G13.    6 X/2     6 X/2     6 X/2  60.19
-OL,22,G14.    9 2/2     5 X/X     1 1/1  60.19
+OL,9,G 1.    1 1/1     9 2/2     9 2/2   9.91
+OL,10,G 2.    9 2/2     9 2/2     9 2/2  17.99
+OL,11,G 3.    4 X/1     6 X/2     6 X/2  21.50
+OL,12,F 4.    5 X/X     5 X/X     5 X/X  24.49
+OL,13,G 5.    1 1/1     9 2/2     6 X/2  35.27
+OL,14,G 6.    1 1/1     6 X/2     6 X/2  51.86
+OL,15,G 7.    1 1/1     6 X/2     9 2/2  51.86
+OL,16,F 8.    4 X/1     9 2/2     6 X/2  55.10
+OL,17,G 9.    5 X/X     9 2/2     9 2/2  55.10
+OL,18,G10.    5 X/X     6 X/2     5 X/X  62.98
+OL,19,G11.    6 X/2     9 2/2     9 2/2  62.98
+OL,20,F12.    1 1/1     9 2/2     5 X/X  67.82
+OL,21,G13.    6 X/2     6 X/2     6 X/2  67.82
+OL,22,G14.    6 X/2     9 2/2     4 X/1  67.82
 OL,23,BPeliaika p{{ttyy la 26.12. klo 17.00
-OL,26,@jDN\Ok
+OL,26,@jdN]Ok
 PN,48704
 SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 2         G 4/8
 OL,2,K
-OL,3,G15.    9 2/2     5 X/X     9 2/2  60.19
-OL,4,F16.    4 X/1     6 X/2     3 1/2  72.23
-OL,5,G17.    1 1/1     1 1/1     8 2/X  90.28
-OL,6,G18.    1 1/1     2 1/X     3 1/2  90.28
-OL,7,G19.    1 1/1     3 1/2     3 1/2  90.28
-OL,8,F20.    1 1/1     5 X/X     3 1/2  90.28
-OL,9,G21.    1 1/1     6 X/2     1 1/1  90.28
-OL,10,G22.    1 1/1     9 2/2     3 1/2  90.28
-OL,11,G23.    2 1/X     6 X/2     6 X/2  90.28
-OL,12,F24.    2 1/X     9 2/2     6 X/2  90.28
-OL,13,G25.    3 1/2     3 1/2     3 1/2  90.28
-OL,14,G26.    3 1/2     3 1/2     7 2/1  90.28
-OL,15,G27.    5 X/X     6 X/2     9 2/2  90.28
-OL,16,F28.    5 X/X     9 2/2     5 X/X  90.28
-OL,17,G29.    6 X/2     6 X/2     1 1/1  90.28
-OL,18,G30.    6 X/2     6 X/2     4 X/1  90.28
-OL,19,G31.    6 X/2     6 X/2     7 2/1  90.28
-OL,20,F32.    6 X/2     9 2/2     4 X/1  90.28
-OL,21,G33.    6 X/2     9 2/2     6 X/2  90.28
-OL,22,G34.    7 2/1     3 1/2     3 1/2  90.28
+OL,3,G15.    4 X/1     5 X/X     6 X/2  73.47
+OL,4,F16.    5 X/X     6 X/2     6 X/2  73.47
+OL,5,G17.    1 1/1     9 2/2     4 X/1  80.15
+OL,6,G18.    4 X/1     9 2/2     9 2/2  80.15
+OL,7,G19.    6 X/2     6 X/2     4 X/1  80.15
+OL,8,F20.    6 X/2     9 2/2     5 X/X  80.15
+OL,9,G21.    6 X/2     9 2/2     6 X/2  80.15
+OL,10,G22.    1 1/1     9 2/2     1 1/1  88.17
+OL,11,G23.    4 X/1     1 1/1     9 2/2  88.17
+OL,12,F24.    5 X/X     8 2/X     9 2/2  88.17
+OL,13,G25.    1 1/1     6 X/2     4 X/1  97.96
+OL,14,G26.    2 1/X     6 X/2     4 X/1  97.96
+OL,15,G27.    4 X/1     6 X/2     4 X/1  97.96
+OL,16,F28.    4 X/1     6 X/2     5 X/X  97.96
+OL,17,G29.    4 X/1     9 2/2     4 X/1  97.96
+OL,18,G30.    4 X/1     9 2/2     5 X/X  97.96
+OL,19,G31.    6 X/2     6 X/2     5 X/X  97.96
+OL,20,F32.    1 1/1     6 X/2     1 1/1 110.21
+OL,21,G33.    5 X/X     9 2/2     6 X/2 110.21
+OL,22,G34.    1 1/1     6 X/2     5 X/X 125.95
 OL,23,K
 PN,48705
 SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 3         G 5/8
-OL,2,FKertoimet 05.46, vaihto 33 E
+OL,2,FKertoimet 11.46, vaihto 70 E
 OL,3,BOtteluiden maalim{{r{t        Osal. 477
 OL,4,B1.Tshekki U20 - Norja U20
 OL,5,B2.Ruotsi U20 - Suomi U20
 OL,6,B3.Kanada U20 - Sveitsi U20
 OL,7,K
 OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1. 7 7 maal  4 4 maal  6 6 maal  12.71
-OL,10,G 2. 6 6 maal  4 4 maal  7 7 maal  14.12
-OL,11,G 3. 5 5 maal  5 5 maal  8 8 maal  18.15
-OL,12,F 4. 5 5 maal  5 5 maal  9 9 maal  21.18
-OL,13,G 5. 5 5 maal  8 8 maal  9 9 maal  25.41
-OL,14,G 6.10 10 maa  7 7 maal 10 10 maa  42.35
-OL,15,G 7. 4 4 maal  5 5 maal  4 4 maal  42.35
-OL,16,F 8. 4 4 maal  5 5 maal  7 7 maal  42.35
-OL,17,G 9. 4 4 maal  5 5 maal  8 8 maal  42.35
-OL,18,G10. 5 5 maal  4 4 maal  5 5 maal  42.35
-OL,19,G11. 6 6 maal  5 5 maal  4 4 maal  42.35
-OL,20,F12. 6 6 maal  5 5 maal  6 6 maal  42.35
-OL,21,G13. 3 3 maal  6 6 maal  9 9 maal  63.53
-OL,22,G14. 4 4 maal  4 4 maal  4 4 maal  63.53
+OL,9,G 1. 7 7 maal  4 4 maal  6 6 maal  24.43
+OL,10,G 2. 6 6 maal  4 4 maal  7 7 maal  29.86
+OL,11,G 3. 5 5 maal  5 5 maal  8 8 maal  31.62
+OL,12,F 4. 5 5 maal  5 5 maal  9 9 maal  35.83
+OL,13,G 5. 5 5 maal  8 8 maal  9 9 maal  53.75
+OL,14,G 6. 7 7 maal  6 6 maal  8 8 maal  53.75
+OL,15,G 7.10 10 maa  7 7 maal 10 10 maa  67.18
+OL,16,F 8. 4 4 maal  4 4 maal  4 4 maal  67.18
+OL,17,G 9. 5 5 maal  4 4 maal  5 5 maal  67.18
+OL,18,G10. 6 6 maal  4 4 maal  4 4 maal  67.18
+OL,19,G11. 6 6 maal  4 4 maal  5 5 maal  67.18
+OL,20,F12. 6 6 maal  5 5 maal  4 4 maal  67.18
+OL,21,G13. 6 6 maal  5 5 maal  8 8 maal  67.18
+OL,22,G14. 6 6 maal  6 6 maal  7 7 maal  67.18
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.00
 OL,26,@jDN\Ok
 PN,48706
@@ -143,33 +143,33 @@ PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 3         G 6/8
 OL,2,K
-OL,3,G15. 4 4 maal  5 5 maal  6 6 maal  63.53
-OL,4,F16. 4 4 maal  6 6 maal  7 7 maal  63.53
-OL,5,G17. 5 5 maal  4 4 maal  4 4 maal  63.53
-OL,6,G18. 5 5 maal  4 4 maal  6 6 maal  63.53
-OL,7,G19. 5 5 maal  5 5 maal  4 4 maal  63.53
-OL,8,F20. 5 5 maal  5 5 maal  5 5 maal  63.53
-OL,9,G21. 6 6 maal  4 4 maal  4 4 maal  63.53
-OL,10,G22. 6 6 maal  4 4 maal  5 5 maal  63.53
-OL,11,G23. 6 6 maal  5 5 maal  7 7 maal  63.53
-OL,12,F24. 6 6 maal  5 5 maal  8 8 maal  63.53
-OL,13,G25. 6 6 maal  6 6 maal  6 6 maal  63.53
-OL,14,G26. 6 6 maal  6 6 maal  7 7 maal  63.53
-OL,15,G27. 6 6 maal  7 7 maal  6 6 maal  63.53
-OL,16,F28. 9 9 maal  5 5 maal  9 9 maal  63.53
-OL,17,G29. 2 2 maal  5 5 maal  4 4 maal 127.05
-OL,18,G30. 2 2 maal  5 5 maal  6 6 maal 127.05
-OL,19,G31. 2 2 maal  5 5 maal  8 8 maal 127.05
-OL,20,F32. 2 2 maal  7 7 maal  4 4 maal 127.05
-OL,21,G33. 2 2 maal  7 7 maal  6 6 maal 127.05
-OL,22,G34. 2 2 maal  7 7 maal  8 8 maal 127.05
+OL,3,G15. 7 7 maal  6 6 maal  5 5 maal  76.78
+OL,4,F16. 4 4 maal  5 5 maal  4 4 maal  89.58
+OL,5,G17. 4 4 maal  5 5 maal  6 6 maal  89.58
+OL,6,G18. 4 4 maal  5 5 maal  7 7 maal  89.58
+OL,7,G19. 4 4 maal  5 5 maal  8 8 maal  89.58
+OL,8,F20. 4 4 maal  6 6 maal  7 7 maal  89.58
+OL,9,G21. 5 5 maal  4 4 maal  4 4 maal  89.58
+OL,10,G22. 5 5 maal  4 4 maal  6 6 maal  89.58
+OL,11,G23. 5 5 maal  5 5 maal  4 4 maal  89.58
+OL,12,F24. 5 5 maal  5 5 maal  5 5 maal  89.58
+OL,13,G25. 6 6 maal  3 3 maal  9 9 maal  89.58
+OL,14,G26. 6 6 maal  4 4 maal 12 12 maa  89.58
+OL,15,G27. 6 6 maal  5 5 maal  6 6 maal  89.58
+OL,16,F28. 6 6 maal  5 5 maal  9 9 maal  89.58
+OL,17,G29. 6 6 maal  6 6 maal 12 12 maa  89.58
+OL,18,G30. 6 6 maal  6 6 maal  6 6 maal  89.58
+OL,19,G31. 6 6 maal  6 6 maal  9 9 maal  89.58
+OL,20,F32. 7 7 maal  7 7 maal  7 7 maal  89.58
+OL,21,G33. 8 8 maal  6 6 maal  8 8 maal 107.49
+OL,22,G34. 2 2 maal  6 6 maal  5 5 maal 134.37
 OL,23,K
 PN,48707
 SC,0007
 PS,8140
 CT,8,T
 OL,1,D]G         P[IV[N TRIO 3         G 7/8
-OL,2,FKertoimet 05.46, vaihto 1202 E
+OL,2,FKertoimet 11.46, vaihto 1202 E
 OL,3,BOtteluiden maalim{{r{t        Osal. 477
 OL,4,B1.Detroit - Toronto
 OL,5,B2.Dallas - Calgary

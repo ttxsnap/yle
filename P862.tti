@@ -5,21 +5,20 @@ PS,8240
 CT,8,T
 OL,1,V~}4V VIIKKOMAKASIINIV,,,,,,$,$,((G 1/2
 OL,2,Vj5$ F          F     Kuluttajavinkki
-OL,3,V*/%CMLahjakortti lahjaksi
-OL,5,      Kun ostat lahjakortin, selvit{
-OL,6,      millaisia k{ytt|mahdollisuuksia ja
-OL,7,      rajoituksia sen k{yt|ss{ on.
-OL,9, Tarkista voimassaoloaika, miss{
-OL,10, liikkeiss{ ja millaisiin tuotteisiin
-OL,11, korttia voi k{ytt{{, voiko sit{ k{ytt{{
-OL,12, alennusmyynniss{, onko lahjakortti
-OL,13, k{ytett{v{ kerralla kokonaan vai voiko
-OL,14, sen jakaa useampaan ostoskertaan, voiko
-OL,15, k{ytt{m{tt{ j{{neen summan saada
-OL,16, k{teisen{?
-OL,18, Jos annat lahjakortin lahjaksi,
-OL,19, varmista ett{ my|s lahjakortin saaja
-OL,20, on tietoinen k{ytt|ehdoista.
+OL,3,V*/%CMLahjan vaihto- tai palautusoikeus
+OL,5,      Myym{l{st{ ostetuilla virheett|-
+OL,6,      mill{ tavaroilla ei ole lakiin
+OL,7,      perustuvaa vaihto- tai palautus|
+OL,8,      oikeutta.
+OL,10, Myym{l{ voi itse m{{ritell{ tuotteen
+OL,11, vaihto- ja palautusoikeuden, joten se
+OL,12, voi olla erilainen eri kaupoissa.
+OL,13, Tarkista ennen ostoa, millaiset
+OL,14, k{yt{nn|t liikkeess{ on.
+OL,16, Valtaosalla verkkokaupasta tilatuilla
+OL,17, tuotteilla on yleens{ 14 p{iv{n
+OL,18, peruuttamisoikeus, jonka kuluessa voit
+OL,19, perua kaupan ilman erityist{ syyt{.
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D Kuukauden kuluttajasivut s. 870 >>>
 PN,86202
@@ -27,20 +26,18 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,V~}4  ,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Vj5$ CLahjakortti lahjaksi
+OL,2,Vj5$ CLahjan vaihto- tai palautusoikeus
 OL,3,V*/%
-OL,4,      Jos lahjakortin k{ytt||n
-OL,5,      liittyvist{ rajoituksista ei ole
-OL,6, selke{sti ilmoitettu, kuluttaja voi
-OL,7, olettaa, ett{ erityisi{ rajoituksia
-OL,8, ei ole.
+OL,4,      Tarkista verkkokaupan palautuksen
+OL,5,      ehdot ja siit{ mahdollisesti
+OL,6, koituvat kustannukset ennen tilausta.
 OL,11,K
 OL,12,K
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,BLis{{:Fwww.kkv.fiC->GKuluttaja-asiatC->
-OL,17,GTavaratC->GLahjakortti
+OL,14,BLis{{:Fwww.kkv.fiC->GKuluttaja-asiatC->
+OL,15,GTavaratC->GVaihto-ja-palautusoikeus
+OL,18,K
+OL,19,K
 OL,20,K
 OL,22,V,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,F]D L{hde: Kilpailu- ja kuluttajavirasto

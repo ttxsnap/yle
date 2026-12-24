@@ -6,25 +6,25 @@ CT,8,T
 OL,1,G]         E]                   C G 1/2
 OL,2,G]ELiv     E]C    Torstai 24.12.
 OL,3,W#########^U############################
-OL,4,G09.00GKiinteist|veljekset: Kohti
-OL,5,G     Gunelmakotia
-OL,6,G10.00G100 Places to Be
-OL,7,G10.05G100 Places to Be
-OL,8,G10.10GHuvila & Huussi
-OL,9,G11.05GKoti koiralle
-OL,10,G12.00GPetolliset
-OL,11,G13.25GTulossa elokuvateattereihin:
-OL,12,G     GKyll{ is{ osaa Espanjassa
-OL,13,G13.30GMaryn helpot kokkailut
-OL,14,G13.55GMaryn helpot kokkailut
-OL,15,G14.20GKiinteist|veljekset: Kohti
-OL,16,G     Gunelmakotia
-OL,17,G15.15GHuvila & Huussi
-OL,18,G16.10GKoti koiralle UK
-OL,19,G17.10GKorkeasaari
-OL,20,G18.05GKiinteist|veljekset: Kohti
-OL,21,G     Gunelmakotia
-OL,22,G19.00GHuvila & Huussi
+OL,4,G10.10GHuvila & Huussi
+OL,5,G11.05GKoti koiralle
+OL,6,G12.00GPetolliset
+OL,7,G13.25GTulossa elokuvateattereihin:
+OL,8,G     GKyll{ is{ osaa Espanjassa
+OL,9,G13.30GMaryn helpot kokkailut
+OL,10,G13.55GMaryn helpot kokkailut
+OL,11,G14.20GKiinteist|veljekset: Kohti
+OL,12,G     Gunelmakotia
+OL,13,G15.15GHuvila & Huussi
+OL,14,G16.10GKoti koiralle UK
+OL,15,G17.10GKorkeasaari
+OL,16,G18.05GKiinteist|veljekset: Kohti
+OL,17,G     Gunelmakotia
+OL,18,G19.00GHuvila & Huussi
+OL,19,G19.55GTulossa: The Voice of Finland
+OL,20,G20.00GHelsinkiMission Joulun t{hdet -
+OL,21,G     Gkonsertti
+OL,22,G21.30GEp{tyypillisesti
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
 PN,30702
 SC,0002
@@ -33,18 +33,18 @@ CT,8,T
 OL,1,G]         E]                   C G 2/2
 OL,2,G]ELiv     E]C    Torstai 24.12.
 OL,3,W#########^U############################
-OL,4,G19.55GTulossa: The Voice of Finland
-OL,5,G20.00GHelsinkiMission Joulun t{hdet -
-OL,6,G     Gkonsertti
-OL,7,G21.30GEp{tyypillisesti
-OL,8,G22.25GTulossa: ERNA HUSKO #NOFILTER
-OL,9,G22.30GKumman kaa (S)
-OL,10,G23.00GKumman kaa (S)
-OL,11,G23.30GKumman kaa (S)
-OL,12,G00.00GKiinteist|veljekset: Kohti
-OL,13,G     Gunelmakotia
-OL,14,G01.00GHuvila & Huussi
-OL,15,G01.50GKoti koiralle UK
+OL,4,G20.00GHelsinkiMission Joulun t{hdet -
+OL,5,G     Gkonsertti
+OL,6,G21.30GEp{tyypillisesti
+OL,7,G22.25GTulossa: ERNA HUSKO #NOFILTER
+OL,8,G22.30GKumman kaa (S)
+OL,9,G23.00GKumman kaa (S)
+OL,10,G23.30GKumman kaa (S)
+OL,11,G00.00GKiinteist|veljekset: Kohti
+OL,12,G     Gunelmakotia
+OL,13,G01.00GHuvila & Huussi
+OL,14,G01.50GKoti koiralle UK
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

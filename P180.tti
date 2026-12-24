@@ -37,7 +37,7 @@ OL,4, OMX Helsinki Cap       9 794,50  C+1,01
 OL,5, OMX Helsinki 25        6 257,82  C+1,05
 OL,6, OMX Stockholm 30       3 364,91  C+1,37
 OL,7, OMX Copenhagen 20      1 658,76  C+0,68
-OL,8, OMX Nordic 40          2 698,47  C+1,21
+OL,8, OMX Nordic 40          2 699,41  C+0,03
 OL,9,D]FENITEN VAIHDETUT OSAKKEET         EUR
 OL,10, Nordea Bank                      44,38M
 OL,11, Nokia                            41,84M
@@ -60,25 +60,25 @@ CT,8,T
 OL,1,D]GHelsingin P|rssi 23.12. 18:35  G 3/4
 OL,2,D]F10 nousijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Nurminen LogistiB19:00G   77121  C+8,43
+OL,4, Nurminen LogistiB23.12G   77121  C+8,43
 OL,5,  0,441    0,45    0,42    0,452    0,45
-OL,6, SRV Yhtiot      B19:00G  168765  C+6,74
+OL,6, SRV Yhtiot      B23.12G  168765  C+6,74
 OL,7,   7,84    7,96    7,40     7,96    7,92
-OL,8, Alisa Bank      B19:00G    6615  C+5,33
+OL,8, Alisa Bank      B23.12G    6615  C+5,33
 OL,9, 0,0948   0,095   0,089    0,095  0,0948
-OL,10, Afarak Group SE B19:00G   23491  C+5,31
+OL,10, Afarak Group SE B23.12G   23491  C+5,31
 OL,11,  0,225   0,235   0,224    0,238   0,238
-OL,12, Talenom         B19:00G  264561  C+5,23
+OL,12, Talenom         B23.12G  264561  C+5,23
 OL,13,  0,954   0,964   0,918    0,966   0,966
-OL,14, Kesla A         B19:00G   49323  C+5,21
+OL,14, Kesla A         B23.12G   49323  C+5,21
 OL,15,   3,84    3,93    3,76     4,16    3,84
-OL,16, Robit           B19:00G   36436  C+4,95
+OL,16, Robit           B23.12G   36436  C+4,95
 OL,17,   1,14   1,165    1,11    1,175   1,165
-OL,18, Biohit B        B19:00G   78800  C+4,73
+OL,18, Biohit B        B23.12G   78800  C+4,73
 OL,19,  1,745    1,77    1,67     1,79    1,77
-OL,20, Orthex          B19:00G   43413  C+4,72
+OL,20, Orthex          B23.12G   43413  C+4,72
 OL,21,   4,37    4,44    4,30     4,45    4,44
-OL,22, Mets{ Board A   B19:00G   58406  C+4,39
+OL,22, Mets{ Board A   B23.12G   58406  C+4,39
 OL,23,   3,09    3,18    2,96     3,12    3,09
 PN,18004
 SC,0004
@@ -87,23 +87,23 @@ CT,8,T
 OL,1,D]GHelsingin P|rssi 23.12. 18:35  G 4/4
 OL,2,D]F10 laskijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Wetteri         B19:00G   17251  F-4,97
+OL,4, Wetteri         B23.12G   17251  F-4,97
 OL,5, 0,0608  0,0612  0,0596   0,0642  0,0612
-OL,6, Solteq          B19:00G    4168  F-4,26
+OL,6, Solteq          B23.12G    4168  F-4,26
 OL,7,  0,225   0,231   0,225    0,236   0,225
-OL,8, Digitalist GroupB19:00G   12174  F-3,42
+OL,8, Digitalist GroupB23.12G   12174  F-3,42
 OL,9,   1,13    1,16   1,125     1,17    1,13
-OL,10, United Bankers  B19:00G   29860  F-3,33
+OL,10, United Bankers  B23.12G   29860  F-3,33
 OL,11,  20,30   20,80   20,10    20,80   20,30
-OL,12, Reaktor Group   B19:00G   54046  F-2,05
+OL,12, Reaktor Group   B23.12G   54046  F-2,05
 OL,13,   6,70    6,75    6,70     6,84    6,70
-OL,14, Panostaja       B19:00G    8203  F-1,93
+OL,14, Panostaja       B23.12G    8203  F-1,93
 OL,15,  0,355   0,375   0,355    0,365   0,355
-OL,16, IQM Quantum CompB19:00G   3,09M  F-1,85
+OL,16, IQM Quantum CompB23.12G   3,09M  F-1,85
 OL,17,  12,84   12,90   12,60    13,20   12,75
-OL,18, Enersense Intl  B19:00G  125694  F-1,82
+OL,18, Enersense Intl  B23.12G  125694  F-1,82
 OL,19,   2,67    2,71    2,69     2,81    2,69
-OL,20, Honkarakenne B  B19:00G   25719  F-1,72
+OL,20, Honkarakenne B  B23.12G   25719  F-1,72
 OL,21,   2,24    2,33    2,23     2,33    2,29
-OL,22, Investors House B19:00G   18132  F-1,64
+OL,22, Investors House B23.12G   18132  F-1,64
 OL,23,   2,39    2,40    2,39     2,46    2,40

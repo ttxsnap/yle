@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 1/2
+OL,1,E]         G]                   E   1/1
 OL,2,E]GNELONEN G]E    Torstai 24.12.
 OL,3,U#########^W############################
-OL,4,G06.00GBing
-OL,5,G06.05GMuumilaakson tarinoita
-OL,6,G06.30GSunny Bunnies
-OL,7,G06.35GSunny Bunnies
-OL,8,G06.40GSmurffit
-OL,9,G06.50GLEGO Friends: Uusi luku
-OL,10,G07.00GLEGO Friends: Uusi luku
-OL,11,G07.25GSunny Bunnies
-OL,12,G07.30GSunny Bunnies
-OL,13,G07.35GLEGO Ninjago: Lohik{{rmeiden
-OL,14,G     Gnousu
-OL,15,G07.55GMiraculous: Ladybugin ja Cat
-OL,16,G     GNoirin seikkailut
-OL,17,G08.15GSonic Boom (7)
-OL,18,G08.30GSonic Boom (7)
-OL,19,G08.45GJ{ttil{iskoira Clifford (7)
-OL,20,G10.30GTulossa elokuvateattereihin:
-OL,21,G     GKyll{ is{ osaa Espanjassa
-OL,22,G10.35GVain el{m{{: Joulu
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-PN,30402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 2/2
-OL,2,E]GNELONEN G]E    Torstai 24.12.
-OL,3,U#########^W############################
-OL,4,G11.55GVain el{m{{: Joulu
-OL,5,G13.15GSuomen huutokauppakeisarin joulu
-OL,6,G14.10GSuomen huutokauppakeisarin joulu
-OL,7,G15.10GEp{tyypillisesti
-OL,8,G16.00GJoulutarina (7)
-OL,9,G17.40GKyll{ is{ osaa (7)
-OL,10,G19.20GTulossa: The Voice of Finland
-OL,11,G19.25GTulossa elokuvateattereihin:
-OL,12,G     GKyll{ is{ osaa Espanjassa
-OL,13,G19.30GVain el{m{{: Joulu
-OL,14,G21.00GRaskasta Joulua 2026
-OL,15,G22.40GRaskasta Joulua 2025
-OL,16,G00.20GPiiat (7)
-OL,17,K
+OL,4,G10.35GVain el{m{{: Joulu
+OL,5,G11.55GVain el{m{{: Joulu
+OL,6,G13.15GSuomen huutokauppakeisarin joulu
+OL,7,G14.10GSuomen huutokauppakeisarin joulu
+OL,8,G15.10GEp{tyypillisesti
+OL,9,G16.00GJoulutarina (7)
+OL,10,G17.40GKyll{ is{ osaa (7)
+OL,11,G19.20GTulossa: The Voice of Finland
+OL,12,G19.25GTulossa elokuvateattereihin:
+OL,13,G     GKyll{ is{ osaa Espanjassa
+OL,14,G19.30GVain el{m{{: Joulu
+OL,15,G21.00GRaskasta Joulua 2026
+OL,16,G22.40GRaskasta Joulua 2025
+OL,17,G00.20GPiiat (7)
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
