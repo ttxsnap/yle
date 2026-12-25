@@ -3,53 +3,80 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/2
+OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 25.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GDet {r molnigt och disigt i hela
-OL,7,Glandet. I norr {r det n}gra
-OL,8,Gminusgrader, p} annat h}ll {r det
-OL,9,Gplusgrader.
-OL,10,K
-OL,11,FUtsikterna fram till i morgon kv{ll:G
-OL,12,K
-OL,13,FI landets s|dra och mellersta delar:G
-OL,14,GMulet samt disigt, lokalt dimma. Till
-OL,15,Gen b|rjan p} m}nga h}ll regnskurar
-OL,16,Geller duggregn. I landets mellersta del
-OL,17,Glokalt n}got sn|fall. Mot kv{llen
-OL,18,Gv{sterifr}n regn eller sn|blandat regn.
-OL,19,GTemperaturen {r mellan +4 och -2
-OL,20,Ggrader. Svag vind, p} dagen i v{ster
-OL,21,Gm}ttlig sydlig vind.
+OL,7,Glandet. P} kv{llen drar ett omfattande
+OL,8,Gnederb|rdomr}de in till v}rt land fr}n
+OL,9,Gv{st. I norr sn|ar det, i syd regnar
+OL,10,Gdet. Det blir mildare i norr.
+OL,11,K
+OL,12,FUtsikterna fram till i morgon bitti:G
+OL,13,K
+OL,14,FI landets s|dra och mellersta delar:G
+OL,15,GMulet och lokalt duggregn eller dimma.
+OL,16,GI natt med b|rjan i v{st regn, fram}t
+OL,17,Gmorgonen n{ra |stgr{nsen ocks}
+OL,18,Gsn|blandat regn. Temperaturen {r 0...+5
+OL,19,Ggrader. Svag vind, i kv{ll med b|rjan i
+OL,20,Gv{st n}got tilltagande vind omkring
+OL,21,Gsyd.
 OL,22,K
 OL,23,K
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/2
+OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 24.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 25.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets norra del:G
-OL,7,GMulet och lokalt l{tt sn|fall eller
-OL,8,Gunderkylt duggregn. Mot kv{llen
-OL,9,Gv{sterifr}n sn|fall eller sn|blandat
-OL,10,Gregn. Temperaturen {r 0...-10, p} dagen
-OL,11,G+1...-5 grader. Med b|rjan i norr
-OL,12,Gsm}ningom tilltagande vind omkring syd.
+OL,6,FI landets mellersta del:G
+OL,7,GMulet samt disigt, lokalt dimma. Lokalt
+OL,8,Gocks} l{tt regn eller sn|blandat regn.
+OL,9,GI kv{ll med b|rjan i v{st allm{nt regn,
+OL,10,Gi omr}dets norra del ocks} sn|fall.
+OL,11,GFram}t morgonen i v{st mera uppeh}ll.
+OL,12,GTemperaturen {r -1...+3 grader. Svag
+OL,13,Geller m}ttlig vind omkring syd.
+OL,14,K
+OL,15,FI landets norra del:G
+OL,16,GMulet och lokalt l{tt sn|fall eller
+OL,17,Gunderkylt duggregn. I kv{ll med b|rjan
+OL,18,Gi v{st sn|fall, i omr}dets s|dra del
+OL,19,Gocks} sn|blandat regn. Temperaturen {r
+OL,20,Gtill en b|rjan 0...-10 grader och
+OL,21,Gstiger p} dagen till +1...-5 grader.
+OL,22,GSvag eller m}ttlig vind omkring syd.
+OL,23,K
+PN,76103
+SC,0003
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 3/3
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 25.12. kl. 6
+OL,4,WW +/o//!
+OL,5,K
+OL,6,CTrafikv{dret:G
+OL,7,GV{glaget blir d}ligt p} kv{llen i
+OL,8,Glandets norra del och i landskapen
+OL,9,GMellersta Finland, Norra Savolax, Norra
+OL,10,GKarelen och Mellersta \sterbotten
+OL,11,Gp.g.a. sn|fall eller sn|blandat regn.
+OL,12,K
 OL,13,K
-OL,14,CTrafikv{dret:G
-OL,15,GV{glaget blir d}ligt i morgon p}
-OL,16,Gkv{llen i landets norra del och i
-OL,17,Glandskapen Mellersta Finland, Norra
-OL,18,GSavolax, Norra Karelen och Mellersta
-OL,19,G\sterbotten p.g.a. sn|fall eller
-OL,20,Gsn|blandat regn.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

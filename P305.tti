@@ -1,29 +1,57 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Torstai 24.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Perjantai 25.12.
 OL,3,S##########^Q###########################
-OL,4, 22.47GSodankyl{n parhaatG(S)ETBAC>360
-OL,5, 22.57GSo this is ChristmasG(S)BAC>360
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4, 07.35GJoululauluja Suomen Lucian kanssa
+OL,5,      BAC>359
+OL,6, 08.00GJumalanpalvelus: Jouluaamun
+OL,7,      Gjumalanpalvelus Lapinj{rvell{BA
+OL,8, 09.00GElokuva: Muumien taikatalviG(S)
+OL,9,      C>359
+OL,10, 10.20GEr{vaellus IslannissaC>359
+OL,11, 10.55GTiett|m{n taipaleen takana -
+OL,12,      GjoulutervehdysBAC>359
+OL,13, 11.00GRuoan pelastajatC>359
+OL,14, 12.00GKino: Ihmeellinen on el{m{G(7)
+OL,15,      C>358 &359
+OL,16, 14.15GBambiG(7)ETBAC>358 &359
+OL,17, 15.25GLa Promesa - Salaisuuksien
+OL,18,      Gkartano (12)G(7)BAC>359
+OL,19, 16.20GMakari - Sisilian murhamysteerit
+OL,20,      G(12)BAC>359
 OL,21,K
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@{DDHqp
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Perjantai 25.12.
+OL,3,R##########^W###########################
+OL,4, 17.16GEl{v{ arkisto: Talven viettoa
+OL,5,      GHelsingiss{ETBAC>359
+OL,6, 17.25GKorvatunturin joululomaBAC>359
+OL,7, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,8, 18.00GJoulun t{htitarinoitaG(S)BA
+OL,9, 19.00GEi myyt{v{n{C>360
+OL,10, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,11, 19.40GHemmalive jouluBAC>360
+OL,12, 20.00GMakari - Sisilian murhamysteerit
+OL,13,      G(12)BAC>360
+OL,14, 21.00GKino: Herrat pit{v{t
+OL,15,      Gvaaleaverik|ist{G(S)C>358 &360
+OL,16, 22.30GMarilyn Monroe ja supert{hden
+OL,17,      GsyntyBAC>360
+OL,18, 23.25GMuotihaasteETBAC>360
+OL,19, 23.52GMuotihaasteETBAC>360
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,26,@tDDHqp

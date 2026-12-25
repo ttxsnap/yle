@@ -3,7 +3,7 @@ PN,59201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/2
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/5
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F3.1.2027 - 4.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -30,7 +30,7 @@ PN,59202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/2
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/5
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F5.1.2027 - 9.1.2027
 OL,4,FPahkaj{rvi, Kouvola
@@ -46,6 +46,87 @@ OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/5
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F8.1.2027 - 12.1.2027
+OL,4,FSantahamina, Helsinki
+OL,5,GPuolustusvoimat ampuu jalkav{en aseilla
+OL,6,GSantahaminan ampuma-alueella 8. -
+OL,7,G12.1.2027 p{ivitt{in klo 08:00-22:00
+OL,8,Gv{lisen{ aikana.
+OL,9,GVaarallinen alue ulottuu 3600 metrin
+OL,10,Get{isyydelle sektorissa, jonka vasen
+OL,11,Graja on Santahaminan Isosaari
+OL,12,G(Leipurinniemi) - Louesaari (pois
+OL,13,Glukien) - Mustakupu (pois lukien) -
+OL,14,GKutuh{llet (pois lukien) ja oikea raja
+OL,15,GSantahaminan it{niemi
+OL,16,G(Virolaislahdenpaasi) - Kuivakari (pois
+OL,17,Glukien) - Isosaaren Peninkarit (pois
+OL,18,Glukien).
+OL,19,GAmpuva joukko-osasto on Kaartin
+OL,20,Gj{{k{rirykmentti.
+OL,21,GLis{tietoja p. 0299 421 803.
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/5
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F8.1.2027 - 12.1.2027
+OL,4,FSantahamina, Helsinki
+OL,5,GPuolustusvoimat harjoittelee
+OL,6,GSantahaminassa 8.-12.1.2027 klo 08.00 -
+OL,7,G22.00.
+OL,8,GHarjoittelu aiheuttaa melua.
+OL,9,GHarjoitteleva joukko-osasto on Kaartin
+OL,10,Gj{{k{rirykmentti.
+OL,11,GLis{tietoja p. 0299 421 803.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59205
+SC,0005
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/5
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F8.1.2027 - 9.1.2027
+OL,4,FKirkonmaa-Rankki, Suomenlahti
+OL,5,GPuolustusvoimat ampuu
+OL,6,Glaivatykist|aseilla Kirkonmaa-Rankki
+OL,7,Gampuma-alueilla 8.-9.1.2027 kello 8:00-
+OL,8,G24:00.
+OL,9,GVaarallinen alue ulottuu 25 kilometrin
+OL,10,Get{isyydell{ sektorissa, jonka
+OL,11,Gl{nsiraja on Kaunissaari - Ristisaari
+OL,12,Gja it{raja Kirkonmaa - Haapasaari.
+OL,13,GAmpuva joukko-osasto on
+OL,14,GRannikkolaivasto.
+OL,15,GLis{tietoja p. 0299 316 820 ja Meri-VHF
+OL,16,Gkanavalla 16.
 OL,17,K
 OL,18,K
 OL,19,K

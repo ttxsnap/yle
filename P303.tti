@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30300
-SC,0000
+PN,30301
+SC,0001
 PS,8140
-OL,1,G]         A]                   G   1/1
-OL,2,G]AMTV3    A]G    Torstai 24.12.
+CT,8,T
+OL,1,G]         A]                   G G 1/2
+OL,2,G]AMTV3    A]G    Perjantai 25.12.
 OL,3,W#########^Q############################
-OL,4,G19.00GSeitsem{n Uutiset
-OL,5,G19.10GSamu Sirkan joulutervehdys 2026
-OL,6,G20.20GElokuva: T{ydellinen joulu
-OL,7,G22.00GMilli arvontal{hetys
-OL,8,G22.05GDear England
-OL,9,G23.15GK{mppikset
-OL,10,G00.10GPit{{k| olla huolissaan?
-OL,11,G00.55GPutous
-OL,12,G02.10GThank God, s{ tulit!
-OL,13,K
-OL,14,K
+OL,4,G07.00GFr|belin Palikat
+OL,5,G07.50GMyyr{n seikkailut
+OL,6,G07.55GMyyr{n seikkailut
+OL,7,G08.00GTi-Ti Nalle: Joulun taikaa
+OL,8,G08.10GTi-Ti Nalle: Joulun taikaa
+OL,9,G08.25GTi-Ti Nalle: Joulun taikaa
+OL,10,G08.40GMuumilaakson tarinoita
+OL,11,G09.05GLucky Luken uudet seikkailut
+OL,12,G09.30GSamu Sirkan joulutervehdys 2026
+OL,13,G10.30GLuksusjoulu Alpeilla
+OL,14,G11.30GMr. Bean
+OL,15,G12.00GEmmerdale
+OL,16,G12.30GKauniit ja rohkeat
+OL,17,G12.55GElokuva: T{htien loisteessa
+OL,18,G14.35GAlone - yksin er{maassa
+OL,19,G15.35GMr. Bean
+OL,20,G16.05GKauniit ja rohkeat
+OL,21,G16.35GEmmerdale
+OL,22,G17.00GElokuva: Risto R{pp{{j{ ja villi
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+PN,30302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         A]                   G G 2/2
+OL,2,G]AMTV3    A]G    Perjantai 25.12.
+OL,3,W#########^Q############################
+OL,4,G18.30GMuumilaakson tarinoita
+OL,5,G19.00GSeitsem{n Uutiset
+OL,6,G19.10GJouluMielelle-
+OL,7,G     Ghyv{ntekev{isyyskonsertti
+OL,8,G21.30GJarkko Tammisen maailma
+OL,9,G22.00GMilli arvontal{hetys
+OL,10,G22.05GElokuva: Beck: Varjoissa (54)
+OL,11,G23.45GPit{{k| olla huolissaan?
+OL,12,G00.35GPit{{k| olla huolissaan?
+OL,13,G01.20GPutous
+OL,14,G02.35GThank God, s{ tulit!
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,]A    TV-ohjelmien hakemisto s.A300

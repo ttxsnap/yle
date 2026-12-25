@@ -3,6 +3,37 @@ PN,10001
 SC,0000
 PS,8140
 CT,8,T
+OL,1,T]Wh hh p
+OL,2,D]W"d&jj,%GTeksti-TV
+OL,3,D]W * *",!
+OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
+OL,5,T#######################################
+OL,6,M106 H{kk{nen: Pyh{j{rven tapaus vakava
+OL,7,
+OL,8,K
+OL,9,M133 Kuningas puhuu briteille
+OL,10,
+OL,11,K
+OL,12,M131 Paavi siunaa t{n{{n kristikunnan
+OL,13,
+OL,14,K
+OL,15,M132 USA:ssa laaja talvimyrsky
+OL,16,
+OL,17,Rppppppppppppppppppppppppppppppppppppppp
+OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
+OL,19,B]D201 URHEILU  350 RADIOT 470 VEIKKAUS
+OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
+OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
+OL,22,D]GS{{ paikkakunnittain         406-408
+OL,23,D]GLahjakortti lahjaksi             862
+OL,24,
+OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,10002
+SC,0000
+PS,8140
+CT,8,T
 OL,1,D]Wh hh p
 OL,2,D]W"d&jj,%GTeksti-TV
 OL,3,D]W * *",!
@@ -11,13 +42,13 @@ OL,5,T#######################################
 OL,6,M106 H{kk{nen: Pyh{j{rven tapaus vakava
 OL,7,
 OL,8,K
-OL,9,M105 Poliisi:Alas ammuttu kohde l|ytynyt
+OL,9,M133 Kuningas puhuu briteille
 OL,10,
 OL,11,K
-OL,12,M103 Joulurauha julistettiin Turussa
+OL,12,M131 Paavi siunaa t{n{{n kristikunnan
 OL,13,
 OL,14,K
-OL,15,M132 Joulun tulitauko voimaan Ukrainassa
+OL,15,M132 USA:ssa laaja talvimyrsky
 OL,16,
 OL,17,Vppppppppppppppppppppppppppppppppppppppp
 OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
@@ -30,7 +61,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10002
+PN,10003
 SC,0000
 PS,8140
 CT,8,T
@@ -42,13 +73,13 @@ OL,5,T#######################################
 OL,6,M106 H{kk{nen: Pyh{j{rven tapaus vakava
 OL,7,
 OL,8,K
-OL,9,M105 Poliisi:Alas ammuttu kohde l|ytynyt
+OL,9,M133 Kuningas puhuu briteille
 OL,10,
 OL,11,K
-OL,12,M103 Joulurauha julistettiin Turussa
+OL,12,M131 Paavi siunaa t{n{{n kristikunnan
 OL,13,
 OL,14,K
-OL,15,M132 Joulun tulitauko voimaan Ukrainassa
+OL,15,M132 USA:ssa laaja talvimyrsky
 OL,16,
 OL,17,Rppppppppppppppppppppppppppppppppppppppp
 OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
@@ -61,7 +92,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10003
+PN,10004
 SC,0000
 PS,8140
 CT,8,T
@@ -73,13 +104,13 @@ OL,5,T#######################################
 OL,6,M106 H{kk{nen: Pyh{j{rven tapaus vakava
 OL,7,
 OL,8,K
-OL,9,M105 Poliisi:Alas ammuttu kohde l|ytynyt
+OL,9,M133 Kuningas puhuu briteille
 OL,10,
 OL,11,K
-OL,12,M103 Joulurauha julistettiin Turussa
+OL,12,M131 Paavi siunaa t{n{{n kristikunnan
 OL,13,
 OL,14,K
-OL,15,M132 Joulun tulitauko voimaan Ukrainassa
+OL,15,M132 USA:ssa laaja talvimyrsky
 OL,16,
 OL,17,Vppppppppppppppppppppppppppppppppppppppp
 OL,18,F]D331 TEKSTITYS     357-358 ELOKUVAT
@@ -88,37 +119,6 @@ OL,20,F]D344 Y\KLASSINEN   359-360 YLE TEEMA
 OL,21,F]D599 YHTEYSTIEDOT  860 KANSALAISTAITO
 OL,22,D]GNews in English              190-194
 OL,23,D]GAjatus p{iv{lle                  895D
-OL,24,
-OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10004
-SC,0000
-PS,8140
-CT,8,T
-OL,1,T]Wh hh p
-OL,2,D]W"d&jj,%GTeksti-TV
-OL,3,D]W * *",!
-OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
-OL,5,T#######################################
-OL,6,M106 H{kk{nen: Pyh{j{rven tapaus vakava
-OL,7,
-OL,8,K
-OL,9,M105 Poliisi:Alas ammuttu kohde l|ytynyt
-OL,10,
-OL,11,K
-OL,12,M103 Joulurauha julistettiin Turussa
-OL,13,
-OL,14,K
-OL,15,M132 Joulun tulitauko voimaan Ukrainassa
-OL,16,
-OL,17,Rppppppppppppppppppppppppppppppppppppppp
-OL,18,B]D101 UUTISET  160 TALOUS 190 ENGLISH
-OL,19,B]D201 URHEILU  350 RADIOT 470 VEIKKAUS
-OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
-OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
-OL,22,D]GS{{ paikkakunnittain         406-408
-OL,23,D]GLahjakortti lahjaksi             862
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

@@ -3,7 +3,7 @@ PN,41601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 1/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 1/25
 OL,2,K
 OL,3,CTie 8 v{lill{ Pori - Vaasa, Maalahti.
 OL,4,CTarkempi paikka: Paikasta P|rtom 8,5
@@ -31,7 +31,7 @@ PN,41602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 2/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 2/25
 OL,2,K
 OL,3,CTie 8 v{lill{ Turku - Pori.
 OL,4,CTarkempi paikka: Paikasta Koilahden
@@ -58,7 +58,7 @@ PN,41603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 3/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 3/25
 OL,2,K
 OL,3,CTie 8 v{lill{ Pori - Vaasa.
 OL,4,CTarkempi paikka: Paikasta Pjelax 100 m,
@@ -86,7 +86,7 @@ PN,41604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 4/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 4/25
 OL,2,K
 OL,3,CTie 8 v{lill{ Pori - Vaasa, N{rpi|.
 OL,4,CTarkempi paikka: Paikasta N{rpi|n
@@ -114,7 +114,7 @@ PN,41605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 5/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 5/25
 OL,2,K
 OL,3,CTie 8 v{lill{ Pori - Vaasa, N{rpi|.
 OL,4,CTarkempi paikka: Paikasta Br{nnback 7,2
@@ -142,7 +142,7 @@ PN,41606
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 6/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 6/25
 OL,2,K
 OL,3,CTie 9 v{lill{ Turku - Tampere, Aura.
 OL,4,CTarkempi paikka: Paikasta Prunkkalan
@@ -169,7 +169,7 @@ PN,41607
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 7/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 7/25
 OL,2,K
 OL,3,CTie 9 v{lill{ Kuopio - Joensuu, Liperi.
 OL,4,CTarkempi paikka: Paikasta Kuorinka 600
@@ -196,7 +196,7 @@ PN,41608
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 8/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 8/25
 OL,2,K
 OL,3,CTie 9 v{lill{ Jyv{skyl{ - Kuopio,
 OL,4,CLaukaa.
@@ -223,35 +223,7 @@ PN,41609
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 9/26
-OL,2,K
-OL,3,CTie 9 v{lill{ Kuopio - Joensuu, Liperi.
-OL,4,CTarkempi paikka: Paikasta Ahonkyl{,
-OL,5,Crautatien ylikulkusilta 400 m,
-OL,6,Cvaikutusalue 2,1 km, suuntaan Lappala.
-OL,7,CHaittaa molempiin ajosuuntiin.G
-OL,8,K
-OL,9,GKaapelity|
-OL,10,K
-OL,11,GTy|koneita liikenteen seassa
-OL,12,GNopeusrajoitus: 50 km/h
-OL,13,GMatka, jolla nopeusrajoitus voimassa:
-OL,14,G1000 m
-OL,15,K
-OL,16,GAjankohta: 25.11.2026 - 24.12.2026.
-OL,17,GTy|aika: ma-su 06:00-19:00
-OL,18,K
-OL,19,GFintraffic Tieliikennekeskus
-OL,20,GPuh: 02002100
-OL,21,GS{hk|posti:
-OL,22,Gtampere.liikennekeskus*fintraffic.fi
-OL,23,K
-OL,26,@~dKWP`
-PN,41610
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G10/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G 9/25
 OL,2,K
 OL,3,CTie 9 v{lill{ Tampere - Jyv{skyl{,
 OL,4,CTampere.
@@ -274,11 +246,11 @@ OL,20,GTy|aika: ma-la 06:00-22:00
 OL,21,K
 OL,22,GFintraffic Tieliikennekeskus
 OL,23,GPuh: 02002100
-PN,41611
-SC,0011
+PN,41610
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G11/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G10/25
 OL,2,K
 OL,3,CTie 11 v{lill{ Tampere - Pori.
 OL,4,CTarkempi paikka: Paikasta Kalkun
@@ -302,11 +274,11 @@ OL,21,GS{hk|posti:
 OL,22,Gtampere.liikennekeskus*fintraffic.fi
 OL,23,K
 OL,26,@~dKWP`
-PN,41612
-SC,0012
+PN,41611
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G12/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G11/25
 OL,2,K
 OL,3,CTie 12 v{lill{ Lahti - Kouvola, Iitti.
 OL,4,CTarkempi paikka: Paikasta Mankala 3,7
@@ -329,11 +301,11 @@ OL,20,GTienrakennus
 OL,21,GViimeistely
 OL,22,K
 OL,23,GAjoneuvon maksimileveys: 7 m
-PN,41613
-SC,0013
+PN,41612
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G13/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G12/25
 OL,2,K
 OL,3,CTie 15 v{lill{ Kotka - Kouvola, Kotka.
 OL,4,CTarkempi paikka: Paikasta Paimenportti
@@ -357,11 +329,11 @@ OL,21,GS{hk|posti:
 OL,22,Gtampere.liikennekeskus*fintraffic.fi
 OL,23,K
 OL,26,@~dKWP`
-PN,41614
-SC,0014
+PN,41613
+SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G14/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G13/25
 OL,2,K
 OL,3,CTie 15 v{lill{ Kotka - Kouvola,
 OL,4,CKouvola.
@@ -384,11 +356,11 @@ OL,20,GKiertotien pituus: 3600 m
 OL,21,GKiertotien maksimikuorma: 150 t
 OL,22,GTy|koneita liikenteen seassa
 OL,23,GNopeusrajoitus: 60 km/h
-PN,41615
-SC,0015
+PN,41614
+SC,0014
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G15/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G14/25
 OL,2,K
 OL,3,CTie 15 v{lill{ Kotka - Kouvola.
 OL,4,CTarkempi paikka: Paikasta Uronlampi 500
@@ -411,11 +383,11 @@ OL,20,GPys{ytykset ja sulut voimassa
 OL,21,G08.06.2026 klo 07:00 - 01.12.2028 klo
 OL,22,G16:00
 OL,23,GKiertotie k{yt|ss{
-PN,41616
-SC,0016
+PN,41615
+SC,0015
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G16/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G15/25
 OL,2,K
 OL,3,CTie 15 v{lill{ Kotka - Kouvola, Kotka.
 OL,4,CTarkempi paikka: Paikasta Rantahaka,
@@ -438,11 +410,11 @@ OL,20,G07.09.2026 klo 07:00 - 31.10.2027 klo
 OL,21,G18:00
 OL,22,GKiertotie k{yt|ss{
 OL,23,GKiertotien mutkat ovat loivia
-PN,41617
-SC,0017
+PN,41616
+SC,0016
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G17/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G16/25
 OL,2,K
 OL,3,CTie 15 v{lill{ Kotka - Kouvola, Kotka.
 OL,4,CTarkempi paikka: Paikasta Kyminlinnan
@@ -465,11 +437,11 @@ OL,20,GMatka, jolla nopeusrajoitus voimassa:
 OL,21,G2500 m
 OL,22,K
 OL,23,GAjankohta: 13.07.2026 - 31.10.2027.
-PN,41618
-SC,0018
+PN,41617
+SC,0017
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G18/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G17/25
 OL,2,K
 OL,3,CTie 19 v{lill{ Jalasj{rvi - Sein{joki,
 OL,4,CKurikka.
@@ -492,11 +464,11 @@ OL,20,Gtapahtumapaikan ohi
 OL,21,GLiikenne on pys{ytetty ajoittain
 OL,22,GKevyen liikenteen v{yl{
 OL,23,Gsuljettu/kavennettu
-PN,41619
-SC,0019
+PN,41618
+SC,0018
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G19/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G18/25
 OL,2,K
 OL,3,CTie 21 v{lill{ Tornio - Kilpisj{rvi,
 OL,4,CYlitornio.
@@ -519,11 +491,11 @@ OL,20,GKiertotien pituus: 600 m
 OL,21,GKiertotien maksimikuorma: 76 t
 OL,22,GTy|koneita liikenteen seassa
 OL,23,GNopeusrajoitus: 30 km/h
-PN,41620
-SC,0020
+PN,41619
+SC,0019
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G20/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G19/25
 OL,2,K
 OL,3,CTie 21 v{lill{ Tornio - Kilpisj{rvi,
 OL,4,CEnonteki|.
@@ -546,11 +518,11 @@ OL,20,G1000 m
 OL,21,K
 OL,22,GAjankohta: 17.11.2025 - 30.09.2028.
 OL,23,GTy|aika: ma-pe 06:00-22:00
-PN,41621
-SC,0021
+PN,41620
+SC,0020
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G21/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G20/25
 OL,2,K
 OL,3,CTie 23 v{lill{ Varkaus - Joensuu.
 OL,4,CTarkempi paikka: Paikasta Puurtilan
@@ -574,11 +546,11 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41622
-SC,0022
+PN,41621
+SC,0021
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G22/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G21/25
 OL,2,K
 OL,3,CTie 26 v{lill{ Hamina - Lappeenranta,
 OL,4,CHamina.
@@ -602,11 +574,11 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41623
-SC,0023
+PN,41622
+SC,0022
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G23/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G22/25
 OL,2,K
 OL,3,CTie 27 v{lill{ Kalajoki - Iisalmi,
 OL,4,CHaapaj{rvi.
@@ -629,11 +601,11 @@ OL,20,K
 OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
-PN,41624
-SC,0024
+PN,41623
+SC,0023
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G24/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G23/25
 OL,2,K
 OL,3,CTie 27 v{lill{ Kalajoki - Iisalmi,
 OL,4,CKalajoki.
@@ -657,11 +629,11 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41625
-SC,0025
+PN,41624
+SC,0024
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G25/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G24/25
 OL,2,K
 OL,3,CTie 28 v{lill{ Kokkola - Kajaani,
 OL,4,CSievi.
@@ -685,11 +657,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@xdKWP`
-PN,41626
-SC,0026
+PN,41625
+SC,0025
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 8 - 29    G26/26
+OL,1,D]G TIETY\T - Valtatiet 8 - 29    G25/25
 OL,2,K
 OL,3,CTie 28 v{lill{ Kokkola - Kajaani,
 OL,4,CNivala.

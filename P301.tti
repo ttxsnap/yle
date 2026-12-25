@@ -1,16 +1,71 @@
 DE,Yle TV1 HD
-PN,30100
-SC,0000
+PN,30101
+SC,0001
 PS,8140
-OL,1,A]         C]                   A   1/1
-OL,2,A]CTV1     C]A    Torstai 24.12.
+CT,8,T
+OL,1,A]         C]                   A D 1/3
+OL,2,A]CTV1     C]A    Perjantai 25.12.
 OL,3,Q#########^S############################
-OL,4, 22.45GClub for Five: JoulunaETBAC>352
-OL,5, 23.45GSvengaava JouluETBAC>352
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
+OL,4, 07.00GHistoria: Amerikan vallankumous
+OL,5,      G(12)BAC>351
+OL,6, 08.00GPrisma: Dinosaurusten j{ljill{
+OL,7,      G(7)ETBAC>351
+OL,8, 08.50GTuntemani talviBAC>351
+OL,9, 09.00GSuolahden m{kimiehetETC>351
+OL,10, 09.30GPeltsin toinen luontoETBAC>351
+OL,11, 10.00GJumalanpalvelusETFA
+OL,12, 11.00GRistinmies ja min{ - Jeesus
+OL,13,      GNasaretilaisen tarinaETBAC>351
+OL,14, 12.00GOopperan ja baletin jouluETBA
+OL,15,      C>351
+OL,16, 13.20GJoulukaupan mysteeritG(7)BAC>351
+OL,17, 14.05GKaivopuiston kaunis ReginaG(7)ET
+OL,18,      C>358 &351
+OL,19, 15.45GTulossa: Kaksi hauskaa vekkulia
+OL,20,      G(S)ETC>351
+OL,21, 15.50GKarin suomalaisetETBAC>351
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 2/3
+OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,3,Q#########^S############################
+OL,4, 16.50GNovosti YleFA
+OL,5, 16.55GYle Uutiset viittomakielell{FA
+OL,6, 17.00GYle Uutiset 17.00ETFA
+OL,7, 17.10GJoulukaupan mysteeritG(7)BAC>351
+OL,8, 17.51GEgenlandin matkakohteetETBAC>351
+OL,9, 18.00GYle Uutiset 18.00ETFA
+OL,10, 18.10GEdelfelt PariisissaETBAC>352
+OL,11, 19.06GTaiderikosten tutkijatG(12)BA
+OL,12,      C>352
+OL,13, 19.53GAnna laulu lahjaksi: Have
+OL,14,      GYourself a Merry Little Christmas
+OL,15,      C>352
+OL,16, 20.00GLohen paluuETBAC>352
+OL,17, 20.29GYle Uutiset 20.30ETFA
+OL,18, 20.45GPer ja Marie - Roxetten tarina
+OL,19,      G(S)BAC>352
+OL,20, 21.35GSiskonpeti: Niina Sirkan
+OL,21,      GjoulutervehdysG(S)ETC>352
+OL,22,K
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+PN,30103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 3/3
+OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,3,Q#########^S############################
+OL,4, 21.37GSiskonpeti: Jaanan jouluburnis
+OL,5,      G(S)ETC>352
+OL,6, 21.40GKokkonen KokkosestaETBAC>352
+OL,7, 22.40GSyvyyksien arvoitusBAC>352
+OL,8, 23.10GTaru Sormusten herrasta:
+OL,9,      GMahtisormuksetG(12)BAC>352
 OL,10,K
 OL,11,K
 OL,12,K
@@ -23,8 +78,5 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,A]C    TV-ohjelmien hakemisto s.C300

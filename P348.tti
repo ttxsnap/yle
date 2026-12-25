@@ -1,19 +1,74 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         To 24.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.02 Jouluaaton ilmasilta
-OL,5,GJoulutervehdykset tarinoineen
-OL,6,Gv{ritt{v{t aattoiltaa niin Suomessa
-OL,7,Gkuin maailmalla. Juontajina Markus
-OL,8,GTurunen ja Paavo H{iki|.
-OL,9,K
-OL,10,GL{hetyksen aikana voit osallistua
-OL,11,Gl{hett{m{ll{ WhatsApp-viestin numeroon
-OL,12,G+358 40 1455666.
+OL,4,BKlo 07.03 Joulup{iv{ Radio Suomessa
+OL,5,GOlli Aimola
+OL,6,A---------------------------------------
+OL,7,BKlo 08.05 Sanoinkuvaamattoman hyv{{
+OL,8,Bjoulua - jouluisia intrumentaaleja!
+OL,9,GTekstink{sittelij{n{kin tunnettu Olli
+OL,10,GHaapakangas on poiminut joulup{iv{n
+OL,11,Gaamuun instrumentaaleja jotka saavat
+OL,12,Gsinut unohtamaan ett{ lauluissa ikin{
+OL,13,Gsanoja olikaan.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.03 Joulup{iv{ Radio Suomessa
+OL,5,GMit{s jos l{htisimme jouluna retkelle
+OL,6,Gluontoon? Retkeilyreportteri Joppe
+OL,7,GRanta on Ryttyl{ss{ kodassa seuranaan
+OL,8,GSaila Suominen ja poikansa Leevi
+OL,9,GSuominen. Studiossa juontajana on Olli
+OL,10,GAimola. L{hetyksen aikana voit
+OL,11,Gosallistua l{hett{m{ll{ WhatsApp-
+OL,12,Gviestin numeroon +358 40 14 55 666.
+OL,13,A---------------------------------------
+OL,14,BKlo 10.03 Joulup{iv{ Radio Suomessa
+OL,15,GMit{s jos l{htisimme jouluna retkelle
+OL,16,Gluontoon? Retkeilyreportteri Joppe
+OL,17,GRanta tekee mielikuvitusmatkan Lappiin
+OL,18,Gyhdess{ Tero Valtosen kanssa. Studiossa
+OL,19,Gjuontajana on Olli Aimola.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.02 Joulup{iv{ Radio Suomessa
+OL,5,GMit{s jos l{htisimme jouluna retkelle
+OL,6,Gluontoon? Retkeilyreportteri Joppe
+OL,7,GRanta on Sipoossa taukotuvassa nuotion
+OL,8,G{{rell{ yhdess{ aktiivisen py|r{ilij{n
+OL,9,GHanna Kasurisen kanssa. Studiossa
+OL,10,Gjuontajana on Olli Aimola. Yhteyden
+OL,11,Gstudioon saat WhatsAppilla l{hett{m{ll{
+OL,12,Gviestin numeroon 040 14 55 666.
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +80,198 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.05 Joulup{iv{ Radio Suomessa
+OL,5,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,6,GRadio Suomen Alkuillasta tutut
+OL,7,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,8,GPaavo "Suurtonttu" H{iki|. Joululahjat
+OL,9,Gon annettu ja avattu - on aika
+OL,10,Gselvitt{{, mitk{ olivat vuoden kovimmat
+OL,11,Gjoululahjahitit. Iltap{iv{n aikana
+OL,12,Gselvitet{{n my|s, millaisia perinteit{
+OL,13,Gsuomalaisilla on joulup{iv{n{. Luvassa
+OL,14,Gon my|s elokuvakerhoa ja Alkuillan
+OL,15,Gtyyliin Suuri kuuntelijoiden jouluvisa,
+OL,16,Gjossa tuttuun tapaan kuuntelijat saavat
+OL,17,Gl{hett{{ tietovisakysymyksi{. Yhteyden
+OL,18,Gstudioon saat WhatsAppilla l{hett{m{ll{
+OL,19,Gviestin numeroon 040 14 55 666.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@odHQOUZO]pdCGOURO]
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.55 Joulup{iv{ Radio Suomessa
+OL,5,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,6,GRadio Suomen Alkuillasta tutut
+OL,7,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,8,GPaavo "Suurtonttu" H{iki|.
+OL,9,A---------------------------------------
+OL,10,BKlo 13.02 Joulup{iv{ Radio Suomessa
+OL,11,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,12,GRadio Suomen Alkuillasta tutut
+OL,13,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,14,GPaavo "Suurtonttu" H{iki|. Joululahjat
+OL,15,Gon annettu ja avattu - on aika
+OL,16,Gselvitt{{, mitk{ olivat vuoden kovimmat
+OL,17,Gjoululahjahitit. Iltap{iv{n aikana
+OL,18,Gselvitet{{n my|s, millaisia perinteit{
+OL,19,Gsuomalaisilla on joulup{iv{n{. Luvassa
+OL,20,Gon my|s elokuvakerhoa ja Alkuillan
+OL,21,Gtyyliin Suuri kuuntelijoiden jouluvisa,
+OL,22,Gjossa tuttuun tapaan kuuntelijat saavat
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@odHQOUZO]pdCGOURO]udHQOUZO]vdCGOURO]
+OL,26,A
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.02 Joulup{iv{ Radio Suomessa
+OL,5,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,6,GRadio Suomen Alkuillasta tutut
+OL,7,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,8,GPaavo "Suurtonttu" H{iki|. Iltap{iv{n
+OL,9,Gaikana selvitet{{n my|s, millaisia
+OL,10,Gperinteit{ suomalaisilla on
+OL,11,Gjoulup{iv{n{. L{hetyksess{ vierailee
+OL,12,Gmy|s meteorologi Matti Huutonen
+OL,13,Gkertomassa joulup{iv{n s{{st{. Yhteyden
+OL,14,Gstudioon saat WhatsAppilla l{hett{m{ll{
+OL,15,Gviestin numeroon 040 14 55 666.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@odHQOUZO]pdCGOURO]
+PN,34807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.02 Joulup{iv{ Radio Suomessa
+OL,5,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,6,GRadio Suomen Alkuillasta tutut
+OL,7,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,8,GPaavo "Suurtonttu" H{iki|. Iltap{iv{n
+OL,9,Gaikana selvitet{{n my|s, millaisia
+OL,10,Gperinteit{ suomalaisilla on
+OL,11,Gjoulup{iv{n{. Yhteyden studioon saat
+OL,12,GWhatsAppilla l{hett{m{ll{ viestin
+OL,13,Gnumeroon 040 14 55 666.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@odHQOUZO]pdCGOURO]
+PN,34808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.07 Joulup{iv{ Radio Suomessa
+OL,5,GJoulup{iv{n iltap{iv{ss{ seurananne
+OL,6,GRadio Suomen Alkuillasta tutut
+OL,7,Gjuontajat Jenny "Lillukka" Lehtinen ja
+OL,8,GPaavo "Suurtonttu" H{iki|. Iltap{iv{n
+OL,9,Gaikana selvitet{{n my|s, millaisia
+OL,10,Gperinteit{ suomalaisilla on
+OL,11,Gjoulup{iv{n{. Luvassa on my|s Alkuillan
+OL,12,Gtyyliin Suuri kuuntelijoiden jouluvisa,
+OL,13,Gjossa tuttuun tapaan kuuntelijat saavat
+OL,14,Gl{hett{{ tietovisakysymyksi{. Yhteyden
+OL,15,Gstudioon saat WhatsAppilla l{hett{m{ll{
+OL,16,Gviestin numeroon 040 14 55 666.
+OL,17,A---------------------------------------
+OL,18,BKlo 17.05 Sillanp{{n sunnuntain joulu
+OL,19,GToimittajana JP Sillanp{{.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@odHQOUZO]pdCGOURO]
+PN,34809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.02 Puhelinlangat laulaa
+OL,5,GMarkus Turunen ja Miia Krause. Puh.
+OL,6,G0203-17600 (pvm/mpm). Tekstiviestill{
+OL,7,GRS (v{li) LANGAT toivelevyn nimi
+OL,8,Gnumeroon 16149 (0,40 e/viesti)
+OL,9,Fyle.fi/puhelinlangatlaulaaG
+OL,10,A---------------------------------------
+OL,11,BKlo 18.55 Puhelinlangat laulaa
+OL,12,GPuh. 0203-17600 (pvm/mpm).
+OL,13,GTekstiviestill{ RS (v{li) LANGAT
+OL,14,Gtoivelevyn nimi numeroon 16149 (0,40
+OL,15,Ge/viesti)Fyle.fi/puhelinlangatlaulaaG
+OL,16,A---------------------------------------
+OL,17,BKlo 19.02 Puhelinlangat laulaa
+OL,18,GMarkus Turunen ja Miia Krause. Puh.
+OL,19,G0203-17600 (pvm/mpm). Tekstiviestill{
+OL,20,GRS (v{li) LANGAT toivelevyn nimi
+OL,21,Gnumeroon 16149 (0,40 e/viesti)
+OL,22,Fyle.fi/puhelinlangatlaulaaG
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34810
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Sj5$Q]CYle Radio Suomi         Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.03 Puhelinlangat laulaa
+OL,5,GMarkus Turunen ja Miia Krause. Puh.
+OL,6,G0203-17600 (pvm/mpm). Tekstiviestill{
+OL,7,GRS (v{li) LANGAT toivelevyn nimi
+OL,8,Gnumeroon 16149 (0,40 e/viesti)
+OL,9,Fyle.fi/puhelinlangatlaulaaG
+OL,10,A---------------------------------------
+OL,11,BKlo 21.02 Puhelinlangat laulaa jatkot
+OL,12,GMarkus Turunen
+OL,13,A---------------------------------------
+OL,14,BKlo 22.03 Kaihon Karavaanin joulu
+OL,15,GKaihon Karavaanin Joulu tuo solistinsa
+OL,16,GKy|sti M{kimattilan kanssa joulup{iv{n
+OL,17,Giltaan svengaavaa joulutunnelmaa ja
+OL,18,Gripauksen tico ticoa. Konsertin toisena
+OL,19,Gsolistina esiintyy upea Bess. Konsertti
+OL,20,Gon katsottavissa Yle Areenassa.
+OL,21,G(uusinta)
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342

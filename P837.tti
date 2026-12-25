@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,83700
-SC,0000
+PN,83701
+SC,0001
 PS,8140
-OL,1,Q]SZ        uzW 6iV 7iR 7iW e:
+CT,8,T
+OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/2
 OL,2,Q]SZ        5jW 7kV 7!R 7!W j5
 OL,3,R  #dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#
 OL,4,T]QZ  6#S uzW 7iV k7U f3R k7Q }~S 6iW f3
@@ -25,6 +26,30 @@ OL,20,W   ?R "{]HQS/WURI^\w! U 
 OL,21,W  Z*?%R`~]HVQ/SW|URI^\}0 U
 OL,22,E23W "+/'!Q        j5
 OL,23,V]WZpppx|~}|tppp||||pppp||
-OL,24,
-OL,26,@
-FL,7FF,7FF,7FF,7FF,7FF,7FF
+PN,83702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,ZW              $           $    "G 2/2
+OL,2,ZW   "            `      0          "
+OL,3,ZW        (                   `
+OL,4,ZW                 0    YS    `0p0p0
+OL,5,ZW  $         $       YS `p,|;vo6}kd0
+OL,6,ZW       0           YS x|so6?y/!#.e?ew$
+OL,7,ZW         YS       `ppxs;&#       "/g>
+OL,8,ZW $       YS   `xj0ZW !  (  SY)s
+OL,9,ZW      `  YS ~65wy;{5ZW "    (SY *
+OL,10,ZW   0     YS s~}kj}GTurvallista
+OL,11,ZW         YS /66//GJoulua
+OL,12,ZW         YS huo5s|||5WZ    $ `  $
+OL,13,ZW         YS j7#  j/5WZ $
+OL,14,ZW $    0  YS j%    }y|}WZ     $   "
+OL,15,ZW         YS`g     ot|]Q
+OL,16,ZW   `           YS j5]Q`?f9f9f0
+OL,17,ZW            $  YS j5|sz]Qj=f9f9f{5
+OL,18,ZW        `      YS  :]Qj=f9f9f{5
+OL,19,ZW 0             YS  |]Qj=f9f9f{5
+OL,20,ZW             `  YS kj7?]Qj=f9f9f{5
+OL,21,ZW     0          YS jj}k5o]Q"}v9f9f!
+OL,22,ZW $       0      YS j6jj]Q 
+OL,23,E24               YS "56};7        +

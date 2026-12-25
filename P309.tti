@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Torstai 24.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Perjantai 25.12.
 OL,3,R#########^W############################
-OL,4,G22.05GBurgerimiehet kes{lomalla
-OL,5,G23.00GTubettavat konemiehet
-OL,6,G23.20GTubettavat konemiehet
-OL,7,G23.45GTubettavat konemiehet
-OL,8,G00.10GTubettavat konemiehet
-OL,9,G00.30GTubettavat konemiehet
-OL,10,G00.55GTubettavat konemiehet
-OL,11,G01.20GKuppilat kuntoon, Gordon Ramsay!
-OL,12,G02.10GSuomen tulli (S)
-OL,13,G02.35GSuomen tulli (S)
-OL,14,G03.00GSuomen tulli (S)
+OL,4,G09.00GSuomen huutokauppakeisari
+OL,5,G09.50GIS esitt{{: Sain sen videolle
+OL,6,G09.55G100 Places to Be
+OL,7,G10.00G100 Places to Be
+OL,8,G10.05GAlaskan j{{lentokentt{
+OL,9,G11.00GKapen keitti|kaappaus
+OL,10,G11.50GSavotta
+OL,11,G12.45GAustralian rajalla
+OL,12,G13.10GFarmi Suomi
+OL,13,G14.40GFarmi Suomi
+OL,14,G16.00GSuomen huutokauppakeisarin joulu
+OL,15,G16.50GSami Kieksi - Digihuijaukset
+OL,16,G17.40GSami Kieksi - Digihuijaukset
+OL,17,G18.40GRaskasta Joulua 2024
+OL,18,G20.20GRaskasta Joulua 2026
+OL,19,G22.05GTulossa: Poliisit 24/7
+OL,20,G22.10GTubettavat konemiehet
+OL,21,G22.30GTubettavat konemiehet
+OL,22,G22.55GTubettavat konemiehet
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Perjantai 25.12.
+OL,3,R#########^W############################
+OL,4,G22.10GTubettavat konemiehet
+OL,5,G22.30GTubettavat konemiehet
+OL,6,G22.55GTubettavat konemiehet
+OL,7,G23.20GTubettavat konemiehet
+OL,8,G23.40GTubettavat konemiehet
+OL,9,G00.05GTubettavat konemiehet
+OL,10,G00.30GBurgerimiehet kes{lomalla
+OL,11,G01.25GSuomen tulli (S)
+OL,12,G01.55GSuomen tulli (S)
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300

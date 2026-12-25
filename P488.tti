@@ -1,73 +1,18 @@
 DE,Yle TV1 HD
-PN,48801
-SC,0001
+PN,48800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA      1/1
 OL,2,K
 OL,3,CTULOSVETO
-OL,4,G 3 Inter - Lazio             1-2   9,37
-OL,5,G 4 Sporting CP - Estoril     3-1  11,83
-OL,6,G 5 NY Ranger - New Jerse     3-2  28,03
-OL,7,G 6 Tampa Bay - St.Louis      1-1  30,65
-OL,8,G 7 Dallas - Calgary          5-2  14,14
-OL,9,G14 GS Warrio - DAL Maver 118-128 1427,1
-OL,10,G 9 Olympiakos - A.E.K.       1-1   8,59
-OL,11,G13 ZalgirisK - ValenciaB   89-96 377,48
-OL,12,G15 K|ln - Augsburg           1-4  27,67
-OL,13,G10 Lausanne - Ajoie          0-5 386,43
-OL,14,G12 Z~rich - Biel             3-3  21,07
-OL,15,G16 Ayr U - GreenockMorto     1-0   6,93
-OL,16,G17 PHI 76ers - HOU Rocke  97-124 739,20
-OL,17,G18 NY Knicks - UTA Jazz  114-127 4176,8
-OL,18,G19 SEA Tor.N - BOS Fle.N     5-0 110,57
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,48802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
-OL,2,K
-OL,3,CMONIVETO
-OL,4,G 1 Inter - Lazio             1-2
-OL,5,G   Barnet - Leicester        1-5
-OL,6,G   Sporting CP - Estoril     3-1
-OL,7,G   1. voittoluokka            14 727,13
-OL,8,K
-OL,9,G 2 NY Ranger - New Jerse     3-2
-OL,10,G   Dallas - Calgary          5-2
-OL,11,G   Anaheim - Vegas           3-1
-OL,12,G   1. voittoluokka            20 134,87
-OL,13,G   2. voittoluokka                56,18
-OL,14,K
-OL,15,G 3 Olympiakos - A.E.K.       1-1
-OL,16,G   Arbroath - Inverne.CT     0-1
-OL,17,G   Ayr U - GreenockMorto     1-0
-OL,18,G   1. voittoluokka               446,47
-OL,19,K
-OL,20,G 4 Bern - Fribourg           2-0
-OL,21,G   Ambri-Piotta - Davos      5-1
-OL,22,G   1. voittoluokka             2 496,12
-OL,23,K
-PN,48803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
-OL,2,K
-OL,3,CMONIVETO
-OL,4,G 5 MEM Grizz - TOR Rapto 141-104
-OL,5,G   LA Lakers - DEN Nugge 110-132
-OL,6,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,4,G17 PHI 76ers - HOU Rocke  97-124 739,20
+OL,5,G18 NY Knicks - UTA Jazz  114-127 4176,8
+OL,6,G19 SEA Tor.N - BOS Fle.N     5-0 110,57
 OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,8,CMONIVETO
+OL,9,G 5 MEM Grizz - TOR Rapto 141-104
+OL,10,G   LA Lakers - DEN Nugge 110-132
+OL,11,B Ei osumia, jakosumma jaetaan my|hemmin
 OL,12,K
 OL,13,K
 OL,14,K
@@ -80,57 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
-OL,2,K
-OL,3,CVeikkaus.fi:st{ voit hakea pelien
-OL,4,Ctulokset helposti ja nopeasti.
-OL,5,K
-OL,6,CP[IV[N TRIO
-OL,7,G 3 Otteluiden maalim{{r{t
-OL,8,G   A: Detroit - Toronto
-OL,9,G   B: Dallas - Calgary
-OL,10,G   C: Anaheim - Vegas
-OL,11,G   A: 9 9 maalia                 925.69
-OL,12,G   B: 7 7 maalia
-OL,13,G   C: 4 4 maalia
-OL,14,G   Poissa: -
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,48805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 1 Puoliaika/lopputulos
-OL,5,G   A: Olympiakos - A.E.K.
-OL,6,G   B: Ayr U - GreenockMorton
-OL,7,G   C: Arbroath - Inverness CT
-OL,8,G   A: 2 1/X                      344.30
-OL,9,G   B: 4 X/1
-OL,10,G   C: 6 X/2
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,CSUPERTRIPLA
-OL,14,G 1 Miesten pujottelu - Madonna Di Campi
-OL,15,G   1: Voittaja
-OL,16,G   2: 2. sija
-OL,17,G   3: 3. sija
-OL,18,G   1: 8 Rassat Paco             4681.86
-OL,19,G   2: 1 Pinheiro Braathen Luc
-OL,20,G   3: 14 Nef Tanguay
-OL,21,G   Poissa: -
-OL,22,K
-OL,23,K
+OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

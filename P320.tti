@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B23.45 Svengaava Joulu
-OL,3,G       07.00 Historia: Amerikan vallank
-OL,4,G       08.00 Prisma: Dinosaurusten j{lj
-OL,5,G       08.50 Tuntemani talvi
-OL,6,G TV2  B23.50 Ei nimi miest{ pahenna (S)
-OL,7,G       06.20 Meid{n maamme - V}rt land:
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 25.12.
-OL,10,G TeemaB22.57 So this is Christmas (S)
-OL,11,G Fem   07.35 Joululauluja Suomen Lucian
-OL,12,G       08.00 Jumalanpalvelus: Jouluaamu
-OL,13,G       09.00 Elokuva: Muumien taikatalv
-OL,14,G MTV3 B23.15 K{mppikset
-OL,15,G       00.10 Pit{{k| olla huolissaan?
-OL,16,G 4    B22.40 Raskasta Joulua 2025
-OL,17,G       00.20 Piiat (7)
-OL,18,G SUB  B23.15 Elokuva: Wallander: Jokeri
-OL,19,G       00.55 Siskoni on noita
-OL,20,G Jim  B23.45 Tubettavat konemiehet
-OL,21,G       00.10 Tubettavat konemiehet
-OL,22,G Ava  B23.30 Dear England
-OL,23,G       00.35 Murha paratiisissa jouluer
+OL,2,G TV1  B07.00 Historia: Amerikan vallank
+OL,3,G       08.00 Prisma: Dinosaurusten j{lj
+OL,4,G       08.50 Tuntemani talvi
+OL,5,G       09.00 Suolahden m{kimiehet
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land:
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 25.12.
+OL,9,G       06.52 Humps (S)
+OL,10,G TeemaB07.35 Joululauluja Suomen Lucian
+OL,11,G Fem   08.00 Jumalanpalvelus: Jouluaamu
+OL,12,G       09.00 Elokuva: Muumien taikatalv
+OL,13,G       10.20 Er{vaellus Islannissa
+OL,14,G MTV3 B07.00 Fr|belin Palikat
+OL,15,G       07.50 Myyr{n seikkailut
+OL,16,G 4    B06.00 Bing
+OL,17,G       06.05 Muumilaakson tarinoita
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.00 Monchhichi
+OL,20,G Jim  B09.00 Suomen huutokauppakeisari
+OL,21,G       09.50 IS esitt{{: Sain sen video
+OL,22,G Ava  B03.20 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

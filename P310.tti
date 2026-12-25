@@ -3,74 +3,47 @@ PN,31001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 1/3
-OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,1,A]         C]                   A D 1/2
+OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Amerikan vallankumous
-OL,5,      G(12)BA
-OL,6, 08.00GPrisma: Dinosaurusten j{ljill{
-OL,7,      G(7)ETBA
-OL,8, 08.50GTuntemani talviBA
-OL,9, 09.00GSuolahden m{kimiehetET
-OL,10, 09.30GPeltsin toinen luontoETBA
-OL,11, 10.00GJumalanpalvelusETFA
-OL,12, 11.00GRistinmies ja min{ - Jeesus
-OL,13,      GNasaretilaisen tarinaETBA
-OL,14, 12.00GOopperan ja baletin jouluETBA
-OL,15, 13.20GJoulukaupan mysteeritG(7)BA
-OL,16, 14.05GKaivopuiston kaunis ReginaG(7)ET
-OL,17,      C>358
-OL,18, 15.45GTulossa: Kaksi hauskaa vekkulia
-OL,19,      G(S)ET
-OL,20, 15.50GKarin suomalaisetETBA
-OL,21, 16.50GNovosti YleFA
+OL,4, 07.00GAnne ja Anders PohjolassaBA
+OL,5, 08.00GEl{m{ Norjan palveluksessaBA
+OL,6, 09.20GEgenlandin matkakohteetETBA
+OL,7, 09.30GRakkaudesta el{m{{nET
+OL,8, 10.00GJumalanpalvelusETBA
+OL,9, 11.15GRistinmies ja min{ - Jeesus
+OL,10,      GNasaretilaisen tarinaETBA
+OL,11, 12.15GTuhkimotarinoita: Mit{ kuuluu,
+OL,12,      GUlla?ETBA
+OL,13, 13.05GSininen laulu: Suomen taiteiden
+OL,14,      GtarinaET
+OL,15, 14.05GKeisarinnan hovineitoETFA
+OL,16, 15.00GHistoria: Stonehengen arvoitusBA
+OL,17, 16.00GRuotsin salaper{inen da VinciBA
+OL,18, 16.50GNovosti YleFA
+OL,19, 16.55GYle Uutiset viittomakielell{FA
+OL,20, 17.00GYle Uutiset 17.00ETFA
+OL,21, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 2/3
-OL,2,A]CTV1     C]A    Perjantai 25.12.
+OL,1,A]         C]                   A D 2/2
+OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{FA
-OL,5, 17.00GYle Uutiset 17.00ETFA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BA
-OL,7, 17.51GEgenlandin matkakohteetETBA
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.10GEdelfelt PariisissaETBA
-OL,10, 19.06GTaiderikosten tutkijatG(12)BA
-OL,11, 19.53GAnna laulu lahjaksi: Have
-OL,12,      GYourself a Merry Little Christmas
-OL,13, 20.00GLohen paluuETBA
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.45GPer ja Marie - Roxetten tarina
-OL,16,      G(S)BA
-OL,17, 21.35GSiskonpeti: Niina Sirkan
-OL,18,      GjoulutervehdysG(S)ET
-OL,19, 21.36GSiskonpeti: JoulustressiG(S)ET
-OL,20, 21.37GSiskonpeti: Jaanan jouluburnis
-OL,21,      G(S)ET
-OL,22, 21.40GKokkonen KokkosestaETBA
-OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315
-PN,31003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 3/3
-OL,2,A]CTV1     C]A    Perjantai 25.12.
-OL,3,Q#########^S############################
-OL,4, 20.45GPer ja Marie - Roxetten tarina
-OL,5,      G(S)BA
-OL,6, 21.35GSiskonpeti: Niina Sirkan
-OL,7,      GjoulutervehdysG(S)ET
-OL,8, 21.36GSiskonpeti: JoulustressiG(S)ET
-OL,9, 21.37GSiskonpeti: Jaanan jouluburnis
-OL,10,      G(S)ET
-OL,11, 21.40GKokkonen KokkosestaETBA
-OL,12, 22.40GSyvyyksien arvoitusBA
-OL,13, 23.10GTaru Sormusten herrasta:
-OL,14,      GMahtisormuksetG(12)BA
+OL,4, 18.00GYle Uutiset 18.00ETFA
+OL,5, 18.10GUrheiluruutuFA
+OL,6, 18.15GJuuret lumessaBA
+OL,7, 18.45GKarhun maaETBA
+OL,8, 19.42GAgatha Christie: Tommy & Tuppence
+OL,9,      G(12)FA
+OL,10, 20.29GYle Uutiset 20.30ETFA
+OL,11, 20.45GUrheiluruutuFA
+OL,12, 21.00GEl{m{ni Biisi & RSOETFA
+OL,13, 22.40GRoy GraceG(12)BA
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -79,4 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]C    TV-ohjelmien hakemisto s.C300
+OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315

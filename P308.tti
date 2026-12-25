@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30800
-SC,0000
+PN,30801
+SC,0001
 PS,8140
-OL,1,F]G        B]                   D   1/1
-OL,2,F]DSUB     B]DD   Torstai 24.12.
+CT,8,T
+OL,1,F]G        B]                   D D 1/2
+OL,2,F]DSUB     B]DD   Perjantai 25.12.
 OL,3,V#########^R############################
-OL,4,G19.00GBob's Burgers
-OL,5,G19.30GBob's Burgers
-OL,6,G20.00GAlone - yksin er{maassa
-OL,7,G21.00GElokuva: Die Hard - vain kuolleen
-OL,8,G     Gruumiini yli
-OL,9,G23.15GElokuva: Wallander: Jokeri
-OL,10,G00.55GSiskoni on noita
-OL,11,G01.40GSanansaattajat
-OL,12,G02.25GPit{{k| olla huolissaan?
-OL,13,G03.10GStadi vs. Lande
+OL,4,G06.00GMTV s{{kamera
+OL,5,G07.00GMonchhichi
+OL,6,G07.10GMuumilaakson tarinoita
+OL,7,G07.35GMuumilaakson tarinoita
+OL,8,G08.50GJulkkisten tietotoimisto
+OL,9,G09.15GThe Summit Australia
+OL,10,G10.30GEi saa nauraa
+OL,11,G10.55GEi saa nauraa
+OL,12,G11.20GKolmosvaihde
+OL,13,G11.50GSuurmestari
+OL,14,G12.40GPanttilainaamo
+OL,15,G13.05GLiikennepoliisit UK
+OL,16,G14.00GT{m{ on t{m{
+OL,17,G14.45GJulkkisten tietotoimisto
+OL,18,G15.10GOta rahat ja juokse
+OL,19,G16.00GMr. Bean
+OL,20,G16.30GLiikennepoliisit UK
+OL,21,G17.25GSuurmestari UK
+OL,22,G18.30GSuurmestari: Comeback
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,F]G        B]                   D D 2/2
+OL,2,F]DSUB     B]DD   Perjantai 25.12.
+OL,3,V#########^R############################
+OL,4,G17.25GSuurmestari UK
+OL,5,G18.30GSuurmestari: Comeback
+OL,6,G19.30GThe Floor Suomi: VIP
+OL,7,G21.00GElokuva: Die Hard - Koston enkeli
+OL,8,G23.10GElokuva: Pahat pojat
+OL,9,G01.20GSiskoni on noita
+OL,10,G02.05GPit{{k| olla huolissaan?
+OL,11,G02.50GStadi vs. Lande
+OL,12,G03.35GStadi vs. Lande
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,F]D    TV-ohjelmien hakemisto s.D300
