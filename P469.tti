@@ -5,23 +5,23 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/6
 OL,3,  Fpvm      klo rata
-OL,4,pe 25.12. 14:30 Um}ker (50)F     Toto75
+OL,4,pe 25.12. 14:32 Um}ker (50)F     Toto75
 OL,5,          13:48 Vincennes ( (79)
-OL,6,          13:48 Vincennes (47)
-OL,7,          13:00 Cagnes-Sur- (76)
-OL,8,          17:07 Wolvega (NL (77)
-OL,9,          17:45 Munich-Dagl (78)
-OL,10,          18:35 Orkla (67)F      Toto65
+OL,6,          17:07 Wolvega (NL (77)
+OL,7,          17:45 Munich-Dagl (78)
+OL,8,          18:45 Orkla (67)F      Toto65
+OL,9,          13:48 Vincennes (47)
+OL,10,          13:00 Cagnes-Sur- (76)
 OL,11,la 26.12. 13:00 Vermo (01)F      Toto75
 OL,12,          14:30 Solvalla (50)F   Toto75
-OL,13,          19:36 Bjerke (67)F     Toto65
-OL,14,          19:20 USA (58)
-OL,15,su 27.12. 13:07 Oulu (17)
-OL,16,          14:30 \rebro (50)F     Toto75
-OL,17,          18:50 Bergen (67)F     Toto65
-OL,18,ma 28.12. 18:07 Turku (05)
-OL,19,          19:40 Jarlsberg (68)F  Toto75
-OL,20,          13:20 Halmstad (55)B   Toto5
+OL,13,          14:23 Vincennes ( (79)
+OL,14,          14:23 Vincennes (47)
+OL,15,          12:53 Chantilly ( (76)
+OL,16,          17:42 Graignes (77)
+OL,17,          11:05 Mulheim (78)
+OL,18,          19:44 San Isidro (84)
+OL,19,          19:36 Bjerke (67)F     Toto65
+OL,20,          19:20 USA (58)
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -60,7 +60,7 @@ OL,3,F3.l{ht| T4-3       F4.l{ht| T4-4
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
 OL,6, G1 Glenkinchie Grue G1 Hey There Delila
-OL,7, G2 Giant Goldman*   G2 Somebody's Emoti
+OL,7, G2 Giant Goldman*   A2 Somebody's Emoti
 OL,8, G3 Macao de Busset* G3 Biondi Bishop*
 OL,9, G4 Van Gennip Sox*  G4 Federer Broline*
 OL,10, G5 Replika*         A5 Nilla Spiro*
@@ -85,7 +85,7 @@ OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 4/6
 OL,3,F7.l{ht| T5-1       F8.l{ht| T5-2
 OL,4, L{mminveriset       Kylm{veriset
 OL,5, Ryhm{ajo 1640 m     Tasoitusajo 2140 m
-OL,6, G1 Edima*           G1 Grim*
+OL,6, G1 Edima*           A1 Grim*
 OL,7, G2 Maybach W.F.*    G2 General Japp*
 OL,8, G3 S.G.Mistral*     G3 Faks Olle*
 OL,9, G4 Cool Trix*       G4 Eldar*
@@ -114,7 +114,7 @@ OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
 OL,6, G1 This Love*       G1 Kiwi Sisu*
 OL,7, G2 Adjacent Circuit G2 Full Speed Forwa
 OL,8, G3 Monir Southwind* G3 Conrads Palle*
-OL,9, G4 Gabor*           G4 Kalle Taxam*
+OL,9, A4 Gabor*           G4 Kalle Taxam*
 OL,10, G5 H{llebackens Nik G5 The Oak L.A.*
 OL,11, G6 Epicure U.S.*    G6 Arpi Broline*
 OL,12, G7 Dina Bay*        G7 Cester*

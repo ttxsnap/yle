@@ -1,57 +1,30 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Perjantai 25.12.
 OL,3,S##########^Q###########################
-OL,4, 10.20GEr{vaellus IslannissaBAC>359
-OL,5, 10.55GTiett|m{n taipaleen takana -
-OL,6,      GjoulutervehdysBAC>359
-OL,7, 11.00GRuoan pelastajatC>359
-OL,8, 12.00GKino: Ihmeellinen on el{m{G(7)
-OL,9,      C>359 &358
-OL,10, 14.15GBambiG(7)ETBAC>359 &358
-OL,11, 15.25GLa Promesa - Salaisuuksien
-OL,12,      Gkartano (12)G(7)BAC>359
-OL,13, 16.20GMakari - Sisilian murhamysteerit
-OL,14,      G(12)BAC>359
-OL,15, 17.16GEl{v{ arkisto: Talven viettoa
-OL,16,      GHelsingiss{ETBAC>359
-OL,17, 17.25GKorvatunturin joululomaBAC>359
-OL,18, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,19, 18.00GJoulun t{htitarinoitaG(S)BA
-OL,20, 19.00GEi myyt{v{n{C>360
-OL,21, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,4, 16.20GMakari - Sisilian murhamysteerit
+OL,5,      G(12)BAC>359
+OL,6, 17.16GEl{v{ arkisto: Talven viettoa
+OL,7,      GHelsingiss{ETBAC>359
+OL,8, 17.25GKorvatunturin joululomaBAC>359
+OL,9, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,10, 18.00GJoulun t{htitarinoitaG(S)BA
+OL,11, 19.00GEi myyt{v{n{C>360
+OL,12, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,13, 19.40GHemmalive jouluBAC>360
+OL,14, 20.00GMakari - Sisilian murhamysteerit
+OL,15,      G(12)BAC>360
+OL,16, 21.00GKino: Herrat pit{v{t
+OL,17,      Gvaaleaverik|ist{G(S)C>360 &358
+OL,18, 22.30GMarilyn Monroe ja supert{hden
+OL,19,      GsyntyBAC>360
+OL,20, 23.25GMuotihaasteETBAC>360
+OL,21, 23.52GMuotihaasteETBAC>360
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@uDDHqp
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Perjantai 25.12.
-OL,3,R##########^W###########################
-OL,4, 19.40GHemmalive jouluBAC>360
-OL,5, 20.00GMakari - Sisilian murhamysteerit
-OL,6,      G(12)BAC>360
-OL,7, 21.00GKino: Herrat pit{v{t
-OL,8,      Gvaaleaverik|ist{G(S)C>360 &358
-OL,9, 22.30GMarilyn Monroe ja supert{hden
-OL,10,      GsyntyBAC>360
-OL,11, 23.25GMuotihaasteETBAC>360
-OL,12, 23.52GMuotihaasteETBAC>360
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
-OL,26,@mDDHqp
+OL,24,
+OL,26,@lDDHqpvDDHqp
+FL,4FF,4FF,4FF,4FF,4FF,4FF

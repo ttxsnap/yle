@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         VOITTAJAVETO 1        G 1/3
-OL,2,FKertoimet 11.46, vaihto 321 E
+OL,2,FKertoimet 17.46, vaihto 345 E
 OL,3,BJ{{kiekon U20 MM 2027, pistep|rssin voi
 OL,4,K
-OL,5,G 1.36 Muu voittaja               2.71
-OL,6,G 2.10 Zhilkin Dima (CAN)         5.27
-OL,7,G 3.11 Desnoyers Caleb (CAN)      7.32
-OL,8,F 4. 7 Reschny Cole (CAN)         12.05
-OL,9,G 5.24 Nestrasil Vaclav (CZE)     18.63
-OL,10,G 6.22 Benak Adam (CZE)           22.91
-OL,11,G 7. 9 Cootes Braeden (CAN)       22.91
-OL,12,F 8.14 McKinney Cole (USA)        27.40
-OL,13,G 9.13 Cullen Wyatt (USA)         34.93
-OL,14,G10.12 Wyttenbach Ethan (USA)     45.07
-OL,15,G11. 2 Hemming Oscar              45.07
-OL,16,F12. 6 Santala Luca               46.57
-OL,17,G13. 4 Westerg}rd Max             53.74
-OL,18,G14.17 Genborg Eddie (SWE)        69.86
-OL,19,G15. 3 Suvanto Oliver             69.86
-OL,20,F16.18 Nilson Eric (SWE)          87.33
-OL,21,G17.19 Kranz Loke (SWE)           87.33
+OL,5,G 1.36 Muu voittaja               2.92
+OL,6,G 2.10 Zhilkin Dima (CAN)         5.56
+OL,7,G 3.11 Desnoyers Caleb (CAN)      7.86
+OL,8,F 4. 7 Reschny Cole (CAN)         11.92
+OL,9,G 5.12 Wyttenbach Ethan (USA)     17.46
+OL,10,G 6.24 Nestrasil Vaclav (CZE)     20.02
+OL,11,G 7.22 Benak Adam (CZE)           24.62
+OL,12,F 8. 9 Cootes Braeden (CAN)       24.62
+OL,13,G 9.14 McKinney Cole (USA)        26.81
+OL,14,G10.13 Cullen Wyatt (USA)         33.37
+OL,15,G11. 2 Hemming Oscar              48.44
+OL,16,F12. 4 Westerg}rd Max             48.44
+OL,17,G13. 3 Suvanto Oliver             50.05
+OL,18,G14. 6 Santala Luca               50.05
+OL,19,G15.17 Genborg Eddie (SWE)        75.08
+OL,20,F16.18 Nilson Eric (SWE)          93.85
+OL,21,G17.19 Kranz Loke (SWE)           93.85
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jdN]Ok
@@ -33,15 +33,15 @@ PS,8140
 CT,8,T
 OL,1,D]G         VOITTAJAVETO 1        G 2/3
 OL,2,K
-OL,3,G18.23 Kucharcik Matous Jan (CZE) 87.33
-OL,4,G19. 8 Lawrence Tynan (CAN)       139.72
-OL,5,F20.15 Sanderson Carter (USA)     279.44
-OL,6,G21.25 Neuenschwander Jonah (SUI) 279.44
-OL,7,G22. 5 Virtanen Jeremi            279.44
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,3,G18.23 Kucharcik Matous Jan (CZE) 93.85
+OL,4,G19.25 Neuenschwander Jonah (SUI) 150.16
+OL,5,F20. 8 Lawrence Tynan (CAN)       150.16
+OL,6,G21. 1 Vanhanen Matias            300.32
+OL,7,G22.15 Sanderson Carter (USA)     300.32
+OL,8,G23.16 Hurlbert J.B. (USA)        300.32
+OL,9,F24.20 Meijer Bosse (SWE)         300.32
+OL,10,G25.21 Stockselius Theo (SWE)     300.32
+OL,11,G26. 5 Virtanen Jeremi            300.32
 OL,12,K
 OL,13,K
 OL,14,K
@@ -59,19 +59,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         VOITTAJAVETO 5        G 3/3
-OL,2,FKertoimet 11.46, vaihto 1244 E
+OL,2,FKertoimet 17.46, vaihto 1514 E
 OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
-OL,5,G 1. 2 Kanada U20                 1.88
-OL,6,G 2. 1 Suomi U20                  4.92
-OL,7,G 3. 3 USA U20                    7.36
-OL,8,F 4. 4 Ruotsi U20                 8.52
-OL,9,G 5. 5 Tshekki U20                8.73
-OL,10,G 6. 6 Sveitsi U20                43.31
-OL,11,G 7. 7 Slovakia U20               154.66
-OL,12,F 8. 9 Latvia U20                 154.66
-OL,13,G 9.10 Norja U20                  216.53
-OL,14,G10. 8 Saksa U20                  216.53
+OL,5,G 1. 2 Kanada U20                 1.59
+OL,6,G 2. 1 Suomi U20                  5.78
+OL,7,G 3. 3 USA U20                    8.67
+OL,8,F 4. 4 Ruotsi U20                 10.21
+OL,9,G 5. 5 Tshekki U20                10.63
+OL,10,G 6. 6 Sveitsi U20                48.80
+OL,11,G 7. 7 Slovakia U20               188.22
+OL,12,F 8. 9 Latvia U20                 188.22
+OL,13,G 9.10 Norja U20                  263.51
+OL,14,G10. 8 Saksa U20                  263.51
 OL,15,K
 OL,16,K
 OL,17,K

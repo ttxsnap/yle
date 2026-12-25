@@ -1,48 +1,20 @@
 DE,Yle TV1 HD
-PN,30801
-SC,0001
+PN,30800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 1/2
+OL,1,F]G        B]                   D   1/1
 OL,2,F]DSUB     B]DD   Perjantai 25.12.
 OL,3,V#########^R############################
-OL,4,G10.30GEi saa nauraa
-OL,5,G10.55GEi saa nauraa
-OL,6,G11.20GKolmosvaihde
-OL,7,G11.50GSuurmestari
-OL,8,G12.40GPanttilainaamo
-OL,9,G13.05GLiikennepoliisit UK
-OL,10,G14.00GT{m{ on t{m{
-OL,11,G14.45GJulkkisten tietotoimisto
-OL,12,G15.10GOta rahat ja juokse
-OL,13,G16.00GMr. Bean
-OL,14,G16.30GLiikennepoliisit UK
-OL,15,G17.25GSuurmestari UK
-OL,16,G18.30GSuurmestari: Comeback
-OL,17,G19.30GThe Floor Suomi: VIP
-OL,18,G21.00GElokuva: Die Hard - Koston enkeli
-OL,19,G23.10GElokuva: Pahat pojat
-OL,20,G01.20GSiskoni on noita
-OL,21,G02.05GPit{{k| olla huolissaan?
-OL,22,G02.50GStadi vs. Lande
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 2/2
-OL,2,F]DSUB     B]DD   Perjantai 25.12.
-OL,3,V#########^R############################
-OL,4,G17.25GSuurmestari UK
-OL,5,G18.30GSuurmestari: Comeback
-OL,6,G19.30GThe Floor Suomi: VIP
-OL,7,G21.00GElokuva: Die Hard - Koston enkeli
-OL,8,G23.10GElokuva: Pahat pojat
-OL,9,G01.20GSiskoni on noita
-OL,10,G02.05GPit{{k| olla huolissaan?
-OL,11,G02.50GStadi vs. Lande
-OL,12,G03.35GStadi vs. Lande
-OL,13,K
+OL,4,G16.30GLiikennepoliisit UK
+OL,5,G17.25GSuurmestari UK
+OL,6,G18.30GSuurmestari: Comeback
+OL,7,G19.30GThe Floor Suomi: VIP
+OL,8,G21.00GElokuva: Die Hard - Koston enkeli
+OL,9,G23.10GElokuva: Pahat pojat
+OL,10,G01.20GSiskoni on noita
+OL,11,G02.05GPit{{k| olla huolissaan?
+OL,12,G02.50GStadi vs. Lande
+OL,13,G03.35GStadi vs. Lande
 OL,14,K
 OL,15,K
 OL,16,K
@@ -52,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,F]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

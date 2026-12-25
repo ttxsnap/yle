@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Perjantai 25.12.
 OL,3,T#########^W############################
-OL,4, 10.00GPrinsessa PikkiriikkiG(S)ETBA
-OL,5,      C>353 &358
-OL,6, 11.15GMe RosvolatG(7)ETC>353 &358
-OL,7, 12.40GKiljuset!G(S)ETC>353 &358
-OL,8, 14.05GV{{peli K|rmy ja Marsalkan sauva
-OL,9,      G(S)ETC>353
-OL,10, 14.34GV{{peli K|rmy ja Marsalkan sauva
-OL,11,      G(S)ETC>353
-OL,12, 15.02GV{{peli K|rmy ja Marsalkan sauva
-OL,13,      G(S)ETC>353
-OL,14, 15.31GV{{peli K|rmy ja Marsalkan sauva
-OL,15,      G(S)ETC>353
-OL,16, 16.01GV{{peli K|rmy ja Marsalkan sauva
-OL,17,      G(S)ETC>353
-OL,18, 16.30GV{{peli K|rmy ja Marsalkan sauva
-OL,19,      G(S)ETC>353
-OL,20, 17.00GPikku KakkonenETBA
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Perjantai 25.12.
-OL,3,T#########^W############################
-OL,4, 18.00GLumikki ja seitsem{n k{{pi|t{G(7)
-OL,5,      ETBAC>354 &358
-OL,6, 19.20GAnna laulu lahjaksi: AvaruusET
-OL,7,      C>354
-OL,8, 19.25GDavid Attenborough ja valtameret
-OL,9,      FAC>354
-OL,10, 20.45GToive-elokuva: Rare ExportsG(12)
-OL,11,      ETC>354 &358
-OL,12, 22.05GGroovymeisseli: Groovymeisseli:
-OL,13,      GOikea joulu - The Right Christmas
-OL,14,      ETBAC>354
-OL,15, 23.30GBlockfest 2026: AresETC>354
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4, 16.30GV{{peli K|rmy ja Marsalkan sauva
+OL,5,      G(S)ETC>353
+OL,6, 17.00GPikku KakkonenETBA
+OL,7, 18.00GLumikki ja seitsem{n k{{pi|t{G(7)
+OL,8,      ETBAC>354 &358
+OL,9, 19.20GAnna laulu lahjaksi: AvaruusET
+OL,10,      C>354
+OL,11, 19.25GDavid Attenborough ja valtameret
+OL,12,      FAC>354
+OL,13, 20.45GToive-elokuva: Rare ExportsG(12)
+OL,14,      ETC>354 &358
+OL,15, 22.05GGroovymeisseli: Groovymeisseli:
+OL,16,      GOikea joulu - The Right Christmas
+OL,17,      ETBAC>354
+OL,18, 23.30GBlockfest 2026: AresETC>354
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

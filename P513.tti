@@ -3,7 +3,61 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 1/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 1/5
+OL,2,K
+OL,3,BVaaratiedote Keski-Suomeen ja Pohjois-
+OL,4,BPohjanmaalle
+OL,5,GPuolustusvoimat suorittaa 23.12.2026
+OL,6,GPyh{j{rvelle Havukkam{en alueelle
+OL,7,Gpudotetun ohjuksen raivaamisen
+OL,8,G25.12.2026 illan kuluessa. Poliisi
+OL,9,Gerist{{ alueen yhdess{ Puolustusvoimien
+OL,10,Gkanssa. Eristetyn alueen sis{puolelle
+OL,11,Gei saa menn{. Alueella on my|s
+OL,12,Glentokielto. Kohde on syrj{isell{
+OL,13,Galueella, eik{ raivaamisesta muodostu
+OL,14,Gvaaraa sivullisille. Raivaaminen
+OL,15,Gtoteutetaan r{j{ytt{m{ll{, joten
+OL,16,Galueelta voi kuulua kovaa {{nt{. Kun
+OL,17,Gtilanne on ohi, annetaan asiasta uusi
+OL,18,Gtiedote.
+OL,19,FOulun poliisilaitos
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
+OL,2,K
+OL,3,BPyh{j{rvell{ ammuttiin alas ven{l{inen
+OL,4,Bristeilyohjus
+OL,5,GKyseess{ oli ensimm{inen kerta rauhan
+OL,6,Gaikana, kun Suomi on tuhonnut ohjuksen
+OL,7,Gmaaper{ll{{n.
+OL,8,FPyh{j{rvell{ Pohjois-Pohjanmaalla alas
+OL,9,Fammuttu kohde oli eritt{in
+OL,10,Ftodenn{k|isesti ven{l{inen
+OL,11,Fristeilyohjus. Siin{ oli
+OL,12,Fr{j{hdysainetta.
+OL,13,GAsiasta kertoi tasavallan presidentti
+OL,14,GAlexander Stubb tiedotustilaisuudessa
+OL,15,Gperjantaina.
+OL,16,FStubbin mukaan ei ole perusteita
+OL,17,Folettaa, ett{ ohjus olisi laukaistu
+OL,18,Ftahallaan Suomeen. Tapahtuma oli
+OL,19,Fkuitenkin {{rimm{isen vakava ja
+OL,20,Fpoikkeuksellinen, h{n sanoo.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 3/5
 OL,2,K
 OL,3,BKreml: Suomessa alas ammuttu kohde voi
 OL,4,Bolla per{isin mist{ vain
@@ -26,11 +80,11 @@ OL,20,Gukrainalaisia ja niiden
 OL,21,Glaskeutumispaikkaa on vaikea ennustaa.
 OL,22,K
 OL,23,K
-PN,51302
-SC,0002
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 2/5
+OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 4/5
 OL,2,K
 OL,3,BRaahessa ep{ilty ry|st| - nainen yritti
 OL,4,Bpurra kauppiasta
@@ -54,11 +108,11 @@ OL,21,Fyritt{nyt purra tilanteessa, mutta
 OL,22,Fkauppias oli onnistunut v{ist{m{{n.
 OL,23,K
 OL,26,@kdLYOh
-PN,51303
-SC,0003
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 3/5
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BYlen chatissa keskusteltiin
 OL,4,Basiantuntijoiden kanssa ahdistuksesta
@@ -80,59 +134,4 @@ OL,19,Falas ep{ilty drooni tai ohjus.
 OL,20,GMist{ l|yt{{ lohtua toivottomuuteen ja
 OL,21,Ghelpotusta ahdistukseen?
 OL,22,K
-OL,23,K
-PN,51304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BMikko Toivanen, 80, asuu putoamispaikan
-OL,4,Bnaapurissa: "En ole aiemmin n{in kovaa
-OL,5,Bpaukkua kuullut"
-OL,6,GPamahduksia kuului Mikko Toivasen
-OL,7,Gmukaan kaksi ja toinen niist{ oli
-OL,8,Gtodella kova.
-OL,9,FPuolustusvoimien Hornet-h{vitt{j{ ampui
-OL,10,Fkeskiviikkona p{iv{ll{ alas
-OL,11,Ftodenn{k|isen droonin tai ohjuksen.
-OL,12,GTapahtumapaikka sijaitsee Pyh{j{rvell{
-OL,13,G20 kilometri{ Pihtiputaalta koilliseen.
-OL,14,FPyh{j{rven Peningintiell{ asuva 80-
-OL,15,Fvuotias Mikko Toivanen oli p{iv{ll{
-OL,16,Fkotonaan juomassa kahvia, kun h{n
-OL,17,Fhavahtui ep{tavallisen koviin {{niin.
-OL,18,GH{n arvioi, ett{ Ilmavoimien alasampuma
-OL,19,Gkohde sijaitsee ehk{ kilometrin p{{ss{
-OL,20,Gh{nen kotoaan.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldFMO]mDHPO]
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BH{vitt{j{ ampui alas ep{illyn droonin
-OL,4,BPohjois-Pohjanmaalla
-OL,5,GRajavartiolaitos on aloittanut
-OL,6,Gesitutkinnan ep{illyst{
-OL,7,Galueloukkauksesta.
-OL,8,FT{m{n artikkelin p{ivitt{minen on
-OL,9,Fp{{ttynyt. Seuraamme asiaa t{ss{
-OL,10,Fartikkelissa.
-OL,11,GH{vitt{j{ ampui alas Suomen ilmatilaan
-OL,12,Gsaapuneen todenn{k|isen droonin
-OL,13,GPohjois-Pohjanmaalla Pyh{j{rvell{
-OL,14,GHavukkam{en alueella noin 20 kilometri{
-OL,15,GPihtiputaasta koilliseen. Pihtipudas
-OL,16,Gsijaitsee Keski-Suomen puolella.
-OL,17,FRajavartiolaitos kertoo aloittaneensa
-OL,18,Fesitutkinnan ep{illyst{
-OL,19,Falueloukkauksesta. Rajavartiolaitos
-OL,20,Fkertoo viestipalvelu X:ss{ olleensa
-OL,21,Fyhteydess{ my|s Ven{j{n
-OL,22,Frajavartiopalveluun.
 OL,23,K

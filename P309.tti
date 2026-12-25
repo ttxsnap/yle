@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,30901
-SC,0001
+PN,30900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 1/2
+OL,1,B]D        G]                   D   1/1
 OL,2,B]DJIM     G]D    Perjantai 25.12.
 OL,3,R#########^W############################
-OL,4,G10.05GAlaskan j{{lentokentt{
-OL,5,G11.00GKapen keitti|kaappaus
-OL,6,G11.50GSavotta
-OL,7,G12.45GAustralian rajalla
-OL,8,G13.10GFarmi Suomi
-OL,9,G14.40GFarmi Suomi
-OL,10,G16.00GSuomen huutokauppakeisarin joulu
-OL,11,G16.50GSami Kieksi - Digihuijaukset
-OL,12,G17.40GSami Kieksi - Digihuijaukset
-OL,13,G18.40GRaskasta Joulua 2024
-OL,14,G20.20GRaskasta Joulua 2026
-OL,15,G22.05GTulossa: Poliisit 24/7
-OL,16,G22.10GTubettavat konemiehet
-OL,17,G22.30GTubettavat konemiehet
-OL,18,G22.55GTubettavat konemiehet
-OL,19,G23.20GTubettavat konemiehet
-OL,20,G23.40GTubettavat konemiehet
-OL,21,G00.05GTubettavat konemiehet
-OL,22,G00.30GBurgerimiehet kes{lomalla
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 2/2
-OL,2,B]DJIM     G]D    Perjantai 25.12.
-OL,3,R#########^W############################
-OL,4,G22.10GTubettavat konemiehet
-OL,5,G22.30GTubettavat konemiehet
-OL,6,G22.55GTubettavat konemiehet
-OL,7,G23.20GTubettavat konemiehet
-OL,8,G23.40GTubettavat konemiehet
-OL,9,G00.05GTubettavat konemiehet
-OL,10,G00.30GBurgerimiehet kes{lomalla
-OL,11,G01.25GSuomen tulli (S)
-OL,12,G01.55GSuomen tulli (S)
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4,G16.50GSami Kieksi - Digihuijaukset
+OL,5,G17.40GSami Kieksi - Digihuijaukset
+OL,6,G18.40GRaskasta Joulua 2024
+OL,7,G20.20GRaskasta Joulua 2026
+OL,8,G22.05GTulossa: Poliisit 24/7
+OL,9,G22.10GTubettavat konemiehet
+OL,10,G22.30GTubettavat konemiehet
+OL,11,G22.55GTubettavat konemiehet
+OL,12,G23.20GTubettavat konemiehet
+OL,13,G23.40GTubettavat konemiehet
+OL,14,G00.05GTubettavat konemiehet
+OL,15,G00.30GBurgerimiehet kes{lomalla
+OL,16,G01.25GSuomen tulli (S)
+OL,17,G01.55GSuomen tulli (S)
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

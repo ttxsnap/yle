@@ -3,16 +3,16 @@ PN,76201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 1/7
+OL,1,FSH ` IG                          G 1/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
 OL,6,GVarningar f|r havsomr}den
 OL,7,K
 OL,8,FVarning f|r h}rd vind:G
 OL,9,GBottniska viken: Sydlig till sydv{stlig
-OL,10,Gvind fr}n och med middagen 15 m/s.
+OL,10,Gvind 15 m/s.
 OL,11,K
 OL,12,GV{derrapporten f|r de kommande 24
 OL,13,Gtimmarna
@@ -30,161 +30,188 @@ PN,76202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 2/7
+OL,1,FSH ` IG                          G 2/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydostlig vind 2-6 m/s.
-OL,7,GFr}n och med eftermiddagen sydv{stlig
-OL,8,Gvind som tilltar sm}ningom, senare
-OL,9,Gunder kv{llen 7-11 m/s. I natt lokalt
-OL,10,Gduggregn, som f|rvandlas till regn,
-OL,11,Gmest god sikt.
+OL,6,GSydv{stlig vind som tilltar sm}ningom,
+OL,7,Gf|rst 3-5 m/s, fr}n och med natten 7-11
+OL,8,Gm/s. God sikt.
+OL,9,K
+OL,10,FV{stra Finska viken:G
+OL,11,K
 OL,12,K
-OL,13,FV{stra Finska viken:G
-OL,14,K
-OL,15,K
-OL,16,GSydlig till sydv{stlig vind som tilltar
-OL,17,Gsm}ningom, f|rst 4-6 m/s, fr}n och med
-OL,18,Gnatten sydv{stlig vind 9-13 m/s. God
-OL,19,Gsikt.
-OL,20,K
-OL,21,F\stra delen av Norra \stersj|n:G
-OL,22,K
+OL,13,GSydlig till sydv{stlig vind som tilltar
+OL,14,Gsm}ningom, f|rst 4-7 m/s, fr}n och med
+OL,15,Gnatten 9-12 m/s. God sikt.
+OL,16,K
+OL,17,F\stra delen av Norra \stersj|n:G
+OL,18,K
+OL,19,K
+OL,20,GSydv{stlig vind som tilltar, f|rst 6-8
+OL,21,Gm/s, fr}n och med natten 9-14 m/s. God
+OL,22,Gsikt.
 OL,23,K
 PN,76203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 3/7
+OL,1,FSH ` IG                          G 3/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydv{stlig vind som tilltar
-OL,7,Gsm}ningom, f|rst 4-6 m/s, fr}n och med
-OL,8,Gkv{llen 10-14 m/s. God sikt.
-OL,9,K
-OL,10,FV{stra delen av Norra \stersj|n:G
-OL,11,K
-OL,12,K
-OL,13,GSydlig till sydv{stlig vind som tilltar
-OL,14,Gsm}ningom, f|rst 2-5 m/s, fr}n och med
-OL,15,Gkv{llen 9-14 m/s. God sikt.
+OL,6,FV{stra delen av Norra \stersj|n:G
+OL,7,K
+OL,8,K
+OL,9,GSydv{stlig vind som tilltar, f|rst 6-8
+OL,10,Gm/s, p} kv{llen 9-14 m/s. Fr}n och med
+OL,11,Gnatten vind som avtar sm}ningom, p}
+OL,12,Gmorgonen 6-11 m/s. God sikt.
+OL,13,K
+OL,14,F]lands hav:G
+OL,15,K
 OL,16,K
-OL,17,F]lands hav:G
+OL,17,GSydlig till sydv{stlig vind 6-11 m/s,
+OL,18,Gupp till 13 m/s. Fr}n och med natten
+OL,19,Gvind som avtar, p} efternatten 5-9 m/s.
+OL,20,GF|rst lokalt regn. P} l|rdag morgon och
+OL,21,Gf|rmiddag lokalt dimma, annars god
+OL,22,Gsikt.
+OL,23,K
+PN,76204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,FSH ` IG                          G 4/8
+OL,2,F] Q~4 D Meteorologiska Institutet
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
+OL,4,Q  "##
+OL,5,K
+OL,6,FSk{rg}rdshavet:G
+OL,7,K
+OL,8,K
+OL,9,GSydv{stlig vind som tilltar, f|rst 4-8
+OL,10,Gm/s, p} kv{llen 7-12 m/s, upp till 14
+OL,11,Gm/s. Fr}n och med natten vind som avtar
+OL,12,Gsm}ningom, p} morgonen 4-8 m/s. Fr}n
+OL,13,Goch med eftermiddagen vind som tilltar
+OL,14,G5-10 m/s, upp till 12 m/s. God sikt.
+OL,15,K
+OL,16,FS|dra Bottenhavet:G
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,76204
-SC,0004
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 4/7
-OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
-OL,4,Q  "##
-OL,5,K
-OL,6,GSydlig till sydv{stlig vind som tilltar
-OL,7,Gsm}ningom, f|rst 3-7 m/s, p} kv{llen 7-
-OL,8,G12 m/s. Fr}n och med natten vind som
-OL,9,Gavtar, p} efternatten 5-9 m/s. God
-OL,10,Gsikt.
-OL,11,K
-OL,12,FSk{rg}rdshavet:G
-OL,13,K
-OL,14,K
-OL,15,GSydlig till sydv{stlig vind som tilltar
-OL,16,Gsm}ningom, f|rst 2-6 m/s, p}
-OL,17,Gefternatten sydv{stlig vind 8-13 m/s.
-OL,18,GP} efternatten vind som avtar 4-8 m/s.
-OL,19,GGod sikt.
-OL,20,K
-OL,21,FS|dra Bottenhavet:G
-OL,22,K
-OL,23,K
 PN,76205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 5/7
+OL,1,FSH ` IG                          G 5/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydv{stlig vind som
-OL,7,Gtilltar, f|rst 6-10 m/s, p} kv{llen 11-
-OL,8,G14 m/s. Fr}n och med natten vind som
-OL,9,Gavtar sm}ningom, p} efternatten 6-10
-OL,10,Gm/s. Lokalt regn, annars god sikt.
-OL,11,K
-OL,12,FNorra Bottenhavet:G
+OL,6,GSydlig till sydv{stlig vind 10-14 m/s.
+OL,7,GFr}n och med kv{llen vind som avtar
+OL,8,Gsm}ningom, p} efternatten 6-11 m/s.
+OL,9,GF|rst lokalt regn, som f|rvandlas till
+OL,10,Gduggregn. P} l|rdag f|rmiddag lokalt
+OL,11,Gdimma. P} eftermiddagen lokalt regn,
+OL,12,Gannars god sikt.
 OL,13,K
-OL,14,K
-OL,15,GSydlig till sydv{stlig vind som
-OL,16,Gtilltar, f|rst 7-11 m/s, p}
-OL,17,Geftermiddagen 11-15 m/s. Fr}n och med
-OL,18,Gkv{llen vind som avtar sm}ningom,
-OL,19,Gsenare under kv{llen sydv{stlig vind 6-
-OL,20,G11 m/s. God sikt.
-OL,21,K
-OL,22,FKvarken:G
+OL,14,FNorra Bottenhavet:G
+OL,15,K
+OL,16,K
+OL,17,GSydv{stlig vind som avtar sm}ningom,
+OL,18,Gf|rst 12-14 m/s, fr}n och med natten 6-
+OL,19,G11 m/s. F|rst lokalt regn. P} l|rdag
+OL,20,Geftermiddag lokalt dimma, annars god
+OL,21,Gsikt.
+OL,22,K
 OL,23,K
 PN,76206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 6/7
+OL,1,FSH ` IG                          G 6/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
-OL,6,GSydlig till sydv{stlig vind som tilltar
-OL,7,Gsm}ningom, f|rst 5-8 m/s, p}
-OL,8,Gf|rmiddagen 8-13 m/s, p} eftermiddagen
-OL,9,Gupp till 15 m/s. Fr}n och med kv{llen
-OL,10,Gvind som avtar, senare under kv{llen 5-
-OL,11,G9 m/s. F|rst lokalt regn, annars god
-OL,12,Gsikt.
-OL,13,K
-OL,14,FS|dra Bottenviken:G
-OL,15,K
+OL,6,FKvarken:G
+OL,7,K
+OL,8,K
+OL,9,GSydlig till sydv{stlig vind som avtar
+OL,10,Gsm}ningom, f|rst 9-14 m/s, fr}n och med
+OL,11,Gnatten 6-11 m/s. F|rst lokalt regn, som
+OL,12,Gf|rvandlas till duggregn. P} l|rdag
+OL,13,Gmorgon lokalt dimma, annars god sikt.
+OL,14,K
+OL,15,FS|dra Bottenviken:G
 OL,16,K
-OL,17,GSydlig till sydv{stlig vind som tilltar
-OL,18,Gsm}ningom, f|rst 5-9 m/s, p}
-OL,19,Geftermiddagen 11-16 m/s. Fr}n och med
-OL,20,Gkv{llen vind som avtar, senare under
-OL,21,Gkv{llen 7-12 m/s. P} l|rdag efternatt
-OL,22,Glokalt dimma.
-OL,23,K
+OL,17,K
+OL,18,GSydlig till sydv{stlig vind som avtar,
+OL,19,Gf|rst 11-15 m/s, fr}n och med
+OL,20,Gefternatten 7-12 m/s. F|rst lokalt
+OL,21,Gregn, som f|rvandlas till duggregn. P}
+OL,22,Gl|rdag morgon lokalt dimma, annars god
+OL,23,Gsikt.
 PN,76207
 SC,0007
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 7/7
+OL,1,FSH ` IG                          G 7/8
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 25.12. kl. 7
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
 OL,4,Q  "##
 OL,5,K
 OL,6,FNorra Bottenviken:G
 OL,7,K
 OL,8,K
-OL,9,GSydlig till sydv{stlig vind som tilltar
-OL,10,Gsm}ningom, f|rst 5-7 m/s, p}
-OL,11,Geftermiddagen 12-17 m/s. Fr}n och med
-OL,12,Gkv{llen vind som avtar, p} efternatten
-OL,13,G6-11 m/s. God sikt.
+OL,9,GSydlig till sydv{stlig vind 11-16 m/s.
+OL,10,GFr}n och med kv{llen vind som avtar, p}
+OL,11,Gefternatten 6-11 m/s. Fr}n och med
+OL,12,Gmorgonen vind som tilltar, p}
+OL,13,Geftermiddagen 9-13 m/s. F|rst lokalt
+OL,14,Gregn eller sn|blandat regn. D}lig sikt.
+OL,15,K
+OL,16,FSaimen:G
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,76208
+SC,0008
+PS,8140
+CT,8,T
+OL,1,FSH ` IG                          G 8/8
+OL,2,F] Q~4 D Meteorologiska Institutet
+OL,3,D] W5 G Sj|v{dret 25.12. kl. 15
+OL,4,Q  "##
+OL,5,K
+OL,6,GSydlig vind 3-7 m/s. Fr}n och med
+OL,7,Gmorgonen sydlig till sydv{stlig vind.
+OL,8,GF|rst lokalt svag sn|fall eller
+OL,9,Gduggregn. P} kv{llen dimma. Fr}n och
+OL,10,Gmed midnatt lokalt regn, annars god
+OL,11,Gsikt.
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,FSaimen:G
+OL,15,K
 OL,16,K
 OL,17,K
-OL,18,GSydlig vind som tilltar, f|rst 1-3 m/s,
-OL,19,Gp} efternatten 4-7 m/s. P} f|rmiddagen
-OL,20,Gdimma. P} eftermiddagen lokalt svag
-OL,21,Gregn eller sn|fall. P} kv{llen dimma. I
-OL,22,Gnatt lokalt regn eller sn|blandat regn,
-OL,23,Gannars god sikt.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

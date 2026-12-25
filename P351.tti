@@ -1,90 +1,9 @@
 DE,Yle TV1 HD
 PN,35101
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 11.00 Ristinmies ja min{ - Jeesus
-OL,5,BNasaretilaisen tarinaET
-OL,6,G1/3. Ensimm{isess{ osassa perehdyt{{n
-OL,7,Gvarhaiseen juutalaisuuteen ja Jeesusta
-OL,8,Gedelt{v{{n aikaan. Jeesuksen sanoma on
-OL,9,Gmahdollista ymm{rt{{ ainoastaan
-OL,10,Ghistoriallisesta taustasta k{sin.
-OL,11,A---------------------------------------
-OL,12,BKlo 12.12 Kuinka nainen sai housutET
-OL,13,GSorvin {{ress{. "Yhten{ p{iv{n{ me vaan
-OL,14,Gp{{tettiin laittaa housut, tuli mit{
-OL,15,Gtuli." Naisten ty|ss{k{ynti yleistyi
-OL,16,Gsodan j{lkeen, mutta hame oli hankala
-OL,17,Gja vaarallinenkin ty|asu. (2012)(U)
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.25 Oopperan ja baletin jouluET
-OL,5,GKoko perheen joulukonsertissa kuullaan
-OL,6,Grakastetuimpia joululauluja ymp{ri
-OL,7,Gmaailmaa, jammaillaan jazz-b{ndin
-OL,8,Gtahdissa, bailataan diskopallon
-OL,9,Gloisteessa ja herkistyt{{n t{htitaivaan
-OL,10,Galla. Solistina valovoimainen Diandra.
-OL,11,A---------------------------------------
-OL,12,BKlo 14.45 Kaivopuiston kaunis Regina
-OL,13,A(7)ET
-OL,14,G1850-luvun Helsinkiin sijoittuva
-OL,15,Gromanttinen kertomus
-OL,16,Gkalastajantytt{rest{, joka rakastuu
-OL,17,Gnuoreen upseeriin. O: Toivo S{rkk{. N:
-OL,18,GRegina Linnanheimo, Tauno Palo, Ester
-OL,19,GToivonen, Siiri Angerkoski. T: SF
-OL,20,G(1941) (Mv) (U)
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.25 Tulossa: Kaksi hauskaa
-OL,5,BvekkuliaB(S)ET
-OL,6,GKotimaisen elokuvan Kaksi hauskaa
-OL,7,Gvekkulia elokuvateattereissa esitetty
-OL,8,Gennakkomainos.
-OL,9,A---------------------------------------
-OL,10,BKlo 16.30 El{v{ arkisto: Saunasta sisua
-OL,11,ET
-OL,12,GSaunominen on suomalaiselle sek{
-OL,13,Gtaidetta ett{ tiedett{. Kun maassa on
-OL,14,Gl{hes kaksi miljoonaa saunaa, erilaisia
-OL,15,Gh|yryhuoneita riitt{{ joka l{ht||n.
-OL,16,G(1957) (U)
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35104
-SC,0004
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.10 Joulukaupan mysteeritA(7)
@@ -107,11 +26,41 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35105
-SC,0005
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35102
+SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.15 Johan on VenninenET
+OL,5,GJohan Venninen on liki 90-vuotias ja
+OL,6,Gt{ysin sokea. H{n r{j{ytt{{ luolaa ja
+OL,7,Grakentaa puutarhaa korkealle kalliolle,
+OL,8,Gel{{ yksin m|kiss{{n ja sy| ruohoa.
+OL,9,GToimittaja Matti Kaukinen. (1997) (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 17.10 Joulukaupan mysteeritA(7)
+OL,12,GKausi 1, 5/6. Saiturin kuolema 1/2.
+OL,13,GKaupungin saiturin murha johdattaa
+OL,14,GEmilyn ja muut kauppiaat uhrin
+OL,15,Gj{rjest{m{{n joululaulu-teemaiseen
+OL,16,Gaarteenmets{stykseen. Emily yritt{{
+OL,17,Gpit{{ Samin et{{ll{.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.51 Egenlandin matkakohteetET

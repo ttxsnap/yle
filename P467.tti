@@ -1,27 +1,310 @@
 DE,Yle TV1 HD
-PN,46700
+PN,46701
 SC,0000
 PS,8140
-OL,1,D]GUM]KER (50)          TILANNE 11:51:40
-OL,2,D]GL[HT\ 9
-OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
-OL,4, B5-13 G10,1  B6-15  G52,0  B4-14 G120,8
-OL,5, B5- 6 G13,4  B1- 6  G52,3  B4- 6 G128,7
-OL,6, B3- 5 G13,9 B11-12  G59,9  B1- 2 G131,1
-OL,7, B5-14 G16,5  B1-13  G60,1  B5-10 G134,3
-OL,8,B13-14 G19,1 B12-15  G63,0  B1- 8 G142,9
-OL,9, B1- 5 G20,4 B12-14  G63,3  B6-11 G147,9
-OL,10, B6-13 G24,0  B3- 4  G64,1  B5- 9 G149,3
-OL,11, B5-15 G29,9  B3- 6  G67,6  B8-13 G156,4
-OL,12,B13-15 G30,5  B3-12  G70,0  B6- 8 G158,8
-OL,13, B3-14 G35,5  B3-11  G74,8  B3- 9 G175,0
-OL,14, B5-12 G38,5  B3-15  G80,5  B3- 7 G185,7
-OL,15, B6-14 G39,7 B10-14  G85,0  B1-11 G192,5
-OL,16,B14-15 G40,1  B5-11  G89,6  B6-12 G201,5
-OL,17, B3-13 G42,0  B2- 5  G94,9  B2-11 G203,4
-OL,18, B4- 5 G42,0 B11-14  G95,2  B2- 3 G205,8
-OL,19,B12-13 G48,5  B5- 8  G99,1  B2- 6 G207,3
-OL,20, B1- 3 G50,5  B3-10 G104,8  B7-14 G226,7
-OL,21, B1-14 G50,9  B1-15 G115,8  B1- 9 G231,2
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:46:42
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF8GMIN
+OL,3,K
+OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
+OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
+OL,6, B1     G42,4       F0      6,7  -   6,7
+OL,7, B2      G8,9       F0      2,3  -   2,3
+OL,8, B3     G12,7       F0      2,9  -   2,9
+OL,9, B4      G4,3       F0      1,9  -   1,9
+OL,10, B5     G22,0       F0      4,3  -   4,3
+OL,11, B6      G5,2       F0      1,8  -   1,8
+OL,12, B7     G24,6       F0      5,7  -   5,7
+OL,13, B8        G-       F-        -        -
+OL,14, B9      G3,3       F0      1,5  -   1,5
+OL,15,B10      G6,2       F0      1,9  -   1,9
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
-OL,23,D]G        VAIHTO     1 528 e
+OL,23, Voittaja:   32 089e    FSija:   32 089e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46702
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:47:42
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF7GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B9-10  G7,5  B5- 6  G58,4
+OL,5, B4- 9  G8,4  B5-10  G61,2
+OL,6, B6- 9 G10,4  B7- 9  G64,2
+OL,7, B4- 6 G11,5  B1- 9  G67,4
+OL,8, B4-10 G14,7  B2- 5  G68,8
+OL,9, B2- 9 G15,6  B4- 7  G89,1
+OL,10, B2- 4 G16,4  B1- 6  G90,6
+OL,11, B6-10 G16,9  B1- 4  G97,9
+OL,12, B2- 6 G19,5  B6- 7 G120,2
+OL,13, B3- 9 G22,8  B7-10 G122,2
+OL,14, B2-10 G26,7  B1-10 G122,7
+OL,15, B3- 4 G28,0  B1- 3 G135,4
+OL,16, B2- 3 G35,5  B1- 2 G136,8
+OL,17, B3- 6 G35,6  B2- 7 G161,2
+OL,18, B5- 9 G37,9  B3- 7 G175,2
+OL,19, B3-10 G38,7  B1- 5 G181,7
+OL,20, B4- 5 G43,9  B5- 7 G231,5
+OL,21, B3- 5 G55,5  B1- 7 G334,0
+OL,22,K
+OL,23,D]G        VAIHTO    36 598 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46703
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]MGUM]KER (50)             L[HT\  6
+OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
+OL,4,D]G                  KERROIN    KERROIN
+OL,5,   BM1 D- -  G 1        5,61       2,05
+OL,7,   BM2 D- -  G15                   1,93
+OL,9,   BM3 D- -  G 2                   4,01
+OL,11,BMKAKSARI    G1-15                13,14
+OL,13,BML[HT\VAIHTO               G222 703,80
+OL,15,BMTROIKKA    G1-15-2             340,59
+OL,17,BMTROIKKAVAIHTO              G74 234,60
+OL,19,BMTAKAISINMAKSUG3
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46704
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:48:40
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF6GMIN
+OL,3,K
+OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
+OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
+OL,6, B1     G46,3       F0      6,7  -   6,7
+OL,7, B2      G9,5       F0      2,3  -   2,3
+OL,8, B3     G13,8       F0      2,9  -   2,9
+OL,9, B4      G3,8       F0      1,8  -   1,8
+OL,10, B5     G22,4       F0      4,4  -   4,4
+OL,11, B6      G5,5       F0      1,9  -   1,9
+OL,12, B7     G28,2       F0      6,1  -   6,1
+OL,13, B8        G-       F-        -        -
+OL,14, B9      G3,2       F0      1,5  -   1,5
+OL,15,B10      G6,3       F0      1,9  -   1,9
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23, Voittaja:   39 226e    FSija:   39 226e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46705
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:49:49
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF5GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B9-10  G7,6  B3- 5  G59,8
+OL,5, B4- 9  G8,2  B5- 6  G60,2
+OL,6, B6- 9 G10,5  B7- 9  G64,0
+OL,7, B4- 6 G11,5  B1- 9  G67,5
+OL,8, B4-10 G14,4  B2- 5  G70,1
+OL,9, B2- 9 G14,9  B4- 7  G91,1
+OL,10, B2- 4 G16,2  B1- 6  G97,2
+OL,11, B6-10 G17,2  B1- 4 G100,8
+OL,12, B2- 6 G19,8  B1-10 G118,0
+OL,13, B3- 9 G20,7  B6- 7 G126,5
+OL,14, B2-10 G26,0  B7-10 G128,0
+OL,15, B3- 4 G29,2  B1- 2 G135,1
+OL,16, B2- 3 G37,5  B1- 3 G135,8
+OL,17, B3-10 G37,6  B2- 7 G163,2
+OL,18, B3- 6 G38,0  B1- 5 G187,2
+OL,19, B5- 9 G38,4  B3- 7 G189,9
+OL,20, B4- 5 G45,0  B5- 7 G237,8
+OL,21, B5-10 G58,2  B1- 7 G340,4
+OL,22,K
+OL,23,D]G        VAIHTO    41 444 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46706
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:50:40
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF4GMIN
+OL,3,K
+OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
+OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
+OL,6, B1     G47,1       F0      6,7  -   6,7
+OL,7, B2      G9,3       F0      2,3  -   2,3
+OL,8, B3     G14,3       F0      3,0  -   3,0
+OL,9, B4      G3,8       F0      1,8  -   1,8
+OL,10, B5     G22,1       F0      4,4  -   4,4
+OL,11, B6      G5,6       F0      1,9  -   1,9
+OL,12, B7     G29,4       F0      6,2  -   6,2
+OL,13, B8        G-       F-        -        -
+OL,14, B9      G3,2       F0      1,4  -   1,4
+OL,15,B10      G6,2       F0      1,9  -   1,9
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23, Voittaja:   43 987e    FSija:   43 987e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46707
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:51:41
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF4GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B9-10  G7,4  B5-10  G56,9
+OL,5, B4- 9  G8,2  B3- 5  G64,3
+OL,6, B6- 9 G10,6  B2- 5  G68,0
+OL,7, B4- 6 G11,2  B7- 9  G70,7
+OL,8, B4-10 G13,6  B1- 9  G72,7
+OL,9, B2- 9 G14,7  B1- 6  G95,5
+OL,10, B2- 4 G17,0  B4- 7  G96,3
+OL,11, B6-10 G17,7  B1- 4 G114,9
+OL,12, B2- 6 G19,3  B7-10 G127,5
+OL,13, B3- 9 G21,8  B1-10 G127,7
+OL,14, B2-10 G25,4  B6- 7 G131,6
+OL,15, B3- 4 G30,4  B1- 2 G139,3
+OL,16, B3- 6 G35,5  B1- 3 G150,7
+OL,17, B2- 3 G36,7  B2- 7 G164,8
+OL,18, B5- 9 G37,8  B3- 7 G187,8
+OL,19, B3-10 G38,8  B1- 5 G190,5
+OL,20, B4- 5 G45,8  B5- 7 G253,6
+OL,21, B5- 6 G55,5  B1- 7 G350,1
+OL,22,K
+OL,23,D]G        VAIHTO    47 054 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46708
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:51:41
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF3GMIN
+OL,3,K
+OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
+OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
+OL,6, B1     G48,7       F0      6,6  -   6,6
+OL,7, B2      G8,7       F0      2,3  -   2,3
+OL,8, B3     G14,8       F0      2,9  -   2,9
+OL,9, B4      G3,8       F0      1,8  -   1,8
+OL,10, B5     G21,7       F0      4,4  -   4,4
+OL,11, B6      G5,6       F0      1,9  -   1,9
+OL,12, B7     G30,7       F0      6,3  -   6,3
+OL,13, B8        G-       F-        -        -
+OL,14, B9      G3,2       F0      1,5  -   1,5
+OL,15,B10      G6,3       F0      1,9  -   1,9
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23, Voittaja:   47 054e    FSija:   47 054e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46709
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:52:54
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF2GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B9-10  G7,1  B5-10  G60,4
+OL,5, B4- 9  G8,2  B3- 5  G68,7
+OL,6, B6- 9 G10,0  B7- 9  G70,4
+OL,7, B4- 6 G11,7  B1- 9  G71,7
+OL,8, B4-10 G14,1  B2- 5  G71,8
+OL,9, B2- 9 G14,4  B1- 6  G99,7
+OL,10, B2- 4 G17,2  B4- 7 G100,9
+OL,11, B6-10 G17,6  B1- 4 G118,0
+OL,12, B2- 6 G19,7  B7-10 G132,7
+OL,13, B3- 9 G20,6  B1-10 G133,1
+OL,14, B2-10 G25,5  B6- 7 G134,0
+OL,15, B3- 4 G30,9  B1- 2 G141,8
+OL,16, B3- 6 G36,2  B1- 3 G159,5
+OL,17, B2- 3 G36,8  B2- 7 G170,7
+OL,18, B5- 9 G37,6  B3- 7 G197,1
+OL,19, B3-10 G38,1  B1- 5 G198,3
+OL,20, B4- 5 G48,5  B5- 7 G258,7
+OL,21, B5- 6 G56,9  B1- 7 G351,9
+OL,22,K
+OL,23,D]G        VAIHTO    51 419 e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46710
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:53:40
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF1GMIN
+OL,3,K
+OL,4,D]G  VOITTAJA    FSIJA    SIJAKERTOIMET
+OL,5,D]G   KERROIN  FMYYNTI   PIENIN   SUURIN
+OL,6, B1     G50,8       F0      6,8  -   6,8
+OL,7, B2      G8,7       F0      2,3  -   2,3
+OL,8, B3     G15,4       F0      3,0  -   3,0
+OL,9, B4      G4,1       F0      1,8  -   1,8
+OL,10, B5     G24,4       F0      4,7  -   4,7
+OL,11, B6      G5,7       F0      1,9  -   1,9
+OL,12, B7     G34,4       F0      6,7  -   6,7
+OL,13, B8        G-       F-        -        -
+OL,14, B9      G2,9       F0      1,4  -   1,4
+OL,15,B10      G6,5       F0      1,8  -   1,8
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23, Voittaja:   56 549e    FSija:   56 549e
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,46711
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GUM]KER (50)          TILANNE 17:54:41
+OL,2,D]GL[HT\ 7           L[HT\\N AIKAAF1GMIN
+OL,3,C]D  PELATUIMMAT KAKSARI-YHDISTELM[T
+OL,4, B9-10  G7,2  B5-10  G64,6
+OL,5, B4- 9  G8,0  B7- 9  G71,6
+OL,6, B6- 9  G9,3  B1- 9  G73,4
+OL,7, B4- 6 G11,6  B2- 5  G76,6
+OL,8, B2- 9 G14,1  B3- 5  G79,1
+OL,9, B4-10 G14,3  B1- 6 G101,4
+OL,10, B6-10 G17,0  B4- 7 G105,5
+OL,11, B2- 4 G17,8  B1- 4 G122,4
+OL,12, B2- 6 G18,2  B6- 7 G131,1
+OL,13, B3- 9 G20,9  B7-10 G137,9
+OL,14, B2-10 G26,2  B1-10 G140,9
+OL,15, B3- 4 G31,2  B1- 2 G145,0
+OL,16, B3- 6 G36,4  B1- 3 G176,7
+OL,17, B5- 9 G36,5  B2- 7 G189,5
+OL,18, B2- 3 G38,2  B1- 5 G215,9
+OL,19, B3-10 G39,2  B3- 7 G217,1
+OL,20, B4- 5 G51,9  B5- 7 G298,7
+OL,21, B5- 6 G56,5  B1- 7 G400,6
+OL,22,K
+OL,23,D]G        VAIHTO    62 492 e
+FL,3FF,3FF,3FF,3FF,3FF,3FF

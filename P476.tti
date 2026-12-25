@@ -66,17 +66,17 @@ OL,6,K
 OL,7,Fsu klo 00.58
 OL,8,G21 Kanada U20 - Sveitsi U20, J{{kiekko
 OL,9,K
-OL,10,CMONIVETO              F     kertoimet
-OL,11,Fpe klo 23.58                sivulla 482
-OL,12,G 6 NBA-Moniveto
-OL,13,G    LA Lakers - PHI 76ers
-OL,14,G    MIN Twolves - OKC Thunder
+OL,10,Fma klo 03.28
+OL,11,G12 Saksa U20 - Suomi U20, J{{kiekko
+OL,12,CBonusrahaa - 20 000 e lis{t{{n
+OL,13,Cjakosummaan.
+OL,14,K
 OL,15,K
-OL,16,Fla klo 14.28
-OL,17,G 7 Valioliiga-Moniveto
-OL,18,G    Aston Villa - Leeds U
-OL,19,G    Tottenham - Bournemouth
-OL,20,G    Fulham - Brighton
+OL,16,CMONIVETO              F     kertoimet
+OL,17,Fpe klo 23.58                sivulla 482
+OL,18,G 6 NBA-Moniveto
+OL,19,G    LA Lakers - PHI 76ers
+OL,20,G    MIN Twolves - OKC Thunder
 OL,21,K
 OL,22,K
 OL,23,K
@@ -87,24 +87,24 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 4/7
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fla klo 16.58                sivulla 482
-OL,5,G 8 Liiga-Moniveto
-OL,6,G    K{rp{t - JYP
-OL,7,G    KalPa - HIFK
-OL,8,G    Jokerit - HPK
-OL,9,G    TPS - [ss{t
-OL,10,K
-OL,11,Fla klo 19.28
-OL,12,G 9 Futismoniveto
-OL,13,G    Hull - Liverpool
-OL,14,G    Newcastle U - Manchester C
-OL,15,G    Standard Liege - Union SG
+OL,4,Fla klo 14.28                sivulla 482
+OL,5,G 7 Valioliiga-Moniveto
+OL,6,G    Aston Villa - Leeds U
+OL,7,G    Tottenham - Bournemouth
+OL,8,G    Fulham - Brighton
+OL,9,K
+OL,10,Fla klo 16.58
+OL,11,G 8 Liiga-Moniveto
+OL,12,G    K{rp{t - JYP
+OL,13,G    KalPa - HIFK
+OL,14,G    Jokerit - HPK
+OL,15,G    TPS - [ss{t
 OL,16,K
-OL,17,Fla klo 22.28
-OL,18,G10 U20 MM -Moniveto
-OL,19,G    Ruotsi U20 - Suomi U20
-OL,20,G    Kanada U20 - Sveitsi U20
-OL,21,K
+OL,17,Fla klo 19.28
+OL,18,G 9 Futismoniveto
+OL,19,G    Hull - Liverpool
+OL,20,G    Newcastle U - Manchester C
+OL,21,G    Standard Liege - Union SG
 OL,22,K
 OL,23,K
 PN,47605
@@ -114,26 +114,26 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 5/7
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fsu klo 18.28                sivulla 482
-OL,5,G11 Futismoniveto
-OL,6,G    Manchester U - Nottingham
-OL,7,G    KAA Gent - Royal Antwerp
-OL,8,G    Crystal P - Arsenal
-OL,9,K
-OL,10,Fma klo 00.58
-OL,11,G 1 U20 MM -Moniveto
-OL,12,G    Saksa U20 - Suomi U20
-OL,13,G    Sveitsi U20 - Norja U20
+OL,4,Fla klo 22.28                sivulla 482
+OL,5,G10 U20 MM -Moniveto
+OL,6,G    Ruotsi U20 - Suomi U20
+OL,7,G    Kanada U20 - Sveitsi U20
+OL,8,K
+OL,9,Fsu klo 18.28
+OL,10,G11 Futismoniveto
+OL,11,G    Manchester U - Nottingham
+OL,12,G    KAA Gent - Royal Antwerp
+OL,13,G    Crystal P - Arsenal
 OL,14,K
-OL,15,Fma klo 03.28
-OL,16,G 2 NBA-Moniveto
-OL,17,G    GS Warriors - MIN Twolves
-OL,18,G    LA Lakers - MEM Grizzlies
+OL,15,Fma klo 00.58
+OL,16,G 1 U20 MM -Moniveto
+OL,17,G    Saksa U20 - Suomi U20
+OL,18,G    Sveitsi U20 - Norja U20
 OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,20,Fma klo 03.28
+OL,21,G 2 NBA-Moniveto
+OL,22,G    GS Warriors - MIN Twolves
+OL,23,G    LA Lakers - MEM Grizzlies
 PN,47606
 SC,0006
 PS,8140

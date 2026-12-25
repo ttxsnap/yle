@@ -3,53 +3,80 @@ PN,46401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUM]KER (50)     TILANNE 11:49:3G 1/2
+OL,1,D]GUM]KER (50)     TILANNE 17:51:4G 1/3
 OL,2,B]D   TOTO5-PELIN PROSENTTIJAKAUMA
 OL,3,      BT5-1  BT5-2  BT5-3  BT5-4  BT5-5
-OL,4, B1      G1     G2     G3    F50     G5
-OL,5, B2      G9    G17     G0     G6     A0
-OL,6, B3      G3     G0     G6     G3     G4
-OL,7, B4     G12     G0     G2     G2     G1
-OL,8, B5      G4     G1    F41    G13    G19
-OL,9, B6     G10    G27    G11     G2     G1
-OL,10, B7      G1     G0     G0     G1     G2
-OL,11, B8      A0     G0     G0     G1     G2
+OL,4, B1      G1     A0     G5    F49    G12
+OL,5, B2     G12    G26     G0     G5     A0
+OL,6, B3      G5     G0     G4     G3     G4
+OL,7, B4     G19     G0     A1     G1     G1
+OL,8, B5      G3     G1    F29    G12    G21
+OL,9, B6     G17    F31    G14     G2     G1
+OL,10, B7      G1     G1     G0     G0     G1
+OL,11, B8      A0     G0     G1     G0     G2
 OL,12,K
-OL,13, B9     F36     G0     G1     G1     G3
-OL,14,B10     G23    F32     G3     G1     G4
-OL,15,B11             G0     G1     G6    G12
-OL,16,B12            G12     G7    G16     G2
-OL,17,B13             G3    G15            G2
-OL,18,B14             G4     G6           F44
-OL,19,B15             G1     G3            G0
+OL,13, B9     F28     G0     G1     G1     G4
+OL,14,B10     G15    G23     G3     G1     G5
+OL,15,B11             G0     G2     G4    G12
+OL,16,B12            G12     G7    G21     G1
+OL,17,B13             G1    G19            G1
+OL,18,B14             G4    G10           F33
+OL,19,B15             G1     G4            G2
 OL,20,K
-OL,21,FPeli sulkeutuu pe 25.12. n. klo 16.46
+OL,21,FPeli sulkeutuu pe 25.12. n. klo 17.55
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G     4 555,85 e  F]D     2 961,32 e
+OL,23,D]G    92 069,71 e  F]D    59 845,34 e
 PN,46402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GUM]KER (50)     TILANNE 11:49:4G 2/2
-OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
-OL,3,    BL1/T4-1 BL2/T4-2 BL3/T4-3 BL4/T4-4
-OL,4, B1       G7       G1      F25       G4
-OL,5, B2       G2      G26       G2       G1
-OL,6, B3      G27       G2      G20       G8
-OL,7, B4       G0       G1      G13       G6
-OL,8, B5       G3       G1       G5       A0
-OL,9, B6       G5       G3       G1       G5
-OL,10, B7       G2       G3      G12      G28
-OL,11, B8       G4       G1       G8      G10
+OL,1,D]G          UM]KER 25.12.        G 2/3
+OL,2,B]D       TOTO4-PELIN TULOKSET
+OL,3,K
+OL,4,   BL[HT\ NO NIMI              POISSA
+OL,5,  L1/T4-1 12 King of Dreams*   -
+OL,6,K
+OL,7,  L2/T4-2  2 Karl{ngs Jerven*  -
+OL,8,K
+OL,9,  L3/T4-3  1 Glenkinchie Grue* 10
+OL,10,K
+OL,11,  L4/T4-4  4 Federer Broline*  2,5
 OL,12,K
-OL,13, B9       G1      F40       G1      F32
-OL,14,B10       G2      G12      A12       G3
-OL,15,B11       G1       G1       G1       G3
-OL,16,B12      F46       G9       G1       G1
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,FPeli sulkeutuu pe 25.12. n. klo 14.30
+OL,21,BVOITTO-OSUUS
+OL,22, 12-2-1-4: 97,30 e
+OL,23,K
+PN,46403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G          UM]KER 25.12.        G 3/3
+OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
+OL,3,    BL1/T4-1 BL2/T4-2 BL3/T4-3 BL4/T4-4
+OL,4, B1       G7       G1      F28       G3
+OL,5, B2       G1      G26       G2       A1
+OL,6, B3      G35       G3      G18       G8
+OL,7, B4       G0       G1      G19       G6
+OL,8, B5       G3       G1       G6       A0
+OL,9, B6       G5       G2       G2       G5
+OL,10, B7       G2       G4      G12      G30
+OL,11, B8       G2       G0       G7      G12
+OL,12,K
+OL,13, B9       G1      F41       G1      F30
+OL,14,B10       G2      G11       A2       G2
+OL,15,B11       G1       G1       G2       G2
+OL,16,B12      F41       G8       G1       G1
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,FPeli sulkeutuu pe 25.12. n. klo 14.32
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    12 792,59 e  F]D     9 594,50 e
+OL,23,D]G    82 987,33 e  F]D    62 240,52 e
