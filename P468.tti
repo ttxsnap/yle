@@ -4,24 +4,24 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 25.12.    G 1/4
-OL,2,D]GEskilstuna (55)       11:00 klo 05:52
+OL,2,D]GUm}ker (50)           14:30 klo 11:54
 OL,3,K
-OL,4,F65-1     CTro     G1. l{ht|A
-OL,5,F65-2     CTro     G2. l{ht|A
+OL,4,     BT4-1CTro     G1. l{ht|A
+OL,5,     BT4-2CTro     G2. l{ht|A
 OL,6,K
-OL,7,F65-3BT4-1CTro     G3. l{ht|A
-OL,8,F65-4BT4-2CTro     G4. l{ht|A
+OL,7,     FT4-3CTro     G3. l{ht|A10
+OL,8,     FT4-4CTro     G4. l{ht|A5
 OL,9,K
-OL,10,F65-5FT4-3CTro     G5. l{ht|A10,12
-OL,11,F65-6FT4-4CTro     G6. l{ht|A
+OL,10,F75-1     CTro     G5. l{ht|A
+OL,11,F75-2     CTro     G6. l{ht|A
 OL,12,K
-OL,13,K
-OL,14,K
+OL,13,F75-3BT5-1CTro     G7. l{ht|A8
+OL,14,F75-4BT5-2CTro     G8. l{ht|A
 OL,15,K
-OL,16,K
-OL,17,K
+OL,16,F75-5BT5-3CTro     G9. l{ht|A
+OL,17,F75-6FT5-4CTro    G10. l{ht|A
 OL,18,K
-OL,19,K
+OL,19,F75-7FT5-5CTro    G11. l{ht|A2
 OL,20,K
 OL,21,K
 OL,22,K
@@ -31,21 +31,21 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 25.12.    G 2/4
-OL,2,D]GVincennes (FR) (79)   13:11 klo 05:52
+OL,2,D]GVincennes (FR) (79)   13:48 klo 11:52
 OL,3,K
-OL,4, 1:A                 G6:A
-OL,5, 2:A                 G7:A1
-OL,6, 3:A                 G8:A
-OL,7, 4:A                 G9:A
-OL,8, 5:A
-OL,9,K
-OL,10,D]GVincennes (47)        13:17 klo 05:52
-OL,11,K
-OL,12, 1:A                 G6:A
-OL,13, 2:A                 G7:A1
-OL,14, 3:A                 G8:A
-OL,15, 4:A                 G9:A
-OL,16, 5:A
+OL,4, 1:A                 G5:A8
+OL,5, 2:A                 G6:A
+OL,6, 3:A                 G7:A
+OL,7, 4:A                 G8:A
+OL,8,K
+OL,9,D]GVincennes (47)        13:48 klo 11:52
+OL,10,K
+OL,11, 1:A                 G5:A8
+OL,12, 2:A                 G6:A
+OL,13, 3:A                 G7:A
+OL,14, 4:A                 G8:A
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -58,19 +58,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 25.12.    G 3/4
-OL,2,D]GPau (76)              12:53 klo 05:53
+OL,2,D]GCagnes-Sur-Mer (FR) (713:00 klo 11:53
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A6
-OL,6, 3:A7                G7:A
-OL,7, 4:A3                G8:A11
+OL,4, 1:A                 G5:A8
+OL,5, 2:A                 G6:A
+OL,6, 3:A                 G7:A
+OL,7, 4:A
 OL,8,K
-OL,9,D]GMons (77)             16:10 klo 05:53
+OL,9,D]GWolvega (NL) (77)     17:07 klo 11:53
 OL,10,K
 OL,11, 1:A                 G5:A
 OL,12, 2:A                 G6:A
 OL,13, 3:A                 G7:A
-OL,14, 4:A4,9              G8:A
+OL,14, 4:A
 OL,15,K
 OL,16,K
 OL,17,K
@@ -85,20 +85,20 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 25.12.    G 4/4
-OL,2,D]GSon Pardo (78)        17:35 klo 05:53
+OL,2,D]GMunich-Daglfing (78)  17:45 klo 11:53
 OL,3,K
-OL,4, 1:A                 G4:A
-OL,5, 2:A                 G5:A
-OL,6, 3:A
-OL,7,K
-OL,8,D]GSkive (61)            12:01 klo 05:53
-OL,9,K
-OL,10, 1:A3                G5:A1,7
-OL,11, 2:A                 G6:A
-OL,12, 3:A6,12             G7:A
-OL,13, 4:A2                G8:A
-OL,14,K
-OL,15,K
+OL,4, 1:A                 G5:A
+OL,5, 2:A                 G6:A
+OL,6, 3:A                 G7:A
+OL,7, 4:A
+OL,8,K
+OL,9,D]GOrkla (67)            18:35 klo 11:53
+OL,10,K
+OL,11, 1:A                 G6:A10
+OL,12, 2:A                 G7:A
+OL,13, 3:A                 G8:A7
+OL,14, 4:A                 G9:A
+OL,15, 5:A                G10:A
 OL,16,K
 OL,17,K
 OL,18,K

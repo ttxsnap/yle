@@ -4,27 +4,27 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 3         G 1/2
-OL,2,FKertoimet 05.46, vaihto 624 E
+OL,2,FKertoimet 11.46, vaihto 709 E
 OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Kanada  4 Ruotsi  3 USA U2  14.00
-OL,7,G 2. 2 Kanada  4 Ruotsi  5 Tshekk  15.24
-OL,8,G 3. 2 Kanada  5 Tshekk  4 Ruotsi  16.33
-OL,9,F 4. 2 Kanada  4 Ruotsi  1 Suomi   16.61
-OL,10,G 5. 2 Kanada  3 USA U2  4 Ruotsi  17.52
-OL,11,G 6. 4 Ruotsi  2 Kanada  3 USA U2  20.26
-OL,12,G 7. 4 Ruotsi  2 Kanada  5 Tshekk  20.61
-OL,13,F 8. 5 Tshekk  4 Ruotsi  2 Kanada  21.63
-OL,14,G 9. 3 USA U2  2 Kanada  4 Ruotsi  22.97
-OL,15,G10. 2 Kanada  5 Tshekk  3 USA U2  24.50
-OL,16,G11. 2 Kanada  5 Tshekk  1 Suomi   27.13
-OL,17,F12. 2 Kanada  3 USA U2  5 Tshekk  27.60
-OL,18,G13. 5 Tshekk  2 Kanada  3 USA U2  27.60
-OL,19,G14. 4 Ruotsi  2 Kanada  1 Suomi   28.25
-OL,20,G15. 5 Tshekk  2 Kanada  4 Ruotsi  29.28
-OL,21,F16. 4 Ruotsi  5 Tshekk  3 USA U2  29.46
-OL,22,G17. 5 Tshekk  4 Ruotsi  3 USA U2  29.64
+OL,6,G 1. 2 Kanada  3 USA U2  5 Tshekk  12.61
+OL,7,G 2. 2 Kanada  4 Ruotsi  3 USA U2  14.92
+OL,8,G 3. 2 Kanada  4 Ruotsi  5 Tshekk  16.86
+OL,9,F 4. 2 Kanada  5 Tshekk  4 Ruotsi  18.03
+OL,10,G 5. 2 Kanada  3 USA U2  4 Ruotsi  18.21
+OL,11,G 6. 2 Kanada  4 Ruotsi  1 Suomi   18.64
+OL,12,G 7. 4 Ruotsi  2 Kanada  3 USA U2  22.20
+OL,13,F 8. 2 Kanada  5 Tshekk  3 USA U2  22.29
+OL,14,G 9. 4 Ruotsi  2 Kanada  5 Tshekk  22.76
+OL,15,G10. 5 Tshekk  4 Ruotsi  2 Kanada  24.38
+OL,16,G11. 3 USA U2  2 Kanada  4 Ruotsi  24.71
+OL,17,F12. 2 Kanada  5 Tshekk  1 Suomi   30.51
+OL,18,G13. 5 Tshekk  2 Kanada  3 USA U2  31.03
+OL,19,G14. 4 Ruotsi  2 Kanada  1 Suomi   31.75
+OL,20,G15. 5 Tshekk  2 Kanada  4 Ruotsi  31.94
+OL,21,F16. 3 USA U2  2 Kanada  5 Tshekk  32.13
+OL,22,G17. 4 Ruotsi  5 Tshekk  3 USA U2  33.10
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jdN]Ok
 PN,48502
@@ -33,24 +33,24 @@ PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 3         G 2/2
 OL,2,K
-OL,3,G18. 4 Ruotsi  5 Tshekk  2 Kanada  29.82
-OL,4,G19. 5 Tshekk  2 Kanada  1 Suomi   30.20
-OL,5,F20. 5 Tshekk  4 Ruotsi  1 Suomi   30.98
-OL,6,G21. 4 Ruotsi  5 Tshekk  1 Suomi   31.18
-OL,7,G22. 2 Kanada  3 USA U2  1 Suomi   32.89
-OL,8,G23. 3 USA U2  4 Ruotsi  2 Kanada  40.35
-OL,9,F24. 3 USA U2  2 Kanada  5 Tshekk  41.39
-OL,10,G25. 3 USA U2  2 Kanada  1 Suomi   44.05
-OL,11,G26. 1 Suomi   2 Kanada  4 Ruotsi  48.50
-OL,12,G27. 4 Ruotsi  3 USA U2  2 Kanada  54.57
-OL,13,F28. 3 USA U2  4 Ruotsi  5 Tshekk  71.67
-OL,14,G29. 3 USA U2  5 Tshekk  2 Kanada  72.75
-OL,15,G30. 3 USA U2  5 Tshekk  4 Ruotsi  78.72
-OL,16,G31. 2 Kanada  1 Suomi   4 Ruotsi  90.60
-OL,17,F32. 5 Tshekk  1 Suomi   2 Kanada  92.34
-OL,18,G33. 2 Kanada  4 Ruotsi  6 Sveits 111.67
-OL,19,G34. 3 USA U2  4 Ruotsi  1 Suomi  129.78
-OL,20,G35. 4 Ruotsi  2 Kanada  6 Sveits 137.19
-OL,21,F36. 2 Kanada  3 USA U2  6 Sveits 141.23
-OL,22,G37. 1 Suomi   2 Kanada  5 Tshekk 150.05
-OL,23,G38. 2 Kanada  1 Suomi   5 Tshekk 154.89
+OL,3,G18. 5 Tshekk  4 Ruotsi  3 USA U2  33.30
+OL,4,G19. 4 Ruotsi  5 Tshekk  2 Kanada  33.51
+OL,5,F20. 5 Tshekk  2 Kanada  1 Suomi   33.92
+OL,6,G21. 5 Tshekk  4 Ruotsi  1 Suomi   34.79
+OL,7,G22. 4 Ruotsi  5 Tshekk  1 Suomi   35.01
+OL,8,G23. 2 Kanada  3 USA U2  1 Suomi   35.70
+OL,9,F24. 3 USA U2  4 Ruotsi  2 Kanada  45.14
+OL,10,G25. 3 USA U2  2 Kanada  1 Suomi   47.08
+OL,11,G26. 1 Suomi   2 Kanada  4 Ruotsi  54.08
+OL,12,G27. 4 Ruotsi  3 USA U2  2 Kanada  60.68
+OL,13,F28. 3 USA U2  4 Ruotsi  5 Tshekk  79.15
+OL,14,G29. 3 USA U2  5 Tshekk  2 Kanada  80.32
+OL,15,G30. 3 USA U2  5 Tshekk  4 Ruotsi  80.32
+OL,16,G31. 2 Kanada  1 Suomi   4 Ruotsi  95.82
+OL,17,F32. 2 Kanada  3 USA U2  6 Sveits 101.14
+OL,18,G33. 5 Tshekk  1 Suomi   2 Kanada 101.14
+OL,19,G34. 2 Kanada  4 Ruotsi  6 Sveits 127.01
+OL,20,G35. 3 USA U2  4 Ruotsi  1 Suomi  140.04
+OL,21,F36. 1 Suomi   2 Kanada  5 Tshekk 151.71
+OL,22,G37. 2 Kanada  1 Suomi   5 Tshekk 156.05
+OL,23,G38. 4 Ruotsi  2 Kanada  6 Sveits 156.05

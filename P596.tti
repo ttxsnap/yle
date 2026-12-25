@@ -29,7 +29,7 @@ PN,59602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DMPuskatutkaL B\P{ivitetty 05:53G 2/3
+OL,1,B]DMPuskatutkaL B\P{ivitetty 11:53G 2/3
 OL,3,D]G Finnish Flora & Fauna - OHFF.fi
 OL,4,K
 OL,5,C* GAgendalla ..
@@ -55,26 +55,26 @@ PN,59603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,S]Q <5<<4<4  B\  P{ivitetty 05:53 G 3/3
+OL,1,S]Q <5<<4<4  B\  P{ivitetty 11:53 G 3/3
 OL,2,S]Q -%%!%%    \
 OL,3,A]G FinDMR:n viimeksi kuullut asemat
 OL,4,K
 OL,5,CAika  Kutsu    Toistin          RSSI *
-OL,6,G02:45FOH2DTI  GOH2DMRE JuhanilaB -73A
-OL,7,G02:29FOH5DIP  GOH5RUG Kouvola  C-111A
-OL,8,G00:24FOH5DIQ  GOH2DMRH Pasila  C-120A
-OL,9,U$$$ $,$$C24.12.2026U((, ((,((
-OL,10,G23:42FOH7KD   GOH4RUC Mikkeli MC -96A
-OL,11,G23:09FOH6SC   GOH6RAH Sein{jokiB -43A
-OL,12,G22:56FOH7DNY  GOH4RUC Mikkeli MC-107A
-OL,13,G22:39FOH2LFM  GOH4RUC Mikkeli MB -85A
-OL,14,G19:07FOH6NVG  GOH8RMD Kempele  B -81A
-OL,15,G18:39FOH2OCX  GOH2RUP J{rvenp{{C-111AB
-OL,16,G17:58FOH3DJP  GOH3RNE Tampere V     A
-OL,17,G15:26FOH3OCM  GOH3DMRA Lahti   C -94A
-OL,18,G14:46FOH3LMM  GOH3RNE Tampere V     A
-OL,19,G14:21FOH5MWZ  GOH5RUG Kouvola       A
-OL,20,G14:16FOH2LOI  GOH2DMRA Porvoo  C -98A
-OL,21,G14:15FOH2GEZ  GOH2DMRE JuhanilaB -88A
+OL,6,G11:50FOH6EKX  GOH3DMRA Lahti   C -91A
+OL,7,G11:49FOH8WR   GOH8DMRT         B -63A
+OL,8,G11:48FOH7DNY  GOH4RUC Mikkeli MC-104A
+OL,9,G11:40FOH3LMM  GOH3RNE Tampere V     AB
+OL,10,G11:32FOH2LOI  GOH2DMRA Porvoo  C-107A
+OL,11,G10:58FOH6BOD  GOH8DMRO Oulu N  C-102A
+OL,12,G09:24FOH3OM   GOH3DMRA Lahti   B -84A
+OL,13,G09:08FOH3HZ   GOH3DMRA Lahti   C-108A
+OL,14,G02:45FOH2DTI  GOH2DMRE JuhanilaB -73A
+OL,15,G02:29FOH5DIP  GOH5RUG Kouvola  C-111A
+OL,16,G00:24FOH5DIQ  GOH2DMRH Pasila  C-120A
+OL,17,U$$$ $,$$C24.12.2026U((, ((,((
+OL,18,G23:42FOH7KD   GOH4RUC Mikkeli MC -96A
+OL,19,G23:09FOH6SC   GOH6RAH Sein{jokiB -43A
+OL,20,G22:39FOH2LFM  GOH4RUC Mikkeli MB -85A
+OL,21,G19:07FOH6NVG  GOH8RMD Kempele  B -81A
 OL,22,CSuomen aikaa.ABCBittivirhe
 OL,23,CKatso lis{{: brandmeister.network

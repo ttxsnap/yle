@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Perjantai 25.12.
 OL,3,W#########^U############################
-OL,4,G09.00GKiinteist|veljekset: Kohti
-OL,5,G     Gunelmakotia
-OL,6,G10.00GHuvila & Huussi
-OL,7,G10.55GMaryn helpot kokkailut
-OL,8,G11.20GSelviytyj{t Suomi
-OL,9,G13.10GSelviytyj{t Suomi
-OL,10,G14.30GKiinteist|veljekset: Kohti
-OL,11,G     Gunelmakotia
-OL,12,G15.30GBrittien |kyimm{t myyntikohteet
-OL,13,G16.30GJaksa paremmin
-OL,14,G17.00GVaatekaapin vallankumous
-OL,15,G18.00GAmazing Race Suomi
-OL,16,G19.55GTulossa: Pient{ pintaremonttia
-OL,17,G20.00GMunkkivuori (12)
-OL,18,G21.00GMunkkivuori (7)
-OL,19,G22.00GMunkkivuori (12)
-OL,20,G22.55GMunkkivuori (12)
-OL,21,G23.55GRemppa vai muutto Uusi-Seelanti
-OL,22,G00.55GPetolliset
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
-OL,2,G]ELiv     E]C    Perjantai 25.12.
-OL,3,W#########^U############################
-OL,4,G18.00GAmazing Race Suomi
-OL,5,G19.55GTulossa: Pient{ pintaremonttia
-OL,6,G20.00GMunkkivuori (12)
-OL,7,G21.00GMunkkivuori (7)
-OL,8,G22.00GMunkkivuori (12)
-OL,9,G22.55GMunkkivuori (12)
-OL,10,G23.55GRemppa vai muutto Uusi-Seelanti
-OL,11,G00.55GPetolliset
-OL,12,G02.15GPetolliset
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,4,G10.00GHuvila & Huussi
+OL,5,G10.55GMaryn helpot kokkailut
+OL,6,G11.20GSelviytyj{t Suomi
+OL,7,G13.10GSelviytyj{t Suomi
+OL,8,G14.30GKiinteist|veljekset: Kohti
+OL,9,G     Gunelmakotia
+OL,10,G15.30GBrittien |kyimm{t myyntikohteet
+OL,11,G16.30GJaksa paremmin
+OL,12,G17.00GVaatekaapin vallankumous
+OL,13,G18.00GAmazing Race Suomi
+OL,14,G19.55GTulossa: Pient{ pintaremonttia
+OL,15,G20.00GMunkkivuori (12)
+OL,16,G21.00GMunkkivuori (7)
+OL,17,G22.00GMunkkivuori (12)
+OL,18,G22.55GMunkkivuori (12)
+OL,19,G23.55GRemppa vai muutto Uusi-Seelanti
+OL,20,G00.55GPetolliset
+OL,21,G02.15GPetolliset
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

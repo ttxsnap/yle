@@ -3,7 +3,34 @@ PN,50601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         KESKIVIIKKOG 1/5
+OL,1,D]GKeski-Suomi         PERJANTAI  G 1/5
+OL,2,K
+OL,3,BOmakotitalo syttyi palamaan
+OL,4,BJyv{skyl{ss{, katosta ly| liekkej{ l{pi
+OL,5,GPelastuslaitos sai h{lytyksen
+OL,6,GKangaskadulle noin viidelt{ aamulla.
+OL,7,FJyv{skyl{l{isess{ omakotitalossa syttyi
+OL,8,Fperjantaiaamuna tulipalo.
+OL,9,FPelastuslaitos sai h{lytyksen
+OL,10,FKangaskadulle noin viidelt{ aamulla.
+OL,11,GP{ivyst{v{ palomestari Rudolf Hirvonen
+OL,12,Gkertoi Yellle ennen puoli yhdeks{{,
+OL,13,Gett{ talon kattorakenteita on purettu.
+OL,14,GH{nen mukaansa sammutus- ja raivausty|t
+OL,15,Govat k{ynniss{.
+OL,16,FPaikalla oleva Ylen toimittaja Virpi
+OL,17,FKotilainen kertoo liekkien ly|v{n talon
+OL,18,Fkatosta l{pi. Kotilaisen mukaan palosta
+OL,19,Faiheutuu sankkaa savua.
+OL,20,GHirvosen mukaan talossa oli palon
+OL,21,Galkamisen aikaan kolme ihmist{. Heid{n
+OL,22,Gmahdollisesta loukkaantumisestaan ei
+OL,23,Gole tietoa, Hirvonen sanoo.
+PN,50602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Suomi         KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BPuolustusvaliokunnan puheenjohtaja
 OL,4,Btodenn{k|isest{ droonista: "Todella
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDN\O]mdGOO]{d@AOh
-PN,50602
-SC,0002
+PN,50603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         KESKIVIIKKOG 2/5
+OL,1,D]GKeski-Suomi         KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BJyv{skyl{n ainoa kalakauppa sulkee
 OL,4,Bovensa - yritt{j{: "Jos olisi aina
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDDHOhTO]mDLXO]
-PN,50603
-SC,0003
+PN,50604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         KESKIVIIKKOG 3/5
+OL,1,D]GKeski-Suomi         KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BMikko Toivanen, 80, asuu putoamispaikan
 OL,4,Bnaapurissa: "En ole aiemmin n{in kovaa
@@ -83,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldFMO]mDHPO]
-PN,50604
-SC,0004
+PN,50605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         KESKIVIIKKOG 4/5
+OL,1,D]GKeski-Suomi         KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKeskisuomalainen-konserni osti
 OL,4,Blis{siivun Ilkasta
@@ -109,31 +136,4 @@ OL,19,Gjatkanut uuden mediayhti|n
 OL,20,Gv{hemmist|omistajana.
 OL,21,K
 OL,22,K
-OL,23,K
-PN,50605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Suomi         KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BH{vitt{j{ ampui alas ep{illyn droonin
-OL,4,BPohjois-Pohjanmaalla
-OL,5,GRajavartiolaitos on aloittanut
-OL,6,Gesitutkinnan ep{illyst{
-OL,7,Galueloukkauksesta.
-OL,8,FT{m{n artikkelin p{ivitt{minen on
-OL,9,Fp{{ttynyt. Seuraamme asiaa t{ss{
-OL,10,Fartikkelissa.
-OL,11,GH{vitt{j{ ampui alas Suomen ilmatilaan
-OL,12,Gsaapuneen todenn{k|isen droonin
-OL,13,GPohjois-Pohjanmaalla Pyh{j{rvell{
-OL,14,GHavukkam{en alueella noin 20 kilometri{
-OL,15,GPihtiputaasta koilliseen. Pihtipudas
-OL,16,Gsijaitsee Keski-Suomen puolella.
-OL,17,FRajavartiolaitos kertoo aloittaneensa
-OL,18,Fesitutkinnan ep{illyst{
-OL,19,Falueloukkauksesta. Rajavartiolaitos
-OL,20,Fkertoo viestipalvelu X:ss{ olleensa
-OL,21,Fyhteydess{ my|s Ven{j{n
-OL,22,Frajavartiopalveluun.
 OL,23,K

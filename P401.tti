@@ -5,16 +5,16 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GIlmatieteen laitos 25.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GS{{ on pilvist{ ja utuista koko maassa.
 OL,7,GIllalla laaja sadealue saapuu l{nnest{
 OL,8,Gmaahamme. Pohjoisessa sataa lunta,
-OL,9,Getel{ss{ vett{. Pohjoisessa s{{
-OL,10,Glauhtuu.
-OL,11,K
-OL,12,GOdotettavissa huomisaamuun asti:
+OL,9,Getel{ss{ vett{.
+OL,10,K
+OL,11,GOdotettavissa huomiseen iltap{iv{{n
+OL,12,Gasti:
 OL,13,K
 OL,14,FMaan etel{osassa:GPilvist{ ja paikoin
 OL,15,Gtihkusadetta tai sumua. Y|ll{ l{nnest{
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GIlmatieteen laitos 25.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FMaan keskiosassa:GPilvist{ ja utuista,
@@ -40,26 +40,26 @@ OL,7,Gpaikoin sumua. Paikoin my|s v{h{ist{
 OL,8,Gvesi- tai r{nt{sadetta. Illalla
 OL,9,Gl{nnest{ alkaen yleisesti sadetta,
 OL,10,Galueen pohjoisosassa my|s lumisadetta.
-OL,11,GAamuy|ll{ l{nness{ poutaantuvaa.
-OL,12,GL{mp|tila on -1...+3 astetta. Heikkoa
-OL,13,Gtai kohtalaista etel{npuoleista tuulta.
-OL,14,K
-OL,15,FMaan pohjoisosassa:GPilvist{ ja paikoin
-OL,16,Gheikkoa lumisadetta tai j{{t{v{{
-OL,17,Gtihkusadetta. Illalla l{nnest{ alkaen
-OL,18,Glumisadetta, alueen etel{osassa my|s
-OL,19,Gr{nt{sadetta. L{mp|tila on aluksi 0...-
-OL,20,G10 astetta ja nousee p{iv{ll{ +1...-5
-OL,21,Gasteeseen. Heikkoa tai kohtalaista
-OL,22,Getel{npuoleista tuulta.
-OL,23,K
+OL,11,GAamuy|ll{ l{nnest{ alkaen poutaantuvaa.
+OL,12,GL{mp|tila on -1...+3 astetta, kylmint{
+OL,13,Gid{ss{. Heikkoa tai kohtalaista
+OL,14,Getel{npuoleista tuulta.
+OL,15,K
+OL,16,FMaan pohjoisosassa:GPilvist{ ja paikoin
+OL,17,Gheikkoa lumisadetta tai j{{t{v{{
+OL,18,Gtihkusadetta. Illalla l{nnest{ alkaen
+OL,19,Glumisadetta, alueen etel{osassa my|s
+OL,20,Gr{nt{sadetta. Aamuy|ll{ l{nnest{ alkaen
+OL,21,Gpoutaantuvaa. L{mp|tila on +1...-5
+OL,22,Gastetta. Heikkoa tai kohtalaista
+OL,23,Getel{npuoleista tuulta.
 PN,40103
 SC,0003
 PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GIlmatieteen laitos 25.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CLiikennes{{ p{{teill{ l{hivuorokauden

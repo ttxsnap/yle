@@ -3,27 +3,28 @@ PN,34900
 SC,0000
 PS,8140
 OL,1,G       CRadiot: Nyt ja seuraavaksi
-OL,2,G Suomi B05.53 Radio Suomen Varhaisaamu
-OL,3,G        06.00 Yle Uutiset
-OL,4,G        06.02 Radio Suomen Varhaisaamu
-OL,5,G Radio B23.40 Jouluaaton Y|klassinen
-OL,6,G 1      07.56 Tervetuloa jumalanpalvelu
-OL,7,G        08.00 Jumalanpalvelus Pyh{n Kat
-OL,8,G YleX  B06.00 YleX Aamu: Parhaat
-OL,9,G        10.00 Uuden musiikin X: Joulun
-OL,10,G        13.00 YleX Iltap{iv{: Parhaat
-OL,11,G Klass B23.40 Jouluaaton Y|klassinen
-OL,12,G        07.55 Aamuklassinen
-OL,13,G Vega  B21.49 Vega julnatt
-OL,14,G        05.56 Den klassiska konserten:
-OL,15,G        06.53 Julkonsert med Lyran och
-OL,16,G X3M   B06.00 X3M Nonstop
-OL,17,G        07.00 X3M Morgon Remix
-OL,18,G        09.00 X3M Jullov med Malin och
+OL,2,G Suomi B11.02 Joulup{iv{ Radio Suomessa
+OL,3,G        12.00 Yle Uutiset ja s{{
+OL,4,G        12.05 Joulup{iv{ Radio Suomessa
+OL,5,G Radio B11.00 Narrin aamulaulu - T{hti
+OL,6,G 1      12.00 Yle Uutiset ja s{{
+OL,7,G        12.05 Tiedeykk|nen: Mit{ on eet
+OL,8,G YleX  B10.00 Uuden musiikin X: Joulun
+OL,9,G        13.00 YleX Iltap{iv{: Parhaat
+OL,10,G        17.00 YleX Throwback: Papananaa
+OL,11,G Klass B10.00 Aamup{iv{n klassinen
+OL,12,G        14.00 P{iv{klassinen
+OL,13,G Vega  B11.03 Vega F|rmiddag
+OL,14,G        12.00 Yle Nyheter
+OL,15,G        12.03 M{sterverken: N|tkn{ppare
+OL,16,G X3M   B09.00 X3M Jullov med Malin och
+OL,17,G        13.00 X3M Dag Remix
+OL,18,G        15.00 X3M Eftermiddag Remix
 OL,19,G Sami  B07.00 Yle S}mi idit - iideed -
 OL,20,G        07.30 Yle Oddasat S}pmi
-OL,21,G Mondo B00.00 BBC in English.
-OL,22,G        08.00 NDR Info auf Deutsch.
+OL,21,G Mondo B10.00 BBC in English.
+OL,22,G        13.00 DR p} dansk.
 OL,23,G       ELis{{ radio-ohjelmista 339-350
+OL,24,
 OL,26,@{DJTrpYOyaOy|DJTOyUOy\rp
 FL,4FF,4FF,4FF,4FF,4FF,4FF

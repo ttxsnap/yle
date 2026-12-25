@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,76500
-SC,0000
+PN,76501
+SC,0001
 PS,8140
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 25.12 kl. 5
+OL,3,T*/%D]CF|rhandsvarningar 25.12 kl. 8
 OL,4,K
 OL,5,GI landets norra del {r p} s|ndag
 OL,6,Gsannolikheten 20 % f|r d}ligt v{glag
-OL,7,Gp.g.a. sn|fall eller sn|blandat regn.P}
-OL,8,GFinska viken och Norra \stersj|n {r
-OL,9,Gsannolikheten p} s|ndag och m}ndag 40 %
-OL,10,Gf|r h}rd sydv{stlig vind.
+OL,7,Gp.g.a. sn|fall eller sn|blandat regn.
+OL,8,K
+OL,9,GI s|dra Lappland och mellersta Lappland
+OL,10,Goch i f|ljande kommuner i Norra
+OL,11,G\sterbotten: Pudasj{rvi, Taivalkoski
+OL,12,Goch Kuusamo {r p} m}ndag och tisdag
+OL,13,Gsannolikheten 20 % f|r d}ligt v{glag
+OL,14,Gp.g.a. sn|fall.P} Finska viken och
+OL,15,GNorra \stersj|n {r sannolikheten p}
+OL,16,Gs|ndag och m}ndag 40 % f|r h}rd
+OL,17,Gsydv{stlig vind.
+OL,18,K
+OL,19,GP} v{stra Finska viken, Norra
+OL,20,G\stersj|n, ]lands hav, Sk{rg}rdshavet
+OL,21,Goch Bottenhavet {r sannolikheten p}
+OL,22,Gl|rdag 30 % f|r h}rd sydv{stlig vind.
+OL,23,K
+PN,76502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,2,Tj5$F]DMeteorologiska institutet
+OL,3,T*/%D]CF|rhandsvarningar 25.12 kl. 8
+OL,4,K
+OL,5,GF|rhandsvarningarna g{ller tiden efter
+OL,6,Gdet n{rmaste dygnet.
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
-OL,12,GP} v{stra Finska viken, Norra
-OL,13,G\stersj|n, ]lands hav, Sk{rg}rdshavet
-OL,14,Goch Bottenhavet {r sannolikheten p}
-OL,15,Gl|rdag 30 % f|r h}rd sydv{stlig vind.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17,GF|rhandsvarningarna g{ller tiden efter
-OL,18,Gdet n{rmaste dygnet.
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G  Varningar just nu 761 och 762
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

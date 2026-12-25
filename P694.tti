@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,69400
-SC,0000
+PN,69401
+SC,0001
 PS,8140
-OL,1,D]GRUOTSIN ALLSVENSKAN   C]D
+CT,8,T
+OL,1,D]GRUOTSIN ALLSVENSKAN   C]D      D 1/2
 OL,2,K
-OL,3,GSirius          30 20  4  6  60-35   64
-OL,4,GHammarby        30 19  4  7  63-25   61
-OL,5,GDjurg}rden      30 17  4  9  57-28   55
-OL,6,GH{cken          30 14 10  6  52-35   52
-OL,7,GV{ster}s        30 14  6 10  42-41   48
-OL,8,GElfsborg        30 12 11  7  44-34   47
-OL,9,GGAIS            30 12  8 10  40-30   44
-OL,10,GMalm|           30 12  7 11  44-38   43
-OL,11,GAIK             30 11  9 10  46-54   42
-OL,12,GG|teborg        30 10  9 11  37-50   39
-OL,13,GBrommapojkarna  30  9  9 12  40-48   36
-OL,14,GMj{llby         30  6 11 13  32-46   29
-OL,15,GKalmar          30  8  5 17  31-45   29
-OL,16,B\rgryte         30  6  8 16  38-62   26
-OL,17,FHalmstad        30  7  5 18  25-53   26
-OL,18,FDegerfors       30  5  6 19  23-50   21
+OL,3,GAIK              0  0  0  0   0- 0    0
+OL,4,GBrommapojkarna   0  0  0  0   0- 0    0
+OL,5,GDjurg}rden       0  0  0  0   0- 0    0
+OL,6,GElfsborg         0  0  0  0   0- 0    0
+OL,7,GFalkenberg       0  0  0  0   0- 0    0
+OL,8,GGAIS             0  0  0  0   0- 0    0
+OL,9,GH{cken           0  0  0  0   0- 0    0
+OL,10,GHammarby         0  0  0  0   0- 0    0
+OL,11,GG|teborg         0  0  0  0   0- 0    0
+OL,12,GNorrk|ping       0  0  0  0   0- 0    0
+OL,13,GKalmar           0  0  0  0   0- 0    0
+OL,14,GMalm|            0  0  0  0   0- 0    0
+OL,15,GMj{llby          0  0  0  0   0- 0    0
+OL,16,B\rgryte          0  0  0  0   0- 0    0
+OL,17,FSirius           0  0  0  0   0- 0    0
+OL,18,FV{ster}s         0  0  0  0   0- 0    0
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,69402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GRUOTSIN ALLSVENSKAN   C]D      D 2/2
+OL,2,K
+OL,3,B04.04.
+OL,4, AIK           - Falkenberg   F16.00
+OL,5, Brommapojkarn - Kalmar       F16.00
+OL,6, Djurg}rden    - V{ster}s     F16.00
+OL,7, Elfsborg      - GAIS         F16.00
+OL,8, G|teborg      - Norrk|ping   F16.00
+OL,9, Malm|         - Sirius       F16.00
+OL,10, Mj{llby       - H{cken       F16.00
+OL,11, \rgryte       - Hammarby     F16.00
+OL,12,K
+OL,13,B11.04.
+OL,14, Falkenberg    - \rgryte      F16.00
+OL,15, GAIS          - AIK          F16.00
+OL,16, H{cken        - Elfsborg     F16.00
+OL,17, Hammarby      - BrommapojkarnF16.00
+OL,18, Kalmar        - G|teborg     F16.00
+OL,19, Norrk|ping    - Malm|        F16.00
+OL,20, Sirius        - Djurg}rden   F16.00
+OL,21, V{ster}s      - Mj{llby      F16.00
+OL,22,K
+OL,23,K

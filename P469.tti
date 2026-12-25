@@ -3,51 +3,51 @@ PN,46901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MG       Tulevat tapahtumat     G 1/5
+OL,1,D]MG       Tulevat tapahtumat     G 1/6
 OL,3,  Fpvm      klo rata
-OL,4,to 24.12. 11:00 Eskilstuna (55)F Toto65
-OL,5,          13:11 Vincennes ( (79)
-OL,6,          13:17 Vincennes (47)
-OL,7,          12:53 Pau (76)
-OL,8,          16:10 Mons (77)
-OL,9,          17:35 Son Pardo (78)
-OL,10,          12:01 Skive (61)F      Toto64
-OL,11,pe 25.12. 14:30 Um}ker (50)F     Toto75
-OL,12,          13:48 Vincennes ( (79)
-OL,13,          13:48 Vincennes (47)
-OL,14,          13:00 Cagnes-Sur- (76)
-OL,15,          17:07 Wolvega (NL (77)
-OL,16,          17:45 Munich-Dagl (78)
-OL,17,          18:35 Orkla (67)F      Toto65
-OL,18,la 26.12. 13:00 Vermo (01)F      Toto75
-OL,19,          14:30 Solvalla (50)F   Toto75
-OL,20,          19:36 Bjerke (67)F     Toto65
-OL,21,          19:20 USA (58)
+OL,4,pe 25.12. 14:30 Um}ker (50)F     Toto75
+OL,5,          13:48 Vincennes ( (79)
+OL,6,          13:48 Vincennes (47)
+OL,7,          13:00 Cagnes-Sur- (76)
+OL,8,          17:07 Wolvega (NL (77)
+OL,9,          17:45 Munich-Dagl (78)
+OL,10,          18:35 Orkla (67)F      Toto65
+OL,11,la 26.12. 13:00 Vermo (01)F      Toto75
+OL,12,          14:30 Solvalla (50)F   Toto75
+OL,13,          19:36 Bjerke (67)F     Toto65
+OL,14,          19:20 USA (58)
+OL,15,su 27.12. 13:07 Oulu (17)
+OL,16,          14:30 \rebro (50)F     Toto75
+OL,17,          18:50 Bergen (67)F     Toto65
+OL,18,ma 28.12. 18:07 Turku (05)
+OL,19,          19:40 Jarlsberg (68)F  Toto75
+OL,20,          13:20 Halmstad (55)B   Toto5
+OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Vermo (01)   26.12G 2/5
-OL,3,F1. l{ht|
-OL,4,   4 Tee{s Hullute J 22.12. 41,2x  5 565
-OL,5,F2. l{ht|
-OL,6,   6 High Hoof     J 22.12. 18,7   1  53
-OL,7,   9 Great Magic M J 22.12. 19,2   4  34
-OL,8,F3. l{ht|
-OL,9,   5 Pirttil{n Voi L 21.12. 32,1   1  28
-OL,10,   7 Mimas         L 21.12. 34,0   2  31
-OL,11,  10 Hurman Elli   L 21.12.      hll 382
-OL,12,F4. l{ht|
-OL,13,   3 Edit Tourraj  L 21.12. 17,5a  8 226
-OL,14,F5. l{ht|
-OL,15,  14 Tervatar      L 21.12. 32,8x 12 625
-OL,16,F6. l{ht|
-OL,17,   3 Duo De La Vie L 21.12. 18,7a  3 154
-OL,18,   7 Sisu Sun      L 21.12. 17,7a  2 135
-OL,19,F7. l{ht|
-OL,20,   9 Cirilla       T 23.12. 28,8a 10 513
+OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 2/6
+OL,3,F1.l{ht| T4-1       F2.l{ht| T4-2
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 1640 m     Ryhm{ajo 2140 m
+OL,6, G1 Girlpower W.F.*  G1 Olsims Hanna*
+OL,7, G2 Mill Eragon*     G2 Karl{ngs Jerven*
+OL,8, G3 Scotch Bonnet*   G3 Hagaz William*
+OL,9, G4 Alicia H.T.*     G4 Galliant*
+OL,10, G5 Honky Tonky Tour G5 F{rsta Flamma*
+OL,11, G6 Iga Zet*         G6 Slotts Berit*
+OL,12, G7 Promise'em*      G7 Haws Filur*
+OL,13, G8 Redvelvet Bros*  G8 Stj{rnscott*
+OL,14, G9 Glorious Brodde* G9 Pyret*
+OL,15,G10 Nice Birthday*  G10 Ava Embla*
+OL,16,G11 Howtobehave W.F.G11 Myllk{rrs Jenny*
+OL,17,G12 King of Dreams* G12 Artax Kiro*
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,22 +55,22 @@ PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Vermo (01)   26.12G 3/5
-OL,3,F8. l{ht|
-OL,4,   4 Revenge Vici  L 21.12. 16,4a  9  20
-OL,5,   6 King of Dream L 21.12. 15,4a  4 103
-OL,6,F10. l{ht|
-OL,7,   3 Aurora Blu    L 21.12. 16,1a  2  61
-OL,8,  10 Heartbreaker  L 21.12. 15,0a  3 372
-OL,9,F11. l{ht|
-OL,10,  11 Maleficent Ri L 21.12. 16,3a  7 480
-OL,11,F12. l{ht|
-OL,12,   1 Max di Quattr T 23.12.
-OL,13,   4 Brutal Match  L 21.12. 14,2a  1  89
-OL,14,   9 Goeland d'Hau T 23.12. 15,3   5 137
-OL,15,K
-OL,16,K
-OL,17,K
+OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 3/6
+OL,3,F3.l{ht| T4-3       F4.l{ht| T4-4
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Glenkinchie Grue G1 Hey There Delila
+OL,7, G2 Giant Goldman*   G2 Somebody's Emoti
+OL,8, G3 Macao de Busset* G3 Biondi Bishop*
+OL,9, G4 Van Gennip Sox*  G4 Federer Broline*
+OL,10, G5 Replika*         A5 Nilla Spiro*
+OL,11, G6 Molly Maya*      G6 Ethel Face*
+OL,12, G7 Gizli Lane*      G7 Sir H}leryd*
+OL,13, G8 Pinnacle Sox*    G8 Grace Kelly*
+OL,14, G9 Livi Outdo*      G9 Pearl Hazelaar*
+OL,15,A10 Thriving EconomyG10 Gordon Kronos*
+OL,16,G11 S.G.Fighter*    G11 Flat Tire Grue*
+OL,17,G12 L'avenir Y.*    G12 Agarita*
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,25 +81,25 @@ PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 4/5
-OL,3,F9.l{ht| T4-1       F10.l{ht| T4-2
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2120 m     Ryhm{ajo 2120 m
-OL,6, G1 Wiliam Way       G1 Stunning Spark
-OL,7, G2 Kiikku's Gagnant G2 Laurila's Johnny
-OL,8, G3 East Ward        G3 Aurora Blu
-OL,9, G4 Whodouthinkuare  G4 Stonecapes Yam
-OL,10, G5 Time for Me to F G5 Midsummer Sun*
-OL,11, G6 V{sterbo Gute    G6 Hollywood Wania
-OL,12, G7 Evert Knows      G7 Miss Vanjie*
-OL,13, G8 Damon Hill Treb  G8 Borups Diamant
-OL,14, G9 Jeppas Winston   G9 Princess Of Pana
-OL,15,G10 Mountain WolveriG10 Heartbreaker
-OL,16,G11 Empere's Battle G11 Stone Pockets Ex
-OL,17,G12 Yuvarajah       G12 Lady Nenya Sisu
-OL,18,K
-OL,19,K
-OL,20,K
+OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 4/6
+OL,3,F7.l{ht| T5-1       F8.l{ht| T5-2
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 1640 m     Tasoitusajo 2140 m
+OL,6, G1 Edima*           G1 Grim*
+OL,7, G2 Maybach W.F.*    G2 General Japp*
+OL,8, G3 S.G.Mistral*     G3 Faks Olle*
+OL,9, G4 Cool Trix*       G4 Eldar*
+OL,10, G5 Time Match*      G5 Guli Sanna*
+OL,11, G6 Devils Tongue*   G6 Eldbrand*
+OL,12, G7 From the Mine*   G7 [ngsfanny* F2160
+OL,13, A8 Selmer I.H.*     G8 Lill Elden*
+OL,14, G9 Epsom As*        G9 Olsims Arne*
+OL,15,G10 Mizai*          G10 Grisle Kongen G.
+OL,16,                    G11 M.H.Herkules*
+OL,17,                    G12 Teknologen*
+OL,18,                    G13 K{llsj|vikiF2180
+OL,19,                    G14 Mira Kiro*
+OL,20,                    G15 Ivarsviking*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -107,25 +107,51 @@ PN,46905
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 5/5
-OL,3,F11.l{ht| T4-3      F12.l{ht| T4-4
+OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 5/6
+OL,3,F9.l{ht| T5-3       F10.l{ht| T5-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2120 m     Tasoitusajo 4120 m
-OL,6, G1 Iveneverheardofy A1 Max di Quattro
-OL,7, G2 In Shiny Star    G2 Malone
-OL,8, G3 Like My Diamond  G3 Grande No Less
-OL,9, G4 V.G. Over Speed  G4 Brutal Match
-OL,10, G5 Oligarch         G5 Odin Orden
-OL,11, G6 Whirlwind        G6 Gianluca   F4140
-OL,12, G7 Pinball Wizard   G7 Mr Reddington
-OL,13, G8 Yes Ma'am        G8 Bitcoind' AF4160
-OL,14, G9 Precise Pulsion  G9 Goeland d'Haufor
-OL,15,G10 Macarena Sisu*  G10 Dundee As
-OL,16,G11 Maleficent RiverG11 Shackhills Twist
-OL,17,G12 BWT Hopi        G12 Bolt Kronos
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
+OL,6, G1 This Love*       G1 Kiwi Sisu*
+OL,7, G2 Adjacent Circuit G2 Full Speed Forwa
+OL,8, G3 Monir Southwind* G3 Conrads Palle*
+OL,9, G4 Gabor*           G4 Kalle Taxam*
+OL,10, G5 H{llebackens Nik G5 The Oak L.A.*
+OL,11, G6 Epicure U.S.*    G6 Arpi Broline*
+OL,12, G7 Dina Bay*        G7 Cester*
+OL,13, G8 Iron Cloud*      G8 Arctic Dominant*
+OL,14, G9 Teton Okey F2160 G9 B.Sacamano*
+OL,15,G10 Younameit*      G10 Global Delayed*
+OL,16,G11 Fructose*       G11 Andiamo*
+OL,17,G12 Megamind Sisu*  G12 Raven*
+OL,18,G13 Babish*
+OL,19,G14 Sensitive Tile*
+OL,20,G15 Sonoma L.A.*
+OL,21,K
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]MGL{ht|listat Um}ker (50)  25.12G 6/6
+OL,3,F11.l{ht| T5-5
+OL,4, L{mminveriset
+OL,5, Tasoitusajo 2140 m
+OL,6, G1 Spice*
+OL,7, A2 Epiphany Face*
+OL,8, G3 Flip Flop n'Fly*
+OL,9, G4 Jo Wilfried Zet*
+OL,10, G5 Funny Guy* F2160
+OL,11, G6 Miss Lemonade*
+OL,12, G7 Conrads Jessica*
+OL,13, G8 True Exception*
+OL,14, G9 Victory Vulcanus
+OL,15,G10 Suit Up Artist*
+OL,16,G11 So Far So Good Z
+OL,17,G12 Healthy Meal*
+OL,18,G13 Global Graceland
+OL,19,G14 Uno*
+OL,20,G15 Urgent Beat*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT

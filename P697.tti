@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,69700
+PN,69701
 SC,0000
 PS,8140
+CT,8,T
 OL,1,D]GMLS-OTTELUT           A]G19.12.  1/1
 OL,2,K
 OL,3,BLOPPUOTTELU
@@ -28,3 +29,30 @@ OL,23,K
 OL,24,
 OL,26,@
 FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,69702
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GMLS-OTTELUT           A]G19.12.  1/1
+OL,2,K
+OL,3,BLOPPUOTTELU
+OL,4,K
+OL,5, Vancouver     - New England  B1-0 (0-0)
+OL,6,FLaborda      63
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,GToronto        34  9 12 13  52-67   39
+OL,15,GAtlanta        34  9  6 19  43-60   33
+OL,16,GDC United      34  7 12 15  39-61   33
+OL,17,GMontreal       34  6  8 20  37-69   26
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
