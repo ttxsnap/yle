@@ -1,109 +1,30 @@
 DE,Yle TV1 HD
-PN,35401
-SC,0001
+PN,35400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Pe 25.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.00 Lumikki ja seitsem{n k{{pi|t{
-OL,5,A(7)ET
-OL,6,GKaunis prinsessa Lumikki pakenee
-OL,7,Gmets{{n pahaa kuningatarta ja l|yt{{
-OL,8,Guuden kodin ja turvapaikan seitsem{n
-OL,9,Giloisen k{{pi|n luota - kunnes
-OL,10,Gkuningatar l|yt{{ Lumikin j{lleen.
-OL,11,G(Snow White and the Seven Dwarfs, USA
-OL,12,G1937)
-OL,13,A---------------------------------------
-OL,14,BKlo 19.20 Anna laulu lahjaksi: Avaruus
-OL,15,ET
-OL,16,GIrina esitt{{ Tarleena Sammalkorven
-OL,17,Gsuomentaman Lumiukko-piirroselokuvan
-OL,18,GWalking In The Air -kappaleen.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 25.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.25 David Attenborough ja
-OL,5,Bvaltameret
-OL,6,GMit{ valtameret kertovat meille
-OL,7,Gmaapallon tulevaisuudesta? Sir David
-OL,8,GAttenborough vie katsojat
-OL,9,Gunohtumattomalle matkalle merten
-OL,10,Gsyvyyksiin ja paljastaa, miksi el{mme
-OL,11,Gennenn{kem{t|nt{ aikaa merien
-OL,12,Gtutkimuksessa. Dokumentissa yhdistyv{t
-OL,13,Gupeat luontokuvat, vakavat
-OL,14,Gymp{rist|kysymykset ja toivo merten
-OL,15,Gelpymisest{.
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 25.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.45 Toive-elokuva: Rare Exports
-OL,5,A(12)ET
-OL,6,GJalmari Helanderin vinksahtaneen
-OL,7,Ghuumorin t{ytt{m{ j{nnitysfantasia ja
-OL,8,Guusi tulkinta joulun myyteist{. T{n{
-OL,9,Gjouluna jokainen uskoo joulupukkiin. N:
-OL,10,GJorma Tommila, Tommi Korpela, Rauno
-OL,11,GJuvonen, Onni Tommila. (2010) (U)
+OL,4,BKlo 22.05 Groovymeisseli:
+OL,5,BGroovymeisseli: Oikea joulu - The Right
+OL,6,BChristmasET
+OL,7,GJouluista tunnelmaa Aki Sirkesalon ja
+OL,8,GSami Saaren johdolla. Jouluinen
+OL,9,GGroovymeisseli etsii vastausta
+OL,10,Gkysymykseen millainen on oikea joulu.
+OL,11,G(1997)(U)
 OL,12,A---------------------------------------
-OL,13,BKlo 22.05 Groovymeisseli:
-OL,14,BGroovymeisseli: Oikea joulu - The Right
-OL,15,BChristmasET
-OL,16,GJouluista tunnelmaa Aki Sirkesalon ja
-OL,17,GSami Saaren johdolla. Jouluinen
-OL,18,GGroovymeisseli etsii vastausta
-OL,19,Gkysymykseen millainen on oikea joulu.
-OL,20,G(1997)(U)
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 25.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.30 Blockfest 2026: AresET
-OL,5,GAres esiintyi viime elokuussa
-OL,6,GBlockfestiss{. Viime vuoden
-OL,7,Gkuunnelluimman albumin julkaissut Ares
-OL,8,Gon Suomen uuden aallon rap-kent{n
-OL,9,Guranuurtaja, joka tekee musiikkia
-OL,10,Gt{ysin omalla tyylill{{n.
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,13,BKlo 23.30 Blockfest 2026: AresET
+OL,14,GAres esiintyi viime elokuussa
+OL,15,GBlockfestiss{. Viime vuoden
+OL,16,Gkuunnelluimman albumin julkaissut Ares
+OL,17,Gon Suomen uuden aallon rap-kent{n
+OL,18,Guranuurtaja, joka tekee musiikkia
+OL,19,Gt{ysin omalla tyylill{{n.
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

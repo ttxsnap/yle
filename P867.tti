@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1,D] G    S[TEILYTURVASIVUT         G 2/2
 OL,2,K
-OL,3,FS{teilytilanne 25.12.2026 klo 17.00
+OL,3,FS{teilytilanne 25.12.2026 klo 23.00
 OL,4,K
 OL,5, Asema                mikroSv/h
 OL,6, Helsinki             0,12
@@ -45,11 +45,11 @@ OL,12, Kuopio               0,09
 OL,13, Lahti                0,10
 OL,14, Lappeenranta         0,11
 OL,15, Loviisa              0,16
-OL,16, Oulu                 0,13
-OL,17, Rauma                0,10
+OL,16, Oulu                 0,14
+OL,17, Rauma                0,11
 OL,18, Rovaniemi            0,08
 OL,19, Sein{joki            0,10
-OL,20, Tampere              0,14
+OL,20, Tampere              0,15
 OL,21, Turku                0,16
 OL,22,K
 OL,23,K

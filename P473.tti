@@ -3,53 +3,93 @@ PN,47301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          EUROJACKPOT          G 1/5
+OL,1,D]G          EUROJACKPOT          G 1/6
 OL,2,K
 OL,3,FPerjantaiarvonta 25.12.2026 KIERROS 52
 OL,4,K
-OL,5,BM Eurojackpot-arvonta perjantai-iltana
+OL,5,B   P[[NUMEROT:  G8,29,34,44,49
+OL,6,B   T[HTINUMEROT:G2,6
 OL,7,K
-OL,8,BM     veikkaus.fi:n tulossivulla.
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
-OL,13,K
-OL,14,CM           n. 68 000 000 E
-OL,16,K
-OL,17,BMPeliaika p{{ttyy perjantaina klo 20.00
-OL,19,K
-OL,20,K
+OL,8,G Voittonumerot:
+OL,9,G 5+2 oikein               - E
+OL,10,G 5+1  "        2 277 645,40 E (1)
+OL,11,G 5    "          321 121,50 E
+OL,12,G 4+2  "            5 885,30 E
+OL,13,G 4+1  "              353,10 E
+OL,14,G 3+2  "              162,00 E
+OL,15,G 4    "              123,90 E
+OL,16,G 2+2  "               25,40 E
+OL,17,G 3+1  "               22,00 E
+OL,18,G 3    "               18,30 E
+OL,19,G 1+2  "               11,90 E
+OL,20,G 2+1  "               10,30 E
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdM[Ok
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@qdN]OkrdN]OksdN]OktdN]OkudN]OkvdN]OkwdN
+OL,26,A]OkxdN]OkydN]OkzdN]Ok{dN]Ok|dN]Ok
 PN,47302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G        PERJANTAI-JOKERI       G 2/5
+OL,1,D]G        PERJANTAI-JOKERI       G 2/6
 OL,2,K
 OL,3,F         25.12.2026 KIERROS 52
 OL,4,K
-OL,5,BMJokeri arvonnan tulos perjantai-iltana
-OL,7,K
-OL,8,BM      veikkaus.fi:n tulossivulla
-OL,10,K
-OL,11,BM      Jaossa t{ysosumien kesken
-OL,13,K
-OL,14,CM             1 000 000 E
-OL,16,K
-OL,17,BMPeliaika p{{ttyy perjantaina klo 20.00
-OL,19,K
-OL,20,K
+OL,5,B      Voittonumero:G8 5 6 8 8 5C1
+OL,6,K
+OL,7,B      Voitonjako:
+OL,8,G      7 oikein             - E
+OL,9,G      6  "         20 000,00 E (1)
+OL,10,G      5  "            500,00 E
+OL,11,G      4  "             50,00 E
+OL,12,G      3  "              6,00 E
+OL,13,G      2  "              3,00 E
+OL,14,B      Tuplaus-voitonjako:
+OL,15,G      7 oikein             - E
+OL,16,G      6  "         40 000,00 E (1)
+OL,17,G      5  "          1 000,00 E
+OL,18,G      4  "            100,00 E
+OL,19,G      3  "             12,00 E
+OL,20,G      2  "              6,00 E
 OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vdLYOk
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@pDO^OkqDO^OkrDO^OksDO^OktDO^OkuDO^OkwDO
+OL,26,A^OkxDO^OkyDO^OkzDO^Ok{DO^Ok|DO^Ok
 PN,47303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          EUROJACKPOT          G 3/5
+OL,1,D]G      PERJANTAI-LOMATONNI      G 3/6
+OL,2,K
+OL,3,F         25.12.2026 KIERROS 52
+OL,4,K
+OL,5,BOikea rivi:GKairo 89
+OL,6,K
+OL,7,BVoitonjako:
+OL,8,K
+OL,9,GKaupunki ja numero
+OL,10,Goikein              1 000,00 E (8)
+OL,11,K
+OL,12,GKaupunki oikein         5,00 E
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,C   Tulokset s{hk|postiin osoitteesta
+OL,23,C       veikkaus.fi/tulosviestit
+OL,26,@rDO^OktDO^Ok
+PN,47304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G          EUROJACKPOT          G 4/6
 OL,2,K
 OL,3,F Tiistaiarvonta 22.12.2026 KIERROS 52
 OL,4,K
@@ -74,11 +114,11 @@ OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit
 OL,26,@qdN]OkrdN]OksdN]OktdN]OkudN]OkvdN]OkwdN
 OL,26,A]OkxdN]OkydN]OkzdN]Ok{dN]Ok|dN]Ok
-PN,47304
-SC,0004
+PN,47305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         TIISTAI-JOKERI        G 4/5
+OL,1,D]G         TIISTAI-JOKERI        G 5/6
 OL,2,K
 OL,3,F         22.12.2026 KIERROS 52
 OL,4,K
@@ -103,11 +143,11 @@ OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit
 OL,26,@pDO^OkqDO^OkrDO^OksDO^OktDO^OkuDO^OkwDO
 OL,26,A^OkxDO^OkyDO^OkzDO^Ok{DO^Ok|DO^Ok
-PN,47305
-SC,0005
+PN,47306
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G       TIISTAI-LOMATONNI       G 5/5
+OL,1,D]G       TIISTAI-LOMATONNI       G 6/6
 OL,2,K
 OL,3,F         22.12.2026 KIERROS 52
 OL,4,K

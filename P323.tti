@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,32301
-SC,0001
+PN,32300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
+OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Perjantai 25.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 16.00GNimip{iv{onnittelu: 25.12.
-OL,6, 16.10GTalvipihan jouluG(S)ET
-OL,7, 18.00GLumilinnaG(S)ET
-OL,8, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,9, 18.45GEgenlandin matkakohteetETBA
-OL,10, 19.00GLinnaG(7)ETBA
-OL,11, 19.29GYle Uutiset 20.30ETFA
-OL,12, 20.00GHormonit!G(7)ETBA
-OL,13, 20.42GV{{peli K|rmy ja Marsalkan sauva
-OL,14,      G(S)ET
-OL,15, 21.11GV{{peli K|rmy ja Marsalkan sauva
-OL,16,      G(S)ET
-OL,17, 21.39GV{{peli K|rmy ja Marsalkan sauva
-OL,18,      G(S)ET
-OL,19, 22.08GV{{peli K|rmy ja Marsalkan sauva
-OL,20,      G(S)ET
-OL,21, 22.38GV{{peli K|rmy ja Marsalkan sauva
-OL,22,      G(S)ET
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Perjantai 25.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 20.00GHormonit!G(7)ETBA
-OL,6, 20.42GV{{peli K|rmy ja Marsalkan sauva
-OL,7,      G(S)ET
-OL,8, 21.11GV{{peli K|rmy ja Marsalkan sauva
-OL,9,      G(S)ET
-OL,10, 21.39GV{{peli K|rmy ja Marsalkan sauva
-OL,11,      G(S)ET
-OL,12, 22.08GV{{peli K|rmy ja Marsalkan sauva
-OL,13,      G(S)ET
-OL,14, 22.38GV{{peli K|rmy ja Marsalkan sauva
-OL,15,      G(S)ET
-OL,16, 23.07GV{{peli K|rmy ja Marsalkan sauva
-OL,17,      G(S)ET
+OL,5, 21.39GV{{peli K|rmy ja Marsalkan sauva
+OL,6,      G(S)ET
+OL,7, 22.08GV{{peli K|rmy ja Marsalkan sauva
+OL,8,      G(S)ET
+OL,9, 22.38GV{{peli K|rmy ja Marsalkan sauva
+OL,10,      G(S)ET
+OL,11, 23.07GV{{peli K|rmy ja Marsalkan sauva
+OL,12,      G(S)ET
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

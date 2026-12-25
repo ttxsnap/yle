@@ -1,37 +1,8 @@
 DE,Yle TV1 HD
-PN,77501
-SC,0001
+PN,77500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Wj5$B]DYle Teema & Fem    Fredag 25.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 16.20 Makari - Sicilianska
-OL,5,BmordmysterierA(12)
-OL,6,GS{song 4, 6/8. Dj{vulens dansinbjudan
-OL,7,G2/2. Sanningen brinner inte upp i eld
-OL,8,Goch ondskan f}r sitt straff, men ibland
-OL,9,Gkostar det p}. Kan Saverio st|tta
-OL,10,GArianna n{r hon hamnar i trubbel?
-OL,11,A---------------------------------------
-OL,12,BKl. 17.16 Levande arkiv: Vinterliv i
-OL,13,BHelsingfors
-OL,14,GNyhetsjournalen ber{ttar att
-OL,15,Ghelsingforsborna f|rberedde sig f|r
-OL,16,Gjulen 1953 i kallt vinterv{der. K|lden
-OL,17,Gf|rsv}rade sj|farten och vinterbad blev
-OL,18,Gallt popul{rare. Produktion: Lii-Filmi.
-OL,19,G(1953)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@lDFLqp
-PN,77502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    Fredag 25.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 17.25 Julledigt i KorvatunturiET
@@ -54,3 +25,6 @@ OL,20,Gleende och p}minner om julens sanna
 OL,21,Ganda - samvaro och f|rst}else f|r
 OL,22,Gvarandra. (2025) Syntolkad p} svenska.
 OL,23,B]D         Yle Fem programtabl} s. 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
