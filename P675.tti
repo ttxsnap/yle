@@ -3,7 +3,7 @@ PN,67501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 26.12.G 1/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 26.12.G 1/3
 OL,2,K
 OL,3, Bolton        - Burnley      B2-1 (0-0)
 OL,4,FIling-Junior 47FBanel        67
@@ -12,44 +12,71 @@ OL,6,K
 OL,7, Sheffield U   - MiddlesbroughB1-0 (1-0)
 OL,8,FDiaz         18
 OL,9,K
-OL,10,Bklo 17.00
-OL,11,K
-OL,12, Blackburn     - Birmingham   F0-1 (0-1)
-OL,13,                FVicente      39
-OL,14,K
-OL,15, Cardiff       - Millwall     F0-1 (0-1)
-OL,16,                FServais      19
-OL,17,K
-OL,18, Charlton      - Southampton  F1-1 (1-1)
-OL,19,FGodden       24FAzaz         45+2
+OL,10, Blackburn     - Birmingham   B0-2 (0-1)
+OL,11,ACantwell # 90+1FVicente      39
+OL,12,                FGray         85
+OL,13,K
+OL,14, Cardiff       - Millwall     B0-1 (0-1)
+OL,15,                FServais      19
+OL,16,K
+OL,17, Charlton      - Southampton  B2-1 (1-1)
+OL,18,FGodden       24FAzaz         45+2
+OL,19,FGodden       64
 OL,20,K
-OL,21, Lincoln City  - West BromwichF0-0 (0-0)
-OL,22,K
+OL,21, Lincoln City  - West BromwichB0-0
+OL,22,                ANzingoula  # 88
 OL,23,K
 PN,67502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 26.12.G 2/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 26.12.G 2/3
 OL,2,K
-OL,3, Portsmouth    - Watford      F3-1 (3-1)
+OL,3, Portsmouth    - Watford      B4-4 (3-1)
 OL,4,FBailey       08FBravo        45+1
-OL,5,FSwanson      11
-OL,6,FShade        44
-OL,7,K
-OL,8, Preston       - Derby        F0-0 (0-0)
-OL,9,K
-OL,10, QPR           - Bristol City F0-0 (0-0)
+OL,5,FSwanson      11FBoadu        48
+OL,6,FShade        44FDia        om87
+OL,7,FKamara       78FBravo        89
+OL,8,K
+OL,9, Preston       - Derby        B1-1 (0-0)
+OL,10,FDevine     90+3FFraulo       73
 OL,11,K
-OL,12, Stoke         - Wrexham      F0-2 (0-2)
-OL,13,                FBroadhead    36
-OL,14,                FEkomi`       42
-OL,15,K
-OL,16, West Ham      - Norwich      F1-1 (1-1)
-OL,17,FCastellanos  22FMusaba       36
+OL,12, QPR           - Bristol City B1-1 (0-0)
+OL,13,FMulugeta     86FGreenwood    90+2
+OL,14,K
+OL,15, Stoke         - Wrexham      B1-2 (0-2)
+OL,16,FManhoef      59FBroadhead    36
+OL,17,                FEkomi`       42
 OL,18,K
-OL,19, Wolverhampton - Swansea      F1-0 (1-0)
-OL,20,FArmstrong    23
+OL,19, West Ham      - Norwich      B1-1 (1-1)
+OL,20,FCastellanos  22FMusaba       36
+OL,21,K
+OL,22,K
+OL,23,K
+PN,67503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 26.12.G 3/3
+OL,2,K
+OL,3, Wolverhampton - Swansea      B2-2 (1-0)
+OL,4,FArmstrong    23FStewart      72
+OL,5,FMan`         78FOpoku        90+1
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

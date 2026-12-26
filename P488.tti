@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,48800
-SC,0000
+PN,48801
+SC,0001
 PS,8140
-OL,1,D]G     VEDONLY\NNIN TULOKSIA      1/1
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/4
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G14 PHI Eagle - HOU Texan   13-17 204,93
@@ -12,11 +13,65 @@ OL,7,G20 DEN Bronc - BUF Bills   20-24 146,66
 OL,8,G22 LA Lakers - PHI 76ers 104-126 5309,9
 OL,9,G13 Aston Villa - Leeds U     2-0  10,84
 OL,10,G14 Botnia - HIFK             6-0 223,30
-OL,11,K
-OL,12,CMONIVETO
-OL,13,G 6 LA Lakers - PHI 76ers 104-126
-OL,14,G   MIN Twolv - OKC Thund 107-114
-OL,15,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,11,G15 Skellefte} - Lule}        1-3  40,73
+OL,12,G 1 KalPa - HIFK              1-5  49,82
+OL,13,G 2 Jukurit - SaiPa           6-3 192,08
+OL,14,G 3 K-Espoo - Pelicans        2-4  23,94
+OL,15,G 4 TPS - [ss{t               4-4  38,03
+OL,16,G 5 Jokerit - HPK             3-0  40,44
+OL,17,G 6 Tappara - KooKoo          2-2  14,09
+OL,18,G 7 K{rp{t - JYP              1-5  61,01
+OL,19,G 8 Sport - Lukko             5-1  95,52
+OL,20,G16 Tottenham - Bournemou     1-0  11,70
+OL,21,G17 Kouvot - Lahti Basket   92-72 925,84
+OL,22,G 9 Hull - Liverpool          1-1   9,76
+OL,23,G18 Tshek.U20 - Norja U20     8-3  60,79
+PN,48802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/4
+OL,2,K
+OL,3,CMONIVETO
+OL,4,G 6 LA Lakers - PHI 76ers 104-126
+OL,5,G   MIN Twolv - OKC Thund 107-114
+OL,6,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,7,K
+OL,8,G 7 Aston Villa - Leeds U     2-0
+OL,9,G   Tottenham - Bournemou     1-0
+OL,10,G   Fulham - Brighton         0-4
+OL,11,G   1. voittoluokka             5 881,50
+OL,12,K
+OL,13,G 8 K{rp{t - JYP              1-5
+OL,14,G   KalPa - HIFK              1-5
+OL,15,G   Jokerit - HPK             3-0
+OL,16,G   TPS - [ss{t               4-4
+OL,17,G   2. voittoluokka            60 393,67
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/4
+OL,2,K
+OL,3,CVeikkaus.fi:st{ voit hakea pelien
+OL,4,Ctulokset helposti ja nopeasti.
+OL,5,K
+OL,6,CP[IV[N TRIO
+OL,7,G 2 Puoliaika/lopputulos
+OL,8,G   A: Tottenham - Bournemouth
+OL,9,G   B: Ipswich T - Brentford
+OL,10,G   C: Fulham - Brighton
+OL,11,G   A: 1 1/1                      100.43
+OL,12,G   B: 5 X/X
+OL,13,G   C: 9 2/2
+OL,14,G   Poissa: -
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +80,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/4
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 5 Otteluiden maalim{{r{t
+OL,5,G   A: KalPa - HIFK
+OL,6,G   B: Jokerit - HPK
+OL,7,G   C: Jukurit - SaiPa
+OL,8,G   A: 6 6 maalia                1668.59
+OL,9,G   B: 3 3 maalia
+OL,10,G   C: 9 9 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

@@ -1,63 +1,8 @@
 DE,Yle TV1 HD
-PN,34801
-SC,0001
+PN,34800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
-OL,2,Sj5$Q]CYle Radio Suomi         La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.10 Entisten nuorten s{vellahja
-OL,5,GJuontajana on Juha-Pekka Taskinen. ENS
-OL,6,G(v{li) oma toive tai haaste 16149 (0,40
-OL,7,Ge).Fyle.fi/ensG
-OL,8,A---------------------------------------
-OL,9,BKlo 18.02 Sekahaku - Heidi Pakarinen
-OL,10,GRautaisannos tanssittavan
-OL,11,Giskelm{musiikin yst{ville.
-OL,12,A---------------------------------------
-OL,13,BKlo 18.55 Tapaninp{iv{ Radio Suomessa
-OL,14,GTapaninp{iv{n illassa seurananne Anna
-OL,15,GKer{nen.
-OL,16,A---------------------------------------
-OL,17,BKlo 19.05 Toni Laaksosen Tapanintanssit
-OL,18,GT{ll{ tanssilattialla on tilaa
-OL,19,Gkaikille! Toni Laaksonen tarjoilee
-OL,20,Gkattauksen jalan alle menev{{
-OL,21,Gmenomusiikkia meilt{ ja maailmalta -
-OL,22,Gilman vuosirajotteita.
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Sj5$Q]CYle Radio Suomi         La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.03 Toni Laaksosen Tapanintanssit
-OL,5,GT{ll{ tanssilattialla on tilaa
-OL,6,Gkaikille! Toni Laaksonen tarjoilee
-OL,7,Gkattauksen jalan alle menev{{
-OL,8,Gmenomusiikkia meilt{ ja maailmalta -
-OL,9,Gilman vuosirajotteita.
-OL,10,A---------------------------------------
-OL,11,BKlo 21.07 Tapaninp{iv{ Radio Suomessa
-OL,12,GTapaninp{iv{n illassa seurananne Anna
-OL,13,GKer{nen. Voit osallistua l{hetykseen
-OL,14,Gl{hett{m{ll{ WhatsApp-viestin numeroon
-OL,15,G040 14 55 666.
-OL,16,A---------------------------------------
-OL,17,BKlo 21.55 Tapaninp{iv{ Radio Suomessa
-OL,18,GTapaninp{iv{n illassa seurananne Anna
-OL,19,GKer{nen.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Sj5$Q]CYle Radio Suomi         La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.05 Meno-Millennium
@@ -80,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

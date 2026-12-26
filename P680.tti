@@ -5,13 +5,13 @@ PS,8140
 CT,8,T
 OL,1,G]AITALIAN SERIE B       B]D26.12.D 1/3
 OL,2,K
-OL,3, Avellino      - Juve Stabia  G18.15
-OL,4,K
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
+OL,3, Avellino      - Juve Stabia  B6-0 (3-0)
+OL,4,FRusso        19
+OL,5,FCheddira     36
+OL,6,FCheddira     44
+OL,7,FRusso        73
+OL,8,FMoruzzi      79
+OL,9,FPandolfi   90+1
 OL,10,K
 OL,11,K
 OL,12,K
@@ -35,8 +35,8 @@ OL,2,K
 OL,3,BPalermo         18 12  5  1  43-21   41
 OL,4,BModena          18 12  3  3  32-12   39
 OL,5,FMantova         18  9  6  3  30-20   33
-OL,6,FSudtirol        18  7  7  4  20-19   28
-OL,7,FAvellino        18  7  6  5  28-20   27
+OL,6,FAvellino        19  8  6  5  34-20   30
+OL,7,FSudtirol        18  7  7  4  20-19   28
 OL,8,FAscoli          18  6  9  3  28-22   27
 OL,9,FCarrarese       18  8  3  7  21-18   27
 OL,10,FBenevento       18  7  5  6  30-22   26
@@ -48,7 +48,7 @@ OL,15,GCesena          18  5  7  6  21-23   22
 OL,16,GS.S. Arezzo     18  6  4  8  15-29   22
 OL,17,GCatanzaro       18  5  5  8  24-30   20
 OL,18,BPadova          18  5  5  8  19-25   20
-OL,19,BJuve Stabia     18  6  5  7  22-26   19
+OL,19,BJuve Stabia     19  6  5  8  22-32   19
 OL,20,FEntella         18  3  5 10  15-28   14
 OL,21,FEmpoli          18  3  5 10  20-34   14
 OL,22,FLR Vicenza      18  2  6 10  20-36   12
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,G]AITALIAN SERIE B       B]D      D 3/3
 OL,2,K
-OL,3,B26.12.
-OL,4, Avellino      - Juve Stabia  F18.15
-OL,5,K
-OL,6,B27.12.
-OL,7, Modena        - Palermo      F13.30
-OL,8, S.S. Arezzo   - LR Vicenza   F16.00
-OL,9, Catanzaro     - Empoli       F16.00
-OL,10, Cremonese     - Ascoli       F16.00
-OL,11, Entella       - Benevento    F16.00
-OL,12, Mantova       - Padova       F16.00
-OL,13, Sudtirol      - Carrarese    F16.00
-OL,14, Cesena        - Pisa         F18.15
-OL,15, Sampdoria     - Verona       F20.30
-OL,16,K
-OL,17,B09.01.
-OL,18, Cesena        - Modena       F16.00
-OL,19, Juve Stabia   - Sampdoria    F16.00
-OL,20, LR Vicenza    - Entella      F16.00
-OL,21, Mantova       - Carrarese    F16.00
-OL,22, Padova        - Cremonese    F16.00
-OL,23, Sudtirol      - Benevento    F16.00
+OL,3,B27.12.
+OL,4, Modena        - Palermo      F13.30
+OL,5, S.S. Arezzo   - LR Vicenza   F16.00
+OL,6, Catanzaro     - Empoli       F16.00
+OL,7, Cremonese     - Ascoli       F16.00
+OL,8, Entella       - Benevento    F16.00
+OL,9, Mantova       - Padova       F16.00
+OL,10, Sudtirol      - Carrarese    F16.00
+OL,11, Cesena        - Pisa         F18.15
+OL,12, Sampdoria     - Verona       F20.30
+OL,13,K
+OL,14,B09.01.
+OL,15, Cesena        - Modena       F16.00
+OL,16, Juve Stabia   - Sampdoria    F16.00
+OL,17, LR Vicenza    - Entella      F16.00
+OL,18, Mantova       - Carrarese    F16.00
+OL,19, Padova        - Cremonese    F16.00
+OL,20, Sudtirol      - Benevento    F16.00
+OL,21, Palermo       - Empoli       F18.15
+OL,22, S.S. Arezzo   - Verona       F20.30
+OL,23,K

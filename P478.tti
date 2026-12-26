@@ -3,7 +3,89 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 52      G 1/4
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/7
+OL,2,B        TULOKSET 26.12.2026
+OL,3,  1 Newcastle U  - Manchester CB
+OL,4,  2 Hull         - Liverpool   B  1-1 X
+OL,5,  3 Fulham       - Brighton    B  0-4 2
+OL,6,B--------------------------------------
+OL,7,  4 Ipswich T    - Brentford   B  0-0 X
+OL,8,  5 Tottenham    - Bournemouth B  1-0 1
+OL,9,  6 Everton      - Sunderland  B  0-2 2
+OL,10,B--------------------------------------
+OL,11,  7 Wolverhampto - Swansea     B  2-2 X
+OL,12,  8 Stoke        - Wrexham     B  1-2 2
+OL,13,  9 Lincoln C    - West BromwicB  0-0 X
+OL,14,B--------------------------------------
+OL,15, 10 Charlton     - Southampton B  2-1 1
+OL,16, 11 Blackburn    - Birmingham  B  0-2 2
+OL,17, 12 QPR          - Bristol C   B  1-1 X
+OL,18, 13 West Ham     - Norwich C   B  1-1 X
+OL,19,FKohteet 1 - 7 Minivakiota
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 2/7
+OL,2,B        TULOKSET 26.12.2026
+OL,3,K
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G      Liiga-Vakio 4 KRS 52     G 3/7
+OL,2,B        TULOKSET 26.12.2026
+OL,3,  1 K{rp{t       - JYP         B  1-5 2
+OL,4,  2 KalPa        - HIFK        B  1-5 2
+OL,5,  3 Jokerit      - HPK         B  3-0 1
+OL,6,B--------------------------------------
+OL,7,  4 TPS          - [ss{t       B  4-4 X
+OL,8,  5 Jukurit      - SaiPa       B  6-3 1
+OL,9,  6 Sport        - Lukko       B  5-1 1
+OL,10,B--------------------------------------
+OL,11,  7 Tappara      - KooKoo      B  2-2 X
+OL,12,  8 K-Espoo      - Pelicans    B  2-4 2
+OL,13,K
+OL,14,BVoitonjako:G8 oikein    2 530,24 E (3)
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@vDQbOk
+PN,47804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G      Futisvakio 8 KRS 52      G 4/7
 OL,2,B        TULOKSET 24.12.2026
 OL,3,  1 Olympiakos   - A.E.K.      B  1-1 X
 OL,4,  2 Portimonense - Lusit. LouroB  1-0 1
@@ -27,11 +109,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@xdPaOk
-PN,47802
-SC,0002
+PN,47805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G       NBA-Vakio 9 KRS 52      G 2/4
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 5/7
 OL,2,B        TULOKSET 24.12.2026
 OL,3,  1 ATL Hawks   - DET PistonsB129-102 1
 OL,4,  2 ORL Magic   - CHA HornetsB114-129 2
@@ -54,11 +136,11 @@ OL,20,FKohteet 1 - 7 Minivakiota
 OL,21,C>>>>>>
 OL,22,K
 OL,23,K
-PN,47803
-SC,0003
+PN,47806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G       NBA-Vakio 9 KRS 52      G 3/4
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 6/7
 OL,2,B        TULOKSET 24.12.2026
 OL,3, 14 SAC Kings   - DAL MavericB111-117 2
 OL,4, 15 LA Clippers - GS WarriorsB114-109 1
@@ -82,18 +164,18 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@pdM[OkqdM[OkwdM[Ok
-PN,47804
-SC,0004
+PN,47807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      NBA-Vakio 11 KRS 52      G 4/4
+OL,1,D]G      NBA-Vakio 11 KRS 52      G 7/7
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 BOS Celtics - MIA Heat   B131-85  1
 OL,4,  2 LA Lakers   - PHI 76ers  B104-126 2
 OL,5,  3 MIN Twolves - OKC ThunderB107-114 2
 OL,6,B--------------------------------------
 OL,7,  4 GS Warriors - DEN NuggetsB108-116 2
-OL,8,  5 WSH Wizards  - POR TrailblaB
+OL,8,  5 WSH Wizards - POR TrailblB123-113 1
 OL,9,  6 ATL Hawks    - CHA Hornets B
 OL,10,B--------------------------------------
 OL,11,  7 UTA Jazz     - IND Pacers  B

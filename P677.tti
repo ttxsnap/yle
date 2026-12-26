@@ -5,45 +5,45 @@ PS,8140
 CT,8,T
 OL,1,D]GSKOTLANNIN VALIOLIIGA G]D26.12.D 1/3
 OL,2,K
-OL,3,Bklo 17.00
-OL,4,K
-OL,5, Celtic        - Motherwell   F0-0 (0-0)
-OL,6,K
-OL,7, Dundee FC     - St. Mirren   F1-1 (1-1)
-OL,8,FWestley      45FFieldson     39
-OL,9,K
-OL,10, Falkirk       - Dundee UnitedF0-1 (0-1)
-OL,11,                FEsselink     30
-OL,12,K
-OL,13, St. Johnstone - Aberdeen     F2-1 (2-1)
-OL,14,FKnoester   om10FNisbet       06
-OL,15,FDiabate      34
-OL,16,K
-OL,17, Kilmarnock    - Rangers      G19.45
+OL,3, Celtic        - Motherwell   B1-1 (0-0)
+OL,4,FDonovan    90+4FLevitt       85
+OL,5,K
+OL,6, Dundee FC     - St. Mirren   B3-2 (1-1)
+OL,7,FWestley      45FHay        om39
+OL,8,FHay          62FNsio         85
+OL,9,FHamilton     83
+OL,10,K
+OL,11, Falkirk       - Dundee UnitedB0-1 (0-1)
+OL,12,                FEsselink     30
+OL,13,K
+OL,14, St. Johnstone - Aberdeen     B2-3 (2-1)
+OL,15,FKnoester   om10FNisbet       06
+OL,16,FDiabate      34FYogane       61
+OL,17,                FMahou        77
 OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,19, Kilmarnock    - Rangers      B1-4 (0-2)
+OL,20,FKiltie       75FFernandez    06
+OL,21,                FNaderi       32
+OL,22,                FMcCarthy   om56
+OL,23,                FKim          70
 PN,67702
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GSKOTLANNIN VALIOLIIGA G]D      D 2/3
 OL,2,K
-OL,3,FRangers         18 14  3  1  37-15   45
-OL,4,FCeltic          18 14  1  3  44-16   43
+OL,3,FRangers         19 15  3  1  41-16   48
+OL,4,FCeltic          19 14  2  3  45-17   44
 OL,5,FHearts          18 11  2  5  50-28   35
-OL,6,FFalkirk         19  7  6  6  26-21   27
-OL,7,FDundee United   18  7  5  6  26-30   26
-OL,8,FSt. Johnstone   18  5  6  7  29-35   21
-OL,9,BSt. Mirren      19  6  3 10  22-38   21
-OL,10,BMotherwell      19  5  5  9  22-28   20
-OL,11,BDundee FC       19  6  2 11  22-35   20
-OL,12,BHibernian       18  5  3 10  22-30   18
-OL,13,BAberdeen        19  5  3 11  22-32   18
-OL,14,BKilmarnock      19  5  3 11  24-38   18
+OL,6,FDundee United   19  8  5  6  27-30   29
+OL,7,FFalkirk         20  7  6  7  26-22   27
+OL,8,FDundee FC       20  7  2 11  25-37   23
+OL,9,BMotherwell      20  5  6  9  23-29   21
+OL,10,BSt. Johnstone   19  5  6  8  31-38   21
+OL,11,BAberdeen        20  6  3 11  25-34   21
+OL,12,BSt. Mirren      20  6  3 11  24-41   21
+OL,13,BHibernian       18  5  3 10  22-30   18
+OL,14,BKilmarnock      20  5  3 12  25-42   18
 OL,15,K
 OL,16,K
 OL,17,K
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]GSKOTLANNIN VALIOLIIGA G]D      D 3/3
 OL,2,K
-OL,3,B26.12.
-OL,4, Kilmarnock    - Rangers      F19.45
+OL,3,B27.12.
+OL,4, Hearts        - Hibernian    F14.00
 OL,5,K
-OL,6,B27.12.
-OL,7, Hearts        - Hibernian    F14.00
-OL,8,K
-OL,9,B30.12.
-OL,10, Aberdeen      - Motherwell   F21.45
-OL,11, Dundee United - Celtic       F21.45
-OL,12, Hibernian     - St. Mirren   F21.45
-OL,13, Kilmarnock    - Falkirk      F21.45
-OL,14, Rangers       - Dundee FC    F21.45
-OL,15, St. Johnstone - Hearts       F21.45
-OL,16,K
-OL,17,B02.01.
-OL,18, Dundee FC     - Dundee UnitedF14.30
-OL,19, Falkirk       - Hibernian    F17.00
-OL,20, Hearts        - Kilmarnock   F17.00
-OL,21, Motherwell    - St. JohnstoneF17.00
-OL,22,K
+OL,6,B30.12.
+OL,7, Aberdeen      - Motherwell   F21.45
+OL,8, Dundee United - Celtic       F21.45
+OL,9, Hibernian     - St. Mirren   F21.45
+OL,10, Kilmarnock    - Falkirk      F21.45
+OL,11, Rangers       - Dundee FC    F21.45
+OL,12, St. Johnstone - Hearts       F21.45
+OL,13,K
+OL,14,B02.01.
+OL,15, Dundee FC     - Dundee UnitedF14.30
+OL,16, Falkirk       - Hibernian    F17.00
+OL,17, Hearts        - Kilmarnock   F17.00
+OL,18, Motherwell    - St. JohnstoneF17.00
+OL,19,K
+OL,20,B03.01.
+OL,21, Rangers       - Celtic       F14.00
+OL,22, St. Mirren    - Aberdeen     F16.30
 OL,23,K

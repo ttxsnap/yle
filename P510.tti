@@ -3,7 +3,34 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           KESKIVIIKKOG 1/5
+OL,1,D]GPirkanmaa           LAUANTAI   G 1/5
+OL,2,K
+OL,3,BKuusi sairaalaan Juupajoella
+OL,4,Bsattuneesta kolarista
+OL,5,GPirkanmaalla Juupajoella on sattunut
+OL,6,Gkahden henkil|auton kolari,
+OL,7,Gpelastuslaitos tiedottaa.
+OL,8,FPelastuslaitoksen mukaan kuusi henkil|{
+OL,9,Fon kuljetettu sairaalahoitoon.
+OL,10,GPelastustoiminta on onnettomuuspaikalla
+OL,11,Gk{ynniss{, ja paikalla on useita
+OL,12,Gpelastuslaitoksen, ensihoidon sek{
+OL,13,Gpoliisin yksik|it{.
+OL,14,FPelastuslaitos raivaa
+OL,15,Fonnettomuuspaikkaa. Poliisi tutkii
+OL,16,Fonnettomuuden syyt{.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BEl{inl{{k{riaseman murtomiesten mukaan
 OL,4,Bl{hti Yl|j{rvell{ monenlaisia el{inten
@@ -26,11 +53,11 @@ OL,20,Gtuttuja.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51002
-SC,0002
+PN,51003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           KESKIVIIKKOG 2/5
+OL,1,D]GPirkanmaa           KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BRiisipuuron myynti aiheutti {l{k{n
 OL,4,BTampereen joulutorista - nyt kaupunki
@@ -54,11 +81,11 @@ OL,21,Fohjausryhm{n puheenjohtaja Saara
 OL,22,FSaarteinen on Lehtisen yst{v{.
 OL,23,K
 OL,26,@lDLXOh
-PN,51003
-SC,0003
+PN,51004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,1,D]GPirkanmaa           TIISTAI    G 4/5
 OL,2,K
 OL,3,BKirjasto poisti kakkukirjan
 OL,4,Bteko{lykuvien takia - kirjailija kokee,
@@ -82,11 +109,11 @@ OL,21,Fmutta keskustelu virisi vasta nyt.
 OL,22,K
 OL,23,K
 OL,26,@ldJUOh
-PN,51004
-SC,0004
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 4/5
+OL,1,D]GPirkanmaa           TIISTAI    G 5/5
 OL,2,K
 OL,3,BTapparan ilmoitettiin osallistuvan
 OL,4,Buuteen sarjaan, mutta taustayhti|
@@ -110,31 +137,3 @@ OL,21,FKiekko-Espoo, Tappara, TPS ja JYP
 OL,22,Faikovat perustaa uuden j{{kiekkosarjan,
 OL,23,Fjoka k{ynnistyisi jo syksyll{ 2027.
 OL,26,@mDEJOhLO]ndFMO]sd@AO]SO]yd@AOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 5/5
-OL,2,K
-OL,3,BTampere avasi kes{ty|haun
-OL,4,Benn{tysaikaisin jo ennen joulua -
-OL,5,Btarjolla noin 200 paikkaa
-OL,6,GSek{ ty|nhakijat ett{ kaupungin omat
-OL,7,Gyksik|t ovat toivoneet kes{ty|haun
-OL,8,Gaikaistamista. Aiemmin haku on alkanut
-OL,9,Gtammikuun puoliv{liss{.
-OL,10,FTampereen kaupunki avasi kes{ty|haun
-OL,11,Fenn{tysaikaisin maanantaina 21.
-OL,12,Fjoulukuuta.
-OL,13,GHenkil|st|yksik|n HR-asiantuntija Ilona
-OL,14,GSatola vahvistaa Ylelle, ett{ haku ei
-OL,15,Gole koskaan aiemmin avautunut n{in
-OL,16,Gvarhain. Aiemmin se on avautunut
-OL,17,Gtammikuun puolessa v{liss{.
-OL,18,F- Olemme aikaistaneet kes{ty|haun
-OL,19,Falkamista sek{ hakijoiden ett{
-OL,20,Fkaupungin yksik|iden toiveesta, Satola
-OL,21,Fkertoo tiedotteessa.
-OL,22,GEnnen joulua avautuneessa haussa on
-OL,23,Gavoinna 42 kes{ty|paikkaa.
-OL,26,@ldPaOhzd@AOh

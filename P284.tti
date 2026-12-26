@@ -3,24 +3,24 @@ PN,28401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D21.12.D 1/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D26.12.D 1/3
 OL,2,K
-OL,3, Seattle        - Las Vegas    B    4-1
-OL,4,FElliott        1FEden          53
-OL,5,FCarpenter      4
-OL,6,FTejralova      9
-OL,7,B(E Nuutinen)
-OL,8,FMurphy        32
-OL,9,K
-OL,10, Toronto        - New York     B    4-2
-OL,11,FSpooner       10BHolopainen    26
-OL,12,FNelson        46FKaltounkova   48
-OL,13,FSpooner       49
-OL,14,FDalton        58
+OL,3, Montreal       - Ottawa       B ja 2-3
+OL,4,FRoque         49FMcQuigge      17
+OL,5,                 B(Savolainen)
+OL,6,                 FMcQuigge      44
+OL,7,                 ELeslie        60
+OL,8,K
+OL,9, Hamilton       - Toronto        G02.00
+OL,10,K
+OL,11, Las Vegas      - Boston         G02.00
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
-OL,16, Vancouver      - Boston       B    1-2
-OL,17,FNurse         59FNewhook        0
-OL,18,                 FShirley       10
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
@@ -30,41 +30,14 @@ PN,28402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D24.12.D 2/4
-OL,2,K
-OL,3, Ottawa         - Detroit      B ja 4-3
-OL,4,BSavolainen    13FKnight        39
-OL,5,FLeslie        26FKnight        59
-OL,6,B(Savolainen)    FKnight        59
-OL,7,FMcQuigge      48
-OL,8,EHughes        63
-OL,9,K
-OL,10, Seattle        - Boston       B    5-0
-OL,11,FMurphy         6
-OL,12,FMurphy         9
-OL,13,FSerdachny     15
-OL,14,FMorrow        21
-OL,15,FCarpenter     55
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,28403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
 OL,5,BBoston        6  3  1  0  2  12-14   11
 OL,6,BToronto       5  2  1  1  1  21-13    9
-OL,7,BOttawa        6  0  3  1  2  14-16    7
-OL,8,BMontreal      4  2  0  0  2  10-8     6
+OL,7,BOttawa        7  0  4  1  2  17-18    9
+OL,8,BMontreal      5  2  0  1  2  12-11    7
 OL,9,GNew York      4  2  0  0  2   9-8     6
 OL,10,GHamilton      4  0  1  1  2   7-16    3
 OL,11,K
@@ -80,30 +53,30 @@ OL,20,GLas Vegas     4  1  1  0  2   8-11    5
 OL,21,K
 OL,22,K
 OL,23,K
-PN,28404
-SC,0004
+PN,28403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPWHL-J[[KIEKKO        B]D      D 4/4
+OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/3
 OL,2,K
-OL,3,B26.12.
-OL,4, Montreal      - Ottawa        F21.00
-OL,5,K
-OL,6,B27.12.
-OL,7, Hamilton      - Toronto       F02.00
-OL,8, Las Vegas     - Boston        F02.00
-OL,9, San Jose      - New York      F23.00
+OL,3,B27.12.
+OL,4, Hamilton      - Toronto       F02.00
+OL,5, Las Vegas     - Boston        F02.00
+OL,6, San Jose      - New York      F23.00
+OL,7,K
+OL,8,B28.12.
+OL,9, Seattle       - Minnesota     F02.00
 OL,10,K
-OL,11,B28.12.
-OL,12, Seattle       - Minnesota     F02.00
+OL,11,B29.12.
+OL,12, Detroit       - Toronto       F02.00
 OL,13,K
-OL,14,B29.12.
-OL,15, Detroit       - Toronto       F02.00
-OL,16,K
-OL,17,B30.12.
-OL,18, Montreal      - Hamilton      F02.00
-OL,19, Las Vegas     - New York      F05.00
+OL,14,B30.12.
+OL,15, Montreal      - Hamilton      F02.00
+OL,16, Las Vegas     - New York      F05.00
+OL,17,K
+OL,18,B31.12.
+OL,19, San Jose      - Boston        F05.00
 OL,20,K
-OL,21,B31.12.
-OL,22, San Jose      - Boston        F05.00
-OL,23,K
+OL,21,B01.01.
+OL,22, Seattle       - New York      F00.00
+OL,23, Minnesota     - Hamilton      F03.00

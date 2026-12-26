@@ -5,33 +5,61 @@ PS,8140
 CT,8,T
 OL,1,D]GLappi               LAUANTAI   G 1/5
 OL,2,K
-OL,3,BRasmus Hoikka, 26, paiskii t|it{
-OL,4,Bkiivaimmalla joulusesongilla ja tienaa
-OL,5,Bjopa 5 000 euroa kuussa ilman
-OL,6,Bkoulutusta
-OL,7,GLapin lentoasemien sesonkity|t
-OL,8,Gkiinnostavat monia. T{ksi talveksi
-OL,9,Ghakemuksia tuli yli 2 000.
-OL,10,FRovaniemen lentoasemalla
-OL,11,Fkuormausesimiehen{ ty|skentelev{ Rasmus
-OL,12,FHoikka tienaa parhaimpina kuukausina
-OL,13,Fjopa 5 000 euroa, eik{ h{nen teht{v{ns{
-OL,14,Fvaadi aiempaa koulutusta.
-OL,15,G26-vuotiaan Hoikan ty|nkuvaan kuuluu
-OL,16,Glentokoneiden vastaanotto, huoltaminen,
-OL,17,Glastaus sek{ koneiden l{hett{minen
-OL,18,Gmatkaan.
-OL,19,F- Kun tykk{{ ty|st{ ja saa hyvin
-OL,20,Fpalkkaa, niin seh{n sopii hyvin yhteen,
-OL,21,FHoikka toteaa.
-OL,22,K
+OL,3,BLevin kausity|ntekij{t juhlivat joulua
+OL,4,Bpurkukuntoisessa talossa, jossa
+OL,5,Basuminen "vaatii inkkarimielt{"
+OL,6,GLapin matkailun kiireisin sesonki pit{{
+OL,7,Gkausity|ntekij{t t|iss{ l{pi pyhien.
+OL,8,GTapaninp{iv{n{ er{{ss{ kimppak{mp{ss{
+OL,9,Gon silti p{{tetty viritt{yty{
+OL,10,Gtunnelmaan.
+OL,11,FPunaisen puutalon katosta roikkuu
+OL,12,Fyl|salaisin joulukuusi.
+OL,13,GT{{ll{ Levin kausity|ntekij|iden
+OL,14,Gkimppak{mp{ss{ kaikki muukin on jouluna
+OL,15,Gv{h{n nurinkurin: juhlaa vietet{{n
+OL,16,Gperheiden sijaan kavereiden kanssa,
+OL,17,Geik{ pyhin{ lev{t{ vaan paahdetaan
+OL,18,Gt|iss{.
+OL,19,FK{mpp{kaverukset Niklas Hietikko, Kalle
+OL,20,FLong ja Jeremias Heikkil{ ovat kaikesta
+OL,21,Fhuolimatta p{{tt{neet tavoittaa edes
+OL,22,Fh{iv{hdyksen joulun hengest{.
 OL,23,K
-OL,26,@{d@AOh
+OL,26,@mDEJO]_O]
 PN,50802
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GLappi               LAUANTAI   G 2/5
+OL,2,K
+OL,3,BTuhannet hakevat sesonkit|ihin
+OL,4,Blentokent{lle, eik{ ihme: ei
+OL,5,Bkoulutusta, muhkeat tienestit
+OL,6,GLapin lentoasemien sesonkity|t
+OL,7,Gkiinnostavat monia. T{ksi talveksi
+OL,8,Ghakemuksia tuli yli 2 000.
+OL,9,FRovaniemen lentoasemalla
+OL,10,Fkuormausesimiehen{ ty|skentelev{ Rasmus
+OL,11,FHoikka tienaa parhaimpina kuukausina
+OL,12,Fjopa 5 000 euroa, eik{ h{nen teht{v{ns{
+OL,13,Fvaadi aiempaa koulutusta.
+OL,14,G26-vuotiaan Hoikan ty|nkuvaan kuuluu
+OL,15,Glentokoneiden vastaanotto, huoltaminen,
+OL,16,Glastaus sek{ koneiden l{hett{minen
+OL,17,Gmatkaan.
+OL,18,F- Kun tykk{{ ty|st{ ja saa hyvin
+OL,19,Fpalkkaa, niin seh{n sopii hyvin yhteen,
+OL,20,FHoikka toteaa.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@zd@AOh
+PN,50803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GLappi               LAUANTAI   G 3/5
 OL,2,K
 OL,3,BT{lt{ n{ytt{{ Rovaniemell{ vilkkaimpaan
 OL,4,Bturistiaikaan
@@ -54,11 +82,11 @@ OL,20,GKaupunkiin on ennustettu taas
 OL,21,Genn{tysvilkasta matkailutalvea.
 OL,22,K
 OL,23,K
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 3/5
+OL,1,D]GLappi               TORSTAI    G 4/5
 OL,2,K
 OL,3,BPohjois-Norjasta kaksi vuotta sitten
 OL,4,Bl{htenyt seikkailijakaksikko p{{si
@@ -82,11 +110,11 @@ OL,21,GEn ole viel{k{{n ymm{rt{nyt, ett{ me
 OL,22,Gollaan perill{, Rautavuori sanoo.
 OL,23,K
 OL,26,@|d@AOh
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 4/5
+OL,1,D]GLappi               KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BRovaniemell{ nokkakolari, nelj{
 OL,4,Bsairaalaan
@@ -109,31 +137,3 @@ OL,20,FSinet{ss{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BKoevastaukset katosivat ja valkolakki
-OL,4,Bj{i saamatta - Sydney Vidakovic joutui
-OL,5,Buusimaan kokeet, ja nyt h{n on
-OL,6,Bylioppilas
-OL,7,GRovaniemen IB-lukiolaisten kev{{ll{
-OL,8,Gkadonneita koevastauksia palautui
-OL,9,GIsosta-Britanniasta viel{ marraskuussa
-OL,10,G- koskemattomina.
-OL,11,FRovaniemell{ asuva Sydney Vidakovic
-OL,12,Fkiljaisi riemusta 17. joulukuuta, kun
-OL,13,Fh{n p{{si vihdoin ylioppilaaksi
-OL,14,Fkuukausia kest{neen tulli- ja
-OL,15,Fpostisotkun j{lkeen.
-OL,16,GVidakovic j{i kes{ll{ ilman
-OL,17,Gkansainv{list{ ylioppilastodistusta
-OL,18,GRovaniemen IB-lukiosta, sill{ h{nen A1-
-OL,19,Gkielen eli saksan koevastauksensa
-OL,20,Golivat kadonneet tyystin postissa
-OL,21,Geiv{tk{ pisteet siksi riitt{neet
-OL,22,Gtutkintoon.
-OL,23,K
-OL,26,@lDGNOhrd@AOh

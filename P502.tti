@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TORSTAI    G 1/5
+OL,1,D]GEtel{-Savo          LAUANTAI   G 1/5
+OL,2,K
+OL,3,BUrho Kekkosen suosiman Orilammen majan
+OL,4,Btulevaisuus turvattiin kaupoilla, jotka
+OL,5,Bkirpaisivat vanhaa is{nt{{
+OL,6,GRepoveden kansallispuiston vieress{
+OL,7,Gsijaitsevan vanhan majapaikan tarina
+OL,8,Gjatkuu uusien omistajien alaisuudessa.
+OL,9,FVuohij{rven rannalla Kouvolassa
+OL,10,Fsijaitseva legendaarinen lomakeskus
+OL,11,FOrilammen maja on saamassa ensi vuonna
+OL,12,Fuuden alun.
+OL,13,GOrilammen majan kultavuodet sijoittuvat
+OL,14,Gviidenkymmenen vuoden taakse.
+OL,15,FKuuluisimpia vieraita ovat olleet
+OL,16,Fpresidentit Urho Kekkonen ja Mauno
+OL,17,FKoivisto. T{n{ p{iv{n{ lomakeskus
+OL,18,Fkestitsee etenkin Repoveden
+OL,19,Fkansallispuistossa vierailevia
+OL,20,Fmatkailijoita.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          TORSTAI    G 2/5
 OL,2,K
 OL,3,BKangasniemell{ suojeltiin seitsem{n
 OL,4,Bhehtaaria 130-vuotiasta mets{{
@@ -26,11 +53,11 @@ OL,20,Fvinkin alun perin It{-Suomen
 OL,21,Felinvoimakeskukselta, joka oli
 OL,22,Fhuomannut tilan ja toivonut sen
 OL,23,Fsuojelua.
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 2/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BM{ntyharju aikoo lakkauttaa Keinulan ja
 OL,4,BKuuttilan p{iv{kodit
@@ -53,11 +80,11 @@ OL,20,Fp{iv{koti.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BH{t{majoituksen tarve kasvaa
 OL,4,Bjuhlapyhin{ - Eloisa lis{{ jouluksi
@@ -81,11 +108,11 @@ OL,21,FDegerlund kertoo, ett{ valmiutta
 OL,22,Fnostetaan aiempien vuosien kokemusten
 OL,23,Fkautta.
 OL,26,@ldFMOh
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,B[iti ja veli n{kiv{t, kun nuori mies
 OL,4,Bpuukotettiin hengilt{ p{{tt{j{isiltana
@@ -109,30 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@md@AOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BJukurit vei joululahjoja Mikkelin
-OL,4,Bkeskussairaalan lastenosastolle
-OL,5,GLapset saivat pehmoleluja ja pelej{.
-OL,6,GLastenosaston henkil|kunnan mukaan
-OL,7,Glahjoitukset ovat t{rkeit{ osaston
-OL,8,Gtoiminnalle.
-OL,9,FMikkelin Jukurien pelaajat, valmentaja
-OL,10,Fja maskotti saivat joulun alla
-OL,11,Finnostuneen vastaanoton Mikkelin
-OL,12,Fkeskussairaalan lastenosastolla.
-OL,13,GJukurit lahjoitti lapsille pehmoleluja
-OL,14,Gja pelej{ sek{ henkil|kunnalle
-OL,15,Gpelilippuja. Lis{ksi kangasniemel{isen
-OL,16,GVeljekset Hokkanen oy:n toimitusjohtaja
-OL,17,GHannu Hokkanen lahjoitti Reino-tossut
-OL,18,Gensimm{isille ensi vuonna syntyville
-OL,19,Gvauvoille.
-OL,20,FApulaisosastonhoitaja Sari Hokkasen
-OL,21,Fmukaan vierailu oli lapsille ja
-OL,22,Fperheille eritt{in mieluisa tapahtuma.
-OL,23,K
