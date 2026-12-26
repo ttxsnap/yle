@@ -3,27 +3,27 @@ PN,47901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/6
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/7
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 05.45, vaihto 178012 E
+OL,4,FPelijakauma 11.45, vaihto 246377 E
 OL,5,B                                1  X  2
-OL,6, 1. Newcastle U - Mancheste.CFMG24G25E51
+OL,6, 1. Newcastle U - Mancheste.CFMG23G25E52
 OL,7, 2. Hull        - Liverpool  FMG17G23E60
-OL,8, 3. Fulham      - Brighton   FMG20G25E55
+OL,8, 3. Fulham      - Brighton   FMG19G25E56
 OL,9,B---------------------------------------
-OL,10, 4. Ipswich T   - Brentford  FMG16G20E64
-OL,11, 5. Tottenham   - BournemouthFME48G27G25
-OL,12, 6. Everton     - Sunderland FME56G26G18
+OL,10, 4. Ipswich T   - Brentford  FMG15G19E66
+OL,11, 5. Tottenham   - BournemouthFME48G28G24
+OL,12, 6. Everton     - Sunderland FME57G26G17
 OL,13,B---------------------------------------
-OL,14, 7. Wolverhampt - Swansea    FME69G19G12
-OL,15, 8. Stoke       - Wrexham      E53G26G20
-OL,16, 9. Lincoln C   - West Bromwi  G19G24E58
+OL,14, 7. Wolverhampt - Swansea    FME70G18G11
+OL,15, 8. Stoke       - Wrexham      E53G27G20
+OL,16, 9. Lincoln C   - West Bromwi  G18G24E59
 OL,17,B---------------------------------------
-OL,18,10. Charlton    - Southampton  G22G25E52
-OL,19,11. Blackburn   - Birmingham   G30G29E42
-OL,20,12. QPR         - Bristol C    E66G20G14
-OL,21,13. West Ham    - Norwich C    E60G23G17
+OL,18,10. Charlton    - Southampton  G21G25E53
+OL,19,11. Blackburn   - Birmingham   G29G29E43
+OL,20,12. QPR         - Bristol C    E67G19G13
+OL,21,13. West Ham    - Norwich C    E61G23G16
 OL,22,BPelaaminen p{{ttyy la 26.12. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
 OL,26,@lDQbOkDO^Ok
@@ -31,26 +31,26 @@ PN,47902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 2/6
+OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 2/7
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 05.45, vaihto 6066 E
+OL,4,FPelijakauma 11.45, vaihto 8010 E
 OL,5,B                                1  X  2
-OL,6, 1. Coventry C  - Chelsea    FMG13G21E67
+OL,6, 1. Coventry C  - Chelsea    FMG13G21E66
 OL,7, 2. Mancheste.U - Nottingham FME48G28G24
-OL,8, 3. Crystal P   - Arsenal    FMG 8G14E78
+OL,8, 3. Crystal P   - Arsenal    FMG 7G14E79
 OL,9,B---------------------------------------
-OL,10, 4. KRC Genk    - Lommel SK  FME78G15G 6
-OL,11, 5. KAA Gent    - Royal AntweFME71G17G12
-OL,12, 6. KV Mechelen - Zulte WaregFMG34G26E40
+OL,10, 4. KRC Genk    - Lommel SK  FME79G15G 7
+OL,11, 5. KAA Gent    - Royal AntweFME72G16G12
+OL,12, 6. KV Mechelen - Zulte WaregFMG33G27E40
 OL,13,B---------------------------------------
-OL,14, 7. Santa Clara - Estrela    FME69G21G10
-OL,15, 8. Cremonese   - Ascoli       E44G36G20
-OL,16, 9. V. Entella  - Benevento    G12G18E70
+OL,14, 7. Santa Clara - Estrela    FME68G23G 9
+OL,15, 8. Cremonese   - Ascoli       E43G36G21
+OL,16, 9. V. Entella  - Benevento    G12G19E69
 OL,17,B---------------------------------------
-OL,18,10. S~dtirol    - Carrarese    E44G38G18
+OL,18,10. S~dtirol    - Carrarese    E43G38G19
 OL,19,11. Cesena      - Pisa         G27G31E42
-OL,20,12. Sampdoria   - Hella.Veron  E50G31G19
+OL,20,12. Sampdoria   - Hella.Veron  E49G31G20
 OL,21,K
 OL,22,BPelaaminen p{{ttyy su 27.12. klo 15.58
 OL,23,BPelinumero 2. Rivihinta 0,10 E
@@ -59,20 +59,48 @@ PN,47903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G      Liiga-Vakio 4 KRS 52     G 3/6
+OL,1,D]G      Futisvakio 3 KRS 53      G 3/7
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 05.45, vaihto 2173 E
+OL,4,FPelijakauma 11.45, vaihto 296 E
 OL,5,B                                1  X  2
-OL,6, 1. K{rp{t      - JYP          E41G24G35
-OL,7, 2. KalPa       - HIFK         G38G21E41
+OL,6, 1. Worthing    - Aldershot TFME76G15G 9
+OL,7, 2. Woking      - Yeovil     FMG24G36E40
+OL,8, 3. Tamworth    - KidderminstFMG18G41E41
+OL,9,B---------------------------------------
+OL,10, 4. Altrincham  - Barrow AFC FMG30G17E53
+OL,11, 5. Sutton U    - Southend U FMG28G24E48
+OL,12, 6. Carlisle    - Hartlepool FME73G 8G19
+OL,13,B---------------------------------------
+OL,14, 7. AFC Fylde   - Gateshead  FME56G19G25
+OL,15, 8. Halifax T   - Scunthorpe   E39G32G29
+OL,16, 9. Hornchurch  - Boreha.Wood  G16G28E56
+OL,17,B---------------------------------------
+OL,18,10. Billerica.T - Chelmsfor.C  E41G27G32
+OL,19,11. Farnha.Town - Dorking W    G20G29E51
+OL,20,12. DagenhamRed - Maidstone U  G28G11E61
+OL,21,K
+OL,22,BPelaaminen p{{ttyy ma 28.12. klo 16.58
+OL,23,BPelinumero 3. Rivihinta 0,10 E
+OL,26,@ldO_OkDO^Ok
+PN,47904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G      Liiga-Vakio 4 KRS 52     G 4/7
+OL,2,K
+OL,3,K
+OL,4,FPelijakauma 11.55, vaihto 5111 E
+OL,5,B                                1  X  2
+OL,6, 1. K{rp{t      - JYP          E42G23G34
+OL,7, 2. KalPa       - HIFK         G37G21E42
 OL,8, 3. Jokerit     - HPK          E39G24G37
 OL,9,B---------------------------------------
-OL,10, 4. TPS         - [ss{t        E56G20G24
-OL,11, 5. Jukurit     - SaiPa        G19G22E59
-OL,12, 6. Sport       - Lukko        G13G16E71
+OL,10, 4. TPS         - [ss{t        E54G20G26
+OL,11, 5. Jukurit     - SaiPa        G19G21E60
+OL,12, 6. Sport       - Lukko        G14G16E70
 OL,13,B---------------------------------------
-OL,14, 7. Tappara     - KooKoo       E73G12G15
+OL,14, 7. Tappara     - KooKoo       E75G11G14
 OL,15, 8. K-Espoo     - Pelicans     E50G22G28
 OL,16,K
 OL,17,K
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,BPelaaminen p{{ttyy la 26.12. klo 16.58
 OL,23,BPelinumero 4. Rivihinta 0,10 E
 OL,26,@lDP`OkDO^Ok
-PN,47904
-SC,0004
+PN,47905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 10 KRS 52      G 4/6
+OL,1,D]G      NFL-Vakio 10 KRS 52      G 5/7
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 19.58, vaihto 6423 E
@@ -111,11 +139,11 @@ OL,21,13. KC Chiefs   - SF 49ers     G35G 8E57
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@lDP`Ok
-PN,47905
-SC,0005
+PN,47906
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 10 KRS 52      G 5/6
+OL,1,D]G      NFL-Vakio 10 KRS 52      G 6/7
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 19.58, vaihto 6423 E
@@ -139,11 +167,11 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@lDP`Ok
-PN,47906
-SC,0006
+PN,47907
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      NBA-Vakio 11 KRS 52      G 6/6
+OL,1,D]G      NBA-Vakio 11 KRS 52      G 7/7
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 21.28, vaihto 5243 E

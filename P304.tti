@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 1/2
+OL,1,E]         G]                   E   1/1
 OL,2,E]GNELONEN G]E    Lauantai 26.12.
 OL,3,U#########^W############################
-OL,4,G06.00GBing ja yst{v{t
-OL,5,G06.10GMuumilaakson tarinoita
-OL,6,G06.35GMuumilaakson tarinoita
-OL,7,G06.55GLEGO Friends: Uusi luku
-OL,8,G07.10GLEGO Friends: Uusi luku
-OL,9,G07.20GLEGO Friends: Uusi luku
-OL,10,G07.45GSunny Bunnies
-OL,11,G07.50GLEGO Ninjago: Lohik{{rmeiden
-OL,12,G     Gnousu
-OL,13,G08.10GSmurffit
-OL,14,G08.20GSmurffit
-OL,15,G08.30GSonic Boom (7)
-OL,16,G08.45GSonic Boom (7)
-OL,17,G09.00GMiraculous: Ladybugin ja Cat
-OL,18,G     GNoirin seikkailut
-OL,19,G09.20GMiraculous: Ladybugin ja Cat
-OL,20,G     GNoirin seikkailut
-OL,21,G09.45GVinski ja n{kym{tt|myyspulveri
-OL,22,G     G(7)
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-PN,30402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 2/2
-OL,2,E]GNELONEN G]E    Lauantai 26.12.
-OL,3,U#########^W############################
-OL,4,G11.30GTulossa: Pient{ pintaremonttia
-OL,5,G11.35GTsunami - Paluu paratiisiin
-OL,6,G12.30GTsunami - Paluu paratiisiin
-OL,7,G13.20GTsunami - Paluu paratiisiin
-OL,8,G14.10GTsunami - Paluu paratiisiin
-OL,9,G15.05GSuomen huutokauppakeisarin joulu
-OL,10,G15.55GIS esitt{{: Sain sen videolle
-OL,11,G16.00GHobitti - Odottamaton matka (12)
-OL,12,G19.00GYksin kotona (7)
-OL,13,G20.55GTulossa: The Voice of Finland
-OL,14,G21.00GEp{tyypillisesti
-OL,15,G22.00GKorisliiga 360
-OL,16,G22.05GDie Hard 2 - vain kuolleen
-OL,17,G     Gruumiini yli (16)
-OL,18,G00.25GGhostbusters: Afterlife (12)
-OL,19,K
-OL,20,K
+OL,4,G09.45GVinski ja n{kym{tt|myyspulveri
+OL,5,G     G(7)
+OL,6,G11.30GTulossa: Pient{ pintaremonttia
+OL,7,G11.35GTsunami - Paluu paratiisiin
+OL,8,G12.30GTsunami - Paluu paratiisiin
+OL,9,G13.20GTsunami - Paluu paratiisiin
+OL,10,G14.10GTsunami - Paluu paratiisiin
+OL,11,G15.05GSuomen huutokauppakeisarin joulu
+OL,12,G15.55GIS esitt{{: Sain sen videolle
+OL,13,G16.00GHobitti - Odottamaton matka (12)
+OL,14,G19.00GYksin kotona (7)
+OL,15,G20.55GTulossa: The Voice of Finland
+OL,16,G21.00GEp{tyypillisesti
+OL,17,G22.00GKorisliiga 360
+OL,18,G22.05GDie Hard 2 - vain kuolleen
+OL,19,G     Gruumiini yli (16)
+OL,20,G00.25GGhostbusters: Afterlife (12)
 OL,21,K
 OL,22,K
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

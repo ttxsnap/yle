@@ -5,25 +5,25 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 1/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,GVarningar f|r havsomr}den
 OL,7,K
-OL,8,FVarning f|r h}rd vind:G
-OL,9,GFinska viken och Norra \stersj|n:
-OL,10,GSydv{stlig vind 17 m/s.
-OL,11,K
-OL,12,F]lands hav, Sk{rg}rdshavet och
-OL,13,FBottniska viken:G
-OL,14,GSydv{stlig vind 15 m/s.
-OL,15,K
-OL,16,GV{derrapporten f|r de kommande 24
-OL,17,Gtimmarna
-OL,18,K
-OL,19,GEtt omfattande l}gtrycksomr}de |ver
-OL,20,GNorska havet och Skandinavien r|r sig
-OL,21,Gsakta mot Finland.
+OL,8,FP} alla havsomr}den:G
+OL,9,GSydv{stlig vind 17 m/s.
+OL,10,K
+OL,11,GV{derrapporten f|r de kommande 24
+OL,12,Gtimmarna
+OL,13,K
+OL,14,GEtt omfattande l}gtrycksomr}de |ver
+OL,15,GNorska havet och Skandinavien r|r sig
+OL,16,Gsakta mot Finland.
+OL,17,K
+OL,18,F\stra Finska viken:G
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,76202
@@ -32,26 +32,26 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 2/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
-OL,6,F\stra Finska viken:G
-OL,7,K
-OL,8,K
-OL,9,GSydlig till sydv{stlig vind 7-10 m/s.
-OL,10,GFr}n och med kv{llen vind som tilltar
-OL,11,Gsm}ningom, p} efternatten 10-14 m/s.
-OL,12,GGod sikt.
+OL,6,GSydlig till sydv{stlig vind 7-10 m/s.
+OL,7,GFr}n och med kv{llen vind som tilltar
+OL,8,Gsm}ningom, p} efternatten 10-14 m/s.
+OL,9,GGod sikt.
+OL,10,K
+OL,11,FV{stra Finska viken:G
+OL,12,K
 OL,13,K
-OL,14,FV{stra Finska viken:G
-OL,15,K
-OL,16,K
-OL,17,GSydlig till sydv{stlig vind 7-12 m/s.
-OL,18,GFr}n och med eftermiddagen vind som
-OL,19,Gtilltar, senare under kv{llen 10-14
-OL,20,Gm/s. Lokalt duggregn, annars god sikt.
+OL,14,GSydlig till sydv{stlig vind 7-12 m/s.
+OL,15,GFr}n och med eftermiddagen vind som
+OL,16,Gtilltar, senare under kv{llen 10-14
+OL,17,Gm/s. Lokalt duggregn, annars god sikt.
+OL,18,K
+OL,19,F\stra delen av Norra \stersj|n:G
+OL,20,K
 OL,21,K
-OL,22,F\stra delen av Norra \stersj|n:G
+OL,22,K
 OL,23,K
 PN,76203
 SC,0003
@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 3/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,GSydv{stlig vind 7-12 m/s. Fr}n och med
@@ -86,7 +86,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 4/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,GSydlig till sydv{stlig vind som tilltar
@@ -113,7 +113,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 5/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,GSydlig vind som tilltar sm}ningom,
@@ -140,7 +140,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 6/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,FKvarken:G
@@ -167,7 +167,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 7/7
 OL,2,F] Q~4 D Meteorologiska Institutet
-OL,3,D] W5 G Sj|v{dret 26.12. kl. 5
+OL,3,D] W5 G Sj|v{dret 26.12. kl. 7
 OL,4,Q  "##
 OL,5,K
 OL,6,FNorra Bottenviken:G

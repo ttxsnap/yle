@@ -3,61 +3,7 @@ PN,34501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
-OL,2,Sj5$Q]CYle Radio 1             La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 08.05 Kirjani tarina: Rosa Liksom
-OL,5,Bkirjoittaa syyst|ist{ ja
-OL,6,Bselviytymisest{ sota-ajan
-OL,7,BTornionjokilaaksossa
-OL,8,GTalo on kertomus syyskuusta vuonna
-OL,9,G1944, talosta v{yl{n varrella, talon
-OL,10,Gasukkaista, ihmisist{ syyst|iss{,
-OL,11,Gjatkosodan p{{ttymisest{ ja lapin sodan
-OL,12,Galkamisesta, sek{ huutolaispoika Aalen
-OL,13,Gkasvamisesta omanlaiseensa miehuuteen.
-OL,14,GOhjelman toimittaja on Tina Cav`n.
-OL,15,GOhjelma on uusinta syyskuulta.
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,G.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
-OL,2,Sj5$Q]CYle Radio 1             La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 08.40 Maailman t{rkein pieni asia:
-OL,5,BHeli Savola on jouluihminen
-OL,6,GHeli Savola rakentaa joulua pitk{{n,
-OL,7,Gmutta oikea joulukuusi tuodaan tupaan
-OL,8,Gvasta h-hetkell{. Sen tuoksu kruunaa
-OL,9,Gjoulun. Toimittajana Maija Salminen.
-OL,10,A---------------------------------------
-OL,11,BKlo 09.04 Muistojen bulevardi
-OL,12,GKansans{v.: Twelve days of Christmas
-OL,13,G(Bing Crosby & The Andrews Sisters).
-OL,14,GBerlin: White Christmas (Bing Crosby).
-OL,15,GStahl: Enkelkellot (Sing Song Sisters).
-OL,16,GWillson: It's beginning to look a lot
-OL,17,Glike Christmas (Michael Bubl`).
-OL,18,GNoronha: Presente de natal (Joao
-OL,19,GGilberto).
-OL,20,GK|ie: Nisse-polkka (Mirumaru).
-OL,21,GGardner: All I want for Christmas is my
-OL,22,Gtwo front teeth (Spike Jones).
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
 OL,2,Sj5$Q]CYle Radio 1             La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 10.00 Tapaninp{iv{n jumalanpalvelus
@@ -80,11 +26,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34504
-SC,0004
+PN,34502
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
 OL,2,Sj5$Q]CYle Radio 1             La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 11.00 Joulumusiikkia: Rekiretkell{
@@ -107,11 +53,11 @@ OL,20,GOtter, mezzosopraano, sek{ yhtye).
 OL,21,K
 OL,22,GNordraak: Joleklokker over jorda
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34505
-SC,0005
+PN,34503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
 OL,2,Sj5$Q]CYle Radio 1             La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 12.05 Maailma tarinoina:
@@ -134,11 +80,11 @@ OL,20,Gt{st{ elokuvasta on tullut
 OL,21,Gjouluklassikko? Miksi elokuva on
 OL,22,Gher{tt{nyt ep{ilyj{ jopa FBI:ssa?
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34506
-SC,0006
+PN,34504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
 OL,2,Sj5$Q]CYle Radio 1             La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.00 N{ist{ joululevyist{ en
@@ -161,11 +107,11 @@ OL,20,GHynninen.
 OL,21,K
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34507
-SC,0007
+PN,34505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Sj5$Q]CYle Radio 1             La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.55 Ykk|skolumni: Nuorisoty|n

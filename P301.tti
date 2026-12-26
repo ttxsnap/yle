@@ -6,24 +6,24 @@ CT,8,T
 OL,1,A]         C]                   A D 1/2
 OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GAnne ja Anders PohjolassaBAC>351
-OL,5, 08.00GEl{m{ Norjan palveluksessaBAC>351
-OL,6, 09.20GEgenlandin matkakohteetETBAC>351
-OL,7, 09.30GRakkaudesta el{m{{nETC>351
-OL,8, 10.00GJumalanpalvelusET
-OL,9, 11.15GRistinmies ja min{ - Jeesus
-OL,10,      GNasaretilaisen tarinaETBAC>351
-OL,11, 12.15GTuhkimotarinoita: Mit{ kuuluu,
-OL,12,      GUlla?ETBAC>351
-OL,13, 13.05GSininen laulu: Suomen taiteiden
-OL,14,      GtarinaETC>351
-OL,15, 14.05GKeisarinnan hovineitoETBAC>351
-OL,16, 15.00GHistoria: Stonehengen arvoitusBA
-OL,17,      C>351
-OL,18, 16.00GYle Uutiset Erikoisl{hetysETFA
-OL,19, 16.50GNovosti YleFA
-OL,20, 16.55GYle Uutiset viittomakielell{FA
-OL,21, 17.00GYle Uutiset 17.00ETFA
+OL,4, 10.00GJumalanpalvelusET
+OL,5, 11.15GRistinmies ja min{ - Jeesus
+OL,6,      GNasaretilaisen tarinaETBAC>351
+OL,7, 12.15GTuhkimotarinoita: Mit{ kuuluu,
+OL,8,      GUlla?ETBAC>351
+OL,9, 13.05GSininen laulu: Suomen taiteiden
+OL,10,      GtarinaETC>351
+OL,11, 14.05GKeisarinnan hovineitoETBAC>351
+OL,12, 15.00GHistoria: Stonehengen arvoitusBA
+OL,13,      C>351
+OL,14, 16.00GYle Uutiset Erikoisl{hetysETFA
+OL,15, 16.50GNovosti YleFA
+OL,16, 16.55GYle Uutiset viittomakielell{FA
+OL,17, 17.00GYle Uutiset 17.00ETFA
+OL,18, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
+OL,19,      C>351
+OL,20, 18.00GYle Uutiset 18.00ETFA
+OL,21, 18.10GUrheiluruutuFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30102
@@ -33,18 +33,18 @@ CT,8,T
 OL,1,A]         C]                   A D 2/2
 OL,2,A]CTV1     C]A    Lauantai 26.12.
 OL,3,Q#########^S############################
-OL,4, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
-OL,5,      C>351
-OL,6, 18.00GYle Uutiset 18.00ETFA
-OL,7, 18.10GUrheiluruutuFA
-OL,8, 18.15GJuuret lumessaBAC>352
-OL,9, 18.45GKarhun maaETBAC>352
-OL,10, 19.42GAgatha Christie: Tommy & Tuppence
-OL,11,      G(12)FAC>352
-OL,12, 20.29GYle Uutiset 20.30ETFA
-OL,13, 20.45GUrheiluruutuFA
-OL,14, 21.00GEl{m{ni Biisi & RSOETFAC>352
-OL,15, 22.40GRoy GraceG(12)BAC>352
+OL,4, 18.15GJuuret lumessaBAC>352
+OL,5, 18.45GKarhun maaETBAC>352
+OL,6, 19.42GAgatha Christie: Tommy & Tuppence
+OL,7,      G(12)BAC>352
+OL,8, 20.29GYle Uutiset 20.30ETFA
+OL,9, 20.45GUrheiluruutuFA
+OL,10, 21.00GEl{m{ni Biisi & RSOETFAC>352
+OL,11, 22.40GRoy GraceG(12)BAC>352
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

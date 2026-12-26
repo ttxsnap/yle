@@ -3,27 +3,28 @@ PN,34900
 SC,0000
 PS,8140
 OL,1,G       CRadiot: Nyt ja seuraavaksi
-OL,2,G Suomi B05.53 Radio Suomen Varhaisaamu
-OL,3,G        06.00 Yle Uutiset
-OL,4,G        06.02 S{{
-OL,5,G Radio B23.40 Joulup{iv{n Y|klassinen
-OL,6,G 1      08.00 Yle Uutiset ja s{{
-OL,7,G        08.05 Kirjani tarina: Rosa Liks
-OL,8,G YleX  B06.00 YleX Aamu: Parhaat palat
-OL,9,G        10.00 Viki ja K|pi Show: Parhaa
-OL,10,G        13.00 Impun Tapaninp{iv{
-OL,11,G Klass B23.40 Joulup{iv{n Y|klassinen
-OL,12,G        08.00 Aamuklassinen
-OL,13,G Vega  B00.00 Nattklassiskt
-OL,14,G        06.00 Finlandssvensk julmusik m
-OL,15,G        06.59 Vega Guldjul
-OL,16,G X3M   B00.00 Nattklassiskt
-OL,17,G        06.00 X3M Mood
-OL,18,G        07.00 X3M Morgon Remix
+OL,2,G Suomi B11.02 Tapaninp{iv{ Radio Suomes
+OL,3,G        12.00 Yle Uutiset ja s{{
+OL,4,G        12.05 Tapaninp{iv{ Radio Suomes
+OL,5,G Radio B11.00 Joulumusiikkia: Rekiretke
+OL,6,G 1      12.00 Yle Uutiset ja s{{
+OL,7,G        12.05 Maailma tarinoina: Klassi
+OL,8,G YleX  B10.00 Viki ja K|pi Show: Parhaa
+OL,9,G        13.00 Impun Tapaninp{iv{
+OL,10,G        17.00 Ly|m{tt|m{t!
+OL,11,G Klass B10.00 Aamup{iv{n klassinen
+OL,12,G        14.00 P{iv{klassinen
+OL,13,G Vega  B11.03 L|rdagsg{sten
+OL,14,G        12.00 Yle Nyheter
+OL,15,G        12.03 Vega L|rdag
+OL,16,G X3M   B11.15 X3M Nonstop
+OL,17,G        12.00 X3M Dag Remix
+OL,18,G        14.00 X3M Eftermiddag Remix
 OL,19,G Sami  B07.00 Yle S}mi idit - iideed -
 OL,20,G        07.30 Yle Oddasat S}pmi
-OL,21,G Mondo B00.00 BBC in English.
-OL,22,G        08.00 NRK p} norsk.
+OL,21,G Mondo B09.00 BBC in English.
+OL,22,G        13.00 NDR Info auf Deutsch.
 OL,23,G       ELis{{ radio-ohjelmista 339-350
+OL,24,
 OL,26,@{DJTrpYOyaOy|DJTOyUOy\rp
 FL,4FF,4FF,4FF,4FF,4FF,4FF

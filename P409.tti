@@ -3,73 +3,19 @@ PN,40901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 26.12. klo 5
+OL,3,T*/%D]CEnnakkovaroitukset 26.12. klo 9
 OL,4,K
-OL,5,GMaan pohjoisosassa huonon ajokelin
-OL,6,Gtodenn{k|isyys on 30 % sunnuntaina
+OL,5,GLapin maakunnassa huonon ajokelin
+OL,6,Gtodenn{k|isyys on 30 % maanantaina
 OL,7,Glumi- tai r{nt{sateen ja s{{n
 OL,8,Glauhtumisen vuoksi.
 OL,9,K
-OL,10,GLapin maakunnassa huonon ajokelin
-OL,11,Gtodenn{k|isyys on 30 % maanantaina
-OL,12,Glumi- tai r{nt{sateen ja s{{n
-OL,13,Glauhtumisen vuoksi.
-OL,14,K
-OL,15,GKeski-Suomen, Etel{-Savon ja Keski-
-OL,16,GPohjanmaan maakunnissa huonon ajokelin
-OL,17,Gtodenn{k|isyys on 20 % maanantaina ja
-OL,18,Gtiistaina lumi- tai r{nt{sateen vuoksi.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,40902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 26.12. klo 5
-OL,4,K
-OL,5,GPohjois-Savon, Pohjois-Karjalan,
-OL,6,GPohjois-Pohjanmaan ja Kainuun
-OL,7,Gmaakunnissa sek{ Etel{-Lapissa huonon
-OL,8,Gajokelin todenn{k|isyys on 20 %
-OL,9,Gmaanantaina, tiistaina ja keskiviikkona
-OL,10,Glumi- tai r{nt{sateen
-OL,11,Gvuoksi.Suomenlahdella ja Pohjois-
-OL,12,GIt{merell{ kovan lounaistuulen
-OL,13,Gtodenn{k|isyys on 70 % sunnuntaina.
-OL,14,K
-OL,15,GAhvenanmerell{, Saaristomerell{ ja
-OL,16,GPohjanlahdella kovan lounaistuulen
-OL,17,Gtodenn{k|isyys on 70 % sunnuntaina.
-OL,18,K
-OL,19,GSuomenlahdella, Pohjois-It{merell{,
-OL,20,GAhvenanmerell{, Saaristomerell{ ja
-OL,21,GPohjanlahdella kovan lounaistuulen
-OL,22,Gtodenn{k|isyys on 30 % maanantaina.
-OL,23,K
-PN,40903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
-OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 26.12. klo 5
-OL,4,K
-OL,5,GSuomenlahdella ja Pohjois-It{meren
-OL,6,Git{osassa kovan etel{tuulen
-OL,7,Gtodenn{k|isyys on 30 % maanantaina.
-OL,8,K
-OL,9,GEnnakkovaroitukset koskevat seuraavan
-OL,10,G24 tunnin j{lkeist{ aikaa.
-OL,11,K
-OL,12,K
-OL,13,K
+OL,10,GKeski-Suomen, Etel{-Savon ja Keski-
+OL,11,GPohjanmaan maakunnissa huonon ajokelin
+OL,12,Gtodenn{k|isyys on 20 % maanantaina ja
+OL,13,Gtiistaina lumi- tai r{nt{sateen vuoksi.
 OL,14,K
 OL,15,K
 OL,16,K
@@ -79,4 +25,31 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]G  Voimassaolevat varoitukset s. 401
+OL,23,K
+PN,40902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,2,Tj5$F]DIlmatieteen laitos
+OL,3,T*/%D]CEnnakkovaroitukset 26.12. klo 9
+OL,4,K
+OL,5,GPohjois-Savon, Pohjois-Karjalan,
+OL,6,GPohjois-Pohjanmaan ja Kainuun
+OL,7,Gmaakunnissa sek{ Etel{-Lapissa huonon
+OL,8,Gajokelin todenn{k|isyys on 20 %
+OL,9,Gmaanantaina, tiistaina ja keskiviikkona
+OL,10,Glumi- tai r{nt{sateen
+OL,11,Gvuoksi.Suomenlahdella, Pohjois-
+OL,12,GIt{merell{, Ahvenanmerell{,
+OL,13,GSaaristomerell{ ja Pohjanlahdella kovan
+OL,14,Glounaistuulen todenn{k|isyys on 30 %
+OL,15,Gmaanantaina.
+OL,16,K
+OL,17,GSuomenlahdella ja Pohjois-It{meren
+OL,18,Git{osassa kovan etel{tuulen
+OL,19,Gtodenn{k|isyys on 30 % maanantaina.
+OL,20,K
+OL,21,GEnnakkovaroitukset koskevat seuraavan
+OL,22,G24 tunnin j{lkeist{ aikaa.
+OL,23,K

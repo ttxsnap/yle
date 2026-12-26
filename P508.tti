@@ -3,7 +3,34 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 1/5
+OL,1,D]GLappi               LAUANTAI   G 1/5
+OL,2,K
+OL,3,BT{lt{ n{ytt{{ Rovaniemell{ vilkkaimpaan
+OL,4,Bturistiaikaan
+OL,5,GRovaniemen katuja t{ytt{v{t
+OL,6,Gjoulusesonkina matkailijat, eik{
+OL,7,Gpaikallisia juuri n{y.
+OL,8,FLapset makaavat lattialla
+OL,9,Fk{rsim{tt|min{ toppahousuissaan. Osa
+OL,10,Fperheist{ kertoo jonottaneensa
+OL,11,Fjoulupukin luo jo tunnin.
+OL,12,GSamalla kun osa turisteista pyyhkii
+OL,13,Gotsaltaan tuskanhike{ ahtaassa ja
+OL,14,Gkuumassa jonotustilassa, osa puolestaan
+OL,15,Gpyyhkii ohituskaistaa pitkin pukin
+OL,16,Gpolvelle 350 euron hintaan.
+OL,17,FRovaniemen matkailussa sataset ovat
+OL,18,Fpennosia. Se ei kuitenkaan tunnu
+OL,19,Fturisteja haittaavan.
+OL,20,GKaupunkiin on ennustettu taas
+OL,21,Genn{tysvilkasta matkailutalvea.
+OL,22,K
+OL,23,K
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               TORSTAI    G 2/5
 OL,2,K
 OL,3,BPohjois-Norjasta kaksi vuotta sitten
 OL,4,Bl{htenyt seikkailijakaksikko p{{si
@@ -27,11 +54,11 @@ OL,21,GEn ole viel{k{{n ymm{rt{nyt, ett{ me
 OL,22,Gollaan perill{, Rautavuori sanoo.
 OL,23,K
 OL,26,@|d@AOh
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 2/5
+OL,1,D]GLappi               KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BRovaniemell{ nokkakolari, nelj{
 OL,4,Bsairaalaan
@@ -54,11 +81,11 @@ OL,20,FSinet{ss{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 3/5
+OL,1,D]GLappi               KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BKoevastaukset katosivat ja valkolakki
 OL,4,Bj{i saamatta - Sydney Vidakovic joutui
@@ -82,11 +109,11 @@ OL,21,Geiv{tk{ pisteet siksi riitt{neet
 OL,22,Gtutkintoon.
 OL,23,K
 OL,26,@lDGNOhrd@AOh
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 4/5
+OL,1,D]GLappi               KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BLapin liikenteeseen ei tullutkaan
 OL,4,Bjouluruuhkia - puolet poliisin
@@ -110,31 +137,3 @@ OL,21,FNelostiell{ sek{ Rovaniemen ja Kittil{n
 OL,22,Fv{lill{ liikenne on ollut varsin
 OL,23,Frauhallista.
 OL,26,@lDGNOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BMies pahoinpiteli ja uhkasi entist{
-OL,4,Bpuolisoaan Rovaniemell{ - hovioikeus
-OL,5,Bpiti voimassa 18 syytteest{ annetun
-OL,6,Btuomion
-OL,7,GMiehell{ oli entiseen puolisoonsa
-OL,8,Gl{hestymiskielto, mutta h{n syyllistyi
-OL,9,Gsilti useisiin rikoksiin t{t{ kohtaan.
-OL,10,FRovaniemen hovioikeus on pit{nyt
-OL,11,Fvoimassa rovaniemel{isen miehen
-OL,12,Flukuisista l{hinn{ entiseen puolisoon
-OL,13,Fkohdistuneista rikoksista saaman
-OL,14,Ftuomion.
-OL,15,GLapin k{r{j{oikeus oli tuominnut miehen
-OL,16,Gyhdeks{n kuukauden
-OL,17,Gvankeusrangaistukseen. Tuomitun
-OL,18,Gmielest{ oikeudenmukainen seuraamus
-OL,19,Golisi ollut 6-7 kuukautta vankeutta.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldLYOh{DGNOh

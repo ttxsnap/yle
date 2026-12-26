@@ -2,15 +2,15 @@ DE,Yle TV1 HD
 PN,48600
 SC,0000
 PS,8140
-OL,1,D]G          P[IV[N PARI           1/1
-OL,2,K
-OL,3,K
-OL,4,FPeliss{ ei ole avoimia kohteita t{n{{n.
-OL,5,K
+OL,1,D]G         P[IV[N PARI 1          1/1
+OL,2,FKertoimet 11.56, vaihto 0,00 E
+OL,3,BRuotsi U20 - Suomi U20        Osal. 477
+OL,4,B1.Lopputulos
+OL,5,B2.Suomen avausmaalintekij{
 OL,6,K
-OL,7,K
+OL,7,F    1.kilpailu     2.kilpailu
 OL,8,K
-OL,9,K
+OL,9,F  Kertoimia ei ole saatavilla.
 OL,10,K
 OL,11,K
 OL,12,K
@@ -24,7 +24,6 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
-OL,24,
-OL,26,@
+OL,23,BPeliaika p{{ttyy la 26.12. klo 22.30
+OL,26,@jDO^Ok
 FL,3FF,3FF,3FF,3FF,3FF,3FF

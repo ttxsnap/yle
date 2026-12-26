@@ -3,109 +3,164 @@ PN,48701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 1/4
-OL,2,FKertoimet 05.46, vaihto 306 E
+OL,1,D]G         P[IV[N TRIO 1         G 1/6
+OL,2,FKertoimet 11.56, vaihto 13 E
+OL,3,BTalviurheilu - M{kiviikko ja Tour de Sk
+OL,4,B1.Miesten m{kiviikon voittaja
+OL,5,B2.Miesten Tour de Ski voittaja
+OL,6,B3.Naisten Tour de Ski voittaja
+OL,7,K
+OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
+OL,9,G 1. 1 Lindvi  9 Barp E  9 Terent  20.02
+OL,10,G 2. 4 Ortner  9 Barp E  9 Terent  20.02
+OL,11,G 3. 1 Lindvi  1 Klaebo  1 Svahn   50.05
+OL,12,F 4. 1 Lindvi  1 Klaebo  2 Karlss  50.05
+OL,13,G 5. 1 Lindvi  1 Klaebo  3 Weng H  50.05
+OL,14,G 6. 1 Lindvi  1 Klaebo  6 Anders  50.05
+OL,15,G 7. 1 Lindvi  2 Heggen  1 Svahn   50.05
+OL,16,F 8. 1 Lindvi  2 Heggen  2 Karlss  50.05
+OL,17,G 9. 1 Lindvi  2 Heggen  3 Weng H  50.05
+OL,18,G10. 1 Lindvi  2 Heggen  6 Anders  50.05
+OL,19,G11. 1 Lindvi  3 Amunds  1 Svahn   50.05
+OL,20,F12. 1 Lindvi  3 Amunds  2 Karlss  50.05
+OL,21,G13. 1 Lindvi  3 Amunds  3 Weng H  50.05
+OL,22,G14. 1 Lindvi  3 Amunds  6 Anders  50.05
+OL,23,BPeliaika p{{ttyy ti 29.12. klo 17.30
+OL,26,@jDN\Ok
+PN,48702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 1         G 2/6
+OL,2,K
+OL,3,G15. 1 Lindvi  7 Iverse  1 Svahn   50.05
+OL,4,F16. 1 Lindvi  7 Iverse  2 Karlss  50.05
+OL,5,G17. 1 Lindvi  7 Iverse  3 Weng H  50.05
+OL,6,G18. 1 Lindvi  7 Iverse  6 Anders  50.05
+OL,7,G19. 1 Lindvi  8 Stensh  1 Svahn   50.05
+OL,8,F20. 1 Lindvi  8 Stensh  2 Karlss  50.05
+OL,9,G21. 1 Lindvi  8 Stensh  3 Weng H  50.05
+OL,10,G22. 1 Lindvi  8 Stensh  6 Anders  50.05
+OL,11,G23. 2 Embach  1 Klaebo  1 Svahn   50.05
+OL,12,F24. 2 Embach  1 Klaebo  2 Karlss  50.05
+OL,13,G25. 2 Embach  1 Klaebo  3 Weng H  50.05
+OL,14,G26. 2 Embach  1 Klaebo  6 Anders  50.05
+OL,15,G27. 2 Embach  2 Heggen  1 Svahn   50.05
+OL,16,F28. 2 Embach  2 Heggen  2 Karlss  50.05
+OL,17,G29. 2 Embach  2 Heggen  3 Weng H  50.05
+OL,18,G30. 2 Embach  2 Heggen  6 Anders  50.05
+OL,19,G31. 2 Embach  3 Amunds  1 Svahn   50.05
+OL,20,F32. 2 Embach  3 Amunds  2 Karlss  50.05
+OL,21,G33. 2 Embach  3 Amunds  3 Weng H  50.05
+OL,22,G34. 2 Embach  3 Amunds  6 Anders  50.05
+OL,23,K
+PN,48703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 2         G 3/6
+OL,2,FKertoimet 11.46, vaihto 578 E
 OL,3,BPuoliaika/lopputulos          Osal. 477
 OL,4,B1.Tottenham - Bournemouth
 OL,5,B2.Ipswich T - Brentford
 OL,6,B3.Fulham - Brighton
 OL,7,K
 OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1.    1 1/1     9 2/2     9 2/2  11.34
-OL,10,G 2.    5 X/X     4 X/1     7 2/1  23.59
-OL,11,G 3.    9 2/2     9 2/2     9 2/2  25.36
-OL,12,F 4.    6 X/2     9 2/2     9 2/2  39.31
-OL,13,G 5.    4 X/1     6 X/2     6 X/2  42.88
-OL,14,G 6.    5 X/X     5 X/X     5 X/X  47.17
-OL,15,G 7.    5 X/X     9 2/2     9 2/2  53.60
-OL,16,F 8.    1 1/1     9 2/2     6 X/2  58.96
-OL,17,G 9.    4 X/1     6 X/2     5 X/X  71.47
-OL,18,G10.    4 X/1     9 2/2     6 X/2  78.62
-OL,19,G11.    4 X/1     9 2/2     9 2/2  78.62
-OL,20,F12.    5 X/X     9 2/2     5 X/X  78.62
-OL,21,G13.    5 X/X     9 2/2     6 X/2  78.62
-OL,22,G14.    6 X/2     9 2/2     6 X/2  78.62
+OL,9,G 1.    1 1/1     9 2/2     9 2/2  13.82
+OL,10,G 2.    4 X/1     9 2/2     9 2/2  35.88
+OL,11,G 3.    9 2/2     9 2/2     9 2/2  40.08
+OL,12,F 4.    5 X/X     4 X/1     7 2/1  42.78
+OL,13,G 5.    4 X/1     6 X/2     6 X/2  44.05
+OL,14,G 6.    6 X/2     9 2/2     9 2/2  44.49
+OL,15,G 7.    5 X/X     9 2/2     9 2/2  46.83
+OL,16,F 8.    1 1/1     9 2/2     6 X/2  49.99
+OL,17,G 9.    5 X/X     5 X/X     5 X/X  69.52
+OL,18,G10.    6 X/2     9 2/2     6 X/2  72.94
+OL,19,G11.    4 X/1     6 X/2     9 2/2  75.41
+OL,20,F12.    2 1/X     9 2/2     9 2/2  78.05
+OL,21,G13.    4 X/1     9 2/2     6 X/2  78.05
+OL,22,G14.    1 1/1     6 X/2     9 2/2  83.94
 OL,23,BPeliaika p{{ttyy la 26.12. klo 17.00
 OL,26,@jdN]Ok
-PN,48702
-SC,0002
+PN,48704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 2/4
+OL,1,D]G         P[IV[N TRIO 2         G 4/6
 OL,2,K
-OL,3,G15.    1 1/1     6 X/2     9 2/2  81.33
-OL,4,F16.    1 1/1     6 X/2     1 1/1  84.23
-OL,5,G17.    5 X/X     6 X/2     5 X/X  84.23
-OL,6,G18.    2 1/X     9 2/2     6 X/2  90.71
-OL,7,G19.    2 1/X     9 2/2     9 2/2  90.71
-OL,8,F20.    5 X/X     6 X/2     6 X/2  98.27
-OL,9,G21.    5 X/X     8 2/X     7 2/1  98.27
-OL,10,G22.    5 X/X     9 2/2     2 1/X  98.27
-OL,11,G23.    9 2/2     9 2/2     6 X/2  98.27
-OL,12,F24.    1 1/1     6 X/2     6 X/2 102.54
-OL,13,G25.    6 X/2     6 X/2     6 X/2 102.54
-OL,14,G26.    1 1/1     9 2/2     1 1/1 107.21
-OL,15,G27.    5 X/X     9 2/2     8 2/X 107.21
-OL,16,F28.    4 X/1     6 X/2     9 2/2 112.31
-OL,17,G29.    4 X/1     9 2/2     5 X/X 112.31
-OL,18,G30.    8 2/X     9 2/2     9 2/2 112.31
-OL,19,G31.    1 1/1     9 2/2     5 X/X 117.93
-OL,20,F32.    4 X/1     5 X/X     6 X/2 117.93
-OL,21,G33.    6 X/2     6 X/2     9 2/2 117.93
-OL,22,G34.    1 1/1     9 2/2     4 X/1 124.13
+OL,3,G15.    2 1/X     9 2/2     6 X/2  83.94
+OL,4,F16.    1 1/1     9 2/2     5 X/X  85.56
+OL,5,G17.    8 2/X     9 2/2     9 2/2  85.56
+OL,6,G18.    1 1/1     1 1/1     1 1/1  87.24
+OL,7,G19.    2 1/X     6 X/2     6 X/2 101.12
+OL,8,F20.    4 X/1     6 X/2     5 X/X 103.47
+OL,9,G21.    5 X/X     6 X/2     5 X/X 111.23
+OL,10,G22.    5 X/X     9 2/2     6 X/2 111.23
+OL,11,G23.    9 2/2     9 2/2     6 X/2 111.23
+OL,12,F24.    1 1/1     9 2/2     1 1/1 120.24
+OL,13,G25.    1 1/1     9 2/2     4 X/1 120.24
+OL,14,G26.    5 X/X     9 2/2     5 X/X 123.59
+OL,15,G27.    1 1/1     6 X/2     6 X/2 127.12
+OL,16,F28.    6 X/2     9 2/2     5 X/X 127.12
+OL,17,G29.    4 X/1     9 2/2     5 X/X 130.85
+OL,18,G30.    5 X/X     6 X/2     6 X/2 130.85
+OL,19,G31.    8 2/X     9 2/2     6 X/2 130.85
+OL,20,F32.    1 1/1     6 X/2     5 X/X 134.82
+OL,21,G33.    6 X/2     6 X/2     6 X/2 134.82
+OL,22,G34.    1 1/1     6 X/2     1 1/1 139.03
 OL,23,K
-PN,48703
-SC,0003
+PN,48705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 3/4
-OL,2,FKertoimet 05.46, vaihto 222 E
+OL,1,D]G         P[IV[N TRIO 3         G 5/6
+OL,2,FKertoimet 11.46, vaihto 526 E
 OL,3,BOtteluiden maalim{{r{t        Osal. 477
 OL,4,B1.Tshekki U20 - Norja U20
 OL,5,B2.Ruotsi U20 - Suomi U20
 OL,6,B3.Kanada U20 - Sveitsi U20
 OL,7,K
 OL,8,F  1.kilpailu 2.kilpailu 3.kilpailu
-OL,9,G 1. 4 4 maal  6 6 maal  4 4 maal  14.50
-OL,10,G 2. 5 5 maal  4 4 maal  7 7 maal  15.28
-OL,11,G 3. 7 7 maal  7 7 maal  7 7 maal  26.32
-OL,12,F 4. 6 6 maal  4 4 maal  7 7 maal  42.77
-OL,13,G 5. 7 7 maal  5 5 maal  8 8 maal  57.03
-OL,14,G 6. 6 6 maal  5 5 maal  7 7 maal  59.00
-OL,15,G 7. 5 5 maal  5 5 maal  8 8 maal  61.11
-OL,16,F 8. 7 7 maal  4 4 maal  6 6 maal  65.81
-OL,17,G 9. 5 5 maal  5 5 maal  5 5 maal  68.44
-OL,18,G10. 4 4 maal  5 5 maal  5 5 maal  77.77
-OL,19,G11. 5 5 maal  5 5 maal  4 4 maal  77.77
-OL,20,F12. 5 5 maal  6 6 maal  4 4 maal  81.47
-OL,21,G13. 6 6 maal  5 5 maal  6 6 maal  81.47
-OL,22,G14. 6 6 maal  6 6 maal  6 6 maal  81.47
+OL,9,G 1. 5 5 maal  4 4 maal  7 7 maal  31.63
+OL,10,G 2. 4 4 maal  6 6 maal  4 4 maal  33.74
+OL,11,G 3. 7 7 maal  7 7 maal  7 7 maal  47.63
+OL,12,F 4. 5 5 maal  5 5 maal  5 5 maal  52.58
+OL,13,G 5. 4 4 maal  4 4 maal  4 4 maal  55.46
+OL,14,G 6. 6 6 maal  6 6 maal  6 6 maal  58.68
+OL,15,G 7. 6 6 maal  5 5 maal  7 7 maal  66.37
+OL,16,F 8. 7 7 maal  5 5 maal  8 8 maal  68.62
+OL,17,G 9. 6 6 maal  4 4 maal  7 7 maal  71.03
+OL,18,G10. 7 7 maal  6 6 maal  7 7 maal  72.30
+OL,19,G11. 7 7 maal  6 6 maal  6 6 maal  77.86
+OL,20,F12. 5 5 maal  5 5 maal  6 6 maal  79.39
+OL,21,G13. 6 6 maal  6 6 maal  7 7 maal  79.39
+OL,22,G14. 6 6 maal  5 5 maal  6 6 maal  82.63
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.00
 OL,26,@jdN]Ok
-PN,48704
-SC,0004
+PN,48706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 4/4
+OL,1,D]G         P[IV[N TRIO 3         G 6/6
 OL,2,K
-OL,3,G15. 4 4 maal  5 5 maal  4 4 maal  85.55
-OL,4,F16. 6 6 maal  5 5 maal  8 8 maal  85.55
-OL,5,G17. 6 6 maal  8 8 maal  6 6 maal  85.55
-OL,6,G18. 7 7 maal  6 6 maal  7 7 maal  85.55
-OL,7,G19. 4 4 maal  5 5 maal  7 7 maal  95.05
-OL,8,F20. 5 5 maal  7 7 maal  6 6 maal  95.05
-OL,9,G21. 6 6 maal  6 6 maal  7 7 maal  95.05
-OL,10,G22. 7 7 maal  7 7 maal  8 8 maal  95.05
-OL,11,G23. 5 5 maal  6 6 maal  5 5 maal 100.64
-OL,12,F24. 4 4 maal  6 6 maal  5 5 maal 106.93
-OL,13,G25. 5 5 maal  6 6 maal  6 6 maal 106.93
-OL,14,G26. 5 5 maal  6 6 maal  7 7 maal 106.93
-OL,15,G27. 6 6 maal  5 5 maal  5 5 maal 106.93
-OL,16,F28. 7 7 maal  5 5 maal  9 9 maal 106.93
-OL,17,G29. 7 7 maal  6 6 maal  8 8 maal 106.93
-OL,18,G30. 8 8 maal  4 4 maal  4 4 maal 106.93
-OL,19,G31. 5 5 maal  5 5 maal  9 9 maal 114.06
-OL,20,F32. 5 5 maal  5 5 maal  6 6 maal 122.21
-OL,21,G33. 5 5 maal  6 6 maal  8 8 maal 122.21
-OL,22,G34. 6 6 maal  6 6 maal 12 12 maa 122.21
+OL,3,G15. 6 6 maal  6 6 maal  7 7 maal  77.60
+OL,4,F16. 7 7 maal  4 4 maal  6 6 maal  81.83
+OL,5,G17. 7 7 maal  6 6 maal  8 8 maal  86.55
+OL,6,G18. 8 8 maal  6 6 maal  6 6 maal  88.25
+OL,7,G19. 8 8 maal  5 5 maal  6 6 maal  91.85
+OL,8,F20. 5 5 maal  6 6 maal  5 5 maal  93.76
+OL,9,G21. 6 6 maal  5 5 maal  8 8 maal  93.76
+OL,10,G22. 5 5 maal  5 5 maal  8 8 maal  95.76
+OL,11,G23. 5 5 maal  5 5 maal  7 7 maal 100.01
+OL,12,F24. 8 8 maal  6 6 maal  8 8 maal 100.01
+OL,13,G25. 6 6 maal  6 6 maal  8 8 maal 104.67
+OL,14,G26. 5 5 maal  6 6 maal  6 6 maal 107.16
+OL,15,G27. 9 9 maal  6 6 maal  8 8 maal 107.16
+OL,16,F28. 5 5 maal  4 4 maal  6 6 maal 109.77
+OL,17,G29. 7 7 maal  6 6 maal  5 5 maal 109.77
+OL,18,G30. 4 4 maal  5 5 maal  7 7 maal 115.40
+OL,19,G31. 5 5 maal  6 6 maal  7 7 maal 125.02
+OL,20,F32. 6 6 maal  4 4 maal  6 6 maal 125.02
+OL,21,G33. 4 4 maal  5 5 maal  5 5 maal 128.59
+OL,22,G34. 8 8 maal  6 6 maal  7 7 maal 128.59
 OL,23,K

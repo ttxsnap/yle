@@ -3,7 +3,35 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 1/5
+OL,1,D]GUusimaa             PERJANTAI  G 1/5
+OL,2,K
+OL,3,BVen{l{iskoneen ep{ill{{n loukanneen
+OL,4,BSuomen ilmatilaa - Hornetit nousivat
+OL,5,Bilmaan
+OL,6,GP{{esikunta vahvistaa Ylelle, ett{
+OL,7,Gperjantai-iltana Turussa ja Tampereella
+OL,8,Ghavaitut Hornetit liittyiv{t Porvoon
+OL,9,Gep{iltyyn ilmatilaloukkaukseen.
+OL,10,FVen{j{n asevoimien lentokoneen
+OL,11,Fep{ill{{n loukanneen perjantai-iltana
+OL,12,FSuomen ilmatilaa Porvoon edustalla
+OL,13,FSuomenlahdella, kertoo
+OL,14,Fpuolustusministeri|.
+OL,15,GPuolustusministeri Antti H{kk{nen sanoo
+OL,16,Gtiedotteessa, ett{ Suomi suhtautuu
+OL,17,Gep{iltyyn alueloukkaukseen vakavasti ja
+OL,18,Gsen tutkinta on aloitettu v{litt|m{sti.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDIROh
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             TORSTAI    G 2/5
 OL,2,K
 OL,3,BHelsingiss{ Suursuon sairaalassa paloi,
 OL,4,Btoistakymment{ evakuoitiin
@@ -26,11 +54,11 @@ OL,20,Gtarkistettiin.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51602
-SC,0002
+PN,51603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 2/5
+OL,1,D]GUusimaa             TORSTAI    G 3/5
 OL,2,K
 OL,3,BHelsingiss{ uinuu tuntematon T||l|n
 OL,4,Bjatke
@@ -53,11 +81,11 @@ OL,20,Ft{ydent{{ uusilla asuintaloilla.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51603
-SC,0003
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 3/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BTHL: Influenssaepidemian huippu kenties
 OL,4,Bk{sill{ - muista n{m{ ohjeet, jos
@@ -81,11 +109,11 @@ OL,21,Finfluenssa todetaan nyt noin puolella
 OL,22,Fniist{ potilaista, joilta on otettu
 OL,23,Fhengitystieinfektiotesti.
 OL,26,@ldDIOhwd@AOh
-PN,51604
-SC,0004
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 4/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKiekko-Vantaa menetti suurimman
 OL,4,Bomistajansa, ja heti per{{n iski toinen
@@ -109,31 +137,3 @@ OL,21,FNiemi oli kuollut t{ysin yll{tt{en
 OL,22,Fedellisen{ p{iv{n{.
 OL,23,K
 OL,26,@mdCGOh
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BSuomalainen ohjelmistoyritys Basware
-OL,4,Btietomurron kohteena
-OL,5,GSuomalainen ohjelmistoyritys Basware on
-OL,6,Gjoutunut tietomurron kohteeksi.
-OL,7,FAsiasta kertovat yrityksen asiakkaat,
-OL,8,Fkuten konevuokrausyritys Ramirent ja
-OL,9,Fkunta- ja julkishallinnolle palveluita
-OL,10,Ftuottava Provincia.
-OL,11,GRamirentin mukaan Basware ilmoitti
-OL,12,Gtiistai-iltana, ett{ sen
-OL,13,Gasiakastietoihin on luvattomasti p{{sty
-OL,14,Gk{siksi.
-OL,15,FRamirentin mukaan
-OL,16,F"tietoturvapoikkeaman" kohteena olleita
-OL,17,Ftietoja ei viel{ ole vahvistettu, mutta
-OL,18,Fne voivat sis{lt{{ laskutus- ja
-OL,19,Fk{ytt{j{tilitietoja.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@xd@AO]VO]

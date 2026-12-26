@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/5
+OL,1,D]G         VOITTAJAVETO 1        G 1/12
 OL,2,K
 OL,3,BMJ{{kiekon U20 MM 2027, pistep|rssin vo
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 2/5
+OL,1,D]G         VOITTAJAVETO 5        G 2/12
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -55,7 +55,59 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/5
+OL,1,D]G         SUPERTRIPLA 1         G 3/12
+OL,2,K
+OL,3,BM M{kiviikko miehet, kokonaiskilpailu
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Lindvik Marius   15 Hauswirth Sandro
+OL,9,G 2 Embacher Stephan 16 Muu voittaja
+OL,10,G 3 Nikaido Ren
+OL,11,G 4 Kobayashi Ryoyu
+OL,12,G 5 Hoerl Jan
+OL,13,G 6 Tschofenig Danie
+OL,14,G 7 Prevc Domen
+OL,15,G 8 Tomasiak Kacper
+OL,16,G 9 Ortner Maximian
+OL,17,G10 Zimmermann Raffa
+OL,18,G11 Lanisek Anze
+OL,19,G12 Deschwanden Greg
+OL,20,G13 Sundal Eriksen K
+OL,21,G14 Raimund Philipp
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
+PN,47704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 4/12
+OL,2,K
+OL,3,BMTour de Ski - Miesten kokonaiskilpailu
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Klaebo Johannes  15 Muu voittaja
+OL,9,G 2 Heggen Lars
+OL,10,G 3 Amundsen Harald
+OL,11,G 4 Nyenget Martin
+OL,12,G 5 Ree Andreas
+OL,13,G 6 Schumacher Gus
+OL,14,G 7 Iversen Emil
+OL,15,G 8 Stenshagen Matti
+OL,16,G 9 Barp Elia
+OL,17,G10 Schely Theo
+OL,18,G11 Korostelev Savel
+OL,19,G12 Anger Edvin
+OL,20,G13 Anttola Niko
+OL,21,G14 Poromaa William
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
+PN,47705
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 5/12
 OL,2,K
 OL,3,BM        J{{kiekon U20 MM 2027
 OL,5,K
@@ -77,11 +129,141 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
-PN,47704
-SC,0004
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 4/5
+OL,1,D]G         SUPERTRIPLA 4         G 6/12
+OL,2,K
+OL,3,BMTour de Ski - Naisten kokonaiskilpailu
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Svahn Linn       15 Muu voittaja
+OL,9,G 2 Karlsson Frida
+OL,10,G 3 Weng Heidi
+OL,11,G 4 Carl Victoria
+OL,12,G 5 Ilar Moa
+OL,13,G 6 Andersson Ebba
+OL,14,G 7 Fosnaes Kristin
+OL,15,G 8 Terenteva Natali
+OL,16,G 9 Slind Astrid Oyr
+OL,17,G10 Joensuu Jasmi
+OL,18,G11 Sanness Nora
+OL,19,G12 Hoffmann Helen
+OL,20,G13 Weng Tiril Udnes
+OL,21,G14 Groetting Karoli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
+PN,47707
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G 7/12
+OL,2,K
+OL,3,BMJ{{kiekon U20 MM 2027, Suomen pistep|r
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Matias Vanhanen  15 Vertti Svensk
+OL,9,G 2 Oscar Hemming    16 Julius Saari
+OL,10,G 3 Oliver Suvanto   17 Muu voittaja
+OL,11,G 4 Max Westerg}rd
+OL,12,G 5 Jeremi Virtanen
+OL,13,G 6 Luca Santala
+OL,14,G 7 Paavo Fugleberg
+OL,15,G 8 Jere Somervuori
+OL,16,G 9 Eetu Orpana
+OL,17,G10 Aapo Katavisto
+OL,18,G11 Atte Joki
+OL,19,G12 Anttoni Uronen
+OL,20,G13 Lasse Boelius
+OL,21,G14 Veeti Ruotsalain
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 26.12. klo 20.30.
+PN,47708
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 1         G 8/12
+OL,2,K
+OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
+OL,5,K
+OL,6,Bkilpailu 1: Miesten m{kiviikon voittaja
+OL,7,K
+OL,8,G 1 Lindvik Marius
+OL,9,G 2 Embacher Stephan
+OL,10,G 3 Nikaido Ren
+OL,11,G 4 Ortner Maximilian
+OL,12,G 5 Kobayashi Ryoyu
+OL,13,G 6 Hoerl Jan
+OL,14,G 7 Tschofenig Daniel
+OL,15,G 8 Prevc Domen
+OL,16,G 9 Tomasiak Kacper
+OL,17,G10 Lanisek Anze
+OL,18,G11 Descwanden Gregor
+OL,19,G12 Muu voittaja
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
+PN,47709
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 1         G 9/12
+OL,2,K
+OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
+OL,5,K
+OL,6,Bkilpailu 2: Miesten Tour de Ski voittaj
+OL,7,K
+OL,8,G 1 Klaebo Johannes
+OL,9,G 2 Heggen Lars
+OL,10,G 3 Amundsen Harald
+OL,11,G 4 Nyenget Martin
+OL,12,G 5 Ree Andreas
+OL,13,G 6 Schumacher Gus
+OL,14,G 7 Iversen Emil
+OL,15,G 8 Stenshagen Mattis
+OL,16,G 9 Barp Elia
+OL,17,G10 Schely Theo
+OL,18,G11 Korostelev Savelii
+OL,19,G12 Muu voittaja
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
+PN,47710
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 1         G10/12
+OL,2,K
+OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
+OL,5,K
+OL,6,Bkilpailu 3: Naisten Tour de Ski voittaj
+OL,7,K
+OL,8,G 1 Svahn Linn
+OL,9,G 2 Karlsson Frida
+OL,10,G 3 Weng Heidi
+OL,11,G 4 Carl Victoria
+OL,12,G 5 Ilar Moa
+OL,13,G 6 Andersson Ebba
+OL,14,G 7 Fosnaes Kristin
+OL,15,G 8 Slind Astrid Oyre
+OL,16,G 9 Terenteva Natalia
+OL,17,G10 Joensuu Jasmi
+OL,18,G11 Hoffmann Helen
+OL,19,G12 Muu voittaja
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
+PN,47711
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 2         G11/12
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -103,11 +285,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 26.12. klo 17.00.
-PN,47705
-SC,0005
+PN,47712
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 5/5
+OL,1,D]G         P[IV[N TRIO 3         G12/12
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

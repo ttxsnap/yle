@@ -29,17 +29,17 @@ PN,59602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DMPuskatutkaL B\P{ivitetty 05:52G 2/3
+OL,1,B]DMPuskatutkaL B\P{ivitetty 11:56G 2/3
 OL,3,D]G Finnish Flora & Fauna - OHFF.fi
 OL,4,K
-OL,5,C* GAgendalla ..
-OL,6,C3.1 10 GOG3E/P   DOHFF-0006CSSB 80/60/
-OL,7,C4.1 11 GOG3E/P   DOHFF-0010CSSB/FT8 80
+OL,5,C* GPuskassa nyt!
+OL,6,C3524 kHz  CCW  GOH3LB    DOHFF-1294
+OL,7,C7074 kHz  CFT8 GOH2DJY   DOHFF-0158
 OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,9,C* GAgendalla ..
+OL,10,C11:45 GOH2DJY  DOHFF-0158CSSB/FT8/FT4
+OL,11,C3.1 10 GOG3E/P   DOHFF-0006CSSB 80/60/
+OL,12,C4.1 11 GOG3E/P   DOHFF-0010CSSB/FT8 80
 OL,13,K
 OL,14,K
 OL,15,K
@@ -55,26 +55,26 @@ PN,59603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,S]Q <5<<4<4  B\  P{ivitetty 05:53 G 3/3
+OL,1,S]Q <5<<4<4  B\  P{ivitetty 11:55 G 3/3
 OL,2,S]Q -%%!%%    \
 OL,3,A]G FinDMR:n viimeksi kuullut asemat
 OL,4,K
 OL,5,CAika  Kutsu    Toistin          RSSI *
-OL,6,G01:11FOH6DPJ  GOH5DMRA Imatra  B -61A
-OL,7,G00:30FOH5DIQ  GOH2DMRH Pasila  C-116A
-OL,8,G00:04FOH2BVK  GOH2DMRH Pasila  C-114A
-OL,9,U$$$ $,$$C25.12.2026U((, ((,((
-OL,10,G23:21FOG2W    GOH2DMRE JuhanilaC -94A
-OL,11,G23:00FOH6CGH  GOH6DMR Kokkola  C-104A
-OL,12,G22:35FOH7NE   GOH7DMRO OutokumpC -98AB
-OL,13,G22:30FOH6SC   GOH6RAH Sein{jokiB -43A
-OL,14,G20:19FOH6HWW  GOH6RAH Sein{jokiB -43A
-OL,15,G20:15FOH3OM   GOH3DMRA Lahti   B -83A
-OL,16,G20:07FOH2NZV  GOH3DMRA Lahti   C -98A
-OL,17,G19:55FOH3HGB  GOH3RNE Tampere V     A
-OL,18,G19:44FOH3NOD  GOH2DMRE JuhanilaC-101A
-OL,19,G19:33FOH7DNY  GOH4RUC Mikkeli MC-107A
-OL,20,G19:18FOH8JIX  GOH6RUS J{ms{    C -91A
-OL,21,G19:05FOH8JH   GOH8RAO YlivieskaC-111A
+OL,6,G11:54FOH3LJU  GOH3RNE Tampere V     A
+OL,7,G11:54FOH2LOI  GOH2DMRA Porvoo  C -91A
+OL,8,G11:48FOH3EQY  GOH3DMRR Riihim{k     AB
+OL,9,G10:59FOH8JH   GOH8RAO YlivieskaC-113A
+OL,10,G10:44FOH2BDG  GOH2DMRE JuhanilaC -90A
+OL,11,G10:20FOH7FDY  GOH7RAA Kuopio   C-105A
+OL,12,G08:40FOH4O    GOH4RUC Mikkeli MC-114AB
+OL,13,G01:11FOH6DPJ  GOH5DMRA Imatra  B -61A
+OL,14,G00:30FOH5DIQ  GOH2DMRH Pasila  C-116A
+OL,15,G00:04FOH2BVK  GOH2DMRH Pasila  C-114A
+OL,16,U$$$ $,$$C25.12.2026U((, ((,((
+OL,17,G23:21FOG2W    GOH2DMRE JuhanilaC -94A
+OL,18,G23:00FOH6CGH  GOH6DMR Kokkola  C-104A
+OL,19,G22:35FOH7NE   GOH7DMRO OutokumpC -98AB
+OL,20,G22:30FOH6SC   GOH6RAH Sein{jokiB -43A
+OL,21,G20:19FOH6HWW  GOH6RAH Sein{jokiB -43A
 OL,22,CSuomen aikaa.ABCBittivirhe
 OL,23,CKatso lis{{: brandmeister.network

@@ -5,34 +5,34 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 1/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,GVaroitukset merialueilla
 OL,7,K
-OL,8,FKovan tuulen varoitus:GSuomenlahti ja
-OL,9,GPohjois-It{meri: LounaistuultaC17 m/s.
+OL,8,FKaikilla merialueilla:GLounaistuultaC17
+OL,9,Cm/s.
 OL,10,K
-OL,11,FAhvenanmeri, Saaristomeri ja
-OL,12,FPohjanlahti:GLounaistuultaC15 m/s.
-OL,13,K
-OL,14,GS{{ennuste seuraavalle 24 tunnille
-OL,15,K
-OL,16,GNorjanmerell{ ja Skandinaviassa oleva
-OL,17,Glaaja matalapaine liikkuu hitaasti
-OL,18,Gkohti Suomea.
-OL,19,K
-OL,20,FSuomenlahden it{osa:GEtel{n ja lounaan
-OL,21,Gv{list{ tuulta 7-10 m/s. Illasta alkaen
-OL,22,Gv{hitellen voimistuvaa tuulta,
-OL,23,Gaamuy|ll{C10-14 m/s.GHyv{ n{kyvyys.
+OL,11,GS{{ennuste seuraavalle 24 tunnille
+OL,12,K
+OL,13,GNorjanmerell{ ja Skandinaviassa oleva
+OL,14,Glaaja matalapaine liikkuu hitaasti
+OL,15,Gkohti Suomea.
+OL,16,K
+OL,17,FSuomenlahden it{osa:GEtel{n ja lounaan
+OL,18,Gv{list{ tuulta 7-10 m/s. Illasta alkaen
+OL,19,Gv{hitellen voimistuvaa tuulta,
+OL,20,Gaamuy|ll{C10-14 m/s.GHyv{ n{kyvyys.
+OL,21,K
+OL,22,K
+OL,23,K
 PN,40302
 SC,0002
 PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 2/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,FSuomenlahden l{nsiosa:GEtel{n ja
@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 3/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,FAhvenanmeri:GV{hitellen voimistuvaa
@@ -86,7 +86,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 4/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,FSelk{meren etel{osa:GV{hitellen
@@ -113,7 +113,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 5/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,FMerenkurkku:GV{hitellen voimistuvaa
@@ -140,7 +140,7 @@ PS,8140
 CT,8,T
 OL,1,FSH ` IG                          G 6/6
 OL,2,F] Q~4 D Ilmatieteen laitos 26.12.
-OL,3,D] W5 G Meris{{ennuste klo 5.00
+OL,3,D] W5 G Meris{{ennuste klo 7.00
 OL,4,Q  "##
 OL,5,K
 OL,6,FPer{meren pohjoisosa:GEtel{n ja lounaan

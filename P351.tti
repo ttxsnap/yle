@@ -3,61 +3,7 @@ PN,35101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 7.00 Anne ja Anders Pohjolassa
-OL,5,GOsa 1/5. F{rsaaret. Tanskalaisessa
-OL,6,Gsarjassa matkustetaan Annen ja Andersin
-OL,7,Gmukana Pohjoismaissa. Ensimm{isess{
-OL,8,Gjaksossa tutustutaan F{rsaariin. T: DR,
-OL,9,G2021 (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 8.00 El{m{ Norjan palveluksessa
-OL,12,GLapsena h{n pakeni sotaa. Nuorena
-OL,13,Gmiehen{ h{n taisteli rakkautensa
-OL,14,Gpuolesta. Hallitsijana Harald V
-OL,15,Gjohdatti kuningashuoneen uuteen aikaan.
-OL,16,GNyt pitk{ el{m{nty| Norjan hyv{ksi on
-OL,17,Gp{{ttynyt.
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 9.20 Egenlandin matkakohteetET
-OL,5,GRuotsalainen vapaaherra G|ran ]kerhielm
-OL,6,Grakensi K{llsk{rin kiviselle saarelle
-OL,7,Gkes{m|kin, jonka suunnitteli arkkitehti
-OL,8,GReima Pietil{ ja jossa Tove Jansson
-OL,9,Gvieraili.
-OL,10,A---------------------------------------
-OL,11,BKlo 9.30 Rakkaudesta el{m{{nET
-OL,12,GMaria ja Alexander Wikstr|mill{ on
-OL,13,Grakkaus el{m{nasenteena. Kyse ei ole
-OL,14,Gvain romanttisesta rakkaudesta vaan
-OL,15,Gmy|s siit{, miten rakkaus voi m{{ritt{{
-OL,16,Gkoko ihmisen el{m{{ ammatinvalinnasta
-OL,17,Gl{htien.(2006)(U)
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
 OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 11.15 Ristinmies ja min{ - Jeesus
@@ -80,11 +26,11 @@ OL,20,GSaikkonen. (U)
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35104
-SC,0004
+PN,35102
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.05 Sininen laulu: Suomen
@@ -107,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35105
-SC,0005
+PN,35103
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
 OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.00 Historia: Stonehengen
@@ -134,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-PN,35106
-SC,0006
+PN,35104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
 OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.10 Is{ Brown ja h{nen laumansa

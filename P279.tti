@@ -35,14 +35,14 @@ OL,2,K
 OL,3,FSan Antonio        33 27  6  81,8
 OL,4,FLA Lakers          31 23  8  74,2
 OL,5,FHouston            30 22  8  73,3
-OL,6,FMemphis            32 21 11  65,6
-OL,7,FMinnesota          32 21 11  65,6
+OL,6,FMinnesota          32 21 11  65,6
+OL,7,FMemphis            32 21 11  65,6
 OL,8,FDallas             29 18 11  62,1
-OL,9,BDenver             28 16 12  57,1
+OL,9,BDenver             29 17 12  58,6
 OL,10,BPortland           30 17 13  56,7
 OL,11,BOklahoma           31 17 14  54,8
-OL,12,BGolden State       30 15 15  50,0
-OL,13,GPhoenix            30 15 15  50,0
+OL,12,BPhoenix            30 15 15  50,0
+OL,13,GGolden State       31 15 16  48,4
 OL,14,GUtah               31  8 23  25,8
 OL,15,GNew Orleans        32  8 24  25,0
 OL,16,GLA Clippers        29  6 23  20,7
@@ -91,7 +91,7 @@ OL,4,K
 OL,5,GLuka Doncic               LAL    36,0
 OL,6,GVictor Wembanyama         SAS    31,9
 OL,7,GShai Gilgeous-Alexander   OKC    30,7
-OL,8,GStephen Curry             GSW    29,1
+OL,8,GStephen Curry             GSW    28,7
 OL,9,GScottie Barnes            TOR    28,1
 OL,10,GJayson Tatum              BOS    27,8
 OL,11,GGiannis Antetokounmpo     MIA    27,2
@@ -126,7 +126,7 @@ OL,12,GDonovan Clingan           POR    10,7
 OL,13,GRudy Gobert               MIN    10,5
 OL,14,GIvica Zubac               IND    10,2
 OL,15,GMoussa Diabate            CHA    10,2
-OL,16,GNikola Jokic              DEN    10,0
+OL,16,GNikola Jokic              DEN    10,1
 OL,17,GAlperen Seng~n            HOU     8,9
 OL,18,GJalen Johnson             ATL     8,9
 OL,19,GJoel Embiid               PHI     8,8

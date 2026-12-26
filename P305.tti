@@ -6,24 +6,24 @@ CT,8,T
 OL,1,C]AYle TeemaA]                    G 1/2
 OL,2,C]A    Fem  A]C   Lauantai 26.12.
 OL,3,S##########^Q###########################
-OL,4, 07.55GLasse-Maijan etsiv{toimisto - von
-OL,5,      GBromsin salaisuusG(7)C>359 &358
-OL,6, 09.13GMuumilaaksoG(S)BAC>359
-OL,7, 09.36GLyran ja Akademen -
-OL,8,      Gjoulukonsertti 2025C>359
-OL,9, 10.35GJoululauluja Suomen Lucian kanssa
-OL,10,      BAC>359
-OL,11, 11.00GP} sp}retBAC>359
-OL,12, 12.00GKino: Sound of Music - laulava
-OL,13,      GTrappin perheG(S)FAC>359 &358
-OL,14, 14.50GKino: Perfect DaysG(S)BAC>359
-OL,15,      C&358
-OL,16, 16.50GPastori ja ruma joulukuusi (S)
-OL,17,      G(S)ETBAC>359
-OL,18, 17.25GKansan teko{lyBAC>359
-OL,19, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,20, 18.00GSata p{iv{{ kotonaG(S)BAC>360
-OL,21, 18.11GAikamatka: NoitajahtiG(7)FAC>360
+OL,4, 10.35GJoululauluja Suomen Lucian kanssa
+OL,5,      BAC>359
+OL,6, 11.00GP} sp}retBAC>359
+OL,7, 12.00GKino: Sound of Music - laulava
+OL,8,      GTrappin perheG(S)BAC>358 &359
+OL,9, 14.50GKino: Perfect DaysG(S)BAC>358
+OL,10,      C&359
+OL,11, 16.50GPastori ja ruma joulukuusi (S)
+OL,12,      G(S)ETBAC>359
+OL,13, 17.25GKansan teko{lyBAC>359
+OL,14, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,15, 18.00GSata p{iv{{ kotonaG(S)BAC>360
+OL,16, 18.11GAikamatka: NoitajahtiG(7)BAC>360
+OL,17, 18.39GRassaajatBAC>360
+OL,18, 18.47GNorjaa ristiin rastiinBAC>360
+OL,19, 18.52GDiagnoosejaG(7)BAC>360
+OL,20, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,21, 19.39GSportnyttFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30502
@@ -33,19 +33,19 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Lauantai 26.12.
 OL,3,R##########^W###########################
-OL,4, 18.39GRassaajatBAC>360
-OL,5, 18.47GNorjaa ristiin rastiinBAC>360
-OL,6, 18.52GDiagnoosejaG(7)BAC>360
-OL,7, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,8, 19.39GSportnyttFA
-OL,9, 19.50GLivet - suomenruotsalaisia
-OL,10,      GtarinoitaBAC>356
-OL,11, 20.00GLumikki ja seitsem{n k{{pi|t{G(7)
-OL,12,      ETBAC>360 &358
-OL,13, 21.20GKino Klassikko: RebekkaG(7)FA
-OL,14,      C>360 &358
-OL,15, 23.25GLoynesG(7)BAC>360
-OL,16, 23.51GSodankyl{n parhaatG(S)ETBAC>360
+OL,4, 19.50GLivet - suomenruotsalaisia
+OL,5,      GtarinoitaBAC>356
+OL,6, 20.00GLumikki ja seitsem{n k{{pi|t{G(7)
+OL,7,      ETBAC>360 &358
+OL,8, 21.20GKino Klassikko: RebekkaG(7)BA
+OL,9,      C>360 &358
+OL,10, 23.25GLoynesG(7)BAC>360
+OL,11, 23.51GSodankyl{n parhaatG(S)ETBAC>360
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K

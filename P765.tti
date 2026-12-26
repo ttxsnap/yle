@@ -3,74 +3,20 @@ PN,76501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 26.12 kl. 5
+OL,3,T*/%D]CF|rhandsvarningar 26.12 kl. 9
 OL,4,K
-OL,5,GI landets norra del {r p} s|ndag
+OL,5,GI landskapet Lappland {r p} m}ndag
 OL,6,Gsannolikheten 30 % f|r d}ligt v{glag
 OL,7,Gp.g.a. sn|fall eller sn|blandat regn
 OL,8,Goch stigande temperatur.
 OL,9,K
-OL,10,GI landskapet Lappland {r p} m}ndag
-OL,11,Gsannolikheten 30 % f|r d}ligt v{glag
-OL,12,Gp.g.a. sn|fall eller sn|blandat regn
-OL,13,Goch stigande temperatur.
-OL,14,K
-OL,15,GI landskapen Mellersta Finland, S|dra
-OL,16,GSavolax och Mellersta \sterbotten {r p}
-OL,17,Gm}ndag och tisdag sannolikheten 20 %
-OL,18,Gf|r d}ligt v{glag p.g.a. sn|fall eller
-OL,19,Gsn|blandat regn.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 26.12 kl. 5
-OL,4,K
-OL,5,GI landskapen Norra Savolax, Norra
-OL,6,GKarelen, Norra \sterbotten och
-OL,7,GKajanaland och i s|dra Lappland {r p}
-OL,8,Gm}ndag, tisdag och onsdag sannolikheten
-OL,9,G20 % f|r d}ligt v{glag p.g.a. sn|fall
-OL,10,Geller sn|blandat regn.P} Finska viken
-OL,11,Goch Norra \stersj|n {r sannolikheten p}
-OL,12,Gs|ndag 70 % f|r h}rd sydv{stlig vind.
-OL,13,K
-OL,14,GP} ]lands hav, Sk{rg}rdshavet och
-OL,15,GBottniska viken {r sannolikheten p}
-OL,16,Gs|ndag 70 % f|r h}rd sydv{stlig vind.
-OL,17,K
-OL,18,GP} Finska viken, Norra \stersj|n,
-OL,19,G]lands hav, Sk{rg}rdshavet och
-OL,20,GBottniska viken {r sannolikheten p}
-OL,21,Gm}ndag 30 % f|r h}rd sydv{stlig vind.
-OL,22,K
-OL,23,K
-PN,76503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
-OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 26.12 kl. 5
-OL,4,K
-OL,5,GP} Finska viken och norra \stersj|n
-OL,6,G|stra delen {r sannolikheten p} m}ndag
-OL,7,G30 % f|r h}rd sydlig vind.
-OL,8,K
-OL,9,GF|rhandsvarningarna g{ller tiden efter
-OL,10,Gdet n{rmaste dygnet.
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,10,GI landskapen Mellersta Finland, S|dra
+OL,11,GSavolax och Mellersta \sterbotten {r p}
+OL,12,Gm}ndag och tisdag sannolikheten 20 %
+OL,13,Gf|r d}ligt v{glag p.g.a. sn|fall eller
+OL,14,Gsn|blandat regn.
 OL,15,K
 OL,16,K
 OL,17,K
@@ -79,4 +25,31 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]G  Varningar just nu 761 och 762
+OL,23,K
+PN,76502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,2,Tj5$F]DMeteorologiska institutet
+OL,3,T*/%D]CF|rhandsvarningar 26.12 kl. 9
+OL,4,K
+OL,5,GI landskapen Norra Savolax, Norra
+OL,6,GKarelen, Norra \sterbotten och
+OL,7,GKajanaland och i s|dra Lappland {r p}
+OL,8,Gm}ndag, tisdag och onsdag sannolikheten
+OL,9,G20 % f|r d}ligt v{glag p.g.a. sn|fall
+OL,10,Geller sn|blandat regn.P} Finska viken,
+OL,11,GNorra \stersj|n, ]lands hav,
+OL,12,GSk{rg}rdshavet och Bottniska viken {r
+OL,13,Gsannolikheten p} m}ndag 30 % f|r h}rd
+OL,14,Gsydv{stlig vind.
+OL,15,K
+OL,16,GP} Finska viken och norra \stersj|n
+OL,17,G|stra delen {r sannolikheten p} m}ndag
+OL,18,G30 % f|r h}rd sydlig vind.
+OL,19,K
+OL,20,GF|rhandsvarningarna g{ller tiden efter
+OL,21,Gdet n{rmaste dygnet.
+OL,22,K
+OL,23,K
