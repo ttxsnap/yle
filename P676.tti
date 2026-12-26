@@ -5,19 +5,19 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 1/4
 OL,2,K
-OL,3,BMiddlesbrough   22 13  6  3  41-24   45
+OL,3,BMiddlesbrough   23 13  6  4  41-25   45
 OL,4,BWolverhampton   22 12  6  4  38-24   42
 OL,5,FWest Bromwich   22 12  6  4  34-20   42
 OL,6,FStoke           22 13  3  6  32-25   42
 OL,7,FBirmingham      22 10  6  6  37-26   36
 OL,8,FSouthampton     22 11  6  5  40-27   35
-OL,9,FSwansea         22 10  5  7  35-28   35
-OL,10,FWest Ham        22  9  7  6  44-28   34
-OL,11,GNorwich         22  9  5  8  44-33   32
-OL,12,GSheffield U     22  8  8  6  33-26   32
-OL,13,GQPR             22  8  8  6  31-26   32
-OL,14,GWrexham         22  8  8  6  26-24   32
-OL,15,GBolton          22  9  3 10  34-40   30
+OL,9,FSheffield U     23  9  8  6  34-26   35
+OL,10,FSwansea         22 10  5  7  35-28   35
+OL,11,GWest Ham        22  9  7  6  44-28   34
+OL,12,GBolton          23 10  3 10  36-41   33
+OL,13,GNorwich         22  9  5  8  44-33   32
+OL,14,GQPR             22  8  8  6  31-26   32
+OL,15,GWrexham         22  8  8  6  26-24   32
 OL,16,GPortsmouth      22  8  5  9  23-24   29
 OL,17,GBlackburn       22  8  5  9  31-34   29
 OL,18,GCardiff         22  7  7  8  40-41   28
@@ -36,7 +36,7 @@ OL,3,GLincoln City    22  5  6 11  22-37   21
 OL,4,GWatford         22  5  5 12  22-38   20
 OL,5,GDerby           22  4  7 11  20-37   19
 OL,6,FBristol City    22  5  4 13  20-41   19
-OL,7,FBurnley         22  2 11  9  30-43   17
+OL,7,FBurnley         23  2 11 10  31-45   17
 OL,8,FPreston         22  3  6 13  22-38   15
 OL,9,K
 OL,10,K
@@ -59,19 +59,19 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 3/4
 OL,2,K
-OL,3,B26.12.
-OL,4, Bolton        - Burnley      F14.30
-OL,5, Sheffield U   - MiddlesbroughF14.30
-OL,6, Blackburn     - Birmingham   F17.00
-OL,7, Cardiff       - Millwall     F17.00
-OL,8, Charlton      - Southampton  F17.00
-OL,9, Lincoln City  - West BromwichF17.00
-OL,10, Portsmouth    - Watford      F17.00
-OL,11, Preston       - Derby        F17.00
-OL,12, QPR           - Bristol City F17.00
-OL,13, Stoke         - Wrexham      F17.00
-OL,14, West Ham      - Norwich      F17.00
-OL,15, Wolverhampton - Swansea      F17.00
+OL,3,B29.12.
+OL,4, Wrexham       - Blackburn    F20.00
+OL,5, Bristol City  - Stoke        F21.45
+OL,6, Burnley       - Lincoln City F21.45
+OL,7, Derby         - Sheffield U  F21.45
+OL,8, Middlesbrough - Bolton       F21.45
+OL,9, Millwall      - Portsmouth   F21.45
+OL,10, Norwich       - Charlton     F21.45
+OL,11, Swansea       - QPR          F21.45
+OL,12, Watford       - WolverhamptonF21.45
+OL,13, West Bromwich - Preston      F21.45
+OL,14, Birmingham    - Cardiff      F22.00
+OL,15, Southampton   - West Ham     F22.15
 OL,16,K
 OL,17,K
 OL,18,K
@@ -86,7 +86,7 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 4/4
 OL,2,K
-OL,3,BMAALIP\RSSI 19.12.
+OL,3,BMAALIP\RSSI 26.12.
 OL,4,K
 OL,5,GJack Moylan                 CAC    16
 OL,6,GWill Lankshear              MID    16

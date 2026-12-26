@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30901
-SC,0001
+PN,30900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 1/2
+OL,1,B]D        G]                   D   1/1
 OL,2,B]DJIM     G]D    Lauantai 26.12.
 OL,3,R#########^W############################
-OL,4,G10.30GSuomen huutokauppakeisari
-OL,5,G11.20GAustralian rajalla
-OL,6,G11.50GAustralian rajalla
-OL,7,G12.15GAlaskan j{{lentokentt{
-OL,8,G13.15GAlaskan j{{lentokentt{
-OL,9,G14.10G100 Places to Be
-OL,10,G14.15G100 Places to Be
-OL,11,G14.20G100 Places to Be
-OL,12,G14.25GKapen keitti|kaappaus
-OL,13,G15.25GKuppilat kuntoon, Gordon Ramsay!
-OL,14,G16.20GKuppilat kuntoon, Gordon Ramsay!
-OL,15,G17.10GSami Kieksi - Digihuijaukset
-OL,16,G18.05GSuomen huutokauppakeisari
-OL,17,G19.00GIS esitt{{: Sain sen videolle
-OL,18,G19.05GTulossa: Pient{ pintaremonttia
-OL,19,G19.10GPanttilainaamo
-OL,20,G20.00GPanttilainaamo
-OL,21,G20.55GTulossa: Poliisit 24/7
-OL,22,G21.00GGhostbusters: Afterlife (12)
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 2/2
-OL,2,B]DJIM     G]D    Lauantai 26.12.
-OL,3,R#########^W############################
-OL,4,G20.55GTulossa: Poliisit 24/7
-OL,5,G21.00GGhostbusters: Afterlife (12)
-OL,6,G23.10GTulossa: The Voice of Finland
-OL,7,G23.15GBurgerimiehet kes{lomalla
-OL,8,G00.10GRanuan kummit
-OL,9,G00.40GRanuan kummit
-OL,10,G01.10GRanuan kummit
-OL,11,G01.40GAkkaa p{{lle
-OL,12,G02.25GAkkaa p{{lle
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,4,G16.20GKuppilat kuntoon, Gordon Ramsay!
+OL,5,G17.10GSami Kieksi - Digihuijaukset
+OL,6,G18.05GSuomen huutokauppakeisari
+OL,7,G19.00GIS esitt{{: Sain sen videolle
+OL,8,G19.05GTulossa: Pient{ pintaremonttia
+OL,9,G19.10GPanttilainaamo
+OL,10,G20.00GPanttilainaamo
+OL,11,G20.55GTulossa: Poliisit 24/7
+OL,12,G21.00GGhostbusters: Afterlife (12)
+OL,13,G23.10GTulossa: The Voice of Finland
+OL,14,G23.15GBurgerimiehet kes{lomalla
+OL,15,G00.10GRanuan kummit
+OL,16,G00.40GRanuan kummit
+OL,17,G01.10GRanuan kummit
+OL,18,G01.40GAkkaa p{{lle
+OL,19,G02.25GAkkaa p{{lle
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

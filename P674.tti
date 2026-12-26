@@ -9,9 +9,9 @@ OL,3,GArsenal         16 11  4  1  28-14   37
 OL,4,GMan City        16  9  4  3  32-21   31
 OL,5,GBrighton        16  9  3  4  32-11   30
 OL,6,GLiverpool       16  8  5  3  23-16   29
-OL,7,GLeeds           16  7  6  3  22-12   27
-OL,8,GBrentford       16  6  7  3  29-17   25
-OL,9,GAston Villa     16  6  7  3  29-23   25
+OL,7,GAston Villa     17  7  7  3  31-23   28
+OL,8,GLeeds           17  7  6  4  22-14   27
+OL,9,GBrentford       16  6  7  3  29-17   25
 OL,10,GNewcastle       16  7  4  5  25-21   25
 OL,11,GHull            16  6  6  4  22-16   24
 OL,12,GChelsea         16  7  2  7  30-29   23
@@ -33,50 +33,50 @@ CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 2/3
 OL,2,K
 OL,3,B26.12.
-OL,4, Aston Villa   - Leeds        F14.30
-OL,5, Everton       - Sunderland   F17.00
-OL,6, Fulham        - Brighton     F17.00
-OL,7, Ipswich       - Brentford    F17.00
-OL,8, Tottenham     - Bournemouth  F17.00
-OL,9, Hull          - Liverpool    F19.30
-OL,10, Newcastle     - Man City     F22.00
+OL,4, Hull          - Liverpool    F19.30
+OL,5, Newcastle     - Man City     F22.00
+OL,6,K
+OL,7,B27.12.
+OL,8, Coventry      - Chelsea      F16.00
+OL,9, Man Utd       - Nottingham   F18.30
+OL,10, Crystal P     - Arsenal      F21.00
 OL,11,K
-OL,12,B27.12.
-OL,13, Coventry      - Chelsea      F16.00
-OL,14, Man Utd       - Nottingham   F18.30
-OL,15, Crystal P     - Arsenal      F21.00
+OL,12,B29.12.
+OL,13, Hull          - Leeds        F21.30
+OL,14, Tottenham     - Brighton     F21.30
+OL,15, Everton       - Man City     F22.15
 OL,16,K
-OL,17,B29.12.
-OL,18, Hull          - Leeds        F21.30
-OL,19, Tottenham     - Brighton     F21.30
-OL,20, Everton       - Man City     F22.15
-OL,21,K
-OL,22,K
-OL,23,K
+OL,17,B30.12.
+OL,18, Coventry      - Brentford    F21.30
+OL,19, Crystal P     - Bournemouth  F21.30
+OL,20, Fulham        - Arsenal      F21.30
+OL,21, Man Utd       - Sunderland   F21.30
+OL,22, Newcastle     - Nottingham   F21.30
+OL,23, Aston Villa   - Liverpool    F22.15
 PN,67403
 SC,0003
 PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 3/3
 OL,2,K
-OL,3,BMAALIP\RSSI 21.12.
+OL,3,BMAALIP\RSSI 26.12.
 OL,4,K
 OL,5,GErling Haaland              MCI    15
 OL,6,FDominic Calvert-Lewin       LEE    10
-OL,7,GNicolas Jackson             AVL     9
-OL,8,FAlysson                     AVL     8
-OL,9,FHarvey Barnes               NEW     8
-OL,10,GAlexander Isak              LIV     7
-OL,11,GBruno Fernandes             MUN     7
-OL,12,GOli McBurnie                HUL     7
-OL,13,GThierno Barry               EVE     7
-OL,14,FEvanilson                   BOU     6
-OL,15,FKai Havertz                 ARS     6
-OL,16,FMarcus Tavernier            BOU     6
-OL,17,FMorgan Rogers               CHE     6
-OL,18,FPascal Gross                BHA     6
-OL,19,GBryan Mbeumo                MUN     5
-OL,20,GJean-Philippe Mateta        CRY     5
-OL,21,GMartin \degaard             ARS     5
+OL,7,FNicolas Jackson             AVL    10
+OL,8,GAlysson                     AVL     8
+OL,9,GHarvey Barnes               NEW     8
+OL,10,FAlexander Isak              LIV     7
+OL,11,FBruno Fernandes             MUN     7
+OL,12,FOli McBurnie                HUL     7
+OL,13,FThierno Barry               EVE     7
+OL,14,GEvanilson                   BOU     6
+OL,15,GKai Havertz                 ARS     6
+OL,16,GMarcus Tavernier            BOU     6
+OL,17,GMorgan Rogers               CHE     6
+OL,18,GPascal Gross                BHA     6
+OL,19,FBryan Mbeumo                MUN     5
+OL,20,FJean-Philippe Mateta        CRY     5
+OL,21,FMartin \degaard             ARS     5
 OL,22,K
 OL,23,K

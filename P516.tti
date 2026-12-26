@@ -3,7 +3,34 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 1/5
+OL,1,D]GUusimaa             LAUANTAI   G 1/5
+OL,2,K
+OL,3,BParvekkeella palanut kynttil{ sytytti
+OL,4,Bhuoneistopalon Porvoossa
+OL,5,GPalon seurauksena asunto on
+OL,6,Gasuinkelvoton. Viereiset ja yl{puoliset
+OL,7,Gasunnot k{rsiv{t savusta.
+OL,8,FPelastuslaitos sammutti tapaninp{iv{n
+OL,9,Fvastaisena y|n{ huoneistopalon
+OL,10,FPorvoossa.
+OL,11,GPalo sai alkunsa parvekkeella
+OL,12,Gpalaneesta kynttil{st{.
+OL,13,FPalon seurauksena Peipontiell{
+OL,14,Fsijaitseva asunto on asuinkelvoton.
+OL,15,FSavu levisi viereisiin ja yl{puolisiin
+OL,16,Fasuntoihin.
+OL,17,GPelastuslaitos tuuletti tilat. Palo ei
+OL,18,Gaiheuttanut henkil|vahinkoja.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             PERJANTAI  G 2/5
 OL,2,K
 OL,3,BVen{l{iskoneen ep{ill{{n loukanneen
 OL,4,BSuomen ilmatilaa - Hornetit nousivat
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDIROh
-PN,51602
-SC,0002
+PN,51603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 2/5
+OL,1,D]GUusimaa             TORSTAI    G 3/5
 OL,2,K
 OL,3,BHelsingiss{ Suursuon sairaalassa paloi,
 OL,4,Btoistakymment{ evakuoitiin
@@ -54,11 +81,11 @@ OL,20,Gtarkistettiin.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51603
-SC,0003
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 3/5
+OL,1,D]GUusimaa             TORSTAI    G 4/5
 OL,2,K
 OL,3,BHelsingiss{ uinuu tuntematon T||l|n
 OL,4,Bjatke
@@ -81,11 +108,11 @@ OL,20,Ft{ydent{{ uusilla asuintaloilla.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51604
-SC,0004
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 4/5
+OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BTHL: Influenssaepidemian huippu kenties
 OL,4,Bk{sill{ - muista n{m{ ohjeet, jos
@@ -109,31 +136,3 @@ OL,21,Finfluenssa todetaan nyt noin puolella
 OL,22,Fniist{ potilaista, joilta on otettu
 OL,23,Fhengitystieinfektiotesti.
 OL,26,@ldDIOhwd@AOh
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BKiekko-Vantaa menetti suurimman
-OL,4,Bomistajansa, ja heti per{{n iski toinen
-OL,5,Bpommi - puheenjohtaja kertoo, mit{ nyt
-OL,6,GKiekko-Vantaa ei ehtinyt surra juuri
-OL,7,Glainkaan seuran oman suurmiehen Antti
-OL,8,GNiemen kuolemaa, kun heti per{{n tuli
-OL,9,Guutinen sarjakriisist{.
-OL,10,FUutinen kuuden seuran irtiotosta ei
-OL,11,Folisi voinut tulla kovin paljon
-OL,12,Fhuonommalla hetkell{ Kiekko-Vantaan
-OL,13,Fpuheenjohtajalle Anssi Auralle.
-OL,14,GKuuden seuran omistajat ja
-OL,15,Gtaustavaikuttajat ilmoittivat
-OL,16,Gsunnuntaina, ett{ aikovat perustaa
-OL,17,Guuden j{{kiekkoliigan.
-OL,18,FAuran lapsuudenyst{v{, entinen
-OL,19,Fmaalivahti, Stanley Cup -voittaja ja
-OL,20,FKiekko-Vantaan suurin omistaja Antti
-OL,21,FNiemi oli kuollut t{ysin yll{tt{en
-OL,22,Fedellisen{ p{iv{n{.
-OL,23,K
-OL,26,@mdCGOh

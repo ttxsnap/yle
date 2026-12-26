@@ -5,8 +5,8 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 1/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D12:20 Helsinki   AY644
-OL,4,D]G06:00 Helsinki   AY270
+OL,3,F]D06:00 Helsinki   AY270
+OL,4,D]G12:20 Helsinki   AY644
 OL,5,D]G
 OL,6,F]D
 OL,7,F]D
@@ -32,8 +32,8 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 2/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G11:55 Oulu       AY644  Arvioit 11:58
-OL,4,F]D00:20 Helsinki   AY269
+OL,3,D]G00:20 Helsinki   AY269
+OL,4,F]D11:55 Oulu       AY644
 OL,5,F]D
 OL,6,D]G
 OL,7,D]G
@@ -59,9 +59,9 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 3/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D11:55 Helsinki   AY654
-OL,4,D]G06:00 Helsinki   AY230
-OL,5,D]G
+OL,3,F]D06:00 Helsinki   AY230
+OL,4,D]G11:55 Helsinki   AY654
+OL,5,D]G17:35 Gdansk     W61752
 OL,6,F]D
 OL,7,F]D
 OL,8,D]G
@@ -86,9 +86,9 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 4/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G11:30 Tukholma   AY654  LaskeutE11:38
-OL,4,F]D00:20 Helsinki   AY229
-OL,5,F]D11:30 Tukholma   AY654
+OL,3,D]G00:20 Helsinki   AY229
+OL,4,F]D11:30 Tukholma   AY654
+OL,5,F]D17:00 Gdansk     W61751
 OL,6,D]G
 OL,7,D]G
 OL,8,F]D
@@ -113,14 +113,14 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D09:50 Rovaniemi  GN142
-OL,4,D]G14:20 Helsinki   AY438
-OL,5,D]G17:45 Helsinki   AY444
+OL,3,F]D10:45 Kittil{    GN142
+OL,4,D]G14:15 Kittil{    VJT409
+OL,5,D]G17:45 Helsinki   AY444  L{hteny 17:50
 OL,6,F]D05:35 Helsinki   AY450
 OL,7,F]D08:55 Helsinki   AY434
 OL,8,D]G10:55 Tampere    AY644
-OL,9,D]G
-OL,10,F]D
+OL,9,D]G17:00 Rovaniemi  GN188
+OL,10,F]D17:45 Helsinki   AY444
 OL,11,F]D
 OL,12,D]G
 OL,13,D]G
@@ -140,12 +140,12 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 6/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G13:40 Helsinki   AY437
-OL,4,F]D17:05 Helsinki   AY443
+OL,3,D]G17:05 Helsinki   AY443  LaskeutE17:07
+OL,4,F]D17:10 Kittil{    GN187  LaskeutE17:19
 OL,5,F]D01:05 Helsinki   AY449
 OL,6,D]G08:15 Helsinki   AY433
 OL,7,D]G10:30 Helsinki   AY435
-OL,8,F]D
+OL,8,F]D17:05 Helsinki   AY443
 OL,9,F]D
 OL,10,D]G
 OL,11,D]G

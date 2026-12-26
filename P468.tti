@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 1/6
-OL,2,D]GVermo (01)            13:00 klo 11:56
+OL,2,D]GVermo (01)            13:00 klo 17:56
 OL,3,K
 OL,4,                   G1. l{ht|A3
 OL,5,                   G2. l{ht|A5,7,14
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 2/6
-OL,2,D]GSolvalla (50)         14:30 klo 11:56
+OL,2,D]GSolvalla (50)         14:30 klo 17:56
 OL,3,K
 OL,4, 1:A                 G7:A10
 OL,5, 2:A                 G8:A
@@ -40,7 +40,7 @@ OL,7, 4:A12              G10:A
 OL,8, 5:A                G11:A12
 OL,9, 6:A4               G12:A5
 OL,10,K
-OL,11,D]GVincennes (FR) (79)   14:23 klo 11:56
+OL,11,D]GVincennes (FR) (79)   14:23 klo 17:56
 OL,12,K
 OL,13, 1:A                 G6:A10
 OL,14, 2:A8                G7:A
@@ -58,7 +58,7 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 3/6
-OL,2,D]GVincennes (47)        14:23 klo 11:54
+OL,2,D]GVincennes (47)        14:23 klo 17:56
 OL,3,K
 OL,4, 1:A                 G6:A10
 OL,5, 2:A8                G7:A
@@ -66,11 +66,11 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A                 G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GChantilly (FR) (76)   12:53 klo 11:54
+OL,10,D]GGraignes (77)         17:42 klo 17:56
 OL,11,K
 OL,12, 1:A                 G5:A
-OL,13, 2:A                 G6:A3,4
-OL,14, 3:A5                G7:A
+OL,13, 2:A12               G6:A
+OL,14, 3:A9,13             G7:A
 OL,15, 4:A                 G8:A
 OL,16,K
 OL,17,K
@@ -85,18 +85,18 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 4/6
-OL,2,D]GGraignes (77)         17:42 klo 11:55
+OL,2,D]GSan Isidro (84)       19:44 klo 17:53
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A9                G7:A
-OL,7, 4:A                 G8:A
-OL,8,K
-OL,9,D]GMulheim (78)          11:05 klo 11:55
-OL,10,K
-OL,11, 1:A2,5              G4:A
-OL,12, 2:A2,7              G5:A
-OL,13, 3:A7                G6:A
+OL,4, 1:A                 G4:A9
+OL,5, 2:A                 G5:A
+OL,6, 3:A
+OL,7,K
+OL,8,D]GBjerke (67)           19:36 klo 17:53
+OL,9,K
+OL,10, 1:A7                G5:A
+OL,11, 2:A                 G6:A5
+OL,12, 3:A                 G7:A
+OL,13, 4:A4
 OL,14,K
 OL,15,K
 OL,16,K
@@ -112,21 +112,21 @@ SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 5/6
-OL,2,D]GSan Isidro (84)       19:44 klo 11:55
+OL,2,D]GUSA (58)              19:20 klo 17:56
 OL,3,K
-OL,4, 1:A                 G4:A
-OL,5, 2:A                 G5:A
-OL,6, 3:A
-OL,7,K
-OL,8,D]GBjerke (67)           19:36 klo 11:55
-OL,9,K
-OL,10, 1:A                 G5:A
-OL,11, 2:A                 G6:A
-OL,12, 3:A                 G7:A
-OL,13, 4:A
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4, 1:A                 G7:A
+OL,5, 2:A                 G8:A
+OL,6, 3:A                 G9:A
+OL,7, 4:A                G10:A
+OL,8, 5:A                G11:A
+OL,9, 6:A
+OL,10,K
+OL,11,D]GChantilly (FR) (76)   12:53 klo 17:56
+OL,12,K
+OL,13, 1:A                 G5:A
+OL,14, 2:A                 G6:A3,4
+OL,15, 3:A5                G7:A
+OL,16, 4:A                 G8:A
 OL,17,K
 OL,18,K
 OL,19,K
@@ -139,14 +139,14 @@ SC,0006
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 26.12.    G 6/6
-OL,2,D]GUSA (58)              19:20 klo 11:56
+OL,2,D]GMulheim (78)          11:05 klo 17:56
 OL,3,K
-OL,4, 1:A                 G7:A
-OL,5, 2:A                 G8:A
-OL,6, 3:A                 G9:A
-OL,7, 4:A                G10:A
-OL,8, 5:A                G11:A
-OL,9, 6:A
+OL,4, 1:A2,5              G4:A
+OL,5, 2:A2,7              G5:A
+OL,6, 3:A7                G6:A
+OL,7,K
+OL,8,K
+OL,9,K
 OL,10,K
 OL,11,K
 OL,12,K

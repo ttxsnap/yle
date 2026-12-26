@@ -3,80 +3,80 @@ PN,46501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVERMO (01)      TILANNE 11:45:3G 1/3
-OL,2,D<T>GL[HT\ 7
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B7- 5- 2   G36,5    B16- 7- 5   G88,8
-OL,5,  B7- 2- 5   G39,8     B7- 5- 1   G91,0
-OL,6,  B7- 5-13   G51,5     B5- 2-16   G92,5
-OL,7,  B5- 7- 2   G52,5     B5- 7-13   G94,9
-OL,8,  B7- 5-16   G54,5    B16- 5- 7   G95,8
-OL,9,  B5- 2- 7   G54,8     B7- 5-12   G97,3
-OL,10,  B7- 2-16   G66,9     B5- 7- 1   G97,4
-OL,11,  B7- 2-13   G70,3     B7- 2- 6   G99,0
-OL,12,  B7-16- 5   G73,7     B7- 5- 6  G100,0
-OL,13,  B7-13- 2   G75,2     B7- 2-12  G102,8
-OL,14,  B2- 7- 5   G75,8     B7- 2- 1  G110,3
-OL,15,  B7-13- 5   G76,8     B7- 2- 3  G112,4
-OL,16,  B2- 5- 7   G79,1     B5-16- 7  G121,4
-OL,17,  B5- 7-16   G80,2     B7- 5- 3  G122,3
-OL,18,  B7-13-16   G82,0     B5- 2-13  G124,0
-OL,19,  B7-16- 2   G83,9     B2- 5-16  G125,6
-OL,20,  B7-16-13   G85,9     B5-16- 2  G125,6
-OL,21,  B5- 2- 1   G88,8     B5-13- 7  G130,0
+OL,1,D]G       VERMO 26.12. L[HT\ 7    G 1/3
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  5 Likan Lupaus
+OL,7,K
+OL,8,            2.  2 Comistus
+OL,9,K
+OL,10,            3.  4 Villan Hurmuri
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A11
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           5- 2- 4: 203,37
 OL,22,K
-OL,23,D]G       VAIHTO     2 601,73 e
+OL,23,D]G       VAIHTO    12 210,94 e
 PN,46502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GVERMO (01)      TILANNE 11:49:2G 2/3
-OL,2,D<T>GL[HT\ 11
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B4- 6- 1   G26,2     B1- 3- 4   G84,8
-OL,5,  B4- 3- 1   G29,6     B1- 4- 3   G84,8
-OL,6,  B4- 3- 6   G31,0     B3- 6- 4   G84,8
-OL,7,  B4- 6- 3   G32,1     B4- 1- 8   G87,5
-OL,8,  B4- 6- 9   G39,5     B1- 4- 6   G89,0
-OL,9,  B4- 1- 6   G45,6     B6- 3- 4   G89,0
-OL,10,  B4- 1- 3   G47,6     B6- 4- 9   G89,0
-OL,11,  B3- 4- 1   G53,4     B4- 3-10   G97,0
-OL,12,  B3- 4- 6   G55,6     B4- 3- 7  G104,8
-OL,13,  B4- 3- 9   G59,3     B1- 6- 4  G111,3
-OL,14,  B6- 4- 1   G62,8     B3- 1- 4  G111,3
-OL,15,  B4- 6-10   G65,1     B6- 1- 4  G111,3
-OL,16,  B4- 3- 8   G65,9     B4- 9- 3  G116,0
-OL,17,  B4- 6- 8   G65,9     B3- 4- 7  G118,7
-OL,18,  B6- 4- 3   G67,6     B3- 6- 1  G118,7
-OL,19,  B4- 1- 9   G77,4     B4- 6- 7  G118,7
-OL,20,  B4- 9- 1   G79,6     B4- 6-11  G118,7
-OL,21,  B4- 9- 6   G80,9     B3- 4- 8  G127,2
+OL,1,D]G      VERMO 26.12. L[HT\ 11    G 2/3
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  4 V.G. Over Speed
+OL,7,K
+OL,8,            2.  6 Whirlwind
+OL,9,K
+OL,10,            3.  9 Precise Pulsion
+OL,11,K
+OL,12,K
+OL,13,          Poissa: -
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           4- 6- 9: 38,59
 OL,22,K
-OL,23,D]G       VAIHTO     1 272,85 e
+OL,23,D]G       VAIHTO    11 191,33 e
 PN,46503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GVERMO (01)      TILANNE 11:50:2G 3/3
-OL,2,D<T>GL[HT\ 12
-OL,3,B]D  PELATUIMMAT TROIKKA-YHDISTELM[T
-OL,4,  B3- 6-11   G24,3     B6-10- 3   G74,1
-OL,5,  B3-11- 6   G29,1     B6-11-10   G74,1
-OL,6,  B3- 6-10   G33,1     B6- 3- 5   G76,6
-OL,7,  B6- 3-10   G34,7    B11- 6-10   G82,3
-OL,8,  B6- 3-11   G37,6    B11-10- 6   G85,5
-OL,9,  B3-11-10   G41,1     B6-10-11   G87,6
-OL,10, B11- 3- 6   G41,1     B3-10- 5   G88,9
-OL,11, B11- 6- 3   G43,6     B3-11- 9   G88,9
-OL,12,  B6-11- 3   G44,4     B3- 5- 6   G91,2
-OL,13,  B3- 6- 5   G46,3    B10-11- 3   G92,6
-OL,14,  B3-11- 5   G54,2     B3- 5-11   G96,6
-OL,15,  B3-10-11   G56,4     B3- 9-10   G96,6
-OL,16,  B3-10- 6   G58,5     B3- 9-11   G96,6
-OL,17, B11- 3-10   G61,7     B3-11- 8   G96,6
-OL,18, B11-10- 3   G63,5     B6- 3- 9   G96,6
-OL,19,  B3-11- 4   G65,0    B11- 3- 5   G96,6
-OL,20,  B3- 6- 4   G69,0     B3-10- 9  G104,1
-OL,21,  B3- 6- 9   G74,1     B3- 9- 6  G105,8
+OL,1,D]G      VERMO 26.12. L[HT\ 12    G 3/3
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1. 10 Dundee As
+OL,7,K
+OL,8,            2.  3 Grande No Less
+OL,9,K
+OL,10,            3.  6 Gianluca
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A1
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,          10- 3- 6: 98,71
 OL,22,K
-OL,23,D]G       VAIHTO     1 588,36 e
+OL,23,D]G       VAIHTO    11 085,25 e

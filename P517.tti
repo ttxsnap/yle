@@ -3,7 +3,34 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 1/5
+OL,1,D]GSatakunta           LAUANTAI   G 1/5
+OL,2,K
+OL,3,BYksi ihminen kuoli
+OL,4,Bliikenneonnettomuudessa Nakkilassa
+OL,5,GAjoneuvoyhdistelm{n ja henkil|auton
+OL,6,Gt|rm{yksess{ kuoli henkil|auton
+OL,7,Gkuljettaja.
+OL,8,FYksi ihminen on kuollut
+OL,9,Fajoneuvoyhdistelm{n ja henkil|auton
+OL,10,Fkolarissa kakkostiell{ Nakkilassa
+OL,11,FSatakunnassa, Lounais-Suomen
+OL,12,Fpoliisilaitos tiedottaa.
+OL,13,FOnnettomuudessa kuoli henkil|auton
+OL,14,Fkuljettaja.
+OL,15,GOnnettomuus tapahtui puolen p{iv{n
+OL,16,Gaikaan, kun lannoitteita kuljettanut
+OL,17,Gajoneuvoyhdistelm{ oli ajamassa Porin
+OL,18,Gsuuntaan. Vastaan tullut henkil|auto
+OL,19,Gajautui vastaantulevien kaistalle ja
+OL,20,Gosui ajoneuvoyhdistelm{n keulaan.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BTuhannella asukkaalla Huittisissa joulu
 OL,4,Bon nyt erilainen: vett{ pit{{ sek{
@@ -26,11 +53,11 @@ OL,20,FN{ytteist{ on l|ydetty koliformisia
 OL,21,Fbakteereja, eik{ vett{ voi juoda tai
 OL,22,Fk{ytt{{ ruoanlaitossa.
 OL,23,K
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 2/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BSatasairaalan p{ivystys on ruuhkautunut
 OL,4,GHyvinvointialue toivoo, ett{
@@ -54,11 +81,11 @@ OL,21,Follut tyyppi{ A.
 OL,22,K
 OL,23,K
 OL,26,@sd@AOh
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 3/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BLupa heltisi Mets{hallitukselta: S{pin
 OL,4,Bsaaren viimeiset muflonit voidaan
@@ -81,11 +108,11 @@ OL,20,Gpuheenjohtaja Pasi Salminen arvioi
 OL,21,Gjoulukuun alussa, ett{ saaren muflonit
 OL,22,Govat joutuneet ilveksen saalistamiksi,
 OL,23,Gvaikkei siit{ tarkkaa n{ytt|{ olekaan.
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           TIISTAI    G 4/5
+OL,1,D]GSatakunta           TIISTAI    G 5/5
 OL,2,K
 OL,3,BTVK: Turvallisuuspuutteet S{kyl{n
 OL,4,Bkuolemaan johtaneen kanalaturman takana
@@ -104,33 +131,6 @@ OL,16,GTapaturmavakuutuskeskuksen tutkinnasta.
 OL,17,FH{n oli ty|skennellyt koneen l{hell{
 OL,18,Fsen ollessa k{ynniss{. Ty|ntekij{
 OL,19,Fl|ydettiin vasta usean tunnin j{lkeen.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           TIISTAI    G 5/5
-OL,2,K
-OL,3,BBrittiyhti| Polar Data Centers on Porin
-OL,4,BHonkaluodon datakeskuksen uusi omistaja
-OL,5,GYhti| tavoittelee Porin datakeskuksen
-OL,6,Gtoiminnan aloittamista vuonna 2028.
-OL,7,FPolarnode on myynyt Porin Honkaluodon
-OL,8,Fdatakeskushankkeen brittil{iselle Polar
-OL,9,FData Centersille.
-OL,10,GPolarnode on teollisen kokoluokan
-OL,11,Gdatakeskusprojekteja kehitt{v{
-OL,12,Gsuomalaisyhti|. Se kertoo
-OL,13,Gtiedotteessaan, ett{ Porin
-OL,14,Gdatakeskushanke on yhti|n toinen
-OL,15,Grakennusvalmiiksi kehitt{m{ ja myym{
-OL,16,Gkohde.
-OL,17,FPolarnode kertoi jo kes{ll{ 60
-OL,18,Fmegawatin hankkeen myymisest{, mutta
-OL,19,Fnimesi uuden omistajan vasta nyt.
 OL,20,K
 OL,21,K
 OL,22,K

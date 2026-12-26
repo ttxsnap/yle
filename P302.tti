@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Lauantai 26.12.
 OL,3,T#########^W############################
-OL,4, 10.00GJoulun t{htitarinoitaG(S)ETBA
-OL,5, 11.00GElla ja kaverit 2 - PaterockG(S)
-OL,6,      ETC>358 &353
-OL,7, 12.30GToive-elokuva: Ailo - pienen
-OL,8,      Gporon suuri seikkailuG(7)ETC>358
-OL,9,      C&353
-OL,10, 13.55GMets{n tarinaG(S)ETC>353
-OL,11, 15.11GSiskonpeti: Joulu on ihmisen
-OL,12,      Gparasta aikaaG(S)ETC>353
-OL,13, 15.15GFleak: Kekseli{s yst{v{niG(7)ETBA
-OL,14,      C>353
-OL,15, 16.35GPirjoG(S)ETBAC>353
-OL,16, 16.45GKaunotar ja kulkuriG(S)ETBAC>358
-OL,17,      C&353
-OL,18, 18.00GBambiG(7)ETBAC>354 &358
-OL,19, 19.10GKatri Helena - Viimeinen iltaETBA
-OL,20,      C>354
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Lauantai 26.12.
-OL,3,T#########^W############################
-OL,4, 20.55GSiskonpeti: Joulu on ihmisen
-OL,5,      Gparasta aikaaG(S)ETC>354
-OL,6, 21.00GToive-elokuva: BaddingG(12)ET
-OL,7,      C>354 &358
-OL,8, 22.40GHormonit!G(7)ETBAC>354
-OL,9, 23.25GR{j{hdysherkk{G(16)ETBAC>354
-OL,10, 23.50GOlaus ja amerikkalainen unelma
-OL,11,      G(S)ETBAC>354
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4, 16.45GKaunotar ja kulkuriG(S)ETBAC>358
+OL,5,      C&353
+OL,6, 18.00GBambiG(7)ETBAC>354 &358
+OL,7, 19.10GKatri Helena - Viimeinen iltaETBA
+OL,8,      C>354
+OL,9, 20.55GSiskonpeti: Joulu on ihmisen
+OL,10,      Gparasta aikaaG(S)ETC>354
+OL,11, 21.00GToive-elokuva: BaddingG(12)ET
+OL,12,      C>354 &358
+OL,13, 22.40GHormonit!G(7)ETBAC>354
+OL,14, 23.25GR{j{hdysherkk{G(16)ETBAC>354
+OL,15, 23.50GOlaus ja amerikkalainen unelma
+OL,16,      G(S)ETBAC>354
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

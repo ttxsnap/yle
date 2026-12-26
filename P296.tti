@@ -15,6 +15,33 @@ OL,9, G5. Raffael Zimmermann     AUT   391
 OL,10, G6. Ryoyu Kobayashi        JPN   375
 OL,11, G7. Jan H|rl               AUT   374
 OL,12, G8. Anze Lanisek           SLO   325
+OL,13,K
+OL,14,K  FNaiset
+OL,15,K
+OL,16,K   1. Marina Donner   MBF      2174
+OL,17,G   2. Maria Girlea    MBF      2087
+OL,18,K   3. Luo Yumo        TIP-70   2044
+OL,19,K   4. A. Titievskaja  PT Espoo 2020
+OL,20,K   5. Kamilla Kadar   MBF      1977
+OL,21,K   6. Huang Zhendai   OPT-86   1977
+OL,22,K
+OL,23,K
+PN,29602
+SC,0001
+PS,8140
+CT,8,T
+OL,1,D]G  M[KIHYPPY      B]DMAAILMANCUPD 1/4
+OL,2,K
+OL,3,B    MIEHET, TILANNE 20.12.
+OL,4,K
+OL,5, G1. Stephan Embacher       AUT   666
+OL,6, G2. Marius Lindvik         NOR   523
+OL,7, G3. Maximilian Ortner      AUT   430
+OL,8, G4. Ren Nikaido            JPN   428
+OL,9, G5. Raffael Zimmermann     AUT   391
+OL,10, G6. Ryoyu Kobayashi        JPN   375
+OL,11, G7. Jan H|rl               AUT   374
+OL,12, G8. Anze Lanisek           SLO   325
 OL,13, G9. Isak Andreas Langmo    NOR   320
 OL,14,G10. Kristoffer Sundal      NOR   288
 OL,15,K
@@ -26,7 +53,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,29602
+PN,29603
 SC,0002
 PS,8140
 CT,8,T
@@ -53,7 +80,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,29603
+PN,29604
 SC,0003
 PS,8140
 CT,8,T
@@ -80,7 +107,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,29604
+PN,29605
 SC,0004
 PS,8140
 CT,8,T

@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,46400
-SC,0000
+PN,46401
+SC,0001
 PS,8140
-OL,1,D]GVERMO (01)           TILANNE 11:55:18
+CT,8,T
+OL,1,D]G           VERMO 26.12.        G 1/2
+OL,2,B]D       TOTO4-PELIN TULOKSET
+OL,3,K
+OL,4,   BL[HT\ NO NIMI              POISSA
+OL,5,  L9/T4-1 10 Mountain Wolverin 7
+OL,6,K
+OL,7, L10/T4-2  4 Stonecapes Yam    -
+OL,8,K
+OL,9, L11/T4-3  4 V.G. Over Speed   -
+OL,10,K
+OL,11, L12/T4-4 10 Dundee As         1
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,BVOITTO-OSUUS
+OL,22, 10-4-4-10: 2 257,51 e
+OL,23,K
+PN,46402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G           VERMO 26.12.        G 2/2
 OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
 OL,3,    BL9/T4-1BL10/T4-2BL11/T4-3BL12/T4-4
-OL,4, B1       G2       G1       G4       A0
-OL,5, B2      F48       G1       G0       G0
-OL,6, B3       G6       G6      G10      F33
-OL,7, B4       G1      F29      F51       G7
-OL,8, B5      G28       G0       G1       G6
-OL,9, B6       G1      G15      G24      G21
-OL,10, B7       A0      G19       G1       G0
-OL,11, B8       G0       G0       G3       G0
+OL,4, B1       G3       G1       G4       A0
+OL,5, B2      F46       G2       G1       G1
+OL,6, B3      G10       G5      G12      F35
+OL,7, B4       G2      F26      F48       G5
+OL,8, B5      G22       G0       G1       G5
+OL,9, B6       G1      G18      G19      G18
+OL,10, B7       A0      G20       G1       G1
+OL,11, B8       G0       G0       G4       G2
 OL,12,K
-OL,13, B9       G3       G5       G4       G3
-OL,14,B10       G1       G6       G2       G9
-OL,15,B11       G9      G16       G0      G21
-OL,16,B12       G0       G1       G0       G0
+OL,13, B9       G5       G6       G8       G4
+OL,14,B10       G1       G6       G2      G11
+OL,15,B11      G10      G16       G0      G20
+OL,16,B12       G0       G1       G0       G1
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,FPeli sulkeutuu la 26.12. n. klo 15.51
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G     5 261,27 e  F]D     3 419,81 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,D]G    27 784,82 e  F]D    18 060,13 e

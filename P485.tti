@@ -3,181 +3,98 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/7
-OL,2,FKertoimet 11.46, vaihto 7,60 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/10
+OL,2,FKertoimet 17.46, vaihto 34 E
 OL,3,BM{kiviikko miehet, kokonaiskilpailu Osa
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 5 Hoerl   1 Lindvi 11 Lanise  14.63
-OL,7,G 2. 5 Hoerl   1 Lindvi 16 Muu 3.  14.63
-OL,8,G 3. 1 Lindvi 16 Muu 2. 11 Lanise  29.26
-OL,9,F 4. 1 Lindvi 16 Muu 2. 16 Muu 3.  29.26
-OL,10,G 5. 1 Lindvi 16 Muu 2.  2 Embach  29.26
-OL,11,G 6. 1 Lindvi  2 Embach 16 Muu 3.  29.26
-OL,12,G 7. 1 Lindvi  7 Prevc  11 Lanise  29.26
-OL,13,F 8. 1 Lindvi  7 Prevc  16 Muu 3.  29.26
-OL,14,G 9. 1 Lindvi  7 Prevc   2 Embach  29.26
-OL,15,G10.16 Muu vo  1 Lindvi 11 Lanise  29.26
-OL,16,G11.16 Muu vo  1 Lindvi 16 Muu 3.  29.26
-OL,17,F12.16 Muu vo  1 Lindvi  2 Embach  29.26
-OL,18,G13.16 Muu vo 16 Muu 2.  1 Lindvi  29.26
-OL,19,G14.16 Muu vo 16 Muu 2. 11 Lanise  29.26
-OL,20,G15.16 Muu vo 16 Muu 2. 16 Muu 3.  29.26
-OL,21,F16.16 Muu vo 16 Muu 2.  2 Embach  29.26
-OL,22,G17.16 Muu vo  7 Prevc   1 Lindvi  29.26
+OL,6,G 1. 1 Lindvi  2 Embach  3 Nikaid  11.35
+OL,7,G 2. 1 Lindvi  2 Embach  6 Tschof  18.65
+OL,8,G 3. 1 Lindvi  3 Nikaid  2 Embach  18.65
+OL,9,F 4. 1 Lindvi  3 Nikaid  6 Tschof  18.65
+OL,10,G 5. 1 Lindvi 16 Muu 2. 16 Muu 3.  21.75
+OL,11,G 6. 1 Lindvi 16 Muu 2.  2 Embach  21.75
+OL,12,G 7. 1 Lindvi  2 Embach 16 Muu 3.  21.75
+OL,13,F 8. 1 Lindvi 16 Muu 2.  3 Nikaid  26.10
+OL,14,G 9. 1 Lindvi 16 Muu 2.  6 Tschof  26.10
+OL,15,G10. 1 Lindvi  3 Nikaid 16 Muu 3.  26.10
+OL,16,G11. 1 Lindvi  6 Tschof 16 Muu 3.  26.10
+OL,17,F12. 1 Lindvi  6 Tschof  2 Embach  26.10
+OL,18,G13. 1 Lindvi  6 Tschof  3 Nikaid  26.10
+OL,19,G14. 1 Lindvi  4 Kobaya  6 Tschof  43.51
+OL,20,G15. 1 Lindvi  2 Embach  8 Tomasi  52.21
+OL,21,F16. 1 Lindvi  2 Embach  9 Ortner  52.21
+OL,22,G17. 3 Nikaid  2 Embach  8 Tomasi  52.21
 OL,23,BPeliaika p{{ttyy ti 29.12. klo 17.30
-OL,26,@jDO^Ok
+OL,26,@jDN\Ok
 PN,48502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/7
+OL,1,D]G         SUPERTRIPLA 1         G 2/10
 OL,2,K
-OL,3,G18.16 Muu vo  7 Prevc  11 Lanise  29.26
-OL,4,G19.16 Muu vo  7 Prevc  16 Muu 3.  29.26
-OL,5,F20.16 Muu vo  7 Prevc   2 Embach  29.26
-OL,6,G21. 2 Embach  6 Tschof  4 Kobaya  29.26
-OL,7,G22. 4 Kobaya  1 Lindvi  2 Embach  29.26
-OL,8,G23. 4 Kobaya  6 Tschof  3 Nikaid  29.26
-OL,9,F24. 5 Hoerl   1 Lindvi  2 Embach  29.26
-OL,10,G25. 5 Hoerl   1 Lindvi  3 Nikaid  29.26
-OL,11,G26. 5 Hoerl   1 Lindvi  4 Kobaya  29.26
-OL,12,G27. 5 Hoerl   1 Lindvi  6 Tschof  29.26
-OL,13,F28. 5 Hoerl  16 Muu 2.  1 Lindvi  29.26
-OL,14,G29. 5 Hoerl  16 Muu 2. 11 Lanise  29.26
-OL,15,G30. 5 Hoerl  16 Muu 2. 16 Muu 3.  29.26
-OL,16,G31. 5 Hoerl  16 Muu 2.  2 Embach  29.26
-OL,17,F32. 5 Hoerl   7 Prevc   1 Lindvi  29.26
-OL,18,G33. 5 Hoerl   7 Prevc  11 Lanise  29.26
-OL,19,G34. 5 Hoerl   7 Prevc  16 Muu 3.  29.26
-OL,20,G35. 5 Hoerl   7 Prevc   2 Embach  29.26
-OL,21,F36. 6 Tschof  5 Hoerl   1 Lindvi  29.26
-OL,22,K
-OL,23,K
+OL,3,G18. 3 Nikaid  2 Embach  9 Ortner  52.21
+OL,4,G19. 1 Lindvi  3 Nikaid  5 Hoerl   65.26
+OL,5,F20. 1 Lindvi  4 Kobaya  3 Nikaid  65.26
+OL,6,G21. 1 Lindvi  4 Kobaya  5 Hoerl   65.26
+OL,7,G22.16 Muu vo 16 Muu 2. 16 Muu 3.  65.26
+OL,8,G23. 5 Hoerl   1 Lindvi 11 Lanise  65.26
+OL,9,F24. 5 Hoerl   1 Lindvi 16 Muu 3.  65.26
+OL,10,G25. 1 Lindvi 16 Muu 2. 11 Lanise 130.52
+OL,11,G26. 1 Lindvi  2 Embach  4 Kobaya 130.52
+OL,12,G27. 1 Lindvi  2 Embach  5 Hoerl  130.52
+OL,13,F28. 1 Lindvi  3 Nikaid 11 Lanise 130.52
+OL,14,G29. 1 Lindvi  3 Nikaid  4 Kobaya 130.52
+OL,15,G30. 1 Lindvi  4 Kobaya  2 Embach 130.52
+OL,16,G31. 1 Lindvi  7 Prevc  11 Lanise 130.52
+OL,17,F32. 1 Lindvi  7 Prevc  16 Muu 3. 130.52
+OL,18,G33. 1 Lindvi  7 Prevc   2 Embach 130.52
+OL,19,G34.11 Lanise 16 Muu 2. 16 Muu 3. 130.52
+OL,20,G35.11 Lanise 16 Muu 2.  7 Prevc  130.52
+OL,21,F36.11 Lanise  6 Tschof 16 Muu 3. 130.52
+OL,22,G37.11 Lanise  6 Tschof  7 Prevc  130.52
+OL,23,G38.11 Lanise  7 Prevc   1 Lindvi 130.52
 PN,48503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 3/7
-OL,2,FKertoimet 11.46, vaihto 1,00 E
+OL,1,D]G         SUPERTRIPLA 2         G 3/10
+OL,2,FKertoimet 17.46, vaihto 5,20 E
 OL,3,BTour de Ski - Miesten kokonaiskilpailu
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Klaebo  2 Heggen 15 Muu 3.   3.85
-OL,7,G 2. 1 Klaebo  5 Ree An  2 Heggen   3.85
-OL,8,G 3. 1 Klaebo  5 Ree An  3 Amunds   3.85
-OL,9,F 4. 2 Heggen  1 Klaebo  3 Amunds   3.85
-OL,10,G 5. 2 Heggen  5 Ree An  3 Amunds   3.85
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,6,G 1. 3 Amunds  5 Ree An  4 Nyenge  10.01
+OL,7,G 2. 3 Amunds  5 Ree An  8 Stensh  10.01
+OL,8,G 3. 1 Klaebo  2 Heggen 15 Muu 3.  20.02
+OL,9,F 4. 1 Klaebo  3 Amunds  5 Ree An  20.02
+OL,10,G 5. 1 Klaebo  4 Nyenge  5 Ree An  20.02
+OL,11,G 6. 1 Klaebo  5 Ree An  2 Heggen  20.02
+OL,12,G 7. 1 Klaebo  5 Ree An  3 Amunds  20.02
+OL,13,F 8. 2 Heggen  1 Klaebo  3 Amunds  20.02
+OL,14,G 9. 2 Heggen  5 Ree An  1 Klaebo  20.02
+OL,15,G10. 2 Heggen  5 Ree An  3 Amunds  20.02
+OL,16,G11. 3 Amunds 11 Korost  4 Nyenge  20.02
+OL,17,F12. 3 Amunds 11 Korost  5 Ree An  20.02
+OL,18,G13. 3 Amunds 11 Korost  8 Stensh  20.02
+OL,19,G14. 3 Amunds 11 Korost  9 Barp E  20.02
+OL,20,G15. 3 Amunds  4 Nyenge 15 Muu 3.  20.02
+OL,21,F16. 3 Amunds  4 Nyenge  5 Ree An  20.02
+OL,22,G17. 3 Amunds  4 Nyenge  8 Stensh  20.02
 OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
 OL,26,@jDO^Ok
 PN,48504
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 4/7
-OL,2,FKertoimet 11.56, vaihto 1039 E
-OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Kanada  4 Ruotsi  3 USA U2  12.22
-OL,7,G 2. 2 Kanada  3 USA U2  5 Tshekk  12.54
-OL,8,G 3. 2 Kanada  4 Ruotsi  5 Tshekk  13.31
-OL,9,F 4. 2 Kanada  3 USA U2  4 Ruotsi  15.04
-OL,10,G 5. 2 Kanada  5 Tshekk  4 Ruotsi  17.63
-OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  20.31
-OL,12,G 7. 3 USA U2  2 Kanada  4 Ruotsi  20.31
-OL,13,F 8. 2 Kanada  4 Ruotsi  1 Suomi   20.36
-OL,14,G 9. 4 Ruotsi  2 Kanada  3 USA U2  25.24
-OL,15,G10. 2 Kanada  3 USA U2  1 Suomi   26.24
-OL,16,G11. 4 Ruotsi  2 Kanada  5 Tshekk  28.28
-OL,17,F12. 3 USA U2  2 Kanada  5 Tshekk  33.48
-OL,18,G13. 5 Tshekk  4 Ruotsi  2 Kanada  33.62
-OL,19,G14. 4 Ruotsi  2 Kanada  1 Suomi   34.64
-OL,20,G15. 2 Kanada  5 Tshekk  1 Suomi   34.94
-OL,21,F16. 1 Suomi   2 Kanada  4 Ruotsi  36.87
-OL,22,G17. 5 Tshekk  2 Kanada  3 USA U2  38.84
-OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
-OL,26,@jDO^Ok
-PN,48505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 5/7
+OL,1,D]G         SUPERTRIPLA 2         G 4/10
 OL,2,K
-OL,3,G18. 5 Tshekk  2 Kanada  4 Ruotsi  43.25
-OL,4,G19. 3 USA U2  2 Kanada  1 Suomi   45.72
-OL,5,F20. 4 Ruotsi  5 Tshekk  2 Kanada  46.25
-OL,6,G21. 5 Tshekk  2 Kanada  1 Suomi   46.25
-OL,7,G22. 5 Tshekk  4 Ruotsi  3 USA U2  46.52
-OL,8,G23. 4 Ruotsi  5 Tshekk  3 USA U2  46.79
-OL,9,F24. 5 Tshekk  4 Ruotsi  1 Suomi   47.92
-OL,10,G25. 4 Ruotsi  5 Tshekk  1 Suomi   48.79
-OL,11,G26. 3 USA U2  4 Ruotsi  2 Kanada  51.62
-OL,12,G27. 4 Ruotsi  3 USA U2  2 Kanada  61.08
-OL,13,F28. 5 Tshekk  3 USA U2  1 Suomi   72.74
-OL,14,G29. 3 USA U2  4 Ruotsi  5 Tshekk  87.93
-OL,15,G30. 2 Kanada  1 Suomi   4 Ruotsi  94.14
-OL,16,G31. 3 USA U2  5 Tshekk  2 Kanada  96.41
-OL,17,F32. 3 USA U2  5 Tshekk  4 Ruotsi 108.13
-OL,18,G33. 2 Kanada  1 Suomi   3 USA U2 119.43
-OL,19,G34. 3 USA U2  4 Ruotsi  1 Suomi  119.43
-OL,20,G35. 5 Tshekk  1 Suomi   2 Kanada 121.24
-OL,21,F36. 1 Suomi   2 Kanada  3 USA U2 127.01
-OL,22,G37. 2 Kanada  1 Suomi   5 Tshekk 127.01
-OL,23,G38. 2 Kanada  3 USA U2  6 Sveits 131.18
-PN,48506
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 6/7
-OL,2,FKertoimet 11.56, vaihto 1,40 E
-OL,3,BTour de Ski - Naisten kokonaiskilpailu
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Svahn   2 Karlss  4 Carl V   5.39
-OL,7,G 2. 1 Svahn   6 Anders  4 Carl V   5.39
-OL,8,G 3. 1 Svahn   9 Slind   4 Carl V   5.39
-OL,9,F 4. 2 Karlss  6 Anders  1 Svahn    5.39
-OL,10,G 5. 2 Karlss  6 Anders  4 Carl V   5.39
-OL,11,G 6. 2 Karlss  9 Slind   1 Svahn    5.39
-OL,12,G 7. 2 Karlss  9 Slind   4 Carl V   5.39
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
-OL,26,@jDO^Ok
-PN,48507
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 7/7
-OL,2,FKertoimet 11.46, vaihto 0,00 E
-OL,3,BJ{{kiekon U20 MM 2027, Suomen pistep|rs
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,K
-OL,7,F  Kertoimia ei ole saatavilla.
-OL,8,K
-OL,9,K
+OL,3,G18. 3 Amunds  5 Ree An 11 Korost  20.02
+OL,4,G19. 3 Amunds  5 Ree An 15 Muu 3.  20.02
+OL,5,F20. 3 Amunds  5 Ree An  9 Barp E  20.02
+OL,6,G21. 3 Amunds  9 Barp E 11 Korost  20.02
+OL,7,G22. 3 Amunds  9 Barp E  4 Nyenge  20.02
+OL,8,G23. 3 Amunds  9 Barp E  5 Ree An  20.02
+OL,9,F24. 3 Amunds  9 Barp E  8 Stensh  20.02
 OL,10,K
 OL,11,K
 OL,12,K
@@ -191,5 +108,169 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
+OL,23,K
+PN,48505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 5/10
+OL,2,FKertoimet 17.56, vaihto 1603 E
+OL,3,BJ{{kiekon U20 MM 2027         Osal. 477
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 2 Kanada  3 USA U2  4 Ruotsi   8.24
+OL,7,G 2. 2 Kanada  4 Ruotsi  3 USA U2   9.73
+OL,8,G 3. 2 Kanada  3 USA U2  5 Tshekk  11.28
+OL,9,F 4. 2 Kanada  4 Ruotsi  5 Tshekk  14.21
+OL,10,G 5. 2 Kanada  5 Tshekk  4 Ruotsi  16.96
+OL,11,G 6. 2 Kanada  5 Tshekk  3 USA U2  17.24
+OL,12,G 7. 3 USA U2  2 Kanada  4 Ruotsi  17.84
+OL,13,F 8. 2 Kanada  4 Ruotsi  1 Suomi   26.60
+OL,14,G 9. 4 Ruotsi  1 Suomi   3 USA U2  27.93
+OL,15,G10. 1 Suomi   4 Ruotsi  3 USA U2  29.53
+OL,16,G11. 2 Kanada  3 USA U2  1 Suomi   31.73
+OL,17,F12. 3 USA U2  2 Kanada  5 Tshekk  31.90
+OL,18,G13. 4 Ruotsi  2 Kanada  3 USA U2  34.20
+OL,19,G14. 4 Ruotsi  2 Kanada  5 Tshekk  39.69
+OL,20,G15. 4 Ruotsi  2 Kanada  1 Suomi   46.58
+OL,21,F16. 3 USA U2  4 Ruotsi  2 Kanada  47.30
+OL,22,G17. 3 USA U2  2 Kanada  1 Suomi   48.60
 OL,23,BPeliaika p{{ttyy la 26.12. klo 20.30
 OL,26,@jDO^Ok
+PN,48506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 6/10
+OL,2,K
+OL,3,G18. 5 Tshekk  4 Ruotsi  2 Kanada  51.87
+OL,4,G19. 2 Kanada  5 Tshekk  1 Suomi   52.09
+OL,5,F20. 1 Suomi   2 Kanada  4 Ruotsi  54.38
+OL,6,G21. 5 Tshekk  2 Kanada  3 USA U2  57.15
+OL,7,G22. 5 Tshekk  2 Kanada  4 Ruotsi  63.31
+OL,8,G23. 4 Ruotsi  5 Tshekk  2 Kanada  66.01
+OL,9,F24. 4 Ruotsi  5 Tshekk  3 USA U2  66.73
+OL,10,G25. 5 Tshekk  2 Kanada  1 Suomi   71.36
+OL,11,G26. 5 Tshekk  4 Ruotsi  3 USA U2  71.77
+OL,12,G27. 5 Tshekk  4 Ruotsi  1 Suomi   73.05
+OL,13,F28. 4 Ruotsi  5 Tshekk  1 Suomi   73.48
+OL,14,G29. 3 USA U2  4 Ruotsi  5 Tshekk  73.92
+OL,15,G30. 4 Ruotsi  3 USA U2  2 Kanada  73.92
+OL,16,G31. 3 USA U2  5 Tshekk  2 Kanada  79.64
+OL,17,F32. 3 USA U2  5 Tshekk  4 Ruotsi  84.55
+OL,18,G33. 2 Kanada  1 Suomi   3 USA U2  90.11
+OL,19,G34. 2 Kanada  1 Suomi   4 Ruotsi  94.23
+OL,20,G35. 5 Tshekk  3 USA U2  1 Suomi  112.22
+OL,21,F36. 2 Kanada  3 USA U2  6 Sveits 122.22
+OL,22,G37. 3 USA U2  4 Ruotsi  1 Suomi  137.16
+OL,23,G38. 1 Suomi   2 Kanada  3 USA U2 141.89
+PN,48507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G 7/10
+OL,2,FKertoimet 17.56, vaihto 5,60 E
+OL,3,BTour de Ski - Naisten kokonaiskilpailu
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Svahn   2 Karlss  4 Carl V  10.78
+OL,7,G 2. 2 Karlss  1 Svahn   4 Carl V  10.78
+OL,8,G 3. 1 Svahn   6 Anders  4 Carl V  21.56
+OL,9,F 4. 1 Svahn   9 Slind   4 Carl V  21.56
+OL,10,G 5. 2 Karlss  3 Weng H 15 Muu 3.  21.56
+OL,11,G 6. 2 Karlss  3 Weng H  6 Anders  21.56
+OL,12,G 7. 2 Karlss  3 Weng H  9 Slind   21.56
+OL,13,F 8. 2 Karlss  6 Anders  1 Svahn   21.56
+OL,14,G 9. 2 Karlss  6 Anders 15 Muu 3.  21.56
+OL,15,G10. 2 Karlss  6 Anders  3 Weng H  21.56
+OL,16,G11. 2 Karlss  6 Anders  4 Carl V  21.56
+OL,17,F12. 2 Karlss  6 Anders  9 Slind   21.56
+OL,18,G13. 2 Karlss  9 Slind   1 Svahn   21.56
+OL,19,G14. 2 Karlss  9 Slind   4 Carl V  21.56
+OL,20,G15. 3 Weng H  7 Fosnae 10 Joensu  21.56
+OL,21,F16. 3 Weng H  7 Fosnae 11 Sannes  21.56
+OL,22,G17. 3 Weng H  7 Fosnae 13 Weng T  21.56
+OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
+OL,26,@jDO^Ok
+PN,48508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G 8/10
+OL,2,K
+OL,3,G18. 3 Weng H  7 Fosnae  4 Carl V  21.56
+OL,4,G19. 3 Weng H  7 Fosnae  8 Terent  21.56
+OL,5,F20. 3 Weng H  7 Fosnae  9 Slind   21.56
+OL,6,G21. 7 Fosnae  3 Weng H 10 Joensu  21.56
+OL,7,G22. 7 Fosnae  3 Weng H 11 Sannes  21.56
+OL,8,G23. 7 Fosnae  3 Weng H 13 Weng T  21.56
+OL,9,F24. 7 Fosnae  3 Weng H  4 Carl V  21.56
+OL,10,G25. 7 Fosnae  3 Weng H  8 Terent  21.56
+OL,11,G26. 7 Fosnae  3 Weng H  9 Slind   21.56
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G 9/10
+OL,2,FKertoimet 17.56, vaihto 74 E
+OL,3,BJ{{kiekon U20 MM 2027, Suomen pistep|rs
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Matias  3 Oliver  4 Max We  23.87
+OL,7,G 2. 1 Matias  4 Max We  2 Oscar   31.83
+OL,8,G 3. 1 Matias  4 Max We  3 Oliver  33.70
+OL,9,F 4. 7 Paavo   3 Oliver  2 Oscar   40.92
+OL,10,G 5. 1 Matias  2 Oscar   3 Oliver  44.07
+OL,11,G 6. 1 Matias  2 Oscar   4 Max We  44.07
+OL,12,G 7. 2 Oscar   1 Matias  3 Oliver  52.08
+OL,13,F 8. 2 Oscar   1 Matias  4 Max We  52.08
+OL,14,G 9. 3 Oliver  2 Oscar   4 Max We  52.08
+OL,15,G10. 3 Oliver  2 Oscar   7 Paavo   52.08
+OL,16,G11.17 Muu vo  3 Oliver  6 Luca S  57.29
+OL,17,F12. 3 Oliver  1 Matias  4 Max We  57.29
+OL,18,G13. 3 Oliver  4 Max We  1 Matias  57.29
+OL,19,G14. 7 Paavo   3 Oliver 13 Lasse   57.29
+OL,20,G15. 7 Paavo   3 Oliver 17 Muu 3.  57.29
+OL,21,F16. 7 Paavo   3 Oliver  4 Max We  57.29
+OL,22,G17. 1 Matias  4 Max We  6 Luca S  71.61
+OL,23,BPeliaika p{{ttyy la 26.12. klo 22.30
+OL,26,@jDN\Ok
+PN,48510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G10/10
+OL,2,K
+OL,3,G18. 2 Oscar   3 Oliver  1 Matias  71.61
+OL,4,G19. 2 Oscar   3 Oliver  4 Max We  71.61
+OL,5,F20. 2 Oscar   4 Max We  1 Matias  71.61
+OL,6,G21. 2 Oscar   5 Jeremi  1 Matias  71.61
+OL,7,G22. 2 Oscar   5 Jeremi  3 Oliver  71.61
+OL,8,G23. 3 Oliver  2 Oscar   1 Matias  71.61
+OL,9,F24. 1 Matias  3 Oliver  2 Oscar   95.48
+OL,10,G25. 1 Matias  3 Oliver  5 Jeremi  95.48
+OL,11,G26. 1 Matias  3 Oliver  6 Luca S  95.48
+OL,12,G27. 1 Matias  4 Max We  5 Jeremi  95.48
+OL,13,F28. 1 Matias  5 Jeremi  3 Oliver  95.48
+OL,14,G29. 1 Matias  5 Jeremi  4 Max We  95.48
+OL,15,G30. 1 Matias  6 Luca S  4 Max We  95.48
+OL,16,G31. 2 Oscar   4 Max We  3 Oliver  95.48
+OL,17,F32. 2 Oscar   7 Paavo   3 Oliver  95.48
+OL,18,G33. 3 Oliver  1 Matias  2 Oscar   95.48
+OL,19,G34. 3 Oliver  1 Matias  6 Luca S  95.48
+OL,20,G35. 3 Oliver  4 Max We  6 Luca S  95.48
+OL,21,F36. 3 Oliver  6 Luca S  1 Matias  95.48
+OL,22,G37. 6 Luca S  4 Max We  1 Matias  95.48
+OL,23,G38. 1 Matias  2 Oscar   7 Paavo  114.58

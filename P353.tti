@@ -1,50 +1,23 @@
 DE,Yle TV1 HD
 PN,35301
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 11.00 Ella ja kaverit 2 - Paterock
-OL,5,B(S)ET
-OL,6,GPate ei mill{{n tunnu oppivan
-OL,7,Gkertotaulua. Luokkakaverit auttavat
-OL,8,Gh{nt{, sit{ vartenhan yst{v{t ovat
-OL,9,Golemassa. He p{{tt{v{t perustavaa
-OL,10,Gb{ndin ja tehd{ Patesta rokkit{hden. K:
-OL,11,GTimo Parvela. O: Marko M{kilaakso.
-OL,12,GSuomi 2013 (U)
-OL,13,A---------------------------------------
-OL,14,BKlo 12.30 Toive-elokuva: Ailo - pienen
-OL,15,Bporon suuri seikkailuA(7)ET
-OL,16,GPienen, villin{ syntyneen poron
-OL,17,Gensimm{inen vaellus Lapin
-OL,18,Ghenke{salpaavissa maisemissa on t{ynn{
-OL,19,Gkoettelemuksia. [idin rakkauden turvin
-OL,20,Gutelias Ailo uskaltautuu kuitenkin
-OL,21,Gseikkailuun. (Ranska-Suomi 2018) (U)
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.55 Mets{n tarinaB(S)ET
-OL,5,GKoko perheen elokuva suomalaisesta
-OL,6,Gmets{st{, sen v{rikk{{st{ ja
-OL,7,Gmonimuotoisesta el{m{st{, sit{
-OL,8,Gasuttavista el{imist{ ja satojen
-OL,9,Gvuosien ik{isist{ puista. O: Ville
-OL,10,GSuhonen, Kim Saarniluoto, 2012. (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 15.11 Siskonpeti: Joulu on ihmisen
-OL,13,Bparasta aikaaB(S)ET
-OL,14,GV{lill{ jokainen meist{ toivoo, ett{
-OL,15,Golisi joulu ainainen. (U).
+OL,4,BKlo 16.45 Kaunotar ja kulkuriB(S)ET
+OL,5,GHienostunut spanieli Kaunotar ja reipas
+OL,6,Gkatukoira Kulkuri ovat kuin y| ja p{iv{
+OL,7,G- mutta rakastuvat toisiinsa Disneyn
+OL,8,Gl{mminhenkisess{ ja j{nnitt{v{ss{
+OL,9,Ganimaatioklassikossa. (Lady and the
+OL,10,GTramp, USA 1955)
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -53,11 +26,14 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35303
-SC,0003
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35302
+SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.15 Fleak: Kekseli{s yst{v{niA(7)
@@ -81,11 +57,11 @@ OL,21,Gk{{nteit{ ja katastrofaalisia
 OL,22,Glopputuloksia. (U)
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
 OL,26,@rdHQo|
-PN,35304
-SC,0004
+PN,35303
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.45 Kaunotar ja kulkuriB(S)ET

@@ -1,50 +1,22 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Lauantai 26.12.
 OL,3,W#########^U############################
-OL,4,G10.00GHuvila & Huussi
-OL,5,G11.00GKoti koiralle UK
-OL,6,G12.00GKoti koiralle UK
-OL,7,G13.00GAmisp{iv{kirjat
-OL,8,G13.30GAmisp{iv{kirjat
-OL,9,G14.00GAmisp{iv{kirjat
-OL,10,G14.25GVaatekaapin vallankumous
-OL,11,G15.25GKiinteist|veljekset: Kohti
-OL,12,G     Gunelmakotia
-OL,13,G16.25GRemppa vai muutto Uusi-Seelanti
-OL,14,G17.20GHuvila & Huussi
-OL,15,G18.15GRemppa vai muutto Suomi
-OL,16,G19.10GRemppa vai muutto Suomi
-OL,17,G20.05GTulossa: The Voice of Finland
-OL,18,G20.10GMunkkivuori (7)
-OL,19,G21.05GMunkkivuori (12)
-OL,20,G22.00GMunkkivuori (12)
-OL,21,G22.55GMunkkivuori (12)
-OL,22,G23.50GRemppa vai muutto Suomi
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
-OL,2,G]ELiv     E]C    Lauantai 26.12.
-OL,3,W#########^U############################
-OL,4,G19.10GRemppa vai muutto Suomi
-OL,5,G20.05GTulossa: The Voice of Finland
-OL,6,G20.10GMunkkivuori (7)
-OL,7,G21.05GMunkkivuori (12)
-OL,8,G22.00GMunkkivuori (12)
-OL,9,G22.55GMunkkivuori (12)
-OL,10,G23.50GRemppa vai muutto Suomi
-OL,11,G00.50GVaatekaapin vallankumous
-OL,12,G01.50GPetolliset
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4,G16.25GRemppa vai muutto Uusi-Seelanti
+OL,5,G17.20GHuvila & Huussi
+OL,6,G18.15GRemppa vai muutto Suomi
+OL,7,G19.10GRemppa vai muutto Suomi
+OL,8,G20.05GTulossa: The Voice of Finland
+OL,9,G20.10GMunkkivuori (7)
+OL,10,G21.05GMunkkivuori (12)
+OL,11,G22.00GMunkkivuori (12)
+OL,12,G22.55GMunkkivuori (12)
+OL,13,G23.50GRemppa vai muutto Suomi
+OL,14,G00.50GVaatekaapin vallankumous
+OL,15,G01.50GPetolliset
 OL,16,K
 OL,17,K
 OL,18,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

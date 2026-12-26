@@ -3,23 +3,23 @@ PN,67701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSKOTLANNIN VALIOLIIGA G]D20.12.D 1/3
+OL,1,D]GSKOTLANNIN VALIOLIIGA G]D26.12.D 1/3
 OL,2,K
-OL,3, Aberdeen      - Celtic       B0-3 (0-2)
-OL,4,                FDuran        29
-OL,5,                FBerg         35
-OL,6,                FMcCowan      81
-OL,7,K
-OL,8, Rangers       - Hearts       B4-1 (2-0)
-OL,9,FFagan-Walc om14FFagan-Walcot 77
-OL,10,FRaskin       19
-OL,11,FKim          55
-OL,12,FNaderi       56
-OL,13,K
-OL,14,K
-OL,15,K
+OL,3,Bklo 17.00
+OL,4,K
+OL,5, Celtic        - Motherwell   F0-0 (0-0)
+OL,6,K
+OL,7, Dundee FC     - St. Mirren   F1-1 (1-1)
+OL,8,FWestley      45FFieldson     39
+OL,9,K
+OL,10, Falkirk       - Dundee UnitedF0-1 (0-1)
+OL,11,                FEsselink     30
+OL,12,K
+OL,13, St. Johnstone - Aberdeen     F2-1 (2-1)
+OL,14,FKnoester   om10FNisbet       06
+OL,15,FDiabate      34
 OL,16,K
-OL,17,K
+OL,17, Kilmarnock    - Rangers      G19.45
 OL,18,K
 OL,19,K
 OL,20,K
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GSKOTLANNIN VALIOLIIGA G]D      D 3/3
 OL,2,K
 OL,3,B26.12.
-OL,4, Celtic        - Motherwell   F17.00
-OL,5, Dundee FC     - St. Mirren   F17.00
-OL,6, Falkirk       - Dundee UnitedF17.00
-OL,7, St. Johnstone - Aberdeen     F17.00
-OL,8, Kilmarnock    - Rangers      F19.45
-OL,9,K
-OL,10,B27.12.
-OL,11, Hearts        - Hibernian    F14.00
-OL,12,K
-OL,13,B30.12.
-OL,14, Aberdeen      - Motherwell   F21.45
-OL,15, Dundee United - Celtic       F21.45
-OL,16, Hibernian     - St. Mirren   F21.45
-OL,17, Kilmarnock    - Falkirk      F21.45
-OL,18, Rangers       - Dundee FC    F21.45
-OL,19, St. Johnstone - Hearts       F21.45
-OL,20,K
-OL,21,B02.01.
-OL,22, Dundee FC     - Dundee UnitedF14.30
-OL,23, Falkirk       - Hibernian    F17.00
+OL,4, Kilmarnock    - Rangers      F19.45
+OL,5,K
+OL,6,B27.12.
+OL,7, Hearts        - Hibernian    F14.00
+OL,8,K
+OL,9,B30.12.
+OL,10, Aberdeen      - Motherwell   F21.45
+OL,11, Dundee United - Celtic       F21.45
+OL,12, Hibernian     - St. Mirren   F21.45
+OL,13, Kilmarnock    - Falkirk      F21.45
+OL,14, Rangers       - Dundee FC    F21.45
+OL,15, St. Johnstone - Hearts       F21.45
+OL,16,K
+OL,17,B02.01.
+OL,18, Dundee FC     - Dundee UnitedF14.30
+OL,19, Falkirk       - Hibernian    F17.00
+OL,20, Hearts        - Kilmarnock   F17.00
+OL,21, Motherwell    - St. JohnstoneF17.00
+OL,22,K
+OL,23,K

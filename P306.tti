@@ -1,50 +1,22 @@
 DE,Yle TV1 HD
-PN,30601
-SC,0001
+PN,30600
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]         D]                   F G 1/2
+OL,1,C]         D]                   F   1/1
 OL,2,C]DAva     D]F    Lauantai 26.12.
 OL,3,S#########^T############################
-OL,4,G10.50GKartanoiden kunnostajat
-OL,5,G11.40GKartanoiden kunnostajat
-OL,6,G12.30GGrand Designs Suomi
-OL,7,G13.25GUnelma-asunto auringon alta
-OL,8,G14.20GUnelma-asunto auringon alta
-OL,9,G15.15GJulkkisten tietotoimisto
-OL,10,G15.35GSunnuntailounas
-OL,11,G16.05GSunnuntailounas
-OL,12,G16.35GMurhamysteeri merell{
-OL,13,G17.30GElokuva: T{ydellinen joulu
-OL,14,G19.20GElokuva: T{htien loisteessa
-OL,15,G20.55GElokuva: Jouluihme
-OL,16,G     GPennsylvaniassa
-OL,17,G22.40GT{ydellisen joulun tekij{t
-OL,18,G23.40GMasterChef Suomi
-OL,19,G00.35GMurha paratiisissa jouluerikoinen
-OL,20,G01.25GL/over - ikuisesti minun
-OL,21,G02.15GL/over - ikuisesti minun
-OL,22,G03.00GMaria Kallio
-OL,23,C]    DTV-ohjelmien hakemisto s.D300
-PN,30602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]         D]                   F G 2/2
-OL,2,C]DAva     D]F    Lauantai 26.12.
-OL,3,S#########^T############################
-OL,4,G19.20GElokuva: T{htien loisteessa
-OL,5,G20.55GElokuva: Jouluihme
-OL,6,G     GPennsylvaniassa
-OL,7,G22.40GT{ydellisen joulun tekij{t
-OL,8,G23.40GMasterChef Suomi
-OL,9,G00.35GMurha paratiisissa jouluerikoinen
-OL,10,G01.25GL/over - ikuisesti minun
-OL,11,G02.15GL/over - ikuisesti minun
-OL,12,G03.00GMaria Kallio
-OL,13,G03.40GMTV Uutiset Live
-OL,14,K
-OL,15,K
+OL,4,G16.35GMurhamysteeri merell{
+OL,5,G17.30GElokuva: T{ydellinen joulu
+OL,6,G19.20GElokuva: T{htien loisteessa
+OL,7,G20.55GElokuva: Jouluihme
+OL,8,G     GPennsylvaniassa
+OL,9,G22.40GT{ydellisen joulun tekij{t
+OL,10,G23.40GMasterChef Suomi
+OL,11,G00.35GMurha paratiisissa jouluerikoinen
+OL,12,G01.25GL/over - ikuisesti minun
+OL,13,G02.15GL/over - ikuisesti minun
+OL,14,G03.00GMaria Kallio
+OL,15,G03.40GMTV Uutiset Live
 OL,16,K
 OL,17,K
 OL,18,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,C]    DTV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

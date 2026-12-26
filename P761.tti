@@ -3,7 +3,7 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/3
+OL,1, S `"rr(  G                       G 1/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
 OL,3,D]Wx||}0 GV{derprognosen 26.12. kl. 12
 OL,4,WW +/o//!
@@ -30,7 +30,7 @@ PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/3
+OL,1, S `"rr(  G                       G 2/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
 OL,3,D]Wx||}0 GV{derprognosen 26.12. kl. 12
 OL,4,WW +/o//!
@@ -57,7 +57,7 @@ PN,76103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/3
+OL,1, S `"rr(  G                       G 3/4
 OL,2,D]S$.-b  GMeteorologiska Institutet
 OL,3,D]Wx||}0 GV{derprognosen 26.12. kl. 12
 OL,4,WW +/o//!
@@ -75,8 +75,35 @@ OL,15,Ggrader, annars -1...-5 grader. Svag
 OL,16,Geller m}ttlig vind omkring syd. I
 OL,17,Gmorgon sydlig till ostlig vind.
 OL,18,K
-OL,19,CTrafikv{dret:G
-OL,20,GV{glaget blir d}ligt p} natten och
-OL,21,Gmorgonen i landets norra del p.g.a.
-OL,22,Gsn|fall eller sn|blandat regn och
-OL,23,Gstigande temperatur.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,76104
+SC,0004
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 4/4
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 26.12. kl. 12
+OL,4,WW +/o//!
+OL,5,K
+OL,6,GI landskapen Norra Savolax, Norra
+OL,7,GKarelen, Norra \sterbotten och
+OL,8,GKajanaland och i s|dra Lappland {r
+OL,9,Gtrottoarerna fr}n och med natten mycket
+OL,10,Ghala p} grund av ett tunt lager vatten
+OL,11,Govanp} isiga ytor.
+OL,12,K
+OL,13,CTrafikv{dret:G
+OL,14,GV{glaget blir d}ligt fr}n och med
+OL,15,Gmidnatten i landets norra del p.g.a.
+OL,16,Gsn|fall eller sn|blandat regn och
+OL,17,Gstigande temperatur.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

@@ -3,7 +3,34 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 1/5
+OL,1,D]GVarsinais-Suomi     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BTavaram{{r{ on luokkakysymys, sanoo
+OL,4,Bammattij{rjest{j{
+OL,5,GIlana Aallon mukaan suuressa kodissa
+OL,6,Gtavaraa voi varastoida k{sittelem{tt{
+OL,7,Gsit{. Pienituloiset perheet eiv{t voi
+OL,8,Ghankkia ratkaisuja, joilla hyv{tuloiset
+OL,9,Ghelpottavat arkeaan.
+OL,10,FIlana Aalto oli 16-vuotias, kun h{n oli
+OL,11,FKaliforniassa vaihto-oppilaana. Aalto
+OL,12,Fasui is{nt{perheens{ vierashuoneessa.
+OL,13,FSiell{ kaapit olivat t{ynn{ tavaraa,
+OL,14,Fjoita ei k{ytetty. Aalto joutui
+OL,15,Fty|nt{m{{n omat tavaransa valmiiksi
+OL,16,Ft{yteen kaappiin.
+OL,17,GSe oli ensimm{inen kerta, kun Aalto
+OL,18,Gkohtasi lapsiperheen tavaratulvan.
+OL,19,FYhdysvalloissa elintaso oli tuolloin
+OL,20,FSuomea korkeampi, ja tavaroiden runsaus
+OL,21,Foli suomalaisnuorelle uusi kokemus.
+OL,22,FKuluttaminen oli arkip{iv{{
+OL,23,FYhdysvalloissa jo yli 30 vuotta sitten.
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
 OL,2,K
 OL,3,BTurussa julistettiin joulurauha
 OL,4,GTurun kaupungin protokollap{{llikk|
@@ -27,11 +54,11 @@ OL,21,Ghiljaisesti.
 OL,22,FAkkanen toivotti kaikille riemullista
 OL,23,Fjoulujuhlaa.
 OL,26,@wd@AOh
-PN,51802
-SC,0002
+PN,51803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
 OL,2,K
 OL,3,BJoulurauhan julistuksessa on elint{rke{
 OL,4,Bteht{v{, josta moni ei tied{: konttaaja
@@ -54,11 +81,11 @@ OL,20,GKaikki saattaa n{ytt{{ vaivattomalta ja
 OL,21,Ghelpolta, mutta kulissien k{tk|iss{ on
 OL,22,Gmonia salaisuuksia.
 OL,23,K
-PN,51803
-SC,0003
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 3/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BPallokent{n huoltorakennus tuhoutui
 OL,4,Btulipalossa Salossa
@@ -81,11 +108,11 @@ OL,20,Fei ole tietoa.
 OL,21,GSalon kaupungin yll{pit{m{n Kaivolan
 OL,22,Gpallokent{n huoltorakennuksessa oli
 OL,23,Gpukutilat sek{ kuivak{ym{l{.
-PN,51804
-SC,0004
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 4/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BYksi henkil| loukkaantui liev{sti
 OL,4,Blogistiikkakeskuksen kemikaalivuodossa
@@ -108,31 +135,3 @@ OL,20,GPelastuslaitos arvioi, ett{ ainetta
 OL,21,Gp{{si vuotamaan kanisterista enint{{n
 OL,22,Gkymmenen litraa.
 OL,23,K
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTurkuun saapuneella Tuija Lepist|ll{ on
-OL,4,Bjouluviikolle vain 50 euroa -
-OL,5,Bv{h{varaisten juhlassa 900 vierasta
-OL,6,GOperaatio Ruokakassin joulujuhla
-OL,7,Gtarjosi jouluruokaa ja -ohjelmaa sek{
-OL,8,Gruokakassin ennakkoon
-OL,9,Gilmoittautuneille.
-OL,10,FTurun Logomo t{yttyi j{lleen kerran
-OL,11,Fjoulun aatonaaton tunnelmasta.
-OL,12,FOperaatio Ruokakassin joulujuhlassa oli
-OL,13,Fpaikka varattuna 900 vieraalle.
-OL,14,FPaikkoja oli sata enemm{n kuin viime
-OL,15,Fjouluna.
-OL,16,GJuhla on monille k{vij|ist{ ainoa
-OL,17,Gjoulun ajan iso tapahtuma.
-OL,18,FLapsiperheiden vaikea taloudellinen
-OL,19,Ftilanne n{kyi juhlan valmistelujen
-OL,20,Faikana. Hakijoita oli enemm{n kuin
-OL,21,Fjuhlaan mahtui.
-OL,22,K
-OL,23,K
-OL,26,@ldN]Oh
