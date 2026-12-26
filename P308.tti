@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,30800
-SC,0000
+PN,30801
+SC,0001
 PS,8140
-OL,1,F]G        B]                   D   1/1
-OL,2,F]DSUB     B]DD   Perjantai 25.12.
+CT,8,T
+OL,1,F]G        B]                   D D 1/2
+OL,2,F]DSUB     B]DD   Lauantai 26.12.
 OL,3,V#########^R############################
-OL,4,G17.25GSuurmestari UK
-OL,5,G18.30GSuurmestari: Comeback
-OL,6,G19.30GThe Floor Suomi: VIP
-OL,7,G21.00GElokuva: Die Hard - Koston enkeli
-OL,8,G23.10GElokuva: Pahat pojat
-OL,9,G01.20GSiskoni on noita
-OL,10,G02.05GPit{{k| olla huolissaan?
-OL,11,G02.50GStadi vs. Lande
-OL,12,G03.35GStadi vs. Lande
+OL,4,G06.00GMTV s{{kamera
+OL,5,G07.00GAva, Riko ja Teo
+OL,6,G07.05GAva, Riko ja Teo
+OL,7,G07.15GMuumilaakson tarinoita
+OL,8,G07.40GMuumilaakson tarinoita
+OL,9,G08.05GLucky Luken uudet seikkailut
+OL,10,G08.30GSuurmestari
+OL,11,G09.20GSuurmestari
+OL,12,G10.10GSuurmestari
+OL,13,G11.00GT{m{ on t{m{
+OL,14,G11.45GT{m{ on t{m{
+OL,15,G12.40GLiikennepoliisit UK
+OL,16,G13.35GLiikennepoliisit UK
+OL,17,G14.30GScore: Game Tour
+OL,18,G15.00GNHL-sirkus
+OL,19,G15.30GK{rp{t - Pohjoisen kiekkopeto
+OL,20,G16.30GHockey Night 360: Ennakkostudio
+OL,21,G16.55GHockey Night 360
+OL,22,G20.00GSuurmestari UK
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,F]G        B]                   D D 2/2
+OL,2,F]DSUB     B]DD   Lauantai 26.12.
+OL,3,V#########^R############################
+OL,4,G16.30GHockey Night 360: Ennakkostudio
+OL,5,G16.55GHockey Night 360
+OL,6,G20.00GSuurmestari UK
+OL,7,G21.00GElokuva: Titanic
+OL,8,G00.15GSiskoni on noita
+OL,9,G01.00GSanansaattajat
+OL,10,G01.45GPit{{k| olla huolissaan?
+OL,11,G02.30GStadi vs. Lande
+OL,12,G03.15GStadi vs. Lande
 OL,13,K
 OL,14,K
 OL,15,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,F]D    TV-ohjelmien hakemisto s.D300

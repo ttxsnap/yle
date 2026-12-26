@@ -3,7 +3,7 @@ PN,83701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/2
+OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/3
 OL,2,Q]SZ        5jW 7kV 7!R 7!W j5
 OL,3,R  #dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#
 OL,4,T]QZ  6#S uzW 7iV k7U f3R k7Q }~S 6iW f3
@@ -30,7 +30,7 @@ PN,83702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,ZW              $           $    "G 2/2
+OL,1,ZW              $           $    "G 2/3
 OL,2,ZW   "            `      0          "
 OL,3,ZW        (                   `
 OL,4,ZW                 0    YS    `0p0p0
@@ -53,3 +53,30 @@ OL,20,ZW             `  YS kj7?]Qj=f9f9f{5
 OL,21,ZW     0          YS jj}k5o]Q"}v9f9f!
 OL,22,ZW $       0      YS j6jj]Q 
 OL,23,E24               YS "56};7        +
+PN,83703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,K                                 G 3/3
+OL,2,G Q`||0     05     `||0     05
+OL,3,G Q~o4   py!     ~o4   py!
+OL,4,GW>sssss;4n$Q/~5    W>sssss;4n$Q/~5
+OL,5,GWjz/oz    Q|||0Wjz/oz    Q|||0
+OL,6,GWu/e5   Qj?/o7%Wu/e5   Qj?/o7%
+OL,7,GWo%    Q5 "m Wo%    Q5 "m
+OL,8,G W#///'!    Q*%  /  W#///'!    Q*%  /
+OL,9,W`d`d`d`d`d`d`d`d`d`d`d`d`d`d`d`d`d`d`d`
+OL,10,W! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !
+OL,11,GW7657#j#47i*0:  6)j 57ijh#$#7!7658)06)
+OL,12,GW5!5=,j8!u& i!  5 j,5u&j",0 5 5!5up5)d
+OL,13,GW5 5upj*05e j   e8j 55ej(p% 5 5 55 5d:
+OL,14,W0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+OL,15,W"&"&"&"&"&"&"&"&"&"&"&"&"&"&"&"&"&"&"&"
+OL,16,G   Sx0    T`0  p      Sx0    T`0  p
+OL,17,G   R~4    T5*0: 5     R~4    T5*0: 5
+OL,18,G  Rz0   T"dyq&     Rz0   T"dyq&
+OL,19,G Rh}  Q]T674  \ Rh}  Q]T674  \
+OL,20,GR`u Q]T%5%  \R`u Q]T%5%  \
+OL,21,GR.//o///$Q] T5   \R.//o///$Q] T5   \
+OL,22,G   Q5    ] T5   \   Q5    ] T5   \
+OL,23,E25                        GCeeGee Toons

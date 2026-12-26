@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Perjantai 25.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Lauantai 26.12.
 OL,3,R#########^W############################
-OL,4,G22.10GTubettavat konemiehet
-OL,5,G22.30GTubettavat konemiehet
-OL,6,G22.55GTubettavat konemiehet
-OL,7,G23.20GTubettavat konemiehet
-OL,8,G23.40GTubettavat konemiehet
-OL,9,G00.05GTubettavat konemiehet
-OL,10,G00.30GBurgerimiehet kes{lomalla
-OL,11,G01.25GSuomen tulli (S)
-OL,12,G01.55GSuomen tulli (S)
-OL,13,K
+OL,4,G09.00GSuomen huutokauppakeisari
+OL,5,G09.50GIS esitt{{: Sain sen videolle
+OL,6,G10.00GJaksa paremmin
+OL,7,G10.30GSuomen huutokauppakeisari
+OL,8,G11.20GAustralian rajalla
+OL,9,G11.50GAustralian rajalla
+OL,10,G12.15GAlaskan j{{lentokentt{
+OL,11,G13.15GAlaskan j{{lentokentt{
+OL,12,G14.10G100 Places to Be
+OL,13,G14.15G100 Places to Be
+OL,14,G14.20G100 Places to Be
+OL,15,G14.25GKapen keitti|kaappaus
+OL,16,G15.25GKuppilat kuntoon, Gordon Ramsay!
+OL,17,G16.20GKuppilat kuntoon, Gordon Ramsay!
+OL,18,G17.10GSami Kieksi - Digihuijaukset
+OL,19,G18.05GSuomen huutokauppakeisari
+OL,20,G19.00GIS esitt{{: Sain sen videolle
+OL,21,G19.05GTulossa: Pient{ pintaremonttia
+OL,22,G19.10GPanttilainaamo
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Lauantai 26.12.
+OL,3,R#########^W############################
+OL,4,G20.00GPanttilainaamo
+OL,5,G20.55GTulossa: Poliisit 24/7
+OL,6,G21.00GGhostbusters: Afterlife (12)
+OL,7,G23.10GTulossa: The Voice of Finland
+OL,8,G23.15GBurgerimiehet kes{lomalla
+OL,9,G00.10GRanuan kummit
+OL,10,G00.40GRanuan kummit
+OL,11,G01.10GRanuan kummit
+OL,12,G01.40GAkkaa p{{lle
+OL,13,G02.25GAkkaa p{{lle
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300

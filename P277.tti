@@ -1,24 +1,23 @@
 DE,Yle TV1 HD
-PN,27701
+PN,27700
 SC,0000
 PS,8140
-CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G25.12.  1/1
 OL,2,K
 OL,3, New York     - San Antonio B    91-93
 OL,4,B(18-21, 24-33, 19-14, 30-25)
 OL,5,K
-OL,6, Boston       - Miami       F   124-79
-OL,7,F(33-24, 27-17, 33-18, 31-20)
+OL,6, Boston       - Miami       B   131-85
+OL,7,B(33-24, 27-17, 33-18, 38-26)
 OL,8,K
-OL,9, LA Lakers    - Philadelphia    G00.00
-OL,10,K
-OL,11, Minnesota    - Oklahoma        G03.00
-OL,12,K
-OL,13, Golden State - Denver          G05.30
+OL,9, LA Lakers    - PhiladelphiaB   104-126
+OL,10,B(39-26, 22-37, 27-32, 16-31)
+OL,11,K
+OL,12, Minnesota    - Oklahoma    B   107-114
+OL,13,B(35-26, 21-26, 22-28, 29-34)
 OL,14,K
-OL,15,K
-OL,16,K
+OL,15, Golden State - Denver      F     9-8
+OL,16,F(9-8)
 OL,17,K
 OL,18,K
 OL,19,K
@@ -26,87 +25,5 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27702
-SC,0000
-PS,8140
-CT,8,T
-OL,1,B]DNBA-KORIPALLO         D]G25.12.  1/1
-OL,2,K
-OL,3, New York     - San Antonio B    91-93
-OL,4,B(18-21, 24-33, 19-14, 30-25)
-OL,5,K
-OL,6, Boston       - Miami       F   125-79
-OL,7,F(33-24, 27-17, 33-18, 32-20)
-OL,8,K
-OL,9, LA Lakers    - Philadelphia    G00.00
-OL,10,K
-OL,11, Minnesota    - Oklahoma        G03.00
-OL,12,K
-OL,13, Golden State - Denver          G05.30
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27703
-SC,0000
-PS,8140
-CT,8,T
-OL,1,B]DNBA-KORIPALLO         D]G25.12.  1/1
-OL,2,K
-OL,3, New York     - San Antonio B    91-93
-OL,4,B(18-21, 24-33, 19-14, 30-25)
-OL,5,K
-OL,6, Boston       - Miami       F   121-79
-OL,7,F(33-24, 27-17, 33-18, 28-20)
-OL,8,K
-OL,9, LA Lakers    - Philadelphia    G00.00
-OL,10,K
-OL,11, Minnesota    - Oklahoma        G03.00
-OL,12,K
-OL,13, Golden State - Denver          G05.30
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,27704
-SC,0000
-PS,8140
-CT,8,T
-OL,1,B]DNBA-KORIPALLO         D]G25.12.  1/1
-OL,2,K
-OL,3, New York     - San Antonio B    91-93
-OL,4,B(18-21, 24-33, 19-14, 30-25)
-OL,5,K
-OL,6, Boston       - Miami       F   123-79
-OL,7,F(33-24, 27-17, 33-18, 30-20)
-OL,8,K
-OL,9, LA Lakers    - Philadelphia    G00.00
-OL,10,K
-OL,11, Minnesota    - Oklahoma        G03.00
-OL,12,K
-OL,13, Golden State - Denver          G05.30
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

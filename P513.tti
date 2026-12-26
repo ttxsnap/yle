@@ -3,7 +3,34 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 1/5
+OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 1/5
+OL,2,K
+OL,3,BHuumehoito meni pieleen, sanoo {iti,
+OL,4,Bjonka poika kuoli
+OL,5,GOululais{idin mukaan h{nen poikansa
+OL,6,Ghuumeriippuvuuden hoidossa
+OL,7,Gep{onnistuttiin. Hoidossa on t{ll{
+OL,8,Ghetkell{ sudenkuoppia, todetaan
+OL,9,Gp{ihdej{rjest|st{.
+OL,10,FOululais{idin mukaan huumeriippuvaisen
+OL,11,Fpojan hoito ep{onnistui alusta saakka.
+OL,12,GHoidon p{{t{hten{ olivat l{{kkeet, ei
+OL,13,Gkeskusteluapu.
+OL,14,FPitk{ taistelu huumeita vastaan k{{ntyi
+OL,15,Floppuvaiheessa lupaavaan suuntaan.
+OL,16,FSitten hoidossa tapahtui muutos.
+OL,17,GPoika kuoli kotiinsa tammikuussa. Vain
+OL,18,Gparia viikkoa aiemmin pojan yleistila
+OL,19,Goli luokiteltu hyv{ksi.
+OL,20,FKuoleman aikaan poika oli
+OL,21,Fkorvaushoidossa, eik{ k{ytt{nyt en{{
+OL,22,Fhuumeita. Vaikea alkoholiriippuvuus
+OL,23,Fkulki silti mukana.
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
 OL,2,K
 OL,3,BVaara ohi Keski-Suomessa ja Pohjois-
 OL,4,BPohjanmaalla
@@ -26,11 +53,11 @@ OL,20,FPolisinr{ttningen i Ule}borg.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
 OL,2,K
 OL,3,BVaaratiedote Keski-Suomeen ja Pohjois-
 OL,4,BPohjanmaalle
@@ -53,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
 OL,2,K
 OL,3,BPyh{j{rvell{ ammuttiin alas ven{l{inen
 OL,4,Bristeilyohjus
@@ -80,11 +107,11 @@ OL,20,Fpoikkeuksellinen, h{n sanoo.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 4/5
+OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 5/5
 OL,2,K
 OL,3,BKreml: Suomessa alas ammuttu kohde voi
 OL,4,Bolla per{isin mist{ vain
@@ -107,31 +134,3 @@ OL,20,Gukrainalaisia ja niiden
 OL,21,Glaskeutumispaikkaa on vaikea ennustaa.
 OL,22,K
 OL,23,K
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TORSTAI    G 5/5
-OL,2,K
-OL,3,BRaahessa ep{ilty ry|st| - nainen yritti
-OL,4,Bpurra kauppiasta
-OL,5,GPoliisi otti naisen kiinni lyhyen
-OL,6,Gj{ljityksen j{lkeen. Tilanteesta
-OL,7,Gkirjattiin rikosilmoitus ep{illyst{
-OL,8,Gry|st|st{.
-OL,9,FKauppiasta uhattiin v{kivallalla
-OL,10,Fn{pistystilanteen yhteydess{
-OL,11,Fkeskiviikkona Pohjois-Pohjanmaalla
-OL,12,FRaahessa, tiedottaa poliisi.
-OL,13,GKaupassa asioinut henkil| ker{si
-OL,14,Gkaupasta erilaisia elintarvikkeita,
-OL,15,Gpakkasi niit{ reppuun ja k{tki
-OL,16,Gvaatteisiin. Myyj{n menty{ paikalle
-OL,17,Gnainen pakeni juosten ulos.
-OL,18,FKauppias oli tavoittanut naisen
-OL,19,Fl{hist|lt{ ja pyrkinyt ottamaan
-OL,20,Ftavaroita takaisin. Nainen oli
-OL,21,Fyritt{nyt purra tilanteessa, mutta
-OL,22,Fkauppias oli onnistunut v{ist{m{{n.
-OL,23,K
-OL,26,@kdLYOh

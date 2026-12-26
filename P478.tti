@@ -3,91 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 5 KRS 52      G 1/6
-OL,2,B        TULOKSET 23.12.2026
-OL,3,  1 Chelsea      - Aston Villa B  0-2 2
-OL,4,  2 Athletic     - Betis       B  2-1 1
-OL,5,  3 Rio Ave      - Benfica     B  2-5 2
-OL,6,B--------------------------------------
-OL,7,  4 SC Braga     - Academ.ViseuB  3-2 1
-OL,8,  5 FC Famalicao - FC Porto    B  3-4 2
-OL,9,  6 Celta B      - Eldense     B  1-3 2
-OL,10,B--------------------------------------
-OL,11,  7 Redditch U   - Worcester C B  1-2 2
-OL,12,  8 Inter        - Lazio       B  1-2 2
-OL,13,  9 Notts County - Blackpool FCB  2-2 X
-OL,14,B--------------------------------------
-OL,15, 10 Barnet       - Leicester   B  1-5 2
-OL,16, 11 Wycombe      - Arsenal U21 B  3-1 1
-OL,17, 12 Luton        - Crysta.P U21B  5-1 1
-OL,18,FKohteet 1 - 7 Minivakiota
-OL,19,K
-OL,20,BVoitonjako:G12 oikein   414,65 E (26)
-OL,21,G            11 oikein    12,58 E
-OL,22,G            10 oikein          -
-OL,23,BMinivakio: G7 oikein     12,13 E (262)
-OL,26,@|DP`Ok}DP`OkDP`Ok
-PN,47802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G      Futisvakio 6 KRS 52      G 2/6
-OL,2,B        TULOKSET 23.12.2026
-OL,3,  1 Inter        - Lazio       B  1-2 2
-OL,4,  2 SC Braga     - Academ.ViseuB  3-2 1
-OL,5,  3 Sporting CP  - Estoril     B  3-1 1
-OL,6,B--------------------------------------
-OL,7,  4 Notts County - Blackpool FCB  2-2 X
-OL,8,  5 Barnet       - Leicester   B  1-5 2
-OL,9,  6 Wycombe      - Arsenal U21 B  3-1 1
-OL,10,B--------------------------------------
-OL,11,  7 Luton        - Crysta.P U21B  5-1 1
-OL,12,  8 Taunton T    - Frome T     B  2-2 X
-OL,13,K
-OL,14,BVoitonjako:G8 oikein     32,33 E (327)
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@vDP`Ok
-PN,47803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G       NHL-Vakio 7 KRS 52      G 3/6
-OL,2,B        TULOKSET 23.12.2026
-OL,3,  1 NY Rangers   - New Jersey  B  3-2 1
-OL,4,  2 Tampa Bay    - St.Louis    B  1-1 X
-OL,5,  3 NY Islanders - Boston      B  5-2 1
-OL,6,B--------------------------------------
-OL,7,  4 Columbus     - Montreal    B  3-3 X
-OL,8,  5 Pittsburgh   - Buffalo     B  3-4 2
-OL,9,  6 Detroit      - Toronto     B  6-3 1
-OL,10,B--------------------------------------
-OL,11,  7 Dallas       - Calgary     B  5-2 1
-OL,12,  8 Minnesota    - Los Angeles B  3-9 2
-OL,13,  9 Nashville    - Winnipeg    B  2-2 X
-OL,14,B--------------------------------------
-OL,15, 10 Anaheim      - Vegas       B  3-1 1
-OL,16, 11 Seattle      - San Jose    B  2-5 2
-OL,17,FKohteet 1 - 7 Minivakiota
-OL,18,K
-OL,19,BVoitonjako:G11 oikein            -
-OL,20,G            10 oikein   1 057,10 E (6)
-OL,21,BMinivakio: G7 oikein      166,24 E (8)
-OL,22,K
-OL,23,K
-OL,26,@|DQbOk}DQbOk
-PN,47804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G      Futisvakio 8 KRS 52      G 4/6
+OL,1,D]G      Futisvakio 8 KRS 52      G 1/4
 OL,2,B        TULOKSET 24.12.2026
 OL,3,  1 Olympiakos   - A.E.K.      B  1-1 X
 OL,4,  2 Portimonense - Lusit. LouroB  1-0 1
@@ -111,11 +27,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@xdPaOk
-PN,47805
-SC,0005
+PN,47802
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G       NBA-Vakio 9 KRS 52      G 5/6
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 2/4
 OL,2,B        TULOKSET 24.12.2026
 OL,3,  1 ATL Hawks   - DET PistonsB129-102 1
 OL,4,  2 ORL Magic   - CHA HornetsB114-129 2
@@ -138,11 +54,11 @@ OL,20,FKohteet 1 - 7 Minivakiota
 OL,21,C>>>>>>
 OL,22,K
 OL,23,K
-PN,47806
-SC,0006
+PN,47803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G       NBA-Vakio 9 KRS 52      G 6/6
+OL,1,D]G       NBA-Vakio 9 KRS 52      G 3/4
 OL,2,B        TULOKSET 24.12.2026
 OL,3, 14 SAC Kings   - DAL MavericB111-117 2
 OL,4, 15 LA Clippers - GS WarriorsB114-109 1
@@ -166,3 +82,30 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@pdM[OkqdM[OkwdM[Ok
+PN,47804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G      NBA-Vakio 11 KRS 52      G 4/4
+OL,2,B        TULOKSET 27.12.2026
+OL,3,  1 BOS Celtics - MIA Heat   B131-85  1
+OL,4,  2 LA Lakers    - PHI 76ers   B
+OL,5,  3 MIN Twolves  - OKC Thunder B
+OL,6,B--------------------------------------
+OL,7,  4 GS Warriors  - DEN Nuggets B
+OL,8,  5 WSH Wizards  - POR TrailblaB
+OL,9,  6 ATL Hawks    - CHA Hornets B
+OL,10,B--------------------------------------
+OL,11,  7 UTA Jazz     - IND Pacers  B
+OL,12,  8 BKN Nets     - NO Pelicans B
+OL,13,  9 ORL Magic    - TOR Raptors B
+OL,14,B--------------------------------------
+OL,15, 10 DAL Maverick - PHX Suns    B
+OL,16, 11 CHI Bulls    - DET Pistons B
+OL,17, 12 LA Clippers  - MEM GrizzlieB
+OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

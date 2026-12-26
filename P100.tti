@@ -3,6 +3,37 @@ PN,10001
 SC,0000
 PS,8140
 CT,8,T
+OL,1,D]Wh hh p
+OL,2,D]W"d&jj,%GTeksti-TV
+OL,3,D]W * *",!
+OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
+OL,5,T#######################################
+OL,6,M109 Ep{ily: Ven{j{ loukkasi ilmatilaa
+OL,7,
+OL,8,M131 Ven{j{ iski ohjuksin Kiovaan
+OL,9,
+OL,10,M103 Joulun paluuliikenne vilkastuu
+OL,11,
+OL,12,K
+OL,13,M107 Pyh{j{rven ohjus raivattu
+OL,14,
+OL,15,M108 Laulaja Anneli Saaristo on kuollut
+OL,16,
+OL,17,Vppppppppppppppppppppppppppppppppppppppp
+OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
+OL,19,F]D331 TEKSTITYS     351-352 TV1:SS[
+OL,20,F]D344 Y\KLASSINEN   353-354 TV2:SSA
+OL,21,F]D870DKULUTTAJA    D359-360 YLE TEEMA
+OL,22,D]GFirst Excursions in Teletext 805-806
+OL,23,D]GPunajuurilaatikko, tryffelit     811
+OL,24,
+OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,10002
+SC,0000
+PS,8140
+CT,8,T
 OL,1,T]Wh hh p
 OL,2,D]W"d&jj,%GTeksti-TV
 OL,3,D]W * *",!
@@ -10,9 +41,9 @@ OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
 OL,5,T#######################################
 OL,6,M109 Ep{ily: Ven{j{ loukkasi ilmatilaa
 OL,7,
-OL,8,M104 Pyh{j{rven ohjus ven{l{inen
+OL,8,M131 Ven{j{ iski ohjuksin Kiovaan
 OL,9,
-OL,10,M105 UM puhutteli Ven{j{n l{hettil{{n
+OL,10,M103 Joulun paluuliikenne vilkastuu
 OL,11,
 OL,12,K
 OL,13,M107 Pyh{j{rven ohjus raivattu
@@ -30,7 +61,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10002
+PN,10003
 SC,0000
 PS,8140
 CT,8,T
@@ -41,9 +72,9 @@ OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
 OL,5,T#######################################
 OL,6,M109 Ep{ily: Ven{j{ loukkasi ilmatilaa
 OL,7,
-OL,8,M104 Pyh{j{rven ohjus ven{l{inen
+OL,8,M131 Ven{j{ iski ohjuksin Kiovaan
 OL,9,
-OL,10,M105 UM puhutteli Ven{j{n l{hettil{{n
+OL,10,M103 Joulun paluuliikenne vilkastuu
 OL,11,
 OL,12,K
 OL,13,M107 Pyh{j{rven ohjus raivattu
@@ -61,7 +92,7 @@ OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10003
+PN,10004
 SC,0000
 PS,8140
 CT,8,T
@@ -72,9 +103,9 @@ OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
 OL,5,T#######################################
 OL,6,M109 Ep{ily: Ven{j{ loukkasi ilmatilaa
 OL,7,
-OL,8,M104 Pyh{j{rven ohjus ven{l{inen
+OL,8,M131 Ven{j{ iski ohjuksin Kiovaan
 OL,9,
-OL,10,M105 UM puhutteli Ven{j{n l{hettil{{n
+OL,10,M103 Joulun paluuliikenne vilkastuu
 OL,11,
 OL,12,K
 OL,13,M107 Pyh{j{rven ohjus raivattu
@@ -88,37 +119,6 @@ OL,20,B]D300 OHJELMAT 400 S[[    575 TEKSTI-TV
 OL,21,B]D799 SVENSKA  500 ALUEET 890 KALENTERI
 OL,22,D]GS{{ paikkakunnittain         406-408
 OL,23,D]GArkistopikselit: Hyv{{ joulua    807
-OL,24,
-OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,10004
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]Wh hh p
-OL,2,D]W"d&jj,%GTeksti-TV
-OL,3,D]W * *",!
-OL,4,F] Dyle.fi/tekstitv   D199 P[[HAKEMISTO
-OL,5,T#######################################
-OL,6,M109 Ep{ily: Ven{j{ loukkasi ilmatilaa
-OL,7,
-OL,8,M104 Pyh{j{rven ohjus ven{l{inen
-OL,9,
-OL,10,M105 UM puhutteli Ven{j{n l{hettil{{n
-OL,11,
-OL,12,K
-OL,13,M107 Pyh{j{rven ohjus raivattu
-OL,14,
-OL,15,M108 Laulaja Anneli Saaristo on kuollut
-OL,16,
-OL,17,Vppppppppppppppppppppppppppppppppppppppp
-OL,18,F]D189 S[HK\N HINTA  345-346 RADIO 1
-OL,19,F]D331 TEKSTITYS     351-352 TV1:SS[
-OL,20,F]D344 Y\KLASSINEN   353-354 TV2:SSA
-OL,21,F]D870DKULUTTAJA    D359-360 YLE TEEMA
-OL,22,D]GFirst Excursions in Teletext 805-806
-OL,23,D]GPunajuurilaatikko, tryffelit     811
 OL,24,
 OL,28,@@D|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

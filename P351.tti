@@ -1,18 +1,154 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Pe 25.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.51 Egenlandin matkakohteetET
-OL,5,GHollantilaiset toivat luistelukisan
-OL,6,GKallaveden j{{lle 1980-luvulla. Finland
-OL,7,GIce Marathon tarjoaa j{isi{ el{myksi{
-OL,8,Gja tilaisuuden omien ja luonnonvoimien
-OL,9,Gkoetteluun. Egenland k{vi Kuopiossa
-OL,10,Ghelmikuussa 2020.
+OL,4,BKlo 7.00 Anne ja Anders Pohjolassa
+OL,5,GOsa 1/5. F{rsaaret. Tanskalaisessa
+OL,6,Gsarjassa matkustetaan Annen ja Andersin
+OL,7,Gmukana Pohjoismaissa. Ensimm{isess{
+OL,8,Gjaksossa tutustutaan F{rsaariin. T: DR,
+OL,9,G2021 (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 8.00 El{m{ Norjan palveluksessa
+OL,12,GLapsena h{n pakeni sotaa. Nuorena
+OL,13,Gmiehen{ h{n taisteli rakkautensa
+OL,14,Gpuolesta. Hallitsijana Harald V
+OL,15,Gjohdatti kuningashuoneen uuteen aikaan.
+OL,16,GNyt pitk{ el{m{nty| Norjan hyv{ksi on
+OL,17,Gp{{ttynyt.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.20 Egenlandin matkakohteetET
+OL,5,GRuotsalainen vapaaherra G|ran ]kerhielm
+OL,6,Grakensi K{llsk{rin kiviselle saarelle
+OL,7,Gkes{m|kin, jonka suunnitteli arkkitehti
+OL,8,GReima Pietil{ ja jossa Tove Jansson
+OL,9,Gvieraili.
+OL,10,A---------------------------------------
+OL,11,BKlo 9.30 Rakkaudesta el{m{{nET
+OL,12,GMaria ja Alexander Wikstr|mill{ on
+OL,13,Grakkaus el{m{nasenteena. Kyse ei ole
+OL,14,Gvain romanttisesta rakkaudesta vaan
+OL,15,Gmy|s siit{, miten rakkaus voi m{{ritt{{
+OL,16,Gkoko ihmisen el{m{{ ammatinvalinnasta
+OL,17,Gl{htien.(2006)(U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.15 Ristinmies ja min{ - Jeesus
+OL,5,BNasaretilaisen tarinaET
+OL,6,G2/3. Jeesus Nasaretilainen oli
+OL,7,Gmaailmanhistorian tunnetuimpia hahmoja.
+OL,8,GMit{ voimme uusimman tutkimuksen
+OL,9,Gperusteella tiet{{ h{nen el{m{st{{n,
+OL,10,Gkuolemastaan ja opetuksistaan?
+OL,11,A---------------------------------------
+OL,12,BKlo 12.15 Tuhkimotarinoita: Mit{
+OL,13,Bkuuluu, Ulla?ET
+OL,14,GLumilautailussa halvaantunut Ulla ja
+OL,15,Gmuut kauden p{{henkil|t tapaavat
+OL,16,Gvihdoin toisensa! Mape Morottajan
+OL,17,Gkanssa keskustellaan, muistellaan ja
+OL,18,Gjuhlitaan. Mukana my|s Outi Broux ja
+OL,19,GMokoman Marko Annala ja Tuomo
+OL,20,GSaikkonen. (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.05 Sininen laulu: Suomen
+OL,5,Btaiteiden tarinaET
+OL,6,GOsa 1. T{llaisia me olemme 1900 - 1920.
+OL,7,GItsen{istyv{n maan taiteiden taso on
+OL,8,Gkorkea. Taiteet todistavat my|s repiv{n
+OL,9,Gkansalaissodan. Ohjaus Peter von Bagh.
+OL,10,G(U)
 OL,11,K
+OL,12,A---------------------------------------
+OL,13,BKlo 14.05 Keisarinnan hovineitoET
+OL,14,GOliko keisarinna Aleksandra Fjodorovnan
+OL,15,Ghovineito Anna Vyrubova tuhon enkeli
+OL,16,Gvai h|lm| hupakko? Dokumentin
+OL,17,Gk{sikirjoitus ja ohjaus Arvo Tuominen.
+OL,18,G(2005)(U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.00 Historia: Stonehengen
+OL,5,Barvoitus
+OL,6,GStonehengen alkuper{st{ paljastuu
+OL,7,Gyll{tt{vi{ uusia l|yd|ksi{: monumentin
+OL,8,Gjuuret saattavat johtaa Skotlannin
+OL,9,Gkaruihin maisemiin. Uusien tutkimusten
+OL,10,Gmy|t{ avautuu kiehtova tarina
+OL,11,Gmuuttoliikkeist{, rituaaleista ja
+OL,12,Guhreista Britannian kuuluisimman
+OL,13,Gkivikeh{n taustalla. (Stonehenge: The
+OL,14,GFinal Mystery Revealed, Britannia,
+OL,15,G2025)
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.10 Is{ Brown ja h{nen laumansa
+OL,5,A(7)
+OL,6,GKausi 13, 7/10. Pyh{ puu. Lady Felicia
+OL,7,Gottaa osaa retriittiin, ja tuo mukanaan
+OL,8,Gpappilan v{ke{. Kesken joogatunnin
+OL,9,Gyst{v{ kuolee, eik{ is{ Brown voi olla
+OL,10,Gtutkimatta tapausta kumppaneidensa
+OL,11,Gkanssa. (U)
 OL,12,K
 OL,13,K
 OL,14,K
@@ -25,6 +161,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

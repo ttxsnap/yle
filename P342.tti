@@ -3,34 +3,7 @@ PN,34201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 1/3
-OL,2,D]GYle Radio Suomi   Perjantai 25.12.
-OL,3,T#######################################
-OL,4, 22.03GKaihon Karavaanin jouluC>348
-OL,5, 23.00GYle Uutiset
-OL,6, 23.02GY|radio - Lasse Olkinuora
-OL,7,K
-OL,8,     B  Lauantai 26.12.B
-OL,9, 00.00GYle Uutiset
-OL,10, 00.02GY|radio - toiveiden y| - Lasse
-OL,11,      GOlkinuora
-OL,12, 01.00GYle Uutiset ja s{{
-OL,13, 01.02GY|radio - toiveiden y| - Lasse
-OL,14,      GOlkinuora
-OL,15, 02.00GYle Uutiset
-OL,16, 02.02GY|radio
-OL,17, 02.15GKansanradio: Pit{{k| viel{
-OL,18,      Gtaivaan portillakin kirjautua?
-OL,19, 02.48GY|radio
-OL,20, 03.00GYle Uutiset
-OL,21, 03.02GSillanp{{n sunnuntain joulu
-OL,22, 04.00GYle Uutiset ja s{{
-OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]D                              GG 2/3
+OL,1,D]D                              GG 1/5
 OL,2,D]GYle Radio Suomi   Lauantai 26.12.
 OL,3,T#######################################
 OL,4, 04.02GRadio Suomen Varhaisaamu - Heikki
@@ -43,40 +16,121 @@ OL,10, 05.53GRadio Suomen Varhaisaamu - Heikki
 OL,11,      GTikkanen
 OL,12, 06.00GYle Uutiset
 OL,13, 06.02GS{{
-OL,14, 06.03GValoon p{in
+OL,14, 06.03GValoon p{inC>348
 OL,15, 07.00GYle Uutiset
 OL,16, 07.02GS{{
-OL,17, 07.03GOnnen s{vel
+OL,17, 07.03GOnnen s{velC>348
 OL,18, 07.50GMeris{{
-OL,19, 07.53GOnnen s{vel
+OL,19, 07.53GOnnen s{velC>348
 OL,20, 08.00GYle Uutiset ja s{{
-OL,21, 08.05GOnnen s{vel
+OL,21, 08.05GOnnen s{velC>348
 OL,22, 09.00GYle Uutiset ja s{{
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 2/5
+OL,2,D]GYle Radio Suomi   Lauantai 26.12.
+OL,3,T#######################################
+OL,4, 09.03GTapaninp{iv{ Radio SuomessaC>348
+OL,5, 10.00GYle Uutiset
+OL,6, 10.03GTapaninp{iv{ Radio SuomessaC>348
+OL,7, 11.00GYle Uutiset
+OL,8, 11.02GTapaninp{iv{ Radio SuomessaC>348
+OL,9, 12.00GYle Uutiset ja s{{
+OL,10, 12.05GTapaninp{iv{ Radio SuomessaC>348
+OL,11, 12.45GMeris{{
+OL,12, 12.55GTapaninp{iv{ Radio SuomessaC>348
+OL,13, 13.00GYle Uutiset
+OL,14, 13.02GJouluklassikkok{r{j{tC>348
+OL,15, 14.00GYle Uutiset
+OL,16, 14.02GTapaninp{iv{ Radio SuomessaC>348
+OL,17, 15.00GYle Uutiset
+OL,18, 15.02GEntisten nuorten s{vellahjaC>348
+OL,19, 16.00GYle Uutiset ja s{{
+OL,20, 16.07GUrheiluradio
+OL,21, 16.10GEntisten nuorten s{vellahjaC>348
+OL,22, 17.00GYle Uutiset ja s{{
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 3/3
+OL,1,D]D                              GG 3/5
 OL,2,D]GYle Radio Suomi   Lauantai 26.12.
 OL,3,T#######################################
-OL,4, 09.03GTapaninp{iv{ Radio Suomessa
-OL,5, 10.00GYle Uutiset
-OL,6, 10.03GTapaninp{iv{ Radio Suomessa
-OL,7, 11.00GYle Uutiset
-OL,8, 11.02GTapaninp{iv{ Radio Suomessa
-OL,9, 12.00GYle Uutiset ja s{{
-OL,10, 12.05GTapaninp{iv{ Radio Suomessa
-OL,11, 12.45GMeris{{
-OL,12, 12.55GTapaninp{iv{ Radio Suomessa
-OL,13, 13.00GYle Uutiset
-OL,14, 13.02GJouluklassikkok{r{j{t
-OL,15, 14.00GYle Uutiset
-OL,16, 14.02GTapaninp{iv{ Radio Suomessa
-OL,17, 15.00GYle Uutiset
-OL,18, 15.02GEntisten nuorten s{vellahja
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4, 17.05GUrheiluradio
+OL,5, 17.08GPekka Laineen Ihmemaan joulu
+OL,6, 18.00GYle Uutiset
+OL,7, 18.02GSekahaku - Heidi PakarinenC>348
+OL,8, 18.50GMeris{{
+OL,9, 18.55GTapaninp{iv{ Radio SuomessaC>348
+OL,10, 19.00GYle Uutiset ja s{{
+OL,11, 19.02GUrheiluradio
+OL,12, 19.05GToni Laaksosen Tapanintanssit
+OL,13,      C>348
+OL,14, 20.00GYle Uutiset
+OL,15, 20.02GS{{
+OL,16, 20.03GToni Laaksosen Tapanintanssit
+OL,17,      C>348
+OL,18, 21.00GYle Uutiset
+OL,19, 21.02GUrheiluradio
+OL,20, 21.07GTapaninp{iv{ Radio SuomessaC>348
+OL,21, 21.50GMeris{{
+OL,22, 21.55GTapaninp{iv{ Radio SuomessaC>348
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 4/5
+OL,2,D]GYle Radio Suomi   Lauantai 26.12.
+OL,3,T#######################################
+OL,4, 22.00GYle Uutiset ja s{{
+OL,5, 22.03GUrheiluradio
+OL,6, 22.05GMeno-MillenniumC>348
+OL,7, 23.00GYle Uutiset
+OL,8, 23.02GMeno-MillenniumC>348
+OL,9,K
+OL,10,     B  Sunnuntai 27.12.B
+OL,11, 00.00GYle Uutiset
+OL,12, 00.02GY|radio - toiveiden y| - Lasse
+OL,13,      GOlkinuora
+OL,14, 01.00GYle Uutiset ja s{{
+OL,15, 01.02GY|radio - toiveiden y| - Lasse
+OL,16,      GOlkinuora
+OL,17, 02.00GYle Uutiset
+OL,18, 02.02GY|radio - Lasse Olkinuora
+OL,19, 03.00GYle Uutiset
+OL,20, 03.02GPekka Laineen Ihmemaan joulu
+OL,21, 03.54GY|radio
+OL,22, 04.00GYle Uutiset ja s{{
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34205
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 5/5
+OL,2,D]GYle Radio Suomi   Sunnuntai 27.12.
+OL,3,T#######################################
+OL,4, 04.02GRadio Suomen Varhaisaamu - Mia
+OL,5,      GSivula
+OL,6, 05.00GYle Uutiset ja s{{
+OL,7, 05.02GRadio Suomen Varhaisaamu - Mia
+OL,8,      GSivula
+OL,9, 05.50GMeris{{
+OL,10, 05.53GRadio Suomen Varhaisaamu - Mia
+OL,11,      GSivula
+OL,12, 06.00GYle Uutiset
+OL,13, 06.02GRadio Suomen Varhaisaamu ja s{{ -
+OL,14,      GMia Sivula
+OL,15, 07.00GYle Uutiset
+OL,16, 07.02GS{{
+OL,17, 07.03GRadio Suomen Viikonloppu - Olli
+OL,18,      GAimola
+OL,19, 07.50GMeris{{
+OL,20, 07.53GRadio Suomen Viikonloppu
+OL,21, 08.00GYle Uutiset ja s{{
+OL,22, 08.05GRadio Suomen Viikonloppu
 OL,23,G]  GGDLis{tietoja sivuilla 344-348

@@ -3,53 +3,80 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/2
-OL,2,B]D    Fem  G]D   Fredag 25.12.
+OL,1,B]DYle TeemaG]                    D 1/3
+OL,2,B]D    Fem  G]D   L|rdag 26.12.
 OL,3,R##########^W###########################
-OL,4, 22.30GMarilyn Monroe - en ikon blir
-OL,5,      GtillBAC>776
-OL,6, 23.25GModeutmaningenBAC>776
-OL,7, 23.52GModeutmaningenBAC>776
-OL,8,K
-OL,9,     B  L|rdag 26.12.B
-OL,10, 07.55GLasseMajas detektivbyr} - von
-OL,11,      GBroms hemlighetG(7)ET
-OL,12, 09.13GMumindalenG(S)ETBA
-OL,13, 09.36GJulkonsert med Lyran och Akademen
-OL,14,      G2025ET
-OL,15, 10.35GJuls}nger med Finlands luciaETBA
-OL,16, 11.00GP} sp}retETBA
-OL,17, 12.00GThe Sound of MusicG(S)FA
-OL,18, 14.50GKino: Perfect DaysG(S)BA
-OL,19, 16.50GPastorn och den fula julgranen
-OL,20,      G(S)BA
-OL,21, 17.25GFolkets AIETBA
-OL,22, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,4, 07.55GLasseMajas detektivbyr} - von
+OL,5,      GBroms hemlighetG(7)ETC>775
+OL,6, 09.13GMumindalenG(S)ETBAC>775
+OL,7, 09.36GJulkonsert med Lyran och Akademen
+OL,8,      G2025ETC>775
+OL,9, 10.35GJuls}nger med Finlands luciaETBA
+OL,10,      C>775
+OL,11, 11.00GP} sp}retETBAC>775
+OL,12, 12.00GThe Sound of MusicG(S)FAC>775
+OL,13, 14.50GKino: Perfect DaysG(S)BAC>775
+OL,14, 16.50GPastorn och den fula julgranen
+OL,15,      G(S)BAC>775
+OL,16, 17.25GFolkets AIETBAC>775
+OL,17, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,18, 18.00GHundra dagar hemmaG(S)ETBAC>776
+OL,19, 18.11GTidsresan: H{xjaktenG(7)ETFAC>776
+OL,20, 18.39GMopoverkstadenETBAC>776
+OL,21, 18.47GNorge runtBAC>776
+OL,22, 18.52GDiagnoserG(7)ETBAC>776
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
+OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   L|rdag 26.12.
 OL,3,R##########^W###########################
-OL,4, 18.00GHundra dagar hemmaG(S)ETBA
-OL,5, 18.11GTidsresan: H{xjaktenG(7)ETFA
-OL,6, 18.39GMopoverkstadenETBA
-OL,7, 18.47GNorge runtBA
-OL,8, 18.52GDiagnoserG(7)ETBA
-OL,9, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,10, 19.39GSportnyttFA
-OL,11, 19.50GLivet - ber{ttelser fr}n
-OL,12,      GSvenskfinlandETBA
-OL,13, 20.00GSn|vit och de sju dv{rgarnaG(7)BA
-OL,14, 21.20GBio Klassiker: RebeccaG(7)BA
-OL,15, 23.25GLoynesG(7)BA
-OL,16, 23.51GDet b{sta fr}n Sodankyl{G(S)BA
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,4, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,5, 19.39GSportnyttFA
+OL,6, 19.50GLivet - ber{ttelser fr}n
+OL,7,      GSvenskfinlandETBA
+OL,8, 20.00GSn|vit och de sju dv{rgarnaG(7)BA
+OL,9,      C>776
+OL,10, 21.20GBio Klassiker: RebeccaG(7)FAC>776
+OL,11, 23.25GLoynesG(7)BAC>776
+OL,12, 23.51GDet b{sta fr}n Sodankyl{G(S)BA
+OL,13,      C>776
+OL,14,K
+OL,15,     B  S|ndag 27.12.B
+OL,16, 07.55GFilm: Muminpappans bravader - En
+OL,17,      Gung Mumins {ventyrG(S)ETBA
+OL,18, 09.10GSn|barnens julsagorG(S)ETBA
+OL,19, 10.07GMumindalenG(S)ETBA
+OL,20, 10.30GLokal-TV LandETBA
+OL,21, 11.00GNRK:s julpartyBA
 OL,22,K
+OL,23,B]D    NyheterD700
+PN,77403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 3/3
+OL,2,B]D    Fem  G]D   S|ndag 27.12.
+OL,3,R##########^W###########################
+OL,4, 12.00GLa Promesa - hemligheternas
+OL,5,      Gherrg}rdG(7)BA
+OL,6, 12.54GLa Promesa - hemligheternas
+OL,7,      Gherrg}rdG(7)BA
+OL,8, 13.46GLa Promesa - hemligheternas
+OL,9,      Gherrg}rdG(7)BA
+OL,10, 14.46GLa Promesa - hemligheternas
+OL,11,      Gherrg}rdG(12)BA
+OL,12, 15.46GLa Promesa - hemligheternas
+OL,13,      Gherrg}rdG(7)BA
+OL,14, 16.45GSimo var h{rG(S)BA
+OL,15, 16.50GNy film: UnderdogG(7)BA
+OL,16, 17.25GMed r|tterna i sn|nETBA
+OL,17, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,18, 18.00GHundra dagar hemmaG(S)ETBA
+OL,19, 18.11GHunden IbG(S)ETBA
+OL,20, 18.24GTidsresan: H{xjaktenG(12)ETFA
+OL,21, 18.50GHem till jul - en julkonsertBA
+OL,22, 19.30GYle Nyheter TV-nytt 19.30ETFA
 OL,23,B]D    NyheterD700

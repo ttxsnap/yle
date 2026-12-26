@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Lauantai 26.12.
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GAnne ja Anders PohjolassaBA
-OL,5, 08.00GEl{m{ Norjan palveluksessaBA
-OL,6, 09.20GEgenlandin matkakohteetETBA
-OL,7, 09.30GRakkaudesta el{m{{nET
-OL,8, 10.00GJumalanpalvelusETBA
-OL,9, 11.15GRistinmies ja min{ - Jeesus
+OL,4, 07.00GKarhun maaETBA
+OL,5, 07.53GEgenlandin matkakohteetETBA
+OL,6, 08.00GHaakon, Norjan uusi kuningasBA
+OL,7, 09.30GRahusen punat{hdetET
+OL,8, 10.00GJumalanpalvelusETFA
+OL,9, 11.00GRistinmies ja min{ - Jeesus
 OL,10,      GNasaretilaisen tarinaETBA
-OL,11, 12.15GTuhkimotarinoita: Mit{ kuuluu,
-OL,12,      GUlla?ETBA
-OL,13, 13.05GSininen laulu: Suomen taiteiden
-OL,14,      GtarinaET
-OL,15, 14.05GKeisarinnan hovineitoETFA
-OL,16, 15.00GHistoria: Stonehengen arvoitusBA
-OL,17, 16.00GYle Uutiset Erikoisl{hetysETFA
-OL,18, 16.50GNovosti YleFA
-OL,19, 16.55GYle Uutiset viittomakielell{FA
-OL,20, 17.00GYle Uutiset 17.00ETFA
-OL,21, 17.10GIs{ Brown ja h{nen laumansaG(7)BA
+OL,11, 12.00GRuotsin kuningasparin
+OL,12,      Gkultah{{haastatteluBA
+OL,13, 13.00GUnelmakotiBA
+OL,14, 14.00GAkuutti: Me ollaan
+OL,15,      Gelinsiirtolistalla!G(7)ETBA
+OL,16, 14.30GLintuja (ja ihmisi{)G(S)BA
+OL,17, 15.55GViipurin henkiETBA
+OL,18, 16.20GVillen keitti| 30 minuutissaETBA
+OL,19, 16.50GNovosti YleFA
+OL,20, 16.55GYle Uutiset viittomakielell{FA
+OL,21, 17.00GYle Uutiset 17.00ETFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31002
@@ -31,21 +31,21 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Lauantai 26.12.
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
 OL,3,Q#########^S############################
-OL,4, 18.00GYle Uutiset 18.00ETFA
-OL,5, 18.10GUrheiluruutuFA
-OL,6, 18.15GJuuret lumessaBA
-OL,7, 18.45GKarhun maaETBA
-OL,8, 19.42GAgatha Christie: Tommy & Tuppence
-OL,9,      G(12)FA
-OL,10, 20.29GYle Uutiset 20.30ETFA
-OL,11, 20.45GUrheiluruutuFA
-OL,12, 21.00GEl{m{ni Biisi & RSOETFA
-OL,13, 22.40GRoy GraceG(12)BA
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4, 17.10GMurhalaaksoG(7)BA
+OL,5, 18.00GYle Uutiset 18.00ETFA
+OL,6, 18.10GUrheiluruutuFA
+OL,7, 18.15GEr{nk{vij{tETBA
+OL,8, 18.45GFokusG(12)ETBA
+OL,9, 19.14GFokusG(12)ETBA
+OL,10, 19.45GErikoisryhm{ Kitzb~helG(12)BA
+OL,11, 20.29GYle Uutiset 20.30ETFA
+OL,12, 20.45GUrheiluruutuFA
+OL,13, 21.00GToive-elokuva: NiskavuoriG(12)ET
+OL,14,      C>358
+OL,15, 22.55GLinnamurhatG(12)BA
+OL,16, 23.45GVapautettu vankilastaG(16)BA
 OL,17,K
 OL,18,K
 OL,19,K

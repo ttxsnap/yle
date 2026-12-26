@@ -1,30 +1,82 @@
 DE,Yle TV1 HD
-PN,35400
-SC,0000
+PN,35401
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Pe 25.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Groovymeisseli:
-OL,5,BGroovymeisseli: Oikea joulu - The Right
-OL,6,BChristmasET
-OL,7,GJouluista tunnelmaa Aki Sirkesalon ja
-OL,8,GSami Saaren johdolla. Jouluinen
-OL,9,GGroovymeisseli etsii vastausta
-OL,10,Gkysymykseen millainen on oikea joulu.
-OL,11,G(1997)(U)
+OL,4,BKlo 18.00 BambiA(7)ET
+OL,5,GPieni mets{kauris Bambi kohtaa
+OL,6,Gel{inyst{viens{ kanssa sek{ iloisia
+OL,7,Gett{ haikeita hetki{ vuodenaikojen
+OL,8,Gvaihtuessa. Disneyn rakastettu
+OL,9,Ganimaatioklassikko yst{vyydest{,
+OL,10,Grohkeudesta ja kasvamisesta aikuiseksi.
+OL,11,G(USA 1942)
 OL,12,A---------------------------------------
-OL,13,BKlo 23.30 Blockfest 2026: AresET
-OL,14,GAres esiintyi viime elokuussa
-OL,15,GBlockfestiss{. Viime vuoden
-OL,16,Gkuunnelluimman albumin julkaissut Ares
-OL,17,Gon Suomen uuden aallon rap-kent{n
-OL,18,Guranuurtaja, joka tekee musiikkia
-OL,19,Gt{ysin omalla tyylill{{n.
+OL,13,BKlo 19.10 Katri Helena - Viimeinen ilta
+OL,14,ET
+OL,15,GRakastettu Katri Helena p{{tti yli 60
+OL,16,Gvuotta kest{neen uransa Helsingin
+OL,17,GOlympiastadiolla 80-
+OL,18,Gvuotissyntym{p{iv{ns{ aattona.
+OL,19,GViimeinen ilta -konsertti tarjosi
+OL,20,Gikivihreit{ kappaleita, yhteislaulua ja
+OL,21,Gliikutuksen hetki{.
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
+OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.55 Siskonpeti: Joulu on ihmisen
+OL,5,Bparasta aikaaB(S)ET
+OL,6,GV{lill{ jokainen meist{ toivoo, ett{
+OL,7,Golisi joulu ainainen. (U).
+OL,8,A---------------------------------------
+OL,9,BKlo 21.00 Toive-elokuva: BaddingA(12)ET
+OL,10,GFiktiivinen elokuva todellisesta
+OL,11,Ghenkil|st{ Rauli Badding Somerjoesta.
+OL,12,GO: Markku P|l|nen. N: Janne
+OL,13,GReinikainen, Peter Franz`n, Karoliina
+OL,14,GBlackburn. (2000) (U).
+OL,15,A---------------------------------------
+OL,16,BKlo 22.40 Hormonit!A(7)ET
+OL,17,GKausi 2, 6/8.Oksitosiiniterapiaa.Ennen
+OL,18,Gmuuttoa Elena varmistelee tunteitaan
+OL,19,Gkokeilemalla viel{ seksi{ tuntemattoman
+OL,20,Gkanssa. Kokeilun seurauksena h{n her{{
+OL,21,Gaamulla kommuunista ja t|rm{{
+OL,22,Gpoistuessaan sek{ Lempiin ett{ Onniin.
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
+OL,2,Qj5$S]ATV2:n ohjelmia          La 26.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.25 R{j{hdysherkk{A(16)ET
+OL,5,GKausi 3, jakso 5/8. Ei tarvi puhua.
+OL,6,GKristianin ihastus punnitaan
+OL,7,Gtelttaretkell{. Janitan ja Joonan suhde
+OL,8,Gsaa uusia s{vyj{.
+OL,9,A---------------------------------------
+OL,10,BKlo 23.50 Olaus ja amerikkalainen
+OL,11,BunelmaB(S)ET
+OL,12,GKausi 1, 3/5. Kympin keskiarvo. Olaus
+OL,13,Gvalmistuu taloustieteiden kandidaatiksi
+OL,14,Ghuipputuloksin, ja juhlaan osallistuu
+OL,15,Gex-tytt|yst{v{ Maddie, jonka kanssa
+OL,16,Gv{lit ovat l{mmenneet. Edess{
+OL,17,Gh{{m|tt{v{t elint{rke{t pudotuspelit.
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

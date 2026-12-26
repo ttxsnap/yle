@@ -3,142 +3,115 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/7
+OL,1,D]G          P[IV[N VEDOT         G 1/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fpe klo 23.58           sivuilla 480,481
-OL,5,G22 LA Lakers - PHI 76ers, Koripallo
+OL,4,Fla klo 14.28           sivuilla 480,481
+OL,5,G13 Aston Villa - Leeds U, Jalkapallo
 OL,6,K
-OL,7,Fla klo 14.28
-OL,8,G13 Aston Villa - Leeds U, Jalkapallo
+OL,7,Fla klo 14.58
+OL,8,G14 Botnia - HIFK, J{{pallo
 OL,9,K
-OL,10,Fla klo 14.58
-OL,11,G14 Botnia - HIFK, J{{pallo
-OL,12,K
-OL,13,Fla klo 16.58
-OL,14,G 1 KalPa - HIFK, J{{kiekko
-OL,15,G 2 Jukurit - SaiPa, J{{kiekko
-OL,16,G 3 K-Espoo - Pelicans, J{{kiekko
-OL,17,G 4 TPS - [ss{t, J{{kiekko
-OL,18,G 5 Jokerit - HPK, J{{kiekko
-OL,19,G 6 Tappara - KooKoo, J{{kiekko
-OL,20,G 7 K{rp{t - JYP, J{{kiekko
-OL,21,G 8 Sport - Lukko, J{{kiekko
-OL,22,G16 Tottenham - Bournemouth, Jalkapallo
-OL,23,G17 Kouvot - Lahti Basketb., Koripallo
+OL,10,Fla klo 16.58
+OL,11,G 1 KalPa - HIFK, J{{kiekko
+OL,12,G 2 Jukurit - SaiPa, J{{kiekko
+OL,13,G 3 K-Espoo - Pelicans, J{{kiekko
+OL,14,G 4 TPS - [ss{t, J{{kiekko
+OL,15,G 5 Jokerit - HPK, J{{kiekko
+OL,16,G 6 Tappara - KooKoo, J{{kiekko
+OL,17,G 7 K{rp{t - JYP, J{{kiekko
+OL,18,G 8 Sport - Lukko, J{{kiekko
+OL,19,G16 Tottenham - Bournemouth, Jalkapallo
+OL,20,G17 Kouvot - Lahti Basketb., Koripallo
+OL,21,K
+OL,22,Fla klo 19.28
+OL,23,G 9 Hull - Liverpool, Jalkapallo
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/7
+OL,1,D]G          P[IV[N VEDOT         G 2/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fla klo 19.28           sivuilla 480,481
-OL,5,G 9 Hull - Liverpool, Jalkapallo
+OL,4,Fla klo 19.58           sivuilla 480,481
+OL,5,G18 Tshekki U20 - Norja U20, J{{kiekko
 OL,6,K
-OL,7,Fla klo 19.58
-OL,8,G18 Tshekki U20 - Norja U20, J{{kiekko
+OL,7,Fla klo 21.58
+OL,8,G10 Newcastle U - Manchester C, Jalkapal
 OL,9,K
-OL,10,Fla klo 21.58
-OL,11,G10 Newcastle U - Manchester C, Jalkapal
+OL,10,Fla klo 22.28
+OL,11,G11 Ruotsi U20 - Suomi U20, J{{kiekko
 OL,12,K
-OL,13,Fla klo 22.28
-OL,14,G11 Ruotsi U20 - Suomi U20, J{{kiekko
+OL,13,Fsu klo 00.58
+OL,14,G21 Kanada U20 - Sveitsi U20, J{{kiekko
 OL,15,K
-OL,16,Fsu klo 00.58
-OL,17,G21 Kanada U20 - Sveitsi U20, J{{kiekko
-OL,18,K
-OL,19,Fma klo 03.28
-OL,20,G12 Saksa U20 - Suomi U20, J{{kiekko
-OL,21,CBonusrahaa - 20 000 e lis{t{{n
-OL,22,Cjakosummaan.
+OL,16,Fma klo 03.28
+OL,17,G12 Saksa U20 - Suomi U20, J{{kiekko
+OL,18,CBonusrahaa - 20 000 e lis{t{{n
+OL,19,Cjakosummaan.
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/7
+OL,1,D]G          P[IV[N VEDOT         G 3/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fpe klo 23.58                sivulla 482
-OL,5,G 6 NBA-Moniveto
-OL,6,G    LA Lakers - PHI 76ers
-OL,7,G    MIN Twolves - OKC Thunder
-OL,8,K
-OL,9,Fla klo 14.28
-OL,10,G 7 Valioliiga-Moniveto
-OL,11,G    Aston Villa - Leeds U
-OL,12,G    Tottenham - Bournemouth
-OL,13,G    Fulham - Brighton
-OL,14,K
-OL,15,Fla klo 16.58
-OL,16,G 8 Liiga-Moniveto
-OL,17,G    K{rp{t - JYP
-OL,18,G    KalPa - HIFK
-OL,19,G    Jokerit - HPK
-OL,20,G    TPS - [ss{t
-OL,21,K
+OL,4,Fla klo 14.28                sivulla 482
+OL,5,G 7 Valioliiga-Moniveto
+OL,6,G    Aston Villa - Leeds U
+OL,7,G    Tottenham - Bournemouth
+OL,8,G    Fulham - Brighton
+OL,9,K
+OL,10,Fla klo 16.58
+OL,11,G 8 Liiga-Moniveto
+OL,12,G    K{rp{t - JYP
+OL,13,G    KalPa - HIFK
+OL,14,G    Jokerit - HPK
+OL,15,G    TPS - [ss{t
+OL,16,K
+OL,17,Fla klo 19.28
+OL,18,G 9 Futismoniveto
+OL,19,G    Hull - Liverpool
+OL,20,G    Newcastle U - Manchester C
+OL,21,G    Standard Liege - Union SG
 OL,22,K
 OL,23,K
 PN,47604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/7
+OL,1,D]G          P[IV[N VEDOT         G 4/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fla klo 19.28                sivulla 482
-OL,5,G 9 Futismoniveto
-OL,6,G    Hull - Liverpool
-OL,7,G    Newcastle U - Manchester C
-OL,8,G    Standard Liege - Union SG
-OL,9,K
-OL,10,Fla klo 22.28
-OL,11,G10 U20 MM -Moniveto
-OL,12,G    Ruotsi U20 - Suomi U20
-OL,13,G    Kanada U20 - Sveitsi U20
+OL,4,Fla klo 22.28                sivulla 482
+OL,5,G10 U20 MM -Moniveto
+OL,6,G    Ruotsi U20 - Suomi U20
+OL,7,G    Kanada U20 - Sveitsi U20
+OL,8,K
+OL,9,Fsu klo 18.28
+OL,10,G11 Futismoniveto
+OL,11,G    Manchester U - Nottingham
+OL,12,G    KAA Gent - Royal Antwerp
+OL,13,G    Crystal P - Arsenal
 OL,14,K
-OL,15,Fsu klo 18.28
-OL,16,G11 Futismoniveto
-OL,17,G    Manchester U - Nottingham
-OL,18,G    KAA Gent - Royal Antwerp
-OL,19,G    Crystal P - Arsenal
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,15,Fma klo 00.58
+OL,16,G 1 U20 MM -Moniveto
+OL,17,G    Saksa U20 - Suomi U20
+OL,18,G    Sveitsi U20 - Norja U20
+OL,19,K
+OL,20,Fma klo 03.28
+OL,21,G 2 NBA-Moniveto
+OL,22,G    GS Warriors - MIN Twolves
+OL,23,G    LA Lakers - MEM Grizzlies
 PN,47605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/7
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fma klo 00.58                sivulla 482
-OL,5,G 1 U20 MM -Moniveto
-OL,6,G    Saksa U20 - Suomi U20
-OL,7,G    Sveitsi U20 - Norja U20
-OL,8,K
-OL,9,Fma klo 03.28
-OL,10,G 2 NBA-Moniveto
-OL,11,G    GS Warriors - MIN Twolves
-OL,12,G    LA Lakers - MEM Grizzlies
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47606
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/7
+OL,1,D]G          P[IV[N VEDOT         G 5/6
 OL,2,K
 OL,3,CVOITTAJAVETO          F     kertoimet
 OL,4,Fla klo 20.30                sivulla 483
@@ -161,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47607
-SC,0007
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/7
+OL,1,D]G          P[IV[N VEDOT         G 6/6
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
 OL,4,Fla klo 20.00                sivulla 487
