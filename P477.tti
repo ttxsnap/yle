@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/11
+OL,1,D]G         SUPERTRIPLA 1         G 1/15
 OL,2,K
 OL,3,BM M{kiviikko miehet, kokonaiskilpailu
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/11
+OL,1,D]G         SUPERTRIPLA 2         G 2/15
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -55,7 +55,33 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 3/11
+OL,1,D]G         SUPERTRIPLA 3         G 3/15
+OL,2,K
+OL,3,BMAmpumahiihto, World Team Challenge - S
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 J.Hettich-Walz - J.Strelow
+OL,9,G 2 P.Nawrath - V.Voigt
+OL,10,G 3 D.Irwin - C.Wright
+OL,11,G 4 M.Johansen - S.Laegreid
+OL,12,G 5 D.Zdouc - M.Oberhauser
+OL,13,G 6 E.\berg - J.Nelin
+OL,14,G 7 L.Haecki-Gross - J.Burkhalter
+OL,15,G 8 L.Jeanmonnot - Fa.Claude
+OL,16,G 9 L.Lie - Fl.Claude
+OL,17,G10 S.Minkkinen - T.Sepp{l{
+OL,18,G11CPOISSA
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ke 30.12. klo 19.15.
+PN,47704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G 4/15
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -69,7 +95,7 @@ OL,12,G 5 Ilar Moa
 OL,13,G 6 Andersson Ebba
 OL,14,G 7 Fosnaes Kristin
 OL,15,G 8 Terenteva Natali
-OL,16,G 9 Slind Astrid Oyr
+OL,16,G 9CPOISSA
 OL,17,G10 Joensuu Jasmi
 OL,18,G11 Sanness Nora
 OL,19,G12 Hoffmann Helen
@@ -77,11 +103,11 @@ OL,20,G13 Weng Tiril Udnes
 OL,21,G14 Groetting Karoli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47704
-SC,0004
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 4/11
+OL,1,D]G         P[IV[N PARI 1         G 5/15
 OL,2,K
 OL,3,BM        Saksa U20 - Suomi U20
 OL,5,K
@@ -103,11 +129,11 @@ OL,20,G13 3-7
 OL,21,G14 3-8
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 28.12. klo 03.30.
-PN,47705
-SC,0005
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 5/11
+OL,1,D]G         P[IV[N PARI 1         G 6/15
 OL,2,K
 OL,3,BM        Saksa U20 - Suomi U20
 OL,5,K
@@ -129,11 +155,11 @@ OL,20,G13 Lasse Boelius
 OL,21,G14 Veeti Ruotsalain
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 28.12. klo 03.30.
-PN,47706
-SC,0006
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 6/11
+OL,1,D]G         P[IV[N TRIO 1         G 7/15
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -155,11 +181,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47707
-SC,0007
+PN,47708
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 7/11
+OL,1,D]G         P[IV[N TRIO 1         G 8/15
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -181,11 +207,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47708
-SC,0008
+PN,47709
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 8/11
+OL,1,D]G         P[IV[N TRIO 1         G 9/15
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -198,7 +224,7 @@ OL,11,G 4 Carl Victoria
 OL,12,G 5 Ilar Moa
 OL,13,G 6 Andersson Ebba
 OL,14,G 7 Fosnaes Kristin
-OL,15,G 8 Slind Astrid Oyre
+OL,15,G 8CPOISSA
 OL,16,G 9 Terenteva Natalia
 OL,17,G10 Joensuu Jasmi
 OL,18,G11 Hoffmann Helen
@@ -207,11 +233,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47709
-SC,0009
+PN,47710
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 9/11
+OL,1,D]G         P[IV[N TRIO 2         G10/15
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -233,11 +259,89 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 28.12. klo 02.00.
-PN,47710
-SC,0010
+PN,47711
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 8         G10/11
+OL,1,D]G         P[IV[N TRIO 3         G11/15
+OL,2,K
+OL,3,BM         Puoliaika/lopputulos
+OL,5,K
+OL,6,Bkilpailu 1: Maritimo - SC Braga
+OL,7,Bkilpailu 2: Gil Vicente - Arouca
+OL,8,Bkilpailu 3: FC Porto - CD Nacional
+OL,9,K
+OL,10,G 1 1/1
+OL,11,G 2 1/X
+OL,12,G 3 1/2
+OL,13,G 4 X/1
+OL,14,G 5 X/X
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ma 28.12. klo 20.00.
+PN,47712
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 4         G12/15
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: JYP - HIFK
+OL,7,Bkilpailu 2: Lukko - KalPa
+OL,8,Bkilpailu 3: SaiPa - Pelicans
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ma 28.12. klo 18.30.
+PN,47713
+SC,0013
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 5         G13/15
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Minnesota - Vegas
+OL,7,Bkilpailu 2: Slovakia U20 - USA U20
+OL,8,Bkilpailu 3: Kanada U20 - Latvia U20
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ma 28.12. klo 21.00.
+PN,47714
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 8         G14/15
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -259,11 +363,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 27.12. klo 18.30.
-PN,47711
-SC,0011
+PN,47715
+SC,0015
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 9         G11/11
+OL,1,D]G         P[IV[N TRIO 9         G15/15
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

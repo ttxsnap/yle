@@ -3,28 +3,26 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.00 Ristinmies ja min{ - Jeesu
-OL,3,G       12.00 Ruotsin kuningasparin kult
-OL,4,G       13.00 Unelmakoti
-OL,5,G       14.00 Akuutti: Me ollaan elinsii
-OL,6,G TV2  B11.30 Sihja - kapinaa ilmassa (7
-OL,7,G       13.00 Toive-elokuva: Poika ja il
-OL,8,G       14.40 Toive-elokuva: Kiljusen he
-OL,9,G       16.05 Jopet-show: Lahjakasta jou
-OL,10,G TeemaB11.00 NRK:n joulujuhla
-OL,11,G Fem   12.00 La Promesa - Salaisuuksien
-OL,12,G       12.54 La Promesa - Salaisuuksien
-OL,13,G       13.46 La Promesa - Salaisuuksien
-OL,14,G MTV3 B11.00 Bachelor Suomi
-OL,15,G       12.00 VESKU - naurun ja surun ku
-OL,16,G 4    B10.30 J{ttil{iskoira Clifford (7
-OL,17,G       12.20 Hobitti - Odottamaton matk
-OL,18,G SUB  B11.25 T{m{ on t{m{
-OL,19,G       12.20 T{m{ on t{m{
-OL,20,G Jim  B11.00 Alaskan j{{lentokentt{
-OL,21,G       12.00 Alaskan j{{lentokentt{
-OL,22,G Ava  B11.35 Kartanoiden kunnostajat
-OL,23,G       12.25 Grand Designs Suomi
-OL,24,
-OL,26,@
+OL,2,G TV1  B17.10 Murhalaakso (12)
+OL,3,G       18.00 Yle Uutiset 18.00
+OL,4,G       18.10 Urheiluruutu
+OL,5,G       18.15 Er{nk{vij{t
+OL,6,G TV2  B16.35 David Attenborough ja valt
+OL,7,G       18.00 Viidakkokirja (7)
+OL,8,G       19.20 Eppu Normaali: j{{hyv{iset
+OL,9,G       21.20 Yle 100: Liven{ Lahdessa
+OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
+OL,11,G Fem   18.00 Sata p{iv{{ kotona (7)
+OL,12,G       18.11 Koira nimelt{ Ib
+OL,13,G       18.24 Aikamatka: Noitajahti (12)
+OL,14,G MTV3 B17.50 Beckham - perheriita
+OL,15,G       19.00 Seitsem{n Uutiset
+OL,16,G 4    B17.45 Kyll{ is{ osaa (7)
+OL,17,G       19.35 Ep{tyypillisesti
+OL,18,G SUB  B17.00 Suurmestari UK
+OL,19,G       18.00 Suurmestari: Comeback
+OL,20,G Jim  B17.50 Australian rajalla
+OL,21,G       18.15 Panttilainaamo
+OL,22,G Ava  B17.35 Elokuva: Jouluihme Pennsyl
+OL,23,G       19.15 Elokuva: Uudenvuoden lupau
 FL,4FF,4FF,4FF,4FF,4FF,4FF

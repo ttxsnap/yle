@@ -3,27 +3,28 @@ PN,40600
 SC,0000
 PS,8140
 OL,1,T~}4F]DIlmatieteen laitos: s{{ t{n{{n
-OL,2,Tj5$D]G27.12. klo 11.45  selitteet s.419
-OL,3,T*/%      C  klo 12    klo 18    klo 00
-OL,4,GHelsinki   +5pi  S9  +4pi S11  +5vsSW12
-OL,5,GHki-Vanta  +5vs  S6  +3vs  S7  +4vs SW7
-OL,6,BJoensuu    +3pi  S9  +3vs  S9  +1pi S10
-OL,7,BJyv{skyl{  +4vs  S7  +3vs  S8  +2vs  S6
-OL,8,GKajaani    +4vs  S5  +4vs  S6  +1rs  S7
-OL,9,GKokkola    +6vs  S8  +5vs  S7  +1Ls SW3
-OL,10,BKuopio     +4pi  S5  +3vs  S5  +2rs  S7
-OL,11,BKuusamo    +0pi SE4  +3vs  S6  +1rs  S7
-OL,12,GLahti      +4vs  S6  +2vs  S7  +3vs  S8
-OL,13,GLappeenra  +4pi  S6  +1vs  S7  +2vs  S7
-OL,14,BMikkeli    +4pi  S5  +2vs  S6  +2vs  S7
-OL,15,BOulu       +4vs  S6  +4vs  S7  +2vs  S6
-OL,16,GPori       +6vs  S7  +6vs  S7  +3vs  W6
-OL,17,GRovaniemi  +1pi SE4  +5vs  S6  +0rs  S4
-OL,18,BSein{joki  +6vs  S6  +4vs  S6  +1rs SW4
-OL,19,BSodankyl{  -1Ls SE4  +4vs  S5  +1rs  S4
-OL,20,GTampere    +5vs  S7  +4vs  S8  +4vs  S8
-OL,21,GTurku      +6vs  S9  +5vs  S9  +3vs  W7
-OL,22,BUtsjoki    -5pi  E2  -2Ls SE4  +0Ls  S6
-OL,23,BVaasa      +6vs  S6  +5vs  S7  +1vs SW3
+OL,2,Tj5$D]G27.12. klo 17.45  selitteet s.419
+OL,3,T*/%      C  klo 18    klo 00    klo 06
+OL,4,GHelsinki   +4pi S11  +5vsSW12  +4vs SW8
+OL,5,GHki-Vanta  +3vs  S7  +4vs SW8  +3pi  S2
+OL,6,BJoensuu    +2pi  S9  +1pi S11  +2pi  S9
+OL,7,BJyv{skyl{  +3vs  S8  +3vs  S7  +1pi SW4
+OL,8,GKajaani    +3vs  S6  +1rs  S8  +1pi SW4
+OL,9,GKokkola    +5vs  S7  +1rs  W4  +0se  S4
+OL,10,BKuopio     +3vs  S5  +2rs  S7  +2vs SW4
+OL,11,BKuusamo    +3vs  S6  +1Ls  S6  +1Ls SW6
+OL,12,GLahti      +2vs  S8  +4pi SW9  +3pi SW4
+OL,13,GLappeenra  +2rs  S7  +2vs  S8  +3pi SW5
+OL,14,BMikkeli    +2vs  S6  +3vs  S7  +2pi SW4
+OL,15,BOulu       +4vs  S7  +2vs  S7  +2pp SW6
+OL,16,GPori       +6vs  S8  +3vs  W6  +3pi  S4
+OL,17,GRovaniemi  +4vs  S6  +1rs  S4  +0pp SW5
+OL,18,BSein{joki  +5vs  S7  +1rs  W4  +1pi  S4
+OL,19,BSodankyl{  +2vs  S5  +1rs  S4  +0pi SW5
+OL,20,GTampere    +4vs  S9  +3vs SW9  +2pi  S5
+OL,21,GTurku      +6vs  S9  +3vs SW6  +3pi  S2
+OL,22,BUtsjoki    -2Ls SE5  +0pi  S5  +0pi  S6
+OL,23,BVaasa      +5vs  S6  +2pp SW4  +1pp  S4
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

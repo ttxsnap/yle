@@ -34,27 +34,27 @@ CT,8,T
 OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 2/9
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 11.45, vaihto 40544 E
+OL,4,FPelijakauma 15.58, vaihto 84760 E
 OL,5,B                                1  X  2
-OL,6, 1. Coventry C  - Chelsea    FMG15G22E63
-OL,7, 2. Mancheste.U - Nottingham FME46G27G27
-OL,8, 3. Crystal P   - Arsenal    FMG 9G17E74
+OL,6, 1. Coventry C  - Chelsea    FMG14G22E64
+OL,7, 2. Mancheste.U - Nottingham FME46G27G26
+OL,8, 3. Crystal P   - Arsenal    FMG 8G17E75
 OL,9,B---------------------------------------
-OL,10, 4. KRC Genk    - Lommel SK  FME75G16G 9
-OL,11, 5. KAA Gent    - Royal AntweFME65G20G15
-OL,12, 6. KV Mechelen - Zulte WaregFMG30G28E43
+OL,10, 4. KRC Genk    - Lommel SK  FME77G15G 8
+OL,11, 5. KAA Gent    - Royal AntweFME65G21G15
+OL,12, 6. KV Mechelen - Zulte WaregFMG29G27E44
 OL,13,B---------------------------------------
-OL,14, 7. Santa Clara - Estrela    FME59G26G15
-OL,15, 8. Cremonese   - Ascoli       E42G35G23
-OL,16, 9. V. Entella  - Benevento    G18G25E56
+OL,14, 7. Santa Clara - Estrela    FME59G26G16
+OL,15, 8. Cremonese   - Ascoli       E44G34G22
+OL,16, 9. V. Entella  - Benevento    G20G25E54
 OL,17,B---------------------------------------
-OL,18,10. S~dtirol    - Carrarese    G37E37G27
+OL,18,10. S~dtirol    - Carrarese    G35E36G28
 OL,19,11. Cesena      - Pisa         G27G32E42
-OL,20,12. Sampdoria   - Hella.Veron  E42G32G26
+OL,20,12. Sampdoria   - Hella.Veron  E41G32G27
 OL,21,K
-OL,22,BPelaaminen p{{ttyy su 27.12. klo 15.58
-OL,23,BPelinumero 2. Rivihinta 0,10 E
-OL,26,@ldPaOkDO^Ok
+OL,22,K
+OL,23,C            KOHDE SULJETTU
+OL,26,@ldPaOk
 PN,47903
 SC,0003
 PS,8140
@@ -62,23 +62,23 @@ CT,8,T
 OL,1,D]G      Futisvakio 3 KRS 53      G 3/9
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 11.45, vaihto 2297 E
+OL,4,FPelijakauma 17.45, vaihto 4231 E
 OL,5,B                                1  X  2
-OL,6, 1. Worthing    - Aldershot TFME71G16G13
-OL,7, 2. Woking      - Yeovil     FMG31G31E38
-OL,8, 3. Tamworth    - KidderminstFMG25G37E38
+OL,6, 1. Worthing    - Aldershot TFME73G15G12
+OL,7, 2. Woking      - Yeovil     FMG29G31E40
+OL,8, 3. Tamworth    - KidderminstFMG26G36E38
 OL,9,B---------------------------------------
-OL,10, 4. Altrincham  - Barrow AFC FMG30G26E44
-OL,11, 5. Sutton U    - Southend U FMG24G24E52
-OL,12, 6. Carlisle    - Hartlepool FME77G13G10
+OL,10, 4. Altrincham  - Barrow AFC FMG33G24E43
+OL,11, 5. Sutton U    - Southend U FMG24G21E55
+OL,12, 6. Carlisle    - Hartlepool FME76G14G11
 OL,13,B---------------------------------------
-OL,14, 7. AFC Fylde   - Gateshead  FME66G18G16
-OL,15, 8. Halifax T   - Scunthorpe   E55G24G22
-OL,16, 9. Hornchurch  - Boreha.Wood  G17G25E58
+OL,14, 7. AFC Fylde   - Gateshead  FME68G18G14
+OL,15, 8. Halifax T   - Scunthorpe   E57G24G19
+OL,16, 9. Hornchurch  - Boreha.Wood  G16G22E62
 OL,17,B---------------------------------------
-OL,18,10. Billerica.T - Chelmsfor.C  E56G23G21
-OL,19,11. Farnha.Town - Dorking W    G24G31E45
-OL,20,12. DagenhamRed - Maidstone U  G27G18E55
+OL,18,10. Billerica.T - Chelmsfor.C  E58G23G19
+OL,19,11. Farnha.Town - Dorking W    G26G31E43
+OL,20,12. DagenhamRed - Maidstone U  G26G21E53
 OL,21,K
 OL,22,BPelaaminen p{{ttyy ma 28.12. klo 16.58
 OL,23,BPelinumero 3. Rivihinta 0,10 E
@@ -118,27 +118,27 @@ CT,8,T
 OL,1,D]G      Futisvakio 6 KRS 53      G 5/9
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 11.45, vaihto 863 E
+OL,4,FPelijakauma 17.45, vaihto 1593 E
 OL,5,B                                1  X  2
-OL,6, 1. Tottenham   - Brighton   FMG32G31E37
-OL,7, 2. Hull        - Leeds U    FMG37G24E39
-OL,8, 3. Everton     - Mancheste.CFMG 4G15E81
+OL,6, 1. Tottenham   - Brighton   FMG29G34E37
+OL,7, 2. Hull        - Leeds U    FMG34G29E38
+OL,8, 3. Everton     - Mancheste.CFMG 5G11E83
 OL,9,B---------------------------------------
-OL,10, 4. Middlesbrou - Bolton     FME79G16G 5
-OL,11, 5. Watford     - WolverhamptFMG 4G11E85
-OL,12, 6. Southampton - West Ham   FME35G33G31
+OL,10, 4. Middlesbrou - Bolton     FME80G14G 6
+OL,11, 5. Watford     - WolverhamptFMG 8G16E76
+OL,12, 6. Southampton - West Ham   FME34G34G32
 OL,13,B---------------------------------------
-OL,14, 7. Swansea     - QPR        FME63G25G13
-OL,15, 8. Bristol C   - Stoke        G20G37E43
-OL,16, 9. West Bromwi - Preston      E79G14G 7
+OL,14, 7. Swansea     - QPR        FME66G21G13
+OL,15, 8. Bristol C   - Stoke        G18G35E46
+OL,16, 9. West Bromwi - Preston      E80G13G 7
 OL,17,B---------------------------------------
-OL,18,10. Birmingham  - Cardiff C    E82G 8G10
-OL,19,11. Derby       - Sheffield U  G16G34E50
-OL,20,12. Norwich C   - Charlton     E81G12G 7
-OL,21,13. Millwall    - Portsmouth   E36G33G31
+OL,18,10. Birmingham  - Cardiff C    E77G 9G13
+OL,19,11. Derby       - Sheffield U  G18G32E49
+OL,20,12. Norwich C   - Charlton     E83G11G 7
+OL,21,13. Millwall    - Portsmouth   E44G30G26
 OL,22,BPelaaminen p{{ttyy ti 29.12. klo 21.28
 OL,23,BPelinumero 6. Rivihinta 0,10 E
-OL,26,@ldO_OkDO^Ok
+OL,26,@lDP`OkDO^Ok
 PN,47906
 SC,0006
 PS,8140
@@ -146,9 +146,9 @@ CT,8,T
 OL,1,D]G      Futisvakio 6 KRS 53      G 6/9
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 11.45, vaihto 863 E
+OL,4,FPelijakauma 17.45, vaihto 1593 E
 OL,5,B                                1  X  2
-OL,6,14. Burnley     - Lincoln C    E43G39G19
+OL,6,14. Burnley     - Lincoln C    E45G38G17
 OL,7,K
 OL,8,K
 OL,9,K
@@ -166,7 +166,7 @@ OL,20,K
 OL,21,K
 OL,22,BPelaaminen p{{ttyy ti 29.12. klo 21.28
 OL,23,BPelinumero 6. Rivihinta 0,10 E
-OL,26,@ldO_OkDO^Ok
+OL,26,@lDP`OkDO^Ok
 PN,47907
 SC,0007
 PS,8140

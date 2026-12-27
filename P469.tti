@@ -8,46 +8,46 @@ OL,3,  Fpvm      klo rata
 OL,4,su 27.12. 13:07 Oulu (17)
 OL,5,          14:30 \rebro (50)F     Toto75
 OL,6,          14:23 Vincennes ( (79)
-OL,7,          14:23 Vincennes (47)
-OL,8,          12:27 Pau (76)
-OL,9,          17:07 Cagnes-Sur- (77)
-OL,10,          11:45 Krieau-Wien (78)
-OL,11,          19:44 Maronas (84)
-OL,12,          18:50 Bergen (67)F     Toto65
-OL,13,          19:20 USA (58)
+OL,7,          14:26 Vincennes (47)
+OL,8,          17:07 Cagnes-Sur- (77)
+OL,9,          18:50 Bergen (67)F     Toto65
+OL,10,          19:44 Maronas (84)
+OL,11,          19:20 USA (58)
+OL,12,          12:27 Pau (76)
+OL,13,          11:45 Krieau-Wien (78)
 OL,14,ma 28.12. 18:07 Turku (05)
 OL,15,          19:40 Jarlsberg (68)F  Toto75
 OL,16,          12:26 Pau (79)
 OL,17,          17:34 Amiens (77)
-OL,18,          12:42 Bordeaux Le (76)
-OL,19,          17:52 Pornichet (78)
-OL,20,          13:20 Halmstad (55)B   Toto5
-OL,21,K
+OL,18,          17:34 Frankrike (47)
+OL,19,          12:42 Bordeaux Le (76)
+OL,20,          17:52 Pornichet (78)
+OL,21,          13:20 Halmstad (55)B   Toto5
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Oulu (17)    27.12G 2/4
-OL,3,F7. l{ht|
-OL,4,  10 No Limit Royal T 23.12. 16,9 11 313
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,1,D]MGV{listartit Turku (05)   28.12G 2/4
+OL,3,F3. l{ht|
+OL,4,   3 Aamun Kimall T 23.12. 28,6    6 193
+OL,5,   5 Lenkit{r     T 23.12. 29,2   12 477
+OL,6,   8 Kauniin Rohk T 23.12. 29,1x  11 453
+OL,7,F4. l{ht|
+OL,8,   5 Luck's Easy  T 23.12. 16,9a   6 119
+OL,9,   9 Empress Boog T 23.12. 18,1ax 10 647
+OL,10,F5. l{ht|
+OL,11,   7 Sulovil`n    H 26.12. 34,2x  11 082
+OL,12,   9 Rommel       H 26.12. 29,5    4 511
+OL,13,F6. l{ht|
+OL,14,   4 Langen's R T T 23.12. 21,3x  13 396
+OL,15,   5 Millesimato  T 23.12. 17,7    7 116
+OL,16,F8. l{ht|
+OL,17,   4 Ninth Surviv J 22.12. 19,0a   1  68
+OL,18,   8 Toy Boy Alle T 23.12. 17,3    4 227
+OL,19,F9. l{ht|
+OL,20,  10 Chip And Cha T 23.12. 16,2a   6 509
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,22 +55,22 @@ PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Oulu (17)    27.12G 3/4
-OL,3,F4.l{ht| T4-1       F5.l{ht| T4-2
+OL,1,D]MGL{ht|listat Turku (05)   28.12G 3/4
+OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2120 m     Ryhm{ajo 2120 m
-OL,6, G1 Cgra W.F.        G1 Rusty Cage
-OL,7, G2 Timotejs Nova    G2 Nick Nack Newpor
-OL,8, A3 Standalone Royal G3 Roughenough Vice
-OL,9, G4 Power Downhill   G4 Father
-OL,10, G5 Champagne Love   G5 Frozen A.F.
-OL,11, G6 Mercurios Di Pio G6 Simply The Diamo
-OL,12, G7 Global Freedom   G7 Jewel Maker
-OL,13, G8 Duda             G8 Ranch The Rock
-OL,14, G9 Plastic Bag
-OL,15,K
-OL,16,K
-OL,17,K
+OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 2100 m
+OL,6, G1 Don't Give Up    G1 Jolly Girl Ed*
+OL,7, G2 Lexerna          G2 Lex Of All
+OL,8, G3 Mike Wildman     G3 Promo Savoy
+OL,9, G4 Langen's R Train G4 Dragon's Fire
+OL,10, G5 Millesimato      G5 Fair Dream Bi*
+OL,11, G6 Jamocha          G6 Pop Up Shade
+OL,12, G7 Bubba Ray        G7 Philip Tie
+OL,13, G8 Grass Root       G8 Rock'n Roll Ax
+OL,14, G9 Perunpugnodidoll G9 Lady Who
+OL,15,G10 Avenue Des ChampG10 West Side Story
+OL,16,G11 Seven Times SeveG11 Astrantia
+OL,17,G12 EL Leonhard     G12 Hey You
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,22 +81,22 @@ PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Oulu (17)    27.12G 4/4
-OL,3,F6.l{ht| T4-3       F7.l{ht| T4-4
-OL,4, Kylm{veriset        L{mminveriset
-OL,5, Tasoitusajo 2120 m  Ryhm{ajo 2120 m
-OL,6, G1 Weeti            G1 Callela Vipline
-OL,7, A2 Nooran Patu      G2 Highlight Bogeym
-OL,8, G3 Super-Seppo      G3 Hades
-OL,9, G4 Missin Valma     G4 Dream Combo
-OL,10, G5 Tiori            G5 Black Revenge
-OL,11, G6 Samin KantaF2140 G6 Global Venture
-OL,12, G7 Piletti Pee      G7 Adde S.H.
-OL,13, G8 Comfortti  F2160 G8 Felix Orlando
-OL,14, G9 Harlamov   F2180 G9 Ray Boy
-OL,15,                    G10 No Limit Royalty
-OL,16,K
-OL,17,K
+OL,1,D]MGL{ht|listat Turku (05)   28.12G 4/4
+OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 1609 m
+OL,6, G1 Diamant De La Vi G1 Baltimore Brolin
+OL,7, G2 Kilkenny Avenger G2 Moonlight Magica
+OL,8, G3 Farmer's Son     G3 Backgammon Garde
+OL,9, G4 Ninth Survivor   G4 Inevitable
+OL,10, A5 Damdam Beat      G5 Knows The Way
+OL,11, G6 Teagirl          G6 Laurila's Gimli
+OL,12, G7 Strawberry Flowe G7 Parttime Priest
+OL,13, G8 Toy Boy Alley    G8 Bold Silvio
+OL,14, G9 Daffodil's Du Ti G9 Rudy Rick
+OL,15,G10 Readly Ri       A10 Chip And Charge
+OL,16,G11 Quaresma
+OL,17,G12 Proapple
 OL,18,K
 OL,19,K
 OL,20,K

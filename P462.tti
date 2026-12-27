@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,46200
-SC,0000
+PN,46201
+SC,0001
 PS,8140
-OL,1,D]G\REBRO (50)          TILANNE 11:49:37
+CT,8,T
+OL,1,D]G          \REBRO 27.12.        G 1/2
+OL,2,B]D      TOTO75-PELIN TULOKSET
+OL,3,K
+OL,4,   BL[HT\ NO NIMI              POISSA
+OL,5, L5/T75-1  7 Inoubliable Effe* 5,13
+OL,6,K
+OL,7, L6/T75-2  5 Michigan Bro*     -
+OL,8,K
+OL,9, L7/T75-3  7 Licorice Sisu*    -
+OL,10,K
+OL,11, L8/T75-4  9 Frans Avant*      8,12
+OL,12,K
+OL,13, L9/T75-5  7 Fibonacci Font*   -
+OL,14,K
+OL,15,L10/T75-6                      9
+OL,16,K
+OL,17,L11/T75-7                      5
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,BVOITTO-OSUUS
+OL,22, Tilanne 7-5-7-9-7: 1 104,20 e
+OL,23,K
+PN,46202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G          \REBRO 27.12.        G 2/2
 OL,2,B]D  TOTO75-PELIN PROSENTTIJAKAUMA
 OL,3,    B75-1B75-2B75-3B75-4B75-5B75-6B75-7
-OL,4, B1    G2   G6   G1   G3  F53   G8  F28
-OL,5, B2   F35   G2   G2  G11   G1   G2  G15
-OL,6, B3    G1  G10   G0   G1   G4  F32  G15
-OL,7, B4    G2   G8   G8   G1   G3  G25   G2
-OL,8, B5    A0  G31   G0  F57   G5  G10   G3
-OL,9, B6   G11   G2   G1   G6  G23   G1   G1
-OL,10, B7    G5   G1   G7   G1   G2   G3   G1
-OL,11, B8    G1   G1  G19   A0   G1   G6   G1
+OL,4, B1    G5   G6   G0   G3  F40  G11  G14
+OL,5, B2   G20   G2   G2   G6   G1   G2  F27
+OL,6, B3    G1  G16   G0   G1   G2  F27  G13
+OL,7, B4    G2  G10   G4   G1   G7  G18   G1
+OL,8, B5    A0  F34   G0  F52   G5  G15   A1
+OL,9, B6   G13   G1   G0  G11  G32   G1   G2
+OL,10, B7   G10   G0   G9   G1   G5   G7   G0
+OL,11, B8    G2   G0  G25   A0   G1   G8   G1
 OL,12,K
-OL,13, B9    G0   G2  F53   G7   G6   G2   G2
-OL,14,B10   G27   G1   G1  G13   G1   G2  G11
-OL,15,B11   G10  F35   G0   G0   G1   G8  G21
-OL,16,B12    G4   G1   G2   A0   G0   G2   G2
+OL,13, B9    G0   G2  F47  G11   G6   A1   G2
+OL,14,B10   F31   G1   G1  G13   G0   G1  G12
+OL,15,B11   G11  G27   G0   G0   G1   G7  G22
+OL,16,B12    G5   G0   G2   A0   G0   G3   G5
 OL,17,B13    A0        G2
-OL,18,B14    G0        G3
+OL,18,B14    G0        G7
 OL,19,B15    G0        G0
 OL,20,K
-OL,21,FPeli sulkeutuu su 27.12. n. klo 16.00
+OL,21,FPeli sulkeutuu su 27.12. n. klo 16.01
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G   316 095,32 e  F]D   205 461,83 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,D]G 2 488 102,12 e  F]D 1 617 266,29 e

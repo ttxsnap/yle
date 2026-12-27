@@ -3,7 +3,34 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 1/5
+OL,1,D]GLappi               SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BYksi ihminen kuoli rakennuspalossa
+OL,4,BRovaniemell{ tapaninp{iv{n{
+OL,5,GYksi ihminen kuoli tapaninp{iv{n{
+OL,6,Grintamamiestalon palossa Rovaniemell{,
+OL,7,GLapin poliisilaitos tiedottaa.
+OL,8,FPoliisin mukaan palossa kuoli talon
+OL,9,Fi{k{s asukas. H{n oli talossa yksin.
+OL,10,GPalon syttymissyyst{ ei ole tietoa.
+OL,11,GSammutusty|t ovat yh{ meneill{{n, joten
+OL,12,Gpoliisi ja pelastuslaitos p{{sev{t
+OL,13,Galoittamaan tarkemmat tutkimukset vasta
+OL,14,Gpalopaikan j{{hdytty{. T{ll{ hetkell{
+OL,15,Gpoliisi ei ep{ile rikosta.
+OL,16,FRakennus on tuhoutunut
+OL,17,Fasumiskelvottomaksi. Poliisi tutkii
+OL,18,Fasiaa palonsyyn ja kuolemansyyn
+OL,19,Ftutkintana.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               LAUANTAI   G 2/5
 OL,2,K
 OL,3,BLevin kausity|ntekij{t juhlivat joulua
 OL,4,Bpurkukuntoisessa talossa, jossa
@@ -27,11 +54,11 @@ OL,21,Fhuolimatta p{{tt{neet tavoittaa edes
 OL,22,Fh{iv{hdyksen joulun hengest{.
 OL,23,K
 OL,26,@mDEJO]_O]
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 2/5
+OL,1,D]GLappi               LAUANTAI   G 3/5
 OL,2,K
 OL,3,BTuhannet hakevat sesonkit|ihin
 OL,4,Blentokent{lle, eik{ ihme: ei
@@ -55,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@zd@AOh
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 3/5
+OL,1,D]GLappi               LAUANTAI   G 4/5
 OL,2,K
 OL,3,BT{lt{ n{ytt{{ Rovaniemell{ vilkkaimpaan
 OL,4,Bturistiaikaan
@@ -82,11 +109,11 @@ OL,20,GKaupunkiin on ennustettu taas
 OL,21,Genn{tysvilkasta matkailutalvea.
 OL,22,K
 OL,23,K
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 4/5
+OL,1,D]GLappi               TORSTAI    G 5/5
 OL,2,K
 OL,3,BPohjois-Norjasta kaksi vuotta sitten
 OL,4,Bl{htenyt seikkailijakaksikko p{{si
@@ -110,30 +137,3 @@ OL,21,GEn ole viel{k{{n ymm{rt{nyt, ett{ me
 OL,22,Gollaan perill{, Rautavuori sanoo.
 OL,23,K
 OL,26,@|d@AOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BRovaniemell{ nokkakolari, nelj{
-OL,4,Bsairaalaan
-OL,5,GKolari oli niin raju, ett{
-OL,6,Gpelastuslaitos joutui purkamaan
-OL,7,Gonnettomuusautoja saadakseen ihmiset
-OL,8,Gniist{ ulos.
-OL,9,FKaksi autoa ajoi nokkakolarin
-OL,10,FRovaniemell{ Pellontiell{ keskiviikkona
-OL,11,Fillalla. Nelj{ ihmist{ kuljetettiin
-OL,12,FLapin keskussairaalaan
-OL,13,Fonnettomuuspaikalta.
-OL,14,GLapin pelastuslaitos sai h{lytyksen
-OL,15,Gpaikalle kello 18.45. Kolari oli niin
-OL,16,Graju, ett{ pelastuslaitos joutui
-OL,17,Gpurkamaan onnettomuusautoja saadakseen
-OL,18,Gihmiset niist{ ulos.
-OL,19,FLapin Kansan mukaan onnettomuus sattui
-OL,20,FSinet{ss{.
-OL,21,K
-OL,22,K
-OL,23,K

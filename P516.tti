@@ -3,7 +3,34 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 1/5
+OL,1,D]GUusimaa             SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BP{{kaupunkiseudun junaliikennett{
+OL,4,Bsotkenut turvalaitevika on korjattu
+OL,5,GP{{kaupunkiseudun junaliikennett{
+OL,6,Gsotkenut turvalaitevika on saatu
+OL,7,Gkorjattua, Fintraffic tiedottaa.
+OL,8,FVian vuoksi junia my|h{styi tai niit{
+OL,9,Fperuttiin kokonaan. Vian vuoksi kaikki
+OL,10,FA-junat peruttiin, P-junista peruttiin
+OL,11,Fjoka toinen ja I-junista joka toinen
+OL,12,Fk{{ntyi Kannelm{en kohdalla takaisin
+OL,13,FTikkurilan suuntaan.
+OL,14,GVika saatiin korjattu iltap{iv{ll{
+OL,15,Gnelj{n j{lkeen. Fintrafficin mukaan
+OL,16,Gjunaliikenne palautuu normaaliksi t{m{n
+OL,17,Gillan aikana.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             LAUANTAI   G 2/5
 OL,2,K
 OL,3,BParvekkeella palanut kynttil{ sytytti
 OL,4,Bhuoneistopalon Porvoossa
@@ -26,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51602
-SC,0002
+PN,51603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 2/5
+OL,1,D]GUusimaa             PERJANTAI  G 3/5
 OL,2,K
 OL,3,BVen{l{iskoneen ep{ill{{n loukanneen
 OL,4,BSuomen ilmatilaa - Hornetit nousivat
@@ -54,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDIROh
-PN,51603
-SC,0003
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 3/5
+OL,1,D]GUusimaa             TORSTAI    G 4/5
 OL,2,K
 OL,3,BHelsingiss{ Suursuon sairaalassa paloi,
 OL,4,Btoistakymment{ evakuoitiin
@@ -81,11 +108,11 @@ OL,20,Gtarkistettiin.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51604
-SC,0004
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 4/5
+OL,1,D]GUusimaa             TORSTAI    G 5/5
 OL,2,K
 OL,3,BHelsingiss{ uinuu tuntematon T||l|n
 OL,4,Bjatke
@@ -108,31 +135,3 @@ OL,20,Ft{ydent{{ uusilla asuintaloilla.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTHL: Influenssaepidemian huippu kenties
-OL,4,Bk{sill{ - muista n{m{ ohjeet, jos
-OL,5,Bsairastat jouluna
-OL,6,GJoka toinen p{{kaupunkiseudulla
-OL,7,Gtestattu p{ivystyspotilas sairastaa nyt
-OL,8,Ginfluenssaa. Suurin osa tartunnoista
-OL,9,Gparanee levolla.
-OL,10,FUudenmaan erikoissairaanhoidosta
-OL,11,Fvastaavan HUS-yhtym{n alueylil{{k{ri
-OL,12,FVeli-Pekka Harjola on huolissaan
-OL,13,Fp{ivystysten ruuhkautumisesta joulun
-OL,14,Faikaan influenssan takia.
-OL,15,G- Terveyskeskusten p{ivystystoiminta on
-OL,16,Gpyhien aikaan lomilla, joten kaikkien
-OL,17,Gp{ivystysluontoisten tapausten
-OL,18,Gselvittely tulee sairaalap{ivystyksiin.
-OL,19,GSiin{ mieless{ paine on kova.
-OL,20,FP{{kaupunkiseudun p{ivystyksiss{
-OL,21,Finfluenssa todetaan nyt noin puolella
-OL,22,Fniist{ potilaista, joilta on otettu
-OL,23,Fhengitystieinfektiotesti.
-OL,26,@ldDIOhwd@AOh

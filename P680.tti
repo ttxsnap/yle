@@ -3,18 +3,45 @@ PN,68001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,G]AITALIAN SERIE B       B]D26.12.D 1/3
+OL,1,G]AITALIAN SERIE B       B]D27.12.D 1/4
 OL,2,K
-OL,3, Avellino      - Juve Stabia  B6-0 (3-0)
-OL,4,FRusso        19
-OL,5,FCheddira     36
-OL,6,FCheddira     44
-OL,7,FRusso        73
-OL,8,FMoruzzi      79
-OL,9,FPandolfi   90+1
+OL,3, Modena        - Palermo      B1-1 (0-1)
+OL,4,FMontevago    74FVavassori    36
+OL,5,K
+OL,6, S.S. Arezzo   - LR Vicenza   B1-1 (1-1)
+OL,7,FMancuso      42FMarchizza    41
+OL,8,K
+OL,9,Bklo 16.00
 OL,10,K
+OL,11, Catanzaro     - Empoli       F0-0 (0-0)
+OL,12,APetriccion # 83
+OL,13,K
+OL,14, Cremonese     - Ascoli       B1-1 (0-0)
+OL,15,FBonazzoli    59FPieri        75
+OL,16,K
+OL,17, Entella       - Benevento    F1-0 (1-0)
+OL,18,FFranzoni     11
+OL,19,K
+OL,20, Mantova       - Padova       F1-0 (0-0)
+OL,21,FIgnacchiti   51
+OL,22,ATrimboli   # 77
+OL,23,AModesto  # 90+3
+PN,68002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]AITALIAN SERIE B       B]D27.12.D 2/4
+OL,2,K
+OL,3, Sudtirol      - Carrarese    B0-3 (0-2)
+OL,4,AVasic      # 31FAbiuso       05
+OL,5,                FParlanti     23
+OL,6,                APagliuca   # 48
+OL,7,                A           # 54
+OL,8,                FRubino       67
+OL,9,K
+OL,10, Cesena        - Pisa         G18.15
 OL,11,K
-OL,12,K
+OL,12, Sampdoria     - Verona       G20.30
 OL,13,K
 OL,14,K
 OL,15,K
@@ -26,14 +53,14 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,68002
-SC,0002
+PN,68003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,G]AITALIAN SERIE B       B]D      D 2/3
+OL,1,G]AITALIAN SERIE B       B]D      D 3/4
 OL,2,K
-OL,3,BPalermo         18 12  5  1  43-21   41
-OL,4,BModena          18 12  3  3  32-12   39
+OL,3,BPalermo         19 12  6  1  44-22   42
+OL,4,BModena          19 12  4  3  33-13   40
 OL,5,FMantova         18  9  6  3  30-20   33
 OL,6,FAvellino        19  8  6  5  34-20   30
 OL,7,FSudtirol        18  7  7  4  20-19   28
@@ -53,30 +80,30 @@ OL,20,FEntella         18  3  5 10  15-28   14
 OL,21,FEmpoli          18  3  5 10  20-34   14
 OL,22,FLR Vicenza      18  2  6 10  20-36   12
 OL,23,K
-PN,68003
-SC,0003
+PN,68004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,G]AITALIAN SERIE B       B]D      D 3/3
+OL,1,G]AITALIAN SERIE B       B]D      D 4/4
 OL,2,K
 OL,3,B27.12.
-OL,4, Modena        - Palermo      F13.30
-OL,5, S.S. Arezzo   - LR Vicenza   F16.00
-OL,6, Catanzaro     - Empoli       F16.00
-OL,7, Cremonese     - Ascoli       F16.00
-OL,8, Entella       - Benevento    F16.00
-OL,9, Mantova       - Padova       F16.00
-OL,10, Sudtirol      - Carrarese    F16.00
-OL,11, Cesena        - Pisa         F18.15
-OL,12, Sampdoria     - Verona       F20.30
-OL,13,K
-OL,14,B09.01.
-OL,15, Cesena        - Modena       F16.00
-OL,16, Juve Stabia   - Sampdoria    F16.00
-OL,17, LR Vicenza    - Entella      F16.00
-OL,18, Mantova       - Carrarese    F16.00
-OL,19, Padova        - Cremonese    F16.00
-OL,20, Sudtirol      - Benevento    F16.00
-OL,21, Palermo       - Empoli       F18.15
-OL,22, S.S. Arezzo   - Verona       F20.30
+OL,4, Cesena        - Pisa         F18.15
+OL,5, Sampdoria     - Verona       F20.30
+OL,6,K
+OL,7,B09.01.
+OL,8, Cesena        - Modena       F16.00
+OL,9, Juve Stabia   - Sampdoria    F16.00
+OL,10, LR Vicenza    - Entella      F16.00
+OL,11, Mantova       - Carrarese    F16.00
+OL,12, Padova        - Cremonese    F16.00
+OL,13, Sudtirol      - Benevento    F16.00
+OL,14, Palermo       - Empoli       F18.15
+OL,15, S.S. Arezzo   - Verona       F20.30
+OL,16,K
+OL,17,B10.01.
+OL,18, Ascoli        - Catanzaro    F16.00
+OL,19, Pisa          - Avellino     F18.15
+OL,20,K
+OL,21,B15.01.
+OL,22, Sampdoria     - Mantova      F21.30
 OL,23,K

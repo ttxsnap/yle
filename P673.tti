@@ -1,47 +1,19 @@
 DE,Yle TV1 HD
-PN,67301
-SC,0001
+PN,67300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]DENGLANTIA]GVALIOLIIGA  26.12.  G 1/2
+OL,1,G]DENGLANTIA]GVALIOLIIGA  27.12.    1/1
 OL,2,K
-OL,3, Aston Villa   - Leeds        B2-0 (2-0)
-OL,4,FJackson      16
-OL,5,FGruev      om28
-OL,6,K
-OL,7, Everton       - Sunderland   B0-2 (0-1)
-OL,8,                FAngulo       41
-OL,9,                FSadiki       70
-OL,10,K
-OL,11, Fulham        - Brighton     B0-4 (0-1)
-OL,12,                FHinshelwood  06
-OL,13,                FHinshelwood  50
-OL,14,                FKostoulas    57
-OL,15,                FAyari        90
-OL,16,K
-OL,17, Ipswich       - Brentford    B0-0
-OL,18,K
-OL,19, Tottenham     - Bournemouth  B1-0 (1-0)
-OL,20,FMaddison     12
-OL,21,K
-OL,22, Hull          - Liverpool    B1-1 (0-1)
-OL,23,FEgan         60FMac Allister 45+1
-PN,67302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]DENGLANTIA]GVALIOLIIGA  26.12.  G 2/2
-OL,2,K
-OL,3, Newcastle     - Man City     B1-2 (1-2)
-OL,4,FMurphy       41FHaaland      17
-OL,5,                FDoku         44
-OL,6,K
-OL,7,K
-OL,8,K
+OL,3,Bklo 16.00
+OL,4,K
+OL,5, Coventry      - Chelsea      F1-3 (0-1)
+OL,6,FMason-Clark  76FPedro        06
+OL,7,                FPedro        56
+OL,8,                FPedro        62
 OL,9,K
-OL,10,K
+OL,10, Man Utd       - Nottingham   G18.30
 OL,11,K
-OL,12,K
+OL,12, Crystal P     - Arsenal      G21.00
 OL,13,K
 OL,14,K
 OL,15,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

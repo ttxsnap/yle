@@ -5,6 +5,34 @@ PS,8140
 CT,8,T
 OL,1,D]GSatakunta           SUNNUNTAI  G 1/5
 OL,2,K
+OL,3,BPohjanmaan jokien vedenpinnat nousevat
+OL,4,B- tulvahuippu maanantaina
+OL,5,GVesi voi tulvia pelloille ja muille
+OL,6,Galaville alueille. Tulvakeskus on
+OL,7,Gantanut tulvavaroituksen.
+OL,8,FViikonlopun sateet ja j{ljell{ olevan
+OL,9,Flumen sulaminen nostavat etenkin
+OL,10,Fl{nsirannikon jokien pintoja nopeasti.
+OL,11,FTulvakeskuksen mukaan Pohjanmaan ja
+OL,12,FEtel{-Pohjanmaan joissa vedenpinta
+OL,13,Fnousee tulvahuippuun todenn{k|isesti
+OL,14,Fmaanantaina.
+OL,15,GVaasan seudun jokien virtaamat
+OL,16,Gsaattavat kasvaa keskim{{r{isen vuoden
+OL,17,Gsuurimman tulvan lukemiin.
+OL,18,GLapv{{rtinjoen pinta on noussut
+OL,19,GPeruksen havaintoaseman kohdalla jo
+OL,20,Gmetrin verran.
+OL,21,FVesi voi tulvia pelloille ja muille
+OL,22,Falaville alueille jokien ja purojen
+OL,23,Fvarsilla.
+OL,26,@ld@AOh
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           SUNNUNTAI  G 2/5
+OL,2,K
 OL,3,BSatakunnan joululiikentess{ kuoli yksi
 OL,4,B- kaikkiaan Lounais-Suomen poliisilla
 OL,5,Bl{hes 1 100 teht{v{{
@@ -27,11 +55,11 @@ OL,21,Gjohtuen.
 OL,22,K
 OL,23,K
 OL,26,@ld@AOh
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           LAUANTAI   G 2/5
+OL,1,D]GSatakunta           LAUANTAI   G 3/5
 OL,2,K
 OL,3,BYksi ihminen kuoli
 OL,4,Bliikenneonnettomuudessa Nakkilassa
@@ -54,11 +82,11 @@ OL,20,Gosui ajoneuvoyhdistelm{n keulaan.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 3/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BTuhannella asukkaalla Huittisissa joulu
 OL,4,Bon nyt erilainen: vett{ pit{{ sek{
@@ -81,11 +109,11 @@ OL,20,FN{ytteist{ on l|ydetty koliformisia
 OL,21,Fbakteereja, eik{ vett{ voi juoda tai
 OL,22,Fk{ytt{{ ruoanlaitossa.
 OL,23,K
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 4/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BSatasairaalan p{ivystys on ruuhkautunut
 OL,4,GHyvinvointialue toivoo, ett{
@@ -109,30 +137,3 @@ OL,21,Follut tyyppi{ A.
 OL,22,K
 OL,23,K
 OL,26,@sd@AOh
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BLupa heltisi Mets{hallitukselta: S{pin
-OL,4,Bsaaren viimeiset muflonit voidaan
-OL,5,Byritt{{ pelastaa suoja-aitauksella
-OL,6,GPelastustoimille ei ole paljoa aikaa,
-OL,7,Gsill{ t|iden eteneminen on s{{n
-OL,8,Garmoilla.
-OL,9,FViimeisille S{pin saaren mufloneille
-OL,10,Frakennetaan suoja-aitaus, jotta ilves
-OL,11,Fei saalista koko laumaa.
-OL,12,GReposaaren mets{stysseura on saanut
-OL,13,GMets{hallitukselta luvan v{liaikaisen
-OL,14,Gsuoja-aitauksen pystytt{miseen.
-OL,15,FSeura haluaa erist{{ saaren muflonit,
-OL,16,Feli villilampaat, jotta el{imet
-OL,17,Fs{{styisiv{t saareen asettuneen
-OL,18,Filveksen kynsilt{.
-OL,19,GReposaaren mets{stysseuran
-OL,20,Gpuheenjohtaja Pasi Salminen arvioi
-OL,21,Gjoulukuun alussa, ett{ saaren muflonit
-OL,22,Govat joutuneet ilveksen saalistamiksi,
-OL,23,Gvaikkei siit{ tarkkaa n{ytt|{ olekaan.

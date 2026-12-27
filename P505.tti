@@ -3,7 +3,35 @@ PN,50501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 1/5
+OL,1,D]GKeski-Pohjanmaa     SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BPohjanmaan jokien vedenpinnat nousevat
+OL,4,B- tulvahuippu maanantaina
+OL,5,GVesi voi tulvia pelloille ja muille
+OL,6,Galaville alueille. Tulvakeskus on
+OL,7,Gantanut tulvavaroituksen.
+OL,8,FViikonlopun sateet ja j{ljell{ olevan
+OL,9,Flumen sulaminen nostavat etenkin
+OL,10,Fl{nsirannikon jokien pintoja nopeasti.
+OL,11,FTulvakeskuksen mukaan Pohjanmaan ja
+OL,12,FEtel{-Pohjanmaan joissa vedenpinta
+OL,13,Fnousee tulvahuippuun todenn{k|isesti
+OL,14,Fmaanantaina.
+OL,15,GVaasan seudun jokien virtaamat
+OL,16,Gsaattavat kasvaa keskim{{r{isen vuoden
+OL,17,Gsuurimman tulvan lukemiin.
+OL,18,GLapv{{rtinjoen pinta on noussut
+OL,19,GPeruksen havaintoaseman kohdalla jo
+OL,20,Gmetrin verran.
+OL,21,FVesi voi tulvia pelloille ja muille
+OL,22,Falaville alueille jokien ja purojen
+OL,23,Fvarsilla.
+OL,26,@ld@AOh
+PN,50502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BKokkolassa edistet{{n jatkossa
 OL,4,Bkiertotaloutta entist{ enemm{n
@@ -26,11 +54,11 @@ OL,20,Fpident{{ niiden k{ytt|ik{{, v{hent{{
 OL,21,Fymp{rist|- ja ilmastovaikutuksia sek{
 OL,22,Fsaavuttaa taloudellisia hy|tyj{,
 OL,23,Fkerrotaan tiedotteessa.
-PN,50502
-SC,0002
+PN,50503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 2/5
+OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BTommy Karf painaa vain 57 kiloa -
 OL,4,Boikeusavustaja: "Jokainen voi itse
@@ -54,11 +82,11 @@ OL,21,Gsosiaaliviranomaiset ottivat huostaan
 OL,22,Gheid{n seitsem{n alaik{ist{ lastaan.
 OL,23,K
 OL,26,@kdPaOhldHQO]mDP`O]
-PN,50503
-SC,0003
+PN,50504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 3/5
+OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BAmmatillisen koulutuksen j{rjest{mist{
 OL,4,Bsuomeksi selvitet{{n Pietarsaaressa
@@ -81,11 +109,11 @@ OL,20,Fkysymyksi{.
 OL,21,GNyt l{hes kaksi vuotta my|hemmin asia
 OL,22,Gnytk{ht{{ j{lleen eteenp{in.
 OL,23,K
-PN,50504
-SC,0004
+PN,50505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 4/5
+OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKattourakoitsija: Kokkola-areenan
 OL,4,Bkattoty|t valmistuvat jouluksi - uusia
@@ -109,31 +137,3 @@ OL,21,Fjouluksi tulee valmista.
 OL,22,K
 OL,23,K
 OL,26,@lDP`Oh|d@AOh
-PN,50505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Pohjanmaa     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BInfluenssakausi kiihtyy jouluviikolla
-OL,4,Bkaikissa pohjalaismaakunnissa
-OL,5,GTartunnat ovat kasvussa kaikissa
-OL,6,Gpohjalaismaakunnissa. Erityisen
-OL,7,Gvoimakkaana tauti jyll{{ Etel{-
-OL,8,GPohjanmaalla.
-OL,9,FKausi-influenssa on haastanut
-OL,10,Fterveydenhuoltoa joulukuussa etenkin
-OL,11,FEtel{-Pohjanmaalla. Taudin levi{minen
-OL,12,Fon kiihtynyt voimakkaasti
-OL,13,Fjouluviikolla, kertoo
-OL,14,Finfektioylil{{k{ri Elina K{rn{.
-OL,15,G- Tartunnat ovat kovassa nousussa, ja
-OL,16,Gniiden odotetaan nousevan yh{. Piikki
-OL,17,Gosuu poikkeuksellisen ik{v{sti
-OL,18,Gjoulunaikaan, K{rn{ sanoo.
-OL,19,FEtel{-Pohjanmaalla jopa 20 prosenttia
-OL,20,Fsairaalassa testatuista on saanut
-OL,21,Fpositiivisen tuloksen influenssa A:sta.
-OL,22,FMy|s koronavirusta on t{ll{ hetkell{
-OL,23,Fliikkeell{.
-OL,26,@wd@AOh
