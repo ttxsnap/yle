@@ -6,33 +6,6 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Sunnuntai 27.12.
 OL,3,S#######################################
-OL,4, 16.07GFaunin iltap{iv{C>346
-OL,5, 17.00GYle Uutiset ja s{{
-OL,6, 17.07GEtnokonsertti I MidvintertidC>346
-OL,7, 18.00GJazzklubiC>346
-OL,8, 19.00GYle Uutiset ja s{{
-OL,9, 19.02GJazzklubin viikon keikka: Delay
-OL,10,      GLake JazzBaltica-festivaalilla.
-OL,11,      C>346
-OL,12, 20.00GJumalanpalvelus Kangasalan
-OL,13,      GHelluntaiseurakunnastaC>346
-OL,14, 20.57GRadio 1 soiC>346
-OL,15, 21.01GTosi tarina: Yst{v{ni Jurek eli
-OL,16,      Gkuinka musapojasta tuli
-OL,17,      GtuottajasuuruusC>346
-OL,18, 21.42GRadio 1 soiC>346
-OL,19, 21.53GKlasariparatiisi: Terve, meren
-OL,20,      Gt{htiC>346
-OL,21,K
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Sunnuntai 27.12.
-OL,3,S#######################################
 OL,4, 22.50GUusiutuva tiede: S{hk|aivoista
 OL,5,      Gteko{lykatastrofiin.
 OL,6,      GTietokoneiden ja ATK:n historia
@@ -53,11 +26,11 @@ OL,20, 08.07GRadio 1:n aamu
 OL,21, 09.00GYle Uutiset
 OL,22, 09.04GMuistojen bulevardi
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34003
-SC,0003
+PN,34002
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/5
+OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
 OL,4, 10.00GVirtasen taloushistoria:
@@ -80,11 +53,11 @@ OL,20, 13.26GYksi on hyv{{ seuraa
 OL,21, 13.35GAitiovieras
 OL,22, 14.00GMusiikkiaitio: Jokiranta
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34004
-SC,0004
+PN,34003
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/5
+OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
 OL,4, 15.00GIna Mikkola & portinvartijat: "M{
@@ -108,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@ldReOUndISO]
-PN,34005
-SC,0005
+PN,34004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/5
+OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
 OL,4, 20.28GKun pahin tapahtuu J4: Matka
@@ -135,3 +108,31 @@ OL,20, 06.30GHartaita s{veli{
 OL,21, 06.50GAamuhartaus
 OL,22, 07.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Tiistai 29.12.
+OL,3,S#######################################
+OL,4, 07.06GAamusoitto
+OL,5, 08.00GYle Uutiset ja s{{
+OL,6, 08.07GRadio 1:n aamu
+OL,7, 09.00GYle Uutiset
+OL,8, 09.04GMuistojen bulevardi
+OL,9, 10.00GSari Valto: Introvertti ei ole
+OL,10,      Gep{sosiaalinen ihminen
+OL,11, 10.55GYksi on hyv{{ seuraa
+OL,12, 11.00GKlasariparatiisi - Eva Tigerstedt
+OL,13, 11.57GP{iv{n mietelause ja Turun
+OL,14,      Gtuomiokirkon kello ly| 12
+OL,15, 12.00GYle Uutiset ja s{{
+OL,16, 12.05GUusiutuva tiede: Egyptologia -
+OL,17,      GMiss{ piilee Kleopatran hauta?
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@xDRdOh

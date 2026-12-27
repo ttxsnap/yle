@@ -3,61 +3,7 @@ PN,35401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Su 27.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.00 ViidakkokirjaA(7)ET
-OL,5,GPantteri Bagheera ja huoleton Baloo-
-OL,6,Gkarhu p{{tt{v{t vied{ viidakossa
-OL,7,Gvarttuneen ihmispojan Mowglin takaisin
-OL,8,Gihmisten luo Disneyn l{mminhenkisess{
-OL,9,Ganimaatioklassikossa. (The Jungle Book,
-OL,10,GUSA 1967)
-OL,11,A---------------------------------------
-OL,12,BKlo 19.20 Eppu Normaali: j{{hyv{iset
-OL,13,BRatinassaET
-OL,14,GSuomirockin kivijalka Eppu Normaali
-OL,15,Gesiintyi viimeist{ kertaa elokuussa
-OL,16,G2026 Tampereella, Ratinan stadionilla.
-OL,17,GKonsertissa kuultiin keskeiset Eppujen
-OL,18,Gbiisit kuten Kitara, taivas ja t{hdet
-OL,19,Gja Poliisi pamputtaa taas.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Su 27.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.20 Yle 100: Liven{ LahdessaET
-OL,5,GYle Liven{ -show Lahdessa pureutuu
-OL,6,Gnuorten arkeen: miten klippaus toimii,
-OL,7,Gkuinka saa kes{ty|n, mit{ on
-OL,8,Gfutisfanius? Ent{ milt{ sy|mish{iri|
-OL,9,Gn{ytt{{ sisaruksen n{k|kulmasta, tai
-OL,10,Gmiksi kannattaa olla kiltti? Lavalla
-OL,11,GSankung "Saku" Manneh, Jenni
-OL,12,GMatikainen, Emilia Korpela, Mikael
-OL,13,GSalmelainen, Pyry Vaismaa, Charlotte
-OL,14,GLindberg, Roosa Tuovinen, Ilmari
-OL,15,GReunam{ki ja Aino "Aikku" Silkel{.
-OL,16,GTaltioitu Lahdessa 16.11.2026.
-OL,17,K
-OL,18,GTuotanto: Yle, 2026.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Su 27.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.40 Ihmeiden {{rell{A(12)
@@ -80,11 +26,38 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
+PN,35402
+SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Qj5$S]ATV2:n ohjelmia          Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.25 PoliisiopiskelijatA(7)ET
+OL,5,G8/8. Onnea harjoitteluun, lycka till!
+OL,6,GViimeisiss{ harjoituksissa hiotaan
+OL,7,Gvarmuutta poliisin ty|h|n. Viimein
+OL,8,Gkaulaan ripustetaan poliisin
+OL,9,Gvirkamerkki. Ilmassa on haikeutta, kun
+OL,10,Gtiet erkanevat.
+OL,11,A---------------------------------------
+OL,12,BKlo 23.55 LinnaA(7)ET
+OL,13,GK3. 5/7. Osastolla sattuneen
+OL,14,Gv{likohtauksen vuoksi Jyrill{ voi olla
+OL,15,Gsiirto korkeamman turvaluokituksen
+OL,16,Gvankilaan. Nelj{tt{ tuomiotaan istuva
+OL,17,GJeremias pohtii, miten vankilavuodet
+OL,18,Gvoisi k{ytt{{ hy|dyllisesti.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
 OL,2,Qj5$S]ATV2:n ohjelmia          Su 27.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.25 PoliisiopiskelijatA(7)ET

@@ -3,10 +3,10 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|          27.12. klo 17.55
+OL,2,D]GP|rssis{hk|          27.12. klo 23.55
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
 OL,4,BHinta nytF0,25 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF0,23 snt/kWh
+OL,5,BKeskihinta nytF0,31 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
 OL,7,G00F  0,29G12F  0,29G00F  0,34G12F  3,14
 OL,8,G01F  0,02G13F  0,32G01F  0,60G13F  3,18
@@ -25,3 +25,4 @@ OL,20,GKuluvan p{iv{n keskihintaF       0,18
 OL,21,GHuomisen keskihintaF             2,39
 OL,22,G7  vrk:n keskihintaF             6,42
 OL,23,G28 vrk:n keskihintaF             8,67
+FL,6FF,6FF,6FF,6FF,6FF,6FF

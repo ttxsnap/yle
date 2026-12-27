@@ -1,17 +1,45 @@
 DE,Yle TV1 HD
-PN,25100
-SC,0000
+PN,25101
+SC,0001
 PS,8140
-OL,1,B]DLENTOPALLO ]GMIEHET/LIIGA
+CT,8,T
+OL,1,B]DLENTOPALLO ]GMIEHET/LIIGA      G 1/2
 OL,2,K
-OL,3, Tiikerit
-OL,4, Akaa-Volley    Fklo 17.00
-OL,5,K
-OL,6, Kyyj{rvi
-OL,7, ACO Volley     Fklo 17.00
-OL,8,K
-OL,9, VaLePa
-OL,10, Hurrikaani     Fklo 17.00
+OL,3,K
+OL,4, Tiikerit      B25B28B25B  B    B3
+OL,5, Akaa-Volley   B17B26B21B  B    B0
+OL,6,BTihum{ki 12/+5    FIt{nen 11/+1
+OL,7,BPeem~ller 10/+3   FRopponen 9/+3
+OL,8,BLehtonen 8/+6     FPaananen 7/+2
+OL,9,K
+OL,10,GYleis|{: 1631
+OL,11,K
+OL,12, Kyyj{rvi      B19B25B29B25B    B3
+OL,13, ACO Volley    B25B20B27B16B    B1
+OL,14,BMilligan 24/+12   FWilliams 16/+9
+OL,15,BPetrusevic 13/+8  FPuhakka 14/+4
+OL,16,BH{rk|nen 9/+8     FGentry 13/+4
+OL,17,K
+OL,18,GYleis|{: 362
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,25102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DLENTOPALLO ]GMIEHET/LIIGA      G 2/2
+OL,2,K
+OL,3,K
+OL,4, VaLePa        B25B25B25B  B    B3
+OL,5, Hurrikaani    B20B19B18B  B    B0
+OL,6,BBj|rlin 16/+9     FH{yrinen 11/+6
+OL,7,BV{is{nen 14/+10   FViljamaa 9/-2
+OL,8,BBerg 12/+12       FH{nninen 6/-3
+OL,9,K
+OL,10,GYleis|{: 1084
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,B          Taulukot s. 252
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

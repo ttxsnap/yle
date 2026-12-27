@@ -1,109 +1,58 @@
 DE,Yle TV1 HD
 PN,77601
-SC,0001
+SC,0000
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    S|ndag 27.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.00 Hundra dagar hemmaB(S)ET
-OL,5,GN{r Nike g}r till skolan f}r hon h|ra
-OL,6,Gatt Staffan spytt p} skolg}rden, urk.
-OL,7,A---------------------------------------
-OL,8,BKl. 18.11 Hunden IbB(S)ET
-OL,9,GH{r kommer en hund som heter Ib. Ib
-OL,10,Gdansar omv{nt runt julgranen. M}sen {r
-OL,11,Gn{bbig och musen leker att den {r en
-OL,12,Gm}s. Alla firar mini-julafton i v{ntan
-OL,13,Gp} den stora julaftonen.
-OL,14,A---------------------------------------
-OL,15,BKl. 18.24 Tidsresan: H{xjaktenA(12)ET
-OL,16,G2/8. Prinsen som blev en narr. Holly {r
-OL,17,Ghembjuden till Pi, men d{r f}r hon
-OL,18,Gbes|k av sin ... kusin? Det visar sig
-OL,19,Gatt Laurentius beh|ver Hollys hj{lp med
-OL,20,Gatt befria hans pappa som tagits till
-OL,21,Gf}nga av den galna biskop Peter.
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Wj5$B]DYle Teema & Fem    S|ndag 27.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.50 Hem till jul - en julkonsert
-OL,5,GVi bjuder in till en intim julkonsert,
-OL,6,Gen st{mningsfull musikalisk julg}va,
-OL,7,Gmed norska artister s} som Maria Mena,
-OL,8,GIna Wroldsen, Thomas Dybdahl, Fay
-OL,9,GWildhagen, Klovner i kamp, Frida
-OL,10,G]nnevik, Carlisle Sienes och k|ren Oslo
-OL,11,GHit Ensemble som sjunger in julen och
-OL,12,Gf}r dig i den r{tta st{mningen.
-OL,13,GProduktion: NRK, 2018. (R)
-OL,14,A---------------------------------------
-OL,15,BKl. 20.00 P} sp}retET
-OL,16,G15/15. Final i Sveriges mest popul{ra
-OL,17,Gfr}gesportprogram. Kristian Luuk {r
-OL,18,Gprogramledare och Fredrik Lindstr|m
-OL,19,Gdomare. Husband: The Soundtrack of Our
-OL,20,GLives. G{startist: Yaeger.
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77603
-SC,0003
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Wj5$B]DYle Teema & Fem    S|ndag 27.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 21.00 PappahelgerA(12)
-OL,5,GS{song 2, 3/6. \vertrampet. Karen l}ter
-OL,6,Gsin svartsjuka l|pa amok och lyckas
-OL,7,Gtill och med |vertr{ffa sig sj{lv. F|r
-OL,8,Gen stark kvinna kan det vara jobbigt
-OL,9,Gatt inte ha kontroll.
+OL,4,BKl. 21.50 Morden i SandhamnET
+OL,5,GS{song 12, 1/3. Elodie. En v{lb{rgad
+OL,6,Gkvinna hittas m|rdad p} Seglarhotellet
+OL,7,Gefter ett gr{l, vilket leder utredarna
+OL,8,Gtill hemligheter kring ett f|rsvunnet
+OL,9,Gskeppsvrak.
 OL,10,A---------------------------------------
-OL,11,BKl. 21.50 Morden i SandhamnET
-OL,12,GS{song 12, 1/3. Elodie. En v{lb{rgad
-OL,13,Gkvinna hittas m|rdad p} Seglarhotellet
-OL,14,Gefter ett gr{l, vilket leder utredarna
-OL,15,Gtill hemligheter kring ett f|rsvunnet
-OL,16,Gskeppsvrak.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,11,BKl. 23.20 SkyttarnaA(12)ET
+OL,12,G1/4: Mordkontrakten. "Danial" kommer
+OL,13,Gbev{pnad till intervjun. Han s{ger att
+OL,14, 19.22GTack och lov
+OL,15, 20.00GYle Nyheter
+OL,16, 20.03GVega Kultur
+OL,17, 21.00GYle Nyheter
+OL,18, 21.03GVega Kultur
+OL,19, 21.45GVega Visor
+OL,20, 22.00GYle Nyheter, v{der- och
+OL,21,      Gsj|rapport
 OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77604
-SC,0004
+OL,23,G]D    Nyheter 700
+PN,77602
+SC,0000
 PS,8140
 CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    S|ndag 27.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 23.20 SkyttarnaA(12)ET
-OL,5,G1/4: Mordkontrakten. "Danial" kommer
-OL,6,Gbev{pnad till intervjun. Han s{ger att
-OL,7,Ghan har ett pris p} sitt huvud. Det h{r
-OL,8,G{r ett liv han sj{lv valt, och han
-OL,9,Gtvekar inte att rekrytera yngre killar
-OL,10,Gf|r att m|rda }t honom. Rebecka f}r
-OL,11,Gveta att hennes son har f}tt ett
-OL,12,Guppdrag fr}n ett av g{ngen. Hon
-OL,13,Gbest{mmer sig f|r att g|ra n}got. (R)
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4,BKl. 21.50 Morden i SandhamnET
+OL,5,GS{song 12, 1/3. Elodie. En v{lb{rgad
+OL,6,Gkvinna hittas m|rdad p} Seglarhotellet
+OL,7,Gefter ett gr{l, vilket leder utredarna
+OL,8,Gtill hemligheter kring ett f|rsvunnet
+OL,9,Gskeppsvrak.
+OL,10,A---------------------------------------
+OL,11,BKl. 23.20 SkyttarnaA(12)ET
+OL,12,G1/4: Mordkontrakten. "Danial" kommer
+OL,13,Gbev{pnad till intervjun. Han s{ger att
+OL,14,Ghan har ett pris p} sitt huvud. Det h{r
+OL,15,G{r ett liv han sj{lv valt, och han
+OL,16,Gtvekar inte att rekrytera yngre killar
+OL,17,Gf|r att m|rda }t honom. Rebecka f}r
+OL,18,Gveta att hennes son har f}tt ett
+OL,19,Guppdrag fr}n ett av g{ngen. Hon
+OL,20,Gbest{mmer sig f|r att g|ra n}got. (R)
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

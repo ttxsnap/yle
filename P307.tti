@@ -1,36 +1,8 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
-OL,2,G]ELiv     E]C    Sunnuntai 27.12.
-OL,3,W#########^U############################
-OL,4,G16.25GKiinteist|veljekset: Kohti
-OL,5,G     Gunelmakotia
-OL,6,G17.20GRemppa vai muutto Suomi
-OL,7,G18.20GTulossa: Syke
-OL,8,G18.25GAir (7)
-OL,9,G20.25GTulossa: Pient{ pintaremonttia
-OL,10,G20.30GSofia Bling Bling Dubai
-OL,11,G20.45GSofia Bling Bling Dubai
-OL,12,G21.05GSofia Bling Bling Dubai
-OL,13,G21.20GSofia Bling Bling Dubai
-OL,14,G21.40GSyke
-OL,15,G22.15GSyke
-OL,16,G22.45GTulossa: Syke
-OL,17,G22.50GKumman kaa (S)
-OL,18,G23.25GKumman kaa (S)
-OL,19,G23.55GKumman kaa (S)
-OL,20,G00.30GRosvopankki (7)
-OL,21,G01.20GRemppa vai muutto Suomi
-OL,22,G02.15GVaatekaapin vallankumous
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Sunnuntai 27.12.
 OL,3,W#########^U############################
 OL,4,G22.15GSyke
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/4
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/5
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 Newcastle U  - Manchester CB  1-2 2
 OL,4,  2 Hull         - Liverpool   B  1-1 X
@@ -30,7 +30,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 52    G 2/4
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 2/5
 OL,2,B        TULOKSET 27.12.2026
 OL,3,K
 OL,4,B   Voitonjako:
@@ -58,7 +58,35 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G      Liiga-Vakio 4 KRS 52     G 3/4
+OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 3/5
+OL,2,B        TULOKSET 27.12.2026
+OL,3,  1 Coventry C   - Chelsea     B  1-3 2
+OL,4,  2 Manchester U - Nottingham  B  2-0 1
+OL,5,  3 Crystal P    - Arsenal     B  1-1 X
+OL,6,B--------------------------------------
+OL,7,  4 KRC Genk     - Lommel SK   B  0-1 2
+OL,8,  5 KAA Gent     - Royal AntwerB  3-0 1
+OL,9,  6 KV Mechelen  - Zulte WaregeB  2-1 1
+OL,10,B--------------------------------------
+OL,11,  7 Santa Clara  - Estrela     B  4-0 1
+OL,12,  8 Cremonese    - Ascoli      B  1-1 X
+OL,13,  9 V. Entella   - Benevento   B  1-0 1
+OL,14,B--------------------------------------
+OL,15, 10 S~dtirol     - Carrarese   B  0-3 2
+OL,16, 11 Cesena       - Pisa        B  2-0 1
+OL,17, 12 Sampdoria    - Hellas VeronB  2-3 2
+OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,BVoitonjako:G12 oikein 50 000,00 E (1)
+OL,21,G            11 oikein    565,06 E
+OL,22,G            10 oikein     33,61 E
+OL,23,BMinivakio: G7 oikein     178,19 E (28)
+OL,26,@|dPaOk}dPaOk~dPaOkdPaOk
+PN,47804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G      Liiga-Vakio 4 KRS 52     G 4/5
 OL,2,B        TULOKSET 26.12.2026
 OL,3,  1 K{rp{t       - JYP         B  1-5 2
 OL,4,  2 KalPa        - HIFK        B  1-5 2
@@ -82,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@vDQbOk
-PN,47804
-SC,0004
+PN,47805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      NBA-Vakio 11 KRS 52      G 4/4
+OL,1,D]G      NBA-Vakio 11 KRS 52      G 5/5
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 BOS Celtics - MIA Heat   B131-85  1
 OL,4,  2 LA Lakers   - PHI 76ers  B104-126 2
