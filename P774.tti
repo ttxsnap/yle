@@ -3,53 +3,81 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/2
-OL,2,B]D    Fem  G]D   L|rdag 26.12.
+OL,1,B]DYle TeemaG]                    D 1/3
+OL,2,B]D    Fem  G]D   S|ndag 27.12.
 OL,3,R##########^W###########################
-OL,4, 21.20GBio Klassiker: RebeccaG(7)BAC>776
-OL,5, 23.25GLoynesG(7)BAC>776
-OL,6, 23.51GDet b{sta fr}n Sodankyl{G(S)BA
-OL,7,      C>776
-OL,8,K
-OL,9,     B  S|ndag 27.12.B
-OL,10, 07.55GFilm: Muminpappans bravader - En
-OL,11,      Gung Mumins {ventyrG(S)ETBA
-OL,12, 09.10GSn|barnens julsagorG(S)ETBA
-OL,13, 10.07GMumindalenG(S)ETBA
-OL,14, 10.30GLokal-TV LandETBA
-OL,15, 11.00GNRK:s julpartyBA
-OL,16, 12.00GLa Promesa - hemligheternas
-OL,17,      Gherrg}rdG(7)BA
-OL,18, 12.54GLa Promesa - hemligheternas
-OL,19,      Gherrg}rdG(7)BA
-OL,20, 13.46GLa Promesa - hemligheternas
-OL,21,      Gherrg}rdG(7)BA
-OL,22,K
+OL,4, 07.55GFilm: Muminpappans bravader - En
+OL,5,      Gung Mumins {ventyrG(S)ETBA
+OL,6, 09.10GSn|barnens julsagorG(S)ETBA
+OL,7, 10.07GMumindalenG(S)ETBAC>775
+OL,8, 10.30GLokal-TV LandETBAC>775
+OL,9, 11.00GNRK:s julpartyBAC>775
+OL,10, 12.00GLa Promesa - hemligheternas
+OL,11,      Gherrg}rdG(7)BAC>775
+OL,12, 12.54GLa Promesa - hemligheternas
+OL,13,      Gherrg}rdG(7)BAC>775
+OL,14, 13.46GLa Promesa - hemligheternas
+OL,15,      Gherrg}rdG(7)BAC>775
+OL,16, 14.46GLa Promesa - hemligheternas
+OL,17,      Gherrg}rdG(12)BAC>775
+OL,18, 15.46GLa Promesa - hemligheternas
+OL,19,      Gherrg}rdG(7)BAC>775
+OL,20, 16.45GSimo var h{rG(S)BAC>775
+OL,21, 16.50GNy film: UnderdogG(7)BAC>775
+OL,22, 17.25GMed r|tterna i sn|nETBAC>775
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
+OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   S|ndag 27.12.
 OL,3,R##########^W###########################
-OL,4, 14.46GLa Promesa - hemligheternas
-OL,5,      Gherrg}rdG(12)BA
-OL,6, 15.46GLa Promesa - hemligheternas
-OL,7,      Gherrg}rdG(7)BA
-OL,8, 16.45GSimo var h{rG(S)BA
-OL,9, 16.50GNy film: UnderdogG(7)BA
-OL,10, 17.25GMed r|tterna i sn|nETBA
-OL,11, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,12, 18.00GHundra dagar hemmaG(S)ETBA
-OL,13, 18.11GHunden IbG(S)ETBA
-OL,14, 18.24GTidsresan: H{xjaktenG(12)ETBA
-OL,15, 18.50GHem till jul - en julkonsertBA
-OL,16, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,17, 19.39GSportnyttFA
-OL,18, 19.48GSportlivETBA
-OL,19, 20.00GP} sp}retETBA
-OL,20, 21.00GPappahelgerG(12)BA
-OL,21, 21.50GMorden i SandhamnETBA
-OL,22, 23.20GSkyttarnaG(12)ET
+OL,4, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,5, 18.00GHundra dagar hemmaG(S)ETBAC>776
+OL,6, 18.11GHunden IbG(S)ETBAC>776
+OL,7, 18.24GTidsresan: H{xjaktenG(12)ETC>776
+OL,8, 18.50GHem till jul - en julkonsertBA
+OL,9,      C>776
+OL,10, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,11, 19.39GSportnyttFA
+OL,12, 19.48GSportlivETBA
+OL,13, 20.00GP} sp}retETBAC>776
+OL,14, 21.00GPappahelgerG(12)BAC>776
+OL,15, 21.50GMorden i SandhamnETBAC>776
+OL,16, 23.20GSkyttarnaG(12)ETC>776
+OL,17,K
+OL,18,     B  M}ndag 28.12.B
+OL,19, 08.03GFr}ga doktornET
+OL,20, 08.48GJulledigt i KorvatunturiETBA
+OL,21, 09.13GMumindalenG(S)ET
+OL,22, 09.35GInte till saluET
 OL,23,B]D    NyheterD700
+PN,77403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 3/3
+OL,2,B]D    Fem  G]D   M}ndag 28.12.
+OL,3,R##########^W###########################
+OL,4, 10.04GHem till jul - en julkonsertBA
+OL,5, 10.44GNy}r i det kungliga koppark|ket
+OL,6, 11.13GMopoverkstadenETBA
+OL,7, 11.22GDiagnoserG(7)ETBA
+OL,8, 12.00GMellanrumG(S)BA
+OL,9, 12.30GNy Film: F|rd{rva inte festen med
+OL,10,      Gprat om d|denG(12)BA
+OL,11, 13.10GChristmas in the distanceG(S)BA
+OL,12, 13.42GLevande arkiv: "Julh{sten"BA
+OL,13, 14.00GMakari - Sicilianska
+OL,14,      GmordmysterierG(12)BA
+OL,15, 15.00GLa Promesa - hemligheternas
+OL,16,      Gherrg}rdG(7)FA
+OL,17, 16.00GJulkonsert med Eva Weel SkramBA
+OL,18, 16.45GRSO f|revisar: 100 |nskefilmerBA
+OL,19, 16.55GLilla Tv}anFA
+OL,20, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,21, 18.00GHundra dagar hemmaG(S)ETBA
+OL,22, 18.12GTidsresan: H{xjaktenG(7)ET
+OL,23,B]D    NyheterD700
+OL,26,@uDDHqp

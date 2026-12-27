@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,27700
-SC,0000
+PN,27701
+SC,0001
 PS,8140
-OL,1,B]DNBA-KORIPALLO         D]G26.12.  1/1
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G26.12.G 1/2
 OL,2,K
 OL,3, Washington   - Portland    B   123-113
 OL,4,B(36-22, 28-34, 31-28, 28-29)
 OL,5,K
-OL,6, Atlanta      - Charlotte   F    68-67
-OL,7,F(37-36, 29-26, 2-5)
+OL,6, Atlanta      - Charlotte   B   107-111
+OL,7,B(37-36, 29-26, 23-30, 18-19)
 OL,8,K
-OL,9, Utah         - Indiana         G00.00
-OL,10,K
-OL,11, Brooklyn     - New Orleans     G01.00
-OL,12,K
-OL,13, Orlando      - Toronto         G02.00
+OL,9, Utah         - Indiana     B   114-118
+OL,10,B(17-27, 32-34, 34-36, 31-21)
+OL,11,K
+OL,12, Brooklyn     - New Orleans B   113-110
+OL,13,B(28-27, 29-28, 24-22, 32-33)
 OL,14,K
-OL,15, Dallas       - Phoenix         G03.00
+OL,15, Orlando      - Toronto     B    94-84
+OL,16,B(25-22, 18-31, 28-13, 23-18)
+OL,17,K
+OL,18, Dallas       - Phoenix     B   117-109
+OL,19,B(29-29, 23-26, 32-34, 33-20)
+OL,20,K
+OL,21, Chicago      - Detroit     B   106-115
+OL,22,B(30-36, 28-27, 25-28, 23-24)
+OL,23,K
+PN,27702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G27.12.G 2/2
+OL,2,K
+OL,3, LA Clippers  - Memphis     F    10-19
+OL,4,F(10-19)
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17, Chicago      - Detroit         G03.00
+OL,17,K
 OL,18,K
-OL,19, LA Clippers  - Memphis         G05.30
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

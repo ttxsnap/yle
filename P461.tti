@@ -111,34 +111,7 @@ PN,46105
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G           USA:N RAVIT         G 5/12
-OL,2,K
-OL,3,B    NO VOITTAJA      AIKA  2. 3.
-OL,4,  1.  5 Cornichiwa   G       6  2
-OL,5,  2.  7 Richeztoo    G       1  6
-OL,6,  3.  8 Cathedral SunG      10  4
-OL,7,  4.  8 Pitkin       G       5  6
-OL,8,  5.  6 Social TriumpG       1  7
-OL,9,  6.  6 Alibi        G       5  7
-OL,10,  7. 10 Java Buzz    G       8  4
-OL,11, B8.  7 Gran Oriente*B       2  6
-OL,12, B9.  5 Emerging MarkB       1  4
-OL,13,B10.
-OL,14,B11.
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20, B8. G2,41 F1 3     B10.
-OL,21, B9. G3,37 F-       B11.
-OL,22,K
-OL,23,BT4: 7-5G4,30 e
-PN,46106
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 6/12
+OL,1,D]G        VINCENNESIN RAVIT      G 5/12
 OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,3, 1.  4 Larpent CelesGm       1  3 451,80
 OL,4, 2. 10 Neptune De Je G       4  9   9,20
@@ -161,11 +134,11 @@ OL,20,  3. G8,20 F-       G8.G15,90 F-
 OL,21,  4. G3,80 F-       G9. G4,60 F-
 OL,22,  5. G3,50 F-
 OL,23,K
-PN,46107
-SC,0007
+PN,46106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 7/12
+OL,1,D]G        VINCENNESIN RAVIT      G 6/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.
 OL,4, 1.  4 LARPENT CELESGm12,5   1  3
@@ -188,11 +161,11 @@ OL,20, B4.     G F-        B6.     G F10
 OL,21, B5.     G F-        B7.     G F-
 OL,22,K
 OL,23,BT4: 12-16-9-5G183,30 e
-PN,46108
-SC,0008
+PN,46107
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         CHANTILLYN RAVIT      G 8/12
+OL,1,D]G         CHANTILLYN RAVIT      G 7/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  7 Hombre VerticaG       6  3      -
@@ -215,11 +188,11 @@ OL,20,  2. G6,50 F-       G6. G4,20 F3 4
 OL,21,  3. G5,80 F5       G7. G6,50 F-
 OL,22,  4. G4,80 F-       G8.G14,80 F-
 OL,23,K
-PN,46109
-SC,0009
+PN,46108
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         GRAIGNESIN RAVIT      G 9/12
+OL,1,D]G         GRAIGNESIN RAVIT      G 8/12
 OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,3, 1.  6 Montana De Th G16,5  12 11  31,30
 OL,4, 2.  5 Majeste De Zi G17,1  10  7  34,70
@@ -242,11 +215,11 @@ OL,20,  2.G10,10 F12      G6. G4,20 F1 2
 OL,21,  3.G10,80 F9 13    G7. G7,10 F-
 OL,22,  4.G10,50 F-       G8. G3,20 F-
 OL,23,K
-PN,46110
-SC,0010
+PN,46109
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G               RAVIT           G10/12
+OL,1,D]G               RAVIT           G 9/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  1 Innozenz*     G10,8   4  3      -
@@ -269,11 +242,11 @@ OL,20,  1. G1,90 F2 5     G4. G2,80 F-
 OL,21,  2. G6,00 F2 7     G5. G9,90 F-
 OL,22,  3. G3,50 F7       G6. G2,50 F-
 OL,23,K
-PN,46111
-SC,0011
+PN,46110
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G               RAVIT           G11/12
+OL,1,D]G               RAVIT           G10/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.Gklo 19.44
@@ -296,11 +269,11 @@ OL,20,  1.                G4. G8,40 F9
 OL,21,  2. G5,60 F-       G5. G4,70 F-
 OL,22,  3. G3,10 F-
 OL,23,K
-PN,46112
-SC,0012
+PN,46111
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G       BJERKEN TOTO65-RAVIT    G12/12
+OL,1,D]G       BJERKEN TOTO65-RAVIT    G11/12
 OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
 OL,3,    1  3 Newton B.R.*G    a  8  4   4,21
 OL,4,                         CTroikka 247,00
@@ -324,3 +297,30 @@ OL,21,B4. G8,46 F4
 OL,22,FT65:F6:G113624,50 eF5:G363,70 e
 OL,23,BT4: 7-6-2-6G499,30 e
 OL,26,@odEKo|
+PN,46112
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G           USA:N RAVIT         G12/12
+OL,2,K
+OL,3,B    NO VOITTAJA      AIKA  2. 3.
+OL,4,  1.  5 Cornichiwa   G       6  2
+OL,5,  2.  7 Richeztoo    G       1  6
+OL,6,  3.  8 Cathedral SunG      10  4
+OL,7,  4.  8 Pitkin       G       5  6
+OL,8,  5.  6 Social TriumpG       1  7
+OL,9,  6.  6 Alibi        G       5  7
+OL,10,  7. 10 Java Buzz    G       8  4
+OL,11, B8.  7 Gran Oriente*B       2  6
+OL,12, B9.  5 Emerging MarkB       1  4
+OL,13,B10.  1 Lush Lips    B       2  5
+OL,14,B11.  7 Viva Miss VivB       5 10
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
+OL,19,K
+OL,20, B8. G2,41 F1 3     B10. G2,59 F7 10
+OL,21, B9. G3,37 F-       B11.G15,51 F1
+OL,22,K
+OL,23,BT4: 7-5-1-7G85,50 e

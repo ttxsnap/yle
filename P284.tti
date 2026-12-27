@@ -6,19 +6,19 @@ CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D26.12.D 1/3
 OL,2,K
 OL,3, Montreal       - Ottawa       B ja 2-3
-OL,4,FRoque         49FMcQuigge      17
-OL,5,                 B(Savolainen)
+OL,4,FLjungblom     45FMcQuigge      17
+OL,5,FRoque         49B(Savolainen)
 OL,6,                 FMcQuigge      44
 OL,7,                 ELeslie        60
 OL,8,K
-OL,9, Hamilton       - Toronto        G02.00
-OL,10,K
-OL,11, Las Vegas      - Boston         G02.00
-OL,12,K
+OL,9, Hamilton       - Toronto      B vl 2-3
+OL,10,FBiederman      1FSpooner        1
+OL,11,FM~ller        44FHjalmarsson    8
+OL,12,B(Laitinen)      ESimms         65
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,14, Las Vegas      - Boston       B vl 2-1
+OL,15,FCooper        29FWinn          45
+OL,16,EEden          65B(Tapani)
 OL,17,K
 OL,18,K
 OL,19,K
@@ -34,12 +34,12 @@ OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
-OL,5,BBoston        6  3  1  0  2  12-14   11
-OL,6,BToronto       5  2  1  1  1  21-13    9
+OL,5,BBoston        7  3  1  1  2  13-16   12
+OL,6,BToronto       6  2  2  1  1  24-15   11
 OL,7,BOttawa        7  0  4  1  2  17-18    9
 OL,8,BMontreal      5  2  0  1  2  12-11    7
 OL,9,GNew York      4  2  0  0  2   9-8     6
-OL,10,GHamilton      4  0  1  1  2   7-16    3
+OL,10,GHamilton      5  0  1  2  2   9-19    4
 OL,11,K
 OL,12,K
 OL,13,BL[NSI (30 OTTELUA)
@@ -47,9 +47,9 @@ OL,14,K
 OL,15,BSeattle       5  4  0  0  1  21-6    12
 OL,16,BMinnesota     5  3  0  0  2  12-11    9
 OL,17,BDetroit       4  2  0  2  0  12-12    8
-OL,18,BVancouver     5  2  0  0  3   7-8     6
-OL,19,GSan Jose      6  1  0  2  3  11-21    5
-OL,20,GLas Vegas     4  1  1  0  2   8-11    5
+OL,18,BLas Vegas     5  1  2  0  2  10-12    7
+OL,19,GVancouver     5  2  0  0  3   7-8     6
+OL,20,GSan Jose      6  1  0  2  3  11-21    5
 OL,21,K
 OL,22,K
 OL,23,K
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D      D 3/3
 OL,2,K
 OL,3,B27.12.
-OL,4, Hamilton      - Toronto       F02.00
-OL,5, Las Vegas     - Boston        F02.00
-OL,6, San Jose      - New York      F23.00
-OL,7,K
-OL,8,B28.12.
-OL,9, Seattle       - Minnesota     F02.00
-OL,10,K
-OL,11,B29.12.
-OL,12, Detroit       - Toronto       F02.00
-OL,13,K
-OL,14,B30.12.
-OL,15, Montreal      - Hamilton      F02.00
-OL,16, Las Vegas     - New York      F05.00
-OL,17,K
-OL,18,B31.12.
-OL,19, San Jose      - Boston        F05.00
-OL,20,K
-OL,21,B01.01.
-OL,22, Seattle       - New York      F00.00
-OL,23, Minnesota     - Hamilton      F03.00
+OL,4, San Jose      - New York      F23.00
+OL,5,K
+OL,6,B28.12.
+OL,7, Seattle       - Minnesota     F02.00
+OL,8,K
+OL,9,B29.12.
+OL,10, Detroit       - Toronto       F02.00
+OL,11,K
+OL,12,B30.12.
+OL,13, Montreal      - Hamilton      F02.00
+OL,14, Las Vegas     - New York      F05.00
+OL,15,K
+OL,16,B31.12.
+OL,17, San Jose      - Boston        F05.00
+OL,18,K
+OL,19,B01.01.
+OL,20, Seattle       - New York      F00.00
+OL,21, Minnesota     - Hamilton      F03.00
+OL,22,K
+OL,23,K

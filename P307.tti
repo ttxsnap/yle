@@ -1,23 +1,51 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Lauantai 26.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Sunnuntai 27.12.
 OL,3,W#########^U############################
-OL,4,G19.10GRemppa vai muutto Suomi
-OL,5,G20.05GTulossa: The Voice of Finland
-OL,6,G20.10GMunkkivuori (7)
-OL,7,G21.05GMunkkivuori (12)
-OL,8,G22.00GMunkkivuori (12)
-OL,9,G22.55GMunkkivuori (12)
-OL,10,G23.50GRemppa vai muutto Suomi
-OL,11,G00.50GVaatekaapin vallankumous
-OL,12,G01.50GPetolliset
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,G09.00GHuvila & Huussi
+OL,5,G10.00GHuvila & Huussi
+OL,6,G10.55GTulossa: Pient{ pintaremonttia
+OL,7,G11.00GKoti koiralle UK
+OL,8,G12.00GKoti koiralle UK
+OL,9,G13.05GAmisp{iv{kirjat
+OL,10,G13.30GAmisp{iv{kirjat
+OL,11,G14.00GAmisp{iv{kirjat
+OL,12,G14.30GVaatekaapin vallankumous
+OL,13,G15.25GTulossa: The Voice of Finland
+OL,14,G15.30GKiinteist|veljekset: Kohti
+OL,15,G     Gunelmakotia
+OL,16,G16.25GKiinteist|veljekset: Kohti
+OL,17,G     Gunelmakotia
+OL,18,G17.20GRemppa vai muutto Suomi
+OL,19,G18.20GTulossa: Syke
+OL,20,G18.25GAir (7)
+OL,21,G20.25GTulossa: Pient{ pintaremonttia
+OL,22,G20.30GSofia Bling Bling Dubai
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Sunnuntai 27.12.
+OL,3,W#########^U############################
+OL,4,G20.45GSofia Bling Bling Dubai
+OL,5,G21.05GSofia Bling Bling Dubai
+OL,6,G21.20GSofia Bling Bling Dubai
+OL,7,G21.40GSyke
+OL,8,G22.15GSyke
+OL,9,G22.45GTulossa: Syke
+OL,10,G22.50GKumman kaa (S)
+OL,11,G23.25GKumman kaa (S)
+OL,12,G23.55GKumman kaa (S)
+OL,13,G00.30GRosvopankki (7)
+OL,14,G01.20GRemppa vai muutto Suomi
+OL,15,G02.15GVaatekaapin vallankumous
+OL,16,G03.15GPetolliset
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B22.40 Roy Grace (16)
-OL,3,G       07.00 Karhun maa
-OL,4,G       07.53 Egenlandin matkakohteet
-OL,5,G       08.00 Haakon, Norjan uusi kuning
-OL,6,G TV2  B23.50 Olaus ja amerikkalainen un
-OL,7,G       06.20 Meid{n maamme - V}rt land:
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 27.12.
-OL,10,G TeemaB23.51 Sodankyl{n parhaat (S)
-OL,11,G Fem   07.55 Elokuva: Mumipapan uroty|t
-OL,12,G       09.10 Joulun t{htitarinoita
-OL,13,G       10.07 Muumilaakso (7)
-OL,14,G MTV3 B22.30 Elokuva: Ter{sleidit
-OL,15,G       00.10 Pit{{k| olla huolissaan?
-OL,16,G 4    B22.05 Die Hard 2 - vain kuolleen
-OL,17,G       00.25 Ghostbusters: Afterlife (1
-OL,18,G SUB  B21.00 Elokuva: Titanic
-OL,19,G       00.15 Siskoni on noita
-OL,20,G Jim  B23.15 Burgerimiehet kes{lomalla
-OL,21,G       00.10 Ranuan kummit
-OL,22,G Ava  B23.40 MasterChef Suomi
-OL,23,G       00.35 Murha paratiisissa jouluer
+OL,2,G TV1  B07.00 Karhun maa
+OL,3,G       07.53 Egenlandin matkakohteet
+OL,4,G       08.00 Haakon, Norjan uusi kuning
+OL,5,G       09.30 Rahusen punat{hdet
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land:
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 27.12.
+OL,9,G       06.53 Pikkil{n katras (S)
+OL,10,G TeemaB07.55 Elokuva: Mumipapan uroty|t
+OL,11,G Fem   09.10 Joulun t{htitarinoita
+OL,12,G       10.07 Muumilaakso (7)
+OL,13,G       10.30 Kyl{kanavan valtakunta
+OL,14,G MTV3 B07.05 Muumilaakson tarinoita
+OL,15,G       07.25 Muumilaakson tarinoita
+OL,16,G 4    B06.00 Bing ja yst{v{t
+OL,17,G       06.15 Muumilaakson tarinoita
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.00 Ava, Riko ja Teo
+OL,20,G Jim  B09.00 Suomen huutokauppakeisari
+OL,21,G       09.55 Suomen huutokauppakeisari
+OL,22,G Ava  B03.40 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

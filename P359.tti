@@ -1,17 +1,153 @@
 DE,Yle TV1 HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]AYle Teema & Fem         La 26.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.55 Yle Nyheter TV-nytt 17.55
-OL,5,GViimeisimm{t uutiset, uutisanalyysit ja
-OL,6,Greportaasit ruotsinkieliselt{
-OL,7,Grannikkoseudulta, muualta Suomesta ja
-OL,8,Gmaailmalta.
-OL,9,K
-OL,10,K
+OL,4,BKlo 10.07 MuumilaaksoB(S)
+OL,5,GKausi 2, 1/13. Latua, herra Virkkunen!.
+OL,6,GR|yhke{ talviurheilusankari, Herra
+OL,7,GVirkkunen, hurmaa Niiskuneidin, ja
+OL,8,GMuumipeikon haasteeksi muodostuu
+OL,9,Gvoittaa yst{v{ns{ huomio takaisin.
+OL,10,GMutta kuka lopulta selvi{{ voittajana
+OL,11,Gegojen kaksintaistelussa? (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 10.30 Kyl{kanavan valtakunta
+OL,14,G6/6. Kosteutta, kauhua ja raivoa
+OL,15,GVaasassa. Kriisikokous karkaa k{sist{,
+OL,16,Gkun kaikki k{yv{t H}kanin kimppuun.
+OL,17,GTerveyshuolet ja perhemuistot
+OL,18,Gravistelevat kanavaa. H}kan ja Anders
+OL,19,Gl{htev{t Vaasaan pist{m{{n kaiken
+OL,20,Gs{leiksi.
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 NRK:n joulujuhla
+OL,5,GSilya toimii laulavana juontajana NRK:n
+OL,6,Gjoulukonsertissa, jossa on aivan
+OL,7,Gerityinen ohjelma. Lavalla n{hd{{n Adam
+OL,8,GDouglas, Maria Mena, Kurt Nilsen,
+OL,9,GTshawe, Hkeem, Makeda, Oslo Hit
+OL,10,GEnsemble ja Norjan radion orkesteri.
+OL,11,GTuotanto: NRK, 2017. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 12.00 La Promesa - Salaisuuksien
+OL,14,BkartanoA(7)
+OL,15,GKausi 5, 81/250. Hermokimppu. Curron
+OL,16,Gpinna alkaa olla vaarallisen kire{ll{.
+OL,17,GLorenzo jakelee piikikk{it{
+OL,18,Gel{m{nohjeita. Adrianon ysk{ pahenee ja
+OL,19,GMartinan huolet kasvavat. Manuel ja
+OL,20,GJulieta viihtyv{t yhdess{ yh{ paremmin.
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.54 La Promesa - Salaisuuksien
+OL,5,BkartanoA(7)
+OL,6,GKausi 5,82/250. Tiukka paikka. Curron
+OL,7,Gasiaa tutkiva virkamies ei olisi voinut
+OL,8,Gsaapua huonommalla hetkell{. Ciro
+OL,9,Gmoittii vaimonsa k{yt|st{. Vera kohtaa
+OL,10,Gis{ns{ ihmeen rauhallisesti, ja Carlo
+OL,11,Gjoutuu puun ja kuoren v{liiin.
+OL,12,A---------------------------------------
+OL,13,BKlo 13.46 La Promesa - Salaisuuksien
+OL,14,BkartanoA(7)
+OL,15,GKausi 5, 83/250. Kyselykierros.
+OL,16,GKuningashuoneen edustaja tentaa
+OL,17,Gkartanon koko v{ke{ Curron asiassa.
+OL,18,GMartinalla on n{yt|n paikka. Manuel on
+OL,19,Galkanut ep{ill{ Carrilin herttuan
+OL,20,Gsijoitusneuvoja eik{ aio laajentaa
+OL,21,Gtoimintaa.
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.46 La Promesa - Salaisuuksien
+OL,5,BkartanoA(12)
+OL,6,GKausi 5, 84/250. Satimessa. Carrilin
+OL,7,Gherttua paljastaa korttinsa. Tilanne on
+OL,8,Gpahempi kuin Manuel osasi odottaa.
+OL,9,GLorenzo p{{see vuorostaan {{neen
+OL,10,GSalvatierran edess{. Mit{ on
+OL,11,Godotettavissa? Santos voi kehnosti.
+OL,12,A---------------------------------------
+OL,13,BKlo 15.46 La Promesa - Salaisuuksien
+OL,14,BkartanoA(7)
+OL,15,GKausi 5, 85/250. K{{rmekieli. Lorenzon
+OL,16,Gpalopuhe Curron mustamaalaamiseksi
+OL,17,Gsekoitti pakkaa kunnolla. Kannattiko
+OL,18,GMartinan taistelu? Vera saa kivuliaan
+OL,19,Gmuistutuksen, ett{ pako kotoa oli
+OL,20,Gperusteltu. Vaan ent{p{ nyt?
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.45 Simo k{vi t{{ll{B(S)
+OL,5,GSimo Salminen vierailee maauimalassa ja
+OL,6,Ghauskuuttaa lapsia. Lyhytelokuva on
+OL,7,Gkoostettu viime aikoina l|ytyneest{,
+OL,8,G1990-luvun lopulla kuvatusta
+OL,9,Gmateriaalista. N: Simo Salminen O: PV
+OL,10,GLehtinen (Suomi 2026)
+OL,11,A---------------------------------------
+OL,12,BKlo 16.50 Uusi Kino: UnderdogA(7)ET
+OL,13,GKokeellinen esseemuotoinen dokumentti
+OL,14,Gkoirien ja ihmisten yhteiselosta.
+OL,15,GOhjaus Marjo Levlin (Suomi 2024)
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Qj5$S]AYle Teema & Fem         Su 27.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.25 Juuret lumessa
+OL,5,G2/4. Taimien istutusta. Juhannus
+OL,6,Gl{hestyy, ja esikasvatetut taimet
+OL,7,Gpit{isi saada kiireesti ulos, jotta ne
+OL,8,Gehtiv{t kasvaa keskiy|n auringon
+OL,9,Gvalossa. Linnean pihassa L}kktajokkossa
+OL,10,Gon kuitenkin viel{ lunta.
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +161,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

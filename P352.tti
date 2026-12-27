@@ -1,17 +1,99 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.40 Roy GraceA(12)
-OL,5,GKausi 6, 4/4. Onnenp{iv{. Kuka teki
-OL,6,Gpommi-iskun poliisin kotiin? Mies
-OL,7,Gkuolee kolarissa, jonka takaa paljastuu
-OL,8,Gkieroja juonia. Royn ja Cleon h{{p{iv{
-OL,9,Gkoittaa. Onko rauha viimein laskeutunut
-OL,10,GRoy Gracen el{m{{n?
+OL,4,BKlo 18.15 Er{nk{vij{tET
+OL,5,GKausi 11, 11/12. Janin palviuuni p{{see
+OL,6,Gvihdoin testiin. Katja etsii
+OL,7,Gampumahollia kaurisjahdissa. Aki ja
+OL,8,G[ij{ avaavat meritaimenkauden Norjassa.
+OL,9,GAnna ja Aino pirist{v{t hiljaista
+OL,10,Gpilkkip{iv{{ leikkimielisell{ vedolla.
+OL,11,A---------------------------------------
+OL,12,BKlo 18.45 FokusA(12)ET
+OL,13,G5/6. [l{ anna sen p{{st{ sun p{{n
+OL,14,Gsis{{n. Tove ja Jaana kisaavat j{lleen
+OL,15,Gyhdess{. Johan kutsuu hallituksen
+OL,16,Gkoolle ja Iris yritt{{ selviyty{
+OL,17,Gpaineiden kanssa. Miina p{{tt{{ tuhota
+OL,18,GJaanan.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.14 FokusA(12)ET
+OL,5,G6/6. Ei must oo tohon geimiin, ei ikin{
+OL,6,Gollut. Tove tekee vaikean valinnan.
+OL,7,GMiina saa yll{tt{v{n puhelun. SM-
+OL,8,Gkisoissa Tove ja Carla taistelevat
+OL,9,Golympiapaikasta, ja Miina kohtaa Jaanan
+OL,10,Gsilm{st{ silm{{n.
+OL,11,A---------------------------------------
+OL,12,BKlo 19.45 Erikoisryhm{ Kitzb~helA(12)
+OL,13,GKausi 19, 10/13. UFO-juttu. Maan
+OL,14,Gulkopuolista el{m{{ etsiv{t intoilijat
+OL,15,Gkokoontuvat tutkimaan y|taivasta.
+OL,16,GLent{v{n esineen sijasta aamu paljastaa
+OL,17,Gruumiin. Joukossa on monenlaista
+OL,18,Gtyyppi{, mutta kuka heist{ teki surman?
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.00 Toive-elokuva: Niskavuori
+OL,5,A(12)ET
+OL,6,GNiskavuoren Aarne rakastuu tulisesti
+OL,7,Gnuoreen opettajaan, vaikka vaimo
+OL,8,Godottaa. Elokuva perustuu Hella
+OL,9,GWuolijoen n{ytelmiin. O: Matti Kassila.
+OL,10,GN: Esko Salminen, Satu Silvo, Maija-
+OL,11,GLiisa Marton ja Rauni Luoma. (Suomi
+OL,12,G1984)
+OL,13,A---------------------------------------
+OL,14,BKlo 22.55 LinnamurhatA(12)
+OL,15,G2/6. Testamentti. K{sikirjoituksessa
+OL,16,GAtticus P~nd tutkii Korfulla Chalfontin
+OL,17,Gperhett{. Toisessa aikatasossa Susan
+OL,18,Gsaa selville, ett{ lastenkirjailija
+OL,19,GMiriam Cracen kuolema ei ollutkaan
+OL,20,Gluonnollinen, vaan h{net mahdollisesti
+OL,21,Gmurhattiin.
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.45 Vapautettu vankilastaA(16)
+OL,5,GKausi 1, 7/10. Kuuntele, valehtele ja
+OL,6,Gpid{ suu kiinni. Claus jatkaa rikosten
+OL,7,Gtekemist{, ja Ella my|nt{{
+OL,8,Gvalvontatapaamisten auttavan. Henrik on
+OL,9,Gluopunut ty|nteon ajatuksesta
+OL,10,Gkasaantuvien syytteiden vuoksi.
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +107,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

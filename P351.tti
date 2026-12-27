@@ -1,18 +1,155 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          La 26.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Is{ Brown ja h{nen laumansa
-OL,5,A(7)
-OL,6,GKausi 13, 7/10. Pyh{ puu. Lady Felicia
-OL,7,Gottaa osaa retriittiin, ja tuo mukanaan
-OL,8,Gpappilan v{ke{. Kesken joogatunnin
-OL,9,Gyst{v{ kuolee, eik{ is{ Brown voi olla
-OL,10,Gtutkimatta tapausta kumppaneidensa
-OL,11,Gkanssa. (U)
+OL,4,BKlo 7.00 Karhun maaET
+OL,5,GKarhun maa -dokumenttielokuvassa
+OL,6,Gseurataan karhun el{m{{ it{rajalla,
+OL,7,Gsek{ kolmea perhett{, jotka jakavat
+OL,8,Gsamat salomaat karhun kanssa. Millaista
+OL,9,Gon ihmisen ja Pohjolan mahtavimman
+OL,10,Gpetoel{imen rinnakkaiselo? (Suomi 2026)
+OL,11,A---------------------------------------
+OL,12,BKlo 7.53 Egenlandin matkakohteetET
+OL,13,GEuroopan suurin jalokivigalleria on
+OL,14,GSuomen kuninkaan kruunun koti.
+OL,15,A---------------------------------------
+OL,16,BKlo 8.00 Haakon, Norjan uusi kuningas
+OL,17,GH{n suhtautui vastahakoisesti rooliin,
+OL,18,Gjohon oli syntynyt. Sitten h{n otti
+OL,19,Gkohtalonsa omiin k{siins{ ja kulki
+OL,20,Gteit{, joita yksik{{n kuninkaallinen ei
+OL,21,Gollut aiemmin kulkenut. H{n on Norjan
+OL,22,Guusi kuningas, Haakon VIII.
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.30 Rahusen punat{hdetET
+OL,5,GSuomalaisen puisen Toronto-
+OL,6,Gj{{kiekkomailan kehitystarina 1950-
+OL,7,Gluvun kotiverstaan oivalluksesta ja
+OL,8,Gpuun tuntemuksesta kiekkoilevan
+OL,9,Gmaailman huippumailaksi. O: Esa
+OL,10,GSironen. (2009)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 11.00 Ristinmies ja min{ - Jeesus
+OL,13,BNasaretilaisen tarinaET
+OL,14,G3/3. Jeesus-liike levisi nopeasti
+OL,15,GEurooppaan ja Pohjois-Afrikkaan.
+OL,16,GV{hemm{n tunnettua on sen levi{minen
+OL,17,Gmy|s Aasiaan. Miksi kristinusko levisi
+OL,18,Gja mit{ siit{ seurasi?
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.00 Ruotsin kuningasparin
+OL,5,Bkultah{{haastattelu
+OL,6,GPernilla M}nsson Colt tapasi Ruotsin
+OL,7,Gkuningasparin \|lannissa
+OL,8,Ghenkil|kohtaisen haastattelun merkeiss{
+OL,9,Gennen parin kultah{{juhlia. Tuotanto:
+OL,10,GSVT. (Ruotsi 2026)
+OL,11,A---------------------------------------
+OL,12,BKlo 13.00 Unelmakoti
+OL,13,GKausi 13, 5/11. "Eih{n n{k|ala voi olla
+OL,14,Gs{{st{ kiinni!" Anton ottaa vastaan
+OL,15,Gmelkoisen haasteen toteuttaessaan
+OL,16,Gunelmaa useamman sukupolven
+OL,17,Gyhteisasumisesta perheen
+OL,18,Gmerenrantatontilla Beddingess{.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Akuutti: Me ollaan
+OL,5,Belinsiirtolistalla!A(7)ET
+OL,6,GPienet kaksoset Hertta ja Helin{
+OL,7,Gsairastavat synnynn{ist{ ja
+OL,8,Gperinn|llist{ munuaistautia, jonka
+OL,9,Gainoa parantava hoito on elinsiirto. 5-
+OL,10,Gvuotias Venla Iivonen sai uuden
+OL,11,Gmunuaisen is{lt{{n Tuomolta.
+OL,12,A---------------------------------------
+OL,13,BKlo 14.30 Lintuja (ja ihmisi{)B(S)
+OL,14,GJohanna ja Olafur ovat rakentaneet
+OL,15,GIslannin syrj{iselle vuonolle
+OL,16,Glintuparatiisin tuhansille pesiville
+OL,17,Ghaahkoille. O: Mika Kaurism{ki, Ragnar
+OL,18,GAxelsson, Ingvar H.  ordarson
+OL,19,G(Islanti/Suomi/Puola/Tsekki 2026)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+OL,26,@vDABrwLrgzdJUOvXoy{dKWy
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.55 Viipurin henkiET
+OL,5,GDokumentti viipurilaisen ravintola
+OL,6,GEspil{n tilanteesta v. 2018. Viipuri on
+OL,7,Gkuulunut vuoroin Ruotsiin, Ven{j{{n ja
+OL,8,GSuomeen. Ravintola Espil{ oli kaupungin
+OL,9,Ghuviel{m{n keskus etenkin vapulta
+OL,10,Galkaneena kes{sesonkina. (2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 16.20 Villen keitti| 30 minuutissa
+OL,13,ET
+OL,14,GKausi 1, 5/8. Pekonit poksahtelevat ja
+OL,15,Gkanansyd{met marinoituvat
+OL,16,Gbrasilialaisvieraiden vallatessa Villen
+OL,17,Gkeitti|n. Mariana yst{vineen opettaa
+OL,18,Gmustapapupadan teon ja avaa
+OL,19,Gbrasilialaisen grillauskulttuurin
+OL,20,Gsaloja. (2016)(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Sj5$Q]CTV1:n ohjelmia          Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.10 MurhalaaksoA(7)
+OL,5,GKausi 1, 1/6. Vanha partasuu. Jossain
+OL,6,GWalesissa ylikonstaapeli Janie Mallowan
+OL,7,Gtutkii itsemurhaep{ily{ ja t|rm{{ uhrin
+OL,8,Gnaapurissa asuvaan erakkoon, joka
+OL,9,Grisuparran alla n{ytt{{ varsin tutulta.
+OL,10,GKuka mies oikein on? (U)
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
@@ -25,6 +162,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

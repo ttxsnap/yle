@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30100
-SC,0000
+PN,30101
+SC,0001
 PS,8140
-OL,1,A]         C]                   A   1/1
-OL,2,A]CTV1     C]A    Lauantai 26.12.
+CT,8,T
+OL,1,A]         C]                   A D 1/2
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
 OL,3,Q#########^S############################
-OL,4, 22.40GRoy GraceG(12)BAC>352
-OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,4, 07.00GKarhun maaETBAC>351
+OL,5, 07.53GEgenlandin matkakohteetETBAC>351
+OL,6, 08.00GHaakon, Norjan uusi kuningasBA
+OL,7,      C>351
+OL,8, 09.30GRahusen punat{hdetETC>351
+OL,9, 10.00GJumalanpalvelusETFA
+OL,10, 11.00GRistinmies ja min{ - Jeesus
+OL,11,      GNasaretilaisen tarinaETBAC>351
+OL,12, 12.00GRuotsin kuningasparin
+OL,13,      Gkultah{{haastatteluBAC>351
+OL,14, 13.00GUnelmakotiBAC>351
+OL,15, 14.00GAkuutti: Me ollaan
+OL,16,      Gelinsiirtolistalla!G(7)ETBAC>351
+OL,17, 14.30GLintuja (ja ihmisi{)G(S)BAC>351
+OL,18, 15.55GViipurin henkiETBAC>351
+OL,19, 16.20GVillen keitti| 30 minuutissaETBA
+OL,20,      C>351
+OL,21, 16.50GNovosti YleFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 2/2
+OL,2,A]CTV1     C]A    Sunnuntai 27.12.
+OL,3,Q#########^S############################
+OL,4, 16.55GYle Uutiset viittomakielell{FA
+OL,5, 17.00GYle Uutiset 17.00ETFA
+OL,6, 17.10GMurhalaaksoG(7)BAC>351
+OL,7, 18.00GYle Uutiset 18.00ETFA
+OL,8, 18.10GUrheiluruutuFA
+OL,9, 18.15GEr{nk{vij{tETBAC>352
+OL,10, 18.45GFokusG(12)ETBAC>352
+OL,11, 19.14GFokusG(12)ETBAC>352
+OL,12, 19.45GErikoisryhm{ Kitzb~helG(12)BA
+OL,13,      C>352
+OL,14, 20.29GYle Uutiset 20.30ETFA
+OL,15, 20.45GUrheiluruutuFA
+OL,16, 21.00GToive-elokuva: NiskavuoriG(12)ET
+OL,17,      C>352 &358
+OL,18, 22.55GLinnamurhatG(12)BAC>352
+OL,19, 23.45GVapautettu vankilastaG(16)BAC>352
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315

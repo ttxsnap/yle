@@ -1,20 +1,129 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         La 26.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Meno-Millennium
-OL,5,GSuomen p|yd{ll{tanssittavin radio-
-OL,6,Gohjelma.
-OL,7,A---------------------------------------
-OL,8,BKlo 23.02 Meno-Millennium
-OL,9,GSuomen p|yd{ll{tanssittavin radio-
-OL,10,Gohjelma.
-OL,11,K
-OL,12,K
-OL,13,K
+OL,4,BKlo 08.05 Radio Suomen Viikonloppu
+OL,5,GOlli Aimola
+OL,6,A---------------------------------------
+OL,7,BKlo 08.10 Juha Laaksosen luontoretki
+OL,8,GMiten Suomen kanikannat saivat alkunsa?
+OL,9,A---------------------------------------
+OL,10,BKlo 08.22 Radio Suomen Viikonloppu
+OL,11,GOlli Aimola
+OL,12,A---------------------------------------
+OL,13,BKlo 08.30 Minna Pyyk|n maailma
+OL,14,GLuontodokumentaristi Kimmo Ohtonheimon
+OL,15,Gmatka karhujen ja metsojen maahan
+OL,16,A---------------------------------------
+OL,17,BKlo 08.55 Radio Suomen Viikonloppu
+OL,18,GOlli Aimola
+OL,19,A---------------------------------------
+OL,20,BKlo 09.08 Iskelm{radio
+OL,21,GToimittajana on Jenna B}geberg.
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.03 Pekka Laineen Ihmemaa
+OL,5,GPekka Laineen Ihmemaassa musiikki ei
+OL,6,Gole pieni {mp{ri, jossa on v{h{n vett{
+OL,7,Gpolskuteltavaksi. Musiikki on meri,
+OL,8,Gjossa utelias voi purjehtia ilman
+OL,9,Grajoja.
+OL,10,A---------------------------------------
+OL,11,BKlo 11.02 Sillanp{{n sunnuntai
+OL,12,GHelmi{ ja klassikoita viikon
+OL,13,Grennoimpaan hetkeen. Toimittajana JP
+OL,14,GSillanp{{.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.07 Kansanradio:
+OL,5,BVessapaperihuijaus!
+OL,6,GKuuntelijoiden juttupaikka tosikoille
+OL,7,Gja veitikoille. Toimittajana Lasse
+OL,8,GOlkinuora. Ihmisvastaaja paikalla
+OL,9,Gsunnuntaisin klo 12.30 - 15.30
+OL,10,Gnumerossa 0800 154 64. WhatsApp: 044 55
+OL,11,G154 64 ({{ni- ja tekstiviestit).
+OL,12,GLis{tietoja:Fyle.fi/kansanradioG
+OL,13,A---------------------------------------
+OL,14,BKlo 12.55 Radio Suomen Viikonloppu
+OL,15,GMarkus Turunen
+OL,16,A---------------------------------------
+OL,17,BKlo 13.02 Radio Suomen Viikonloppu
+OL,18,GMarkus Turunen
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.02 Radio Suomen Viikonloppu:
+OL,5,BKysy s{{st{
+OL,6,GMeteorologi vastaa
+OL,7,Gkuuntelijakysymykseen, juontajana on
+OL,8,GMarkus Turunen. Mik{ s{{ss{ tai
+OL,9,Gs{{tiedotuksissa ihmetytt{{? L{het{ oma
+OL,10,Gkysymyksesi Kysy s{{st{ -lomakkeella,
+OL,11,Gjoka l|ytyy Radio Suomen sivulta
+OL,12,Fyle.fi/radiosuomiG
+OL,13,A---------------------------------------
+OL,14,BKlo 15.02 Radio Suomen Viikonloppu
+OL,15,GMarkus Turunen
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.15 Sunnuntaivieras
+OL,5,GLegendaarinen Meris{{ t{ytt{{ 100
+OL,6,Gvuotta. Miten sit{ entisaikaan tehtiin?
+OL,7,GMarkus Turusen Sunnuntaivieraana Radio
+OL,8,GSuomen pitk{aikainen toimittaja Jommi
+OL,9,G\unap, joka purjehti suurimmalle osalle
+OL,10,Grannikkoasemista.
+OL,11,A---------------------------------------
+OL,12,BKlo 15.37 Radio Suomen Viikonloppu
+OL,13,GMarkus Turunen
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +134,57 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.10 Radio Suomen Viikonloppu
+OL,5,GVuodenvaihde tuo muutoksia s{hk|autojen
+OL,6,Glatausasemiin.
+OL,7,GEU-asetus vaatii uusilta latausasemilta
+OL,8,Gkansainv{lisen standardin t{ytt{mist{.
+OL,9,GK{yt{nn|ss{ t{m{ tarkoittaa halvempien
+OL,10,Glatausasemien katoamista kaupoista ja
+OL,11,Gsiirtym{{ kohti {lykk{it{,
+OL,12,Gkaksisuuntaiseen lataukseen kykenevi{
+OL,13,Glaitteita. Olli Aimola keskusteli
+OL,14,Gasiasta Nordic Plug Oy:n
+OL,15,Gtoimitusjohtaja Taneli Ikosen kanssa.
+OL,16,GJuontajana Markus Turunen.
+OL,17,A---------------------------------------
+OL,18,BKlo 18.02 Olli Haapakangas -
+OL,19,BTekstink{sittelij{
+OL,20,GMusiikkiohjelma sanoitusten yst{ville.
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.05 Kissankehto - Susanna
+OL,5,BVainiola
+OL,6,GEnnen kuin p{{stet{{n irti vanhasta ja
+OL,7,Gsiirryt{{n uuteen, kuunnellaan t{n{
+OL,8,Gvuonna Kissankehdossakin viihtyneit{
+OL,9,Gihmisten tekemi{ levyj{.
+OL,10,A---------------------------------------
+OL,11,BKlo 20.03 Radio Suomen Viikonloppu
+OL,12,GAnna Ker{nen
+OL,13,A---------------------------------------
+OL,14,BKlo 21.07 Radio Suomen Ilta
+OL,15,GAnna Ker{nen
+OL,16,A---------------------------------------
+OL,17,BKlo 22.05 Valoon p{in
+OL,18,GKiireet|n ja lempe{ musiikkihetki
+OL,19,Gviikonloppuun. Juontajana on Markus
+OL,20,GTurunen.
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342

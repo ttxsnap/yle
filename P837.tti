@@ -3,7 +3,7 @@ PN,83701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/3
+OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/4
 OL,2,Q]SZ        5jW 7kV 7!R 7!W j5
 OL,3,R  #dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#
 OL,4,T]QZ  6#S uzW 7iV k7U f3R k7Q }~S 6iW f3
@@ -30,7 +30,7 @@ PN,83702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,ZW              $           $    "G 2/3
+OL,1,ZW              $           $    "G 2/4
 OL,2,ZW   "            `      0          "
 OL,3,ZW        (                   `
 OL,4,ZW                 0    YS    `0p0p0
@@ -57,7 +57,7 @@ PN,83703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,K                                 G 3/3
+OL,1,K                                 G 3/4
 OL,2,G Q`||0     05     `||0     05
 OL,3,G Q~o4   py!     ~o4   py!
 OL,4,GW>sssss;4n$Q/~5    W>sssss;4n$Q/~5
@@ -80,3 +80,30 @@ OL,20,GR`u Q]T%5%  \R`u Q]T%5%  \
 OL,21,GR.//o///$Q] T5   \R.//o///$Q] T5   \
 OL,22,G   Q5    ] T5   \   Q5    ] T5   \
 OL,23,E25                        GCeeGee Toons
+PN,83704
+SC,0004
+PS,8240
+CT,8,T
+OL,1,R?|, )fy.7*8{9;v8f8!`$ ,fy/7?9{92oG 4/4
+OL,2,R!!) (+" !""* ^%+U|Rq, 8+* !!"*"  !*")"*
+OL,3,^U]Phyj(l7|kjoj:eh4H?'!
+OL,4,^U]Pjj*/u/z547~uzH'
+OL,5,^W]Pk7cgkg;gi6H\W 0 0  U x
+OL,6,^S]P5j{jjb1};H}~\  HW"0(0" Ux~/
+OL,7,^Q]PzuzzzuwyH\ HW(0 Ux# #'
+OL,8,^Q]P'`0+'`0+H\HW Uh!j   j!
+OL,9,^Q]P|  ?/|H\H _W*U%n=p,~
+OL,10,^Q]P?!x xt"H\H  U ~p 0``%
+OL,11,^Q]P'`~  H\HU _W*U>'W+0
+OL,12,^Q]P ###t"!xH\HW     ) +0
+OL,13,R   4xQHZ(   0                    RI   x
+OL,14,R6 5?!S H          WZ $        YRI   "
+OL,15,R 5s#QZH  * "Y $j5"pp       Z(YRI  zh
+OL,16,R5}-$ Q H   x< .|:/h"#o}Z! IYR   0h` pk
+OL,17,R}7#10QZH!Y~7W&Q*Wt Qh} #%hpI R   +~j(do
+OL,18,R?#;x9Q H  +!t+|}<W!(/Q%x$ `I R   #+~n0+
+OL,19,R=g+3dQZH  !Y"!W$Q(!W`0"QZ   (YRI0 ,.z"n
+OL,20,Rjxa$p,                     YR`z4u``,o)t
+OL,21,Reum# ^QZH!    W(          IYR ,?/~j"<on
+OL,22,Rg3d)        QZH         ( IYR " 'q?t}/
+OL,23,R)2QZH!E26                      RI`& Amx

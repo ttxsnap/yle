@@ -4,27 +4,27 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 1         G 1/6
-OL,2,FKertoimet 23.56, vaihto 38 E
+OL,2,FKertoimet 05.46, vaihto 41 E
 OL,3,BM{kiviikko miehet, kokonaiskilpailu Osa
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Lindvi  2 Embach  3 Nikaid  11.55
-OL,7,G 2. 1 Lindvi  3 Nikaid  2 Embach  16.04
-OL,8,G 3. 1 Lindvi  2 Embach  6 Tschof  18.05
-OL,9,F 4. 1 Lindvi  3 Nikaid  6 Tschof  18.05
-OL,10,G 5. 1 Lindvi 16 Muu 2. 16 Muu 3.  24.06
-OL,11,G 6. 1 Lindvi 16 Muu 2.  2 Embach  24.06
-OL,12,G 7. 1 Lindvi  2 Embach 16 Muu 3.  24.06
-OL,13,F 8. 1 Lindvi  6 Tschof  2 Embach  24.06
-OL,14,G 9. 1 Lindvi  6 Tschof  3 Nikaid  24.06
-OL,15,G10. 1 Lindvi 16 Muu 2.  3 Nikaid  28.88
-OL,16,G11. 1 Lindvi 16 Muu 2.  6 Tschof  28.88
-OL,17,F12. 1 Lindvi  3 Nikaid 16 Muu 3.  28.88
-OL,18,G13. 1 Lindvi  6 Tschof 16 Muu 3.  28.88
-OL,19,G14. 2 Embach  1 Lindvi  3 Nikaid  28.88
-OL,20,G15. 1 Lindvi  4 Kobaya  6 Tschof  48.13
-OL,21,F16. 1 Lindvi  2 Embach  8 Tomasi  57.75
-OL,22,G17. 1 Lindvi  2 Embach  9 Ortner  57.75
+OL,6,G 1. 1 Lindvi  2 Embach  3 Nikaid  11.61
+OL,7,G 2. 1 Lindvi  3 Nikaid  2 Embach  17.41
+OL,8,G 3. 1 Lindvi  2 Embach  6 Tschof  19.59
+OL,9,F 4. 1 Lindvi  3 Nikaid  6 Tschof  19.59
+OL,10,G 5. 1 Lindvi 16 Muu 2. 16 Muu 3.  26.12
+OL,11,G 6. 1 Lindvi 16 Muu 2.  2 Embach  26.12
+OL,12,G 7. 1 Lindvi  2 Embach 16 Muu 3.  26.12
+OL,13,F 8. 1 Lindvi  6 Tschof  2 Embach  26.12
+OL,14,G 9. 1 Lindvi  6 Tschof  3 Nikaid  26.12
+OL,15,G10. 1 Lindvi 16 Muu 2.  3 Nikaid  31.34
+OL,16,G11. 1 Lindvi 16 Muu 2.  6 Tschof  31.34
+OL,17,F12. 1 Lindvi  3 Nikaid 16 Muu 3.  31.34
+OL,18,G13. 1 Lindvi  6 Tschof 16 Muu 3.  31.34
+OL,19,G14. 2 Embach  1 Lindvi  3 Nikaid  31.34
+OL,20,G15. 1 Lindvi  2 Embach  8 Tomasi  44.77
+OL,21,F16. 1 Lindvi  4 Kobaya  3 Nikaid  52.23
+OL,22,G17. 1 Lindvi  4 Kobaya  5 Hoerl   52.23
 OL,23,BPeliaika p{{ttyy ti 29.12. klo 17.30
 OL,26,@jDN\Ok
 PN,48502
@@ -33,33 +33,33 @@ PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 1         G 2/6
 OL,2,K
-OL,3,G18. 3 Nikaid  2 Embach  8 Tomasi  57.75
-OL,4,G19. 3 Nikaid  2 Embach  9 Ortner  57.75
-OL,5,F20. 1 Lindvi  3 Nikaid  5 Hoerl   72.19
-OL,6,G21. 1 Lindvi  4 Kobaya  3 Nikaid  72.19
-OL,7,G22. 1 Lindvi  4 Kobaya  5 Hoerl   72.19
-OL,8,G23.16 Muu vo 16 Muu 2. 16 Muu 3.  72.19
-OL,9,F24. 5 Hoerl   1 Lindvi 11 Lanise  72.19
-OL,10,G25. 5 Hoerl   1 Lindvi 16 Muu 3.  72.19
-OL,11,G26. 1 Lindvi 12 Deschw  5 Hoerl  144.38
-OL,12,G27. 1 Lindvi 16 Muu 2. 11 Lanise 144.38
-OL,13,F28. 1 Lindvi  2 Embach  4 Kobaya 144.38
-OL,14,G29. 1 Lindvi  2 Embach  5 Hoerl  144.38
-OL,15,G30. 1 Lindvi  3 Nikaid 11 Lanise 144.38
-OL,16,G31. 1 Lindvi  3 Nikaid  4 Kobaya 144.38
-OL,17,F32. 1 Lindvi  4 Kobaya  2 Embach 144.38
-OL,18,G33. 1 Lindvi  5 Hoerl  12 Deschw 144.38
-OL,19,G34. 1 Lindvi  7 Prevc  11 Lanise 144.38
-OL,20,G35. 1 Lindvi  7 Prevc  16 Muu 3. 144.38
-OL,21,F36. 1 Lindvi  7 Prevc   2 Embach 144.38
-OL,22,G37.11 Lanise 16 Muu 2. 16 Muu 3. 144.38
-OL,23,G38.11 Lanise 16 Muu 2.  7 Prevc  144.38
+OL,3,G18. 1 Lindvi  4 Kobaya  6 Tschof  52.23
+OL,4,G19. 1 Lindvi  2 Embach  9 Ortner  62.68
+OL,5,F20. 3 Nikaid  2 Embach  8 Tomasi  62.68
+OL,6,G21. 3 Nikaid  2 Embach  9 Ortner  62.68
+OL,7,G22. 1 Lindvi  2 Embach  4 Kobaya  78.35
+OL,8,G23. 1 Lindvi  2 Embach  5 Hoerl   78.35
+OL,9,F24. 1 Lindvi  3 Nikaid  5 Hoerl   78.35
+OL,10,G25. 1 Lindvi  4 Kobaya  2 Embach  78.35
+OL,11,G26.16 Muu vo 16 Muu 2. 16 Muu 3.  78.35
+OL,12,G27. 5 Hoerl   1 Lindvi 11 Lanise  78.35
+OL,13,F28. 5 Hoerl   1 Lindvi 16 Muu 3.  78.35
+OL,14,G29. 1 Lindvi 12 Deschw  5 Hoerl  156.70
+OL,15,G30. 1 Lindvi 16 Muu 2. 11 Lanise 156.70
+OL,16,G31. 1 Lindvi  3 Nikaid 11 Lanise 156.70
+OL,17,F32. 1 Lindvi  3 Nikaid  4 Kobaya 156.70
+OL,18,G33. 1 Lindvi  4 Kobaya  8 Tomasi 156.70
+OL,19,G34. 1 Lindvi  5 Hoerl  12 Deschw 156.70
+OL,20,G35. 1 Lindvi  5 Hoerl   2 Embach 156.70
+OL,21,F36. 1 Lindvi  5 Hoerl   3 Nikaid 156.70
+OL,22,G37. 1 Lindvi  5 Hoerl   4 Kobaya 156.70
+OL,23,G38. 1 Lindvi  5 Hoerl   8 Tomasi 156.70
 PN,48503
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 2         G 3/6
-OL,2,FKertoimet 23.46, vaihto 9,00 E
+OL,2,FKertoimet 05.46, vaihto 9,00 E
 OL,3,BTour de Ski - Miesten kokonaiskilpailu
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -114,27 +114,27 @@ SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 4         G 5/6
-OL,2,FKertoimet 23.56, vaihto 12 E
+OL,2,FKertoimet 05.46, vaihto 25 E
 OL,3,BTour de Ski - Naisten kokonaiskilpailu
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 2 Karlss  3 Weng H  4 Carl V   5.87
-OL,7,G 2. 2 Karlss  1 Svahn   4 Carl V  15.66
-OL,8,G 3. 1 Svahn   2 Karlss  4 Carl V  23.49
-OL,9,F 4. 2 Karlss  3 Weng H  1 Svahn   23.49
-OL,10,G 5. 2 Karlss  3 Weng H  6 Anders  23.49
-OL,11,G 6. 1 Svahn   6 Anders  4 Carl V  46.97
-OL,12,G 7. 1 Svahn   9 Slind   4 Carl V  46.97
-OL,13,F 8. 2 Karlss  1 Svahn   3 Weng H  46.97
-OL,14,G 9. 2 Karlss  1 Svahn   6 Anders  46.97
-OL,15,G10. 2 Karlss  3 Weng H 15 Muu 3.  46.97
-OL,16,G11. 2 Karlss  3 Weng H  9 Slind   46.97
-OL,17,F12. 2 Karlss  4 Carl V  1 Svahn   46.97
-OL,18,G13. 2 Karlss  4 Carl V  3 Weng H  46.97
-OL,19,G14. 2 Karlss  4 Carl V  6 Anders  46.97
-OL,20,G15. 2 Karlss  6 Anders  1 Svahn   46.97
-OL,21,F16. 2 Karlss  6 Anders 15 Muu 3.  46.97
-OL,22,G17. 2 Karlss  6 Anders  3 Weng H  46.97
+OL,6,G 1. 2 Karlss  3 Weng H  4 Carl V  12.03
+OL,7,G 2. 1 Svahn   2 Karlss  4 Carl V  32.08
+OL,8,G 3. 2 Karlss  1 Svahn   4 Carl V  32.08
+OL,9,F 4. 1 Svahn   6 Anders  4 Carl V  48.13
+OL,10,G 5. 2 Karlss  1 Svahn   3 Weng H  48.13
+OL,11,G 6. 2 Karlss  3 Weng H  1 Svahn   48.13
+OL,12,G 7. 2 Karlss  3 Weng H  6 Anders  48.13
+OL,13,F 8. 6 Anders  1 Svahn   3 Weng H  48.13
+OL,14,G 9. 6 Anders  1 Svahn   4 Carl V  48.13
+OL,15,G10. 6 Anders  2 Karlss  1 Svahn   48.13
+OL,16,G11. 6 Anders  2 Karlss  3 Weng H  48.13
+OL,17,F12. 6 Anders  2 Karlss  4 Carl V  48.13
+OL,18,G13. 6 Anders  3 Weng H  1 Svahn   48.13
+OL,19,G14. 6 Anders  3 Weng H  4 Carl V  48.13
+OL,20,G15. 6 Anders  4 Carl V  1 Svahn   48.13
+OL,21,F16. 6 Anders  4 Carl V  3 Weng H  48.13
+OL,22,G17. 1 Svahn  15 Muu 2. 15 Muu 3.  96.25
 OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
 OL,26,@jDN\Ok
 PN,48506
@@ -143,24 +143,24 @@ PS,8140
 CT,8,T
 OL,1,D]G         SUPERTRIPLA 4         G 6/6
 OL,2,K
-OL,3,G18. 2 Karlss  6 Anders  4 Carl V  46.97
-OL,4,G19. 2 Karlss  6 Anders  9 Slind   46.97
-OL,5,F20. 2 Karlss  9 Slind   1 Svahn   46.97
-OL,6,G21. 2 Karlss  9 Slind   4 Carl V  46.97
-OL,7,G22. 3 Weng H  1 Svahn   4 Carl V  46.97
-OL,8,G23. 3 Weng H  1 Svahn   6 Anders  46.97
-OL,9,F24. 3 Weng H  2 Karlss  1 Svahn   46.97
-OL,10,G25. 3 Weng H  2 Karlss  4 Carl V  46.97
-OL,11,G26. 3 Weng H  2 Karlss  6 Anders  46.97
-OL,12,G27. 3 Weng H  4 Carl V  1 Svahn   46.97
-OL,13,F28. 3 Weng H  4 Carl V  6 Anders  46.97
-OL,14,G29. 3 Weng H  7 Fosnae 10 Joensu  46.97
-OL,15,G30. 3 Weng H  7 Fosnae 11 Sannes  46.97
-OL,16,G31. 3 Weng H  7 Fosnae 13 Weng T  46.97
-OL,17,F32. 3 Weng H  7 Fosnae  4 Carl V  46.97
-OL,18,G33. 3 Weng H  7 Fosnae  8 Terent  46.97
-OL,19,G34. 3 Weng H  7 Fosnae  9 Slind   46.97
-OL,20,G35. 6 Anders  1 Svahn   3 Weng H  46.97
-OL,21,F36. 6 Anders  1 Svahn   4 Carl V  46.97
-OL,22,G37. 6 Anders  2 Karlss  1 Svahn   46.97
-OL,23,G38. 6 Anders  2 Karlss  3 Weng H  46.97
+OL,3,G18. 1 Svahn  15 Muu 2.  2 Karlss  96.25
+OL,4,G19. 1 Svahn  15 Muu 2.  3 Weng H  96.25
+OL,5,F20. 1 Svahn  15 Muu 2.  4 Carl V  96.25
+OL,6,G21. 1 Svahn  15 Muu 2.  6 Anders  96.25
+OL,7,G22. 1 Svahn   2 Karlss 15 Muu 3.  96.25
+OL,8,G23. 1 Svahn   2 Karlss  3 Weng H  96.25
+OL,9,F24. 1 Svahn   2 Karlss  6 Anders  96.25
+OL,10,G25. 1 Svahn   3 Weng H 15 Muu 3.  96.25
+OL,11,G26. 1 Svahn   3 Weng H  2 Karlss  96.25
+OL,12,G27. 1 Svahn   3 Weng H  4 Carl V  96.25
+OL,13,F28. 1 Svahn   3 Weng H  6 Anders  96.25
+OL,14,G29. 1 Svahn   4 Carl V 15 Muu 3.  96.25
+OL,15,G30. 1 Svahn   4 Carl V  2 Karlss  96.25
+OL,16,G31. 1 Svahn   4 Carl V  3 Weng H  96.25
+OL,17,F32. 1 Svahn   4 Carl V  6 Anders  96.25
+OL,18,G33. 1 Svahn   6 Anders 15 Muu 3.  96.25
+OL,19,G34. 1 Svahn   6 Anders  2 Karlss  96.25
+OL,20,G35. 1 Svahn   6 Anders  3 Weng H  96.25
+OL,21,F36. 1 Svahn   9 Slind   4 Carl V  96.25
+OL,22,G37. 2 Karlss  1 Svahn   6 Anders  96.25
+OL,23,G38. 2 Karlss  3 Weng H 15 Muu 3.  96.25

@@ -1,30 +1,163 @@
 DE,Yle TV1 HD
-PN,23500
-SC,0000
+PN,23501
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D27.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 1/5
 OL,2,K
-OL,3, Florida        - Tampa Bay      G01.00
-OL,4,K
-OL,5, Nashville      - Detroit        G02.00
-OL,6,K
-OL,7, Carolina       - Pittsburgh     G02.00
-OL,8,K
-OL,9, Buffalo        - New Jersey     G02.00
-OL,10,K
-OL,11, Boston         - NY Islanders   G02.00
-OL,12,K
-OL,13, Montreal       - Toronto        G02.00
+OL,3, Florida        - Tampa Bay    B    4-1
+OL,4,FReinhart      18FCarlson       37
+OL,5,FB Tkachuk     20
+OL,6,B(Barkov)
+OL,7,FVerhaeghe     31
+OL,8,FMarchand      45
+OL,9,K
+OL,10, Nashville      - Detroit      B    3-1
+OL,11,FBourque       50FJohansson     51
+OL,12,FForsberg      52
+OL,13,FColton        58
 OL,14,K
-OL,15, Minnesota      - Winnipeg       G02.00
+OL,15,K
 OL,16,K
-OL,17, Washington     - Columbus       G03.00
+OL,17,K
 OL,18,K
-OL,19, San Jose       - Vegas          G05.00
+OL,19,K
 OL,20,K
-OL,21, Los Angeles    - Utah           G05.00
+OL,21,K
 OL,22,K
-OL,23, Calgary        - Vancouver      G05.00
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+OL,23,K
+PN,23502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 2/5
+OL,2,K
+OL,3, Carolina       - Pittsburgh   B    8-2
+OL,4,FEhlers        17FS|derblom     13
+OL,5,FSvetshnikov   30FMcGroarty     32
+OL,6,B(Aho)           B(Koivunen)
+OL,7,FRobinson      36
+OL,8,FStankoven     47
+OL,9,FMartinook     47
+OL,10,FJarvis        52
+OL,11,FGostisbehere  55
+OL,12,FBlake         58
+OL,13,K
+OL,14, Buffalo        - New Jersey   B    5-1
+OL,15,FThompson      15FGritsyuk      25
+OL,16,FDoan          15
+OL,17,FDoan          42
+OL,18,FMalenstyn     52
+OL,19,FThompson      54
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 3/5
+OL,2,K
+OL,3, Boston         - NY Islanders B    5-2
+OL,4,FZacha          1FHolmstr|m     11
+OL,5,FHagens        13FPelech        56
+OL,6,FZacha         28
+OL,7,FMinten        43
+OL,8,FAspirot       56
+OL,9,K
+OL,10, Montreal       - Toronto      B ja 3-2
+OL,11,BKapanen        8FDuhaime        8
+OL,12,FSuzuki        33FMatthews      58
+OL,13,EBolduc        62
+OL,14,K
+OL,15, Minnesota      - Winnipeg     B    2-3
+OL,16,FHughes        35FGregor         2
+OL,17,FBoldy         39FMercer         3
+OL,18,                 FBarron        55
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 4/5
+OL,2,K
+OL,3, Washington     - Columbus     B    6-4
+OL,4,FTuch           1FSeverson       2
+OL,5,FSandin        26FJohnson        6
+OL,6,FTuch          28FBelluz        11
+OL,7,FTuch          32FJohnson       53
+OL,8,FProtas        34
+OL,9,FSandin        58
+OL,10,K
+OL,11,F05.00 (0-2,x-x,x-x)
+OL,12, San Jose       - Vegas        F    0-2
+OL,13,                 FKarlsson       0
+OL,14,                 FEichel        17
+OL,15,K
+OL,16,F05.00 (1-0,x-x,x-x)
+OL,17, Los Angeles    - Utah         F    1-0
+OL,18,FFiala         19
+OL,19,K
+OL,20,F05.00 (0-0,x-x,x-x)
+OL,21, Calgary        - Vancouver    F    0-0
+OL,22,K
+OL,23, Chicago        - Philadelphia   G22.00
+PN,23505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D28.12.D 5/5
+OL,2,K
+OL,3, St. Louis      - NY Rangers     G00.00
+OL,4,K
+OL,5, Columbus       - Edmonton       G01.00
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23506
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 5/5
+OL,2,K
+OL,3, Chicago        - Philadelphia   G22.00
+OL,4,K
+OL,5, St. Louis      - NY Rangers     G00.00
+OL,6,K
+OL,7, Columbus       - Edmonton       G01.00
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

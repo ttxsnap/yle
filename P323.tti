@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,32300
-SC,0000
+PN,32301
+SC,0001
 PS,8140
-OL,1,G]D          D]                 G   1/1
-OL,2,G]DTV FINLANDD]G   Lauantai 26.12.
+CT,8,T
+OL,1,G]D          D]                 G G 1/2
+OL,2,G]DTV FINLANDD]G   Sunnuntai 27.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 21.45GSvengaava JouluETBA
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,5, 08.30GNimip{iv{onnittelu: 27.12.
+OL,6, 08.32GSalasaaren seikkailijatET
+OL,7, 08.56GTutkapariG(S)ETBA
+OL,8, 11.35GMeid{n maamme - V}rt land:
+OL,9,      GHelsinkiBA
+OL,10, 12.05GRistinmies ja min{ - Jeesus
+OL,11,      GNasaretilaisen tarinaETBA
+OL,12, 13.05GEdelfelt PariisissaETBA
+OL,13, 14.00GAkuutti: Me ollaan
+OL,14,      Gelinsiirtolistalla!G(7)ETBA
+OL,15, 14.30GKarhun maaETBA
+OL,16, 15.25GGroovymeisseli: Groovymeisseli:
+OL,17,      GOikea joulu - The Right Christmas
+OL,18,      ETBA
+OL,19, 16.45GKatri Helena - Viimeinen iltaETBA
+OL,20, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,21, 18.40GPastori ja ruma joulukuusi (S)
+OL,22,      G(S)ETBA
+OL,23,D]G    Lis{tietoja sivullaG326
+PN,32302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]D          D]                 G G 2/2
+OL,2,G]DTV FINLANDD]G   Sunnuntai 27.12.
+OL,3,W###########^T##########################
+OL,4, (CET)
+OL,5, 16.45GKatri Helena - Viimeinen iltaETBA
+OL,6, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,7, 18.40GPastori ja ruma joulukuusi (S)
+OL,8,      G(S)ETBA
+OL,9, 19.25GSimo k{vi t{{ll{G(S)BA
+OL,10, 19.29GYle Uutiset 20.30ETFA
+OL,11, 19.45GUrheiluruutuFA
+OL,12, 20.00GToive-elokuva: NiskavuoriG(12)ET
 OL,13,K
 OL,14,K
 OL,15,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,D]G    Lis{tietoja sivullaG326
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    Lis{tietoja sivullaD326

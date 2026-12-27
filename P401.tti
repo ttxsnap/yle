@@ -3,49 +3,49 @@ PN,40101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/4
-OL,2,D]S$.-b  GIlmatieteen laitos 26.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 1/3
+OL,2,D]S$.-b  GIlmatieteen laitos 27.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 06
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GSuomessa vallitsee huomattavan lauha
-OL,7,Getel{inen ilmavirtaus. Monin paikoin
-OL,8,Gsataa vett{, pohjoisessa my|s v{h{n
-OL,9,Glunta. Tuuli voimistuu aamusta alkaen
-OL,10,Gnavakaksi ja puuskaiseksi koko maassa.
-OL,11,K
-OL,12,GOdotettavissa huomisiltaan asti:
-OL,13,K
-OL,14,FMaan etel{- ja keskiosassa:GPilvist{
-OL,15,Gsek{ utuista ja tihkusadetta, paikoin
-OL,16,Gsumua. Y|ll{ runsaampaa vesisadetta
-OL,17,Galueen pohjoisosassa. Iltap{iv{st{
-OL,18,Galkaen l{nness{ jatkuvampaa
-OL,19,Gvesisadetta. L{mp|tila on +2...+7
-OL,20,Gastetta. Voimistuvaa etel{tuulta, joka
-OL,21,Gon aamusta alkaen navakkaa sek{
-OL,22,Gpuuskaista.
+OL,7,Getel{inen ilmavirtaus.
+OL,8,K
+OL,9,GOdotettavissa huomisaamuun asti:
+OL,10,K
+OL,11,FMaan etel{- ja keskiosassa sek{
+OL,12,FPohjois-Pohjanmaalla ja Kainuussa:
+OL,13,GPilvist{ sek{ utuista ja tihkusadetta,
+OL,14,Gpaikoin sumua. Iltap{iv{ll{ l{nnest{
+OL,15,Galkaen jatkuvampaa vesisadetta, id{ss{
+OL,16,Gja pohjoisessa my|hemmin illalla my|s
+OL,17,Gr{nt{sadetta. Y|ll{ l{nnest{ alkaen
+OL,18,Genimm{kseen poutaa. L{mp|tila on
+OL,19,G+1...+7 astetta, y|ll{ -1...+4 astetta.
+OL,20,GKohtalaista tai navakkaa sek{
+OL,21,Gpuuskaista etel{npuoleista tuulta,
+OL,22,Gy|ll{ tuuli heikkenee.
 OL,23,K
 PN,40102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/4
-OL,2,D]S$.-b  GIlmatieteen laitos 26.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 2/3
+OL,2,D]S$.-b  GIlmatieteen laitos 27.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 06
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FPohjois-Pohjanmaalla ja Kainuussa:
-OL,7,GPilvist{ ja utuista, y|n kuluessa
-OL,8,Glounaasta alkaen runsaampaa vesi- ja
-OL,9,Glumisadetta. Aamusta alkaen yleisesti
-OL,10,Gtihkusadetta. L{mp|tila on aluksi -
-OL,11,G2...+2 astetta, mutta kohoaa aamulla ja
-OL,12,Gon p{iv{ll{ +2...+6 astetta. V{hitellen
-OL,13,Gvoimistuvaa etel{tuulta, joka on
-OL,14,Gp{iv{ll{ navakkaa sek{ puuskaista.
-OL,15,K
-OL,16,K
+OL,6,FLapissa:GPilvist{ ja yleisesti lumi-
+OL,7,Gtai r{nt{sadetta, joka p{iv{ll{ muuttuu
+OL,8,GEtel{- ja paikoin Keski-Lapissa
+OL,9,Gvesisateeksi. Y|ll{ l{nnest{ alkaen
+OL,10,Gpoutaa ja pilvipeite rakoilee, Pohjois-
+OL,11,GLapissa kuitenkin lumikuuroja.
+OL,12,GL{mp|tila kohoaa ja on p{iv{ll{ Etel{-
+OL,13,GLapissa +2...+5 astetta, muualla -
+OL,14,G2...+3 astetta. Y|ll{ +1...-4 astetta.
+OL,15,GKohtalaista tai navakkaa sek{
+OL,16,Gpuuskaista etel{npuoleista tuulta.
 OL,17,K
 OL,18,K
 OL,19,K
@@ -57,53 +57,26 @@ PN,40103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/4
-OL,2,D]S$.-b  GIlmatieteen laitos 26.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
+OL,1, S `"rr(  G                       G 3/3
+OL,2,D]S$.-b  GIlmatieteen laitos 27.12.
+OL,3,D]Wx||}0 GS{{tiedotus klo 06
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FLapissa:GVerrattain pilvist{, paikoin
-OL,7,Gsumua sek{ v{h{n lumisadetta. Pohjois-
-OL,8,GLapissa vaihtelevaa pilvisyytt{. Y|ll{
-OL,9,GEtel{-Lapista alkaen runsaampaa lumi-
-OL,10,Gtai r{nt{sadetta, joka levi{{
-OL,11,Gpohjoisemmaksi p{iv{ll{ ja muuttuu
-OL,12,GEtel{-Lapissa vesisateeksi. L{mp|tila
-OL,13,Gon aluksi 0 ja -5 asteen v{lill{,
-OL,14,GPohjois-Lapissa paikoin -10 astetta.
-OL,15,GL{mp|tila alkaa kohota aamulla ja on
-OL,16,Gp{iv{ll{ Etel{-Lapissa +2...+5 astetta,
-OL,17,Gmuualla -2...+3 astetta. Heikkoa tai
-OL,18,Gkohtalaista etel{n ja id{n v{list{
-OL,19,Gtuulta. P{iv{ll{ voimistuvaa ja
-OL,20,Gpuuskaista etel{npuoleista tuulta.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,40104
-SC,0004
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 4/4
-OL,2,D]S$.-b  GIlmatieteen laitos 26.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 22
-OL,4,WW +/o//!
-OL,5,K
-OL,6,GPohjois-Savon, Pohjois-Karjalan,
-OL,7,GPohjois-Pohjanmaan ja Kainuun
-OL,8,Gmaakunnissa sek{ Etel{-Lapissa
-OL,9,Gjalkak{yt{v{t ovat y|st{ alkaen
-OL,10,Geritt{in liukkaita, koska niill{ olevan
-OL,11,Gj{{n p{{ll{ on vett{.
-OL,12,K
-OL,13,FTuulivaroitus maa-alueille:GVarsinais-
-OL,14,GSuomen maakunnassa lounaistuuli on
-OL,15,Gpaikoin voimakasta aamusta alkaen,
-OL,16,Gtuulen nopeus puuskissa 20 m/s.
-OL,17,K
-OL,18,CLiikennes{{ p{{teill{ l{hivuorokauden
-OL,19,Caikana:GAjokeli muuttuu huonoksi
-OL,20,Gkeskiy|st{ alkaen maan pohjoisosassa
-OL,21,Glumi- tai r{nt{sateen ja s{{n
-OL,22,Glauhtumisen vuoksi.
+OL,6,FPohjois-Savon, Pohjois-Karjalan,
+OL,7,FPohjois-Pohjanmaan ja Kainuun
+OL,8,Fmaakunnissa sek{ Etel{-Lapissa
+OL,9,Fjalkak{yt{v{t ovat y|st{ alkaen
+OL,10,Feritt{in liukkaita, koska niill{ olevan
+OL,11,Fj{{n p{{ll{ on vett{. Tuulivaroitus
+OL,12,Fmaa-alueille:GVarsinais-Suomen
+OL,13,Gmaakunnassa lounaistuuli on paikoin
+OL,14,Gvoimakasta aamusta alkaen, tuulen
+OL,15,Gnopeus puuskissa 20 m/s.
+OL,16,K
+OL,17,CLiikennes{{ p{{teill{ l{hivuorokauden
+OL,18,Caikana:GAjokeli on huono Lapin
+OL,19,Gmaakunnassa sek{ seuraavissa Pohjois-
+OL,20,GPohjanmaan kunnissa: Pudasj{rvi,
+OL,21,GTaivalkoski ja Kuusamo lumi- tai
+OL,22,Gr{nt{sateen ja s{{n lauhtumisen vuoksi.
 OL,23,K

@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Lauantai 26.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Sunnuntai 27.12.
 OL,3,R#########^W############################
-OL,4,G20.55GTulossa: Poliisit 24/7
-OL,5,G21.00GGhostbusters: Afterlife (12)
-OL,6,G23.10GTulossa: The Voice of Finland
-OL,7,G23.15GBurgerimiehet kes{lomalla
-OL,8,G00.10GRanuan kummit
-OL,9,G00.40GRanuan kummit
-OL,10,G01.10GRanuan kummit
-OL,11,G01.40GAkkaa p{{lle
-OL,12,G02.25GAkkaa p{{lle
-OL,13,K
-OL,14,K
+OL,4,G09.00GSuomen huutokauppakeisari
+OL,5,G09.55GSuomen huutokauppakeisari
+OL,6,G10.50GIS esitt{{: Sain sen videolle
+OL,7,G10.55GTulossa: Pient{ pintaremonttia
+OL,8,G11.00GAlaskan j{{lentokentt{
+OL,9,G12.00GAlaskan j{{lentokentt{
+OL,10,G13.00GKapen keitti|kaappaus
+OL,11,G13.50GMatka
+OL,12,G14.20GKapen keitti|kaappaus
+OL,13,G15.15GKuppilat kuntoon, Gordon Ramsay!
+OL,14,G16.05GKuppilat kuntoon, Gordon Ramsay!
+OL,15,G17.00GSami Kieksi - Digihuijaukset
+OL,16,G17.50GAustralian rajalla
+OL,17,G18.15GPanttilainaamo
+OL,18,G19.05GTulossa: Pelkokerroin - Kauhujen
+OL,19,G     GKartano
+OL,20,G19.10GSuomen huutokauppakeisari
+OL,21,G20.00GNFL LIVE: Pittsburgh Steelers -
+OL,22,G     GCarolina Panthers
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Sunnuntai 27.12.
+OL,3,R#########^W############################
+OL,4,G19.05GTulossa: Pelkokerroin - Kauhujen
+OL,5,G     GKartano
+OL,6,G19.10GSuomen huutokauppakeisari
+OL,7,G20.00GNFL LIVE: Pittsburgh Steelers -
+OL,8,G     GCarolina Panthers
+OL,9,G23.30GRanuan kummit
+OL,10,G23.55GRanuan kummit
+OL,11,G00.25GRanuan kummit
+OL,12,G00.50GAkkaa p{{lle
+OL,13,G01.35GAkkaa p{{lle
+OL,14,G02.25GAkkaa p{{lle
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300
