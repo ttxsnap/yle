@@ -3,49 +3,22 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/3
+OL,1, S `"rr(  G                       G 1/5
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 06
+OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GI Finland r}der en betydlig mild sydlig
+OL,6,GI Finland r}der en mycket mild sydlig
 OL,7,Gluftstr|m.
 OL,8,K
-OL,9,FUtsikterna till i morgon bitti:G
+OL,9,K
 OL,10,K
-OL,11,FI landets s|dra och mellersta delar
-OL,12,Fsamt i Norra \sterbotten och
-OL,13,FKajanaland:G
-OL,14,GMulet samt disigt och duggregn, lokalt
-OL,15,Gdimma. P} eftermiddagen v{sterifr}n
-OL,16,Gmera ih}llande regn, i |ster och norr
-OL,17,Gsenare i kv{ll ocks} sn|blandat regn. I
-OL,18,Gnatt v{sterifr}n mest uppeh}ll.
-OL,19,GTemperaturen {r +1...+7 grader, i natt
-OL,20,G-1...+4 grader. M}ttlig eller frisk
-OL,21,Gsamt byig vind omkring syd, i natt
-OL,22,Gavtagande.
-OL,23,K
-PN,76102
-SC,0002
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 2/3
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 06
-OL,4,WW +/o//!
-OL,5,K
-OL,6,FI Lappland:G
-OL,7,GMulet och allm{nt sn|fall eller
-OL,8,Gsn|blandat regn, som blir p} dagen regn
-OL,9,Gi s|dra och lokalt mellersta Lappland.
-OL,10,GI natt v{sterifr}n uppeh}ll och
-OL,11,Gmolnigheten spricker upp, men i norra
-OL,12,GLappland sn|byar. Temperaturen stiger
-OL,13,Goch {r p} dagen i s|dra Lappland
-OL,14,G+2...+5 grader, p} annat h}ll -2...+3
-OL,15,Ggrader. I natt +1...-4 grader. M}ttlig
-OL,16,Geller frisk samt byig vind omkring syd.
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -53,30 +26,111 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+PN,76102
+SC,0002
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 2/5
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 12
+OL,4,WW +/o//!
+OL,5,K
+OL,6,FUtsikterna fram till i morgon
+OL,7,Feftermiddag:G
+OL,8,K
+OL,9,FI landets s|dra och mellersta delar
+OL,10,Fsamt i Norra \sterbotten och
+OL,11,FKajanaland:G
+OL,12,GMulet och disigt samt duggregn, lokalt
+OL,13,Gdimma. V{sterifr}n mer ih}llande regn,
+OL,14,Gi |ster och norr fr}n och med i kv{ll
+OL,15,Gocks} sn|blandat regn. Senare i natt
+OL,16,Gv{sterifr}n mest uppeh}ll, men i morgon
+OL,17,Gp} dagen }ter tidvis regn, i norr {ven
+OL,18,Gbl|tsn|. Temperaturen {r i dag 0...+7
+OL,19,Ggrader, i morgon n}got l{gre, speciellt
+OL,20,Gi nordost {ven minusgrader. M}ttlig
+OL,21,Geller frisk och byig vind omkring syd,
+OL,22,Gi morgon avtagande.
+OL,23,K
 PN,76103
 SC,0003
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 3/3
+OL,1, S `"rr(  G                       G 3/5
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 06
+OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landskapen Norra Savolax, Norra
-OL,7,FKarelen, Norra \sterbotten och
-OL,8,FKajanaland och i s|dra Lappland {r
-OL,9,Ftrottoarerna fr}n och med natten mycket
-OL,10,Fhala p} grund av ett tunt lager vatten
-OL,11,Fovanp} isiga ytor. Vindvarning f|r
-OL,12,Flandomr}den:G
-OL,13,GI landskapet Egentliga Finland {r den
-OL,14,Gsydv{stliga vinden lokalt kraftig fr}n
-OL,15,Goch med morgonen, i vindbyarna 20 m/s.
-OL,16,K
-OL,17,CTrafikv{dret:G
-OL,18,GV{glaget {r d}ligt i landskapet
-OL,19,GLappland och i f|ljande kommuner i
-OL,20,GNorra \sterbotten: Pudasj{rvi,
-OL,21,GTaivalkoski och Kuusamo p.g.a. sn|fall
-OL,22,Geller sn|blandat regn och stigande
-OL,23,Gtemperatur.
+OL,6,FI Lappland:G
+OL,7,GMulet och allm{nt sn|fall eller
+OL,8,Gsn|blandat regn som under dagen |verg}r
+OL,9,Gi regn i s|dra och lokalt {ven i
+OL,10,Gmellersta Lappland. I natt v{sterifr}n
+OL,11,Guppeh}ll och uppsprickande molnt{cke,
+OL,12,Gmen i norra Lappland sn|byar.
+OL,13,GTemperaturen stiger och {r p} dagen i
+OL,14,Gs|dra Lappland +2...+5 grader, p} annat
+OL,15,Gh}ll-2...+3 grader. I nordv{st
+OL,16,Gminusgrader hela tiden. I morgon
+OL,17,G+1...-4 grader, mildast i s|der.
+OL,18,GM}ttlig eller frisk och byig vind
+OL,19,Gomkring syd, i morgon .
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,76104
+SC,0004
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 4/5
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 12
+OL,4,WW +/o//!
+OL,5,K
+OL,6,GI landskapen Norra Savolax, Norra
+OL,7,GKarelen, Norra \sterbotten och
+OL,8,GKajanaland och i s|dra Lappland {r
+OL,9,Gtrottoarerna fr}n och med natten mycket
+OL,10,Ghala p} grund av ett tunt lager vatten
+OL,11,Govanp} isiga ytor.
+OL,12,K
+OL,13,FVindvarning f|r landomr}den:G
+OL,14,GI landskapen Egentliga Finland, Nyland
+OL,15,Goch Egentliga Tavastland {r den
+OL,16,Gsydv{stliga vinden kraftig, i
+OL,17,Gvindbyarna 20 m/s.
+OL,18,K
+OL,19,GI norra Lappland {r den v{stlig till
+OL,20,Gsydv{stliga vinden kraftig fr}n och med
+OL,21,Gnatten, i vindbyarna 20 m/s.
+OL,22,K
+OL,23,K
+PN,76105
+SC,0005
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 5/5
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 12
+OL,4,WW +/o//!
+OL,5,K
+OL,6,CTrafikv{dret:G
+OL,7,GV{glaget {r d}ligt i landskapet
+OL,8,GLappland och i f|ljande kommuner i
+OL,9,GNorra \sterbotten: Pudasj{rvi,
+OL,10,GTaivalkoski och Kuusamo p.g.a. sn|fall
+OL,11,Geller sn|blandat regn och stigande
+OL,12,Gtemperatur.
+OL,13,K
+OL,14,GV{glaget blir d}ligt p} natten och
+OL,15,Gmorgonen i landskapet Lappland p.g.a.
+OL,16,Gsn|fall eller sn|blandat regn.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

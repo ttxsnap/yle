@@ -3,51 +3,51 @@ PN,46301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 1/4
-OL,3,F6.l{ht| T75-1      F7.l{ht| T75-2
-OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2120 m     Tasoitusajo 2620 m
-OL,6, G1 Hello Darkness   G1 Tatu
-OL,7, G2 Gaudy Artist     G2 Comistus
-OL,8, G3 Duo De La Vie    G3 Fiileri
-OL,9, G4 Smoked Gekko     G4 Villan Hurmuri
-OL,10, G5 No Rush          G5 Likan Lupaus
-OL,11, G6 Lapland Hermes   G6 Fili
-OL,12, G7 Sisu Sun         G7 Costner
-OL,13, G8 Jacko Daniel's   G8 Onon Nopsavauhti
-OL,14, G9 Golden Gift      G9 Cirilla    F2640
-OL,15,G10 Questioner      G10 Franselmi
-OL,16,G11 Haga's Eager    A11 Hujake
-OL,17,G12 Golden Cash     G12 Villivisa
-OL,18,                    G13 Ronald Tumppi
-OL,19,                    G14 Pate Pollea
-OL,20,                    G15 Verdals TorF2660
-OL,21,                    G16 Taraori
+OL,1,D]MGL{ht|listat \rebro (50)  27.12G 1/4
+OL,3,F5.l{ht| T75-1      F6.l{ht| T75-2
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2100 m
+OL,6, G1 Gracie Rice*     G1 Express Cash*
+OL,7, G2 Name That Boko*  G2 King of Trotter*
+OL,8, G3 Timotejs NattMar G3 Sparky's Dream*
+OL,9, G4 Pagani*          G4 Frazze*
+OL,10, A5 Uranium Tile*    G5 Michigan Bro*
+OL,11, G6 Innkeeper*       G6 Rio Alta Wine*
+OL,12, G7 Inoubliable Effe G7 Notorious Zon*
+OL,13, G8 Miss Gallagher*  G8 Ready Trophy*
+OL,14, G9 Ninja de Castell G9 Punchboard*
+OL,15,G10 Fama VictorF2160G10 S.G.Edison*
+OL,16,G11 Surpriced Tooma*G11 Gaudi Laksmy*
+OL,17,G12 Nuria du Campus*G12 Bases Loaded*
+OL,18,A13 Coraline*
+OL,19,G14 Jolene Zet*
+OL,20,G15 Valnes Queen*
+OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 2/4
-OL,3,F8.l{ht| T75-3      F9.l{ht| T75-4
+OL,1,D]MGL{ht|listat \rebro (50)  27.12G 2/4
+OL,3,F7.l{ht| T75-3      F8.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2120 m     Ryhm{ajo 2120 m
-OL,6, G1 The Greek Sox    G1 Wiliam Way
-OL,7, G2 Stoneisle Unique G2 Kiikku's Gagnant
-OL,8, G3 Shackhills Grace G3 East Ward
-OL,9, G4 Revenge Vici     G4 Whodouthinkuare
-OL,10, G5 Killer Journey   G5 Time for Me to F
-OL,11, G6 King of Dreams   G6 V{sterbo Gute
-OL,12, G7 Eleni            A7 Evert Knows
-OL,13, G8 Solvato Jr       G8 Damon Hill Treb
-OL,14, G9 Nyras Yoder      G9 Jeppas Winston
-OL,15,G10 Crossfire HappenG10 Mountain Wolveri
-OL,16,G11 Enrico Combo    G11 Empere's Battle
-OL,17,G12 Onassis Fortis  G12 Yuvarajah
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5, Tasoitusajo 2140 m  Ryhm{ajo 1609 m
+OL,6, G1 Heartless Way*   G1 Yagger Kemp*
+OL,7, G2 Stella Cadente D G2 Zally Bris*
+OL,8, G3 Storma*          G3 Il Padre*
+OL,9, G4 Classy Mayday N. G4 Nemesis*
+OL,10, G5 Hackels Lumiere* G5 Sol|ns Ivar*
+OL,11, G6 Cortina*         G6 Alan Jackson*
+OL,12, G7 Licorice SiF2160 G7 Flair Kronos*
+OL,13, G8 Global Enforceme A8 Fiction Queen*
+OL,14, G9 Prince Harry*    G9 Frans Avant*
+OL,15,G10 High Flyer V.S.*G10 M.T.Televinken*
+OL,16,G11 Berghs{ker W.F.*G11 Vassa Re*
+OL,17,G12 R.K.Augusta*    A12 Mademoiselle*
+OL,18,G13 Klang Shadow*
+OL,19,G14 Shenanigans*
+OL,20,G15 Carlos Diamant*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,22 +55,22 @@ PN,46303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 3/4
-OL,3,F10.l{ht| T75-5     F11.l{ht| T75-6
+OL,1,D]MGL{ht|listat \rebro (50)  27.12G 3/4
+OL,3,F9.l{ht| T75-5      F10.l{ht| T75-6
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2120 m     Ryhm{ajo 2120 m
-OL,6, G1 Stunning Spark   G1 Iveneverheardofy
-OL,7, G2 Laurila's Johnny G2 In Shiny Star
-OL,8, G3 Aurora Blu       G3 Like My Diamond
-OL,9, G4 Stonecapes Yam   G4 V.G. Over Speed
-OL,10, G5 Midsummer Sun*   G5 Oligarch
-OL,11, G6 Hollywood Wania  G6 Whirlwind
-OL,12, G7 Miss Vanjie*     G7 Pinball Wizard
-OL,13, G8 Borups Diamant   G8 Yes Ma'am
-OL,14, G9 Princess Of Pana G9 Precise Pulsion
-OL,15,G10 Heartbreaker    G10 Macarena Sisu*
-OL,16,G11 Stone Pockets ExG11 Maleficent River
-OL,17,G12 Lady Nenya Sisu G12 BWT Hopi
+OL,5, Ryhm{ajo 2609 m     Ryhm{ajo 2100 m
+OL,6, G1 Yellowstone Doc* G1 Osken*
+OL,7, G2 Carpaccio*       G2 Casbah*
+OL,8, G3 Gocciadoro C.G.* G3 Sandsj|ns Canton
+OL,9, G4 Timotejs Gamble* G4 Deeply Express*
+OL,10, G5 Xanthis Lewis*   G5 Star Brigadoon*
+OL,11, G6 Maverick K.W.*   G6 Ehlert*
+OL,12, G7 Fibonacci Font*  G7 Illusion of Joy*
+OL,13, G8 Express Gene*    G8 Zehir*
+OL,14, G9 Prevail'em*      G9 Sven the Forestm
+OL,15,G10 Lancelot*       G10 Bys Yubraj*
+OL,16,G11 Fazimo TroT*    G11 Justcantgetenoug
+OL,17,G12 Assar Wibb*     G12 Rocky Brodde*
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,22 +81,22 @@ PN,46304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Vermo (01)   26.12G 4/4
-OL,3,F12.l{ht| T75-7
+OL,1,D]MGL{ht|listat \rebro (50)  27.12G 4/4
+OL,3,F11.l{ht| T75-7
 OL,4, L{mminveriset
-OL,5, Tasoitusajo 4120 m
-OL,6, A1 Max di Quattro
-OL,7, G2 Malone
-OL,8, G3 Grande No Less
-OL,9, G4 Brutal Match
-OL,10, G5 Odin Orden
-OL,11, G6 Gianluca   F4140
-OL,12, G7 Mr Reddington
-OL,13, G8 Bitcoind' AF4160
-OL,14, G9 Goeland d'Haufor
-OL,15,G10 Dundee As
-OL,16,G11 Shackhills Twist
-OL,17,G12 Bolt Kronos
+OL,5, Ryhm{ajo 1609 m
+OL,6, G1 Naledi B.*
+OL,7, G2 Tarte Tatin*
+OL,8, G3 Henessi Butja*
+OL,9, G4 Norah W.Boko*
+OL,10, G5 Luck is for Lose
+OL,11, G6 Sunshine Tooma*
+OL,12, G7 Lady Adore*
+OL,13, G8 Habibii*
+OL,14, G9 Dancing Lane*
+OL,15,G10 A View to a Kill
+OL,16,G11 Gioia Wind*
+OL,17,G12 Global Girlpower
 OL,18,K
 OL,19,K
 OL,20,K

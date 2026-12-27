@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G20 DEN Bronc - BUF Bills   20-24 146,66
@@ -24,56 +24,56 @@ OL,18,G17 Kouvot - Lahti Basket   92-72 925,84
 OL,19,G 9 Hull - Liverpool          1-1   9,76
 OL,20,G18 Tshek.U20 - Norja U20     8-3  60,79
 OL,21,G10 Newcast.U - Manches.C     1-2   8,11
-OL,22,K
-OL,23,K
+OL,22,G11 Ruots.U20 - Suomi U20     2-5  46,74
+OL,23,G19 UTA Jazz - IND Pacers 114-118 647,95
 PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
 OL,2,K
-OL,3,CMONIVETO
-OL,4,G 6 LA Lakers - PHI 76ers 104-126
-OL,5,G   MIN Twolv - OKC Thund 107-114
-OL,6,B Ei osumia, jakosumma jaetaan my|hemmin
-OL,7,K
-OL,8,G 7 Aston Villa - Leeds U     2-0
-OL,9,G   Tottenham - Bournemou     1-0
-OL,10,G   Fulham - Brighton         0-4
-OL,11,G   1. voittoluokka             5 881,50
-OL,12,K
-OL,13,G 8 K{rp{t - JYP              1-5
-OL,14,G   KalPa - HIFK              1-5
-OL,15,G   Jokerit - HPK             3-0
-OL,16,G   TPS - [ss{t               4-4
-OL,17,G   2. voittoluokka            60 393,67
-OL,18,K
-OL,19,G 9 Hull - Liverpool          1-1
-OL,20,G   Newcast.U - Manches.C     1-2
-OL,21,G   Stand.Lieg - Union SG     0-3
-OL,22,G   1. voittoluokka               962,05
+OL,3,CTULOSVETO
+OL,4,G20 Florida - Tampa Bay       4-1  17,62
+OL,5,G21 Kanad.U20 - Sveit.U20     7-3  51,96
+OL,6,G22 Carolina - Pittsburgh     8-2  73,69
+OL,7,G23 USA U20 - Saksa U20       6-3  34,57
+OL,8,G24 San Jose - Vegas          3-3  11,67
+OL,9,K
+OL,10,CMONIVETO
+OL,11,G 6 LA Lakers - PHI 76ers 104-126
+OL,12,G   MIN Twolv - OKC Thund 107-114
+OL,13,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,14,K
+OL,15,G 7 Aston Villa - Leeds U     2-0
+OL,16,G   Tottenham - Bournemou     1-0
+OL,17,G   Fulham - Brighton         0-4
+OL,18,G   1. voittoluokka             5 881,50
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
 OL,2,K
-OL,3,CVeikkaus.fi:st{ voit hakea pelien
-OL,4,Ctulokset helposti ja nopeasti.
-OL,5,K
-OL,6,CP[IV[N TRIO
-OL,7,G 7 Puoliaika/lopputulos
-OL,8,G   A: Hull - Liverpool
-OL,9,G   B: Kilmarnock - Rangers
-OL,10,G   C: Newcastle U - Manchester C
-OL,11,G   A: 8 2/X                       93.53
-OL,12,G   B: 9 2/2
-OL,13,G   C: 9 2/2
-OL,14,G   Poissa: -
-OL,15,K
-OL,16,K
-OL,17,K
+OL,3,CMONIVETO
+OL,4,G 8 K{rp{t - JYP              1-5
+OL,5,G   KalPa - HIFK              1-5
+OL,6,G   Jokerit - HPK             3-0
+OL,7,G   TPS - [ss{t               4-4
+OL,8,G   2. voittoluokka            60 393,67
+OL,9,K
+OL,10,G 9 Hull - Liverpool          1-1
+OL,11,G   Newcast.U - Manches.C     1-2
+OL,12,G   Stand.Lieg - Union SG     0-3
+OL,13,G   1. voittoluokka               962,05
+OL,14,K
+OL,15,G10 Ruots.U20 - Suomi U20     2-5
+OL,16,G   Kanad.U20 - Sveit.U20     7-3
+OL,17,G   1. voittoluokka             2 901,76
 OL,18,K
 OL,19,K
 OL,20,K
@@ -84,26 +84,107 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
+OL,2,K
+OL,3,CVeikkaus.fi:st{ voit hakea pelien
+OL,4,Ctulokset helposti ja nopeasti.
+OL,5,K
+OL,6,CP[IV[N PARI
+OL,7,G 1 Ruotsi U20 - Suomi U20
+OL,8,G   A: Lopputulos
+OL,9,G   B: Suomen avausmaalintekij{
+OL,10,G   A: 16 2-5                     119.03
+OL,11,G   B: 3 Oliver Suvanto
+OL,12,G   Poissa: 9, 10
+OL,13,K
+OL,14,CP[IV[N TRIO
+OL,15,G 3 Otteluiden maalim{{r{t
+OL,16,G   A: Tshekki U20 - Norja U20
+OL,17,G   B: Ruotsi U20 - Suomi U20
+OL,18,G   C: Kanada U20 - Sveitsi U20
+OL,19,G   A: 11 11 maalia              1595.57
+OL,20,G   B: 7 7 maalia
+OL,21,G   C: 10 10 maalia
+OL,22,G   Poissa: -
+OL,23,K
+PN,48805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 2 Puoliaika/lopputulos
-OL,5,G   A: Tottenham - Bournemouth
-OL,6,G   B: Ipswich T - Brentford
-OL,7,G   C: Fulham - Brighton
-OL,8,G   A: 1 1/1                      100.43
-OL,9,G   B: 5 X/X
+OL,4,G 4 Otteluiden maalim{{r{t
+OL,5,G   A: San Jose - Vegas
+OL,6,G   B: Los Angeles - Utah
+OL,7,G   C: Calgary - Vancouver
+OL,8,G   A: 6 6 maalia                 443.78
+OL,9,G   B: 4 4 maalia
+OL,10,G   C: 3 3 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 6 Otteluiden maalim{{r{t
+OL,14,G   A: Tshekki U20 - Norja U20
+OL,15,G   B: Ruotsi U20 - Suomi U20
+OL,16,G   C: Kanada U20 - Sveitsi U20
+OL,17,G   A: 11 11 maalia
+OL,18,G   B: 7 7 maalia
+OL,19,G   C: 10 10 maalia
+OL,20,G   Poissa: -
+OL,21,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,22,K
+OL,23,K
+PN,48806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 7 Puoliaika/lopputulos
+OL,5,G   A: Hull - Liverpool
+OL,6,G   B: Kilmarnock - Rangers
+OL,7,G   C: Newcastle U - Manchester C
+OL,8,G   A: 8 2/X                       93.53
+OL,9,G   B: 9 2/2
 OL,10,G   C: 9 2/2
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,G 5 Otteluiden maalim{{r{t
-OL,14,G   A: KalPa - HIFK
-OL,15,G   B: Jokerit - HPK
-OL,16,G   C: Jukurit - SaiPa
-OL,17,G   A: 6 6 maalia                1668.59
-OL,18,G   B: 3 3 maalia
-OL,19,G   C: 9 9 maalia
+OL,13,G 2 Puoliaika/lopputulos
+OL,14,G   A: Tottenham - Bournemouth
+OL,15,G   B: Ipswich T - Brentford
+OL,16,G   C: Fulham - Brighton
+OL,17,G   A: 1 1/1                      100.43
+OL,18,G   B: 5 X/X
+OL,19,G   C: 9 2/2
 OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 5 Otteluiden maalim{{r{t
+OL,5,G   A: KalPa - HIFK
+OL,6,G   B: Jokerit - HPK
+OL,7,G   C: Jukurit - SaiPa
+OL,8,G   A: 6 6 maalia                1668.59
+OL,9,G   B: 3 3 maalia
+OL,10,G   C: 9 9 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

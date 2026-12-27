@@ -3,7 +3,35 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           LAUANTAI   G 1/5
+OL,1,D]GSatakunta           SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BSatakunnan joululiikentess{ kuoli yksi
+OL,4,B- kaikkiaan Lounais-Suomen poliisilla
+OL,5,Bl{hes 1 100 teht{v{{
+OL,6,GHenkil|auton kuljettaja kuoli
+OL,7,GNakkilassa sattuneessa onnettomuudessa.
+OL,8,GJoulun aikana poliisia ovat
+OL,9,Gty|llist{neet kotih{lytykset ja
+OL,10,Gl{hisuhdev{kivalta.
+OL,11,FSatakunnassa henkil|auton kuljettaja
+OL,12,Fkuoli liikenneonnettomuudessa
+OL,13,FNakkilassa valtatie 2:lla. Onnettomuus
+OL,14,Ftapahtui lauantaina puolen p{iv{n
+OL,15,Faikaan.
+OL,16,GHenkil|auto ajautui vastaantulevien
+OL,17,Gkaistalle ja osui ajoneuvoyhdistelm{n
+OL,18,Gkeulaan. Valtatie 2 oli kokonaan
+OL,19,Gliikenteelt{ suljettuna noin 9 tunnin
+OL,20,Gajan ajoneuvoyhdistelm{n nostosta
+OL,21,Gjohtuen.
+OL,22,K
+OL,23,K
+OL,26,@ld@AOh
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           LAUANTAI   G 2/5
 OL,2,K
 OL,3,BYksi ihminen kuoli
 OL,4,Bliikenneonnettomuudessa Nakkilassa
@@ -26,11 +54,11 @@ OL,20,Gosui ajoneuvoyhdistelm{n keulaan.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 2/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BTuhannella asukkaalla Huittisissa joulu
 OL,4,Bon nyt erilainen: vett{ pit{{ sek{
@@ -53,11 +81,11 @@ OL,20,FN{ytteist{ on l|ydetty koliformisia
 OL,21,Fbakteereja, eik{ vett{ voi juoda tai
 OL,22,Fk{ytt{{ ruoanlaitossa.
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 3/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BSatasairaalan p{ivystys on ruuhkautunut
 OL,4,GHyvinvointialue toivoo, ett{
@@ -81,11 +109,11 @@ OL,21,Follut tyyppi{ A.
 OL,22,K
 OL,23,K
 OL,26,@sd@AOh
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           KESKIVIIKKOG 4/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BLupa heltisi Mets{hallitukselta: S{pin
 OL,4,Bsaaren viimeiset muflonit voidaan
@@ -108,30 +136,3 @@ OL,20,Gpuheenjohtaja Pasi Salminen arvioi
 OL,21,Gjoulukuun alussa, ett{ saaren muflonit
 OL,22,Govat joutuneet ilveksen saalistamiksi,
 OL,23,Gvaikkei siit{ tarkkaa n{ytt|{ olekaan.
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           TIISTAI    G 5/5
-OL,2,K
-OL,3,BTVK: Turvallisuuspuutteet S{kyl{n
-OL,4,Bkuolemaan johtaneen kanalaturman takana
-OL,5,GKananmunien tuotantolaitoksessa
-OL,6,Gvaaralliset ty|tavat olivat
-OL,7,Gvakiintuneet osaksi arkea, osoittaa
-OL,8,GTapaturmavakuutuskeskuksen tutkinta.
-OL,9,GTy|ntekij{ kuoli jouduttuaan
-OL,10,Gpuristuksiin.
-OL,11,FKanalaty|ntekij{ kuoli j{{ty{{n
-OL,12,Fpuristuksiin ty|paikallaan S{kyl{ss{
-OL,13,Fsijaitsevassa kanalassa kev{{ll{ 2026.
-OL,14,GTy|ntekij{ oli j{{nyt lantakuljettimen
-OL,15,Gohjausrullan ja hihnan v{liin, selvi{{
-OL,16,GTapaturmavakuutuskeskuksen tutkinnasta.
-OL,17,FH{n oli ty|skennellyt koneen l{hell{
-OL,18,Fsen ollessa k{ynniss{. Ty|ntekij{
-OL,19,Fl|ydettiin vasta usean tunnin j{lkeen.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

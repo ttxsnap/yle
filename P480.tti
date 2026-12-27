@@ -3,251 +3,335 @@ PN,48001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 6  Salibandy    G 1/9
-OL,2,FKertoimet 05.45,   vaihto          21 E
-OL,3,BClassic     - TPS
+OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/12
+OL,2,FKertoimet 11.45,   vaihto          94 E
+OL,3,BK-Espoo     - Tappara
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 6- 1   8,08  6- 6   8,08  4- 8  16,17
-OL,6,G 2- 0  16,17               4- 9  16,17
-OL,7,G 4- 1  16,17               5- 8  16,17
-OL,8,F 5- 2  16,17               5- 9  16,17
-OL,9,G 5- 3  16,17               6- 7  16,17
-OL,10,G 7- 2  16,17               6-10  16,17
-OL,11,G 7- 3  16,17
-OL,12,F 8- 4  16,17
-OL,13,G 8- 5  16,17
-OL,14,G 9- 4  16,17
-OL,15,G 9- 5  16,17
-OL,16,F10- 6  16,17
+OL,5,G 4- 2   5,56  3- 3   8,04  2- 3   6,58
+OL,6,G 3- 1   9,04  2- 2  14,47  1- 3  10,34
+OL,7,G 3- 0  12,06  4- 4  72,38  0- 3  12,06
+OL,8,F 6- 4  14,47               2- 4  24,12
+OL,9,G 2- 1  24,12               0- 2  36,19
+OL,10,G 3- 2  24,12               1- 5  36,19
+OL,11,G 2- 0  36,19               1- 4  72,38
+OL,12,F 4- 1  72,38               1- 6  72,38
+OL,13,G 4- 3  72,38               1- 7  72,38
+OL,14,G                           3- 5  72,38
+OL,15,G                           3- 6  72,38
+OL,16,F                           3- 7  72,38
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 16.58
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 17.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 7  Salibandy    G 2/9
-OL,2,FKertoimet 05.45,   vaihto          14 E
-OL,3,BHawks       - Er{Viikingit
+OL,1,D]G     TULOSVETO 2  J{{kiekko    G 2/12
+OL,2,FKertoimet 11.45,   vaihto          65 E
+OL,3,BSaiPa       - Pelicans
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 2- 1  10,78  6- 6  10,78  1- 2  10,78
-OL,6,G 8- 4  10,78               4- 8  10,78
-OL,7,G 8- 5  10,78               4- 9  10,78
-OL,8,F 9- 4  10,78               5- 8  10,78
-OL,9,G 9- 5  10,78               5- 9  10,78
-OL,10,G10- 6  10,78               6- 7  10,78
-OL,11,G                           6-10  10,78
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5,G 3- 1   7,15  3- 3  12,51  0- 2   7,15
+OL,6,G 3- 0   8,34  2- 2  25,02  0- 3   8,34
+OL,7,G 3- 2  12,51               1- 3  10,01
+OL,8,F 4- 2  12,51               1- 4  50,05
+OL,9,G 2- 0  25,02               2- 4  50,05
+OL,10,G 4- 1  25,02               3- 6  50,05
+OL,11,G 6- 3  50,05
+OL,12,F 6- 4  50,05
+OL,13,G 7- 0  50,05
+OL,14,G 7- 1  50,05
+OL,15,G 7- 2  50,05
+OL,16,F 7- 3  50,05
+OL,17,G 7- 4  50,05
+OL,18,G 7- 5  50,05
+OL,19,G 8- 0  50,05
+OL,20,FMuut   50,05
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 16.58
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 18.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 8  J{{kiekko    G 3/9
-OL,2,FKertoimet 05.45,   vaihto          38 E
-OL,3,BLatvia U20  - Tshekki U20
+OL,1,D]G     TULOSVETO 3  J{{kiekko    G 3/12
+OL,2,FKertoimet 11.45,   vaihto         143 E
+OL,3,BLukko       - KalPa
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 7- 4   9,75  2- 2  29,26  4- 7   9,75
-OL,6,G 6- 3  14,63  8- 8  29,26  1- 5  14,63
-OL,7,G 7- 2  29,26               2- 7  14,63
-OL,8,F 7- 5  29,26               3- 6  14,63
-OL,9,G 7- 6  29,26               1- 2  29,26
-OL,10,G 8- 0  29,26               1- 3  29,26
-OL,11,G 8- 5  29,26               1- 4  29,26
-OL,12,F                           1- 6  29,26
-OL,13,G                           1- 7  29,26
-OL,14,G                           1- 8  29,26
-OL,15,G                           1- 9  29,26
-OL,16,F                           2- 4  29,26
-OL,17,G                           2- 5  29,26
-OL,18,G                           2- 6  29,26
-OL,19,G                           2- 8  29,26
-OL,20,F                          Muut   29,26
+OL,5,G 3- 1   6,11  4- 4  13,76  1- 3   1,96
+OL,6,G 3- 0  15,73  2- 2  27,52  1- 4  15,73
+OL,7,G 4- 2  15,73  3- 3  27,52  0- 3  18,35
+OL,8,F 3- 2  27,52  0- 0 110,11  0- 2  55,05
+OL,9,G 4- 1  36,70  1- 1 110,11  2- 4 110,11
+OL,10,G 2- 0  55,05               3- 5 110,11
+OL,11,G 4- 0  55,05               3- 6 110,11
+OL,12,F 5- 0  55,05               4- 6 110,11
+OL,13,G 5- 1  55,05
+OL,14,G 4- 3 110,11
+OL,15,G 5- 2 110,11
+OL,16,F 6- 3 110,11
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 19.58
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 18.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 9  Jalkapallo    G 4/9
-OL,2,FKertoimet 05.44,   vaihto          28 E
-OL,3,BCrystal P   - Arsenal
+OL,1,D]G     TULOSVETO 4  J{{kiekko    G 4/12
+OL,2,FKertoimet 11.45,   vaihto          74 E
+OL,3,BJYP         - HIFK
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 1  21,56  1- 1   5,39  0- 3   1,96
-OL,6,G              2- 2  21,56  1- 3   3,59
-OL,7,G                           1- 2  10,78
-OL,8,F                           0- 2  21,56
-OL,9,G                           0- 4  21,56
-OL,10,G                           1- 4  21,56
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,5,G 3- 1   8,14  2- 2   9,49  0- 3   9,49
+OL,6,G 3- 0   9,49  3- 3  14,24  1- 3   9,49
+OL,7,G 4- 0  14,24  0- 0  56,98  0- 2  18,99
+OL,8,F 4- 2  14,24  4- 4  56,98  2- 5  28,49
+OL,9,G 5- 0  14,24               0- 4  56,98
+OL,10,G 2- 0  18,99               1- 2  56,98
+OL,11,G 3- 2  18,99               1- 4  56,98
+OL,12,F 4- 1  18,99               1- 5  56,98
+OL,13,G 5- 2  56,98               2- 3  56,98
+OL,14,G 5- 3  56,98               2- 4  56,98
+OL,15,G 6- 2  56,98
+OL,16,F 6- 3  56,98
+OL,17,G 6- 4  56,98
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 20.58
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 18.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48005
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 10  J{{kiekko    G 5/9
-OL,2,FKertoimet 05.44,   vaihto        4,00 E
-OL,3,BSlovakia U20 - Ruotsi U20
+OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/12
+OL,2,FKertoimet 11.45,   vaihto         102 E
+OL,3,BKooKoo      - K{rp{t
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 7- 2   3,08  2- 2   3,08  1- 3   3,08
-OL,6,G                           2- 7   3,08
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,5,G 3- 0  11,22  2- 2   8,72  0- 3   8,72
+OL,6,G 3- 1  11,22  3- 3   9,81  1- 3   8,72
+OL,7,G 3- 2  15,70  4- 4  26,18  0- 2  19,63
+OL,8,F 2- 0  26,18  1- 1  39,27  2- 3  19,63
+OL,9,G 5- 2  26,18  5- 5  39,27  2- 5  19,63
+OL,10,G 2- 1  39,27  0- 0  78,54  1- 4  26,18
+OL,11,G 4- 1  39,27               0- 1  39,27
+OL,12,F 4- 2  39,27               1- 2  39,27
+OL,13,G 1- 0  78,54               0- 4  78,54
+OL,14,G 4- 3  78,54               0- 5  78,54
+OL,15,G                           1- 5  78,54
+OL,16,F                           2- 4  78,54
+OL,17,G                           3- 4  78,54
+OL,18,G                           3- 5  78,54
+OL,19,G                           4- 5  78,54
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 22.28
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 18.28
 OL,23,K
 OL,26,@jdSgOk
 PN,48006
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 11  J{{kiekko    G 6/9
-OL,2,FKertoimet 05.45,   vaihto        4,00 E
-OL,3,BSveitsi U20 - Norja U20
+OL,1,D]G     TULOSVETO 6  Salibandy    G 6/12
+OL,2,FKertoimet 11.45,   vaihto         491 E
+OL,3,BClassic     - TPS
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 7- 2   3,08  2- 2   3,08  1- 3   3,08
-OL,6,G                           2- 7   3,08
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5,G 3- 1   7,56  5- 5  37,80  2- 3  94,51
+OL,6,G 8- 4  18,00  3- 3  54,01  2- 4  94,51
+OL,7,G 7- 4  18,90  4- 4  75,61  3- 4 126,02
+OL,8,F 6- 3  19,89  6- 6 126,02  4- 8 126,02
+OL,9,G 7- 3  21,00  2- 2 189,03  4- 7 189,03
+OL,10,G 6- 4  23,62  7- 7 189,03  5- 6 189,03
+OL,11,G 8- 3  25,20 10-10 189,03  5- 9 189,03
+OL,12,F 9- 4  29,08               6- 7 189,03
+OL,13,G10- 4  29,08               1- 3 378,07
+OL,14,G 9- 3  31,50               1- 4 378,07
+OL,15,G 5- 3  34,37               1- 7 378,07
+OL,16,F 9- 5  34,37               2- 5 378,07
+OL,17,G 5- 2  37,80               3- 5 378,07
+OL,18,G 7- 2  37,80               3- 7 378,07
+OL,19,G10- 3  42,00               4- 5 378,07
+OL,20,FMuut   47,25              Muut  378,07
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy ma 28.12. klo 00.58
+OL,22,BPeliaika p{{ttyy su 27.12. klo 16.58
 OL,23,K
 OL,26,@jdSgOk
 PN,48007
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 12  J{{kiekko    G 7/9
-OL,2,FKertoimet 05.45,   vaihto        1001 E
-OL,3,BSaksa U20   - Suomi U20
+OL,1,D]G     TULOSVETO 7  Salibandy    G 7/12
+OL,2,FKertoimet 11.45,   vaihto         328 E
+OL,3,BHawks       - Er{Viikingit
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 0 1597,8  0- 0 798,87  1- 5 199,71
-OL,6,G 4- 2 1888,3  2- 2 1038,5  1- 4 209,80
-OL,7,G 3- 2 2307,9  3- 3 1483,6  2- 5 236,03
-OL,8,F 6- 2 2967,3  4- 4 1483,6  2- 6 292,54
-OL,9,G 1- 0 3461,8  1- 1 4154,1  0- 4 370,90
-OL,10,G 3- 1 3461,8               0- 3 461,57
-OL,11,G 4- 3 3461,8               2- 4 519,26
-OL,12,F 2- 0 4154,1               3- 7 593,45
-OL,13,G 2- 1 4154,1               1- 3 610,90
-OL,14,G 4- 1 4154,1               3- 6 670,02
-OL,15,G 5- 2 5192,7               0- 5 741,81
-OL,16,F 5- 3 5192,7               1- 6 741,81
-OL,17,G 5- 1 10385,4               2- 3 903,07
-OL,18,G 6- 3 10385,4               0- 6 944,12
-OL,19,G 3- 0 20770,8               3- 5 1298,2
-OL,20,FMuut  20770,8              Muut  1597,8
+OL,5,G 7- 3  28,06  4- 4  14,85  3- 7  22,96
+OL,6,G 5- 4  36,08  5- 5  25,25  4- 5  22,96
+OL,7,G 8- 4  42,09  6- 6  42,09  4- 6  22,96
+OL,8,F 6- 4  50,51  3- 3  63,14  3- 4  25,25
+OL,9,G 7- 4  50,51  2- 2  84,18  3- 6  25,25
+OL,10,G 9- 5  50,51  7- 7 126,28  4- 7  25,25
+OL,11,G 4- 2  63,14  0- 0 252,56  4- 8  25,25
+OL,12,F 5- 3  63,14  1- 1 252,56  5- 8  25,25
+OL,13,G 6- 3  63,14  9- 9 252,56  3- 5  28,06
+OL,14,G 8- 5  63,14 10-10 252,56  2- 4  36,08
+OL,15,G 8- 6  63,14               2- 7  36,08
+OL,16,F 3- 2  84,18               5- 9  36,08
+OL,17,G10- 5  84,18               2- 5  42,09
+OL,18,G 2- 1 126,28               2- 6  50,51
+OL,19,G 4- 3 126,28               2-11  50,51
+OL,20,FMuut  126,28              Muut   50,51
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy ma 28.12. klo 03.28
-OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
+OL,22,BPeliaika p{{ttyy su 27.12. klo 16.58
+OL,23,K
 OL,26,@jdSgOk
 PN,48008
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G    TULOSVETO 13  Jalkapallo   G 8/9
-OL,2,FKertoimet 05.44,   vaihto          16 E
-OL,3,BModena      - Palermo
+OL,1,D]G     TULOSVETO 8  J{{kiekko    G 8/12
+OL,2,FKertoimet 11.45,   vaihto         597 E
+OL,3,BLatvia U20  - Tshekki U20
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 1- 0  12,47  1- 1   2,39  1- 2   6,23
-OL,6,G 2- 1  12,47  0- 0   4,15  2- 3  12,47
-OL,7,G 3- 2  12,47  2- 2   6,23
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5,G 3- 2  65,67  3- 3  21,89  2- 5   6,96
+OL,6,G 4- 2  65,67  4- 4  25,53  2- 4  11,21
+OL,7,G 3- 1  91,93  2- 2  32,83  2- 6  12,09
+OL,8,F 5- 2  91,93  1- 1  91,93  1- 4  13,52
+OL,9,G 5- 3 114,92  0- 0 153,23  1- 5  16,41
+OL,10,G 3- 0 153,23  6- 6 229,84  1- 6  22,98
+OL,11,G 4- 1 153,23  5- 5 459,69  3- 6  22,98
+OL,12,F 6- 3 153,23  7- 7 459,69  3- 5  25,53
+OL,13,G 7- 4 153,23  8- 8 459,69  0- 4  27,04
+OL,14,G 2- 1 229,84               2- 7  27,04
+OL,15,G 4- 3 229,84               3- 7  27,04
+OL,16,F 5- 1 229,84               0- 6  30,64
+OL,17,G 5- 4 229,84               1- 7  30,64
+OL,18,G 6- 4 229,84               1- 3  38,30
+OL,19,G 6- 5 229,84               3- 4  38,30
+OL,20,FMuut  459,69              Muut   41,79
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 13.28
+OL,22,BPeliaika p{{ttyy su 27.12. klo 19.58
 OL,23,K
 OL,26,@jdSgOk
 PN,48009
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 14  J{{pallo    G 9/9
-OL,2,FKertoimet 05.45,   vaihto          20 E
-OL,3,BNaruker{    - HIFK
+OL,1,D]G    TULOSVETO 9  Jalkapallo    G 9/12
+OL,2,FKertoimet 11.45,   vaihto         407 E
+OL,3,BCrystal P   - Arsenal
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 3- 2  15,40               1- 6   7,70
-OL,6,G 5- 2  15,40               0- 6  15,40
-OL,7,G 5- 3  15,40               1- 4  15,40
-OL,8,F 6- 3  15,40               1- 5  15,40
-OL,9,G 6- 4  15,40               2- 4  15,40
-OL,10,G 7- 2  15,40               3- 5  15,40
-OL,11,G 7- 3  15,40               4- 6  15,40
-OL,12,F 8- 5  15,40               4- 8  15,40
-OL,13,G 9- 4  15,40               4- 9  15,40
-OL,14,G                           5- 9  15,40
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5,G 2- 1  19,57  1- 1   9,07  1- 3   3,72
+OL,6,G 3- 1  30,41  2- 2  23,73  0- 1   8,82
+OL,7,G 1- 0  39,15  0- 0  28,47  1- 2   9,07
+OL,8,F 2- 0  42,90  3- 3 104,41  0- 2   9,35
+OL,9,G 3- 0 156,61  4- 4 313,23  0- 3  12,52
+OL,10,G 3- 2 156,61               0- 4  12,52
+OL,11,G 4- 3 156,61               1- 4  19,57
+OL,12,F 4- 0 313,23               0- 5  52,20
+OL,13,G 4- 1 313,23               1- 5  52,20
+OL,14,G                           2- 5  52,20
+OL,15,G                           2- 3  62,64
+OL,16,F                           2- 4  78,30
+OL,17,G                           3- 5 104,41
+OL,18,G                           0- 6 156,61
+OL,19,G                           1- 6 156,61
+OL,20,F                          Muut  156,61
 OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy su 27.12. klo 14.58
+OL,22,BPeliaika p{{ttyy su 27.12. klo 20.58
 OL,23,K
+OL,26,@jdSgOk
+PN,48010
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G    TULOSVETO 10  J{{kiekko    G10/12
+OL,2,FKertoimet 11.45,   vaihto         374 E
+OL,3,BSlovakia U20 - Ruotsi U20
+OL,4,FKotivoitto   Tasapeli     Vierasvoitto
+OL,5,G 3- 2  41,08  2- 2  19,17  2- 5   7,98
+OL,6,G 3- 1  47,93  3- 3  26,14  1- 4  11,73
+OL,7,G 2- 1  71,89  4- 4  28,75  2- 4  13,07
+OL,8,F 4- 1  71,89  1- 1  35,94  3- 5  14,37
+OL,9,G 4- 2  71,89  5- 5  57,51  2- 6  15,13
+OL,10,G 5- 3  71,89  0- 0  71,89  1- 5  20,54
+OL,11,G 7- 2  71,89  6- 6 143,79  3- 7  20,54
+OL,12,F 3- 0  95,86  7- 7 287,59  1- 6  28,75
+OL,13,G 4- 0  95,86               0- 3  35,94
+OL,14,G 5- 1  95,86               0- 4  35,94
+OL,15,G 6- 2  95,86               0- 6  35,94
+OL,16,F 1- 0 143,79               1- 3  35,94
+OL,17,G 2- 0 143,79               3- 6  35,94
+OL,18,G 4- 3 143,79               2- 3  47,93
+OL,19,G 5- 0 143,79               2- 7  47,93
+OL,20,FMuut  143,79              Muut   47,93
+OL,21,FMuut=muut kertoimet v{hint{{n
+OL,22,BPeliaika p{{ttyy su 27.12. klo 22.28
+OL,23,K
+OL,26,@jdSgOk
+PN,48011
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]G    TULOSVETO 11  J{{kiekko    G11/12
+OL,2,FKertoimet 11.45,   vaihto         204 E
+OL,3,BSveitsi U20 - Norja U20
+OL,4,FKotivoitto   Tasapeli     Vierasvoitto
+OL,5,G 5- 2   5,41  3- 3  12,08  2- 3  17,45
+OL,6,G 4- 2   9,24  2- 2  13,09  2- 4  22,44
+OL,7,G 5- 3  13,09  1- 1  39,27  1- 3  39,27
+OL,8,F 6- 2  15,70  4- 4  52,36  1- 4  78,54
+OL,9,G 3- 2  17,45  6- 6 157,08  2- 5  78,54
+OL,10,G 4- 1  19,63               4- 6  78,54
+OL,11,G 5- 1  22,44               0- 5 157,08
+OL,12,F 6- 3  22,44               1- 2 157,08
+OL,13,G 7- 3  22,44               1- 5 157,08
+OL,14,G 3- 1  31,41               2- 6 157,08
+OL,15,G 4- 3  39,27               2- 7 157,08
+OL,16,F 6- 4  52,36               3- 4 157,08
+OL,17,G 7- 2  52,36               3- 5 157,08
+OL,18,G 2- 1  78,54               3- 6 157,08
+OL,19,G 3- 0  78,54
+OL,20,FMuut   78,54
+OL,21,FMuut=muut kertoimet v{hint{{n
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 00.58
+OL,23,K
+OL,26,@jdSgOk
+PN,48012
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G    TULOSVETO 12  J{{kiekko    G12/12
+OL,2,FKertoimet 11.45,   vaihto        3302 E
+OL,3,BSaksa U20   - Suomi U20
+OL,4,FKotivoitto   Tasapeli     Vierasvoitto
+OL,5,G 3- 2 1024,7  3- 3 341,55  2- 5  89,52
+OL,6,G 4- 3 1024,7  2- 2 442,01  1- 5  90,35
+OL,7,G 4- 2 1186,5  0- 0 490,06  1- 4 100,41
+OL,8,F 1- 0 1252,4  4- 4 549,82  2- 6 115,60
+OL,9,G 2- 1 1408,9  1- 1 683,11  2- 4 139,49
+OL,10,G 5- 2 1502,8  5- 5 2049,3  1- 6 158,75
+OL,11,G 4- 0 1610,2  6- 6 5635,7  0- 4 191,04
+OL,12,F 5- 3 1610,2  7- 7 11271,4  3- 6 212,66
+OL,13,G 3- 1 1878,6  8- 8 22542,8  3- 5 220,79
+OL,14,G 5- 0 1878,6               1- 3 225,42
+OL,15,G 4- 1 2254,3               3- 7 227,70
+OL,16,F 6- 2 2254,3               0- 5 242,39
+OL,17,G 2- 0 2504,8               2- 7 265,20
+OL,18,G 5- 1 3220,4               0- 3 278,30
+OL,19,G 5- 4 3757,1               1- 7 278,30
+OL,20,FMuut  4508,6              Muut  326,70
+OL,21,FMuut=muut kertoimet v{hint{{n
+OL,22,BPeliaika p{{ttyy ma 28.12. klo 03.28
+OL,23,CBonusrahaa - 20 000 e lis{t{{n jakosumm
 OL,26,@jdSgOk

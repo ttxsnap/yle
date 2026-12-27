@@ -3,34 +3,7 @@ PN,34801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
-OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 08.05 Radio Suomen Viikonloppu
-OL,5,GOlli Aimola
-OL,6,A---------------------------------------
-OL,7,BKlo 08.10 Juha Laaksosen luontoretki
-OL,8,GMiten Suomen kanikannat saivat alkunsa?
-OL,9,A---------------------------------------
-OL,10,BKlo 08.22 Radio Suomen Viikonloppu
-OL,11,GOlli Aimola
-OL,12,A---------------------------------------
-OL,13,BKlo 08.30 Minna Pyyk|n maailma
-OL,14,GLuontodokumentaristi Kimmo Ohtonheimon
-OL,15,Gmatka karhujen ja metsojen maahan
-OL,16,A---------------------------------------
-OL,17,BKlo 08.55 Radio Suomen Viikonloppu
-OL,18,GOlli Aimola
-OL,19,A---------------------------------------
-OL,20,BKlo 09.08 Iskelm{radio
-OL,21,GToimittajana on Jenna B}geberg.
-OL,22,K
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 10.03 Pekka Laineen Ihmemaa
@@ -53,11 +26,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34803
-SC,0003
+PN,34802
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 12.07 Kansanradio:
@@ -80,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34804
-SC,0004
+PN,34803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.02 Radio Suomen Viikonloppu:
@@ -107,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34805
-SC,0005
+PN,34804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.15 Sunnuntaivieras
@@ -134,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34806
-SC,0006
+PN,34805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 16.10 Radio Suomen Viikonloppu
@@ -161,11 +134,11 @@ OL,20,GMusiikkiohjelma sanoitusten yst{ville.
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34807
-SC,0007
+PN,34806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Sj5$Q]CYle Radio Suomi         Su 27.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 19.05 Kissankehto - Susanna

@@ -3,7 +3,35 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     LAUANTAI   G 1/5
+OL,1,D]GVarsinais-Suomi     SUNNUNTAI  G 1/5
+OL,2,K
+OL,3,BSatakunnan joululiikentess{ kuoli yksi
+OL,4,B- kaikkiaan Lounais-Suomen poliisilla
+OL,5,Bl{hes 1 100 teht{v{{
+OL,6,GHenkil|auton kuljettaja kuoli
+OL,7,GNakkilassa sattuneessa onnettomuudessa.
+OL,8,GJoulun aikana poliisia ovat
+OL,9,Gty|llist{neet kotih{lytykset ja
+OL,10,Gl{hisuhdev{kivalta.
+OL,11,FSatakunnassa henkil|auton kuljettaja
+OL,12,Fkuoli liikenneonnettomuudessa
+OL,13,FNakkilassa valtatie 2:lla. Onnettomuus
+OL,14,Ftapahtui lauantaina puolen p{iv{n
+OL,15,Faikaan.
+OL,16,GHenkil|auto ajautui vastaantulevien
+OL,17,Gkaistalle ja osui ajoneuvoyhdistelm{n
+OL,18,Gkeulaan. Valtatie 2 oli kokonaan
+OL,19,Gliikenteelt{ suljettuna noin 9 tunnin
+OL,20,Gajan ajoneuvoyhdistelm{n nostosta
+OL,21,Gjohtuen.
+OL,22,K
+OL,23,K
+OL,26,@ld@AOh
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     LAUANTAI   G 2/5
 OL,2,K
 OL,3,BTavaram{{r{ on luokkakysymys, sanoo
 OL,4,Bammattij{rjest{j{
@@ -26,11 +54,11 @@ OL,20,FSuomea korkeampi, ja tavaroiden runsaus
 OL,21,Foli suomalaisnuorelle uusi kokemus.
 OL,22,FKuluttaminen oli arkip{iv{{
 OL,23,FYhdysvalloissa jo yli 30 vuotta sitten.
-PN,51802
-SC,0002
+PN,51803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
 OL,2,K
 OL,3,BTurussa julistettiin joulurauha
 OL,4,GTurun kaupungin protokollap{{llikk|
@@ -54,11 +82,11 @@ OL,21,Ghiljaisesti.
 OL,22,FAkkanen toivotti kaikille riemullista
 OL,23,Fjoulujuhlaa.
 OL,26,@wd@AOh
-PN,51803
-SC,0003
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 4/5
 OL,2,K
 OL,3,BJoulurauhan julistuksessa on elint{rke{
 OL,4,Bteht{v{, josta moni ei tied{: konttaaja
@@ -81,11 +109,11 @@ OL,20,GKaikki saattaa n{ytt{{ vaivattomalta ja
 OL,21,Ghelpolta, mutta kulissien k{tk|iss{ on
 OL,22,Gmonia salaisuuksia.
 OL,23,K
-PN,51804
-SC,0004
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 4/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BPallokent{n huoltorakennus tuhoutui
 OL,4,Btulipalossa Salossa
@@ -108,30 +136,3 @@ OL,20,Fei ole tietoa.
 OL,21,GSalon kaupungin yll{pit{m{n Kaivolan
 OL,22,Gpallokent{n huoltorakennuksessa oli
 OL,23,Gpukutilat sek{ kuivak{ym{l{.
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BYksi henkil| loukkaantui liev{sti
-OL,4,Blogistiikkakeskuksen kemikaalivuodossa
-OL,5,BLiedossa
-OL,6,GPelastuslaitos varmisti tilanteen ja
-OL,7,Gsuoritti aineen imeytt{misen.
-OL,8,FVaaralliseksi luokiteltavaa sy|vytt{v{{
-OL,9,Fainetta p{{si vuotamaan Liedon
-OL,10,FAvantissa sijaitsevan
-OL,11,Flogistiikkakeskuksen hallissa
-OL,12,Fkeskiviikkona alkuillasta.
-OL,13,GHenkil|kunta evakuoitui ulos
-OL,14,Grakennuksesta ja aloitti aineen
-OL,15,Gtorjumisen. Yksi henkil| sai aineesta
-OL,16,Groiskeita vaatteilleen ja loukkaantui
-OL,17,Gliev{sti.
-OL,18,FPelastuslaitos varmisti tilanteen ja
-OL,19,Fsuoritti aineen imeytt{misen.
-OL,20,GPelastuslaitos arvioi, ett{ ainetta
-OL,21,Gp{{si vuotamaan kanisterista enint{{n
-OL,22,Gkymmenen litraa.
-OL,23,K

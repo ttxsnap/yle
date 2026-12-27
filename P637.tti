@@ -6,26 +6,26 @@ CT,8,T
 OL,1,D]GU20 MM-J[[KIEKKO      B]D      D 1/2
 OL,2,K
 OL,3,B27.12.
-OL,4, USA       - Saksa             F03.30
-OL,5, Latvia    - Tshekki           F20.00
-OL,6, Slovakia  - Ruotsi            F22.30
-OL,7,K
-OL,8,B28.12.
-OL,9, Sveitsi   - Norja             F01.00
-OL,10, Saksa     - Suomi             F03.30
-OL,11, Slovakia  - USA               F22.30
-OL,12,K
-OL,13,B29.12.
-OL,14, Kanada    - Latvia            F01.00
-OL,15, Sveitsi   - Tshekki           F20.00
-OL,16, Suomi     - USA               F22.30
-OL,17,K
-OL,18,B30.12.
-OL,19, Norja     - Kanada            F01.00
-OL,20, Ruotsi    - Saksa             F03.30
-OL,21, Norja     - Latvia            F21.00
-OL,22,K
-OL,23,K
+OL,4, Latvia    - Tshekki           F20.00
+OL,5, Slovakia  - Ruotsi            F22.30
+OL,6,K
+OL,7,B28.12.
+OL,8, Sveitsi   - Norja             F01.00
+OL,9, Saksa     - Suomi             F03.30
+OL,10, Slovakia  - USA               F22.30
+OL,11,K
+OL,12,B29.12.
+OL,13, Kanada    - Latvia            F01.00
+OL,14, Sveitsi   - Tshekki           F20.00
+OL,15, Suomi     - USA               F22.30
+OL,16,K
+OL,17,B30.12.
+OL,18, Norja     - Kanada            F01.00
+OL,19, Ruotsi    - Saksa             F03.30
+OL,20, Norja     - Latvia            F21.00
+OL,21,K
+OL,22,B31.12.
+OL,23, Saksa     - Slovakia          F00.30
 PN,63702
 SC,0002
 PS,8140
@@ -33,13 +33,13 @@ CT,8,T
 OL,1,D]GU20 MM-J[[KIEKKO      B]D      D 2/2
 OL,2,K
 OL,3,B31.12.
-OL,4, Saksa     - Slovakia          F00.30
-OL,5, Latvia    - Sveitsi           F20.00
-OL,6, Suomi     - Slovakia          F22.30
-OL,7,K
-OL,8,B01.01.
-OL,9, Tshekki   - Kanada            F01.00
-OL,10, USA       - Ruotsi            F03.30
+OL,4, Latvia    - Sveitsi           F20.00
+OL,5, Suomi     - Slovakia          F22.30
+OL,6,K
+OL,7,B01.01.
+OL,8, Tshekki   - Kanada            F01.00
+OL,9, USA       - Ruotsi            F03.30
+OL,10,K
 OL,11,K
 OL,12,K
 OL,13,K

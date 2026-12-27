@@ -39,20 +39,20 @@ OL,6,FColorado     36 18  4  5  9 139-102  49
 OL,7,FNashville    38 16  4  8 10 123-112  48
 OL,8,GDallas       36 16  6  2 12 113- 97  46
 OL,9,GSt. Louis    39 17  4  4 14 132-127  46
-OL,10,GUtah         39 14  6  5 14 124-130  45
-OL,11,GWinnipeg     40 15  5  5 15 124-125  45
+OL,10,GWinnipeg     40 15  5  5 15 124-125  45
+OL,11,GUtah         40 14  6  5 15 124-134  45
 OL,12,GChicago      36 10  3  2 21  90-138  28
 OL,13,K
 OL,14,BTYYNENMEREN DIVISIOONA
 OL,15,K
 OL,16,FEdmonton     39 20  7  4  8 141-105  58
-OL,17,FVegas        38 17  3  9  9 129-114  49
-OL,18,FSan Jose     40 10  9  3 18 117-148  41
+OL,17,FVegas        39 17  3 10  9 132-118  50
+OL,18,FSan Jose     41 10 10  3 18 121-151  43
 OL,19,GAnaheim      39 16  2  3 18 140-141  39
 OL,20,GSeattle      36 12  3  7 14 122-133  37
-OL,21,GLos Angeles  35 10  5  3 17 110-117  33
-OL,22,GCalgary      38 13  1  4 20  94-138  32
-OL,23,GVancouver    39  5  3  2 29 102-165  18
+OL,21,GLos Angeles  36 11  5  3 17 114-117  35
+OL,22,GCalgary      39 14  1  4 20  96-139  34
+OL,23,GVancouver    40  5  3  2 30 103-167  18
 PN,23703
 SC,0003
 PS,8140
