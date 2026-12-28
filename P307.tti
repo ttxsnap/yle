@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Sunnuntai 27.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Maanantai 28.12.
 OL,3,W#########^U############################
-OL,4,G22.15GSyke
-OL,5,G22.45GTulossa: Syke
-OL,6,G22.50GKumman kaa (S)
-OL,7,G23.25GKumman kaa (S)
-OL,8,G23.55GKumman kaa (S)
-OL,9,G00.30GRosvopankki (7)
-OL,10,G01.20GRemppa vai muutto Suomi
-OL,11,G02.15GVaatekaapin vallankumous
-OL,12,G03.15GPetolliset
-OL,13,K
+OL,4,G09.00GSelviytyj{t Suomi
+OL,5,G10.25GSelviytyj{t Suomi
+OL,6,G11.45GPetolliset
+OL,7,G13.05GMaryn helpot kokkailut
+OL,8,G13.30GMaryn helpot kokkailut
+OL,9,G14.00GBrittien |kyimm{t myyntikohteet
+OL,10,G15.00GHuvila & Huussi
+OL,11,G15.50GIS esitt{{: Sain sen videolle
+OL,12,G15.55GIS esitt{{: Sain sen videolle
+OL,13,G16.00GKoti koiralle UK
+OL,14,G17.00GKiinteist|veljekset: Kohti
+OL,15,G     Gunelmakotia
+OL,16,G18.00GUusi el{m{ Floridassa
+OL,17,G19.00GRemppa vai muutto Suomi
+OL,18,G20.00GEp{tyypillisesti
+OL,19,G21.00GTulossa: The Voice of Finland
+OL,20,G21.05GSyke-elokuva: Kipin|it{ y|ss{
+OL,21,G     G(12)
+OL,22,G22.50GTulossa: Syke
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Maanantai 28.12.
+OL,3,W#########^U############################
+OL,4,G20.00GEp{tyypillisesti
+OL,5,G21.00GTulossa: The Voice of Finland
+OL,6,G21.05GSyke-elokuva: Kipin|it{ y|ss{
+OL,7,G     G(12)
+OL,8,G22.50GTulossa: Syke
+OL,9,G22.55GRemppa vai muutto Suomi
+OL,10,G23.55GHuvila & Huussi
+OL,11,G00.55GBrittien |kyimm{t myyntikohteet
+OL,12,G01.55GKoti koiralle UK
+OL,13,G02.55GUusi el{m{ Floridassa
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

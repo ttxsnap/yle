@@ -3,8 +3,8 @@ PN,46801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 1/6
-OL,2,D]GOulu (17)             13:07 klo 23:53
+OL,1,D]G         POISJ[[NNIT 28.12.    G 1/6
+OL,2,D]GOulu (17)             13:07 klo 05:52
 OL,3,K
 OL,4,                G1. l{ht|A
 OL,5,                G2. l{ht|A4
@@ -30,8 +30,8 @@ PN,46802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 2/6
-OL,2,D]G\rebro (50)           14:30 klo 23:53
+OL,1,D]G         POISJ[[NNIT 28.12.    G 2/6
+OL,2,D]G\rebro (50)           14:30 klo 05:53
 OL,3,K
 OL,4, 1:A1,4              G7:A
 OL,5, 2:A8                G8:A8,12
@@ -40,13 +40,13 @@ OL,7, 4:A                G10:A9
 OL,8, 5:A5,13            G11:A5
 OL,9, 6:A
 OL,10,K
-OL,11,D]GUSA (58)              19:20 klo 23:53
+OL,11,D]GVincennes (FR) (79)   14:23 klo 05:53
 OL,12,K
-OL,13, 1:A6                G6:A
-OL,14, 2:A                 G7:A6,8
-OL,15, 3:A6                G8:A4
-OL,16, 4:A1                G9:A3
-OL,17, 5:A                G10:A4
+OL,13, 1:A                 G6:A11
+OL,14, 2:A1                G7:A10
+OL,15, 3:A                 G8:A
+OL,16, 4:A                 G9:A
+OL,17, 5:A
 OL,18,K
 OL,19,K
 OL,20,K
@@ -57,8 +57,8 @@ PN,46803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 3/6
-OL,2,D]GVincennes (FR) (79)   14:23 klo 23:54
+OL,1,D]G         POISJ[[NNIT 28.12.    G 3/6
+OL,2,D]GVincennes (47)        14:26 klo 05:53
 OL,3,K
 OL,4, 1:A                 G6:A11
 OL,5, 2:A1                G7:A10
@@ -66,13 +66,13 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A                 G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GVincennes (47)        14:26 klo 23:54
+OL,10,D]GPau (76)              12:27 klo 05:53
 OL,11,K
-OL,12, 1:A                 G6:A11
-OL,13, 2:A1                G7:A10
-OL,14, 3:A                 G8:A
-OL,15, 4:A                 G9:A
-OL,16, 5:A
+OL,12, 1:A                 G5:A
+OL,13, 2:A                 G6:A
+OL,14, 3:A                 G7:A16,14
+OL,15, 4:A1                G8:A
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -84,20 +84,20 @@ PN,46804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 4/6
-OL,2,D]GPau (76)              12:27 klo 23:54
+OL,1,D]G         POISJ[[NNIT 28.12.    G 4/6
+OL,2,D]GCagnes-Sur-Mer (FR) (717:07 klo 05:54
 OL,3,K
 OL,4, 1:A                 G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A16,14
-OL,7, 4:A1                G8:A
+OL,5, 2:A10               G6:A
+OL,6, 3:A                 G7:A
+OL,7, 4:A                 G8:A8
 OL,8,K
-OL,9,D]GCagnes-Sur-Mer (FR) (717:07 klo 23:54
+OL,9,D]GKrieau-Wien (78)      11:45 klo 05:54
 OL,10,K
-OL,11, 1:A                 G5:A
-OL,12, 2:A10               G6:A
-OL,13, 3:A                 G7:A
-OL,14, 4:A                 G8:A8
+OL,11, 1:A                 G4:A8
+OL,12, 2:A                 G5:A
+OL,13, 3:A10
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -111,20 +111,20 @@ PN,46805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 5/6
-OL,2,D]GKrieau-Wien (78)      11:45 klo 23:52
+OL,1,D]G         POISJ[[NNIT 28.12.    G 5/6
+OL,2,D]GMaronas (84)          19:44 klo 05:54
 OL,3,K
-OL,4, 1:A                 G4:A8
-OL,5, 2:A                 G5:A
-OL,6, 3:A10
+OL,4, 1:A                 G4:A
+OL,5, 2:A3                G5:A3,12
+OL,6, 3:A5
 OL,7,K
-OL,8,D]GMaronas (84)          19:44 klo 23:52
+OL,8,D]GBergen (67)           18:50 klo 05:54
 OL,9,K
-OL,10, 1:A                 G4:A
-OL,11, 2:A3                G5:A3,12
-OL,12, 3:A5
-OL,13,K
-OL,14,K
+OL,10, 1:A                 G6:A
+OL,11, 2:A2                G7:A1
+OL,12, 3:A                 G8:A
+OL,13, 4:A5                G9:A
+OL,14, 5:A
 OL,15,K
 OL,16,K
 OL,17,K
@@ -138,14 +138,14 @@ PN,46806
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 27.12.    G 6/6
-OL,2,D]GBergen (67)           18:50 klo 23:53
+OL,1,D]G         POISJ[[NNIT 28.12.    G 6/6
+OL,2,D]GUSA (58)              19:20 klo 05:52
 OL,3,K
-OL,4, 1:A                 G6:A
-OL,5, 2:A2                G7:A1
-OL,6, 3:A                 G8:A
-OL,7, 4:A5                G9:A
-OL,8, 5:A
+OL,4, 1:A6                G6:A
+OL,5, 2:A                 G7:A6,8
+OL,6, 3:A6                G8:A4
+OL,7, 4:A1                G9:A3
+OL,8, 5:A                G10:A4
 OL,9,K
 OL,10,K
 OL,11,K

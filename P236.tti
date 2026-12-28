@@ -3,80 +3,53 @@ PN,23601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 1/3
+OL,1,D]GNHL-J[[KIEKKO         B]D28.12.D 1/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GSJS - VGKG4-3 vl
+OL,5,GANA - COLG4-3
 OL,6,K
-OL,7,K
-OL,8,GLAK - UTAG4-0
-OL,9,K
-OL,10,GArmia       LAK F -    0  -  -  15.27
-OL,11,GHaula       LAK F -    0  3  -  16.54
+OL,7,GGranlund    ANA F1+0  -1  2  2  18.12
+OL,8,GHusso       ANA F25/27 torj.    38.54
+OL,9,GLehkonen    COL F -   +3  2  -  19.40
+OL,10,K
+OL,11,GNJD - BOSG1-4
 OL,12,K
-OL,13,GCGY - VANG2-1
+OL,13,GJokiharju   BOS F -   +2  -  2  18.16
 OL,14,K
-OL,15,GMeril{inen  VAN F24/26 torj.    57.26
+OL,15,GMTL - DALG3-2 ja
 OL,16,K
-OL,17,GWSH - CBJG6-4
-OL,18,K
-OL,19,GPyyhti{     CBJ F -   -1  1  -  10.05
-OL,20,K
-OL,21,GNSH - DETG3-1
-OL,22,K
-OL,23,GSaros       NSH F17/18 torj.    60.00
+OL,17,GKapanen     MTL F0+1   0  4  -  18.47
+OL,18,GHeiskanen   DAL F -   -1  -  -  27.15
+OL,19,GLindell     DAL F -    0  1  -  18.44
+OL,20,GHyry        DAL F -   -1  3  2  20.48
+OL,21,GHintz       DAL F -    0  1  -  17.22
+OL,22,GKiviranta   DAL F -    0  1  -  16.10
+OL,23,K
 PN,23602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 2/3
+OL,1,D]GNHL-J[[KIEKKO         B]D28.12.D 2/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCAR - PITG8-2
+OL,5,GNYI - OTTG2-1
 OL,6,K
-OL,7,GAho         CAR F0+1   0  3  -  19.29
-OL,8,GKoivunen    PIT F0+1  -3  -  -  14.16
+OL,7,GMaccelli    NYI F -   +1  1  -  10.06
+OL,8,GMatinpalo   OTT F -   -2  2  -  13.16
 OL,9,K
-OL,10,GBUF - NJDG5-1
+OL,10,GCBJ - EDMG3-4 ja
 OL,11,K
-OL,12,GHelenius    BUF F -   -1  1  2  16.41
-OL,13,K
-OL,14,GBOS - NYIG5-2
-OL,15,K
-OL,16,GJokiharju   BOS F -    0  1  -  19.53
-OL,17,GMaccelli    NYI F1+0   0  3  -  14.27
-OL,18,K
-OL,19,GMTL - TORG3-2 ja
-OL,20,K
-OL,21,GKapanen     MTL F1+0  +1  4  -  14.07
-OL,22,K
-OL,23,K
-PN,23603
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D27.12.D 3/3
-OL,2,K
-OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
-OL,4,K
-OL,5,GMIN - WPGG2-3
-OL,6,K
-OL,7,GM{{tt{      MIN F -    0  -  -  14.34
-OL,8,K
-OL,9,GFLA - TBLG4-1
-OL,10,K
-OL,11,GBarkov      FLA F0+1   0  3  2  22.25
-OL,12,GMikkola     FLA F -    0  -  2  17.11
-OL,13,GLundell     FLA F -    0  3  -  17.36
-OL,14,GLuostarinen FLA F -    0  1  2  12.51
-OL,15,K
+OL,12,GPyyhti{     CBJ F -    0  -  -  10.10
+OL,13,GKapanen     EDM F -   -1  1  -  14.41
+OL,14,K
+OL,15,GSTL - NYRG2-4
 OL,16,K
-OL,17,K
-OL,18,K
+OL,17,GKaskim{ki   STL F1+0  +1  1  -  14.26
+OL,18,GKorpisalo   NYR F27/29 torj.    59.45
 OL,19,K
-OL,20,K
+OL,20,GCHI - PHIG3-1
 OL,21,K
-OL,22,K
-OL,23,K
+OL,22,GTer{v{inen  CHI F -   +1  1  -  12.55
+OL,23,GRistolainen PHI F0+1   0  2  -  23.00

@@ -1,21 +1,49 @@
 DE,Yle TV1 HD
-PN,30300
-SC,0000
+PN,30301
+SC,0001
 PS,8140
-OL,1,G]         A]                   G   1/1
-OL,2,G]AMTV3    A]G    Sunnuntai 27.12.
+CT,8,T
+OL,1,G]         A]                   G G 1/2
+OL,2,G]AMTV3    A]G    Maanantai 28.12.
 OL,3,W#########^Q############################
-OL,4,G22.15GMilli arvontal{hetys
-OL,5,G22.16GViikon s{{
-OL,6,G22.20GTulosruutu
-OL,7,G22.30GKolmosvaihde
-OL,8,G23.00GSydney's Killer Cop
-OL,9,G23.55GPit{{k| olla huolissaan?
-OL,10,G00.45GPit{{k| olla huolissaan?
-OL,11,G01.30GPutous
-OL,12,G02.45GThank God, s{ tulit!
-OL,13,K
-OL,14,K
+OL,4,G07.00GFr|belin Palikat
+OL,5,G07.50GMyyr{n seikkailut
+OL,6,G08.00GMyyr{n seikkailut
+OL,7,G08.10GLucky Luken uudet seikkailut
+OL,8,G08.35GSukuni salat
+OL,9,G09.35GPirunpeli
+OL,10,G11.00GEmmerdale
+OL,11,G11.30GKauniit ja rohkeat
+OL,12,G12.00GBachelor Suomi
+OL,13,G13.00GSuurmestari: Comeback
+OL,14,G14.00GBig Brother Suomi Live
+OL,15,G16.00GJanne Katajan Uskoisitko?
+OL,16,G17.00GStadi vs. Lande
+OL,17,G18.00GKauniit ja rohkeat
+OL,18,G18.30GEmmerdale
+OL,19,G19.00GSeitsem{n Uutiset
+OL,20,G19.20GP{iv{n s{{
+OL,21,G19.25GTulosruutu
+OL,22,G19.30GOnnela
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+PN,30302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         A]                   G G 2/2
+OL,2,G]AMTV3    A]G    Maanantai 28.12.
+OL,3,W#########^Q############################
+OL,4,G20.00GKuokkavieras Kataja
+OL,5,G21.00GMurhamysteeri merell{
+OL,6,G22.00GKymmenen Uutiset
+OL,7,G22.20GMilli arvontal{hetys
+OL,8,G22.21GP{iv{n s{{
+OL,9,G22.25GTulosruutu
+OL,10,G22.35GBig Brother Suomi
+OL,11,G23.30GVESKU - naurun ja surun kulkuri
+OL,12,G00.25GErnest Lawson Show: Hymypoika
+OL,13,G01.15GPutous
+OL,14,G02.30GThank God, s{ tulit!
 OL,15,K
 OL,16,K
 OL,17,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,]A    TV-ohjelmien hakemisto s.A300

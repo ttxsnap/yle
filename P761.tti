@@ -3,107 +3,53 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/4
+OL,1, S `"rr(  G                       G 1/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 28.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GI Finland r}der en mild sydlig
-OL,7,Gluftstr|m. Det {r bl}sigt i hela
-OL,8,Glandet.
-OL,9,K
-OL,10,K
+OL,6,GI v}rt land r}der en mild sydv{stlig
+OL,7,Gluftstr|m, och lokalt f|rekommer regn,
+OL,8,Gduggregn eller sn|fall. I Lappland {r
+OL,9,Gdet dock p} dagen klart p} vidstr{ckta
+OL,10,Gomr}den.
 OL,11,K
-OL,12,K
+OL,12,FUtsikterna fram till i morgon bitti:G
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,14,FI landets s|dra och mellersta delar
+OL,15,Fsamt i Norra \sterbotten och
+OL,16,FKajanaland:G
+OL,17,GMulet och till en b|rjan mest uppeh}ll.
+OL,18,GP} dagen s|derifr}n tidvis regn,
+OL,19,Gsn|blandat regn eller duggregn, i Norra
+OL,20,G\sterbotten och Kajanaland fr}n i kv{ll
+OL,21,G{ven sn|fall. Temperaturen {r 0...+4
+OL,22,Ggrader. M}ttlig sydlig till sydv{stlig
+OL,23,Gvind.
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/4
+OL,1, S `"rr(  G                       G 2/2
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 22
-OL,4,WW +/o//!
-OL,5,K
-OL,6,FUtsikterna fram till i morgon kv{ll:G
-OL,7,K
-OL,8,FI landets s|dra och mellersta delar
-OL,9,Fsamt i Norra \sterbotten och
-OL,10,FKajanaland:G
-OL,11,GMulet och allm{nt disigt samt duggregn.
-OL,12,GMot i kv{ll i v{ster mera ih}llande
-OL,13,Gregn, mot i natt i omr}dets |stra och
-OL,14,Gnorra delar {ven lokalt sn|blandat
-OL,15,Gregn. I morgon bitti v{sterifr}n mest
-OL,16,Guppeh}ll, vid kusten spricker
-OL,17,Gmolnt{cket upp. P} dagen }ter molnigt
-OL,18,Goch tidvis regn, i omr}dets norra del
-OL,19,G{ven bl|tsn|. Temperaturen {r +1...+6
-OL,20,Ggrader, p} dagen n}got l{gre. Mildast i
-OL,21,Gsydv{st. M}ttlig eller frisk samt byig
-OL,22,Gvind omkring syd. I morgon bitti avtar
-OL,23,Gvinden och blir mest m}ttlig p} dagen.
-PN,76103
-SC,0003
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 3/4
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 28.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FI Lappland:G
-OL,7,GMulet och allm{nt sn|fall eller regn,
-OL,8,Gsom mot i natt |verg}r till sn|fall. I
-OL,9,Gmorgon bitti v{sterifr}n uppeh}ll och
-OL,10,Gsm}ningom v{xlande molnighet, i
-OL,11,Gmellersta och norra Lappland n}gra
-OL,12,Gsn|byar. Temperaturen {r f|rst -1...+3
-OL,13,Ggrader, i Armen n}got kallare. Under i
-OL,14,Gnatt sjunker temperaturen, p} dagen
-OL,15,G+1...-4 grader. M}ttlig eller frisk
-OL,16,Gsamt byig vind mellan syd och v{st.
-OL,17,K
-OL,18,GI landskapen Norra Savolax, Norra
-OL,19,GKarelen, Norra \sterbotten och
-OL,20,GKajanaland och i s|dra Lappland {r
-OL,21,Gtrottoarerna fr}n och med natten mycket
-OL,22,Ghala p} grund av ett tunt lager vatten
-OL,23,Govanp} isiga ytor.
-PN,76104
-SC,0004
-PS,8140
-CT,8,T
-OL,1, S `"rr(  G                       G 4/4
-OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 27.12. kl. 22
-OL,4,WW +/o//!
-OL,5,K
-OL,6,FVindvarning f|r landomr}den:G
-OL,7,GI landskapen Egentliga Finland, Nyland
-OL,8,Goch Egentliga Tavastland {r den
-OL,9,Gsydv{stliga vinden kraftig, i
-OL,10,Gvindbyarna 20 m/s.
-OL,11,K
-OL,12,GI norra Lappland {r den v{stlig till
-OL,13,Gsydv{stliga vinden kraftig fr}n i natt,
-OL,14,Gi vindbyarna 20 m/s.
-OL,15,K
-OL,16,CTrafikv{dret:G
-OL,17,GV{glaget {r d}ligt i landskapet
-OL,18,GLappland och i f|ljande kommuner i
-OL,19,GNorra \sterbotten: Pudasj{rvi,
-OL,20,GTaivalkoski och Kuusamo p.g.a. sn|fall
-OL,21,Geller sn|blandat regn och stigande
-OL,22,Gtemperatur.
+OL,7,GTill en b|rjan p} vidstr{ckta omr}den
+OL,8,Gklart, men i norra Lappland lokalt
+OL,9,Gsn|byar. P} dagen s|derifr}n sm}ningom
+OL,10,Gmulmande och i natt i s|dra Lappland
+OL,11,Glokalt sn|fall. Temperaturen {r +1...-7
+OL,12,Ggrader. M}ttlig eller frisk vind
+OL,13,Gomkring sydv{st.
+OL,14,K
+OL,15,CTrafikv{dret:G
+OL,16,GV{glaget blir d}ligt p} natten i
+OL,17,Glandskapen Birkaland, Mellersta
+OL,18,GFinland, Norra Savolax, Norra Karelen,
+OL,19,GS|dra \sterbotten, Mellersta
+OL,20,G\sterbotten, Norra \sterbotten och
+OL,21,GKajanaland och i s|dra Lappland p.g.a.
+OL,22,Gsn|fall eller sn|blandat regn.
 OL,23,K

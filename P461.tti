@@ -84,34 +84,7 @@ PN,46104
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G           USA:N RAVIT         G 4/12
-OL,2,K
-OL,3,B    NO VOITTAJA      AIKA  2. 3.
-OL,4,  1.  8 Criticly AcclG       4  5
-OL,5,  2.  3 Dharmak      G       2  4
-OL,6,  3.  2 Amberia*     G       7  -
-OL,7,                             8
-OL,8,  4.  2 Nipsey       G       5  6
-OL,9,  5.  2 Uncle Dar    G       4  6
-OL,10,  6.  1 Spirit of VicG       2  5
-OL,11, B7.  7 Inflect      B       2  1
-OL,12, B8.  2 Carcone      B       3  6
-OL,13, B9.  4 Golden Peak  B       6  7
-OL,14,B10.
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
-OL,19,K
-OL,20, B7. G1,62 F6 8      B9. G9,11 F3
-OL,21, B8. G6,36 F4       B10.
-OL,22,K
-OL,23,BT4: 7-2-4G34,60 e
-PN,46105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 5/12
+OL,1,D]G        VINCENNESIN RAVIT      G 4/12
 OL,2,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,3, 1. 11 Looping Du PeGm      10  1  57,80
 OL,4, 2. 14 Noor Du Campu G       9 13  18,00
@@ -134,11 +107,11 @@ OL,20,  2. G7,60 F1       G7.G34,40 F10
 OL,21,  3. G3,80 F-       G8. G3,80 F-
 OL,22,  4. G8,80 F-       G9. G7,70 F-
 OL,23,  5. G1,90 F-
-PN,46106
-SC,0006
+PN,46105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G        VINCENNESIN RAVIT      G 6/12
+OL,1,D]G        VINCENNESIN RAVIT      G 5/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.
 OL,4, 1. 11 LOOPING DU PEGm13,0  10  1
@@ -161,11 +134,11 @@ OL,20, B6.     G F11       B8.     G F-
 OL,21, B7.     G F10       B9.     G F-
 OL,22,K
 OL,23,BT4: 10-5-7-6G3880,90 e
-PN,46107
-SC,0007
+PN,46106
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G            PAUN RAVIT         G 7/12
+OL,1,D]G            PAUN RAVIT         G 6/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  5 Passage ValletG       2  1      -
@@ -188,11 +161,11 @@ OL,20,  2. G3,40 F-       G6. G9,40 F-
 OL,21,  3. G3,30 F-       G7. G2,20 F16 14
 OL,22,  4. G2,70 F1       G8. G8,10 F-
 OL,23,K
-PN,46108
-SC,0008
+PN,46107
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      CAGNES-SUR-MERIN RAVIT   G 8/12
+OL,1,D]G      CAGNES-SUR-MERIN RAVIT   G 7/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  6 Nottingham RoyG15,0a  7  1  23,90
@@ -215,11 +188,11 @@ OL,20,  2. G3,80 F10      G6. G7,20 F-
 OL,21,  3. G6,10 F-       G7. G6,60 F-
 OL,22,  4. G5,30 F-       G8. G4,50 F8
 OL,23,K
-PN,46109
-SC,0009
+PN,46108
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G               RAVIT           G 9/12
+OL,1,D]G               RAVIT           G 8/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.  7 For Love As*  G15,5a  8  5   3,20
@@ -242,11 +215,11 @@ OL,20,  1. G2,80 F-       G4.G18,60 F8
 OL,21,  2. G3,20 F-       G5. G2,00 F-
 OL,22,  3. G5,50 F10
 OL,23,K
-PN,46110
-SC,0010
+PN,46109
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G               RAVIT           G10/12
+OL,1,D]G               RAVIT           G 9/12
 OL,2,K
 OL,3,B   NO VOITTAJA       AIKA  2. 3.   KK
 OL,4, 1.Gklo 19.44
@@ -269,11 +242,11 @@ OL,20,  1.                G4. G4,20 F-
 OL,21,  2. G3,70 F3       G5. G4,90 F3 12
 OL,22,  3. G6,20 F5
 OL,23,K
-PN,46111
-SC,0011
+PN,46110
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G      BERGENIN TOTO65-RAVIT    G11/12
+OL,1,D]G      BERGENIN TOTO65-RAVIT    G10/12
 OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
 OL,3,    1  5 Eidsnes Odi G    a  1  2   2,90
 OL,4,                           CTroikka 9,35
@@ -296,11 +269,11 @@ OL,20, 2. G1,46 F2        B6. G8,00 F-
 OL,21, 3. G2,12 F-        B7. G2,48 F1
 OL,22, 4. G6,48 F5
 OL,23,K
-PN,46112
-SC,0012
+PN,46111
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G      BERGENIN TOTO65-RAVIT    G12/12
+OL,1,D]G      BERGENIN TOTO65-RAVIT    G11/12
 OL,2,   B  NO VOITTAJA     AIKA  2. 3.   KK
 OL,3,K
 OL,4,F65B8  1 Kickback*   B       3  9  10,13
@@ -323,3 +296,30 @@ OL,20,FT65:F6:G109,90 eF5:G4,30 e
 OL,21,BT4: 3-6-1-8G26,80 e
 OL,22,K
 OL,23,K
+PN,46112
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G           USA:N RAVIT         G12/12
+OL,2,K
+OL,3,B    NO VOITTAJA      AIKA  2. 3.
+OL,4,  1.  8 Criticly AcclG       4  5
+OL,5,  2.  3 Dharmak      G       2  4
+OL,6,  3.  2 Amberia*     G       7  -
+OL,7,                             8
+OL,8,  4.  2 Nipsey       G       5  6
+OL,9,  5.  2 Uncle Dar    G       4  6
+OL,10,  6.  1 Spirit of VicG       2  5
+OL,11, B7.  7 Inflect      B       2  1
+OL,12, B8.  2 Carcone      B       3  6
+OL,13, B9.  4 Golden Peak  B       6  7
+OL,14,B10.  8 Covered in CrB       6  7
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,BT4:nGvoittajakertoimet jaFpoissaolleet:
+OL,19,K
+OL,20, B7. G1,62 F6 8      B9. G9,11 F3
+OL,21, B8. G6,36 F4       B10. G9,62 F4
+OL,22,K
+OL,23,BT4: 7-2-4-8G61,50 e

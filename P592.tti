@@ -3,7 +3,7 @@ PN,59201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/5
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/6
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F3.1.2027 - 4.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -30,7 +30,7 @@ PN,59202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/5
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/6
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F5.1.2027 - 9.1.2027
 OL,4,FPahkaj{rvi, Kouvola
@@ -57,7 +57,7 @@ PN,59203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/5
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/6
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -84,7 +84,7 @@ PN,59204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/5
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/6
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -111,7 +111,7 @@ PN,59205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/5
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/6
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 9.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -127,6 +127,33 @@ OL,13,GAmpuva joukko-osasto on
 OL,14,GRannikkolaivasto.
 OL,15,GLis{tietoja p. 0299 316 820 ja Meri-VHF
 OL,16,Gkanavalla 16.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59206
+SC,0006
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 6/6
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F11.1.2027 - 14.1.2027
+OL,4,FH{til{, H{meenlinna
+OL,5,GPuolustusvoimat ampuu jalkav{ki- ja
+OL,6,Gpanssarivaunuaseilla H{til{n ampuma-
+OL,7,Galueella 11.1.-14.1.2027 p{ivitt{in
+OL,8,Gkello 08:00 ja kello 24:00 v{lisen{
+OL,9,Gaikana.
+OL,10,GVaarallinen alue on koko H{til{n
+OL,11,Gampuma-alue.
+OL,12,GAmpuva joukko-osasto on
+OL,13,GPanssariprikaati.
+OL,14,GLis{tietoja p. 0299 442 420 tai 0299
+OL,15,G442 230.
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K

@@ -3,7 +3,7 @@ PN,41701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 1/24
+OL,1,D]G TIETY\T - Muut tiet           G 1/26
 OL,2,K
 OL,3,CTie 40, eli Turun keh{tie, Raisio.
 OL,4,CTarkempi paikka: Paikasta Raisio 200 m,
@@ -30,7 +30,7 @@ PN,41702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 2/24
+OL,1,D]G TIETY\T - Muut tiet           G 2/26
 OL,2,K
 OL,3,CTie 40, eli Turun keh{tie, Raisio.
 OL,4,CTarkempi paikka: Paikasta Raisionkaari
@@ -57,7 +57,7 @@ PN,41703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 3/24
+OL,1,D]G TIETY\T - Muut tiet           G 3/26
 OL,2,K
 OL,3,CTie 45, eli Tuusulanv{yl{, Vantaa.
 OL,4,CTarkempi paikka: Paikasta Keh{ III:n
@@ -84,7 +84,7 @@ PN,41704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 4/24
+OL,1,D]G TIETY\T - Muut tiet           G 4/26
 OL,2,K
 OL,3,CTie 45 v{lill{ Helsinki - Tuusula,
 OL,4,CHelsinki.
@@ -112,7 +112,7 @@ PN,41705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 5/24
+OL,1,D]G TIETY\T - Muut tiet           G 5/26
 OL,2,K
 OL,3,CTie 50, eli Keh{ III, Vantaa.
 OL,4,CTarkempi paikka: Paikasta Lahdentien
@@ -140,7 +140,7 @@ PN,41706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 6/24
+OL,1,D]G TIETY\T - Muut tiet           G 6/26
 OL,2,K
 OL,3,CTie 50, eli Keh{ III, Kirkkonummi.
 OL,4,CTarkempi paikka: Paikasta Hammars 500
@@ -168,7 +168,7 @@ PN,41707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 7/24
+OL,1,D]G TIETY\T - Muut tiet           G 7/26
 OL,2,K
 OL,3,CTie 50, eli Keh{ III, Vantaa.
 OL,4,CTarkempi paikka: Paikasta Vihdintien
@@ -195,7 +195,7 @@ PN,41708
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 8/24
+OL,1,D]G TIETY\T - Muut tiet           G 8/26
 OL,2,K
 OL,3,CTie 51, eli L{nsiv{yl{, Espoo.
 OL,4,CTarkempi paikka: Paikasta Hanasaaren
@@ -222,7 +222,7 @@ PN,41709
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G 9/24
+OL,1,D]G TIETY\T - Muut tiet           G 9/26
 OL,2,K
 OL,3,CTie 54 v{lill{ Riihim{ki - Hollola,
 OL,4,CHausj{rvi.
@@ -249,7 +249,7 @@ PN,41710
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G10/24
+OL,1,D]G TIETY\T - Muut tiet           G10/26
 OL,2,K
 OL,3,CTie 57 v{lill{ H{meenlinna - P{lk{ne,
 OL,4,CHattula.
@@ -276,7 +276,7 @@ PN,41711
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G11/24
+OL,1,D]G TIETY\T - Muut tiet           G11/26
 OL,2,K
 OL,3,CTie 58 v{lill{ Keuruu - Lestij{rvi,
 OL,4,CKarstula.
@@ -304,7 +304,7 @@ PN,41712
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G12/24
+OL,1,D]G TIETY\T - Muut tiet           G12/26
 OL,2,K
 OL,3,CTie 58 v{lill{ Keuruu - Lestij{rvi,
 OL,4,CKeuruu.
@@ -331,7 +331,7 @@ PN,41713
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G13/24
+OL,1,D]G TIETY\T - Muut tiet           G13/26
 OL,2,K
 OL,3,CTie 58 v{lill{ Lestij{rvi - K{rs{m{ki,
 OL,4,CHaapaj{rvi.
@@ -358,7 +358,7 @@ PN,41714
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G14/24
+OL,1,D]G TIETY\T - Muut tiet           G14/26
 OL,2,K
 OL,3,CTie 58 v{lill{ Lestij{rvi - K{rs{m{ki,
 OL,4,CHaapaj{rvi.
@@ -385,7 +385,7 @@ PN,41715
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G15/24
+OL,1,D]G TIETY\T - Muut tiet           G15/26
 OL,2,K
 OL,3,CTie 63 v{lill{ Kauhava - Ylivieska.
 OL,4,CTarkempi paikka: Paikasta Vintturi,
@@ -413,7 +413,34 @@ PN,41716
 SC,0016
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G16/24
+OL,1,D]G TIETY\T - Muut tiet           G16/26
+OL,2,K
+OL,3,CTie 66 v{lill{ Orivesi - Virrat,
+OL,4,CRuovesi.
+OL,5,CTarkempi paikka: Paikasta Kallenautio
+OL,6,C1,0 km, vaikutusalue 3,6 km, suuntaan
+OL,7,CKailanj{rventie. Haittaa ajosuunnassa:
+OL,8,COrivesi.G
+OL,9,K
+OL,10,GKaapelity|
+OL,11,K
+OL,12,GYksi ajokaista suljettu
+OL,13,GTy|koneita liikenteen seassa
+OL,14,GNopeusrajoitus: 50 km/h
+OL,15,GMatka, jolla nopeusrajoitus voimassa:
+OL,16,G3000 m
+OL,17,K
+OL,18,GAjankohta: 28.12.2026 - 31.12.2026.
+OL,19,GTy|aika: ma-to 06:00-20:00
+OL,20,K
+OL,21,GFintraffic Tieliikennekeskus
+OL,22,GPuh: 02002100
+OL,23,GS{hk|posti:
+PN,41717
+SC,0017
+PS,8140
+CT,8,T
+OL,1,D]G TIETY\T - Muut tiet           G17/26
 OL,2,K
 OL,3,CTie 67 v{lill{ Kaskinen - Sein{joki,
 OL,4,CTeuva.
@@ -436,11 +463,11 @@ OL,20,K
 OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
-PN,41717
-SC,0017
+PN,41718
+SC,0018
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G17/24
+OL,1,D]G TIETY\T - Muut tiet           G18/26
 OL,2,K
 OL,3,CTie 67 v{lill{ Kaskinen - Sein{joki,
 OL,4,CN{rpi|.
@@ -464,11 +491,11 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41718
-SC,0018
+PN,41719
+SC,0019
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G18/24
+OL,1,D]G TIETY\T - Muut tiet           G19/26
 OL,2,K
 OL,3,CTie 68 v{lill{ Virrat - Alaj{rvi,
 OL,4,CVirrat.
@@ -492,11 +519,39 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@|dKWP`
-PN,41719
-SC,0019
+PN,41720
+SC,0020
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G19/24
+OL,1,D]G TIETY\T - Muut tiet           G20/26
+OL,2,K
+OL,3,CTie 73 v{lill{ Lieksa - Nurmes, Lieksa.
+OL,4,CTarkempi paikka: Paikasta Koulukadun
+OL,5,Ckiertoliittym{ 1,0 km, vaikutusalue 100
+OL,6,Cm, suuntaan Kantatie 73n tasoristeys.
+OL,7,CHaittaa molempiin ajosuuntiin.G
+OL,8,K
+OL,9,GTutkimus/mittaus
+OL,10,K
+OL,11,GAjankohta: 28.12.2026 - 30.12.2026.
+OL,12,GTy|aika: ma-ke 08:00-16:00
+OL,13,K
+OL,14,GFintraffic Tieliikennekeskus
+OL,15,GPuh: 02002100
+OL,16,GS{hk|posti:
+OL,17,Gtampere.liikennekeskus*fintraffic.fi
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ydKWP`
+PN,41721
+SC,0021
+PS,8140
+CT,8,T
+OL,1,D]G TIETY\T - Muut tiet           G21/26
 OL,2,K
 OL,3,CTie 73 v{lill{ Joensuu - Lieksa,
 OL,4,CJoensuu.
@@ -520,11 +575,11 @@ OL,21,GS{hk|posti:
 OL,22,Gtampere.liikennekeskus*fintraffic.fi
 OL,23,K
 OL,26,@~dKWP`
-PN,41720
-SC,0020
+PN,41722
+SC,0022
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G20/24
+OL,1,D]G TIETY\T - Muut tiet           G22/26
 OL,2,K
 OL,3,CTie 75 v{lill{ Nurmes - Nurmes, Nurmes.
 OL,4,CTarkempi paikka: Paikasta Porokyl{n
@@ -548,11 +603,11 @@ OL,21,Gtampere.liikennekeskus*fintraffic.fi
 OL,22,K
 OL,23,K
 OL,26,@}dKWP`
-PN,41721
-SC,0021
+PN,41723
+SC,0023
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G21/24
+OL,1,D]G TIETY\T - Muut tiet           G23/26
 OL,2,K
 OL,3,CTie 77 v{lill{ Viitasaari -
 OL,4,CSiilinj{rvi.
@@ -575,11 +630,11 @@ OL,20,K
 OL,21,GAjankohta: 23.07.2026 - 31.03.2027.
 OL,22,GTy|aika: ma-to 07:00-19:00
 OL,23,K
-PN,41722
-SC,0022
+PN,41724
+SC,0024
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G22/24
+OL,1,D]G TIETY\T - Muut tiet           G24/26
 OL,2,K
 OL,3,CTie 78 v{lill{ Pudasj{rvi - Rovaniemi,
 OL,4,CRovaniemi.
@@ -602,11 +657,11 @@ OL,20,G1000 m
 OL,21,K
 OL,22,GAjankohta: 07.09.2026 - 31.12.2026.
 OL,23,GTy|aika: ma-pe 07:00-19:00
-PN,41723
-SC,0023
+PN,41725
+SC,0025
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G23/24
+OL,1,D]G TIETY\T - Muut tiet           G25/26
 OL,2,K
 OL,3,CTie 80 v{lill{ Kittil{ - Sodankyl{,
 OL,4,CSodankyl{.
@@ -630,11 +685,11 @@ OL,21,GPuh: 02002100
 OL,22,GS{hk|posti:
 OL,23,Gtampere.liikennekeskus*fintraffic.fi
 OL,26,@dKWP`
-PN,41724
-SC,0024
+PN,41726
+SC,0026
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Muut tiet           G24/24
+OL,1,D]G TIETY\T - Muut tiet           G26/26
 OL,2,K
 OL,3,CTie 98 v{lill{ Aavasaksa - Ruotsin
 OL,4,Craja, Ylitornio.

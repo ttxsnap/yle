@@ -4,16 +4,16 @@ SC,0000
 PS,8140
 OL,1,B]DNBA-KORIPALLO         D]G28.12.  1/1
 OL,2,K
-OL,3, Sacramento   - Utah            G01.00
-OL,4,K
+OL,3, Sacramento   - Utah        B   117-122
+OL,4,B(26-39, 34-36, 33-22, 24-25)
 OL,5,K
-OL,6,K
-OL,7,K
-OL,8,K
+OL,6,FSabonis   25/12BMarkkanen 25/4
+OL,7,FLaVine    19/5 FGeorge    21/1
+OL,8,FHunter     9/7 FBailey    19/6
 OL,9,K
 OL,10,K
-OL,11, LA Lakers    - Memphis         G04.00
-OL,12,K
+OL,11, LA Lakers    - Memphis     F    82-73
+OL,12,F(25-30, 24-27, 33-16)
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +25,5 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

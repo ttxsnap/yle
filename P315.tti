@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/3
-OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
 OL,4, 07.00GHistoria: Euroopan suuret
 OL,5,      GmuuttoliikkeetG(7)ETBA
-OL,6, 08.00GYle Uutiset 8.00ETFA
-OL,7, 08.05GAvara luonto: El{inten perhe-
-OL,8,      Gel{m{{ETBA
-OL,9, 08.57GKirjava luontoBA
-OL,10, 09.00GYle Uutiset 9.00ETFA
-OL,11, 09.05GKaipuu maalleBA
-OL,12, 09.30GPeltsin toinen luontoETBA
-OL,13, 10.00GYle Uutiset 10.00ETFA
-OL,14, 10.05GLa Promesa - Salaisuuksien
-OL,15,      GkartanoG(S)BA
-OL,16, 11.00GHolmberg HolmbergeistaG(S)ETBA
-OL,17, 12.00GTanskalainen maajussiBA
-OL,18, 12.30GJoulukaupan mysteeritG(12)BA
-OL,19, 13.11GOlin nahjuksen vaimoG(7)ETC>357
-OL,20, 14.45GTulossa: Lumikki ja seitsem{n
-OL,21,      Gj{tk{{G(S)ET
+OL,6, 07.54GTarinoita tuntureiltaG(S)ETBA
+OL,7, 08.00GYle Uutiset 8.00ETFA
+OL,8, 08.05GAvara luonto: El{inten perhe-
+OL,9,      Gel{m{{ETBA
+OL,10, 08.54GKirjava luontoBA
+OL,11, 09.00GYle Uutiset 9.00ETFA
+OL,12, 09.05GKaipuu maalleBA
+OL,13, 09.30GPeltsin toinen luontoETBA
+OL,14, 10.00GYle Uutiset 10.00ETFA
+OL,15, 10.05GLa Promesa - Salaisuuksien
+OL,16,      GkartanoG(7)BA
+OL,17, 11.00GChydeniukset ChydeniuksestaG(S)ET
+OL,18,      BA
+OL,19, 12.00GTervanpolttajaG(S)ETBA
+OL,20, 12.30GJoulukaupan mysteeritG(7)BA
+OL,21, 13.11GLumikki ja 7 j{tk{{G(S)ETBAC>357
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31502
@@ -31,44 +31,44 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/3
-OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
-OL,4, 14.50GVuosirenkaitaETBA
-OL,5, 14.55GVeljesten keitti|ss{BA
-OL,6, 15.26GLapsivakoojaETBA
-OL,7, 15.55GKieltolaki: UhoETBA
-OL,8, 16.44GDigitreenitETBA
-OL,9, 16.50GNovosti YleFA
-OL,10, 16.55GYle Uutiset viittomakielell{FA
-OL,11, 17.00GYle Uutiset 17.00ETFA
-OL,12, 17.10GJoulukaupan mysteeritG(7)BA
-OL,13, 17.51GKuinka nainen sai housutET
-OL,14, 18.00GYle Uutiset 18.00ETFA
-OL,15, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,16, 18.30GPeltsin toinen luontoETBA
-OL,17, 19.00GChydeniukset ChydeniuksestaG(S)ET
-OL,18,      BA
-OL,19, 20.00GVain muutaman gramman t{hdenET
-OL,20, 20.29GYle Uutiset 20.30ETFA
-OL,21, 20.55GUrheiluruutuFA
-OL,22, 21.57GSuuri vainoG(12)ETBA
+OL,4, 14.20GEl{v{ arkisto: Bensiini -
+OL,5,      Gliikenteemme elinnesteG(S)ETBA
+OL,6, 14.30GMuisti: Uutinen RissalastaET
+OL,7, 15.00GMiljoonan taalan kierukkaETBA
+OL,8, 15.55GKieltolaki: TuhoETBA
+OL,9, 16.44GN{in kirjaudut Yle Areenan
+OL,10,      Gsovellukseen {lytelevisiollaETBA
+OL,11, 16.50GNovosti YleFA
+OL,12, 16.55GYle Uutiset viittomakielell{FA
+OL,13, 17.00GYle Uutiset 17.00ETFA
+OL,14, 17.10GJoulukaupan mysteeritG(12)BA
+OL,15, 17.50GKuinka nainen sai housutET
+OL,16, 18.00GYle Uutiset 18.00ETFA
+OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,18, 18.30GPeltsin toinen luontoETBA
+OL,19, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,20, 20.00GAmerikan JennyETBA
+OL,21, 20.29GYle Uutiset 20.30ETFA
+OL,22, 20.55GUrheiluruutuFA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,31503
 SC,0003
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/3
-OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
-OL,4, 19.00GChydeniukset ChydeniuksestaG(S)ET
-OL,5,      BA
-OL,6, 20.00GVain muutaman gramman t{hdenET
-OL,7, 20.29GYle Uutiset 20.30ETFA
-OL,8, 20.55GUrheiluruutuFA
-OL,9, 21.00GItse asiassa kuultuna: Ralf
-OL,10,      GGothoniETFA
-OL,11, 21.57GSuuri vainoG(12)ETBA
-OL,12, 22.50GEl{m{ni tarinaG(12)BA
+OL,4, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,5, 20.00GAmerikan JennyETBA
+OL,6, 20.29GYle Uutiset 20.30ETFA
+OL,7, 20.55GUrheiluruutuFA
+OL,8, 21.05GItse asiassa kuultuna: Osmo
+OL,9,      GSoininvaaraETFA
+OL,10, 22.05GSuuri vainoG(12)ETBA
+OL,11, 22.57GBlue Lights - Belfastin poliisit
+OL,12,      G(16)FA
 OL,13,K
 OL,14,K
 OL,15,K

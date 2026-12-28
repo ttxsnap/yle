@@ -1,51 +1,159 @@
 DE,Yle TV1 HD
 PN,34601
-SC,0000
+SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Su 27.12.
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.50 Uusiutuva tiede:
-OL,5,BS{hk|aivoista teko{lykatastrofiin.
-OL,6,BTietokoneiden ja ATK:n historia
-OL,7,GKeksiv{tk| jo antiikin kreikkalaiset
-OL,8,Gensimm{isen tietokoneen vai kuuluuko
-OL,9,Gkunnia 1800-luvulla el{neelle Charles
-OL,10,GBabbagelle? Millaisia vaiheita
-OL,11,Gs{hk|aivojen eli tietokoneiden
-OL,12,Gkehityksess{ on n{hty? Tuleeko kohta
-OL,13,Gteko{lykatastrofi tai jopa teknologinen
-OL,14,Gsingulariteetti, joka aiheuttaa joko
-OL,15,Gdystopian tai utopian? ATK:n ja
-OL,16,Gtietokoneiden historiasta kertoo
-OL,17,Gteknologian kulttuurihistorian dosentti
-OL,18,GPetri Paju Turun yliopistosta.
-OL,19,GToimittajana Samppa Korhonen.
+OL,4,BKlo 15.00 Ina Mikkola & portinvartijat:
+OL,5,B"M{ oon se kala, joka ui vastavirtaan"
+OL,6,GMiten artisti nousee soittolistoille?
+OL,7,GNelonen Median musiikkisis{lt|jen
+OL,8,Gjohtaja Jussi M{ntysaari, Ruisrockin
+OL,9,Gpromoottori Mikko Niemel{ ja UMK-
+OL,10,Gvaikuttaja Tapio Hakanen kertovat,
+OL,11,Gmiten radiot, televisio ja festivaalit
+OL,12,Gkuratoivat suomalaisten musiikkimakua.
+OL,13,GWarner Music Finlandin toimitusjohtaja
+OL,14,GRamona Forsstr|m, Head of A&R Jukka
+OL,15,GImmonen ja markkinointijohtaja Isadora
+OL,16,GKamotskin paljastavat, mill{ perustein
+OL,17,Gartisti saa levytyssopimuksen. Indie-
+OL,18,Gartisti Neea River kertoo, miksi
+OL,19,Gkielt{ytyi levy-yhti|n huippudiilist{.
+OL,20,GAlan vaikuttaja Maiju Talvisto
+OL,21,Gpaljastaa, keit{ alalla syrjit{{n
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+OL,26,@md@AOUfO]
+PN,34602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.07 Faunin iltap{iv{
+OL,5,GBozza: Allegro vivo sonatiinista
+OL,6,Gvaskikvintetille (Brass Quintet
+OL,7,GM~nchen).
+OL,8,K
+OL,9,GPitsch: Pastoral-Praeludium (Hans
+OL,10,GLeenders, urut).
+OL,11,K
+OL,12,GAnonyymi: Schlaf, mein Kindelein
+OL,13,G(Dresdenin kamarikuoro/Hans-Christoph
+OL,14,GRademann).
+OL,15,K
+OL,16,GTuntematon: Good king Wenceslas
+OL,17,G(Tshekkoslovakian valtion FO/Peter
+OL,18,GBreiner).
+OL,19,K
+OL,20,GKansans{v. - Wade: Fantasia kahdesta
+OL,21,Gjoululaulusta (Anders Miolin, kitara).
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.05 Uutispodcast: Parhaat 2026:
+OL,5,BErkka Mikkonen todisti, miten Putin
+OL,6,Bteki v{hemmist|st{ vihollisen
+OL,7,GMillaista on el{{ homona Putinin
+OL,8,GVen{j{ll{, jossa
+OL,9,Gseksuaaliv{hemmist|ist{ on tehty maan
+OL,10,Gsis{inen vihollinen? T{t{ avaa Ylen
+OL,11,Gtoimittaja ja entinen Ven{j{n-
+OL,12,Gkirjeenvaihtaja Erkka Mikkonen
+OL,13,Galkuvuodesta ilmestyneess{ kirjassaan.
+OL,14,GMikkonen seurasi Ven{j{n
+OL,15,Gkonservatiivista k{{nnett{
+OL,16,Gaitiopaikalta asuessaan ja
+OL,17,Graportoidessaan niin Pietarista kuin
+OL,18,GMoskovasta - samaan aikaan kun h{n itse
+OL,19,Gpiilotteli homouttaan ja
+OL,20,Gparisuhdettaan. Haastattelijana Reetta
+OL,21,GR|nk{. Jakso on julkaistu 19.2.2026.
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+OL,26,@zDFLOh
+PN,34604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.35 Keinuva talo - Mika Kauhanen:
+OL,5,BKoti on tunne
+OL,6,GKoti saattaa olla ihmisen t{rkein
+OL,7,Gpaikka. Siell{ tulisi olla turvallinen
+OL,8,Golo ja viihtyis{{, lupa lev{t{ ja
+OL,9,Grentoutua, tulla hyv{ksytyksi.
+OL,10,GKansanmusiikissa koti ja kotiseutu on
+OL,11,Gkeskeinen aihe, siin{ ollaan juurilla.
+OL,12,GKuulemme kappaleita arktisesta
+OL,13,Gparatiisista, lakeudesta, l{hi|st{ ja
+OL,14,Gkodista tien p{{ll{, sek{ puhetta siit{
+OL,15,Gmiten kotia on m{{ritelty ja mit{ se
+OL,16,Gihmisille tutkitun tiedon mukaan
+OL,17,Gmerkitsee. Toimittajana Mika Kauhanen.
+OL,18,GUusinta helmikuulta 2026.
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,34602
-SC,0001
+PN,34605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Sj5$Q]CYle Radio 1             Su 27.12.
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.53 Klasariparatiisi: Terve,
-OL,5,Bmeren t{hti
-OL,6,GMaris stella, meren t{hti, on
-OL,7,Gkeskiaikainen vertauskuva Neitsyt
-OL,8,GMarialle. My|s keskitalven ruusu
-OL,9,Gkuvastaa Mariaa. Maria-hymneihin ovat
-OL,10,Glukemattomat s{velt{j{t s{velt{neet
-OL,11,Gsielukasta musiikkia. Lis{ksi kuullaan
-OL,12,Gjouluista s{ihkett{ Venetsiasta ja
-OL,13,Gviserryst{ Ranskasta.
-OL,14,GEva Tigerstedt avaa polkuja musiikkiin.
+OL,4,BKlo 18.35 Hengellisen musiikin
+OL,5,Btoivekonsertti
+OL,6,GHela: Kun Jeesus oli syntynyt
+OL,7,G(Kannelkellot/Inka Kinnunen, ja Laura
+OL,8,GSalminen, laulu, sek{ Sirkku Rintam{ki,
+OL,9,Gurut).
+OL,10,K
+OL,11,GL|ytty: Ilouutinen (Jaakko L|ytty).
+OL,12,K
+OL,13,GMaasalo: Tulemme Jeesus pienoises (Vox
+OL,14,GAurea/Sanna Salminen).
+OL,15,K
+OL,16,GAdam: Oi jouluy| (Ilta).
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34606
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.50 Iltahartaus
+OL,5,G"Kuningas muistaa Mordokain"
+OL,6,GN{yttelij{ Krista Kosonen lukee Esterin
+OL,7,Gkirjasta Raamattu 2028-k{{nn|ksen
+OL,8,Gmukaan. T{ss{ hartaudessa kuullaan
+OL,9,GEsterin kirjan luvusta 6:1-7:10
+OL,10,K
+OL,11,GLoppusyksyn raamatunluennassa kuullaan
+OL,12,Guusia Vanhan Testamentin k{{nn|ksi{
+OL,13,GJoonan, Ruutin ja Esterin kirjoista.
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -55,29 +163,165 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-PN,34603
-SC,0002
+PN,34607
+SC,0007
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Sj5$Q]CYle Radio 1             Su 27.12.
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.50 Uusiutuva tiede:
-OL,5,BS{hk|aivoista teko{lykatastrofiin.
-OL,6,BTietokoneiden ja ATK:n historia
-OL,7,GKeksiv{tk| jo antiikin kreikkalaiset
-OL,8,Gensimm{isen tietokoneen vai kuuluuko
-OL,9,Gkunnia 1800-luvulla el{neelle Charles
-OL,10,GBabbagelle? Millaisia vaiheita
-OL,11,Gs{hk|aivojen eli tietokoneiden
-OL,12,Gkehityksess{ on n{hty? Tuleeko kohta
-OL,13,Gteko{lykatastrofi tai jopa teknologinen
-OL,14,Gsingulariteetti, joka aiheuttaa joko
-OL,15,Gdystopian tai utopian? ATK:n ja
-OL,16,Gtietokoneiden historiasta kertoo
-OL,17,Gteknologian kulttuurihistorian dosentti
-OL,18,GPetri Paju Turun yliopistosta.
-OL,19,GToimittajana Samppa Korhonen.
+OL,4,BKlo 19.02 Tosi tarina: Jumalan soturit.
+OL,5,GMik{ saa ihmisen j{tt{m{{n entisen
+OL,6,Gel{m{ns{ ja pukemaan ylleen
+OL,7,GPelastusarmeijan univormun? P{ivi
+OL,8,GLeinon tekem{ss{ dokumentissa kolme
+OL,9,Gtuoretta pelastusarmeijalaista kertoo
+OL,10,Gkutsumuksestaan sopan, saippuan ja
+OL,11,Gsielunhoidon {{rell{. Uusinta vuodelta
+OL,12,G2020.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34608
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.28 Kun pahin tapahtuu J4: Matka
+OL,5,Bturistisaarelle - Playa del Inglesin
+OL,6,Bdekadenssi
+OL,7,GSisko matkustaa vuosia my|hemmin
+OL,8,Glomallaan Gran Canarialle katsomaan
+OL,9,Gpaikkoja, joissa veli vietti viimeiset
+OL,10,Ghetkens{. Maspalomasin dyyneill{ ja Las
+OL,11,GCanterasin rannalla sisko havainnoi
+OL,12,GKanariansaarten "pime{{" puolta ja
+OL,13,Gyritt{{ p{{tell{ veljens{ viimeisi{
+OL,14,Ghetki{. H{n saa my|s selville, miss{
+OL,15,Gveli Las Palmasissa majaili.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+OL,26,@tdHQOUXO]
+PN,34609
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.00 Tiedetrippi: K13J2 El{mmek|
+OL,5,Boikeasti vuodessa 1729?
+OL,6,GSaksalainen Heribert Illig esitteli
+OL,7,Gmullistavan teorian vuonna 1991. H{nen
+OL,8,Gomien tutkimustensa mukaan keskiaika on
+OL,9,Gsuurimmaksi osaksi keksitty ja
+OL,10,Ghistoriaa on v{{rennetty. Illig
+OL,11,Gjulkaisi aiheesta kirjan ja p{{si
+OL,12,Gesitt{m{{n v{itteit{{n televisiossa.
+OL,13,GTeoria keksityst{ keskiajasta on er{s
+OL,14,Gesimerkki pseudohistoriasta, siis
+OL,15,Gn{enn{ishistoriasta. Se tarkoittaa
+OL,16,Gtutkimukseksi naamioitua tai silt{
+OL,17,Gn{ytt{v{{ v{itett{.
+OL,18,G(15.6.2026)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34610
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.30 Tiedeykk|nen: Mit{ on
+OL,5,Beettinen kuunteleminen? Kuuntelemisen
+OL,6,Btutkimus laajentaa k{sityst{
+OL,7,Bkuuntelemisesta
+OL,8,GKuunteleminen on keskeinen taito
+OL,9,Gl{hisuhteissa, ty|paikoilla tai vaikka
+OL,10,Gosana oikeudenk{ynti{. Kuuntelemisesta
+OL,11,Gei kuitenkaan aina seuraa kokemus
+OL,12,Gsiit{, ett{ on tullut kuulluksi.
+OL,13,GTeko{lyn kanssa keskustellessa voi
+OL,14,Gsynty{ kokemus kuulluksi tulemisesta,
+OL,15,Gmutta keskustelun seurauksena ihmisen
+OL,16,Gkyky tarkastella omaa tilannettaan voi
+OL,17,Gkaventua.
+OL,18,K
+OL,19,GTiedeykk|sen haastateltavana on
+OL,20,Gtoistakymment{ vuotta kuuntelemista
+OL,21,Gtutkinut Sanna Ala-Kortesmaa. Ala-
+OL,22,GKortesmaa on viestinn{n vanhempi
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34611
+SC,0011
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.21 Aitiovieras: Kirjailija,
+OL,5,Bmuusikko Jarkko Martikainen - hyv{st{
+OL,6,Bel{m{st{
+OL,7,GMuusikko, kirjailija Jarkko Martikaisen
+OL,8,Gviimeisin kirjallinen teos on nimelt{{n
+OL,9,GKeskusteluja viisaasta el{m{st{. Se
+OL,10,Gsyntyi yhdess{, vastik{{n menehtyneen
+OL,11,Gn{yttelij{, Seela Sellan kanssa.
+OL,12,GMartikainen pohtii hyv{{ el{m{{. Jarmo
+OL,13,GLaitaneva haastattelee.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34612
+SC,0012
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G12/12
+OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.45 N{ist{ joululevyist{ en
+OL,5,Bluovu: Hannu Jurmu
+OL,6,GJoululla on aina ollut suuri merkitys
+OL,7,Gkanttori ja oopperalaulaja Hannu Jurmun
+OL,8,Gel{m{ss{. H{n on ollut kiinnostunut
+OL,9,Gniin joulun perinteist{ kuin
+OL,10,Gjoululaulujen historiastakin. Jurmun
+OL,11,Gtapasi joululevyjen {{rell{ Inari
+OL,12,GTilli.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

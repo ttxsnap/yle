@@ -4,63 +4,9 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 1/4
-OL,2,D]GP|rssis{hk|          27.12. klo 23.50
-OL,3,BHinta nytF0,25 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          28.12. klo 05.50
+OL,3,BHinta nytF0,70 snt/kWhB(sis. ALV:n)
 OL,4,CT{n{{nGklo 00-12 (hinta 15 min v{lein)
-OL,5,G00F  0,36G03F  0,00G06F  0,00G09F  0,11
-OL,6,G  F  0,34G  F  0,00G  F  0,00G  F  0,15
-OL,7,G  F  0,25G  F  0,00G  F  0,00G  F  0,18
-OL,8,G  F  0,22G  F  0,00G  F  0,00G  F  0,25
-OL,9,G01F  0,06G04F  0,00G07F  0,00G10F  0,25
-OL,10,G  F  0,01G  F  0,00G  F  0,00G  F  0,25
-OL,11,G  F  0,00G  F  0,00G  F  0,00G  F  0,25
-OL,12,G  F  0,00G  F  0,00G  F  0,00G  F  0,25
-OL,13,G02F  0,01G05F  0,00G08F  0,00G11F  0,25
-OL,14,G  F  0,02G  F  0,00G  F  0,00G  F  0,25
-OL,15,G  F  0,00G  F  0,00G  F  0,00G  F  0,25
-OL,16,G  F  0,00G  F  0,00G  F  0,05G  F  0,25
-OL,17,K
-OL,18,GP{iv{n alin/ylinF           0,00/0,36
-OL,19,GKuluvan p{iv{n keskihintaF       0,18
-OL,20,G3 edell. p{iv{n alin/ylinF  0,62/13,73
-OL,21,G7  vrk:n keskihintaF             6,42
-OL,22,G28 vrk:n keskihintaF             8,67
-OL,23,ETuntikeskihinnat 188CT{n{{n klo 12-24 >
-PN,18902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]CNord Pool                      G 2/4
-OL,2,D]GP|rssis{hk|          27.12. klo 23.50
-OL,3,BHinta nytF0,25 snt/kWhB(sis. ALV:n)
-OL,4,CT{n{{nGklo 12-24 (hinta 15min v{lein)
-OL,5,G12F  0,25G15F  0,25G18F  0,06G21F  0,25
-OL,6,G  F  0,27G  F  0,25G  F  0,25G  F  0,25
-OL,7,G  F  0,31G  F  0,25G  F  0,25G  F  0,25
-OL,8,G  F  0,32G  F  0,31G  F  0,25G  F  0,25
-OL,9,G13F  0,32G16F  0,25G19F  0,25G22F  0,25
-OL,10,G  F  0,32G  F  0,25G  F  0,25G  F  0,31
-OL,11,G  F  0,32G  F  0,25G  F  0,25G  F  0,29
-OL,12,G  F  0,32G  F  0,25G  F  0,25G  F  0,25
-OL,13,G14F  0,31G17F  0,17G20F  0,25G23F  0,34
-OL,14,G  F  0,31G  F  0,25G  F  0,25G  F  0,34
-OL,15,G  F  0,32G  F  0,25G  F  0,25G  F  0,31
-OL,16,G  F  0,34G  F  0,25G  F  0,25G  F  0,25
-OL,17,K
-OL,18,GP{iv{n alin/ylinF           0,00/0,36
-OL,19,GKuluvan p{iv{n keskihintaF       0,18
-OL,20,G3 edell. p{iv{n alin/ylinF  0,62/13,73
-OL,21,G7  vrk:n keskihintaF             6,42
-OL,22,G28 vrk:n keskihintaF             8,67
-OL,23,EKeskihinnat s.188CHuomenna klo 00-12 >>
-PN,18903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]CNord Pool                      G 3/4
-OL,2,D]GP|rssis{hk|          27.12. klo 23.55
-OL,3,BHinta nytF0,25 snt/kWhB(sis. ALV:n)
-OL,4,CHuomennaGklo 00-12 (hinta 15min v{lein)
 OL,5,G00F  0,36G03F  0,59G06F  0,62G09F  2,48
 OL,6,G  F  0,34G  F  0,59G  F  0,63G  F  2,79
 OL,7,G  F  0,34G  F  0,54G  F  0,87G  F  3,14
@@ -74,20 +20,20 @@ OL,14,G  F  0,63G  F  0,59G  F  1,38G  F  2,84
 OL,15,G  F  0,63G  F  0,63G  F  2,35G  F  3,14
 OL,16,G  F  0,63G  F  0,70G  F  2,60G  F  3,09
 OL,17,K
-OL,18,GHuomisen alin/ylinF         0,32/4,67
-OL,19,GHuomisen keskihintaF             2,39
-OL,20,G3 edell. p{iv{n alin/ylinF  0,62/13,73
-OL,21,G7  vrk:n keskihintaF             6,42
-OL,22,G28 vrk:n keskihintaF             8,67
-OL,23,EKeskihinnat s.188CHuomenna klo 12-24 >>
-PN,18904
-SC,0004
+OL,18,GP{iv{n alin/ylinF           0,32/4,67
+OL,19,GKuluvan p{iv{n keskihintaF       2,39
+OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
+OL,21,G7  vrk:n keskihintaF             5,04
+OL,22,G28 vrk:n keskihintaF             8,24
+OL,23,ETuntikeskihinnat 188CT{n{{n klo 12-24 >
+PN,18902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]CNord Pool                      G 4/4
-OL,2,D]GP|rssis{hk|          27.12. klo 23.50
-OL,3,BHinta nytF0,25 snt/kWhB(sis. ALV:n)
-OL,4,CHuomennaGklo 12-24 (hinta 15min v{lein)
+OL,1,D]CNord Pool                      G 2/4
+OL,2,D]GP|rssis{hk|          28.12. klo 05.50
+OL,3,BHinta nytF0,70 snt/kWhB(sis. ALV:n)
+OL,4,CT{n{{nGklo 12-24 (hinta 15min v{lein)
 OL,5,G12F  2,48G15F  2,79G18F  3,89G21F  3,76
 OL,6,G  F  3,14G  F  3,14G  F  3,76G  F  3,30
 OL,7,G  F  3,19G  F  3,76G  F  3,76G  F  3,10
@@ -101,9 +47,63 @@ OL,14,G  F  2,86G  F  3,76G  F  3,66G  F  3,14
 OL,15,G  F  3,22G  F  3,90G  F  3,30G  F  2,62
 OL,16,G  F  3,20G  F  3,90G  F  2,98G  F  2,37
 OL,17,K
-OL,18,GHuomisen alin/ylinF         0,32/4,67
-OL,19,GHuomisen keskihintaF             2,39
-OL,20,G3 edell. p{iv{n alin/ylinF  0,62/13,73
-OL,21,G7  vrk:n keskihintaF             6,42
-OL,22,G28 vrk:n keskihintaF             8,67
+OL,18,GP{iv{n alin/ylinF           0,32/4,67
+OL,19,GKuluvan p{iv{n keskihintaF       2,39
+OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
+OL,21,G7  vrk:n keskihintaF             5,04
+OL,22,G28 vrk:n keskihintaF             8,24
+OL,23,EKeskihinnat s.188CHuomenna klo 00-12 >>
+PN,18903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]CNord Pool                      G 3/4
+OL,2,D]GP|rssis{hk|          28.12. klo 05.50
+OL,3,BHinta nytF0,70 snt/kWhB(sis. ALV:n)
+OL,4,CHuomennaGklo 00-12 (hinta 15min v{lein)
+OL,5,G00F  2,77G03F   -  G06F   -  G09F   -
+OL,6,G  F  2,38G  F   -  G  F   -  G  F   -
+OL,7,G  F  2,33G  F   -  G  F   -  G  F   -
+OL,8,G  F  2,19G  F   -  G  F   -  G  F   -
+OL,9,G01F   -  G04F   -  G07F   -  G10F   -
+OL,10,G  F   -  G  F   -  G  F   -  G  F   -
+OL,11,G  F   -  G  F   -  G  F   -  G  F   -
+OL,12,G  F   -  G  F   -  G  F   -  G  F   -
+OL,13,G02F   -  G05F   -  G08F   -  G11F   -
+OL,14,G  F   -  G  F   -  G  F   -  G  F   -
+OL,15,G  F   -  G  F   -  G  F   -  G  F   -
+OL,16,G  F   -  G  F   -  G  F   -  G  F   -
+OL,17,K
+OL,18,GHuomisen alin/ylinF          -  /   -
+OL,19,GHuomisen keskihintaF                -
+OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
+OL,21,G7  vrk:n keskihintaF             5,04
+OL,22,G28 vrk:n keskihintaF             8,24
+OL,23,EKeskihinnat s.188CHuomenna klo 12-24 >>
+PN,18904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]CNord Pool                      G 4/4
+OL,2,D]GP|rssis{hk|          28.12. klo 05.50
+OL,3,BHinta nytF0,70 snt/kWhB(sis. ALV:n)
+OL,4,CHuomennaGklo 12-24 (hinta 15min v{lein)
+OL,5,G12F   -  G15F   -  G18F   -  G21F   -
+OL,6,G  F   -  G  F   -  G  F   -  G  F   -
+OL,7,G  F   -  G  F   -  G  F   -  G  F   -
+OL,8,G  F   -  G  F   -  G  F   -  G  F   -
+OL,9,G13F   -  G16F   -  G19F   -  G22F   -
+OL,10,G  F   -  G  F   -  G  F   -  G  F   -
+OL,11,G  F   -  G  F   -  G  F   -  G  F   -
+OL,12,G  F   -  G  F   -  G  F   -  G  F   -
+OL,13,G14F   -  G17F   -  G20F   -  G23F   -
+OL,14,G  F   -  G  F   -  G  F   -  G  F   -
+OL,15,G  F   -  G  F   -  G  F   -  G  F   -
+OL,16,G  F   -  G  F   -  G  F   -  G  F   -
+OL,17,K
+OL,18,GHuomisen alin/ylinF          -  /   -
+OL,19,GHuomisen keskihintaF                -
+OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
+OL,21,G7  vrk:n keskihintaF             5,04
+OL,22,G28 vrk:n keskihintaF             8,24
 OL,23,ETuntikeskihinnat 188CT{n{{n klo 00-12 >

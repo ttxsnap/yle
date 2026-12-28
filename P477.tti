@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/13
+OL,1,D]G         SUPERTRIPLA 1         G 1/10
 OL,2,K
 OL,3,BM M{kiviikko miehet, kokonaiskilpailu
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/13
+OL,1,D]G         SUPERTRIPLA 2         G 2/10
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -55,7 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/13
+OL,1,D]G         SUPERTRIPLA 3         G 3/10
 OL,2,K
 OL,3,BMAmpumahiihto, World Team Challenge - S
 OL,5,K
@@ -81,7 +81,7 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 4/13
+OL,1,D]G         SUPERTRIPLA 4         G 4/10
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -107,59 +107,7 @@ PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 5/13
-OL,2,K
-OL,3,BM        Saksa U20 - Suomi U20
-OL,5,K
-OL,6,Bkilpailu 1: Lopputulos
-OL,7,K
-OL,8,G 1 1-5              15 2-2
-OL,9,G 2 1-6              16 3-3
-OL,10,G 3 1-7              17 3-1
-OL,11,G 4 1-8              18 Muu tulos
-OL,12,G 5 2-4
-OL,13,G 6 2-5
-OL,14,G 7 2-6
-OL,15,G 8 2-7
-OL,16,G 9 2-8
-OL,17,G10 3-4
-OL,18,G11 3-5
-OL,19,G12 3-6
-OL,20,G13 3-7
-OL,21,G14 3-8
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ma 28.12. klo 03.30.
-PN,47706
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 6/13
-OL,2,K
-OL,3,BM        Saksa U20 - Suomi U20
-OL,5,K
-OL,6,Bkilpailu 2: Suomen avausmaalin tekij{
-OL,7,K
-OL,8,G 1 Oliver Suvanto   15 Max Laatikainen
-OL,9,G 2 Oscar Hemming    16 Muu pelaaja/Ei m
-OL,10,G 3 Matias Vanhanen
-OL,11,G 4 Max Westerg}rd
-OL,12,G 5 Jeremi Virtanen
-OL,13,G 6 Luca Santala
-OL,14,G 7 Paavo Fugleberg
-OL,15,G 8 Jere Somervuori
-OL,16,G 9 Jesse P{rssinen
-OL,17,G10 Atte Joki
-OL,18,G11 Anttoni Uronen
-OL,19,G12 Rasmus K{m{r{ine
-OL,20,G13 Lasse Boelius
-OL,21,G14 Veeti Ruotsalain
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ma 28.12. klo 03.30.
-PN,47707
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 7/13
+OL,1,D]G         P[IV[N TRIO 1         G 5/10
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -181,11 +129,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47708
-SC,0008
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 8/13
+OL,1,D]G         P[IV[N TRIO 1         G 6/10
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -207,11 +155,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47709
-SC,0009
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 9/13
+OL,1,D]G         P[IV[N TRIO 1         G 7/10
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -233,37 +181,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47710
-SC,0010
+PN,47708
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G10/13
-OL,2,K
-OL,3,BM        Otteluiden maalim{{r{t
-OL,5,K
-OL,6,Bkilpailu 1: Montreal - Dallas
-OL,7,Bkilpailu 2: Anaheim - Colorado
-OL,8,Bkilpailu 3: Saksa U20 - Suomi U20
-OL,9,K
-OL,10,G 1 0-1 maalia
-OL,11,G 2 2 maalia
-OL,12,G 3 3 maalia
-OL,13,G 4 4 maalia
-OL,14,G 5 5 maalia
-OL,15,G 6 6 maalia
-OL,16,G 7 7 maalia
-OL,17,G 8 8 maalia
-OL,18,G 9 9 maalia
-OL,19,G10 10 maalia
-OL,20,G11 11 maalia
-OL,21,G12 12 maalia tai yli
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ma 28.12. klo 02.00.
-PN,47711
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G11/13
+OL,1,D]G         P[IV[N TRIO 3         G 8/10
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -285,11 +207,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 28.12. klo 20.00.
-PN,47712
-SC,0012
+PN,47709
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G12/13
+OL,1,D]G         P[IV[N TRIO 4         G 9/10
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -311,11 +233,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ma 28.12. klo 18.30.
-PN,47713
-SC,0013
+PN,47710
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G13/13
+OL,1,D]G         P[IV[N TRIO 5         G10/10
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

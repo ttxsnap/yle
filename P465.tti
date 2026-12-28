@@ -1,17 +1,45 @@
 DE,Yle TV1 HD
-PN,46500
-SC,0000
+PN,46501
+SC,0001
 PS,8140
-OL,1,D]G       OULU 27.12. L[HT\ 7
+CT,8,T
+OL,1,D]G       VERMO 26.12. L[HT\ 7    G 1/3
 OL,2,B]D      TROIKKA-PELIN TULOKSET
 OL,3,K
 OL,4,         BSIJABNOBNIMI
 OL,5,K
-OL,6,            1.  8 Felix Orlando
+OL,6,            1.  5 Likan Lupaus
 OL,7,K
-OL,8,            2.  2 Highlight Bogeyman
+OL,8,            2.  2 Comistus
 OL,9,K
-OL,10,            3.  5 Black Revenge
+OL,10,            3.  4 Villan Hurmuri
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A11
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,           5- 2- 4: 203,37
+OL,22,K
+OL,23,D]G       VAIHTO    12 210,94 e
+PN,46502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G      VERMO 26.12. L[HT\ 11    G 2/3
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1.  4 V.G. Over Speed
+OL,7,K
+OL,8,            2.  6 Whirlwind
+OL,9,K
+OL,10,            3.  9 Precise Pulsion
 OL,11,K
 OL,12,K
 OL,13,          Poissa: -
@@ -22,9 +50,33 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,         BTROIKKA-KERROIN
-OL,21,           8- 2- 5: 63,96
+OL,21,           4- 6- 9: 38,59
 OL,22,K
-OL,23,D]G       VAIHTO     8 932,82 e
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,D]G       VAIHTO    11 191,33 e
+PN,46503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G      VERMO 26.12. L[HT\ 12    G 3/3
+OL,2,B]D      TROIKKA-PELIN TULOKSET
+OL,3,K
+OL,4,         BSIJABNOBNIMI
+OL,5,K
+OL,6,            1. 10 Dundee As
+OL,7,K
+OL,8,            2.  3 Grande No Less
+OL,9,K
+OL,10,            3.  6 Gianluca
+OL,11,K
+OL,12,K
+OL,13,          Poissa:A1
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,         BTROIKKA-KERROIN
+OL,21,          10- 3- 6: 98,71
+OL,22,K
+OL,23,D]G       VAIHTO    11 085,25 e

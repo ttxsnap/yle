@@ -5,26 +5,26 @@ PS,8140
 CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G27.12.G 1/2
 OL,2,K
-OL,3, Houston      - Oklahoma    F    60-56
-OL,4,F(27-31, 33-25)
+OL,3, Houston      - Oklahoma    B   102-119
+OL,4,B(27-31, 33-25, 19-32, 23-31)
 OL,5,K
-OL,6, Cleveland    - Washington      G01.00
-OL,7,K
-OL,8, New York     - Brooklyn        G01.00
-OL,9,K
-OL,10, Miami        - Charlotte       G01.00
+OL,6, Cleveland    - Washington  B   123-104
+OL,7,B(30-29, 23-23, 39-20, 31-32)
+OL,8,K
+OL,9, New York     - Brooklyn    B   115-106
+OL,10,B(29-36, 27-24, 31-22, 28-24)
 OL,11,K
-OL,12, Orlando      - Milwaukee       G01.00
-OL,13,K
-OL,14, Sacramento   - Utah            G01.00
-OL,15,K
-OL,16, Detroit      - Portland        G02.00
+OL,12, Miami        - Charlotte   B   123-129
+OL,13,B(38-27, 30-37, 19-38, 36-27)
+OL,14,K
+OL,15, Orlando      - Milwaukee   B   113-92
+OL,16,B(31-24, 23-23, 34-19, 25-26)
 OL,17,K
-OL,18, San Antonio  - Atlanta         G02.00
-OL,19,K
-OL,20, Denver       - Indiana         G03.00
-OL,21,K
-OL,22, Golden State - Minnesota       G03.30
+OL,18, Sacramento   - Utah        B   117-122
+OL,19,B(26-39, 34-36, 33-22, 24-25)
+OL,20,K
+OL,21, Detroit      - Portland    B   104-97
+OL,22,B(34-14, 31-26, 22-25, 17-32)
 OL,23,K
 PN,27702
 SC,0002
@@ -32,20 +32,20 @@ PS,8140
 CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G28.12.G 2/2
 OL,2,K
-OL,3, LA Clippers  - Philadelphia    G04.00
-OL,4,K
-OL,5, LA Lakers    - Memphis         G04.00
-OL,6,K
-OL,7,K
+OL,3, San Antonio  - Atlanta     B   132-96
+OL,4,B(28-19, 37-22, 38-31, 29-24)
+OL,5,K
+OL,6, Denver       - Indiana     B   125-102
+OL,7,B(38-23, 20-19, 30-29, 37-31)
 OL,8,K
-OL,9,K
-OL,10,K
+OL,9, Golden State - Minnesota   F   100-104
+OL,10,F(33-16, 22-32, 20-31, 25-25)
 OL,11,K
-OL,12,K
-OL,13,K
+OL,12, LA Clippers  - PhiladelphiaF    97-95
+OL,13,F(30-34, 28-27, 27-28, 12-6)
 OL,14,K
-OL,15,K
-OL,16,K
+OL,15, LA Lakers    - Memphis     F    82-73
+OL,16,F(25-30, 24-27, 33-16)
 OL,17,K
 OL,18,K
 OL,19,K
