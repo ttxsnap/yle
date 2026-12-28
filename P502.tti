@@ -3,7 +3,34 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          LAUANTAI   G 1/5
+OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
+OL,2,K
+OL,3,BPaluuliikenne vilkastuu t{n{{n Etel{-
+OL,4,BSavossa
+OL,5,GIt{-Suomen poliisi valvoo
+OL,6,Gpaluuliikennett{ valtateill{.
+OL,7,FPaluuliikenne vilkastuu t{n{{n
+OL,8,Fmaanantaina p{iv{n aikana. It{-Suomen
+OL,9,Fpoliisista kerrotaan, ett{ joulun
+OL,10,Fj{lkeinen liikenne alkoi eilen
+OL,11,Fsunnuntaina. Viikonlopun liikenne sujui
+OL,12,Fnormaalisti Etel{-Savossa.
+OL,13,GIt{-Suomen poliisilaitoksen
+OL,14,Grikosylikonstaapeli Maiju M{kel{
+OL,15,Gkertoo, ett{ poliisi valvoo t{n{{n
+OL,16,Gliikennett{ kohdennetusti valtateill{
+OL,17,Gja isommilla v{ylill{.
+OL,18,FM{kel{n mukaan autoilijoiden tulisi
+OL,19,Fvarata aikaa ja malttia matkantekoon,
+OL,20,Fsill{ n{kyvyys voi olla t{n{{n heikkoa
+OL,21,Fvesisateen ja sumun takia.
+OL,22,K
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          LAUANTAI   G 2/5
 OL,2,K
 OL,3,BUrho Kekkosen suosiman Orilammen majan
 OL,4,Btulevaisuus turvattiin kaupoilla, jotka
@@ -26,11 +53,11 @@ OL,20,Fmatkailijoita.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TORSTAI    G 2/5
+OL,1,D]GEtel{-Savo          TORSTAI    G 3/5
 OL,2,K
 OL,3,BKangasniemell{ suojeltiin seitsem{n
 OL,4,Bhehtaaria 130-vuotiasta mets{{
@@ -53,11 +80,11 @@ OL,20,Fvinkin alun perin It{-Suomen
 OL,21,Felinvoimakeskukselta, joka oli
 OL,22,Fhuomannut tilan ja toivonut sen
 OL,23,Fsuojelua.
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BM{ntyharju aikoo lakkauttaa Keinulan ja
 OL,4,BKuuttilan p{iv{kodit
@@ -80,11 +107,11 @@ OL,20,Fp{iv{koti.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BH{t{majoituksen tarve kasvaa
 OL,4,Bjuhlapyhin{ - Eloisa lis{{ jouluksi
@@ -108,31 +135,3 @@ OL,21,FDegerlund kertoo, ett{ valmiutta
 OL,22,Fnostetaan aiempien vuosien kokemusten
 OL,23,Fkautta.
 OL,26,@ldFMOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,B[iti ja veli n{kiv{t, kun nuori mies
-OL,4,Bpuukotettiin hengilt{ p{{tt{j{isiltana
-OL,5,B- tekij{lle yli yhdeks{n vuoden tuomio
-OL,6,Btaposta
-OL,7,GPieks{m{ell{ koulun p{{tt{j{isjuhlien
-OL,8,Gkeskell{ tapahtuneella rikoksella oli
-OL,9,Glukuisia silminn{kij|it{.
-OL,10,FParikymppinen Jaromir Aleksei Nyyss|nen
-OL,11,Fon tuomittu yli 9 vuoden
-OL,12,Fvankeusrangaistukseen Pieks{m{ell{
-OL,13,Ftoukokuun lopussa tapahtuneesta
-OL,14,Fhenkirikoksesta. Etel{-Savon
-OL,15,Fk{r{j{oikeus antoi tuomion taposta.
-OL,16,GRikos tapahtui p{{tt{j{isp{iv{n iltana
-OL,17,GPieks{m{en keskustan l{heisyydess{
-OL,18,GHiekanp{{n rannassa, jossa oli paikalla
-OL,19,Gpaljon nuoria.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@md@AOh

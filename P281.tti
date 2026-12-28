@@ -1,48 +1,20 @@
 DE,Yle TV1 HD
-PN,28101
-SC,0001
+PN,28100
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]DSHL-J[[KIEKKO         D]G26.12.G 1/2
+OL,1,C]DSHL-J[[KIEKKO         D]G28.12.  1/1
 OL,2,K
-OL,3, Bryn{s         - Timr}        B    5-1
-OL,4,FLarsson        3FHeikkinen      1
-OL,5,FR|din         18
-OL,6,FAnderson-Dolan36
-OL,7,FLarsson       38
-OL,8,FFj{llby       50
-OL,9,K
-OL,10, Malm|          - Link|ping    B    2-0
-OL,11,FVesterheim    10
-OL,12,FPaulsen       19
-OL,13,K
-OL,14, Skellefte}     - Lule}        B    1-3
-OL,15,FNordlund      42BKoppanen      28
-OL,16,                 B(Laaksonen)
-OL,17,                 FEriksson      54
-OL,18,                 BKoppanen      54
-OL,19,                 B(Laaksonen)
-OL,20,K
-OL,21, F{rjestad      - Bj|rkl|ven   B vl 2-1
-OL,22,FBerglund       4FKovacs        55
-OL,23,E\by-Olsen     65B(Reunanen)
-PN,28102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]DSHL-J[[KIEKKO         D]G26.12.G 2/2
-OL,2,K
-OL,3, HV 71          - R|gle        B    2-3
-OL,4,FAng            1FOlofsson      16
-OL,5,FBorgman       13FZaar          33
-OL,6,                 FClurman       35
-OL,7,K
-OL,8, \rebro         - V{xj|        B    3-0
-OL,9,BKossila       14
-OL,10,B(Salo)
-OL,11,FStockselius   26
-OL,12,FWikman        33
-OL,13,K
+OL,3, Djurg}rden     - HV 71          G20.00
+OL,4,K
+OL,5, Bj|rkl|ven     - Malm|          G20.00
+OL,6,K
+OL,7, Link|ping      - Lule}          G20.00
+OL,8,K
+OL,9, R|gle          - F{rjestad      G20.00
+OL,10,K
+OL,11, Timr}          - Skellefte}     G20.00
+OL,12,K
+OL,13, V{xj|          - Bryn{s         G20.00
 OL,14,K
 OL,15,K
 OL,16,K
@@ -53,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

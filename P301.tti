@@ -3,80 +3,53 @@ PN,30101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 1/3
+OL,1,A]         C]                   A D 1/2
 OL,2,A]CTV1     C]A    Maanantai 28.12.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Amerikan vallankumous
-OL,5,      G(12)BAC>351
-OL,6, 08.00GYle Uutiset 8.00ETFA
-OL,7, 08.05GAvara luonto: El{inten perhe-
-OL,8,      Gel{m{{ETBAC>351
-OL,9, 08.55GKirjava luontoBAC>351
-OL,10, 09.00GYle Uutiset 9.00ETFA
-OL,11, 09.05GKaipuu maalleBAC>351
-OL,12, 09.30GPieni rakkaustarinaETC>351
-OL,13, 10.00GYle Uutiset 10.00ETFA
-OL,14, 10.05GLa Promesa - Salaisuuksien
-OL,15,      GkartanoG(S)BAC>351
-OL,16, 11.00GJumalanpalvelusETBA
-OL,17, 12.00GEgenlandETBAC>351
-OL,18, 12.30GJoulukaupan mysteeritG(7)BAC>351
-OL,19, 13.11GKaksi hauskaa vekkuliaG(S)ETBA
-OL,20,      C>357 &351
-OL,21,K
+OL,4, 10.05GLa Promesa - Salaisuuksien
+OL,5,      GkartanoG(S)BAC>351
+OL,6, 11.00GJumalanpalvelusETBA
+OL,7, 12.00GEgenlandETBAC>351
+OL,8, 12.30GJoulukaupan mysteeritG(7)BAC>351
+OL,9, 13.11GKaksi hauskaa vekkuliaG(S)ETBA
+OL,10,      C>357 &351
+OL,11, 14.38GTulossa: Olin nahjuksen vaimoG(S)
+OL,12,      ETC>351
+OL,13, 14.45GEl{v{ arkisto: Lapin postiaETBA
+OL,14,      C>351
+OL,15, 14.55GKadonneet perij{tBAC>351
+OL,16, 15.55GYle Uutiset Erikoisl{hetysETFA
+OL,17, 16.50GNovosti YleFA
+OL,18, 16.55GYle Uutiset viittomakielell{FA
+OL,19, 17.00GYle Uutiset 17.00ETFA
+OL,20, 17.10GJoulukaupan mysteeritG(12)BAC>351
+OL,21, 17.50GKuinka nainen sai housutETC>351
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,30102
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 2/3
+OL,1,A]         C]                   A D 2/2
 OL,2,A]CTV1     C]A    Maanantai 28.12.
 OL,3,Q#########^S############################
-OL,4, 14.38GTulossa: Olin nahjuksen vaimoG(S)
-OL,5,      ETC>351
-OL,6, 14.45GEl{v{ arkisto: Lapin postiaETBA
-OL,7,      C>351
-OL,8, 14.55GKadonneet perij{tBAC>351
-OL,9, 15.55GKieltolaki: NousuETBAC>351
-OL,10, 16.46GDigitreenitETBAC>351
-OL,11, 16.50GNovosti YleFA
-OL,12, 16.55GYle Uutiset viittomakielell{FA
-OL,13, 17.00GYle Uutiset 17.00ETFA
-OL,14, 17.10GJoulukaupan mysteeritG(12)BAC>351
-OL,15, 17.50GKuinka nainen sai housutETC>351
-OL,16, 18.00GYle Uutiset 18.00ETFA
-OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,18, 18.29GPeltsin toinen luontoETBAC>352
-OL,19, 19.00GHolmberg HolmbergeistaG(S)ETBA
-OL,20,      C>352
-OL,21, 20.00GVeli-Matti ja ankara {itiETBA
-OL,22,      C>352
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
-PN,30103
-SC,0003
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 3/3
-OL,2,A]CTV1     C]A    Maanantai 28.12.
-OL,3,Q#########^S############################
-OL,4, 20.29GYle Uutiset 20.30ETFA
-OL,5, 20.55GUrheiluruutuFA
-OL,6, 21.00GItse asiassa kuultuna: Ben
-OL,7,      GZyskowiczETBAC>352
-OL,8, 22.00GSuuri vainoG(12)ETBAC>352
-OL,9, 22.55GKokkonen KokkosestaETBAC>352
-OL,10, 23.52GLe bureau, vakoojaverkostoG(12)
-OL,11,      C>352
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4, 18.00GYle Uutiset 18.00ETFA
+OL,5, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,6, 18.29GPeltsin toinen luontoETBAC>352
+OL,7, 19.00GHolmberg HolmbergeistaG(S)ETBA
+OL,8,      C>352
+OL,9, 20.00GVeli-Matti ja ankara {itiETBA
+OL,10,      C>352
+OL,11, 20.29GYle Uutiset 20.30ETFA
+OL,12, 20.55GUrheiluruutuFA
+OL,13, 21.00GItse asiassa kuultuna: Ben
+OL,14,      GZyskowiczETBAC>352
+OL,15, 22.00GSuuri vainoG(12)ETBAC>352
+OL,16, 22.55GKokkonen KokkosestaETBAC>352
+OL,17, 23.52GLe bureau, vakoojaverkostoG(12)
+OL,18,      C>352
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]C    TV-ohjelmien hakemisto s.C300
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315

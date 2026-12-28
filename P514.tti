@@ -3,7 +3,62 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        SUNNUNTAI  G 1/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 1/5
+OL,2,K
+OL,3,BMuumeille ja hiiht{jille tulee h{{t|,
+OL,4,Bjos Lepp{virran hiihtoputkeen tulee
+OL,5,Bdatakeskus
+OL,6,GLepp{virran kunnanjohtajan Matti
+OL,7,GRaatikaisen mukaan datakeskus toisi
+OL,8,Gkunnalle enemm{n tuloja kuin maan alla
+OL,9,Goleva matkailukohde.
+OL,10,FMuumien j{{luolan uusin n{yttely on
+OL,11,Fjuuri avautunut maanalaisessa
+OL,12,Fhiihtotunnelissa Lepp{virralla Pohjois-
+OL,13,FSavossa. T{ll{ kertaa n{yttelyn teemana
+OL,14,Fon Taikurin hattu.
+OL,15,GJ{{st{ tehdyt muumihahmot seikkailevat
+OL,16,Gkylpyl{hotelli Vesileppiksen
+OL,17,Galapuolella olevassa luolassa, jossa ne
+OL,18,Govat houkutelleet matkailijoita jo
+OL,19,Gkahdeksatta vuotta.
+OL,20,FVesileppiksen toimitusjohtajan Esa
+OL,21,FSalmiheimon mukaan muumeja k{y
+OL,22,Fvuosittain katsomassa kolmisenkymment{
+OL,23,Ftuhatta ihmist{.
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        MAANANTAI  G 2/5
+OL,2,K
+OL,3,BJo l{hes umpeenkasvanut rantatontti sai
+OL,4,Buuden omistajan Kuopiossa - Kallaveden
+OL,5,Brannalle nousee pientaloja
+OL,6,GTontin myynti{ hidasti alueella tehty
+OL,7,Gliito-oravahavainto.
+OL,8,FPitk{{n myynniss{ ollut rantatontti on
+OL,9,Fsaanut uuden omistajan Kuopion
+OL,10,FKelloniemess{. Paikalla toimi
+OL,11,Fvuosikymmenien ajan puutarha-alan
+OL,12,Fyritys.
+OL,13,GUusi omistaja Ragent osakeyhti| aikoo
+OL,14,Grakentaa tontille asiakkailleen
+OL,15,Gyksil|llisesti suunniteltuja omakoti-
+OL,16,Gja rivitaloja.
+OL,17,FVajaan kolmen hehtaarin kokoisen tontin
+OL,18,Fmyymisess{ on ollut haasteita, koska
+OL,19,Falueella on havaittu liito-oravia.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldM[Oh
+PN,51403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,B"Min{ unohdan pojat", nuori Jonna
 OL,4,BOjalammi kirjoitti - nyt p{iv{kirjat
@@ -27,11 +82,11 @@ OL,21,FMerkinn{t on tehnyt teologian
 OL,22,Fyliopistonlehtori Jonna Ojalammi 12-13-
 OL,23,Fvuotiaana.
 OL,26,@kd@AO]TO]lDJTOhuDGNO]wDGNO]~DRdOh
-PN,51402
-SC,0002
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 2/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BKuopion kaupungin entisten
 OL,4,Bty|ntekij|iden tietoja vuoti
@@ -47,7 +102,7 @@ OL,13,Fty|ntekij|iden henkil|tietoja on
 OL,14,Fvuotanut ulkopuolisille.
 OL,15,GTietoturvaloukkaus havaittiin 13.
 OL,16,Gjoulukuuta. Tietovuoto on tapahtunut
-OL,17,Gkaupungin alihankkijan Istekkin
+OL,17,GKuopion kaupungin Istekin alihankkijan
 OL,18,Gj{rjestelm{ss{. Istekki toimii
 OL,19,Gkaupungin ICT-palveluiden
 OL,20,Gsidosyksikk|n{.
@@ -55,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mdN]Oh
-PN,51403
-SC,0003
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 3/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKuopiossa tapahtuneen Jynk{nlahden
 OL,4,Bkoulun yliajo-onnettomuuden tutkinnat
@@ -81,58 +136,4 @@ OL,19,Fkoppim|nkij{ll{ kahden 13-vuotiaan
 OL,20,Ftyt|n p{{lle. Tyt|t kulkivat tuolloin
 OL,21,Fkevyen liikenteen v{yl{ll{. Molemmat
 OL,22,Floukkaantuivat.
-OL,23,K
-PN,51404
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BIlmainen jouluateria kokoaa j{lleen
-OL,4,Bkuopiolaisia yhteen
-OL,5,GPerinteinen ilmainen jouluateria
-OL,6,Gj{rjestet{{n 4. kerran Hatsalan
-OL,7,Gkoululla Kuopiossa.
-OL,8,FHatsalan koulun keitti|ss{ Kuopiossa
-OL,9,Ftuoksuu vastaleivotuille
-OL,10,Fjoulutortuille. Vapaaehtoiset ihmiset
-OL,11,Fovat valmistelemassa ilmaista
-OL,12,Fjouluateriaa.
-OL,13,GViime vuonna vieraita oli noin
-OL,14,Gviisisataa, ja nyt on varauduttu v{h{n
-OL,15,Gsuurempaan joukkoon. Paikalle odotetaan
-OL,16,Gjouluaattona 600 vierasta.
-OL,17,FTarjolla on kinkkua ja laatikoita eli
-OL,18,Fperinteist{ joulup|yd{n antia. Jokainen
-OL,19,Fk{vij{ saa my|s pienen lahjapaketin.
-OL,20,FKuivatavaroita on ker{tty muun muassa
-OL,21,Fkauppojen ker{yksiss{, ja lahjoituksia
-OL,22,Fon tullut my|s muilta.
-OL,23,K
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BAutoilija k{{ntyi mopoilijan p{{lle
-OL,4,BIisalmessa tiistai-iltana
-OL,5,GMopon kyydiss{ olleet kaksi nuorta
-OL,6,Gloukkaantuivat onnettomuudessa
-OL,7,Gliev{sti. Poliisi ep{ilee henkil|auton
-OL,8,Gkuljettajaa liikenneturvallisuuden
-OL,9,Gvaarantamisesta.
-OL,10,FMopoilija t|rm{si eteen k{{ntyneen
-OL,11,Fauton kylkeen tiistai-iltana
-OL,12,FIisalmessa.
-OL,13,GMolemmat mopon kyydiss{ olleet nuoret
-OL,14,Gloukkaantuivat liev{sti. Heid{t
-OL,15,Gkuljetettiin sairaalaan tutkittavaksi.
-OL,16,FOnnettomuus sattui Kilpivirrantiell{,
-OL,17,Fkun Teollisuuskadulle k{{ntym{ss{ ollut
-OL,18,Fautoilija t|rm{si Kilpivirrantiet{
-OL,19,Fpitkin ajaneeseen mopoilijaan.
-OL,20,GPoliisi ep{ilee henkil|auton
-OL,21,Gkuljettajaa liikenneturvallisuuden
-OL,22,Gvaarantamisesta.
 OL,23,K

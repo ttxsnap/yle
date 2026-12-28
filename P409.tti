@@ -1,55 +1,27 @@
 DE,Yle TV1 HD
-PN,40901
-SC,0001
+PN,40900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 28.12. klo 5
+OL,3,T*/%D]CEnnakkovaroitukset 28.12. klo 11
 OL,4,K
-OL,5,GPirkanmaan, Keski-Suomen, Pohjois-
-OL,6,GSavon, Pohjois-Karjalan, Etel{-
-OL,7,GPohjanmaan, Keski-Pohjanmaan, Pohjois-
-OL,8,GPohjanmaan ja Kainuun maakunnissa sek{
-OL,9,GEtel{-Lapissa huonon ajokelin
-OL,10,Gtodenn{k|isyys on 40 % tiistaina lumi-
-OL,11,Gtai r{nt{sateen vuoksi.
-OL,12,K
-OL,13,GKeski-Suomen, Pohjois-Savon, Pohjois-
-OL,14,GKarjalan, Pohjois-Pohjanmaan ja Kainuun
-OL,15,Gmaakunnissa sek{ Etel{-Lapissa huonon
-OL,16,Gajokelin todenn{k|isyys on 30 %
-OL,17,Gkeskiviikkona lumi- tai r{nt{sateen
-OL,18,Gvuoksi.
-OL,19,K
-OL,20,GMaan keskiosassa huonon ajokelin
-OL,21,Gtodenn{k|isyys on 30 % torstaina lumi-
-OL,22,Gtai r{nt{sateen vuoksi.
-OL,23,K
-PN,40902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 28.12. klo 5
-OL,4,K
-OL,5,GMaan pohjoisosassa huonon ajokelin
-OL,6,Gtodenn{k|isyys on 20 % perjantaina
-OL,7,Glumi- tai r{nt{sateen vuoksi.
-OL,8,K
-OL,9,GEnnakkovaroitukset koskevat seuraavan
-OL,10,G24 tunnin j{lkeist{ aikaa.
+OL,5,GKeski-Suomen, Pohjois-Savon, Pohjois-
+OL,6,GKarjalan, Pohjois-Pohjanmaan ja Kainuun
+OL,7,Gmaakunnissa sek{ Etel{-Lapissa huonon
+OL,8,Gajokelin todenn{k|isyys on 30 %
+OL,9,Gkeskiviikkona lumi- tai r{nt{sateen
+OL,10,Gvuoksi.
 OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,12,GMaan keskiosassa huonon ajokelin
+OL,13,Gtodenn{k|isyys on 30 % torstaina lumi-
+OL,14,Gtai r{nt{sateen vuoksi.
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,16,GMaan pohjoisosassa huonon ajokelin
+OL,17,Gtodenn{k|isyys on 20 % perjantaina
+OL,18,Glumi- tai r{nt{sateen vuoksi.
 OL,19,K
-OL,20,K
-OL,21,K
+OL,20,GEnnakkovaroitukset koskevat seuraavan
+OL,21,G24 tunnin j{lkeist{ aikaa.
 OL,22,K
-OL,23,D]G  Voimassaolevat varoitukset s. 401
+OL,23,K

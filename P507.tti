@@ -3,7 +3,34 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         LAUANTAI   G 1/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 1/5
+OL,2,K
+OL,3,BYksi vangittu murhan yrityksist{
+OL,4,BKouvolassa
+OL,5,GKaksi loukkaantui ammuskelussa l{hell{
+OL,6,Gkaupungin keskustaa juuri ennen joulua.
+OL,7,GPoliisilla oli iso operaatio
+OL,8,Gkerrostaloalueella.
+OL,9,FKymenlaakson k{r{j{oikeus on vanginnut
+OL,10,Fyhden henkil|n ep{iltyn{ kahden murhan
+OL,11,Fyrityksesta Kouvolassa jouluaaton
+OL,12,Faattona. Vangitseminen tehtiin
+OL,13,Ftodenn{k|isin syin. K{r{j{oikeus
+OL,14,Fvangitsi ep{illyn joulup{iv{n{, kertoo
+OL,15,Fpoliisi tiedotteessaan.
+OL,16,GKaksi ihmist{ loukkaantui
+OL,17,Gv{kivaltaisessa v{likohtauksessa
+OL,18,Gl{hell{ Kouvolan keskustaa
+OL,19,Gsijaitsevalla kerrostaloalueella
+OL,20,Gkeskiviikkoaamuna. Molemmat henkil|t
+OL,21,Gkuljetettiin sairaalaan.
+OL,22,K
+OL,23,K
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         LAUANTAI   G 2/5
 OL,2,K
 OL,3,BUrho Kekkosen suosiman Orilammen majan
 OL,4,Btulevaisuus turvattiin kaupoilla, jotka
@@ -26,11 +53,11 @@ OL,20,Fmatkailijoita.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         KESKIVIIKKOG 2/5
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BUutta tietoa poliisin operaatiosta
 OL,4,BKouvolassa - henkil|{ ep{ill{{n
@@ -54,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDFLOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         KESKIVIIKKOG 3/5
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BGoogle keskeytti mets{ty|t j{lleen
 OL,4,BHaminassa - LVV selvitt{{, onko rikottu
@@ -82,11 +109,11 @@ OL,21,Galueella.
 OL,22,K
 OL,23,K
 OL,26,@ldEKOh
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         KESKIVIIKKOG 4/5
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKouvolan suurin p{iv{koti valmistui -
 OL,4,Bseuraavaksi alkaa lasten vuorohoidon
@@ -110,31 +137,3 @@ OL,21,GJaakonpuiston p{iv{kotien toiminta
 OL,22,Gsiirtyy Kaunisnurmelle.
 OL,23,K
 OL,26,@kdReOh
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BPerheiden avuntarve joulun alla on
-OL,4,Bkasvanut selv{sti - yhdistys kaivoi
-OL,5,Bpuuttuvat rahat omasta lompakostaan
-OL,6,GEtenkin diakoniaty|n kautta avustusta
-OL,7,Ghakevien m{{r{ on noussut muun muassa
-OL,8,GKouvolassa ja Lappeenrannassa.
-OL,9,FLapsiperheiden avuntarve on lis{{ntynyt
-OL,10,Fselv{sti Kaakkois-Suomessa. Alueella on
-OL,11,Fpaljon perheit{, jotka voivat j{rjest{{
-OL,12,Fjoulun vain erityisten jouluker{ysten
-OL,13,Ftai seurakuntien diakoniaty|n avulla.
-OL,14,GEsimerkiksi Kouvolan seurakunnan
-OL,15,Gjouluavustuksia on t{n{ vuonna hakenut
-OL,16,Gselv{sti aiempaa enemm{n perheit{ ja
-OL,17,Gyksin el{vi{. Avustusta on hakenut
-OL,18,Gyhteens{ 426 taloutta, joista 129 on
-OL,19,Glapsiperheit{. Viime vuonna hakijoita
-OL,20,Goli noin 340, joten kasvua on noin 25
-OL,21,Gprosenttia.
-OL,22,K
-OL,23,K
-OL,26,@ldISOh

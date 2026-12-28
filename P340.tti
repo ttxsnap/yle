@@ -4,27 +4,27 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/5
-OL,2,C]AYle Radio 1       Sunnuntai 27.12.
+OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
-OL,4, 23.40GY|klassinen
-OL,5,K
-OL,6,     B  Maanantai 28.12.B
-OL,7, 06.30GHartaita s{veli{C>345
-OL,8, 06.50GAamuhartausC>345
-OL,9, 07.00GYle Uutiset ja s{{
-OL,10, 07.06GAamusoittoC>345
-OL,11, 08.00GYle Uutiset ja s{{
-OL,12, 08.07GRadio 1:n aamu
-OL,13, 09.00GYle Uutiset
-OL,14, 09.04GMuistojen bulevardiC>345
-OL,15, 10.00GVirtasen taloushistoria:
-OL,16,      GKananmunatkin aseina
-OL,17,      Gmets{kiistoissaC>345
-OL,18, 10.55GYksi on hyv{{ seuraa
-OL,19, 11.00GV{lilevyj{ retkell{: Toiveiden,
-OL,20,      Gkivien ja pelkojen rajaC>345
-OL,21, 11.57GP{iv{n mietelause ja Turun
-OL,22,      Gtuomiokirkon kello ly| 12C>345
+OL,4, 10.00GVirtasen taloushistoria:
+OL,5,      GKananmunatkin aseina
+OL,6,      Gmets{kiistoissaC>345
+OL,7, 10.55GYksi on hyv{{ seuraa
+OL,8, 11.00GV{lilevyj{ retkell{: Toiveiden,
+OL,9,      Gkivien ja pelkojen rajaC>345
+OL,10, 11.57GP{iv{n mietelause ja Turun
+OL,11,      Gtuomiokirkon kello ly| 12C>345
+OL,12, 12.00GYle Uutiset ja s{{
+OL,13, 12.05GEl{v{ historia: Viskin historia -
+OL,14,      Gmunkkien tislaamasta el{m{n
+OL,15,      Gvedest{ tuli juoma, joka levisi
+OL,16,      Gbritti-imperiumin my|t{
+OL,17,      Gkaikkialle maailmaanC>345
+OL,18, 13.00GTiedetrippi: K13J2 El{mmek|
+OL,19,      Goikeasti vuodessa 1729?C>345
+OL,20, 13.26GYksi on hyv{{ seuraaC>345
+OL,21, 13.35GAitiovierasC>345
+OL,22, 14.00GMusiikkiaitio: JokirantaC>345
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34002
 SC,0002
@@ -33,27 +33,27 @@ CT,8,T
 OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
-OL,4, 12.00GYle Uutiset ja s{{
-OL,5, 12.05GEl{v{ historia: Viskin historia -
-OL,6,      Gmunkkien tislaamasta el{m{n
-OL,7,      Gvedest{ tuli juoma, joka levisi
-OL,8,      Gbritti-imperiumin my|t{
-OL,9,      Gkaikkialle maailmaanC>345
-OL,10, 13.00GTiedetrippi: K13J2 El{mmek|
-OL,11,      Goikeasti vuodessa 1729?C>345
-OL,12, 13.26GYksi on hyv{{ seuraaC>345
-OL,13, 13.35GAitiovierasC>345
-OL,14, 14.00GMusiikkiaitio: JokirantaC>345
-OL,15, 15.00GIna Mikkola & portinvartijat: "M{
-OL,16,      Goon se kala, joka ui
-OL,17,      Gvastavirtaan"C>346
-OL,18, 16.00GYle Uutiset ja s{{
-OL,19, 16.07GFaunin iltap{iv{C>346
-OL,20, 17.00GYle Uutiset ja s{{
-OL,21,K
-OL,22,K
+OL,4, 15.00GIna Mikkola & portinvartijat: "M{
+OL,5,      Goon se kala, joka ui
+OL,6,      Gvastavirtaan"C>346
+OL,7, 16.00GYle Uutiset ja s{{
+OL,8, 16.07GFaunin iltap{iv{C>346
+OL,9, 17.00GYle Uutiset ja s{{
+OL,10, 17.05GUutispodcast: Parhaat 2026: Erkka
+OL,11,      GMikkonen todisti, miten Putin
+OL,12,      Gteki v{hemmist|st{ vihollisen
+OL,13,      C>346
+OL,14, 17.30GYksi on hyv{{ seuraa
+OL,15, 17.35GKeinuva talo - Mika Kauhanen:
+OL,16,      GKoti on tunneC>346
+OL,17, 18.35GHengellisen musiikin
+OL,18,      GtoivekonserttiC>346
+OL,19, 18.50GIltahartausC>346
+OL,20, 19.00GYle Uutiset ja s{{
+OL,21, 19.02GTosi tarina: Jumalan soturit.
+OL,22,      C>346
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@wdReOUydISO]
+OL,26,@ldReOUndISO]
 PN,34003
 SC,0003
 PS,8140
@@ -61,53 +61,54 @@ CT,8,T
 OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Maanantai 28.12.
 OL,3,S#######################################
-OL,4, 17.05GUutispodcast: Parhaat 2026: Erkka
-OL,5,      GMikkonen todisti, miten Putin
-OL,6,      Gteki v{hemmist|st{ vihollisen
-OL,7,      C>346
-OL,8, 17.30GYksi on hyv{{ seuraa
-OL,9, 17.35GKeinuva talo - Mika Kauhanen:
-OL,10,      GKoti on tunneC>346
-OL,11, 18.35GHengellisen musiikin
-OL,12,      GtoivekonserttiC>346
-OL,13, 18.50GIltahartausC>346
-OL,14, 19.00GYle Uutiset ja s{{
-OL,15, 19.02GTosi tarina: Jumalan soturit.
-OL,16,      C>346
-OL,17, 20.28GKun pahin tapahtuu J4: Matka
-OL,18,      Gturistisaarelle - Playa del
-OL,19,      GInglesin dekadenssiC>346
-OL,20, 20.55GYksi on hyv{{ seuraa
-OL,21, 21.00GTiedetrippi: K13J2 El{mmek|
-OL,22,      Goikeasti vuodessa 1729?C>346
+OL,4, 20.28GKun pahin tapahtuu J4: Matka
+OL,5,      Gturistisaarelle - Playa del
+OL,6,      GInglesin dekadenssiC>346
+OL,7, 20.55GYksi on hyv{{ seuraa
+OL,8, 21.00GTiedetrippi: K13J2 El{mmek|
+OL,9,      Goikeasti vuodessa 1729?C>346
+OL,10, 21.26GTiedeykk|nen: Mit{ on eettinen
+OL,11,      Gkuunteleminen? Kuuntelemisen
+OL,12,      Gtutkimus laajentaa k{sityst{
+OL,13,      GkuuntelemisestaC>346
+OL,14, 22.18GAitiovieras: Kirjailija, muusikko
+OL,15,      GJarkko Martikainen - hyv{st{
+OL,16,      Gel{m{st{C>346
+OL,17, 22.21GMaailmanpolitiikan arkip{iv{{
+OL,18, 22.45GN{ist{ joululevyist{ en luovu:
+OL,19,      GHannu JurmuC>346
+OL,20, 23.40GY|klassinen
+OL,21,K
+OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34004
 SC,0004
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 4/5
-OL,2,C]AYle Radio 1       Maanantai 28.12.
+OL,2,C]AYle Radio 1       Tiistai 29.12.
 OL,3,S#######################################
-OL,4, 21.30GTiedeykk|nen: Mit{ on eettinen
-OL,5,      Gkuunteleminen? Kuuntelemisen
-OL,6,      Gtutkimus laajentaa k{sityst{
-OL,7,      GkuuntelemisestaC>346
-OL,8, 22.21GMaailmanpolitiikan arkip{iv{{
-OL,9, 22.45GN{ist{ joululevyist{ en luovu:
-OL,10,      GHannu JurmuC>346
-OL,11, 23.40GY|klassinen
-OL,12,K
-OL,13,     B  Tiistai 29.12.B
-OL,14, 06.30GHartaita s{veli{
-OL,15, 06.50GAamuhartaus
-OL,16, 07.00GYle Uutiset ja s{{
-OL,17, 07.06GAamusoitto
-OL,18, 08.00GYle Uutiset ja s{{
-OL,19, 08.07GRadio 1:n aamu
-OL,20, 09.00GYle Uutiset
-OL,21, 09.04GMuistojen bulevardi
-OL,22,K
+OL,4, 06.30GHartaita s{veli{
+OL,5, 06.50GAamuhartaus
+OL,6, 07.00GYle Uutiset ja s{{
+OL,7, 07.06GAamusoitto
+OL,8, 08.00GYle Uutiset ja s{{
+OL,9, 08.07GRadio 1:n aamu
+OL,10, 09.00GYle Uutiset
+OL,11, 09.04GMuistojen bulevardi
+OL,12, 10.00GSari Valto: Introvertti ei ole
+OL,13,      Gep{sosiaalinen ihminen
+OL,14, 10.55GYksi on hyv{{ seuraa
+OL,15, 11.00GKlasariparatiisi: Vapaa mutta
+OL,16,      Giloinen? eli meh{n pid{mme
+OL,17,      GBrahmsista
+OL,18, 11.57GP{iv{n mietelause ja Turun
+OL,19,      Gtuomiokirkon kello ly| 12
+OL,20, 12.00GYle Uutiset ja s{{
+OL,21, 12.05GUusiutuva tiede: Egyptologia -
+OL,22,      GMiss{ piilee Kleopatran hauta?
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@}DRdOh
 PN,34005
 SC,0005
 PS,8140
@@ -115,24 +116,24 @@ CT,8,T
 OL,1,C]C                              AD 5/5
 OL,2,C]AYle Radio 1       Tiistai 29.12.
 OL,3,S#######################################
-OL,4, 10.00GSari Valto: Introvertti ei ole
-OL,5,      Gep{sosiaalinen ihminen
-OL,6, 10.55GYksi on hyv{{ seuraa
-OL,7, 11.00GKlasariparatiisi - Eva Tigerstedt
-OL,8, 11.57GP{iv{n mietelause ja Turun
-OL,9,      Gtuomiokirkon kello ly| 12
-OL,10, 12.00GYle Uutiset ja s{{
-OL,11, 12.05GUusiutuva tiede: Egyptologia -
-OL,12,      GMiss{ piilee Kleopatran hauta?
-OL,13, 12.35GAristoteleen kantap{{: Small talk
-OL,14,      Gei ole tyhj{{ puhetta vaan
-OL,15,      Gt{rke{{ toimintaa
-OL,16, 13.00GTiedetrippi: K13J3 Arpa kohtalon
-OL,17,      Gon sattumaa
-OL,18, 13.22GYksi on hyv{{ seuraa
-OL,19, 13.35GAitiovieras: Toimittaja, tuottaja
-OL,20,      GJuho-Pekka Rantala - Itse asiassa
-OL,21,      Gkuultuna on kuin kansakunnan
-OL,22,      Gmuisti
+OL,4, 12.35GAristoteleen kantap{{: Small talk
+OL,5,      Gei ole tyhj{{ puhetta vaan
+OL,6,      Gt{rke{{ toimintaa
+OL,7, 13.00GTiedetrippi: K13J3 Arpa kohtalon
+OL,8,      Gon sattumaa
+OL,9, 13.22GYksi on hyv{{ seuraa
+OL,10, 13.35GAitiovieras: Toimittaja, tuottaja
+OL,11,      GJuho-Pekka Rantala - Itse asiassa
+OL,12,      Gkuultuna on kuin kansakunnan
+OL,13,      Gmuisti
+OL,14, 14.00GMusiikkiaitio: Nikolaksen valssi
+OL,15, 15.00GIna Mikkola & portinvartijat:
+OL,16,      G"Eih{n kukaan katso 1,5 h
+OL,17,      Gtakkatulta lauantai-iltana"
+OL,18, 16.00GYle Uutiset ja s{{
+OL,19, 16.07GFaunin iltap{iv{
+OL,20, 17.00GYle Uutiset ja s{{
+OL,21, 17.05GUutispodcast: Parhaat 2026: Kumpi
+OL,22,      Gon t{rke{mp{{: luonnonsuojelu vai
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@sDRdOh
+OL,26,@xdCGOUydPaO]

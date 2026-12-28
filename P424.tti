@@ -3,7 +3,7 @@ PN,42401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]CIlmanlaatu 28.12. klo 4-5      G 1/2
+OL,1,D]CIlmanlaatu 28.12. klo 10-11    G 1/2
 OL,2,T Ckaupungeissa
 OL,3,K
 OL,4,G C                   FIlmanlaatuluokka
@@ -30,12 +30,12 @@ PN,42402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]CIlmanlaatu 23.12. klo 8.04     G 2/2
+OL,1,D]CIlmanlaatu 28.12. klo 8.07     G 2/2
 OL,2,  Cp{{kaupunkiseudulla
 OL,3,K
-OL,4, Ilma on t{n{ aamuna puhdasta.
-OL,5, Ilmanlaatu on hyv{ koko
-OL,6, p{{kaupunkiseudulla ja muualla
+OL,4, T{n{ aamuna ilmansaasteiden pitoisuudet
+OL,5, ovat matalia. Ilmanlaatu on hyv{ l{hes
+OL,6, koko p{{kaupunkiseudulla ja muualla
 OL,7, Uudellamaalla.
 OL,8,K
 OL,9,K

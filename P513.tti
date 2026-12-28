@@ -3,7 +3,34 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 1/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 1/5
+OL,2,K
+OL,3,BAutoliikeketju Wetteriss{ kuohuu:
+OL,4,Btoimitusjohtajalle potkut
+OL,5,GWetteri Oyj:n hallitus on purkanut
+OL,6,GAarne Simulan toimitusjohtajasopimuksen
+OL,7,Gja Mika Aho on valittu v{liaikaiseksi
+OL,8,Gtoimitusjohtajaksi.
+OL,9,FAutoliikeketju Wetterin johdossa
+OL,10,Ftapahtuu muutoksia, kertoo yhti|
+OL,11,Fp|rssitiedotteessa.
+OL,12,GWetteri Oyj:n hallitus on t{n{{n
+OL,13,Gtekem{ll{{n p{{t|ksell{ purkanut Aarne
+OL,14,GSimulan toimitusjohtajasopimuksen.
+OL,15,GLis{ksi hallitus on p{{tt{nyt, ett{
+OL,16,Gyhti| ei maksa 24.6.2026
+OL,17,Gallekirjoitetun
+OL,18,Gtoimitusjohtajasopimuksen perusteella
+OL,19,GSimulalle erokorvausta.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BKatso kuvat ven{l{isen ohjuksen
 OL,4,Bputoamispaikalta - poliisi:
@@ -27,11 +54,11 @@ OL,21,Gtuoksu.
 OL,22,K
 OL,23,K
 OL,26,@lDIROh|d@AOh
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BOletko ohjuksen putoamispaikalla? Jaa
 OL,4,Bmeille kuvasi
@@ -54,11 +81,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 3/5
+OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 4/5
 OL,2,K
 OL,3,BHuumehoito meni pieleen, sanoo {iti,
 OL,4,Bjonka poika kuoli
@@ -81,11 +108,11 @@ OL,20,FKuoleman aikaan poika oli
 OL,21,Fkorvaushoidossa, eik{ k{ytt{nyt en{{
 OL,22,Fhuumeita. Vaikea alkoholiriippuvuus
 OL,23,Fkulki silti mukana.
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
 OL,2,K
 OL,3,BVaara ohi Keski-Suomessa ja Pohjois-
 OL,4,BPohjanmaalla
@@ -105,33 +132,6 @@ OL,17,Goch det {r inte s{kert att r|ra sig i
 OL,18,Gomr}det. Flygf|rbudet {r
 OL,19,Gforts{ttningsvis i kraft.
 OL,20,FPolisinr{ttningen i Ule}borg.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
-OL,2,K
-OL,3,BVaaratiedote Keski-Suomeen ja Pohjois-
-OL,4,BPohjanmaalle
-OL,5,GPuolustusvoimat suorittaa 23.12.2026
-OL,6,GPyh{j{rvelle Havukkam{en alueelle
-OL,7,Gpudotetun ohjuksen raivaamisen
-OL,8,G25.12.2026 illan kuluessa. Poliisi
-OL,9,Gerist{{ alueen yhdess{ Puolustusvoimien
-OL,10,Gkanssa. Eristetyn alueen sis{puolelle
-OL,11,Gei saa menn{. Alueella on my|s
-OL,12,Glentokielto. Kohde on syrj{isell{
-OL,13,Galueella, eik{ raivaamisesta muodostu
-OL,14,Gvaaraa sivullisille. Raivaaminen
-OL,15,Gtoteutetaan r{j{ytt{m{ll{, joten
-OL,16,Galueelta voi kuulua kovaa {{nt{. Kun
-OL,17,Gtilanne on ohi, annetaan asiasta uusi
-OL,18,Gtiedote.
-OL,19,FOulun poliisilaitos
-OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
