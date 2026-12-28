@@ -33,24 +33,24 @@ CT,8,T
 OL,1,B]D J[[KIEKKO   ]G  SM-LIIGA      G 2/4
 OL,2,T#######################################
 OL,3,B28.12.
-OL,4, K-Espoo      - Tappara     F17.30
-OL,5, JYP          - HIFK        F18.30
-OL,6, KooKoo       - K{rp{t      F18.30
-OL,7, Lukko        - KalPa       F18.30
-OL,8, SaiPa        - Pelicans    F18.30
-OL,9,K
-OL,10,B29.12.
-OL,11, [ss{t        - Jukurit     F17.30
-OL,12, HPK          - TPS         F18.30
-OL,13, Pelicans     - KalPa       F18.30
-OL,14, Jokerit      - K-Espoo     F18.30
-OL,15,K
-OL,16,B30.12.
-OL,17, JYP          - Sport       F18.30
-OL,18, KooKoo       - Jokerit     F18.30
-OL,19, K{rp{t       - Tappara     F18.30
-OL,20, SaiPa        - Lukko       F18.30
-OL,21, TPS          - HPK         F18.30
+OL,4, JYP          - HIFK        F18.30
+OL,5, KooKoo       - K{rp{t      F18.30
+OL,6, Lukko        - KalPa       F18.30
+OL,7, SaiPa        - Pelicans    F18.30
+OL,8,K
+OL,9,B29.12.
+OL,10, [ss{t        - Jukurit     F17.30
+OL,11, HPK          - TPS         F18.30
+OL,12, Pelicans     - KalPa       F18.30
+OL,13, Jokerit      - K-Espoo     F18.30
+OL,14,K
+OL,15,B30.12.
+OL,16, JYP          - Sport       F18.30
+OL,17, KooKoo       - Jokerit     F18.30
+OL,18, K{rp{t       - Tappara     F18.30
+OL,19, SaiPa        - Lukko       F18.30
+OL,20, TPS          - HPK         F18.30
+OL,21,K
 OL,22,K
 OL,23,K
 PN,22303
@@ -67,7 +67,7 @@ OL,7,FLukas Wernblom     TPS 29 16+15=31  -4
 OL,8,FNiko Huuhtanen     IFK 32 11+20=31  21
 OL,9,FAndrej Sustr       JUK 36  1+30=31   7
 OL,10,GJacob Hayhurst     JUK 36 11+19=30   9
-OL,11,FJere V{is{nen      K-E 34 13+15=28  14
+OL,11,FJere V{is{nen      K-E 35 13+15=28  14
 OL,12,FAlexander Forslund JOK 35 12+16=28  -7
 OL,13,FLukas Haudum       TPS 34  9+19=28  -6
 OL,14,GAarne Intonen      SAI 32 11+16=27   5
@@ -88,8 +88,8 @@ OL,1,D]G SM-LIIGAN MAALIVAHDIT         G 4/4
 OL,2,                       BOT T%     PMK
 OL,3,GMantas Armalis     ILV 26 93.64  1.53
 OL,4,GMasi H{rk|nen      SPO 27 92.65  2.03
-OL,5,GSami Rajaniemi     K-E 11 91.85  2.00
-OL,6,GChristian Heljanko TAP 24 91.83  2.01
+OL,5,GChristian Heljanko TAP 25 91.92  1.98
+OL,6,GSami Rajaniemi     K-E 11 91.85  2.00
 OL,7,GPatrik Bartosak    PEL 10 91.62  1.62
 OL,8,GJesper Myrenberg   JUK 29 91.43  2.07
 OL,9,GAntti Raanta       LUK 10 91.23  2.06

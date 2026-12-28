@@ -3,26 +3,27 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|          28.12. klo 11.55
+OL,2,D]GP|rssis{hk|          28.12. klo 18.05
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
-OL,4,BHinta nytF3,09 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF3,09 snt/kWh
+OL,4,BHinta nytF3,89 snt/kWhB(sis. ALV:n)
+OL,5,BKeskihinta nytF3,79 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
-OL,7,G00F  0,34G12F  3,14G00F  2,42G12F   -
-OL,8,G01F  0,60G13F  3,18G01F   -  G13F   -
-OL,9,G02F  0,64G14F  3,03G02F   -  G14F   -
-OL,10,G03F  0,56G15F  3,59G03F   -  G15F   -
-OL,11,G04F  0,61G16F  3,85G04F   -  G16F   -
-OL,12,G05F  0,62G17F  3,84G05F   -  G17F   -
-OL,13,G06F  0,76G18F  3,79G06F   -  G18F   -
-OL,14,G07F  1,15G19F  3,79G07F   -  G19F   -
-OL,15,G08F  1,90G20F  3,43G08F   -  G20F   -
-OL,16,G09F  2,94G21F  3,17G09F   -  G21F   -
-OL,17,G10F  3,09G22F  3,22G10F   -  G22F   -
-OL,18,G11F  3,09G23F  2,99G11F   -  G23F   -
+OL,7,G00F  0,34G12F  3,14G00F  2,42G12F  5,23
+OL,8,G01F  0,60G13F  3,18G01F  1,92G13F  5,07
+OL,9,G02F  0,64G14F  3,03G02F  1,88G14F  5,08
+OL,10,G03F  0,56G15F  3,59G03F  1,78G15F  5,65
+OL,11,G04F  0,61G16F  3,85G04F  1,86G16F  7,11
+OL,12,G05F  0,62G17F  3,84G05F  1,97G17F  7,23
+OL,13,G06F  0,76G18F  3,79G06F  2,24G18F  7,03
+OL,14,G07F  1,15G19F  3,79G07F  3,01G19F  7,07
+OL,15,G08F  1,90G20F  3,43G08F  4,15G20F  7,02
+OL,16,G09F  2,94G21F  3,17G09F  5,21G21F  6,46
+OL,17,G10F  3,09G22F  3,22G10F  5,26G22F  6,05
+OL,18,G11F  3,09G23F  2,99G11F  5,23G23F  5,94
 OL,19,K
 OL,20,GKuluvan p{iv{n keskihintaF       2,39
-OL,21,GHuomisen keskihintaF                -
+OL,21,GHuomisen keskihintaF             4,66
 OL,22,G7  vrk:n keskihintaF             5,04
 OL,23,G28 vrk:n keskihintaF             8,24
+OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF

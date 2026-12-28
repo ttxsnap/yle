@@ -1,41 +1,12 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Maanantai 28.12.
 OL,3,S##########^Q###########################
-OL,4, 10.44GUusivuosi kuninkaallisessa
-OL,5,      Gkuparikeitti|ss{C>359
-OL,6, 11.13GRassaajatBAC>359
-OL,7, 11.22GDiagnoosejaG(7)BAC>359
-OL,8, 12.00GKeskenG(S)ETBAC>359
-OL,9, 12.30GEi pilata juhlia puhumalla
-OL,10,      GkuolemastaG(12)ETBAC>359
-OL,11, 13.10GOrpojen jouluG(S)ETBAC>359
-OL,12, 13.42GEl{v{ arkisto: JouluvalkoETBA
-OL,13,      C>359
-OL,14, 14.00GMakari - Sisilian murhamysteerit
-OL,15,      G(12)BAC>359
-OL,16, 15.00GLa Promesa - Salaisuuksien
-OL,17,      Gkartano (12)G(7)BAC>359
-OL,18, 16.00GJoulukonsertti Eva Weel Skramin
-OL,19,      GseurassaBAC>359
-OL,20, 16.45GRSO esitt{{: 100 toive-elokuvaaBA
-OL,21,      C>359
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@vDDHqp
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Maanantai 28.12.
-OL,3,R##########^W###########################
 OL,4, 16.55GPikku KakkonenETBA
-OL,5, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,5, 17.55GYle Nyheter TV-nytt 17.55BAC>359
 OL,6, 18.00GSata p{iv{{ kotonaG(S)BAC>360
 OL,7, 18.12GAikamatka: NoitajahtiG(7)BAC>360
 OL,8, 18.42GLepplaxin hippiBAC>356
@@ -52,5 +23,7 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

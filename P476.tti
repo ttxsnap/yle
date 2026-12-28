@@ -3,88 +3,88 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/9
+OL,1,D]G          P[IV[N VEDOT         G 1/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fma klo 16.08           sivuilla 480,481
-OL,5,G 6 Langnau - Ilves, J{{kiekko
-OL,6,K
-OL,7,Fma klo 16.58
-OL,8,G14 Altrincham - Barrow AFC, Jalkapallo
-OL,9,K
-OL,10,Fma klo 17.28
-OL,11,G 1 K-Espoo - Tappara, J{{kiekko
-OL,12,K
-OL,13,Fma klo 18.28
-OL,14,G 2 SaiPa - Pelicans, J{{kiekko
-OL,15,G 3 Lukko - KalPa, J{{kiekko
-OL,16,G 4 JYP - HIFK, J{{kiekko
-OL,17,G 5 KooKoo - K{rp{t, J{{kiekko
-OL,18,G 7 SPV - Indians, Salibandy
-OL,19,G15 Vilpas - KTP, Koripallo
+OL,4,Fma klo 18.28           sivuilla 480,481
+OL,5,G 2 SaiPa - Pelicans, J{{kiekko
+OL,6,G 3 Lukko - KalPa, J{{kiekko
+OL,7,G 4 JYP - HIFK, J{{kiekko
+OL,8,G 5 KooKoo - K{rp{t, J{{kiekko
+OL,9,G 7 SPV - Indians, Salibandy
+OL,10,G15 Vilpas - KTP, Koripallo
+OL,11,K
+OL,12,Fma klo 19.58
+OL,13,G16 Maritimo - SC Braga, Jalkapallo
+OL,14,K
+OL,15,Fma klo 20.58
+OL,16,G 9 Minnesota - Vegas, J{{kiekko
+OL,17,K
+OL,18,Fma klo 22.28
+OL,19,G10 Slovakia U20 - USA U20, J{{kiekko
 OL,20,K
-OL,21,Fma klo 19.58
-OL,22,G16 Maritimo - SC Braga, Jalkapallo
+OL,21,Fma klo 22.43
+OL,22,G11 FC Porto - CD Nacional, Jalkapallo
 OL,23,K
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/9
+OL,1,D]G          P[IV[N VEDOT         G 2/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fma klo 20.58           sivuilla 480,481
-OL,5,G 9 Minnesota - Vegas, J{{kiekko
+OL,4,Fti klo 00.58           sivuilla 480,481
+OL,5,G12 Kanada U20 - Latvia U20, J{{kiekko
 OL,6,K
-OL,7,Fma klo 22.28
-OL,8,G10 Slovakia U20 - USA U20, J{{kiekko
-OL,9,K
-OL,10,Fma klo 22.43
-OL,11,G11 FC Porto - CD Nacional, Jalkapallo
-OL,12,K
-OL,13,Fti klo 00.58
-OL,14,G12 Kanada U20 - Latvia U20, J{{kiekko
-OL,15,K
-OL,16,Fti klo 01.58
-OL,17,G17 Carolina - Tampa Bay, J{{kiekko
-OL,18,G18 Florida - Nashville, J{{kiekko
+OL,7,Fti klo 01.58
+OL,8,G17 Carolina - Tampa Bay, J{{kiekko
+OL,9,G18 Florida - Nashville, J{{kiekko
+OL,10,K
+OL,11,Fti klo 03.13
+OL,12,G19 DET Lions - NY Giants, Am. jalkapall
+OL,13,K
+OL,14,Fti klo 05.28
+OL,15,G20 DEN Nuggets - MIN Twolves, Koripallo
+OL,16,K
+OL,17,Fti klo 21.28
+OL,18,G 6 Tottenham - Brighton, Jalkapallo
 OL,19,K
-OL,20,Fti klo 03.13
-OL,21,G19 DET Lions - NY Giants, Am. jalkapall
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/9
+OL,1,D]G          P[IV[N VEDOT         G 3/10
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fti klo 05.28           sivuilla 480,481
-OL,5,G20 DEN Nuggets - MIN Twolves, Koripallo
-OL,6,K
-OL,7,Fti klo 22.28
-OL,8,G 8 Suomi U20 - USA U20, J{{kiekko
-OL,9,CBonusrahaa - 20 000 e lis{t{{n
-OL,10,Cjakosummaan.
-OL,11,K
-OL,12,K
-OL,13,CMONIVETO              F     kertoimet
-OL,14,Fma klo 18.28                sivulla 482
-OL,15,G 3 Liiga-Moniveto
-OL,16,G    JYP - HIFK
-OL,17,G    Lukko - KalPa
-OL,18,G    SaiPa - Pelicans
-OL,19,G    KooKoo - K{rp{t
-OL,20,CBonusrahaa - 30 000 e jaetaan
-OL,21,Ct{ysosumien kesken.
+OL,4,Fti klo 22.28           sivuilla 480,481
+OL,5,G 8 Suomi U20 - USA U20, J{{kiekko
+OL,6,CBonusrahaa - 20 000 e lis{t{{n
+OL,7,Cjakosummaan.
+OL,8,K
+OL,9,CMONIVETO              F     kertoimet
+OL,10,Fma klo 18.28                sivulla 482
+OL,11,G 3 Liiga-Moniveto
+OL,12,G    JYP - HIFK
+OL,13,G    Lukko - KalPa
+OL,14,G    SaiPa - Pelicans
+OL,15,G    KooKoo - K{rp{t
+OL,16,CBonusrahaa - 30 000 e jaetaan
+OL,17,Ct{ysosumien kesken.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K
 PN,47604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/9
+OL,1,D]G          P[IV[N VEDOT         G 4/10
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fma klo 19.58                sivulla 482
@@ -111,7 +111,7 @@ PN,47605
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/9
+OL,1,D]G          P[IV[N VEDOT         G 5/10
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fti klo 21.28                sivulla 482
@@ -138,7 +138,7 @@ PN,47606
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/9
+OL,1,D]G          P[IV[N VEDOT         G 6/10
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fke klo 21.28                sivulla 482
@@ -165,7 +165,7 @@ PN,47607
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/9
+OL,1,D]G          P[IV[N VEDOT         G 7/10
 OL,2,K
 OL,3,CSUPERTRIPLA           F     kertoimet
 OL,4,Fti klo 17.30                sivulla 485
@@ -192,7 +192,7 @@ PN,47608
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/9
+OL,1,D]G          P[IV[N VEDOT         G 8/10
 OL,2,K
 OL,3,CSUPERTRIPLA           F     kertoimet
 OL,4,Fke klo 19.15                sivulla 485
@@ -201,38 +201,65 @@ OL,6,G    Voittaja
 OL,7,G    2. sija
 OL,8,G    3. sija
 OL,9,K
-OL,10,CP[IV[N TRIO           F     kertoimet
-OL,11,Fti klo 17.30                sivulla 487
-OL,12,G 1 Talviurheilu - M{kiviikko ja Tour de
-OL,13,G    Miesten m{kiviikon voittaja
-OL,14,G    Miesten Tour de Ski voittaja
-OL,15,G    Naisten Tour de Ski voittaja
-OL,16,K
-OL,17,Fma klo 20.00
-OL,18,G 3 Puoliaika/lopputulos
-OL,19,G    Maritimo - SC Braga
-OL,20,G    Gil Vicente - Arouca
-OL,21,G    FC Porto - CD Nacional
+OL,10,CP[IV[N PARI           F     kertoimet
+OL,11,Fti klo 22.30                sivulla 486
+OL,12,G 1 Suomi U20 - USA U20
+OL,13,G    Lopputulos
+OL,14,G    Suomen avausmaalin tekij{
+OL,15,K
+OL,16,CP[IV[N TRIO           F     kertoimet
+OL,17,Fti klo 17.30                sivulla 487
+OL,18,G 1 Talviurheilu - M{kiviikko ja Tour de
+OL,19,G    Miesten m{kiviikon voittaja
+OL,20,G    Miesten Tour de Ski voittaja
+OL,21,G    Naisten Tour de Ski voittaja
 OL,22,K
 OL,23,K
 PN,47609
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 9/9
+OL,1,D]G          P[IV[N VEDOT         G 9/10
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fma klo 18.30                sivulla 487
-OL,5,G 4 Otteluiden maalim{{r{t
-OL,6,G    JYP - HIFK
-OL,7,G    Lukko - KalPa
-OL,8,G    SaiPa - Pelicans
+OL,4,Fma klo 20.00                sivulla 487
+OL,5,G 3 Puoliaika/lopputulos
+OL,6,G    Maritimo - SC Braga
+OL,7,G    Gil Vicente - Arouca
+OL,8,G    FC Porto - CD Nacional
 OL,9,K
-OL,10,Fma klo 21.00
-OL,11,G 5 Otteluiden maalim{{r{t
-OL,12,G    Minnesota - Vegas
-OL,13,G    Slovakia U20 - USA U20
-OL,14,G    Kanada U20 - Latvia U20
+OL,10,Fma klo 18.30
+OL,11,G 4 Otteluiden maalim{{r{t
+OL,12,G    JYP - HIFK
+OL,13,G    Lukko - KalPa
+OL,14,G    SaiPa - Pelicans
+OL,15,K
+OL,16,Fma klo 21.00
+OL,17,G 5 Otteluiden maalim{{r{t
+OL,18,G    Minnesota - Vegas
+OL,19,G    Slovakia U20 - USA U20
+OL,20,G    Kanada U20 - Latvia U20
+OL,21,K
+OL,22,K
+OL,23,K
+PN,47610
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G10/10
+OL,2,K
+OL,3,CP[IV[N TRIO           F     kertoimet
+OL,4,Fti klo 18.30                sivulla 487
+OL,5,G 2 Otteluiden maalim{{r{t
+OL,6,G    HPK - TPS
+OL,7,G    Pelicans - KalPa
+OL,8,G    Jokerit - K-Espoo
+OL,9,K
+OL,10,Fti klo 22.30
+OL,11,G 6 Otteluiden maalim{{r{t
+OL,12,G    Suomi U20 - USA U20
+OL,13,G    Norja U20 - Kanada U20
+OL,14,G    Ruotsi U20 - Saksa U20
 OL,15,K
 OL,16,K
 OL,17,K

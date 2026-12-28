@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Maanantai 28.12.
 OL,3,T#########^W############################
-OL,4, 10.00GOnneli ja AnneliG(S)ETBAC>357
-OL,5,      C&353
-OL,6, 11.20GSalla - Selling the silenceG(S)ET
-OL,7,      BAC>353
-OL,8, 12.29GTarinoita tuntureiltaG(S)ETBA
-OL,9,      C>353
-OL,10, 12.35GSeitsem{s taivasETBAC>353
-OL,11, 13.25GVintage-valtakuntaETBAC>353
-OL,12, 13.55GIslannin pojat Isossa-
-OL,13,      GBritanniassaC>353
-OL,14, 14.25GM{kihypyn maailmancup, naisten
-OL,15,      Gsuurm{en karsintaFA
-OL,16, 15.35GUnelmakoti: dokumenttiC>353
-OL,17, 16.10GM{kihypyn maailmancup, naisten
-OL,18,      Gsuurm{kiFA
-OL,19, 17.48GSportlivETBA
-OL,20, 18.00GStanley Tucci ItaliassaBAC>354
-OL,21,K
+OL,4, 16.10GM{kihypyn maailmancup, naisten
+OL,5,      Gsuurm{kiBA
+OL,6, 17.48GSportlivETBA
+OL,7, 18.00GStanley Tucci ItaliassaBAC>354
+OL,8, 18.40GM{kihypyn maailmancup, miesten
+OL,9,      Gsuurm{en karsintaFA
+OL,10, 19.50GReinikainenG(S)ETBAC>354
+OL,11, 20.24GTarinoita tuntureiltaG(S)ETBA
+OL,12,      C>354
+OL,13, 20.30GEr{tulillaETFAC>354
+OL,14, 21.00G[l{ koske!G(7)ETBAC>354
+OL,15, 21.30GOlaus ja amerikkalainen unelma
+OL,16,      G(S)ETBAC>354
+OL,17, 21.55GSuoran toiminnan SuomiG(S)ETBA
+OL,18,      C>354
+OL,19, 22.25GOptimistin opas planeetalleBA
+OL,20,      C>354
+OL,21, 23.15GTuntematon suoETBAC>354
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Maanantai 28.12.
-OL,3,T#########^W############################
-OL,4, 18.40GM{kihypyn maailmancup, miesten
-OL,5,      Gsuurm{en karsintaFA
-OL,6, 19.50GReinikainenG(S)ETBAC>354
-OL,7, 20.24GTarinoita tuntureiltaG(S)ETBA
-OL,8,      C>354
-OL,9, 20.30GEr{tulillaETFAC>354
-OL,10, 21.00G[l{ koske!G(7)ETBAC>354
-OL,11, 21.30GOlaus ja amerikkalainen unelma
-OL,12,      G(S)ETBAC>354
-OL,13, 21.55GSuoran toiminnan SuomiG(S)ETBA
-OL,14,      C>354
-OL,15, 22.25GOptimistin opas planeetalleBA
-OL,16,      C>354
-OL,17, 23.15GTuntematon suoETBAC>354
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

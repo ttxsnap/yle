@@ -3,33 +3,33 @@ PN,46901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MG       Tulevat tapahtumat     G 1/4
+OL,1,D]MG       Tulevat tapahtumat     G 1/5
 OL,3,  Fpvm      klo rata
 OL,4,ma 28.12. 18:07 Turku (05)
 OL,5,          19:40 Jarlsberg (68)F  Toto75
-OL,6,          12:26 Pau (79)
-OL,7,          17:34 Amiens (77)
-OL,8,          17:34 Frankrike (47)
-OL,9,          12:42 Bordeaux Le (76)
-OL,10,          17:52 Pornichet (78)
+OL,6,          17:34 Amiens (77)
+OL,7,          17:38 Frankrike (47)
+OL,8,          17:52 Pornichet (78)
+OL,9,          12:26 Pau (79)
+OL,10,          12:42 Bordeaux Le (76)
 OL,11,          13:20 Halmstad (55)B   Toto5
 OL,12,ti 29.12. 18:07 Kuopio (13)B     Toto5
 OL,13,          19:00 ]lborg (63)F     Toto75
-OL,14,          14:55 Vincennes (47)
-OL,15,          12:51 Cagnes-Sur- (76)
-OL,16,          16:57 Deauville (77)
-OL,17,          12:10 Son Pardo (78)
-OL,18,          19:37 Mons (84)
-OL,19,          13:20 Romme (55)B      Toto5
-OL,20,          17:10 Forus (67)F      Toto65
-OL,21,K
+OL,14,          14:55 Vincennes ( (79)
+OL,15,          14:55 Vincennes (47)
+OL,16,          12:51 Cagnes-Sur- (76)
+OL,17,          16:57 Deauville (77)
+OL,18,          12:10 Son Pardo (78)
+OL,19,          19:37 Mons (84)
+OL,20,          13:20 Romme (55)B      Toto5
+OL,21,          17:10 Forus (67)F      Toto65
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Turku (05)   28.12G 2/4
+OL,1,D]MGV{listartit Turku (05)   28.12G 2/5
 OL,3,F3. l{ht|
 OL,4,   3 Aamun Kimall T 23.12. 28,6    6 193
 OL,5,   5 Lenkit{r     T 23.12. 29,2   12 477
@@ -55,7 +55,33 @@ PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Turku (05)   28.12G 3/4
+OL,1,D]MG            Turku (05)   28.12G 3/5
+OL,3,K
+OL,4,FRata:GRASKAS_TALVIRATA
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]MGL{ht|listat Turku (05)   28.12G 4/5
 OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 2100 m
@@ -77,11 +103,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46904
-SC,0004
+PN,46905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Turku (05)   28.12G 4/4
+OL,1,D]MGL{ht|listat Turku (05)   28.12G 5/5
 OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 1609 m

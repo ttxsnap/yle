@@ -3,7 +3,63 @@ PN,50101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 1/5
+OL,1,D]GEtel{-Karjala       MAANANTAI  G 1/5
+OL,2,K
+OL,3,BSaimaanharjun koulun v{ist|tilat
+OL,4,Bviiv{styv{t - 130 oppilasta muuttaa
+OL,5,Bniihin vasta kev{{ll{
+OL,6,GTaipalsaaren Saimaanharjun koulun
+OL,7,Goppilaat ja henkil|kunta ovat
+OL,8,Goireilleet sis{ilmaongelmien takia
+OL,9,Gkuluvan vuoden aikana.
+OL,10,FSaimaanharjun koulun 130 oppilasta
+OL,11,Feiv{t aloita kev{tlukukautta
+OL,12,Fv{ist|tiloissa.
+OL,13,GOppilaat ja henkil|kunta ovat
+OL,14,Goireilleet sis{ilmaongelmien takia
+OL,15,Gt{m{n vuoden aikana. Oireet ovat
+OL,16,Gvaihdelleet hengitystie-, iho- ja
+OL,17,Gsilm{oireista huimaukseen sek{
+OL,18,Gp{{ns{rkyyn.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@ldFMOh
+PN,50102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       MAANANTAI  G 2/5
+OL,2,K
+OL,3,BTietomurto ohjelmistoyritykseen koskee
+OL,4,Bmy|s hyvinvointialueen ja Imatran
+OL,5,Blaskutustietoja - laajuudesta ei viel{
+OL,6,Btietoa
+OL,7,GSek{ Etel{-Karjalan hyvinvointialue
+OL,8,Gett{ Imatran kaupunki jatkavat
+OL,9,Gtapauksen selvitt{mist{.
+OL,10,FEtel{-Karjalan hyvinvointialueen ja
+OL,11,FImatran kaupungin tietoja on vuotanut
+OL,12,Fsuomalaiseen Basware-
+OL,13,Fohjelmistoyritykseen kohdistuneen
+OL,14,Ftietomurron takia.
+OL,15,GEtel{-Karjalan hyvinvointialue ja
+OL,16,GImatran kaupunki arvioivat, ett{ niiden
+OL,17,Gosalta tietomurto koskee laskutus- ja
+OL,18,Gtoimittajatietoja. Esimerkiksi
+OL,19,Ghyvinvointialueen potilastietoja ei ole
+OL,20,Gn{ill{ n{kymin vuotanut.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@mdHQOh
+PN,50103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BSaiPan kannattajayhdistys boikotoi
 OL,4,Buutta j{{kiekkosarjaa suunnittelevien
@@ -26,11 +82,11 @@ OL,20,Gse ole p{{tt{nyt uuteen sarjaan
 OL,21,Gosallistumisesta.
 OL,22,K
 OL,23,K
-PN,50102
-SC,0002
+PN,50104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 2/5
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BRautj{rvelle voi nousta kunnan
 OL,4,Bensimm{inen datakeskus
@@ -53,11 +109,11 @@ OL,20,FDatakeskuksen koko olisi noin 50
 OL,21,Fhehtaaria. Sen maa-alueista on
 OL,22,Fallekirjoitettu kiinteist|kaupan
 OL,23,Fesisopimus maanomistajien kanssa.
-PN,50103
-SC,0003
+PN,50105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BTaipalsaaren kunnanjohtaja sai
 OL,4,Bvaltuuston luottamuksen - kaksi
@@ -81,59 +137,3 @@ OL,21,Fliike) tekiv{t p{{t|ksest{
 OL,22,Fkunnallisvalituksen It{-Suomen
 OL,23,Fhallinto-oikeuteen.
 OL,26,@ldLYOhxDKVOh
-PN,50104
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BPerheiden avuntarve joulun alla on
-OL,4,Bkasvanut selv{sti - yhdistys kaivoi
-OL,5,Bpuuttuvat rahat omasta lompakostaan
-OL,6,GEtenkin diakoniaty|n kautta avustusta
-OL,7,Ghakevien m{{r{ on noussut muun muassa
-OL,8,GKouvolassa ja Lappeenrannassa.
-OL,9,FLapsiperheiden avuntarve on lis{{ntynyt
-OL,10,Fselv{sti Kaakkois-Suomessa. Alueella on
-OL,11,Fpaljon perheit{, jotka voivat j{rjest{{
-OL,12,Fjoulun vain erityisten jouluker{ysten
-OL,13,Ftai seurakuntien diakoniaty|n avulla.
-OL,14,GEsimerkiksi Kouvolan seurakunnan
-OL,15,Gjouluavustuksia on t{n{ vuonna hakenut
-OL,16,Gselv{sti aiempaa enemm{n perheit{ ja
-OL,17,Gyksin el{vi{. Avustusta on hakenut
-OL,18,Gyhteens{ 426 taloutta, joista 129 on
-OL,19,Glapsiperheit{. Viime vuonna hakijoita
-OL,20,Goli noin 340, joten kasvua on noin 25
-OL,21,Gprosenttia.
-OL,22,K
-OL,23,K
-OL,26,@ldISOh
-PN,50105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       TIISTAI    G 5/5
-OL,2,K
-OL,3,BLomakateus iski lukiolaisiin
-OL,4,BLappeenrannassa - joululoma on lyhyempi
-OL,5,Bkuin monissa muissa kaupungeissa
-OL,6,GEsimerkiksi Etel{-Karjalan kunnissa
-OL,7,Gkoululaisilla on t{n{ vuonna lyhyempi
-OL,8,Gjoululoma kuin monilla muilla
-OL,9,Gpaikkakunnilla.
-OL,10,FOsa suomalaisista koululaisista
-OL,11,Flomailee joulun alla v{hemm{n kuin
-OL,12,Ftoiset.
-OL,13,GEsimerkiksi l{hes koko Etel{-Karjalassa
-OL,14,Gkoulujen joululoma j{{ lyhyemm{ksi kuin
-OL,15,Gmonilla muilla paikkakunnilla.
-OL,16,FKaikissa muissa Etel{-Karjalan kunnissa
-OL,17,Fpaitsi Ruokolahdella joululoma alkaa
-OL,18,Faatonaattona ja p{{ttyy loppiaiseen.
-OL,19,FJoulun ja uudenvuoden pyhi{ osuu my|s
-OL,20,Fsattumalta viikonlopulle.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldHQOh

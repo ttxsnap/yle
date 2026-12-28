@@ -4,8 +4,8 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 1/4
-OL,2,D]GP|rssis{hk|          28.12. klo 11.50
-OL,3,BHinta nytF3,09 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          28.12. klo 18.05
+OL,3,BHinta nytF3,89 snt/kWhB(sis. ALV:n)
 OL,4,CT{n{{nGklo 00-12 (hinta 15 min v{lein)
 OL,5,G00F  0,36G03F  0,59G06F  0,62G09F  2,48
 OL,6,G  F  0,34G  F  0,59G  F  0,63G  F  2,79
@@ -31,8 +31,8 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 2/4
-OL,2,D]GP|rssis{hk|          28.12. klo 11.50
-OL,3,BHinta nytF3,09 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          28.12. klo 18.05
+OL,3,BHinta nytF3,89 snt/kWhB(sis. ALV:n)
 OL,4,CT{n{{nGklo 12-24 (hinta 15min v{lein)
 OL,5,G12F  2,48G15F  2,79G18F  3,89G21F  3,76
 OL,6,G  F  3,14G  F  3,14G  F  3,76G  F  3,30
@@ -58,24 +58,24 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 3/4
-OL,2,D]GP|rssis{hk|          28.12. klo 11.55
-OL,3,BHinta nytF3,09 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          28.12. klo 18.05
+OL,3,BHinta nytF3,89 snt/kWhB(sis. ALV:n)
 OL,4,CHuomennaGklo 00-12 (hinta 15min v{lein)
-OL,5,G00F  2,77G03F   -  G06F   -  G09F   -
-OL,6,G  F  2,38G  F   -  G  F   -  G  F   -
-OL,7,G  F  2,33G  F   -  G  F   -  G  F   -
-OL,8,G  F  2,19G  F   -  G  F   -  G  F   -
-OL,9,G01F   -  G04F   -  G07F   -  G10F   -
-OL,10,G  F   -  G  F   -  G  F   -  G  F   -
-OL,11,G  F   -  G  F   -  G  F   -  G  F   -
-OL,12,G  F   -  G  F   -  G  F   -  G  F   -
-OL,13,G02F   -  G05F   -  G08F   -  G11F   -
-OL,14,G  F   -  G  F   -  G  F   -  G  F   -
-OL,15,G  F   -  G  F   -  G  F   -  G  F   -
-OL,16,G  F   -  G  F   -  G  F   -  G  F   -
+OL,5,G00F  2,77G03F  1,69G06F  1,97G09F  4,31
+OL,6,G  F  2,38G  F  1,66G  F  2,02G  F  5,24
+OL,7,G  F  2,33G  F  1,86G  F  2,36G  F  5,75
+OL,8,G  F  2,19G  F  1,91G  F  2,61G  F  5,55
+OL,9,G01F  1,37G04F  1,48G07F  1,98G10F  5,25
+OL,10,G  F  1,81G  F  1,69G  F  2,47G  F  4,90
+OL,11,G  F  2,30G  F  2,04G  F  3,37G  F  5,57
+OL,12,G  F  2,21G  F  2,21G  F  4,20G  F  5,30
+OL,13,G02F  1,77G05F  1,60G08F  3,20G11F  5,34
+OL,14,G  F  1,94G  F  1,97G  F  3,69G  F  4,96
+OL,15,G  F  1,90G  F  2,05G  F  4,35G  F  5,26
+OL,16,G  F  1,90G  F  2,27G  F  5,34G  F  5,34
 OL,17,K
-OL,18,GHuomisen alin/ylinF          -  /   -
-OL,19,GHuomisen keskihintaF                -
+OL,18,GHuomisen alin/ylinF         1,37/8,28
+OL,19,GHuomisen keskihintaF             4,66
 OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
 OL,21,G7  vrk:n keskihintaF             5,04
 OL,22,G28 vrk:n keskihintaF             8,24
@@ -85,24 +85,24 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]CNord Pool                      G 4/4
-OL,2,D]GP|rssis{hk|          28.12. klo 11.50
-OL,3,BHinta nytF3,09 snt/kWhB(sis. ALV:n)
+OL,2,D]GP|rssis{hk|          28.12. klo 18.05
+OL,3,BHinta nytF3,89 snt/kWhB(sis. ALV:n)
 OL,4,CHuomennaGklo 12-24 (hinta 15min v{lein)
-OL,5,G12F   -  G15F   -  G18F   -  G21F   -
-OL,6,G  F   -  G  F   -  G  F   -  G  F   -
-OL,7,G  F   -  G  F   -  G  F   -  G  F   -
-OL,8,G  F   -  G  F   -  G  F   -  G  F   -
-OL,9,G13F   -  G16F   -  G19F   -  G22F   -
-OL,10,G  F   -  G  F   -  G  F   -  G  F   -
-OL,11,G  F   -  G  F   -  G  F   -  G  F   -
-OL,12,G  F   -  G  F   -  G  F   -  G  F   -
-OL,13,G14F   -  G17F   -  G20F   -  G23F   -
-OL,14,G  F   -  G  F   -  G  F   -  G  F   -
-OL,15,G  F   -  G  F   -  G  F   -  G  F   -
-OL,16,G  F   -  G  F   -  G  F   -  G  F   -
+OL,5,G12F  5,42G15F  5,04G18F  7,70G21F  7,70
+OL,6,G  F  5,27G  F  5,23G  F  7,00G  F  6,76
+OL,7,G  F  5,22G  F  5,97G  F  6,43G  F  6,20
+OL,8,G  F  5,02G  F  6,36G  F  6,97G  F  5,19
+OL,9,G13F  5,01G16F  6,34G19F  7,06G22F  7,22
+OL,10,G  F  4,89G  F  6,90G  F  7,53G  F  6,27
+OL,11,G  F  5,16G  F  6,92G  F  6,87G  F  5,77
+OL,12,G  F  5,20G  F  8,28G  F  6,83G  F  4,95
+OL,13,G14F  4,70G17F  8,00G20F  5,89G23F  6,91
+OL,14,G  F  5,56G  F  7,02G  F  7,53G  F  6,29
+OL,15,G  F  5,02G  F  7,03G  F  7,45G  F  5,64
+OL,16,G  F  5,04G  F  6,85G  F  7,22G  F  4,93
 OL,17,K
-OL,18,GHuomisen alin/ylinF          -  /   -
-OL,19,GHuomisen keskihintaF                -
+OL,18,GHuomisen alin/ylinF         1,37/8,28
+OL,19,GHuomisen keskihintaF             4,66
 OL,20,G3 edell. p{iv{n alin/ylinF  0,00/7,16
 OL,21,G7  vrk:n keskihintaF             5,04
 OL,22,G28 vrk:n keskihintaF             8,24

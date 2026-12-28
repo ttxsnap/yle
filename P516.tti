@@ -3,7 +3,61 @@ PN,51601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             SUNNUNTAI  G 1/5
+OL,1,D]GUusimaa             MAANANTAI  G 1/5
+OL,2,K
+OL,3,BVen{j{n suurl{hettil{s puhutteluun
+OL,4,BPorvoon ep{illyst{
+OL,5,Bilmatilaloukkauksesta
+OL,6,GUlkoministeri| on esitt{nyt Ven{j{lle
+OL,7,Gselvityspyynn|n ep{illyst{ joulup{iv{n
+OL,8,Gilmatilaloukkauksesta.
+OL,9,FUlkoministeri| on kutsunut Ven{j{n
+OL,10,Fsuurl{hettil{{n puhutteluun joulup{iv{n
+OL,11,Fep{illyst{ ilmatilaloukkauksesta,
+OL,12,Fministeri| kertoo viestipalvelu X:ss{.
+OL,13,FUlkoministeri| on esitt{nyt Ven{j{lle
+OL,14,Fselvityspyynn|n tapauksesta.
+OL,15,GVen{j{n asevoimien lentokoneen
+OL,16,Gep{ill{{n loukanneen joulup{iv{n iltana
+OL,17,GSuomen ilmatilaa Porvoon edustalla
+OL,18,GSuomenlahdella. Ep{ilty
+OL,19,Gilmatilaloukkaus tapahtui Ven{j{n
+OL,20,Gasevoimien AN-124 kuljetuskoneella ja
+OL,21,Gse kesti noin kaksi minuuttia.
+OL,22,K
+OL,23,K
+PN,51602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             MAANANTAI  G 2/5
+OL,2,K
+OL,3,BPasilan poliisiasemalla aloitetaan
+OL,4,Basiakkaiden turvatarkastukset
+OL,5,GTarkoituksena on taata kaikkien
+OL,6,Gturvallisuus tiloissa.
+OL,7,FHelsingin p{{poliisiasemalla Pasilassa
+OL,8,Faloitetaan kattavat turvatarkastukset
+OL,9,Fasiakkaille vuoden 2027 alusta alkaen,
+OL,10,Fpoliisi tiedottaa.
+OL,11,GKaikki poliisitalo 1:een tai 2:een
+OL,12,Gtulevat poliisin asiakkaat
+OL,13,Gturvatarkastetaan. Niiss{ sijaitsevat
+OL,14,Gpoliisin p{ivystys, l|yt|tavarapalvelu,
+OL,15,Grikosten esitutkinta ja lupapalvelut.
+OL,16,FTurvatarkastuksilla on tarkoitus taata
+OL,17,Fkaikkien turvallisuus poliisin
+OL,18,Fasiakastiloissa.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GUusimaa             SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BP{{kaupunkiseudun junaliikennett{
 OL,4,Bsotkenut turvalaitevika on korjattu
@@ -26,11 +80,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51602
-SC,0002
+PN,51604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             LAUANTAI   G 2/5
+OL,1,D]GUusimaa             LAUANTAI   G 4/5
 OL,2,K
 OL,3,BParvekkeella palanut kynttil{ sytytti
 OL,4,Bhuoneistopalon Porvoossa
@@ -53,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51603
-SC,0003
+PN,51605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GUusimaa             PERJANTAI  G 3/5
+OL,1,D]GUusimaa             PERJANTAI  G 5/5
 OL,2,K
 OL,3,BVen{l{iskoneen ep{ill{{n loukanneen
 OL,4,BSuomen ilmatilaa - Hornetit nousivat
@@ -81,57 +135,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDIROh
-PN,51604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 4/5
-OL,2,K
-OL,3,BHelsingiss{ Suursuon sairaalassa paloi,
-OL,4,Btoistakymment{ evakuoitiin
-OL,5,GPelastuslaitokselta kerrottiin Ylelle,
-OL,6,Gett{ noin kymmenen ihmisen tila
-OL,7,Gtarkistettiin.
-OL,8,FHelsingiss{ Suursuon sairaalan
-OL,9,Fkatutasossa paloi torstai-iltana,
-OL,10,Fkertoo pelastuslaitos.
-OL,11,GPelastuslaitoksen mukaan palo on
-OL,12,Gsammutettu ja kiinteist|n tuuletus on
-OL,13,Gk{ynniss{.
-OL,14,FKaikkiaan 16 henkil|{ evakuoitiin
-OL,15,Fviereisiin osastoihin, joihin savu ei
-OL,16,Flevinnyt.
-OL,17,GOsa potilaista altistui savulle.
-OL,18,GPelastuslaitokselta kerrottiin Ylelle,
-OL,19,Gett{ heist{ noin kymmenen ihmisen tila
-OL,20,Gtarkistettiin.
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GUusimaa             TORSTAI    G 5/5
-OL,2,K
-OL,3,BHelsingiss{ uinuu tuntematon T||l|n
-OL,4,Bjatke
-OL,5,GHelsinki kaavoittaa asumista Kivel{n
-OL,6,Gsairaala-alueelle. Asukkaat
-OL,7,Ghuolestuivat senioritalon purkamisesta.
-OL,8,FHelsingiss{ on vapautumassa
-OL,9,Fharvinainen, historiallinen kohde
-OL,10,Fasuntorakentamiselle.
-OL,11,GHelsingin kaupunki suunnittelee T||l|n
-OL,12,GKivel{n sairaala-alueen muuttamista
-OL,13,Gasuinalueeksi, kun iso osa
-OL,14,Gsairaalatoiminnoista siirtyy p{{osin
-OL,15,Guuteen Laakson yhteissairaalaan.
-OL,16,FKaupunki haluaa muuttaa Kivel{ss{
-OL,17,Fvapautuvia sairaalarakennuksia
-OL,18,Ferityisesti asuink{ytt||n. V{lj{sti
-OL,19,Frakennettua korttelia on my|s tarkoitus
-OL,20,Ft{ydent{{ uusilla asuintaloilla.
-OL,21,K
-OL,22,K
-OL,23,K

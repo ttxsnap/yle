@@ -1,50 +1,22 @@
 DE,Yle TV1 HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 1/2
+OL,1,E]         G]                   E   1/1
 OL,2,E]GNELONEN G]E    Maanantai 28.12.
 OL,3,U#########^W############################
-OL,4,G10.00GUusi alku etel{ss{
-OL,5,G11.00GTulossa: Pient{ pintaremonttia
-OL,6,G11.05GSuomen huutokauppakeisari
-OL,7,G12.00GT{htiarpa
-OL,8,G13.45GValitut Palat Collection
-OL,9,G14.00GValitut Palat Collection
-OL,10,G14.15GValitut Palat Collection
-OL,11,G14.30GValitut Palat Collection
-OL,12,G14.45GValitut Palat Collection
-OL,13,G15.00GMaryn helpot kokkailut
-OL,14,G15.30GUusi alku etel{ss{
-OL,15,G16.30G100 Places to Be
-OL,16,G16.35G100 Places to Be
-OL,17,G16.40G100 Places to Be
-OL,18,G16.45GKuppilat kuntoon, Gordon Ramsay!
-OL,19,G17.45GSuomen huutokauppakeisari
-OL,20,G18.45GYksin kotona 2 - eksynyt New
-OL,21,G     GYorkissa (7)
-OL,22,G21.00GTOKIO-TAMPERE
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-PN,30402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 2/2
-OL,2,E]GNELONEN G]E    Maanantai 28.12.
-OL,3,U#########^W############################
-OL,4,G17.45GSuomen huutokauppakeisari
-OL,5,G18.45GYksin kotona 2 - eksynyt New
-OL,6,G     GYorkissa (7)
-OL,7,G21.00GTOKIO-TAMPERE
-OL,8,G22.00GTulossa: Pelkokerroin - Kauhujen
-OL,9,G     GKartano
-OL,10,G22.05GKorisliiga 360
-OL,11,G22.10GNuija ja tosinuija kaks (12)
-OL,12,G00.15GPoliisit 2022 (7)
-OL,13,G01.15GPoliisit 2022 (7)
-OL,14,G02.15GKuppilat kuntoon, Gordon Ramsay!
-OL,15,K
+OL,4,G16.45GKuppilat kuntoon, Gordon Ramsay!
+OL,5,G17.45GSuomen huutokauppakeisari
+OL,6,G18.45GYksin kotona 2 - eksynyt New
+OL,7,G     GYorkissa (7)
+OL,8,G21.00GTOKIO-TAMPERE
+OL,9,G22.00GTulossa: Pelkokerroin - Kauhujen
+OL,10,G     GKartano
+OL,11,G22.05GKorisliiga 360
+OL,12,G22.10GNuija ja tosinuija kaks (12)
+OL,13,G00.15GPoliisit 2022 (7)
+OL,14,G01.15GPoliisit 2022 (7)
+OL,15,G02.15GKuppilat kuntoon, Gordon Ramsay!
 OL,16,K
 OL,17,K
 OL,18,K
@@ -52,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

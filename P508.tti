@@ -3,7 +3,61 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 1/5
+OL,1,D]GLappi               MAANANTAI  G 1/5
+OL,2,K
+OL,3,BAutto ehdottaa: Puolustusvoimille p{{sy
+OL,4,BFI-Alert-vaaratiedotej{rjestelm{{n
+OL,5,GKolmen valiokunnan poikkeuksellisen
+OL,6,Gkokoontumisen syyn{ on ajankohtainen
+OL,7,Gturvallisuuspoliittinen tilanne.
+OL,8,FEduskunnan puolustusvaliokunta,
+OL,9,Fulkoasiainvaliokunta ja
+OL,10,Fhallintovaliokunta kokoontuivat
+OL,11,Fmaanantaina k{sittelem{{n alas ammuttua
+OL,12,Fven{l{ist{ risteilyohjusta.
+OL,13,GValiokunnat j{rjestiv{t yhteisen
+OL,14,Gtiedotustilaisuuden kokousten j{lkeen.
+OL,15,GYle n{ytti tiedotustilaisuuden suorana
+OL,16,GYle Areenassa.
+OL,17,FTiedotustilaisuuteen osallistuivat
+OL,18,Fpuolustusvaliokunnan puheenjohtaja
+OL,19,FHeikki Autto (kok.),
+OL,20,Fulkoasiainvaliokunnan puheenjohtaja
+OL,21,FJohannes Koskinen (sd.) ja
+OL,22,Fhallintovaliokunnan puheenjohtaja Mauri
+OL,23,FPeltokangas (ps.)
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               MAANANTAI  G 2/5
+OL,2,K
+OL,3,BAutoliikeketju Wetteriss{ kuohuu:
+OL,4,Btoimitusjohtajalle potkut
+OL,5,GWetteri Oyj:n hallitus on purkanut
+OL,6,GAarne Simulan toimitusjohtajasopimuksen
+OL,7,Gja Mika Aho on valittu v{liaikaiseksi
+OL,8,Gtoimitusjohtajaksi.
+OL,9,FAutoliikeketju Wetterin johdossa
+OL,10,Ftapahtuu muutoksia, kertoo yhti|
+OL,11,Fp|rssitiedotteessa.
+OL,12,GWetteri Oyj:n hallitus on t{n{{n
+OL,13,Gtekem{ll{{n p{{t|ksell{ purkanut Aarne
+OL,14,GSimulan toimitusjohtajasopimuksen.
+OL,15,GLis{ksi hallitus on p{{tt{nyt, ett{
+OL,16,Gyhti| ei maksa 24.6.2026
+OL,17,Gallekirjoitetun
+OL,18,Gtoimitusjohtajasopimuksen perusteella
+OL,19,GSimulalle erokorvausta.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GLappi               SUNNUNTAI  G 3/5
 OL,2,K
 OL,3,BLapin taivaalla k{vi sunnuntaina
 OL,4,Bvilske: laskeutuvia lentoja oli yli
@@ -27,11 +81,11 @@ OL,21,Fsunnuntaina laskeutua 38 lentokonetta.
 OL,22,K
 OL,23,K
 OL,26,@odDIOh
-PN,50802
-SC,0002
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 2/5
+OL,1,D]GLappi               SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BYksi ihminen kuoli rakennuspalossa
 OL,4,BRovaniemell{ tapaninp{iv{n{
@@ -54,11 +108,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50803
-SC,0003
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 3/5
+OL,1,D]GLappi               LAUANTAI   G 5/5
 OL,2,K
 OL,3,BLevin kausity|ntekij{t juhlivat joulua
 OL,4,Bpurkukuntoisessa talossa, jossa
@@ -82,58 +136,3 @@ OL,21,Fhuolimatta p{{tt{neet tavoittaa edes
 OL,22,Fh{iv{hdyksen joulun hengest{.
 OL,23,K
 OL,26,@mDEJO]_O]
-PN,50804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 4/5
-OL,2,K
-OL,3,BTuhannet hakevat sesonkit|ihin
-OL,4,Blentokent{lle, eik{ ihme: ei
-OL,5,Bkoulutusta, muhkeat tienestit
-OL,6,GLapin lentoasemien sesonkity|t
-OL,7,Gkiinnostavat monia. T{ksi talveksi
-OL,8,Ghakemuksia tuli yli 2 000.
-OL,9,FRovaniemen lentoasemalla
-OL,10,Fkuormausesimiehen{ ty|skentelev{ Rasmus
-OL,11,FHoikka tienaa parhaimpina kuukausina
-OL,12,Fjopa 5 000 euroa, eik{ h{nen teht{v{ns{
-OL,13,Fvaadi aiempaa koulutusta.
-OL,14,G26-vuotiaan Hoikan ty|nkuvaan kuuluu
-OL,15,Glentokoneiden vastaanotto, huoltaminen,
-OL,16,Glastaus sek{ koneiden l{hett{minen
-OL,17,Gmatkaan.
-OL,18,F- Kun tykk{{ ty|st{ ja saa hyvin
-OL,19,Fpalkkaa, niin seh{n sopii hyvin yhteen,
-OL,20,FHoikka toteaa.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@zd@AOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               LAUANTAI   G 5/5
-OL,2,K
-OL,3,BT{lt{ n{ytt{{ Rovaniemell{ vilkkaimpaan
-OL,4,Bturistiaikaan
-OL,5,GRovaniemen katuja t{ytt{v{t
-OL,6,Gjoulusesonkina matkailijat, eik{
-OL,7,Gpaikallisia juuri n{y.
-OL,8,FLapset makaavat lattialla
-OL,9,Fk{rsim{tt|min{ toppahousuissaan. Osa
-OL,10,Fperheist{ kertoo jonottaneensa
-OL,11,Fjoulupukin luo jo tunnin.
-OL,12,GSamalla kun osa turisteista pyyhkii
-OL,13,Gotsaltaan tuskanhike{ ahtaassa ja
-OL,14,Gkuumassa jonotustilassa, osa puolestaan
-OL,15,Gpyyhkii ohituskaistaa pitkin pukin
-OL,16,Gpolvelle 350 euron hintaan.
-OL,17,FRovaniemen matkailussa sataset ovat
-OL,18,Fpennosia. Se ei kuitenkaan tunnu
-OL,19,Fturisteja haittaavan.
-OL,20,GKaupunkiin on ennustettu taas
-OL,21,Genn{tysvilkasta matkailutalvea.
-OL,22,K
-OL,23,K

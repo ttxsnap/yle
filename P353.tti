@@ -1,91 +1,8 @@
 DE,Yle TV1 HD
-PN,35301
-SC,0001
+PN,35300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 10.00 Onneli ja AnneliB(S)ET
-OL,5,GOnneli ja Anneli saavat kiltilt{ rouva
-OL,6,GRuusupuulta oman talon. Alkaa unelmien
-OL,7,Gkes{, t{ynn{ seikkailuja ja yll{tyksi{.
-OL,8,GK: Sami Keski-V{h{l{, Marjatta
-OL,9,GKurenniemen kirjasta. O: Saara Cantell.
-OL,10,G(Suomi 2013) (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 11.20 Salla - Selling the silence
-OL,13,B(S)ET
-OL,14,GKertomus pienen ihmisen ja kunnan
-OL,15,Gselviytymistaistelusta. Millaisilla
-OL,16,Garvoilla nyt rakennetaan uutta Lappia?
-OL,17,GMiten luonto kest{{ nopeat muutokset?
-OL,18,GEnt{ ihminen? Ohjaus Markku Tuurna.
-OL,19,GTuotanto Filmimaa Oy (2010) (U)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 12.29 Tarinoita tuntureiltaB(S)ET
-OL,5,GRevontulet. Lapin kaamoksen kaunein ja
-OL,6,Gkiehtovin taivaankannen ilmi| ovat
-OL,7,Grevontulet. Ne jaksavat houkutella
-OL,8,Ghangille ihailemaan taivaan mystist{
-OL,9,Gleikki{. T: MRP Matila R|hr Productions
-OL,10,GOy (U)
-OL,11,A---------------------------------------
-OL,12,BKlo 12.35 Seitsem{s taivasET
-OL,13,GVihan ja rakkauden ketju. Kirjailija
-OL,14,GSirpa K{hk|sen isois{ koki vankileirien
-OL,15,Gsaariston eik{ antanut koskaan
-OL,16,Ganteeksi. (2011)(U)
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-PN,35303
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.25 Vintage-valtakuntaET
-OL,5,GK3, 3/10 Nyt on j{nn{{ tiedossa.
-OL,6,GMink{laisia aarteita l|ytyy Helsingin
-OL,7,Gkaupunginteatterin propsivarastolta?
-OL,8,GLiikkeell{ ihastellaan Juuso-karhun
-OL,9,Gtassunj{lki{. " (2020)(U)
-OL,10,A---------------------------------------
-OL,11,BKlo 13.55 Islannin pojat Isossa-
-OL,12,BBritanniassa
-OL,13,GIslantilaiset Andri Freyr Vidarsson ja
-OL,14,GAndri Freyr Hilmarsson ovat yst{vi{ ja
-OL,15,Gnimikaimoja. Nyt he l{htev{t Isoon-
-OL,16,GBritanniaan etsim{{n Hilmarssonin
-OL,17,Gsuurta idolia, n{yttelij{ Rowan
-OL,18,GAtkinsonia, joka tunnetaan parhaiten
-OL,19,Groolihenkil|st{{n Mr. Bean. Samalla he
-OL,20,Gtutustuvat maan eri osiin ja
-OL,21,Gerikoisuuksiin Mr. Beanin
-OL,22,Gjalanj{ljiss{.
-OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,26,@udN]oy
-PN,35304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 15.35 Unelmakoti: dokumentti
@@ -108,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
