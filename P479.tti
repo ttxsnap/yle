@@ -34,24 +34,24 @@ CT,8,T
 OL,1,D]G     Lauantaivakio 1 KRS 53    G 2/10
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 17.55, vaihto 7109 E
+OL,4,FPelijakauma 23.45, vaihto 8414 E
 OL,5,B                                1  X  2
-OL,6, 1. Arsenal     - Ipswich T  FME80G12G 8
-OL,7, 2. Liverpool   - Coventry C FME78G13G 9
-OL,8, 3. Brentford   - Crystal P  FME56G24G21
+OL,6, 1. Arsenal     - Ipswich T  FME81G11G 9
+OL,7, 2. Liverpool   - Coventry C FME78G13G10
+OL,8, 3. Brentford   - Crystal P  FME56G25G19
 OL,9,B---------------------------------------
-OL,10, 4. Sunderland  - Hull       FME37G31G32
-OL,11, 5. Nottingham  - Fulham     FME60G22G17
-OL,12, 6. Bournemouth - Aston VillaFMG36G26E39
+OL,10, 4. Sunderland  - Hull       FME37G31G31
+OL,11, 5. Nottingham  - Fulham     FME61G23G17
+OL,12, 6. Bournemouth - Aston VillaFMG36G26E38
 OL,13,B---------------------------------------
-OL,14, 7. Plymouth A  - Luton      FMG24G35E42
-OL,15, 8. Stockport   - Burto.Albio  E69G16G14
-OL,16, 9. Cambridge U - Mansfield    E63G18G19
+OL,14, 7. Plymouth A  - Luton      FMG23G35E42
+OL,15, 8. Stockport   - Burto.Albio  E69G17G14
+OL,16, 9. Cambridge U - Mansfield    E62G19G19
 OL,17,B---------------------------------------
-OL,18,10. Gillingh.FC - Exeter       E43G34G23
-OL,19,11. Northampt.T - Bristol R    E43G25G32
+OL,18,10. Gillingh.FC - Exeter       E41G36G23
+OL,19,11. Northampt.T - Bristol R    E43G26G31
 OL,20,12. Levante     - Valencia     G24G25E51
-OL,21,13. Real Socied - Osasuna      E65G22G13
+OL,21,13. Real Socied - Osasuna      E66G21G13
 OL,22,BPelaaminen p{{ttyy la 02.01. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
 OL,26,@lDP`OkDO^Ok
@@ -118,27 +118,27 @@ CT,8,T
 OL,1,D]G      Futisvakio 6 KRS 53      G 5/10
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 18.05, vaihto 7727 E
+OL,4,FPelijakauma 23.45, vaihto 11381 E
 OL,5,B                                1  X  2
 OL,6, 1. Tottenham   - Brighton   FMG25G33E42
-OL,7, 2. Hull        - Leeds U    FMG33G30E37
-OL,8, 3. Everton     - Mancheste.CFMG 5G13E81
+OL,7, 2. Hull        - Leeds U    FME35G30G34
+OL,8, 3. Everton     - Mancheste.CFMG 5G14E81
 OL,9,B---------------------------------------
-OL,10, 4. Middlesbrou - Bolton     FME85G10G 5
-OL,11, 5. Watford     - WolverhamptFMG 9G18E73
-OL,12, 6. Southampton - West Ham   FMG32E34G34
+OL,10, 4. Middlesbrou - Bolton     FME81G14G 6
+OL,11, 5. Watford     - WolverhamptFMG11G17E71
+OL,12, 6. Southampton - West Ham   FMG32G34E35
 OL,13,B---------------------------------------
 OL,14, 7. Swansea     - QPR        FME61G24G15
-OL,15, 8. Bristol C   - Stoke        G21G29E50
-OL,16, 9. West Bromwi - Preston      E85G10G 5
+OL,15, 8. Bristol C   - Stoke        G21G26E52
+OL,16, 9. West Bromwi - Preston      E81G14G 5
 OL,17,B---------------------------------------
-OL,18,10. Birmingham  - Cardiff C    E73G14G13
-OL,19,11. Derby       - Sheffield U  G18G33E49
-OL,20,12. Norwich C   - Charlton     E77G15G 8
-OL,21,13. Millwall    - Portsmouth   E50G27G23
+OL,18,10. Birmingham  - Cardiff C    E71G15G14
+OL,19,11. Derby       - Sheffield U  G22G30E48
+OL,20,12. Norwich C   - Charlton     E78G14G 8
+OL,21,13. Millwall    - Portsmouth   E51G26G23
 OL,22,BPelaaminen p{{ttyy ti 29.12. klo 21.28
 OL,23,BPelinumero 6. Rivihinta 0,10 E
-OL,26,@lDP`OkDO^Ok
+OL,26,@ldPaOkDO^Ok
 PN,47906
 SC,0006
 PS,8140
@@ -146,9 +146,9 @@ CT,8,T
 OL,1,D]G      Futisvakio 6 KRS 53      G 6/10
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 18.05, vaihto 7727 E
+OL,4,FPelijakauma 23.55, vaihto 11411 E
 OL,5,B                                1  X  2
-OL,6,14. Burnley     - Lincoln C    E46G31G23
+OL,6,14. Burnley     - Lincoln C    E45G30G25
 OL,7,K
 OL,8,K
 OL,9,K
@@ -166,7 +166,7 @@ OL,20,K
 OL,21,K
 OL,22,BPelaaminen p{{ttyy ti 29.12. klo 21.28
 OL,23,BPelinumero 6. Rivihinta 0,10 E
-OL,26,@lDP`OkDO^Ok
+OL,26,@ldPaOkDO^Ok
 PN,47907
 SC,0007
 PS,8140
@@ -174,23 +174,23 @@ CT,8,T
 OL,1,D]G      Futisvakio 7 KRS 53      G 7/10
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 18.05, vaihto 1962 E
+OL,4,FPelijakauma 23.55, vaihto 2813 E
 OL,5,B                                1  X  2
-OL,6, 1. Fulham      - Arsenal    FMG11G14E75
-OL,7, 2. Aston Villa - Liverpool  FMG33G31E36
-OL,8, 3. Ipswich T   - Chelsea    FMG13G18E69
+OL,6, 1. Fulham      - Arsenal    FMG11G16E73
+OL,7, 2. Aston Villa - Liverpool  FME36G30G35
+OL,8, 3. Ipswich T   - Chelsea    FMG15G19E66
 OL,9,B---------------------------------------
-OL,10, 4. Mancheste.U - Sunderland FME64G18G17
-OL,11, 5. Coventry C  - Brentford  FMG18G22E60
-OL,12, 6. Crystal P   - BournemouthFME46G25G29
+OL,10, 4. Mancheste.U - Sunderland FME65G18G17
+OL,11, 5. Coventry C  - Brentford  FMG19G23E58
+OL,12, 6. Crystal P   - BournemouthFME46G24G29
 OL,13,B---------------------------------------
-OL,14, 7. Newcastle U - Nottingham FME54G25G20
-OL,15, 8. Dundee U    - Celtic       G 7G17E76
-OL,16, 9. Rangers     - Dundee       E87G 9G 5
+OL,14, 7. Newcastle U - Nottingham FME56G26G18
+OL,15, 8. Dundee U    - Celtic       G 9G17E74
+OL,16, 9. Rangers     - Dundee       E86G 8G 6
 OL,17,B---------------------------------------
-OL,18,10. St Johnston - Hearts       G14G23E63
-OL,19,11. Hibernian   - St Mirren    E37G33G30
-OL,20,12. Aberdeen    - Motherwell   E44G29G27
+OL,18,10. St Johnston - Hearts       G15G23E61
+OL,19,11. Hibernian   - St Mirren    E40G33G26
+OL,20,12. Aberdeen    - Motherwell   E48G27G24
 OL,21,K
 OL,22,BPelaaminen p{{ttyy ke 30.12. klo 21.28
 OL,23,BPelinumero 7. Rivihinta 0,10 E

@@ -1,63 +1,38 @@
 DE,Yle TV1 HD
 PN,35201
+SC,0000
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.55 Kokkonen KokkosestaET
+OL,5,GEre Kokkonen oli yksi suomalaisen tv-
+OL,6,Gviihteen uranuurtajista. H{n ohjasi
+OL,7,Gmy|s Uuno
+OL,8,GTurhapuro- ja V{{peli K|rmy -elokuvia
+OL,9,Gja perusti komedialle omistetun
+OL,10,Gteatterin. Kiti
+OL,11,GKokkonen kertoo is{ns{ el{m{st{ ja
+OL,12,Gty|st{.
+OL,13,A---------------------------------------
+OL,14,BKlo 23.52 Le bureau, vakoojaverkosto
+OL,15,A(12)
+OL,16,GKausi 4, 1/10. Kylm{{ kyyti{.
+OL,17,GMoskovassa piilotteleva Moukka laatii
+OL,18,Gsuunnitelmaa, jolla p{{sisi palaamaan
+OL,19,GPariisiin. Ranskan salaisen palvelun
+OL,20,Guusi johtaja panee tuulemaan, mink{
+OL,21,Gjohdosta voi pian p{it{ tippua.
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.29 Peltsin toinen luontoET
-OL,5,GKausi 6, 4/6. Peltsi ja Osmo
-OL,6,GSaaristomerell{. Kaksikko ottaa haltuun
-OL,7,Gpurjehduksen alkeet. Kipparina on
-OL,8,Gkokenut purjehtija Timo N{r{, joka
-OL,9,Ghaluaa karistaa mielikuvan lajin
-OL,10,Gelitismist{.
-OL,11,A---------------------------------------
-OL,12,BKlo 19.00 Holmberg HolmbergeistaB(S)ET
-OL,13,GKalle ja Ritva Holmberg olivat
-OL,14,Gsuomalaisen teatterin voimapariskunta
-OL,15,G1960-luvulta alkaen. Annina Holmberg
-OL,16,Gkertoo vanhempiensa el{m{st{ ja
-OL,17,Gteatteriel{m{n kuohuista Arto Nybergin
-OL,18,Ghaastattelussa.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.00 Veli-Matti ja ankara {itiET
-OL,5,GAmerikkaan vuonna 1958 adoptoitu Veli-
-OL,6,GMatti palaa juurilleen Lappiin ja
-OL,7,Gyritt{{ pyyhki{ mielest{{n lapsena
-OL,8,Gkokemansa helvetin. Ohjaus Erkki
-OL,9,GM{{tt{nen. (2010) (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 21.00 Itse asiassa kuultuna: Ben
-OL,12,BZyskowiczET
-OL,13,GV{lihuutojen mestari, suuren salin
-OL,14,Gtaistelija. Suomen pitk{aikaisin
-OL,15,Gkansanedustaja p{{tt{{ uransa.
-OL,16,GHaastattelijana Juho-Pekka Rantala.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.00 Suuri vainoA(12)ET
@@ -80,11 +55,11 @@ OL,20,GKokkonen kertoo is{ns{ el{m{st{ ja
 OL,21,Gty|st{.
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35204
-SC,0004
+PN,35203
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 23.52 Le bureau, vakoojaverkosto

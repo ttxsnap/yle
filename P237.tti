@@ -34,7 +34,7 @@ OL,1,D]GNHL/L[NSI (84 OTTELUA)B]D      D 2/3
 OL,2,K
 OL,3,BKESKINEN DIVISIOONA
 OL,4,K
-OL,5,FMinnesota    40 21  3  7  9 137-110  55
+OL,5,FMinnesota    41 21  4  7  9 141-113  57
 OL,6,FColorado     37 18  4  5 10 142-106  49
 OL,7,FNashville    38 16  4  8 10 123-112  48
 OL,8,GDallas       37 16  6  3 12 115-100  47
@@ -46,7 +46,7 @@ OL,13,K
 OL,14,BTYYNENMEREN DIVISIOONA
 OL,15,K
 OL,16,FEdmonton     40 20  8  4  8 145-108  60
-OL,17,FVegas        39 17  3 10  9 132-118  50
+OL,17,FVegas        40 17  3 11  9 135-122  51
 OL,18,FSan Jose     41 10 10  3 18 121-151  43
 OL,19,GAnaheim      40 17  2  3 18 144-144  41
 OL,20,GSeattle      36 12  3  7 14 122-133  37
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,D]GNHL-J[[KIEKKO         B]D      D 3/3
 OL,2,K
-OL,3,B28.12.
-OL,4, Minnesota     - Vegas         F21.00
-OL,5,K
-OL,6,B29.12.
-OL,7, Carolina      - Tampa Bay     F02.00
-OL,8, Florida       - Nashville     F02.00
-OL,9, Buffalo       - Detroit       F02.00
-OL,10, Washington    - Edmonton      F02.00
-OL,11, Winnipeg      - San Jose      F02.00
-OL,12, Vancouver     - Los Angeles   F04.30
-OL,13,K
-OL,14,B30.12.
-OL,15, NY Rangers    - Detroit       F02.00
-OL,16, Pittsburgh    - Carolina      F02.00
-OL,17, Tampa Bay     - Nashville     F02.00
-OL,18, Montreal      - Columbus      F02.00
-OL,19, Ottawa        - Dallas        F02.00
-OL,20, Chicago       - Vegas         F03.00
-OL,21, Calgary       - San Jose      F03.00
-OL,22, Colorado      - St. Louis     F04.00
-OL,23, Utah          - New Jersey    F04.00
+OL,3,B29.12.
+OL,4, Carolina      - Tampa Bay     F02.00
+OL,5, Florida       - Nashville     F02.00
+OL,6, Buffalo       - Detroit       F02.00
+OL,7, Washington    - Edmonton      F02.00
+OL,8, Winnipeg      - San Jose      F02.00
+OL,9, Vancouver     - Los Angeles   F04.30
+OL,10,K
+OL,11,B30.12.
+OL,12, NY Rangers    - Detroit       F02.00
+OL,13, Pittsburgh    - Carolina      F02.00
+OL,14, Tampa Bay     - Nashville     F02.00
+OL,15, Montreal      - Columbus      F02.00
+OL,16, Ottawa        - Dallas        F02.00
+OL,17, Chicago       - Vegas         F03.00
+OL,18, Calgary       - San Jose      F03.00
+OL,19, Colorado      - St. Louis     F04.00
+OL,20, Utah          - New Jersey    F04.00
+OL,21, Seattle       - Philadelphia  F04.40
+OL,22, Anaheim       - Toronto       F05.00
+OL,23, NY Islanders  - Washington    F23.00

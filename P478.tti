@@ -3,7 +3,7 @@ PN,47801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/7
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 1/8
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 Newcastle U  - Manchester CB  1-2 2
 OL,4,  2 Hull         - Liverpool   B  1-1 X
@@ -30,7 +30,7 @@ PN,47802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 52    G 2/7
+OL,1,D]G     Lauantaivakio 1 KRS 52    G 2/8
 OL,2,B        TULOKSET 27.12.2026
 OL,3,K
 OL,4,B   Voitonjako:
@@ -58,7 +58,7 @@ PN,47803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 3/7
+OL,1,D]G    Sunnuntaivakio 2 KRS 52    G 3/8
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 Coventry C   - Chelsea     B  1-3 2
 OL,4,  2 Manchester U - Nottingham  B  2-0 1
@@ -86,7 +86,35 @@ PN,47804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Liiga-Vakio 4 KRS 52     G 4/7
+OL,1,D]G      Futisvakio 3 KRS 53      G 4/8
+OL,2,B        TULOKSET 28.12.2026
+OL,3,  1 Worthing     - Aldershot T B  3-1 1
+OL,4,  2 Woking       - Yeovil      B  2-1 1
+OL,5,  3 Tamworth     - KidderminsteB  2-6 2
+OL,6,B--------------------------------------
+OL,7,  4 Altrincham   - Barrow AFC  B  1-1 X
+OL,8,  5 Sutton U     - Southend U  B  0-3 2
+OL,9,  6 Carlisle     - Hartlepool  B  1-2 2
+OL,10,B--------------------------------------
+OL,11,  7 AFC Fylde    - Gateshead   B  2-1 1
+OL,12,  8 Halifax T    - Scunthorpe  B  1-2 2
+OL,13,  9 Hornchurch   - Boreham WoodB  0-3 2
+OL,14,B--------------------------------------
+OL,15, 10 Billericay T - Chelmsford CB  3-0 1
+OL,16, 11 Farnham Town - Dorking W   B  0-2 2
+OL,17, 12 DagenhamRed. - Maidstone U B  0-0 X
+OL,18,FKohteet 1 - 7 Minivakiota
+OL,19,K
+OL,20,BVoitonjako:G12 oikein  7 719,12 E (1)
+OL,21,G            11 oikein    203,73 E
+OL,22,G            10 oikein     11,20 E
+OL,23,BMinivakio: G7 oikein      76,94 E (29)
+OL,26,@|dPaOk}dPaOk~dPaOkdPaOk
+PN,47805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G      Liiga-Vakio 4 KRS 52     G 5/8
 OL,2,B        TULOKSET 26.12.2026
 OL,3,  1 K{rp{t       - JYP         B  1-5 2
 OL,4,  2 KalPa        - HIFK        B  1-5 2
@@ -110,11 +138,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@vDQbOk
-PN,47805
-SC,0005
+PN,47806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 10 KRS 52      G 5/7
+OL,1,D]G      NFL-Vakio 10 KRS 52      G 6/8
 OL,2,B        TULOKSET 29.12.2026
 OL,3,  1 CHI Bears   - GB Packers B21-19   1
 OL,4,  2 DEN Broncos - BUF Bills  B20-24   2
@@ -137,11 +165,11 @@ OL,20,FKohteet 1 - 7 Minivakiota
 OL,21,C>>>>>>
 OL,22,K
 OL,23,K
-PN,47806
-SC,0006
+PN,47807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 10 KRS 52      G 6/7
+OL,1,D]G      NFL-Vakio 10 KRS 52      G 7/8
 OL,2,B        TULOKSET 29.12.2026
 OL,3, 14 DAL Cowboys - JAX JaguarsB24-30   2
 OL,4, 15 DET Lions    - NY Giants   B
@@ -164,11 +192,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47807
-SC,0007
+PN,47808
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G      NBA-Vakio 11 KRS 52      G 7/7
+OL,1,D]G      NBA-Vakio 11 KRS 52      G 8/8
 OL,2,B        TULOKSET 27.12.2026
 OL,3,  1 BOS Celtics - MIA Heat   B131-85  1
 OL,4,  2 LA Lakers   - PHI 76ers  B104-126 2

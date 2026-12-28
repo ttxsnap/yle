@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G10 Newcast.U - Manches.C     1-2   8,11
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/10
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G 9 Crystal P - Arsenal       1-1  11,02
@@ -44,38 +44,38 @@ OL,11,G22 Montreal - Dallas         2-2  11,92
 OL,12,G23 Anaheim - Colorado        4-3  31,35
 OL,13,G12 Saksa U20 - Suomi U20     2-5  19,86
 OL,14,G13 Sydney FC - Macart.FC     1-1   9,46
-OL,15,K
-OL,16,CMONIVETO
-OL,17,G 9 Hull - Liverpool          1-1
-OL,18,G   Newcast.U - Manches.C     1-2
-OL,19,G   Stand.Lieg - Union SG     0-3
-OL,20,G   1. voittoluokka               962,05
-OL,21,K
-OL,22,K
-OL,23,K
+OL,15,G 6 Langnau - Ilves           2-0  84,56
+OL,16,G14 Altrincha - Barro.AFC     1-1   4,44
+OL,17,G 1 K-Espoo - Tappara         3-6  56,28
+OL,18,G 2 SaiPa - Pelicans          2-2  12,99
+OL,19,G 3 Lukko - KalPa             2-5  44,76
+OL,20,G 4 JYP - HIFK                2-2  12,41
+OL,21,G 5 KooKoo - K{rp{t           1-1  25,34
+OL,22,G 7 SPV - Indians             4-4  19,54
+OL,23,G15 Vilpas - KTP            92-97 2089,3
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/10
 OL,2,K
-OL,3,CMONIVETO
-OL,4,G10 Ruots.U20 - Suomi U20     2-5
-OL,5,G   Kanad.U20 - Sveit.U20     7-3
-OL,6,G   1. voittoluokka             2 901,76
-OL,7,K
-OL,8,G11 Manches.U - Nottingha     2-0
-OL,9,G   KAA Gent - Royal Antw     3-0
-OL,10,G   Crystal P - Arsenal       1-1
-OL,11,G   1. voittoluokka             2 410,14
-OL,12,K
-OL,13,G 1 Saksa U20 - Suomi U20     2-5
-OL,14,G   Sveit.U20 - Norja U20     2-2
-OL,15,G   1. voittoluokka               371,74
-OL,16,K
-OL,17,G 2 GS Warrio - MIN Twolv 105-104
-OL,18,G   LA Lakers - MEM Grizz  110-98
-OL,19,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,3,CTULOSVETO
+OL,4,G16 Maritimo - SC Braga       0-2   7,14
+OL,5,K
+OL,6,CMONIVETO
+OL,7,G 9 Hull - Liverpool          1-1
+OL,8,G   Newcast.U - Manches.C     1-2
+OL,9,G   Stand.Lieg - Union SG     0-3
+OL,10,G   1. voittoluokka               962,05
+OL,11,K
+OL,12,G10 Ruots.U20 - Suomi U20     2-5
+OL,13,G   Kanad.U20 - Sveit.U20     7-3
+OL,14,G   1. voittoluokka             2 901,76
+OL,15,K
+OL,16,G11 Manches.U - Nottingha     2-0
+OL,17,G   KAA Gent - Royal Antw     3-0
+OL,18,G   Crystal P - Arsenal       1-1
+OL,19,G   1. voittoluokka             2 410,14
 OL,20,K
 OL,21,K
 OL,22,K
@@ -84,7 +84,34 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/10
+OL,2,K
+OL,3,CMONIVETO
+OL,4,G 1 Saksa U20 - Suomi U20     2-5
+OL,5,G   Sveit.U20 - Norja U20     2-2
+OL,6,G   1. voittoluokka               371,74
+OL,7,K
+OL,8,G 2 GS Warrio - MIN Twolv 105-104
+OL,9,G   LA Lakers - MEM Grizz  110-98
+OL,10,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,11,K
+OL,12,G 3 JYP - HIFK                2-2
+OL,13,G   Lukko - KalPa             2-5
+OL,14,G   SaiPa - Pelicans          2-2
+OL,15,G   KooKoo - K{rp{t           1-1
+OL,16,G   1. voittoluokka           436 006,58
+OL,17,G   2. voittoluokka               485,49
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/10
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -107,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
+PN,48806
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/10
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 9 Otteluiden maalim{{r{t
@@ -134,82 +161,109 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48806
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/8
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 3 Otteluiden maalim{{r{t
-OL,5,G   A: Tshekki U20 - Norja U20
-OL,6,G   B: Ruotsi U20 - Suomi U20
-OL,7,G   C: Kanada U20 - Sveitsi U20
-OL,8,G   A: 11 11 maalia              1595.57
-OL,9,G   B: 7 7 maalia
-OL,10,G   C: 10 10 maalia
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 4 Otteluiden maalim{{r{t
-OL,14,G   A: San Jose - Vegas
-OL,15,G   B: Los Angeles - Utah
-OL,16,G   C: Calgary - Vancouver
-OL,17,G   A: 6 6 maalia                 443.78
-OL,18,G   B: 4 4 maalia
-OL,19,G   C: 3 3 maalia
-OL,20,G   Poissa: -
-OL,21,K
-OL,22,K
-OL,23,K
 PN,48807
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/10
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 6 Otteluiden maalim{{r{t
-OL,5,G   A: Tshekki U20 - Norja U20
-OL,6,G   B: Ruotsi U20 - Suomi U20
-OL,7,G   C: Kanada U20 - Sveitsi U20
-OL,8,G   A: 11 11 maalia
+OL,4,G 4 Otteluiden maalim{{r{t
+OL,5,G   A: JYP - HIFK
+OL,6,G   B: Lukko - KalPa
+OL,7,G   C: SaiPa - Pelicans
+OL,8,G   A: 4 4 maalia                 208.35
 OL,9,G   B: 7 7 maalia
-OL,10,G   C: 10 10 maalia
+OL,10,G   C: 4 4 maalia
 OL,11,G   Poissa: -
-OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,13,K
-OL,14,G 7 Puoliaika/lopputulos
-OL,15,G   A: Hull - Liverpool
-OL,16,G   B: Kilmarnock - Rangers
-OL,17,G   C: Newcastle U - Manchester C
-OL,18,G   A: 8 2/X                       93.53
-OL,19,G   B: 9 2/2
-OL,20,G   C: 9 2/2
-OL,21,G   Poissa: -
+OL,12,K
+OL,13,G 3 Otteluiden maalim{{r{t
+OL,14,G   A: Tshekki U20 - Norja U20
+OL,15,G   B: Ruotsi U20 - Suomi U20
+OL,16,G   C: Kanada U20 - Sveitsi U20
+OL,17,G   A: 11 11 maalia              1595.57
+OL,18,G   B: 7 7 maalia
+OL,19,G   C: 10 10 maalia
+OL,20,G   Poissa: -
+OL,21,K
 OL,22,K
 OL,23,K
 PN,48808
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/10
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 8 Puoliaika/lopputulos
-OL,5,G   A: Manchester U - Nottingham
-OL,6,G   B: KV Mechelen - Zulte Waregem
-OL,7,G   C: Crystal P - Arsenal
-OL,8,G   A: 4 X/1                      677.02
-OL,9,G   B: 4 X/1
-OL,10,G   C: 5 X/X
+OL,4,G 4 Otteluiden maalim{{r{t
+OL,5,G   A: San Jose - Vegas
+OL,6,G   B: Los Angeles - Utah
+OL,7,G   C: Calgary - Vancouver
+OL,8,G   A: 6 6 maalia                 443.78
+OL,9,G   B: 4 4 maalia
+OL,10,G   C: 3 3 maalia
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,13,G 6 Otteluiden maalim{{r{t
+OL,14,G   A: Tshekki U20 - Norja U20
+OL,15,G   B: Ruotsi U20 - Suomi U20
+OL,16,G   C: Kanada U20 - Sveitsi U20
+OL,17,G   A: 11 11 maalia
+OL,18,G   B: 7 7 maalia
+OL,19,G   C: 10 10 maalia
+OL,20,G   Poissa: -
+OL,21,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,22,K
+OL,23,K
+PN,48809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/10
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 7 Puoliaika/lopputulos
+OL,5,G   A: Hull - Liverpool
+OL,6,G   B: Kilmarnock - Rangers
+OL,7,G   C: Newcastle U - Manchester C
+OL,8,G   A: 8 2/X                       93.53
+OL,9,G   B: 9 2/2
+OL,10,G   C: 9 2/2
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 8 Puoliaika/lopputulos
+OL,14,G   A: Manchester U - Nottingham
+OL,15,G   B: KV Mechelen - Zulte Waregem
+OL,16,G   C: Crystal P - Arsenal
+OL,17,G   A: 4 X/1                      677.02
+OL,18,G   B: 4 X/1
+OL,19,G   C: 5 X/X
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48810
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G10/10
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 5 M{kihyppy, naiset - Oberstdorf
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 3 Kvandal Eirin Maria      243.53
+OL,9,G   2: 1 Prevc Nika
+OL,10,G   3: 5 Maruayama Nozomi
+OL,11,G   Poissa: 14
+OL,12,K
+OL,13,G 5 M{kihyppy miehet - Oberstdorf
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   Poissa: -
+OL,18,BOikeaa voittoyhdistelm{{ ei ole pelattu
 OL,19,K
 OL,20,K
 OL,21,K

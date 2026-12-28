@@ -3,74 +3,46 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/3
+OL,1,B]DYle TeemaG]                    D 1/2
 OL,2,B]D    Fem  G]D   M}ndag 28.12.
 OL,3,R##########^W###########################
-OL,4, 16.55GLilla Tv}anBA
-OL,5, 17.55GYle Nyheter TV-nytt 17.55ETBA
-OL,6, 18.00GHundra dagar hemmaG(S)ETBAC>776
-OL,7, 18.12GTidsresan: H{xjaktenG(7)ETBAC>776
-OL,8, 18.42GEn hippie i LepplaxETBA
-OL,9, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,10, 19.40GS{landerG(7)ETBAC>776
-OL,11, 19.55G]ret med svenska kungafamiljen
-OL,12,      G2026ETBAC>776
-OL,13, 21.01GEfter NioETFAC>776
-OL,14, 22.00GTunna bl} linjenG(12)ETBAC>776
-OL,15, 23.00GSolsidanG(7)ETC>776
-OL,16, 23.23G6 Dagar kvar att levaG(7)ETBA
-OL,17,      C>776
-OL,18,K
-OL,19,     B  Tisdag 29.12.B
-OL,20, 07.46GFr}ga doktornET
-OL,21, 08.30GTareq Taylors matresaET
-OL,22, 09.00GEfter NioETFA
+OL,4, 22.00GTunna bl} linjenG(12)ETBAC>776
+OL,5, 23.00GSolsidanG(7)ETBAC>776
+OL,6, 23.23G6 Dagar kvar att levaG(7)ETBA
+OL,7,      C>776
+OL,8,K
+OL,9,     B  Tisdag 29.12.B
+OL,10, 07.46GFr}ga doktornET
+OL,11, 08.30GTareq Taylors matresaET
+OL,12, 09.00GEfter NioETBA
+OL,13, 09.59GBotnia ParadiseETBA
+OL,14, 12.00GKino: MonsterG(12)BA
+OL,15, 14.05GPaul Newman och tvivlets skugga
+OL,16,      G(12)BA
+OL,17, 15.00GLa Promesa - hemligheternas
+OL,18,      Gherrg}rdG(7)BA
+OL,19, 16.00GRSO f|revisar: 100 |nskefilmerBA
+OL,20, 16.10GDr|mmen om MedelhavetG(S)
+OL,21, 16.55GLilla Tv}anFA
+OL,22, 17.55GYle Nyheter TV-nytt 17.55ETFA
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/3
+OL,1,B]DYle TeemaG]                    D 2/2
 OL,2,B]D    Fem  G]D   Tisdag 29.12.
 OL,3,R##########^W###########################
-OL,4, 09.59GBotnia ParadiseETBA
-OL,5, 12.00GKino: MonsterG(12)BA
-OL,6, 14.05GPaul Newman och tvivlets skugga
-OL,7,      G(12)BA
-OL,8, 15.00GLa Promesa - hemligheternas
-OL,9,      Gherrg}rdG(7)BA
-OL,10, 16.00GRSO f|revisar: 100 |nskefilmerBA
-OL,11, 16.10GDr|mmen om MedelhavetG(S)
-OL,12, 16.55GLilla Tv}anFA
-OL,13, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,14, 18.00GHundra dagar hemmaG(S)ETBA
-OL,15, 18.10GTidsresan: H{xjaktenG(7)ET
-OL,16, 18.40GNorge runtBA
-OL,17, 18.45GEn hippie i LepplaxETBA
-OL,18, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,19, 19.40GS{landerG(12)ETBA
-OL,20, 20.00GMakari - Sicilianska
-OL,21,      GmordmysterierG(12)BA
-OL,22, 21.00GLyckans landG(12)BA
-OL,23,B]D    NyheterD700
-OL,26,@|DDHqp
-PN,77403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 3/3
-OL,2,B]D    Fem  G]D   Tisdag 29.12.
-OL,3,R##########^W###########################
-OL,4, 22.00GThe Sound of MusicG(S)BA
-OL,5, 18.40GNorge runtBA
-OL,6, 18.45GEn hippie i LepplaxETBA
-OL,7, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,8, 19.40GS{landerG(12)ETBA
-OL,9, 20.00GMakari - Sicilianska
-OL,10,      GmordmysterierG(12)BA
-OL,11, 21.00GLyckans landG(12)BA
-OL,12, 22.00GThe Sound of MusicG(S)BA
-OL,13,K
+OL,4, 18.00GHundra dagar hemmaG(S)ETBA
+OL,5, 18.10GTidsresan: H{xjaktenG(7)ET
+OL,6, 18.40GNorge runtBA
+OL,7, 18.45GEn hippie i LepplaxETBA
+OL,8, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,9, 19.40GS{landerG(12)ETBA
+OL,10, 20.00GMakari - Sicilianska
+OL,11,      GmordmysterierG(12)BA
+OL,12, 21.00GLyckans landG(12)BA
+OL,13, 22.00GThe Sound of MusicG(S)BA
 OL,14,K
 OL,15,K
 OL,16,K
@@ -81,4 +53,4 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D    NyheterD700
-OL,26,@qDDHqp
+OL,26,@rDDHqp

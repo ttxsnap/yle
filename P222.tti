@@ -5,15 +5,69 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 28.12. G 1/5
 OL,2,T#######################################
-OL,3, K-Espoo - Tappara G20.00G0-2
+OL,3, K-Espoo - Tappara B   3-6 (0-2,3-2,0-2)
 OL,4,K
 OL,5,F14.13F0-1 Pavel (Nyk{nen,Noiva)
 OL,6,F17.57F0-2 Rauhala (Vanhatalo)
-OL,7,K
-OL,8,GMaalivahdit
-OL,9,BRimpinen           7+ 0+ 0 = 7
-OL,10,FHeljanko           7+ 0+ 0 = 7
-OL,11,K
+OL,7,F22.19F0-3 Kulonummi (Simontaival,Haapa)
+OL,8,B26.24B1-3 Kangasniemi (J Lajunen)
+OL,9,B27.56B2-3 Kangasniemi (Tuomaala,V L) sr
+OL,10,B33.54B3-3 V{is{nen (King,V Lajunen) yv
+OL,11,F39.53F3-4 Haapala (Pulkkinen,Noiva) yv
+OL,12,F51.15F3-5 Rauhala (Blichfeld,Simon) yv2
+OL,13,F58.05F3-6 Simontaival (Rauhala) tm
+OL,14,K
+OL,15,GMaalivahdit       Yleis|{: 5110
+OL,16,BRimpinen           7+ 8+ 5 = 20
+OL,17,FHeljanko           7+10+ 9 = 26
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,22202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 28.12. G 2/5
+OL,2,T#######################################
+OL,3, JYP     - HIFK    Bja 3-2 (1-0,1-1,0-1)
+OL,4,K
+OL,5,B07.21B1-0 Liljamo (Tukiainen,Peltola)
+OL,6,B34.05B2-0 Tukiainen (Arola) yv
+OL,7,F34.41F2-1 Repo (Ranta,Sinivuori)
+OL,8,F48.08F2-2 N{ssen (M{kiaho,Pakarinen)
+OL,9,E62.36B3-2 Lassila (Liljamo) yv
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 3208
+OL,12,BSet{nen            3+ 5+ 2 = 10
+OL,13,FAlnefelt          10+ 8+ 7+ 2 = 27
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,22203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 28.12. G 3/5
+OL,2,T#######################################
+OL,3, KooKoo  - K{rp{t  Bvl 1-2 (0-0,1-1,0-0)
+OL,4,K
+OL,5,F30.10F0-1 Kantner (Soini,Koivistoinen)
+OL,6,B30.59B1-1 Linden (Rooba,Puhakka)
+OL,7,E65.00F1-2 Hirvonen vl
+OL,8,K
+OL,9,GMaalivahdit       Yleis|{: 2666
+OL,10,BRandelin           7+ 9+ 5+ 5 = 26
+OL,11,FRubin             11+13+ 8+ 1 = 33
 OL,12,K
 OL,13,K
 OL,14,K
@@ -26,111 +80,57 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,22202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G   JYP     - HIFK              G 2/5
-OL,2,R#######################################
-OL,3,BJYP
-OL,4,F     Set{nen / Salminen
-OL,5,GLiljamo      Lassila      Tukiainen
-OL,6,G     Peltola      Ohtamaa
-OL,7,FM{kinen      Newkirk      Ojantakanen
-OL,8,F     Arola        Bourque
-OL,9,GTorgersson   True         Vidgren
-OL,10,G     Setkov       Liikonen
-OL,11,FKorjus       Jaatinen     Heikkala
-OL,12,F     Pihlman      V{is{nen
-OL,13,K
-OL,14,BHIFK
-OL,15,F    Alnefelt / Varonen
-OL,16,GM{kiaho      Pakarinen    Huuhtanen
-OL,17,G     N{ssen       Ahlroth
-OL,18,FRanta        Sinivuori    Marleau
-OL,19,F     Nemecek      Kauria
-OL,20,GLiukas       Leschyshyn   Repo
-OL,21,G     Melart       Puutio
-OL,22,FLepp{nen     Ojantakanen  Vanhatalo
-OL,23,F     Karjalainen  Jalasti
-PN,22203
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G   KooKoo  - K{rp{t            G 3/5
-OL,2,R#######################################
-OL,3,BKooKoo
-OL,4,F    Randelin / Patrikainen
-OL,5,GVee Miettine Davidsson    Tossavainen
-OL,6,G     Berger       Pakaslahti
-OL,7,FRuuttu       Linden       Rooba
-OL,8,F     Vuontisvaara Puhakka
-OL,9,GLuoto        Siikonen     M{kel{
-OL,10,G     Stephens     Riekkinen
-OL,11,FGallo        Valkeej{rvi  M{kinen
-OL,12,F     Nykyri       Gr|ndahl
-OL,13,K
-OL,14,BK{rp{t
-OL,15,F       Rubin / Vedenp{{
-OL,16,GS|derlund    Koivistoinen Kantner
-OL,17,G     Paaso        Matinmikko
-OL,18,FP{kkil{      Hirvonen     Fortier
-OL,19,F     Tichacek     Soini
-OL,20,GOkany        Tikka        E Erholtz
-OL,21,G     Rissanen     Loponen
-OL,22,FHermonen     T|rnqvist    Kylm{l{
-OL,23,F     Antti-Roiko  Salmela
 PN,22204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G   Lukko   - KalPa             G 4/5
-OL,2,R#######################################
-OL,3,BLukko
-OL,4,F     Salonen / Raanta
-OL,5,GLiedes       Krannila     Beaucage
-OL,6,G     Harpur       Olsson
-OL,7,FAn Saarela   Robert       Al Saarela
-OL,8,F     Sepp{l{      Stenqvist
-OL,9,GKumpulainen  Ruohomaa     Tuuva
-OL,10,G     Tukiainen    Lepp{
-OL,11,FHaapanen     Vanninen     Ikonen
-OL,12,F     Mensonen     Suominen
-OL,13,K
-OL,14,BKalPa
-OL,15,F    Korhonen / Lekkas
-OL,16,GKlemetti     Saarelainen  Kapanen
-OL,17,G     Jokinen      Nousiainen
-OL,18,FHartikainen  Kombe        Borchardt
-OL,19,F     Gallet       Ketola
-OL,20,GTammela      Piitulainen  Timofejev
-OL,21,G     Mononen      Lyytinen
-OL,22,FK|n|nen      Miilunpohja  Nilsson
-OL,23,F     Mykr{        Kanak
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 28.12. G 4/5
+OL,2,T#######################################
+OL,3, Lukko   - KalPa   B   2-5 (0-1,1-3,1-1)
+OL,4,K
+OL,5,F15.38F0-1 Saarelainen (Klemetti)
+OL,6,F23.13F0-2 Nilsson (K|n|nen,Lyytinen)
+OL,7,F26.02F0-3 Saarelainen (Kapanen) av
+OL,8,B26.55B1-3 Ruohomaa (Kumpulainen,Lie) yv
+OL,9,F35.12F1-4 Klemetti (Kapanen)
+OL,10,B49.47B2-4 Olsson (Al Saarela,Sepp{l{)
+OL,11,F56.29F2-5 Saarelainen (K|n|nen) tm
+OL,12,K
+OL,13,GMaalivahdit       Yleis|{: 3953
+OL,14,BSalonen           15+ 7+ 3 = 25
+OL,15,FKorhonen           8+13+13 = 34
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G   SaiPa   - Pelicans          G 5/5
-OL,2,R#######################################
-OL,3,BSaiPa
-OL,4,F     Grigals / Piiroinen
-OL,5,GFridrich     Intonen      Emanuelsson
-OL,6,G     Airola       Niinisaari
-OL,7,FPalmu        Salom{ki     Zabaneh
-OL,8,F     Salminen     Peski
-OL,9,GSiikanen     Perttu       Tauslahti
-OL,10,G     Kramer       Trejbal
-OL,11,FKlintrup     Hokkanen     Heikkil{
-OL,12,F     Zezelj       Aho
-OL,13,K
-OL,14,BPelicans
-OL,15,F    Bartosak / Olkinuora
-OL,16,GFortier      Batna        Hawel
-OL,17,G     H{kkil{      Nutivaara
-OL,18,FKarvinen     Stapley      Dudas
-OL,19,F     Jordan       H{m{l{inen
-OL,20,GTeutari      Kumpula      Myklukha
-OL,21,G     K{rki        Amhamdi
-OL,22,FPohjalainen  Tyrv{inen    Lind
-OL,23,F     Torvinen     Luhanka
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 28.12. G 5/5
+OL,2,T#######################################
+OL,3, SaiPa   - PelicansBja 3-2 (1-0,1-1,0-1)
+OL,4,K
+OL,5,B15.45B1-0 Palmu (Kramer,Perttu) yv
+OL,6,F20.51F1-1 Stapley (Fortier,Myklukha) yv
+OL,7,B36.25B2-1 Palmu (Airola)
+OL,8,F59.44F2-2 Dudas im
+OL,9,E64.15B3-2 Airola (Fridrich,Intonen) ja
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 4640
+OL,12,BGrigals            7+ 7+12+ 1 = 27
+OL,13,FBartosak           4+11+ 5+ 2 = 22
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

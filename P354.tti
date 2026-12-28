@@ -1,90 +1,8 @@
 DE,Yle TV1 HD
-PN,35401
-SC,0001
+PN,35400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 18.00 Stanley Tucci Italiassa
-OL,5,GKausi 2, 1/8. Venetsia. Venetsia on
-OL,6,Gperinteinen maustekaupan keskus.
-OL,7,GAsukkaat ovat osanneet hy|dynt{{
-OL,8,Ghedelm{llisen maaper{n antimia. Tucci
-OL,9,Gmaistelee lukuisia paikallisia
-OL,10,Gherkkuja, mm. cicchetti-v{lipaloja ja
-OL,11,Gmustekalarisottoa. (U)
-OL,12,K
-OL,13,A---------------------------------------
-OL,14,BKlo 19.50 ReinikainenB(S)ET
-OL,15,G1/15. Kun toimeen tartutaan.
-OL,16,GKomediasarja konstaapeli Reinikaisesta,
-OL,17,Gjoka muuttaa H{meenper{lt{ kaupunkiin,
-OL,18,Goppii puhumaan k{sill{{n ja tutustuu
-OL,19,Gj{rjestyspoliisin ty|h|n. (U)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.24 Tarinoita tuntureiltaB(S)ET
-OL,5,GLumi. Pakkanen ja tuuli taikovat Lapin
-OL,6,Gtalveen h{ik{isev{n hienon
-OL,7,Gtaiden{yttelyn. KK: Maija Flinkman. O:
-OL,8,GMarko R|hr. T: MRP Matila R|hr
-OL,9,GProductions Oy. (U)
-OL,10,A---------------------------------------
-OL,11,BKlo 20.30 Er{tulillaET
-OL,12,GPitk{ soutumatka karun kauniissa
-OL,13,GLoviisan saaristossa huipentuu
-OL,14,Gnuotiolla valmistettuun kalasoppaan.
-OL,15,A---------------------------------------
-OL,16,BKlo 21.00 [l{ koske!A(7)ET
-OL,17,G3/8. Mies haluaa aina. Sami Kuronen
-OL,18,Gkertoo Wilmalle miehiin kohdistuvasta
-OL,19,Gh{irinn{st{ ja vaikenemisen syist{.
-OL,20,GHelsingin y|ss{ Wilma kohtaa sek{
-OL,21,Gpankkitili{{n esittelev{n miehen ett{
-OL,22,G{{nett|m{sti tuijottavan iskij{n.
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.30 Olaus ja amerikkalainen
-OL,5,BunelmaB(S)ET
-OL,6,GKausi 1, 4/5. Ikin{ ei tied{ milloin
-OL,7,Gkaikki loppuu. Olaus vaihtaa joukkuetta
-OL,8,GKentuckyn Wildcatsiin. Kest{{k| tuore
-OL,9,Gpari et{suhteen? Voimaa p{{t|ksiin
-OL,10,GOlaus saa uskosta ja seurakunnasta.
-OL,11,K
-OL,12,K
-OL,13,A---------------------------------------
-OL,14,BKlo 21.55 Suoran toiminnan SuomiB(S)ET
-OL,15,G1/8. Suomen luontosodat. Suomalainen
-OL,16,Gyhteiskunta her{{ ymp{rist|ongelmiin,
-OL,17,Gja uusi sukupolvi nousee barrikadeille
-OL,18,Gniin Koij{rvell{ kuin Ilomantsissakin.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 22.25 Optimistin opas planeetalle
@@ -107,3 +25,6 @@ OL,20,Gkykyyn hidastaa ilmaston l{mpenemist{.
 OL,21,G(2021)(U)
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

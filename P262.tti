@@ -5,51 +5,51 @@ PS,8140
 CT,8,T
 OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 1/2
 OL,2,K
-OL,3,BLASB
-OL,4,F           Ojala / Aartolahti
-OL,5,GKoljonen    H{m{l{inen  J{rvinen
-OL,6,G     Kakko       Jaanus
-OL,7,FTyrk{s      Saarinen    Suutari
-OL,8,F     Mertsalmi   Lahti
-OL,9,GSihvonen    Mett{l{     Karetjoki
-OL,10,G     M{kel{      Tilli
-OL,11,FHalme       Dillstr|m
-OL,12,F     Vettenranta
-OL,13,K
-OL,14,BNokian KrP
-OL,15,F     Karjalainen / Niukkanen
-OL,16,GRistim{ki   Ahola       Laakso
-OL,17,G     Simonen     Kallio
-OL,18,FKilpel{inen [ij{l{      Viitakoski
-OL,19,F     Arkkila     Laukkanen
-OL,20,GM{enp{{     Salin       Saarainen
-OL,21,G     Inkinen     Vaarala
-OL,22,FHalmela
-OL,23,F     Koskinen
+OL,3,GLASB    - KrP    B   2-13 (0-5,1-5,1-3)
+OL,4,K
+OL,5,F 3:29 0-1 Laakso (Kallio)
+OL,6,F 4:45 0-2 Arkkila (Viitakoski)
+OL,7,F10:11 0-3 Ahola (Ristim{ki)
+OL,8,F16:21 0-4 Saarainen (Inkinen)
+OL,9,F17:04 0-5 Laakso (Ahola)
+OL,10,F25:17 0-6 Simonen (Ahola)
+OL,11,B27:43 1-6 Koljonen (J{rvinen)
+OL,12,F29:57 1-7 [ij{l{ (Viitakoski)
+OL,13,F30:24 1-8 Saarainen (M{enp{{)
+OL,14,F34:10 1-9 Laakso (Ahola)
+OL,15,F38:15 1-10 Kilpel{inen (Arkkila)
+OL,16,F47:30 1-11 M{enp{{ (Saarainen)
+OL,17,F48:12 1-12 Simonen (Laakso)
+OL,18,F52:12 1-13 Salin (Arkkila)
+OL,19,B58:25 2-13 Suutari (Lahti)
+OL,20,K
+OL,21,GMaalivahdit       Yleis|{: 209
+OL,22,BOjala                3+ 7+ 6 = 16
+OL,23,FKarjalainen          5+ 7+ 7 = 19
 PN,26202
 SC,0002
 PS,8140
 CT,8,T
 OL,1,B]DSALIBANDY ]GF-LIIGA MIEHET     G 2/2
 OL,2,K
-OL,3,BSPV
-OL,4,F       Liukkonen / Lappalainen
-OL,5,GHakanen Rik Laitila Alp Keskinen
-OL,6,G     Repo        Uusi-Laitil
-OL,7,FTammiranta  Karjanlahti Kajaala
-OL,8,F     Haavisto    Latvala
-OL,9,GVaarala     Autio       Haukkala
-OL,10,G     Lokasaari   Heikkil{
-OL,11,FKuoppala
-OL,12,F     Honkonen    Saari
-OL,13,K
-OL,14,BIndians
-OL,15,F          Sipil{ / Jokisalo
-OL,16,GEini|       Huppunen    Kainulainen
-OL,17,G     Niemel{     Rauhala
-OL,18,FJunnila     Kekki       Roimela
-OL,19,F     Lehkosuo    Harjula T
-OL,20,GHarjula E   Aarela      Roth
-OL,21,G     Ainoa       Rautakoura
-OL,22,FRemes       Junkkari
+OL,3,GSPV     - Indians Brl 5-4 (2-0,1-1,1-3)
+OL,4,K
+OL,5,B 3:43 1-0 Laitila Alpo (Keskinen)
+OL,6,B14:43 2-0 Uusi-Laitila (Hakanen Riku) Y
+OL,7,F29:51 2-1 Huppunen (Kainulainen)
+OL,8,B39:07 3-1 Hakanen Riku (Repo)
+OL,9,B43:02 4-1 Oma maali
+OL,10,F51:57 4-2 Eini| (Niemel{)
+OL,11,F54:30 4-3 Eini| (Kainulainen)
+OL,12,F57:48 4-4 Niemel{ (Huppunen) YV
+OL,13,B65:00 5-4 RL-kisa voittomaali
+OL,14,K
+OL,15,GMaalivahdit       Yleis|{: 1789
+OL,16,BLiukkonen            4+ 7+ 5+ 2 = 18
+OL,17,FSipil{               4+ 4+ 5+ 2 = 15
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K

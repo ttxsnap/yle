@@ -5,6 +5,34 @@ PS,8140
 CT,8,T
 OL,1,D]GKymenlaakso         MAANANTAI  G 1/5
 OL,2,K
+OL,3,BRuokavirasto pienent{{ mets{stetyist{
+OL,4,Bvillisioista maksettavia palkkioita -
+OL,5,Beurom{{r{ riippuu tappopaikasta
+OL,6,GAfrikkalaisen sikaruton tartunta- ja
+OL,7,Glis{rajoitusvy|hykkeell{ maksetaan
+OL,8,Gisompi palkkio kuin muualla Suomessa.
+OL,9,FRuokavirasto alentaa mets{stetyist{
+OL,10,Fvillisioista maksettavia palkkioita
+OL,11,Fvuoden 2027 alusta alkaen.
+OL,12,GVillisioista otetuista n{ytteist{
+OL,13,Gmaksetaan ensi vuonna 200 tai 300 euron
+OL,14,Gpalkkio sen mukaan, mill{ alueella
+OL,15,Gel{in on tapettu.
+OL,16,F300 euron palkkion saa afrikkalaisen
+OL,17,Fsikaruton tartunta- ja
+OL,18,Flis{rajoitusvy|hykkeell{ mets{stetyst{
+OL,19,Fvillisiasta.
+OL,20,GPalkkiot ovat m{{r{aikaisia.
+OL,21,FT{ll{ hetkell{ Ruokavirasto maksaa
+OL,22,Fmets{stetyst{ villisiasta otetusta
+OL,23,Fn{ytteest{ 500 euroa.
+OL,26,@ldReOh
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         MAANANTAI  G 2/5
+OL,2,K
 OL,3,BVen{l{inen liikemies osti ostoskyl{
 OL,4,BZsarin - Virolahden kunta saa yli
 OL,5,Bpuolen miljoonan euron potin
@@ -27,11 +55,11 @@ OL,21,Fkansalaisuus.
 OL,22,GKaupan my|t{ konkurssipes{ maksaa
 OL,23,Gsaatavia kunnalle l{hes 560 000 euroa.
 OL,26,@lDDHOh
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 2/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 3/5
 OL,2,K
 OL,3,BItse{{n 14-vuotiaalle tyt|lle
 OL,4,Bpaljastelleen miehen tuomio koveni -
@@ -55,11 +83,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDRdOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 3/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 4/5
 OL,2,K
 OL,3,BKaksi henkil|autoa kolaroi 7-tiell{
 OL,4,BKotkassa - toinen autoista tuhoutui
@@ -83,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDEJOh
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 4/5
+OL,1,D]GKymenlaakso         MAANANTAI  G 5/5
 OL,2,K
 OL,3,BOmakotitalon huoneisto tuhoutui
 OL,4,Btulipalossa Kouvolan Viitakummussa
@@ -110,30 +138,3 @@ OL,20,GAsunnon asukas oli ulkona palon
 OL,21,Gsyttymisen aikana.
 OL,22,K
 OL,23,K
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         MAANANTAI  G 5/5
-OL,2,K
-OL,3,BKotkassa alkaa iso voimajohtoty|maa,
-OL,4,Bjoka kest{{ pitk{{n
-OL,5,GL{hes seitsem{n kilometri{ maakaapelia
-OL,6,Gturvaa jatkossa muun muassa Kotkan
-OL,7,Gkeskustan s{hk|njakelua.
-OL,8,FKotkassa alkaa mittava
-OL,9,Fs{hk|verkkourakka tammikuussa.
-OL,10,GKyseess{ on noin kuuden miljoonan euron
-OL,11,Ginvestointi, jossa Kymenlaakson
-OL,12,Gs{hk|verkko oy asentaa voimajohtoa
-OL,13,Gmaakaapelointina l{hes seitsem{n
-OL,14,Gkilometrin matkalle.
-OL,15,FRakennusty| alkaa Kyminlinnan ja
-OL,16,FHietasen v{lill{ ja etenee kev{{ll{
-OL,17,FHovinsaarelle ja lopulta parin vuoden
-OL,18,Fkuluessa keskustaan saakka.
-OL,19,GVoimajohto valmistuu kahdessa
-OL,20,Gvaiheessa. Kyminlinnan ja Hovinsaaren
-OL,21,GLiitulahden v{linen osuus valmistuu
-OL,22,Gnoin vuoden kuluttua, ja Liitulahti-
-OL,23,GHaukkavuori -v{li vuoden 2028 lopulla.
