@@ -5,21 +5,21 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 29.12. G 1/4
 OL,2,T#######################################
-OL,3, [ss{t   - Jukurit G14.24G1-1
+OL,3, [ss{t   - Jukurit Bvl 4-5 (2-4,0-0,2-0)
 OL,4,K
 OL,5,F13.02F0-1 Ford (Tammela,Sustr)
 OL,6,B14.18B1-1 Klingberg (Pulli,Doucet)
-OL,7,K
-OL,8,GMaalivahdit
-OL,9,BTaponen            1+ 0+ 0 = 1
-OL,10,FMyrenberg          8+ 0+ 0 = 8
-OL,11,K
-OL,12,K
-OL,13,K
+OL,7,F15.58F1-2 Jormakka (Sj|din,Tammela) yv
+OL,8,F17.39F1-3 Tammela (Olofsson,Olsen) yv
+OL,9,F18.08F1-4 Boudon (Chrons,Koponen)
+OL,10,B19.07B2-4 M{{tt{ (Tiivola)
+OL,11,B56.24B3-4 Kostilainen (Klingberg,Pi) im
+OL,12,B59.42B4-4 Hillis (Klingberg,Doucet) im
+OL,13,E65.00F4-5 Jormakka vl
 OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,15,GMaalivahdit       Yleis|{: 4789
+OL,16,BTaponen            6+ 5+ 8+ 8 = 27
+OL,17,FMyrenberg          8+ 9+10+ 1 = 28
 OL,18,K
 OL,19,K
 OL,20,K
@@ -30,80 +30,80 @@ PN,22202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G   HPK     - TPS               G 2/4
-OL,2,R#######################################
-OL,3,BHPK
-OL,4,F    Saarinen / Crespin
-OL,5,GKrastenbergs Korhonen     Tedenby
-OL,6,G     Jokirinne    Kukkonen
-OL,7,FHakulinen    P{iv{rinta   Oden
-OL,8,F     Nychuk       Andzans
-OL,9,GVesterinen   Kalapudas    Ranford
-OL,10,G     Gabrielson   Piipponen
-OL,11,FKopiloff     Kainulainen  De Jong
-OL,12,F     M{kinen      Pyke
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 29.12. G 2/4
+OL,2,T#######################################
+OL,3, HPK     - TPS     B   3-5 (1-0,0-3,2-2)
+OL,4,K
+OL,5,B04.54B1-0 Krastenbergs (Ranford,Ted) yv
+OL,6,F25.25F1-1 Wernblom (Haudum,Binner) yv
+OL,7,F27.45F1-2 Ylitalo (Pikkarainen,Kuru)
+OL,8,F30.54F1-3 Haudum (Bryggman,Wernblom) yv
+OL,9,B57.54B2-3 Kainulainen (Tedenby,Kras) im
+OL,10,F58.49F2-4 Yliniemi (M{kiniemi) tm
+OL,11,B59.18B3-4 Kukkonen (Kalapudas,Jokir) im
+OL,12,F59.51F3-5 Landen (Haudum,Wernblom) tm
 OL,13,K
-OL,14,BTPS
-OL,15,F   M{kiniemi / Ruusu
-OL,16,GBryggman     Haudum       Wernblom
-OL,17,G     Friman       Rafkin
-OL,18,FUusikartano  Yliniemi     Koivu
-OL,19,F     Lehtonen     Landen
-OL,20,GKallio       M{{tt{       St}l Lyren{s
-OL,21,G     Binner       Tuhkala
-OL,22,FYlitalo      Kuru         Pikkarainen
-OL,23,F     Vahalahti    Salin
+OL,14,GMaalivahdit       Yleis|{: 4068
+OL,15,BSaarinen           8+ 6+ 2 = 16
+OL,16,FM{kiniemi          8+ 8+16 = 32
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G   Pelicans- KalPa             G 3/4
-OL,2,R#######################################
-OL,3,BPelicans
-OL,4,F    Bartosak / Olkinuora
-OL,5,GFortier      Batna        Hawel
-OL,6,G     H{kkil{      Nutivaara
-OL,7,FKarvinen     Stapley      Dudas
-OL,8,F     Amhamdi      K{rki
-OL,9,GTorvinen     Myklukha     Lind
-OL,10,G     H{m{l{inen   Jordan
-OL,11,FPohjalainen  Tyrv{inen    Teutari
-OL,12,F     Kumpula      Luhanka
-OL,13,K
-OL,14,BKalPa
-OL,15,F      Lekkas / Korhonen
-OL,16,GKlemetti     Saarelainen  Kapanen
-OL,17,G     Jokinen      Nousiainen
-OL,18,FHartikainen  Kombe        Borchardt
-OL,19,F     Gallet       Kanak
-OL,20,GTammela      Piitulainen  Timofejev
-OL,21,G     Mononen      Lyytinen
-OL,22,FK|n|nen      Miilunpohja  Nilsson
-OL,23,F     Mykr{
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 29.12. G 3/4
+OL,2,T#######################################
+OL,3, Pelicans- KalPa   B   5-2 (1-1,1-1,3-0)
+OL,4,K
+OL,5,B09.24B1-0 Stapley (Hawel,Nutivaara) yv
+OL,6,F10.05F1-1 Lyytinen
+OL,7,F25.56F1-2 Lyytinen (Kapanen,Klemetti)
+OL,8,B33.13B2-2 Karvinen (Dudas,Stapley)
+OL,9,B46.24B3-2 Tyrv{inen (H{kkil{,Dudas) sr
+OL,10,B58.42B4-2 Karvinen tm
+OL,11,B59.48B5-2 Fortier (Tyrv{inen,Amhamd) tm
+OL,12,K
+OL,13,GMaalivahdit       Yleis|{: 4551
+OL,14,BBartosak           6+10+ 7 = 23
+OL,15,FLekkas             5+ 7+ 4 = 16
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G   Jokerit - K-Espoo           G 4/4
-OL,2,R#######################################
-OL,3,BJokerit
-OL,4,F Eriksson ek / Karhunen
-OL,5,GForslund     Curry        Tuulola
-OL,6,G     Tuomola      Lucas
-OL,7,FH{nnik{inen  Nikkanen     Rask
-OL,8,F     Elorinne     Caito
-OL,9,GMcgregor     Mustonen     Henriksson
-OL,10,G     Pulli        Larsen
-OL,11,FNalli        Huttunen     Kallio
-OL,12,F     Kossila      Juolevi
-OL,13,K
-OL,14,BK-Espoo
-OL,15,F   Rajaniemi / Rimpinen
-OL,16,GH{m{l{inen   Tuomaala     From
-OL,17,G     Aronsson     V Lajunen
-OL,18,FKangasniemi  J Lajunen    Sallinen
-OL,19,F     N{kyv{       Corcoran
-OL,20,GV{is{nen     King         \berg
-OL,21,G     Kotkansalo   Arkiomaa
-OL,22,FPuolanne     Talvitie     Kein{nen
-OL,23,F     Salovaara    Granholm
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 29.12. G 4/4
+OL,2,T#######################################
+OL,3, Jokerit - K-Espoo B   4-1 (1-0,3-0,0-1)
+OL,4,K
+OL,5,B01.15B1-0 Caito (H{nnik{inen,Rask)
+OL,6,B29.05B2-0 Forslund (Lucas,Curry) yv
+OL,7,B34.16B3-0 Forslund (Lucas,H{nnik{in) yv
+OL,8,B38.31B4-0 Nikkanen (Elorinne,Caito)
+OL,9,F44.09F4-1 V{is{nen (King)
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 8232
+OL,12,BEriksson ek        6+10+10 = 26
+OL,13,FRajaniemi          9+ 6+ 8 = 23
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

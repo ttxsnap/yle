@@ -1,91 +1,8 @@
 DE,Yle TV1 HD
-PN,77601
-SC,0001
+PN,77600
+SC,0000
 PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
-OL,2,Wj5$B]DYle Teema & Fem    Tisdag 29.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.00 Hundra dagar hemmaB(S)ET
-OL,5,GNike och Mia }ker sj{lva in till stan.
-OL,6,GNike blir r{dd f|r en vakt och sviker
-OL,7,Gsin b{sta v{n.
-OL,8,A---------------------------------------
-OL,9,BKl. 18.10 Tidsresan: H{xjaktenA(7)ET
-OL,10,G4/8. Hollys plan. Biskop Peters borg {r
-OL,11,Gh}rt bevakad av riddare, men
-OL,12,Glyckligtvis {r v}ra fyra hj{ltar
-OL,13,Gm{stare p} sv{rdskonst, ficktjuveri,
-OL,14,Gplanering och p}hittighet. Dessutom har
-OL,15,GLaurentius tagit med sig anv{ndbara
-OL,16,Gsaker fr}n framtiden.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
-OL,2,Wj5$B]DYle Teema & Fem    Tisdag 29.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 18.40 Norge runt
-OL,5,GTidigare var flottning det vanligaste
-OL,6,Gs{ttet att transportera timmer. I
-OL,7,GSkandinavien flottades de sista timren
-OL,8,Gl{ngs Trysil{lven f|r ett kvartssekel
-OL,9,Gsedan.
-OL,10,A---------------------------------------
-OL,11,BKl. 19.40 S{landerA(12)ET
-OL,12,G2/7. \verkommissarie S{lander och
-OL,13,Gkonstapeln L{ski-M}ses k|r till Vasa
-OL,14,Goch r{ttsmedicinare Fredriksson
-OL,15,Gbekr{ftar att Leila och Inger har
-OL,16,Gblivit m|rdade. En intensiv jakt p}
-OL,17,Gmisst{nkta runtomkring i \sterbotten
-OL,18,Gb|rjar.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-PN,77603
-SC,0003
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
-OL,2,Wj5$B]DYle Teema & Fem    Tisdag 29.12.
-OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 20.00 Makari - Sicilianska
-OL,5,BmordmysterierA(12)
-OL,6,GS{song 4, 8/8. Livsv{gar 2/2. Den
-OL,7,Gslutliga sanningen {r lika sv}r att
-OL,8,Ghitta som en n}l i en h|stack. Hemma {r
-OL,9,Gst{mningen sp{nd. Saverio st}r mellan
-OL,10,Gtv} eldar och dessutom f|rsvinner
-OL,11,GArianna. Hur ska det g} f|r dem?
-OL,12,A---------------------------------------
-OL,13,BKl. 21.00 Lyckans landA(12)
-OL,14,GTangons magiska v{rld, livet och d|den,
-OL,15,Gskrattet och gr}ten genom en sju}rig
-OL,16,Gpojkes |gon. R: Markku P|l|nen. S:
-OL,17,GPertti Koivula, Katariina Kaitue, Anja
-OL,18,GPohjola, Taisto Reimaluoto, Leo Raivio
-OL,19,Goch Reijo Taipale. (1993) (R)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,B]D         Yle Fem programtabl} s. 774
-OL,26,@lDFLqp
-PN,77604
-SC,0004
-PS,8140
-CT,8,T
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
 OL,2,Wj5$B]DYle Teema & Fem    Tisdag 29.12.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKl. 22.00 The Sound of MusicB(S)
@@ -108,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

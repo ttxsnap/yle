@@ -6,25 +6,25 @@ CT,8,T
 OL,1,A]GRadio   G]                     D 1/2
 OL,2,A]GX3M     G]D    Tisdag 29.12.
 OL,3,Q#########^W############################
-OL,4, 15.00GX3M Eftermiddag Remix
-OL,5, 17.00GSupernova
-OL,6, 18.00GX3M Nonstop
-OL,7, 19.00GX3M Dag
-OL,8, 21.00GX3M Metall
-OL,9, 22.00GYle Vega
-OL,10,K
-OL,11,     B  Onsdag 30.12.B
-OL,12, 00.00GNattklassiskt
-OL,13, 06.00GX3M Nonstop
-OL,14, 07.00GX3M Morgon Remix
-OL,15, 09.00GX3M Special: X3M Jullov med Malin
-OL,16,      Goch Alwa!
-OL,17, 13.00GX3M Dag Remix
-OL,18, 15.00GX3M Eftermiddag Remix
-OL,19, 17.00GSupernova
-OL,20, 18.00GX3M Nonstop
-OL,21, 19.00GX3M Dag
-OL,22, 21.00GYle Sportens NHL-podd
+OL,4, 22.00GYle Vega
+OL,5,K
+OL,6,     B  Onsdag 30.12.B
+OL,7, 00.00GNattklassiskt
+OL,8, 06.00GX3M Nonstop
+OL,9, 07.00GX3M Morgon Remix
+OL,10, 09.00GX3M Special: X3M Jullov med Malin
+OL,11,      Goch Alwa!
+OL,12, 13.00GX3M Dag Remix
+OL,13, 15.00GX3M Eftermiddag Remix
+OL,14, 17.00GSupernova
+OL,15, 18.00GX3M Nonstop
+OL,16, 19.00GX3M Dag
+OL,17, 21.00GYle Sportens NHL-podd
+OL,18, 21.31GX3M Nonstop
+OL,19, 22.00GYle Vega
+OL,20,K
+OL,21,     B  Torsdag 31.12.B
+OL,22, 00.00GNattklassiskt
 OL,23,G]D    Nyheter 700
 PN,77802
 SC,0002
@@ -33,15 +33,15 @@ CT,8,T
 OL,1,A]GRadio   G]                     D 2/2
 OL,2,A]GX3M     G]D    Onsdag 30.12.
 OL,3,Q#########^W############################
-OL,4, 21.31GX3M Nonstop
-OL,5, 22.00GYle Vega
-OL,6,K
-OL,7,     B  Torsdag 31.12.B
-OL,8, 00.00GNattklassiskt
-OL,9, 06.00GX3M Nonstop
-OL,10, 07.00GX3M Morgon Remix
-OL,11,K
-OL,12,K
+OL,4, 06.00GX3M Nonstop
+OL,5, 07.00GX3M Morgon Remix
+OL,6, 19.00GX3M DagBA
+OL,7, 21.00GYle Sportens NHL-poddBA
+OL,8, 21.31GX3M Nonstop
+OL,9, 22.00GYle Vega
+OL,10, 00.00GNattklassiskt
+OL,11, 06.00GX3M Nonstop
+OL,12, 07.00GX3M Morgon Remix
 OL,13,K
 OL,14,K
 OL,15,K

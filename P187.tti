@@ -3,7 +3,7 @@ PN,18701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  1/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -30,7 +30,7 @@ PN,18702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  2/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -57,7 +57,7 @@ PN,18703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  3/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -75,7 +75,7 @@ OL,15, JPMUHELOAA  25,59 USD  3 F-2,30  C+2,52
 OL,16, JPMUHELOAD  25,47 USD  3 F-2,30  C+2,06
 OL,17, LTESRSKSC   10,53 EUR 30 F-1,59  C+0,19
 OL,18, METSAPOP   147,03 EUR 15 C+1,18  C+5,04
-OL,19, MLMFFA     141,29 USD 22 F-0,02  C+0,67
+OL,19, MLMFFA     141,55 USD 23 C+0,18  C+0,85
 OL,20, MORLIHCFH  133,15 USD 15 C+0,03  C+8,06
 OL,21, MORLIHCFU  132,30 USD 15 C+0,04  C+3,89
 OL,22, N1ALP15MAA  72,41 EUR 28 C+0,16  F-9,23
@@ -84,7 +84,7 @@ PN,18704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  4/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -94,9 +94,9 @@ OL,7, N1MULTIABP  12,42 EUR 28 C+0,12  F-5,16
 OL,8, N1STREFA    18,03 EUR 28 C+0,36  C+1,10
 OL,9, NBPRIEQAFE  14,40 EUR 31 C+4,67G      -
 OL,10, NBPRIEQAFU  14,81 USD 31 C+0,59G      -
-OL,11, NORALTSTNN  94,22 NOK 23 F-0,10G      -
-OL,12, NORALTSTRC   9,29 EUR 23 F-0,11G      -
-OL,13, NORALTSTSC  92,79 SEK 23 F-0,13G      -
+OL,11, NORALTSTNN  94,60 NOK 29 C+0,40G      -
+OL,12, NORALTSTRC   9,32 EUR 29 C+0,35G      -
+OL,13, NORALTSTSC  93,11 SEK 29 C+0,34G      -
 OL,14, NORDICPOP   94,58 EUR 30 C+1,51  F-2,39
 OL,15, NORDICPOPA 102,55 EUR 30 C+1,71  F-1,63
 OL,16, NORGLPRMKA  11,03 EUR 14 F-0,02  C+4,25
@@ -111,7 +111,7 @@ PN,18705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  5/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  6/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  7/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18708
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 29.12. 17:40
+OL,1,D]GRahastojen arvot 29.12. 20:40
 OL,2,D]FVaihtoehtoiset ja kiinteist|-  G  8/8
 OL,3,D]Frahastot    OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

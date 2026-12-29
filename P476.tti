@@ -3,129 +3,102 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/8
+OL,1,D]G          P[IV[N VEDOT         G 1/6
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fti klo 18.28           sivuilla 480,481
-OL,5,G 2 HPK - TPS, J{{kiekko
-OL,6,G 3 Pelicans - KalPa, J{{kiekko
-OL,7,G 4 Jokerit - K-Espoo, J{{kiekko
-OL,8,G14 JoKP - IPK, J{{kiekko
-OL,9,G15 TUTO Hockey - K-Vantaa, J{{kiekko
-OL,10,K
-OL,11,Fti klo 19.58
-OL,12,G 5 Sveitsi U20 - Tshekki U20, J{{kiekko
-OL,13,K
-OL,14,Fti klo 21.28
-OL,15,G 6 Tottenham - Brighton, Jalkapallo
-OL,16,K
-OL,17,Fti klo 22.13
-OL,18,G 7 Everton - Manchester C, Jalkapallo
+OL,4,Fke klo 00.58           sivuilla 480,481
+OL,5,G 9 Norja U20 - Kanada U20, J{{kiekko
+OL,6,K
+OL,7,Fke klo 01.58
+OL,8,G10 Pittsburgh - Carolina, J{{kiekko
+OL,9,K
+OL,10,Fke klo 02.58
+OL,11,G16 MEM Grizzlies - SA Spurs, Koripallo
+OL,12,K
+OL,13,Fke klo 03.28
+OL,14,G11 Ruotsi U20 - Saksa U20, J{{kiekko
+OL,15,K
+OL,16,Fke klo 03.58
+OL,17,G12 Colorado - St.Louis, J{{kiekko
+OL,18,K
+OL,19,Fke klo 04.58
+OL,20,G17 Anaheim - Toronto, J{{kiekko
+OL,21,K
+OL,22,Fke klo 10.38
+OL,23,G13 Brisbane Roar - Perth Glory, Jalkapa
+PN,47602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 2/6
+OL,2,K
+OL,3,CTULOSVETO             Fkertoimet
+OL,4,Fke klo 18.28           sivuilla 480,481
+OL,5,G 1 TPS - HPK, J{{kiekko
+OL,6,G 2 K{rp{t - Tappara, J{{kiekko
+OL,7,G 3 SaiPa - Lukko, J{{kiekko
+OL,8,G 4 KooKoo - Jokerit, J{{kiekko
+OL,9,G 5 JYP - Sport, J{{kiekko
+OL,10,G 6 K-Vantaa - TUTO Hockey, J{{kiekko
+OL,11,K
+OL,12,CMONIVETO              F     kertoimet
+OL,13,Fke klo 18.28                sivulla 482
+OL,14,G 9 Liiga-Moniveto
+OL,15,G    K{rp{t - Tappara
+OL,16,G    SaiPa - Lukko
+OL,17,G    JYP - Sport
+OL,18,G    TPS - HPK
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/8
-OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fti klo 22.28           sivuilla 480,481
-OL,5,G 8 Suomi U20 - USA U20, J{{kiekko
-OL,6,CBonusrahaa - 20 000 e lis{t{{n
-OL,7,Cjakosummaan.
-OL,8,K
-OL,9,Fke klo 00.58
-OL,10,G 9 Norja U20 - Kanada U20, J{{kiekko
-OL,11,K
-OL,12,Fke klo 01.58
-OL,13,G10 Pittsburgh - Carolina, J{{kiekko
-OL,14,K
-OL,15,Fke klo 02.58
-OL,16,G16 MEM Grizzlies - SA Spurs, Koripallo
-OL,17,K
-OL,18,Fke klo 03.28
-OL,19,G11 Ruotsi U20 - Saksa U20, J{{kiekko
-OL,20,K
-OL,21,Fke klo 03.58
-OL,22,G12 Colorado - St.Louis, J{{kiekko
-OL,23,K
 PN,47603
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/8
+OL,1,D]G          P[IV[N VEDOT         G 3/6
 OL,2,K
-OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 04.58           sivuilla 480,481
-OL,5,G17 Anaheim - Toronto, J{{kiekko
-OL,6,K
-OL,7,CMONIVETO              F     kertoimet
-OL,8,Fti klo 18.28                sivulla 482
-OL,9,G 6 Liiga-Moniveto
-OL,10,G    Jokerit - K-Espoo
-OL,11,G    Pelicans - KalPa
-OL,12,G    HPK - TPS
-OL,13,K
-OL,14,Fti klo 21.28
-OL,15,G 7 Valioliiga-Moniveto
-OL,16,G    Tottenham - Brighton
-OL,17,G    Hull - Leeds U
-OL,18,G    Everton - Manchester C
-OL,19,K
-OL,20,Fti klo 22.28
-OL,21,G 8 U20 MM -Moniveto
-OL,22,G    Suomi U20 - USA U20
-OL,23,G    Norja U20 - Kanada U20
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fke klo 21.28                sivulla 482
+OL,5,G10 Valioliiga-Moniveto
+OL,6,G    Fulham - Arsenal
+OL,7,G    Manchester U - Sunderland
+OL,8,G    Aston Villa - Liverpool
+OL,9,G    Ipswich T - Chelsea
+OL,10,K
+OL,11,Fto klo 01.58
+OL,12,G11 NHL-Moniveto
+OL,13,G    Florida - Buffalo
+OL,14,G    Boston - Edmonton
+OL,15,K
+OL,16,Fto klo 22.28
+OL,17,G 1 U20 MM -Moniveto
+OL,18,G    Suomi U20 - Slovakia U20
+OL,19,G    Tshekki U20 - Kanada U20
+OL,20,G    USA U20 - Ruotsi U20
+OL,21,CBonusrahaa - 20 000 e jaetaan
+OL,22,Ct{ysosumien kesken.
+OL,23,K
 PN,47604
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/8
+OL,1,D]G          P[IV[N VEDOT         G 4/6
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
-OL,4,Fke klo 18.28                sivulla 482
-OL,5,G 9 Liiga-Moniveto
-OL,6,G    K{rp{t - Tappara
-OL,7,G    SaiPa - Lukko
-OL,8,G    JYP - Sport
-OL,9,G    TPS - HPK
+OL,4,Fpe klo 02.58                sivulla 482
+OL,5,G 2 NBA-Moniveto
+OL,6,G    OKC Thunder - MIA Heat
+OL,7,G    PHX Suns - NY Knicks
+OL,8,K
+OL,9,K
 OL,10,K
-OL,11,Fke klo 21.28
-OL,12,G10 Valioliiga-Moniveto
-OL,13,G    Fulham - Arsenal
-OL,14,G    Manchester U - Sunderland
-OL,15,G    Aston Villa - Liverpool
-OL,16,G    Ipswich T - Chelsea
-OL,17,K
-OL,18,Fto klo 01.58
-OL,19,G11 NHL-Moniveto
-OL,20,G    Florida - Buffalo
-OL,21,G    Boston - Edmonton
-OL,22,K
-OL,23,K
-PN,47605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/8
-OL,2,K
-OL,3,CMONIVETO              F     kertoimet
-OL,4,Fto klo 22.28                sivulla 482
-OL,5,G 1 U20 MM -Moniveto
-OL,6,G    Suomi U20 - Slovakia U20
-OL,7,G    Tshekki U20 - Kanada U20
-OL,8,G    USA U20 - Ruotsi U20
-OL,9,CBonusrahaa - 20 000 e jaetaan
-OL,10,Ct{ysosumien kesken.
 OL,11,K
-OL,12,Fpe klo 02.58
-OL,13,G 2 NBA-Moniveto
-OL,14,G    OKC Thunder - MIA Heat
-OL,15,G    PHX Suns - NY Knicks
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -134,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47606
-SC,0006
+PN,47605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 6/8
+OL,1,D]G          P[IV[N VEDOT         G 5/6
 OL,2,K
 OL,3,CSUPERTRIPLA           F     kertoimet
 OL,4,Fpe klo 15.15                sivulla 485
@@ -161,51 +134,24 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47607
-SC,0007
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 7/8
-OL,2,K
-OL,3,CP[IV[N PARI           F     kertoimet
-OL,4,Fti klo 22.30                sivulla 486
-OL,5,G 1 Suomi U20 - USA U20
-OL,6,G    Lopputulos
-OL,7,G    Suomen avausmaalin tekij{
-OL,8,K
-OL,9,CP[IV[N TRIO           F     kertoimet
-OL,10,Fti klo 18.30                sivulla 487
-OL,11,G 2 Otteluiden maalim{{r{t
-OL,12,G    HPK - TPS
-OL,13,G    Pelicans - KalPa
-OL,14,G    Jokerit - K-Espoo
-OL,15,K
-OL,16,Fke klo 04.00
-OL,17,G 3 Otteluiden maalim{{r{t
-OL,18,G    Colorado - St.Louis
-OL,19,G    Seattle - Philadelphia
-OL,20,G    Anaheim - Toronto
-OL,21,K
-OL,22,K
-OL,23,K
-PN,47608
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 8/8
+OL,1,D]G          P[IV[N VEDOT         G 6/6
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fti klo 22.30                sivulla 487
-OL,5,G 6 Otteluiden maalim{{r{t
-OL,6,G    Suomi U20 - USA U20
-OL,7,G    Norja U20 - Kanada U20
-OL,8,G    Ruotsi U20 - Saksa U20
+OL,4,Fke klo 04.00                sivulla 487
+OL,5,G 3 Otteluiden maalim{{r{t
+OL,6,G    Colorado - St.Louis
+OL,7,G    Seattle - Philadelphia
+OL,8,G    Anaheim - Toronto
 OL,9,K
-OL,10,Fti klo 21.30
-OL,11,G 4 Puoliaika/lopputulos
-OL,12,G    Tottenham - Brighton
-OL,13,G    Hull - Leeds U
-OL,14,G    Everton - Manchester C
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K

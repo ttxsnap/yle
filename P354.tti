@@ -3,24 +3,24 @@ PN,35401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.30 ReinikainenB(S)ET
-OL,5,G2/15. Toinen toisemme ja poliisi.
-OL,6,GKonstaapeli Reinikainen solmii
-OL,7,Gyst{vyys-, yhteisty|- ja
-OL,8,Gavunantosopimuksen sosiaalivirkailija
-OL,9,GAilin ja t{m{n 40 orvon kanan kanssa.
-OL,10,G(U)
-OL,11,A---------------------------------------
-OL,12,BKlo 20.00 ReinikainenB(S)ET
-OL,13,G3/15. Hammasten kiristys.
-OL,14,GSelvitelless{{n sunnuntaiaamuista
-OL,15,Gkatutappelua joutuvat Reinikainen ja
-OL,16,Gkonstaapeli Ek ratkomaan er{{n
-OL,17,Gtoimitusjohtajan kadonneiden
-OL,18,Gtekohampaiden arvoitusta. (U)
+OL,4,BKlo 22.40 LinnamurhatA(12)
+OL,5,G2/6. Testamentti. K{sikirjoituksessa
+OL,6,GAtticus P~nd tutkii Korfulla Chalfontin
+OL,7,Gperhett{. Toisessa aikatasossa Susan
+OL,8,Gsaa selville, ett{ lastenkirjailija
+OL,9,GMiriam Cracen kuolema ei ollutkaan
+OL,10,Gluonnollinen, vaan h{net mahdollisesti
+OL,11,Gmurhattiin.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
@@ -30,64 +30,10 @@ PN,35402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
 OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 20.35 Er{tulillaET
-OL,5,GJigill{ saa kalaa my|s j{rvell{.
-OL,6,GEtenkin kuhankalastuksessa jigi{ pit{{
-OL,7,Gmoni ammattilainenkin ylivoimaisena.
-OL,8,G(U)
-OL,9,A---------------------------------------
-OL,10,BKlo 21.05 Yhdysvaltojen mahtava etel{
-OL,11,G4/6. Ei pelkk{{ Elvist{. Memphisiss{ on
-OL,12,Gmuutakin kuin Elvis. Griffin matka
-OL,13,Gjatkuu Memphisiin, jossa h{n tapaa mm.
-OL,14,Gomintakeisen kitaranrakentajan. Lis{ksi
-OL,15,Gtutustutaan musiikkikaupungin
-OL,16,Gruokakulttuuriin ja laitetaan sorsat
-OL,17,Gj{rjestykseen.
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
-OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.55 Solsidan - Onnea onkimassa
-OL,5,A(7)
-OL,6,GKausi 8, 10/10: Ensi-ilta. Mickan ja
-OL,7,GFredde riitaantuvat Annan ja Alexin
-OL,8,Gkanssa. Ove ja Anette yritt{v{t
-OL,9,Gsovitella kutsumalla kaikki Annan
-OL,10,Gentisen poikayst{v{n uuden n{ytelm{n
-OL,11,Gensi-iltaan. Siell{ heit{ odottaa
-OL,12,Gmelkoinen yll{tys. (U)
-OL,13,A---------------------------------------
-OL,14,BKlo 22.20 LinnamurhatA(12)
-OL,15,G2/6. Testamentti. K{sikirjoituksessa
-OL,16,GAtticus P~nd tutkii Korfulla Chalfontin
-OL,17,Gperhett{. Toisessa aikatasossa Susan
-OL,18,Gsaa selville, ett{ lastenkirjailija
-OL,19,GMiriam Cracen kuolema ei ollutkaan
-OL,20,Gluonnollinen, vaan h{net mahdollisesti
-OL,21,Gmurhattiin.
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35404
-SC,0004
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
-OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.10 JengikouluA(12)
+OL,4,BKlo 23.30 JengikouluA(12)
 OL,5,GKoulup{iv{ alkaa tavalliseen tapaan,
 OL,6,Gmutta p{iv{n p{{ttyess{ yksi oppilas on
 OL,7,Gampunut luokkakaveriaan p{{h{n.
@@ -102,33 +48,6 @@ OL,15,GFaraj selvitt{{, mit{ tapahtuu seinien
 OL,16,Gsis{ll{ ennen niin turvallisena
 OL,17,Gpidetyss{ koulussa. Tuotanto: SVT.
 OL,18,G(G{ngskolan, Ruotsi 2025)
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
-OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 0.10 Ei mit{{n h{t{{A(12)ET
-OL,5,GNuorelle syytt{j{lle ensimm{inen
-OL,6,Graiskausoikeudenk{ynti on raskas. Ent{
-OL,7,Guhrille? N: Johannes Holopainen, Lotta
-OL,8,GKaihua. K: Miia Tervo ja Jenni
-OL,9,GToivoniemi. O: Miia Tervo. (U)
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

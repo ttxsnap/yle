@@ -5,24 +5,24 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 1/4
 OL,2,K
-OL,3,BMiddlesbrough   23 13  6  4  41-25   45
-OL,4,BWolverhampton   23 12  7  4  40-26   43
-OL,5,FWest Bromwich   23 12  7  4  34-20   43
-OL,6,FStoke           23 13  3  7  33-27   42
+OL,3,BMiddlesbrough   24 14  6  4  44-27   48
+OL,4,BStoke           24 14  3  7  36-27   45
+OL,5,FWolverhampton   24 12  8  4  40-26   44
+OL,6,FWest Bromwich   24 12  7  5  34-26   43
 OL,7,FBirmingham      23 11  6  6  39-26   39
-OL,8,FSwansea         23 10  6  7  37-30   36
-OL,9,FWest Ham        23  9  8  6  45-29   35
-OL,10,FSouthampton     23 11  6  6  41-29   35
-OL,11,GSheffield U     23  9  8  6  34-26   35
-OL,12,GWrexham         23  9  8  6  28-25   35
-OL,13,GNorwich         23  9  6  8  45-34   33
-OL,14,GQPR             23  8  9  6  32-27   33
-OL,15,GBolton          23 10  3 10  36-41   33
-OL,16,GPortsmouth      23  8  6  9  27-28   30
-OL,17,GBlackburn       23  8  5 10  31-36   29
-OL,18,GCardiff         23  7  7  9  40-42   28
-OL,19,GCharlton        23  7  7  9  24-32   28
-OL,20,GMillwall        23  7  6 10  31-36   27
+OL,8,FSwansea         24 10  7  7  39-32   37
+OL,9,FNorwich         24 10  6  8  46-34   36
+OL,10,FSheffield U     24  9  9  6  36-28   36
+OL,11,GWest Ham        23  9  8  6  45-29   35
+OL,12,GSouthampton     23 11  6  6  41-29   35
+OL,13,GWrexham         24  9  8  7  28-26   35
+OL,14,GQPR             24  8 10  6  34-29   34
+OL,15,GBolton          24 10  3 11  38-44   33
+OL,16,GBlackburn       24  9  5 10  32-36   32
+OL,17,GMillwall        24  8  6 10  35-38   30
+OL,18,GPortsmouth      24  8  6 10  29-32   30
+OL,19,GCardiff         23  7  7  9  40-42   28
+OL,20,GCharlton        24  7  7 10  24-33   28
 OL,21,K
 OL,22,K
 OL,23,K
@@ -32,12 +32,12 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 2/4
 OL,2,K
-OL,3,GLincoln City    23  5  7 11  22-37   22
-OL,4,GWatford         23  5  6 12  26-42   21
-OL,5,GDerby           23  4  8 11  21-38   20
-OL,6,FBristol City    23  5  5 13  21-42   20
-OL,7,FBurnley         23  2 11 10  31-45   17
-OL,8,FPreston         23  3  7 13  23-39   16
+OL,3,GWatford         24  5  7 12  26-42   22
+OL,4,GLincoln City    24  5  7 12  22-38   22
+OL,5,GDerby           24  4  9 11  23-40   21
+OL,6,FBurnley         24  3 11 10  32-45   20
+OL,7,FBristol City    24  5  5 14  21-45   20
+OL,8,FPreston         24  4  7 13  29-39   19
 OL,9,K
 OL,10,K
 OL,11,K
@@ -59,22 +59,22 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 3/4
 OL,2,K
-OL,3,B29.12.
-OL,4, Wrexham       - Blackburn    F20.00
-OL,5, Bristol City  - Stoke        F21.45
-OL,6, Burnley       - Lincoln City F21.45
-OL,7, Derby         - Sheffield U  F21.45
-OL,8, Middlesbrough - Bolton       F21.45
-OL,9, Millwall      - Portsmouth   F21.45
-OL,10, Norwich       - Charlton     F21.45
-OL,11, Swansea       - QPR          F21.45
-OL,12, Watford       - WolverhamptonF21.45
-OL,13, West Bromwich - Preston      F21.45
-OL,14, Birmingham    - Cardiff      F22.00
-OL,15, Southampton   - West Ham     F22.15
+OL,3,B01.01.
+OL,4, Millwall      - WolverhamptonF14.30
+OL,5, Birmingham    - Portsmouth   F17.00
+OL,6, Bristol City  - West Ham     F17.00
+OL,7, Derby         - Blackburn    F17.00
+OL,8, Middlesbrough - Preston      F17.00
+OL,9, Norwich       - Lincoln City F17.00
+OL,10, Southampton   - Cardiff      F17.00
+OL,11, Swansea       - Charlton     F17.00
+OL,12, Watford       - QPR          F17.00
+OL,13, West Bromwich - Stoke        F17.00
+OL,14, Wrexham       - Bolton       F17.00
+OL,15, Burnley       - Sheffield U  F19.30
 OL,16,K
-OL,17,K
-OL,18,K
+OL,17,B15.01.
+OL,18, West Ham      - Swansea      F22.00
 OL,19,K
 OL,20,K
 OL,21,K
@@ -86,24 +86,24 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GMESTARUUSSARJA     G 4/4
 OL,2,K
-OL,3,BMAALIP\RSSI 26.12.
+OL,3,BMAALIP\RSSI 29.12.
 OL,4,K
 OL,5,GJack Moylan                 CAC    16
 OL,6,GWill Lankshear              MID    16
-OL,7,FAndri Gudjohnsen            BLB    11
-OL,8,FCyle Larin                  SOU    11
-OL,9,GAdam Armstrong              WOL     9
-OL,10,GAugust Priske               BIR     9
-OL,11,FFer Lopez                   WOL     8
-OL,12,FKonstantinos Mavropanos     WHU     8
-OL,13,FYousef Salech               CAC     8
-OL,14,GAune Selland Heggeb|        WBA     7
-OL,15,GIsaac Price                 WBA     7
-OL,16,GJarrod Bowen                WHU     7
-OL,17,GMathias Kvistgaarden        NOR     7
-OL,18,GPatrick Bamford             SHU     7
-OL,19,GReeco Hackett               LIN     7
-OL,20,GSam Dalby                   BOL     7
-OL,21,FKieffer Moore               WRE     6
+OL,7,FAndri Gudjohnsen            BLB    12
+OL,8,GCyle Larin                  SOU    11
+OL,9,FAdam Armstrong              WOL     9
+OL,10,FAugust Priske               BIR     9
+OL,11,GFer Lopez                   WOL     8
+OL,12,GKonstantinos Mavropanos     WHU     8
+OL,13,GYousef Salech               CAC     8
+OL,14,FAnthony Musaba              NOR     7
+OL,15,FAune Selland Heggeb|        WBA     7
+OL,16,FJarrod Bowen                WHU     7
+OL,17,FJi-Sung Eom                 SWA     7
+OL,18,FMathias Kvistgaarden        NOR     7
+OL,19,FPatrick Bamford             SHU     7
+OL,20,FReeco Hackett               LIN     7
+OL,21,FSam Dalby                   BOL     7
 OL,22,K
 OL,23,K

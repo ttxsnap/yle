@@ -3,107 +3,107 @@ PN,22501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G   TUTO Hoc- K-Vantaa          G 1/4
-OL,2,R#######################################
-OL,3,BTUTO Hockey
-OL,4,F     Helomaa / Anttila
-OL,5,GKarnaranta   V{lil{       Nordgren
-OL,6,G     Kiukas       Kulmala
-OL,7,FKorhonen     Turunen      Markkula
-OL,8,F     Nummelin     Happonen
-OL,9,GRannikko     Huumo        Juhola
-OL,10,G     Vuori        Vuorinen
-OL,11,FLindholm     Lindholm     V{lil{
-OL,12,F     Helppi
-OL,13,K
-OL,14,BK-Vantaa
-OL,15,F     Auvinen / Selin
-OL,16,GGustafsson   Fagerstr|m   Tenhovuori
-OL,17,G     Forsblom     Kettunen
-OL,18,FVirtanen     Str|mberg    Lemberg
-OL,19,F     Inhala       Niemel{inen
-OL,20,GR{s{nen      Henritius    Koivusaari
-OL,21,G     Nyman        Willberg
-OL,22,FMenna        Laakso       Kyt|vaara
-OL,23,F     Satosaari
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  29.12. G 1/4
+OL,2,T#######################################
+OL,3, TUTO Hoc- K-VantaaB   5-0 (3-0,1-0,1-0)
+OL,4,K
+OL,5,B07.44B1-0 V{lil{ (Lindholm,Helppi)
+OL,6,B12.34B2-0 Korhonen (Turunen,Happone) yv
+OL,7,B12.43B3-0 Huumo (Juhola,Rannikko)
+OL,8,B33.04B4-0 V{lil{ (Huumo,Vuori) yv
+OL,9,B50.32B5-0 Korhonen (Turunen,Markkula)
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 1477
+OL,12,BHelomaa            3+ 6+ 9 = 18
+OL,13,FAuvinen            5+ 6+ 7 = 18
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G   Hermes  - RoKi              G 2/4
-OL,2,R#######################################
-OL,3,BHermes
-OL,4,F    Saarinen / Ahopelto
-OL,5,GToivonen     Niinist|     M{ki
-OL,6,G     Tikkanen     Ahola
-OL,7,FHult         V{h{talo     Ekman
-OL,8,F     M|nkk|nen    Heinonen
-OL,9,GPulli        Pennanen     Puikkonen
-OL,10,G     Lauri        Lehtinen
-OL,11,FKorsum{ki    Ulvila       Honkasalo
-OL,12,F     Cederberg
-OL,13,K
-OL,14,BRoKi
-OL,15,F      Hyypi{ / Parviainen
-OL,16,GVierimaa     Ohtonen      Savolainen
-OL,17,G     Antikainen   Siira
-OL,18,FAlanko       Ruusunen     Heinonen
-OL,19,F     Laakso       Kentt{maa
-OL,20,GMikkola      Kaarela      Viljakainen
-OL,21,G     Pralong      L{ms{
-OL,22,FToivainen    Heinonen     Lindroos
-OL,23,F     Gr|nlund
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  29.12. G 2/4
+OL,2,T#######################################
+OL,3, Hermes  - RoKi    B   5-1 (0-0,2-1,3-0)
+OL,4,K
+OL,5,F23.55F0-1 Ruusunen (Alanko,L{ms{)
+OL,6,B27.47B1-1 M|nkk|nen (Korsum{ki,Ulvila)
+OL,7,B37.43B2-1 Toivonen (M{ki,Ahola) yv
+OL,8,B44.18B3-1 Heinonen (M|nkk|nen,Puikkone)
+OL,9,B46.54B4-1 Ulvila (Ekman,Tikkanen)
+OL,10,B51.44B5-1 Honkasalo (Tikkanen,Ulvila)
+OL,11,K
+OL,12,GMaalivahdit       Yleis|{: 951
+OL,13,BSaarinen           4+ 8+ 8 = 20
+OL,14,FHyypi{             3+14+16 = 33
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G   JoKP    - IPK               G 3/4
-OL,2,R#######################################
-OL,3,BJoKP
-OL,4,F     Kohonen / Rembetti
-OL,5,GKarjalainen  Kokkola      Taskula
-OL,6,G     Koskela      Tuhkanen
-OL,7,FLohisalo     Janhonen     Sihvonen
-OL,8,F     Inhala       Liiri
-OL,9,GHult         Koskenkorva  Ahonen
-OL,10,G     Ristola      Lehikoinen
-OL,11,FHaikonen     Suvanto      Brygger
-OL,12,F     Piirainen
-OL,13,K
-OL,14,BIPK
-OL,15,F    Vopravil / Kartano
-OL,16,GSuhonen      Lausniemi    Virtanen
-OL,17,G     Mikkonen     Gr|nblom
-OL,18,FAhvenlampi   Huttu        Tolppola
-OL,19,F     Lepp{nen     Paqvalin
-OL,20,GPaqvalin     Hattunen     Halonen
-OL,21,G     Junkkari     Nissinen
-OL,22,FCurri        Koskela      Tohila
-OL,23,F     K{hk|nen
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  29.12. G 3/4
+OL,2,T#######################################
+OL,3, JoKP    - IPK     B   3-2 (1-1,1-0,1-1)
+OL,4,K
+OL,5,F06.14F0-1 Lausniemi (Mikkonen,Virtanen)
+OL,6,B11.15B1-1 Koskenkorva (Ahonen,Hult)
+OL,7,B30.51B2-1 Taskula (Karjalainen,Liiri)
+OL,8,B52.49B3-1 Karjalainen (Ahonen,Liiri)
+OL,9,F59.55F3-2 Ahvenlampi rl
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 3042
+OL,12,BKohonen            4+11+ 7 = 22
+OL,13,FVopravil           9+ 3+ 6 = 18
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22504
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G   Ketter{ - Pyry              G 4/4
-OL,2,R#######################################
-OL,3,BKetter{
-OL,4,F        Roos / Tanninen
-OL,5,GHirvonen     Paasovaara   Liuksiala
-OL,6,G     Pietil{      Rannisto
-OL,7,FLempi{inen   Lankinen     Laurell
-OL,8,F     Viirret      Hein{nen
-OL,9,GSuoniemi     Lehtinen     Tiihonen
-OL,10,G     Salmela      Hallikas
-OL,11,FPiironen     Himmanen     Liukkonen
-OL,12,F     K{kr{nen
-OL,13,K
-OL,14,BPyry
-OL,15,F      M{kel{ / Myllykangas
-OL,16,GVirolainen   J{rvel{      Tiihonen
-OL,17,G     Bilgili      Karvonen
-OL,18,FHietam{ki    Rantanen     Mikkonen
-OL,19,F     Haataja      Hietaniemi
-OL,20,GM{ntym{ki    Lehtosaari   Nyppeli
-OL,21,G     Hietanen     Selin
-OL,22,FKarjalainen  Kaihua       Saavola
-OL,23,F     Tuupanen
+OL,1,B]DJ[[KIEKKO   ]G  MESTIS  29.12. G 4/4
+OL,2,T#######################################
+OL,3, Ketter{ - Pyry    B   4-1 (0-0,2-0,2-1)
+OL,4,K
+OL,5,B29.26B1-0 Tiihonen (Suoniemi,Hallikas)
+OL,6,B35.14B2-0 Tiihonen (Piironen,Pietil{)
+OL,7,B41.20B3-0 Laurell (Hallikas,Viirret)
+OL,8,F53.19F3-1 Karjalainen (Saavola,Kaih) vt
+OL,9,B59.57B4-1 Hirvonen tm
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 695
+OL,12,BRoos               2+ 7+ 9 = 18
+OL,13,FM{kel{             7+ 5+ 3 = 15
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

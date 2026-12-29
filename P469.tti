@@ -5,23 +5,23 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/5
 OL,3,  Fpvm      klo rata
-OL,4,ti 29.12. 18:07 Kuopio (13)B     Toto5
-OL,5,          19:00 ]lborg (63)F     Toto75
-OL,6,          14:55 Vincennes ( (79)
-OL,7,          14:55 Vincennes (47)
-OL,8,          16:57 Deauville (77)
-OL,9,          19:37 Mons (84)
-OL,10,          17:10 Forus (67)F      Toto65
-OL,11,          12:51 Cagnes-Sur- (76)
-OL,12,          12:10 Son Pardo (78)
-OL,13,          13:22 Romme (55)B      Toto5
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,4,ke 30.12. 18:07 Jokimaa (03)F    Toto75
+OL,5,          19:40 Bjerke (68)F     Toto75
+OL,6,          14:55 Deauville (79)
+OL,7,          15:12 Vincennes ( (78)
+OL,8,          15:12 Vincennes (47)
+OL,9,          12:19 Pontchateau (76)
+OL,10,          14:35 Cagnes-Sur- (77)
+OL,11,          12:03 Mons (84)
+OL,12,          13:20 ]by (55)B        Toto5
+OL,13,          15:35 Boden (53)B      Toto5
+OL,14,          16:00 ]rhus (62)F      Toto65
+OL,15,to 31.12. 14:30 Axevalla (50)F   Toto75
+OL,16,pe  1. 1. 13:07 Jyv{skyl{ (08)B  Toto5
+OL,17,          14:45 Kalmar (54)F     Toto75
+OL,18,la  2. 1. 13:07 Sein{joki (10)F  Toto75
+OL,19,          14:30 Romme (50)F      Toto75
+OL,20,su  3. 1. 14:45 Bergs}ker (54)F  Toto75
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -29,75 +29,75 @@ PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Kuopio (13)  29.12G 2/5
-OL,3,F2. l{ht|
-OL,4,   3 Hetken Heila J 22.12. 37,5x   4 540
-OL,5,  10 Topeliina    H 26.12. 32,8a   7 508
-OL,6,F5. l{ht|
-OL,7,   2 EL Niagara   J 22.12. 18,9a   7 109
-OL,8,F7. l{ht|
-OL,9,  10 Annan        T 23.12. 29,8a  11 245
-OL,10,F8. l{ht|
-OL,11,   6 Hades        O 27.12. 15,9a   6 415
-OL,12,   8 No Limit Roy T 23.12. 16,9   11 313
-OL,13,   8 No Limit Roy O 27.12. 15,8a   5 200
-OL,14,F9. l{ht|
-OL,15,   3 Tuikun T{hti J 22.12. 33,9a   2 100
-OL,16,   9 Sonipes      J 22.12. 34,7ahlo6 338
-OL,17,K
-OL,18,FOhjastajanvaihdos:
-OL,19,  L{ht|  6 nro  8 ajaa Ville Pohjola
-OL,20,K
-OL,21,K
+OL,1,D]MGV{listartit Jokimaa (03) 30.12G 2/5
+OL,3,F1. l{ht|
+OL,4,   1 Grainfield Ro J 22.12. 18,8a  6  53
+OL,5,   1 Grainfield Ro T 23.12. 17,0a  7  80
+OL,6,   3 Wishtobeperfe T 23.12. 16,2a  3  30
+OL,7,F2. l{ht|
+OL,8,   7 No Rush       H 26.12. 17,6a  8 444
+OL,9,F3. l{ht|
+OL,10,   1 Glamour Valle T 23.12. 16,0a  2 143
+OL,11,   2 Oligarch      H 26.12. 16,6a 11 403
+OL,12,   8 Onassis Forti H 26.12. 15,9a  8 141
+OL,13,F4. l{ht|
+OL,14,   1 N.P. Armas    H 26.12. 29,2x  1  43
+OL,15,   6 Suurmies      H 26.12. 30,0   7 247
+OL,16,   8 Aamut{hti     T 23.12. 30,3   8 328
+OL,17,  10 Wisker        H 26.12.
+OL,18,F5. l{ht|
+OL,19,   3 Stoneisle Uni H 26.12. 15,5a  5  67
+OL,20,   4 Francoise S.H J 22.12. 15,4a  4  42
+OL,21,   6 Stonecapes Un J 22.12. 15,0a  1 108
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Kuopio (13)  29.12G 3/5
-OL,3,F4.l{ht| T5-1       F5.l{ht| T5-2
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2100 m     Ryhm{ajo 2100 m
-OL,6, A1 New York Time    G1 Too Class For Yo
-OL,7, G2 Oscietra         G2 EL Niagara
-OL,8, G3 Hateful Eight    G3 Pennyroyal Tea
-OL,9, G4 Je Suis Martti   G4 Ironside Boost
-OL,10, G5 Kelly            G5 Oh My Luxi
-OL,11, G6 Sovereign        G6 Miss Vip Zip
-OL,12, A7 Fabulous Fis     G7 Key Boost
-OL,13, G8 Untouchable Doc  G8 Ronaldo Ale
-OL,14, G9 Red Eye Jack     G9 Fuel For The Fir
-OL,15,G10 Grove's Photo PoG10 Maxi Pastirol
-OL,16,G11 Friendly Love   G11 Club Nord Love
-OL,17,G12 Scream Candylady
-OL,18,K
+OL,1,D]MGV{listartit Jokimaa (03) 30.12G 3/5
+OL,3,F6. l{ht|
+OL,4,  4 Duo De La Vie  H 26.12. 16,5a  7 209
+OL,5,  7 Sisu Sun       H 26.12. 16,3a  5 321
+OL,6,  8 Smoked Gekko   H 26.12. 15,8a  3  34
+OL,7,F7. l{ht|
+OL,8,  1 Cold Heart     J 22.12. 18,1a  7 110
+OL,9,  2 Ms Fiery       J 22.12. 15,6a  4 110
+OL,10,  4 Lapland Lights H 26.12. 16,1a  1 112
+OL,11,  7 Goldhero       H 26.12. 16,3a  3  98
+OL,12,F8. l{ht|
+OL,13,  1 Fly By Me      T 23.12. 14,9   1  42
+OL,14,  2 Global Beware  T 23.12. 15,4   7 256
+OL,15,  5 Heradames      T 23.12. 15,2   4 339
+OL,16,  6 Good Morning   T 23.12. 15,1   3 232
+OL,17,  8 Astrum         T 23.12. 16,0   9 220
+OL,18,  9 Amazing Player T 23.12. 15,0   2  17
 OL,19,K
-OL,20,K
-OL,21,K
+OL,20,FOhjastajanvaihdos:
+OL,21,  L{ht|  4 nro  8 ajaa Tapio Perttunen
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Kuopio (13)  29.12G 4/5
-OL,3,F6.l{ht| T5-3       F7.l{ht| T5-4
-OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2100 m     Tasoitusajo 2100 m
-OL,6, G1 Stars Trot Allan G1 Rauha Dahlia
-OL,7, G2 Silence Shotgun  G2 Cooleri    F2120
-OL,8, G3 Caramel's Nuga   G3 Walene
-OL,9, G4 Hotline Luca     G4 Landen Vinkka
-OL,10, G5 Pielinen Boko*   G5 Bramee     F2140
-OL,11, G6 Riksu's Xpress   G6 Even Ekstaasi
-OL,12, G7 Prince Casper    A7 Lennon Rapina
-OL,13, G8 Next To Wheels   G8 Tangen SvenF2160
-OL,14, G9 Fine Way         G9 Harjujen Roomeo
-OL,15,G10 Niedermayer S.BoG10 Annan
-OL,16,G11 Wildest Dreams  G11 Tinderi
-OL,17,G12 Minnie Windcape G12 Siirin Veeti
-OL,18,                    G13 Ville Kalle
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 4/5
+OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Neo Savoy        G1 Cold Heart
+OL,7, G2 Farmer's Rebelle G2 Ms Fiery
+OL,8, G3 Rigoletto        G3 Cold Case
+OL,9, G4 Duo De La Vie    G4 Lapland Lights
+OL,10, G5 Shackhills Hero  G5 Gulangyu Island
+OL,11, G6 Sahara Comeundon G6 Iron Vader
+OL,12, G7 Sisu Sun         G7 Goldhero
+OL,13, G8 Smoked Gekko     G8 Capum
+OL,14, G9 Senorita         G9 Galaxy Combo
+OL,15,                    G10 Sirene d'Inverne
+OL,16,                    G11 Seaside Vice
+OL,17,                    G12 Gabrielle Tie
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
@@ -107,19 +107,19 @@ PN,46905
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Kuopio (13)  29.12G 5/5
-OL,3,F8.l{ht| T5-5
-OL,4, L{mminveriset
-OL,5, Tasoitusajo 2100 m
-OL,6, G1 Fairy Wind
-OL,7, G2 Macabeo
-OL,8, G3 Spitfire P.C.
-OL,9, A4 How Match
-OL,10, G5 Top Class Kemp
-OL,11, G6 Hades      F2120
-OL,12, G7 Coktail Cake
-OL,13, G8 No Limit Royalty
-OL,14,K
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 5/5
+OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Fly By Me        G1 Morison
+OL,7, G2 Global Beware    G2 Tuuskanen
+OL,8, G3 Com Milton       G3 Caijus
+OL,9, G4 Consalvo         G4 Vixeli
+OL,10, G5 Heradames        A5 Tangen Ove*
+OL,11, G6 Good Morning     G6 Paavolan Hurmos
+OL,12, G7 Callela Ikaros   G7 Elan
+OL,13, A8 Astrum
+OL,14, G9 Amazing Player
 OL,15,K
 OL,16,K
 OL,17,K

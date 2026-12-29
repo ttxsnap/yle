@@ -7,22 +7,22 @@ OL,1,D]G             MILLI             G 1/6
 OL,2,K
 OL,3,BVOITTONUMEROT
 OL,4,K
-OL,5,Bma 28.12.
-OL,6,G  6, 7, 9,20,30,39FLis{numero 19
-OL,7,Bsu 27.12.
-OL,8,G  2, 4,14,27,30,40FLis{numero 38
-OL,9,Bla 26.12.
-OL,10,G  3, 5, 7,10,12,34FLis{numero 20
-OL,11,Bpe 25.12.
-OL,12,G  7, 9,18,21,35,36FLis{numero  6
-OL,13,Bto 24.12.
-OL,14,G  6,16,18,29,30,37FLis{numero 23
-OL,15,Bke 23.12.
-OL,16,G 14,15,20,21,36,37FLis{numero 26
-OL,17,Bti 22.12.
-OL,18,G  1,17,18,27,30,35FLis{numero 11
-OL,19,Bma 21.12.
-OL,20,G  7, 9,23,29,34,37FLis{numero 22
+OL,5,Bti 29.12.
+OL,6,G  4, 9,12,20,23,31FLis{numero 39
+OL,7,Bma 28.12.
+OL,8,G  6, 7, 9,20,30,39FLis{numero 19
+OL,9,Bsu 27.12.
+OL,10,G  2, 4,14,27,30,40FLis{numero 38
+OL,11,Bla 26.12.
+OL,12,G  3, 5, 7,10,12,34FLis{numero 20
+OL,13,Bpe 25.12.
+OL,14,G  7, 9,18,21,35,36FLis{numero  6
+OL,15,Bto 24.12.
+OL,16,G  6,16,18,29,30,37FLis{numero 23
+OL,17,Bke 23.12.
+OL,18,G 14,15,20,21,36,37FLis{numero 26
+OL,19,Bti 22.12.
+OL,20,G  1,17,18,27,30,35FLis{numero 11
 OL,21,K
 OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,D]G             MILLI             G 2/6
 OL,2,K
 OL,3,K
-OL,4,BVOITONJAKO MA 28.12.
+OL,4,BVOITONJAKO TI 29.12.
 OL,5,K
 OL,6,B6    B  OG  1 000 000,00 E  ( 0)
 OL,7,B5F+ 1B  IG      5 000,00 E
@@ -63,22 +63,22 @@ OL,1,D]G      KAIKKI TAI EI MIT[[N     G 3/6
 OL,2,K
 OL,3,BVOITTONUMEROT
 OL,4,K
-OL,5,Bma 28.12.FOnnenapila  3
-OL,6,G 1, 2, 4, 8,10,11,12,14,17,20,22,24
-OL,7,Bsu 27.12.FOnnenapila  4
-OL,8,G 1, 4, 7, 8,10,11,13,15,16,17,19,23
-OL,9,Bla 26.12.FOnnenapila  3
-OL,10,G 2, 3, 6, 8,10,11,12,15,16,17,21,24
-OL,11,Bpe 25.12.FOnnenapila  1
-OL,12,G 1, 4, 5, 6, 8,12,13,16,19,21,22,23
-OL,13,Bto 24.12.FOnnenapila  3
-OL,14,G 4, 8, 9,11,12,13,14,15,16,20,22,24
-OL,15,Bke 23.12.FOnnenapila  2
-OL,16,G 1, 2, 5, 9,11,14,16,17,19,20,22,24
-OL,17,Bti 22.12.FOnnenapila  3
-OL,18,G 4, 5, 6, 7,10,12,13,15,16,20,23,24
-OL,19,Bma 21.12.FOnnenapila  3
-OL,20,G 3, 5, 6, 7, 9,12,13,16,17,22,23,24
+OL,5,Bti 29.12.FOnnenapila  1
+OL,6,G 2, 3, 4, 6, 7, 8, 9,17,18,21,23,24
+OL,7,Bma 28.12.FOnnenapila  3
+OL,8,G 1, 2, 4, 8,10,11,12,14,17,20,22,24
+OL,9,Bsu 27.12.FOnnenapila  4
+OL,10,G 1, 4, 7, 8,10,11,13,15,16,17,19,23
+OL,11,Bla 26.12.FOnnenapila  3
+OL,12,G 2, 3, 6, 8,10,11,12,15,16,17,21,24
+OL,13,Bpe 25.12.FOnnenapila  1
+OL,14,G 1, 4, 5, 6, 8,12,13,16,19,21,22,23
+OL,15,Bto 24.12.FOnnenapila  3
+OL,16,G 4, 8, 9,11,12,13,14,15,16,20,22,24
+OL,17,Bke 23.12.FOnnenapila  2
+OL,18,G 1, 2, 5, 9,11,14,16,17,19,20,22,24
+OL,19,Bti 22.12.FOnnenapila  3
+OL,20,G 4, 5, 6, 7,10,12,13,15,16,20,23,24
 OL,21,K
 OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit
@@ -118,21 +118,21 @@ OL,2,K
 OL,3,BVOITTORIVIT
 OL,4,K
 OL,5,BP{iv{     Voittorivi
-OL,6,Bma 28.12.G15. elo 98 C
+OL,6,Bti 29.12.G1. huhti 92 E
 OL,7,K
-OL,8,Bsu 27.12.G22. touko 58 \
+OL,8,Bma 28.12.G15. elo 98 C
 OL,9,K
-OL,10,Bla 26.12.G8. elo 23 D
+OL,10,Bsu 27.12.G22. touko 58 \
 OL,11,K
-OL,12,Bpe 25.12.G21. tammi 97 I
+OL,12,Bla 26.12.G8. elo 23 D
 OL,13,K
-OL,14,Bto 24.12.G20. maalis 19 K
+OL,14,Bpe 25.12.G21. tammi 97 I
 OL,15,K
-OL,16,Bke 23.12.G25. helmi 9 A
+OL,16,Bto 24.12.G20. maalis 19 K
 OL,17,K
-OL,18,Bti 22.12.G27. loka 16 Q
+OL,18,Bke 23.12.G25. helmi 9 A
 OL,19,K
-OL,20,Bma 21.12.G29. touko 25 U
+OL,20,Bti 22.12.G27. loka 16 Q
 OL,21,K
 OL,22,C   Tulokset s{hk|postiin osoitteesta
 OL,23,C       veikkaus.fi/tulosviestit

@@ -5,11 +5,11 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 1/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D23:30 Malm|      FTL323
+OL,3,F]D23:30 Malm|      FTL323 L{hteny
 OL,4,D]G06:00 Helsinki   AY270
 OL,5,D]G12:20 Helsinki   AY644
 OL,6,F]D16:30 Gr.Canaria JTD804
-OL,7,F]D
+OL,7,F]D23:30 Malm|      FTL323 Peruttu
 OL,8,D]G
 OL,9,D]G
 OL,10,F]D
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 2/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY269
+OL,3,D]G00:20 Helsinki   AY269  Arvioit 00:33
 OL,4,F]D11:55 Oulu       AY644
 OL,5,F]D15:10 Gr.Canaria JTD803
 OL,6,D]G
@@ -86,7 +86,7 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 4/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY229
+OL,3,D]G00:20 Helsinki   AY229  Arvioit 00:32
 OL,4,F]D11:30 Tukholma   AY654
 OL,5,F]D16:25 Tukholma   SK2728
 OL,6,D]G17:00 Gdansk     W61751
@@ -113,14 +113,14 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D17:45 Helsinki   AY444  Suljett 17:55
-OL,4,D]G22:15 Helsinki   AY456
-OL,5,D]G05:35 Helsinki   AY450
-OL,6,F]D08:55 Helsinki   AY434
-OL,7,F]D10:00 Vilna      BT7702
-OL,8,D]G10:55 Tampere    AY644
-OL,9,D]G14:20 Helsinki   AY438
-OL,10,F]D17:45 Helsinki   AY444
+OL,3,F]D05:35 Helsinki   AY450
+OL,4,D]G08:55 Helsinki   AY434
+OL,5,D]G10:00 Vilna      BT7702
+OL,6,F]D10:55 Tampere    AY644
+OL,7,F]D14:20 Helsinki   AY438
+OL,8,D]G17:45 Helsinki   AY444
+OL,9,D]G22:15 Helsinki   AY456
+OL,10,F]D
 OL,11,F]D
 OL,12,D]G
 OL,13,D]G
@@ -140,14 +140,14 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 6/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G17:05 Helsinki   AY443  LaskeutE17:12
-OL,4,F]D21:35 Helsinki   AY455
-OL,5,F]D01:05 Helsinki   AY449
-OL,6,D]G08:15 Helsinki   AY433
-OL,7,D]G09:00 Vilna      BT7701
-OL,8,F]D10:30 Helsinki   AY435
-OL,9,F]D13:40 Helsinki   AY437
-OL,10,D]G17:05 Helsinki   AY443
+OL,3,D]G01:05 Helsinki   AY449  Arvioit 00:52
+OL,4,F]D08:15 Helsinki   AY433
+OL,5,F]D09:00 Vilna      BT7701
+OL,6,D]G10:30 Helsinki   AY435
+OL,7,D]G13:40 Helsinki   AY437
+OL,8,F]D17:05 Helsinki   AY443
+OL,9,F]D21:35 Helsinki   AY455
+OL,10,D]G
 OL,11,D]G
 OL,12,F]D
 OL,13,F]D

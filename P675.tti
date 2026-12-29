@@ -3,40 +3,94 @@ PN,67501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 1/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 1/3
 OL,2,K
-OL,3, Wrexham       - Blackburn    G20.00
-OL,4,K
-OL,5, Bristol City  - Stoke        G21.45
-OL,6,K
-OL,7, Burnley       - Lincoln City G21.45
-OL,8,K
-OL,9, Derby         - Sheffield U  G21.45
+OL,3, Wrexham       - Blackburn    B0-1 (0-0)
+OL,4,ABroadhead  # 74FGudjohnsen   59
+OL,5,K
+OL,6, Bristol City  - Stoke        B0-3 (0-0)
+OL,7,                FBae          51
+OL,8,                FLawal        70
+OL,9,                FDevenny      79
 OL,10,K
-OL,11, Middlesbrough - Bolton       G21.45
-OL,12,K
-OL,13, Millwall      - Portsmouth   G21.45
+OL,11, Burnley       - Lincoln City B1-0 (0-0)
+OL,12,ACullen     # 51
+OL,13,FAlleyne      66
 OL,14,K
-OL,15, Norwich       - Charlton     G21.45
-OL,16,K
-OL,17, Swansea       - QPR          G21.45
+OL,15, Derby         - Sheffield U  B2-2 (2-0)
+OL,16,FMorris     rp44FAyew         63
+OL,17,FSalvesen     45FDiaz         80
 OL,18,K
-OL,19, Watford       - WolverhamptonG21.45
-OL,20,K
-OL,21, West Bromwich - Preston      G21.45
-OL,22,K
+OL,19, Middlesbrough - Bolton       B3-2 (1-1)
+OL,20,FConway       32FForino-Josep 39
+OL,21,FCozier-Duber 65FForino-Josep 81
+OL,22,FBerhalter    69
 OL,23,K
 PN,67502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 2/2
+OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 2/4
 OL,2,K
-OL,3, Birmingham    - Cardiff      G22.00
+OL,3, Millwall      - Portsmouth   B4-2 (1-1)
+OL,4,FCooper       40FShade      rp32
+OL,5,FCooper       80FKenny        51
+OL,6,FArconte      85
+OL,7,FArconte      90
+OL,8,K
+OL,9, Norwich       - Charlton     B1-0 (1-0)
+OL,10,FMusaba       36
+OL,11,K
+OL,12, Swansea       - QPR          B2-2 (1-1)
+OL,13,FOpoku        38FWidell     om25
+OL,14,FEom          83FVale         90+1
+OL,15,K
+OL,16, Watford       - WolverhamptonB0-0
+OL,17,                AArmstrong  # 81
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,67503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 3/4
+OL,2,K
+OL,3, West Bromwich - Preston      B0-6 (0-4)
+OL,4,                FDocherty     22
+OL,5,                FGibson       32
+OL,6,                FDevine       36
+OL,7,                FSmall        42
+OL,8,                FBurgzorg     57
+OL,9,                FErabi        75
+OL,10,K
+OL,11,Bklo 22.00
+OL,12,K
+OL,13, Birmingham    - Cardiff      F3-4 (1-2)
+OL,14,FIwata        32FMoylan       26
+OL,15,FMillar       46FMoylan       45
+OL,16,FBeadle     90+2FTanner       63
+OL,17,                ASalech     # 64
+OL,18,                FMoylan       69
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,67504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,A]GENGLANNIN MESTARUUSSARJA 29.12.G 4/4
+OL,2,K
+OL,3,Bklo 22.15
 OL,4,K
-OL,5, Southampton   - West Ham     G22.15
-OL,6,K
-OL,7,K
+OL,5, Southampton   - West Ham     F0-2 (0-0)
+OL,6,                FSoucek     rp59
+OL,7,                FCastellanos  81
 OL,8,K
 OL,9,K
 OL,10,K
