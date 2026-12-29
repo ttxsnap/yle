@@ -3,28 +3,27 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.00 Holmberg Holmbergeista
-OL,3,G       12.00 Tanskalainen maajussi
-OL,4,G       12.30 Joulukaupan mysteerit (12)
-OL,5,G       13.11 Olin nahjuksen vaimo (7)
-OL,6,G TV2  B11.20 Stanley Tucci Italiassa
-OL,7,G       12.00 Reinikainen (S)
-OL,8,G       12.35 Seitsem{s taivas
-OL,9,G       13.25 Vintage-valtakunta
-OL,10,G TeemaB09.59 Botnia Paradise
-OL,11,G Fem   12.00 Kino: Monster - vaaralline
-OL,12,G       14.05 Paul Newman ja ep{ilyksen
-OL,13,G       15.00 La Promesa - Salaisuuksien
-OL,14,G MTV3 B11.30 Kauniit ja rohkeat
-OL,15,G       12.00 Big Brother Suomi
-OL,16,G 4    B11.00 Suomen huutokauppakeisari
-OL,17,G       12.00 T{htiarpa
-OL,18,G SUB  B11.35 Kuokkavieras Kataja
-OL,19,G       12.25 Kolmosvaihde
-OL,20,G Jim  B11.05 Burgerimiehet V{limerell{
-OL,21,G       12.00 Australian rajalla
-OL,22,G Ava  B11.15 Kotoisa
-OL,23,G       12.10 Putous
-OL,24,
+OL,2,G TV1  B17.51 Kuinka nainen sai housut
+OL,3,G       18.00 Yle Uutiset 18.00
+OL,4,G       18.21 Yle Uutiset Uutis-Suomi
+OL,5,G       18.30 Peltsin toinen luonto
+OL,6,G TV2  B17.25 M{kihypyn maailmancup, mie
+OL,7,G       19.30 Reinikainen (S)
+OL,8,G       20.00 Reinikainen (S)
+OL,9,G       20.35 Er{tulilla
+OL,10,G TeemaB16.55 Pikku Kakkonen
+OL,11,G Fem   17.55 Yle Nyheter TV-nytt 17.55
+OL,12,G       18.00 Sata p{iv{{ kotona (7)
+OL,13,G       18.10 Aikamatka: Noitajahti (12)
+OL,14,G MTV3 B17.00 Stadi vs. Lande
+OL,15,G       18.00 Kauniit ja rohkeat
+OL,16,G 4    B17.00 Kuppilat kuntoon, Gordon R
+OL,17,G       18.00 IS esitt{{: Sain sen video
+OL,18,G SUB  B17.10 Suurmestari: Comeback
+OL,19,G       18.00 Big Brother Suomi
+OL,20,G Jim  B17.15 Burgerimiehet V{limerell{
+OL,21,G       18.10 Poliisit 2017 (S)
+OL,22,G Ava  B17.05 Grand Designs Suomi
+OL,23,G       18.00 Grand Designs Australia
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

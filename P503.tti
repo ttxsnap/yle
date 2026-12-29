@@ -3,7 +3,35 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          SUNNUNTAI  G 1/5
+OL,1,D]GKanta-H{me          TIISTAI    G 1/5
+OL,2,K
+OL,3,BV{{rennettyj{ seteleit{ l|ytynyt
+OL,4,BH{meenlinnassa 600 euron edest{ -
+OL,5,Bpoliisille tehty useita
+OL,6,Brikosilmoituksia
+OL,7,GV{{rennetyill{ seteleill{ on maksettu
+OL,8,Gesimerkiksi kotiin toimitetuista
+OL,9,Gtavaroista ja palveluista.
+OL,10,FH{meen poliisi kertoo, ett{ sen
+OL,11,Falueelta on l|ytynyt v{{rennetty{
+OL,12,Frahaa. Poliisi on kirjannut seitsem{n
+OL,13,Frikosilmoitusta v{{rennettyjen setelien
+OL,14,Fk{yt|st{. Tapaukset ovat H{meenlinnan
+OL,15,Fseudulta.
+OL,16,GV{{r{{ rahaa on p{{tynyt poliisin
+OL,17,Ghaltuun 600 euroa v{{rennettyin{
+OL,18,Gsetelein{: kaksi 50 euron seteli{ ja
+OL,19,Gviisi 100 euron seteli{. Poliisin
+OL,20,Gmukaan on mahdollista, ett{
+OL,21,Gv{{rennettyj{ seteleit{ on edelleen
+OL,22,Gliikkeell{.
+OL,23,K
+OL,26,@ldPaOh
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          SUNNUNTAI  G 2/5
 OL,2,K
 OL,3,BP{ivisin IT-konsultti, iltaisin
 OL,4,Bhatuntekij{ - k{sity|harrastuksesta voi
@@ -27,11 +55,11 @@ OL,21,Gsuomalaisia, mutta harrastuksesta
 OL,22,Gammatiksi on pitk{ matka.
 OL,23,K
 OL,26,@ldFMOhzd@AOh
-PN,50302
-SC,0002
+PN,50303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 2/5
+OL,1,D]GKanta-H{me          KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BTeemu Saarinen valittiin Riihim{en
 OL,4,Buudeksi kirkkoherraksi: "Oli j{nnitt{v{
@@ -55,11 +83,11 @@ OL,21,Fp{{tti toisin.
 OL,22,K
 OL,23,K
 OL,26,@ldLYO]mDCFO]
-PN,50303
-SC,0003
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TIISTAI    G 3/5
+OL,1,D]GKanta-H{me          TIISTAI    G 4/5
 OL,2,K
 OL,3,BKorkea vuokra vei ravintolan Riihim{en
 OL,4,Basemalta - tiloissa on tarjoiltu ruokaa
@@ -83,11 +111,11 @@ OL,21,Ftaloustilanne ja vuokran taso
 OL,22,Fverrattuna liikevaihtoon, Tulisalmi
 OL,23,Ftiivist{{.
 OL,26,@lDEJOh|d@AOh
-PN,50304
-SC,0004
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TIISTAI    G 4/5
+OL,1,D]GKanta-H{me          TIISTAI    G 5/5
 OL,2,K
 OL,3,BPoliisi varoittaa: H{meess{ on
 OL,4,Bliikkeell{ v{{rennettyj{ seteleit{
@@ -109,31 +137,4 @@ OL,19,Frahaa.
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          TIISTAI    G 5/5
-OL,2,K
-OL,3,BSuosittu sinappijauhe loppui useista
-OL,4,Bkaupoista juuri, kun sit{ tarvitaan
-OL,5,GSuositun sinappijauheen
-OL,6,Gsaatavuusongelmat yll{ttiv{t
-OL,7,Gsinapintekij{t. H{meenlinnalainen
-OL,8,Gyritys on paikannut pulaa ja pakannut
-OL,9,Gsinappijauhetta pussikaupalla.
-OL,10,FJoulusinapin tekij|it{ on viime
-OL,11,Fviikkoina saattanut odottaa yll{tys.
-OL,12,FKaupan hyllyll{ yhden suositun
-OL,13,Fsinappijauheen kohdalla on ollut tyhj{
-OL,14,Fkolo, sill{ suositun Colman's-
-OL,15,Fsinappijauheen toimituksessa on ollut
-OL,16,Fongelmia.
-OL,17,GSinappijauhetta tarvitaan sinapin
-OL,18,Gvalmistamiseen, ja sill{ on kysynt{{
-OL,19,Getenkin jouluna. Sinappijauhetta
-OL,20,Gk{ytet{{n my|s mausteseoksissa sek{
-OL,21,Gmaustetaan esimerkiksi kastikkeita,
-OL,22,Gmarinadeja ja kuorrutuksia.
 OL,23,K

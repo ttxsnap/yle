@@ -4,12 +4,12 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 1/6
-OL,2,D]GKuopio (13)           18:07 klo 11:58
+OL,2,D]GKuopio (13)           18:07 klo 17:52
 OL,3,K
 OL,4,                G1. l{ht|A9
 OL,5,                G2. l{ht|A
 OL,6,K
-OL,7,                G3. l{ht|A
+OL,7,                G3. l{ht|A6
 OL,8,BT5-1           G4. l{ht|A1,7
 OL,9,K
 OL,10,BT5-2           G5. l{ht|A
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 2/6
-OL,2,D]G]lborg (63)           19:00 klo 11:56
+OL,2,D]G]lborg (63)           19:00 klo 17:52
 OL,3,K
 OL,4, 1:A                 G7:A11
 OL,5, 2:A                 G8:A
@@ -40,10 +40,10 @@ OL,7, 4:A                G10:A
 OL,8, 5:A4               G11:A
 OL,9, 6:A
 OL,10,K
-OL,11,D]GVincennes (FR) (79)   14:55 klo 11:56
+OL,11,D]GVincennes (FR) (79)   14:55 klo 17:52
 OL,12,K
 OL,13, 1:A                 G5:A5
-OL,14, 2:A                 G6:A
+OL,14, 2:A3                G6:A
 OL,15, 3:A10               G7:A9
 OL,16, 4:A                 G8:A
 OL,17,K
@@ -58,19 +58,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 3/6
-OL,2,D]GVincennes (47)        14:55 klo 11:56
+OL,2,D]GVincennes (47)        14:55 klo 17:52
 OL,3,K
 OL,4, 1:A                 G5:A5
-OL,5, 2:A                 G6:A
+OL,5, 2:A3                G6:A
 OL,6, 3:A10               G7:A9
 OL,7, 4:A                 G8:A
 OL,8,K
-OL,9,D]GCagnes-Sur-Mer (FR) (712:51 klo 11:56
+OL,9,D]GDeauville (77)        16:57 klo 17:52
 OL,10,K
-OL,11, 1:A7                G5:A12
+OL,11, 1:A1,5              G5:A
 OL,12, 2:A                 G6:A
-OL,13, 3:A8                G7:A
-OL,14, 4:A
+OL,13, 3:A                 G7:A
+OL,14, 4:A                 G8:A
 OL,15,K
 OL,16,K
 OL,17,K
@@ -85,18 +85,18 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 4/6
-OL,2,D]GDeauville (77)        16:57 klo 11:56
+OL,2,D]GMons (84)             19:37 klo 17:52
 OL,3,K
-OL,4, 1:A1                G5:A
-OL,5, 2:A                 G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A                 G8:A
-OL,8,K
-OL,9,D]GSon Pardo (78)        12:10 klo 11:56
-OL,10,K
-OL,11, 1:A                 G4:A5
-OL,12, 2:A                 G5:A8,11
-OL,13, 3:A
+OL,4, 1:A                 G4:A
+OL,5, 2:A                 G5:A
+OL,6, 3:A
+OL,7,K
+OL,8,D]GForus (67)            17:10 klo 17:52
+OL,9,K
+OL,10, 1:A6                G5:A
+OL,11, 2:A9                G6:A2
+OL,12, 3:A                 G7:A
+OL,13, 4:A                 G8:A1
 OL,14,K
 OL,15,K
 OL,16,K
@@ -112,19 +112,19 @@ SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 5/6
-OL,2,D]GMons (84)             19:37 klo 11:57
+OL,2,D]GCagnes-Sur-Mer (FR) (712:51 klo 17:52
 OL,3,K
-OL,4, 1:A                 G4:A
-OL,5, 2:A                 G5:A
-OL,6, 3:A
-OL,7,K
-OL,8,D]GRomme (55)            13:20 klo 11:57
-OL,9,K
-OL,10, 1:A                 G6:A12
-OL,11, 2:A10,12            G7:A
-OL,12, 3:A4                G8:A
-OL,13, 4:A12               G9:A6
-OL,14, 5:A5               G10:A7
+OL,4, 1:A7                G5:A9,12
+OL,5, 2:A                 G6:A
+OL,6, 3:A8                G7:A
+OL,7, 4:A
+OL,8,K
+OL,9,D]GSon Pardo (78)        12:10 klo 17:52
+OL,10,K
+OL,11, 1:A                 G4:A5
+OL,12, 2:A                 G5:A8,11
+OL,13, 3:A
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -139,13 +139,13 @@ SC,0006
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 29.12.    G 6/6
-OL,2,D]GForus (67)            17:10 klo 11:57
+OL,2,D]GRomme (55)            13:22 klo 17:52
 OL,3,K
-OL,4, 1:A                 G5:A
-OL,5, 2:A9                G6:A2
-OL,6, 3:A                 G7:A
-OL,7, 4:A                 G8:A1
-OL,8,K
+OL,4, 1:A                 G6:A12
+OL,5, 2:A10,12            G7:A3
+OL,6, 3:A4,12             G8:A
+OL,7, 4:A1,12             G9:A6
+OL,8, 5:A5               G10:A7
 OL,9,K
 OL,10,K
 OL,11,K

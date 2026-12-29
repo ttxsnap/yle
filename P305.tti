@@ -1,56 +1,30 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Tiistai 29.12.
 OL,3,S##########^Q###########################
-OL,4, 09.59GBotnia ParadiseBAC>359
-OL,5, 12.00GKino: Monster - vaarallinen
-OL,6,      GleikkiG(12)BAC>357 &359
-OL,7, 14.05GPaul Newman ja ep{ilyksen varjo
-OL,8,      G(12)ETBAC>359
-OL,9, 15.00GLa Promesa - Salaisuuksien
-OL,10,      Gkartano (12)G(7)BAC>359
-OL,11, 16.00GRSO esitt{{: 100 toive-elokuvaaBA
-OL,12,      C>359
-OL,13, 16.10GHaave V{limerest{G(S)ETC>359
-OL,14, 16.55GPikku KakkonenETBA
-OL,15, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,16, 18.00GSata p{iv{{ kotonaG(S)BAC>360
-OL,17, 18.10GAikamatka: NoitajahtiG(7)C>360
-OL,18, 18.40GNorjaa ristiin rastiinBAC>360
-OL,19, 18.45GLepplaxin hippiBAC>356
-OL,20, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,21, 19.40GS{landerG(12)BAC>360
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Tiistai 29.12.
-OL,3,R##########^W###########################
-OL,4, 18.40GNorjaa ristiin rastiinBAC>360
-OL,5, 18.45GLepplaxin hippiBAC>356
-OL,6, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,7, 19.40GS{landerG(12)BAC>360
-OL,8, 20.00GMakari - Sisilian murhamysteerit
-OL,9,      G(12)BAC>360
-OL,10, 21.00GOnnen maaG(12)ETBAC>360 &357
-OL,11, 22.00GKino: Sound of Music - laulava
-OL,12,      GTrappin perheG(S)BAC>360 &357
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4, 16.10GHaave V{limerest{G(S)ETC>359
+OL,5, 16.55GPikku KakkonenETBA
+OL,6, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,7, 18.00GSata p{iv{{ kotonaG(S)BAC>360
+OL,8, 18.10GAikamatka: NoitajahtiG(7)C>360
+OL,9, 18.40GNorjaa ristiin rastiinBAC>360
+OL,10, 18.45GLepplaxin hippiBAC>356
+OL,11, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,12, 19.40GS{landerG(12)BAC>360
+OL,13, 20.00GMakari - Sisilian murhamysteerit
+OL,14,      G(12)BAC>360
+OL,15, 21.00GOnnen maaG(12)ETBAC>360 &357
+OL,16, 22.00GKino: Sound of Music - laulava
+OL,17,      GTrappin perheG(S)BAC>360 &357
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
-OL,26,@pDDHqp
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@uDDHqp
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -33,26 +33,26 @@ CT,8,T
 OL,1,B]D J[[KIEKKO   ]G  SM-LIIGA      G 2/4
 OL,2,T#######################################
 OL,3,B29.12.
-OL,4, [ss{t        - Jukurit     F17.30
-OL,5, HPK          - TPS         F18.30
-OL,6, Pelicans     - KalPa       F18.30
-OL,7, Jokerit      - K-Espoo     F18.30
-OL,8,K
-OL,9,B30.12.
-OL,10, JYP          - Sport       F18.30
-OL,11, KooKoo       - Jokerit     F18.30
-OL,12, K{rp{t       - Tappara     F18.30
-OL,13, SaiPa        - Lukko       F18.30
-OL,14, TPS          - HPK         F18.30
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,4, HPK          - TPS         F18.30
+OL,5, Pelicans     - KalPa       F18.30
+OL,6, Jokerit      - K-Espoo     F18.30
+OL,7,K
+OL,8,B30.12.
+OL,9, JYP          - Sport       F18.30
+OL,10, KooKoo       - Jokerit     F18.30
+OL,11, K{rp{t       - Tappara     F18.30
+OL,12, SaiPa        - Lukko       F18.30
+OL,13, TPS          - HPK         F18.30
+OL,14,K
+OL,15,B2.1.
+OL,16, HIFK         - Tappara     F16.00
+OL,17, Ilves        - TPS         F17.00
+OL,18, K-Espoo      - JYP         F17.00
+OL,19, K{rp{t       - HPK         F17.00
+OL,20, Lukko        - KooKoo      F17.00
+OL,21, Pelicans     - Jukurit     F17.00
+OL,22, [ss{t        - Sport       F17.00
+OL,23, Jokerit      - KalPa       F17.00
 PN,22303
 SC,0003
 PS,8140
@@ -65,8 +65,8 @@ OL,5,GIiro Pakarinen     IFK 34 13+20=33  18
 OL,6,FFelix Robert       LUK 36 16+15=31  16
 OL,7,FLukas Wernblom     TPS 29 16+15=31  -4
 OL,8,FNiko Huuhtanen     IFK 33 11+20=31  22
-OL,9,FAndrej Sustr       JUK 36  1+30=31   7
-OL,10,GJacob Hayhurst     JUK 36 11+19=30   9
+OL,9,FAndrej Sustr       JUK 37  1+30=31   7
+OL,10,GJacob Hayhurst     JUK 37 11+19=30   9
 OL,11,FJere V{is{nen      K-E 35 14+15=29  13
 OL,12,GAlexander Forslund JOK 35 12+16=28  -7
 OL,13,GAarne Intonen      SAI 33 11+17=28   6
@@ -90,7 +90,7 @@ OL,3,GMantas Armalis     ILV 26 93.64  1.53
 OL,4,GMasi H{rk|nen      SPO 27 92.65  2.03
 OL,5,GSami Rajaniemi     K-E 11 91.85  2.00
 OL,6,GChristian Heljanko TAP 25 91.72  2.05
-OL,7,GJesper Myrenberg   JUK 29 91.43  2.07
+OL,7,GJesper Myrenberg   JUK 30 91.47  2.06
 OL,8,GRasmus Korhonen    KAL 16 91.23  1.97
 OL,9,GAntti Raanta       LUK 10 91.23  2.06
 OL,10,GPatrik Bartosak    PEL 11 91.20  1.73
@@ -100,7 +100,7 @@ OL,13,GHugo Alnefelt      IFK 22 91.03  2.28
 OL,14,GKim Saarinen       HPK 25 91.00  2.27
 OL,15,GKari Piiroinen     SAI 21 90.77  2.31
 OL,16,GDaniel Salonen     LUK 27 90.76  2.16
-OL,17,GRoope Taponen      [SS 13 90.73  2.50
+OL,17,GRoope Taponen      [SS 14 90.76  2.47
 OL,18,K
 OL,19,K
 OL,20,K

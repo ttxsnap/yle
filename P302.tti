@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Tiistai 29.12.
 OL,3,T#########^W############################
-OL,4, 10.00GRisto R{pp{{j{ ja Liukas Lennart
-OL,5,      G(S)ETBAC>357 &353
-OL,6, 11.20GStanley Tucci ItaliassaBAC>353
-OL,7, 12.00GReinikainenG(S)ETBAC>353
-OL,8, 12.35GSeitsem{s taivasETBAC>353
-OL,9, 13.25GVintage-valtakuntaETBAC>353
-OL,10, 13.55GIslannin pojat Isossa-
-OL,11,      GBritanniassaC>353
-OL,12, 14.21GEr{tulillaETBAC>353
-OL,13, 14.50GKauppakaupunkien aarteitaBAC>353
-OL,14, 15.50GUnelmakoti: dokumenttiC>353
-OL,15, 16.20GUnelmakoti Sisiliassa -
-OL,16,      GvintagematkaC>353
-OL,17, 16.52GKatsojien kesken HoopiETBA
-OL,18, 17.25GM{kihypyn maailmancup, miesten
-OL,19,      Gsuurm{kiFA
-OL,20, 19.30GReinikainenG(S)ETBAC>354
-OL,21, 20.00GReinikainenG(S)ETBAC>354
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Tiistai 29.12.
-OL,3,T#########^W############################
-OL,4, 20.35GEr{tulillaETC>354
-OL,5, 21.05GYhdysvaltojen mahtava etel{BA
-OL,6,      C>354
-OL,7, 21.55GSolsidan - Onnea onkimassaG(7)BA
-OL,8,      C>354
-OL,9, 22.20GLinnamurhatG(12)BAC>354
-OL,10, 23.10GJengikouluG(12)C>354
-OL,11, 00.10GEi mit{{n h{t{{G(12)ETC>354
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4, 16.20GUnelmakoti Sisiliassa -
+OL,5,      GvintagematkaBAC>353
+OL,6, 16.52GKatsojien kesken HoopiETBA
+OL,7, 17.25GM{kihypyn maailmancup, miesten
+OL,8,      Gsuurm{kiFA
+OL,9, 19.30GReinikainenG(S)ETBAC>354
+OL,10, 20.00GReinikainenG(S)ETBAC>354
+OL,11, 20.35GEr{tulillaETC>354
+OL,12, 21.05GYhdysvaltojen mahtava etel{BA
+OL,13,      C>354
+OL,14, 21.55GSolsidan - Onnea onkimassaG(7)BA
+OL,15,      C>354
+OL,16, 22.20GLinnamurhatG(12)BAC>354
+OL,17, 23.10GJengikouluG(12)C>354
+OL,18, 00.10GEi mit{{n h{t{{G(12)ETC>354
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,33 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/14
-OL,2,K
-OL,3,BM M{kiviikko miehet, kokonaiskilpailu
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Lindvik Marius   15 Hauswirth Sandro
-OL,9,G 2 Embacher Stephan 16 Muu voittaja
-OL,10,G 3 Nikaido Ren
-OL,11,G 4 Kobayashi Ryoyu
-OL,12,G 5 Hoerl Jan
-OL,13,G 6 Tschofenig Danie
-OL,14,G 7 Prevc Domen
-OL,15,G 8 Tomasiak Kacper
-OL,16,G 9 Ortner Maximian
-OL,17,G10 Zimmermann Raffa
-OL,18,G11 Lanisek Anze
-OL,19,G12 Deschwanden Greg
-OL,20,G13 Sundal Eriksen K
-OL,21,G14 Raimund Philipp
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/14
+OL,1,D]G         SUPERTRIPLA 2         G 1/9
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -51,11 +25,11 @@ OL,20,G13 Anttola Niko
 OL,21,G14 Poromaa William
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47703
-SC,0003
+PN,47702
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/14
+OL,1,D]G         SUPERTRIPLA 3         G 2/9
 OL,2,K
 OL,3,BMAmpumahiihto, World Team Challenge - S
 OL,5,K
@@ -77,11 +51,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ke 30.12. klo 19.15.
-PN,47704
-SC,0004
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 4/14
+OL,1,D]G         SUPERTRIPLA 4         G 3/9
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -103,37 +77,11 @@ OL,20,G13 Weng Tiril Udnes
 OL,21,G14 Groetting Karoli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47705
-SC,0005
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 6         G 5/14
-OL,2,K
-OL,3,BM    M{kihyppy, miehet - Oberstdorf
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Lindvik Marius   15 Zimmermann Raffa
-OL,9,G 2 Tomasiak Kacper  16 Muu voittaja
-OL,10,G 3 Nikaido Ren
-OL,11,G 4 Ortner Maximilia
-OL,12,G 5 Tschofenig Danie
-OL,13,G 6 Zajc Timi
-OL,14,G 7 Kobayashi Ryoyu
-OL,15,G 8 Nakamura Naoki
-OL,16,G 9 Deschwanden Greg
-OL,17,G10 Sundal Eriksen K
-OL,18,G11 Embacher Stephan
-OL,19,G12 Geiger Karl
-OL,20,G13 Prevc Domen
-OL,21,G14 Granerud Halvor
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47706
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 6/14
+OL,1,D]G         P[IV[N PARI 1         G 4/9
 OL,2,K
 OL,3,BM         Suomi U20 - USA U20
 OL,5,K
@@ -155,11 +103,11 @@ OL,20,G13 1-3
 OL,21,G14 1-4
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 22.30.
-PN,47707
-SC,0007
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 7/14
+OL,1,D]G         P[IV[N PARI 1         G 5/9
 OL,2,K
 OL,3,BM         Suomi U20 - USA U20
 OL,5,K
@@ -181,89 +129,11 @@ OL,20,G13 Lasse Boelius
 OL,21,G14 Veeti Ruotsalain
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 22.30.
-PN,47708
-SC,0008
+PN,47706
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 8/14
-OL,2,K
-OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
-OL,5,K
-OL,6,Bkilpailu 1: Miesten m{kiviikon voittaja
-OL,7,K
-OL,8,G 1 Lindvik Marius
-OL,9,G 2 Embacher Stephan
-OL,10,G 3 Nikaido Ren
-OL,11,G 4 Ortner Maximilian
-OL,12,G 5 Kobayashi Ryoyu
-OL,13,G 6 Hoerl Jan
-OL,14,G 7 Tschofenig Daniel
-OL,15,G 8 Prevc Domen
-OL,16,G 9 Tomasiak Kacper
-OL,17,G10 Lanisek Anze
-OL,18,G11 Descwanden Gregor
-OL,19,G12 Muu voittaja
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47709
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 9/14
-OL,2,K
-OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
-OL,5,K
-OL,6,Bkilpailu 2: Miesten Tour de Ski voittaj
-OL,7,K
-OL,8,G 1 Klaebo Johannes
-OL,9,G 2 Heggen Lars
-OL,10,G 3 Amundsen Harald
-OL,11,G 4CPOISSA
-OL,12,G 5 Ree Andreas
-OL,13,G 6 Schumacher Gus
-OL,14,G 7 Iversen Emil
-OL,15,G 8 Stenshagen Mattis
-OL,16,G 9 Barp Elia
-OL,17,G10 Schely Theo
-OL,18,G11 Korostelev Savelii
-OL,19,G12 Muu voittaja
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47710
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G10/14
-OL,2,K
-OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
-OL,5,K
-OL,6,Bkilpailu 3: Naisten Tour de Ski voittaj
-OL,7,K
-OL,8,G 1 Svahn Linn
-OL,9,G 2 Karlsson Frida
-OL,10,G 3 Weng Heidi
-OL,11,G 4 Carl Victoria
-OL,12,G 5 Ilar Moa
-OL,13,G 6 Andersson Ebba
-OL,14,G 7 Fosnaes Kristin
-OL,15,G 8CPOISSA
-OL,16,G 9 Terenteva Natalia
-OL,17,G10 Joensuu Jasmi
-OL,18,G11 Hoffmann Helen
-OL,19,G12 Muu voittaja
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy ti 29.12. klo 17.30.
-PN,47711
-SC,0011
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G11/14
+OL,1,D]G         P[IV[N TRIO 2         G 6/9
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -285,11 +155,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 18.30.
-PN,47712
-SC,0012
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G12/14
+OL,1,D]G         P[IV[N TRIO 3         G 7/9
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -311,11 +181,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ke 30.12. klo 04.00.
-PN,47713
-SC,0013
+PN,47708
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G13/14
+OL,1,D]G         P[IV[N TRIO 4         G 8/9
 OL,2,K
 OL,3,BM         Puoliaika/lopputulos
 OL,5,K
@@ -337,11 +207,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy ti 29.12. klo 21.30.
-PN,47714
-SC,0014
+PN,47709
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G14/14
+OL,1,D]G         P[IV[N TRIO 6         G 9/9
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

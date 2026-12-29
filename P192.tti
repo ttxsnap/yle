@@ -1,23 +1,24 @@
 DE,Yle TV1 HD
-PN,19200
-SC,0000
+PN,19201
+SC,0001
 PS,8140
-OL,1,D]GYLE NEWS             MONDAY      1/1
+CT,8,T
+OL,1,D]GYLE NEWS             TUESDAY   G 1/2
 OL,2,K
-OL,3,BMPs demand better briefing after
-OL,4,BRussian missile shot down over Finland
-OL,5,GParliament's defence, foreign affairs
-OL,6,Gand administrative committees held a
-OL,7,Gmeeting on Monday.
-OL,8,K
-OL,9,BSurvey: Three-quarters of Finnish
-OL,10,Bretirees reject any pension cut plans
-OL,11,GThe findings come as policy makers want
-OL,12,Gto reduce public spending, with
-OL,13,Gpensions accounting for the largest
-OL,14,Gsingle category of expenditure in
-OL,15,GFinland's public finances.
-OL,16,K
+OL,3,BSurvey: Nearly half of Finnish voters
+OL,4,Bwant SDP in next government
+OL,5,GTwenty-seven percent of respondents
+OL,6,Gwant the National Coalitison Party
+OL,7,G(NCP) to be in the next government, and
+OL,8,Gtwenty-three percent favour the Finns
+OL,9,GParty.
+OL,10,K
+OL,11,BPrepare for a wet New Year, forecasters
+OL,12,Bsay
+OL,13,GRain is expected across large parts of
+OL,14,GFinland throughout the week, while
+OL,15,Gparts of central Finland and Finnish
+OL,16,GLapland are forecast to see snowfall.
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +26,30 @@ OL,20,K
 OL,21,K
 OL,22,Qppppppppppppppppppppppppppppppppppppppp
 OL,23,D]G           yle.fi/news
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,19202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GYLE NEWS             TUESDAY   G 2/2
+OL,2,K
+OL,3,BPutin tells Stubb missile entered
+OL,4,BFinland due to technical fault
+OL,5,GFinnish President Alexander Stubb spoke
+OL,6,Gby phone with Russian President
+OL,7,GVladimir Putin on Monday.
+OL,8,K
+OL,9,BRussia labels Finnish-Russian Society
+OL,10,Ban 'undesirable organisation'
+OL,11,GThe society says it intends to continue
+OL,12,Goperating despite the designation, but
+OL,13,Gwarns that members with ties to Russia
+OL,14,Gcould face additional risks.
+OL,15,K
+OL,16,BMPs demand better briefing after
+OL,17,BRussian missile shot down over Finland
+OL,18,GParliament's defence, foreign affairs
+OL,19,Gand administrative committees held a
+OL,20,Gmeeting on Monday.
+OL,21,K
+OL,22,Qppppppppppppppppppppppppppppppppppppppp
+OL,23,D]G           yle.fi/news

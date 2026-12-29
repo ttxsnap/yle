@@ -3,7 +3,7 @@ PN,41501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 1/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 1/17
 OL,2,K
 OL,3,CTie 1 v{lill{ Helsinki - Turku, Lohja.
 OL,4,CTarkempi paikka: V{lill{ Lehmihaan
@@ -30,7 +30,7 @@ PN,41502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 2/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 2/17
 OL,2,K
 OL,3,CTie 1, eli Turunv{yl{, Helsinki.
 OL,4,CTarkempi paikka: Paikasta Vermonsolmu
@@ -57,7 +57,7 @@ PN,41503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 3/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 3/17
 OL,2,K
 OL,3,CTie 3 v{lill{ Tampere - Vaasa, Kurikka.
 OL,4,CTarkempi paikka: Paikasta Jokipii 2,0
@@ -84,7 +84,7 @@ PN,41504
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 4/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 4/17
 OL,2,K
 OL,3,CTie 4, eli Lahden ohitustie.
 OL,4,CTarkempi paikka: Paikasta Renkom{en
@@ -112,7 +112,7 @@ PN,41505
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 5/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 5/17
 OL,2,K
 OL,3,CTie 4 v{lill{ Lahti - Jyv{skyl{,
 OL,4,CToivakka.
@@ -140,7 +140,7 @@ PN,41506
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 6/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 6/17
 OL,2,K
 OL,3,CTie 4, eli Sodankyl{ntie, Rovaniemi.
 OL,4,CTarkempi paikka: Paikasta Tiainen 300
@@ -167,7 +167,7 @@ PN,41507
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 7/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 7/17
 OL,2,K
 OL,3,CTie 4, eli Rovaniementie, Sodankyl{.
 OL,4,CTarkempi paikka: Paikasta Torvinen 4,0
@@ -195,7 +195,7 @@ PN,41508
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 8/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 8/17
 OL,2,K
 OL,3,CTie 4, eli Rovaniementie, Sodankyl{.
 OL,4,CTarkempi paikka: Paikasta Vuoj{rvi 11,8
@@ -223,7 +223,7 @@ PN,41509
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 9/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G 9/17
 OL,2,K
 OL,3,CTie 4 v{lill{ Helsinki - Lahti,
 OL,4,CHelsinki.
@@ -251,7 +251,7 @@ PN,41510
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G10/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G10/17
 OL,2,K
 OL,3,CTie 4, eli Ouluntie, [{nekoski.
 OL,4,CTarkempi paikka: Paikasta Karvalahti
@@ -278,7 +278,7 @@ PN,41511
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G11/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G11/17
 OL,2,K
 OL,3,CTie 4, eli Ivalontie, Sodankyl{.
 OL,4,CTarkempi paikka: Paikasta Peurasuvanto
@@ -305,7 +305,7 @@ PN,41512
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G12/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G12/17
 OL,2,K
 OL,3,CTie 5 v{lill{ Mikkeli - Kuopio,
 OL,4,CLepp{virta.
@@ -332,7 +332,7 @@ PN,41513
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G13/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G13/17
 OL,2,K
 OL,3,CTie 5 v{lill{ Kuopio - Iisalmi, Kuopio.
 OL,4,CTarkempi paikka: Paikasta Kallan sillat
@@ -360,7 +360,7 @@ PN,41514
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G14/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G14/17
 OL,2,K
 OL,3,CTie 6 v{lill{ Lappeenranta - Joensuu,
 OL,4,CParikkala.
@@ -387,35 +387,7 @@ PN,41515
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G15/18
-OL,2,K
-OL,3,CTie 7, eli Porvoonv{yl{.
-OL,4,CTarkempi paikka: V{lill{ Koskenkyl{n
-OL,5,Cliittym{, Loviisa - Ilola, Porvoo.
-OL,6,CHaittaa molempiin ajosuuntiin.G
-OL,7,K
-OL,8,GKunnossapito- ja hoitoty|
-OL,9,K
-OL,10,GNopeusrajoitus: 80 km/h
-OL,11,K
-OL,12,GAjankohta: 29.12.2026 08:00 -
-OL,13,G29.12.2026 14:00.
-OL,14,GFintraffic Tieliikennekeskus
-OL,15,GPuh: 02002100
-OL,16,GS{hk|posti:
-OL,17,Gtampere.liikennekeskus*fintraffic.fi
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ydKWP`
-PN,41516
-SC,0016
-PS,8140
-CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G16/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G15/17
 OL,2,K
 OL,3,CTie 7, eli Porvoonv{yl{, Vantaa.
 OL,4,CTarkempi paikka: Paikasta Jakom{en
@@ -438,11 +410,11 @@ OL,20,K
 OL,21,GFintraffic Tieliikennekeskus
 OL,22,GPuh: 02002100
 OL,23,GS{hk|posti:
-PN,41517
-SC,0017
+PN,41516
+SC,0016
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G17/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G16/17
 OL,2,K
 OL,3,CTie 7, eli Porvoonv{yl{, Vantaa.
 OL,4,CTarkempi paikka: Paikasta Jakom{en
@@ -465,11 +437,11 @@ OL,20,G800 m
 OL,21,K
 OL,22,GAjankohta: 20.07.2026 - 31.05.2029.
 OL,23,GTy|aika: ma-su 00:00-23:59
-PN,41518
-SC,0018
+PN,41517
+SC,0017
 PS,8140
 CT,8,T
-OL,1,D]G TIETY\T - Valtatiet 1 - 7     G18/18
+OL,1,D]G TIETY\T - Valtatiet 1 - 7     G17/17
 OL,2,K
 OL,3,CTie 7, eli Porvoonv{yl{.
 OL,4,CTarkempi paikka: Paikasta Jakom{en

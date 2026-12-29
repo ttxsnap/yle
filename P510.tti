@@ -5,21 +5,21 @@ PS,8140
 CT,8,T
 OL,1,D]GPirkanmaa           TIISTAI    G 1/5
 OL,2,K
-OL,3,BTampereen ratikkaliikenne on poikki
-OL,4,BHallilan ja Hervantaj{rven v{lill{
-OL,5,GPirkanmaan pelastuslaitos sai
-OL,6,Gliikenneonnettomuusteht{v{n Hervannan
-OL,7,GInsin||rinkadulle noin kello puoli
-OL,8,Gkahdentoista aikaan.
-OL,9,FTiedotteen mukaan ajoneuvon nostopuomi
-OL,10,Fosunut raitiovaunun ajojohtoihin, jonka
-OL,11,Fseurauksena johdot ovat tippuneet
-OL,12,Fmaahan.
-OL,13,GPelastuslaitos on erist{nyt alueen.
-OL,14,FRatikan palvelu on keskeytetty v{lill{
-OL,15,FHallila-Hervantaj{rvi.
-OL,16,GUutinen p{ivittyy.
-OL,17,K
+OL,3,BTAYSin Acutassa on pahat ruuhkat
+OL,4,GInfluenssa ja korona ovat reippaassa
+OL,5,Gnousussa Pirkanmaalla. Tavallisen
+OL,6,Gflunssan voi sairastaa kotona.
+OL,7,FTampereen yliopistollisen sairaalan
+OL,8,FTAYSin p{ivystys Acuta on ruuhkautunut.
+OL,9,GRuuhkan taustalla on kaksi tekij{{,
+OL,10,Gvastaava johtajaylil{{k{ri Sirpa
+OL,11,GRainesalo kertoo.
+OL,12,FEnsimm{inen on infektiokausi, joka on
+OL,13,Falkanut ja on voimakkaassa kasvussa.
+OL,14,FInfluenssaa ja koronaa esiintyy t{ll{
+OL,15,Fhetkell{ runsaasti.
+OL,16,GToinen syy ruuhkaan on puute
+OL,17,Gjatkohoitopaikoista.
 OL,18,K
 OL,19,K
 OL,20,K
@@ -31,6 +31,90 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GPirkanmaa           TIISTAI    G 2/5
+OL,2,K
+OL,3,B"Hankalinta on pimeys" - virtolaiset
+OL,4,Btestasivat 72 tuntia ilman s{hk|{ ja
+OL,5,Bvett{
+OL,6,GKoteihin jaetaan tammikuussa oppaat
+OL,7,Gkotivarasta ja kriisitilanteisiin
+OL,8,Gvarautumisesta. Virroilla kokeiltiin jo
+OL,9,Getuk{teen, milt{ arki ilman s{hk|{
+OL,10,Gtuntuu.
+OL,11,FJokaisen pit{isi pysty{ selviytym{{n
+OL,12,Fkolme vuorokautta pelk{ll{ kotivaralla.
+OL,13,FSit{ varten jaetaan ensi vuoden alussa
+OL,14,Foppaat suomalaisten koteihin.
+OL,15,GMoni tuntee varautumissuositukset,
+OL,16,Gmutta arjessa niit{ ei ole viel{
+OL,17,Gtestattu.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@kd@AO]VO]XOh
+PN,51003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,2,K
+OL,3,BSeksitautien et{testaus p{{ttyy
+OL,4,BPirkanmaalla - my|s YTHS on luopunut
+OL,5,Btesteist{
+OL,6,GAiemmin klamydian ja tippurin et{testin
+OL,7,Gon voinut tilata kotiin ilman hoidon
+OL,8,Gtarpeen arviointia.
+OL,9,FKlamydian ja tippurin et{testaus
+OL,10,Fp{{ttyy Tampereella ja Orivedell{
+OL,11,Fvuoden lopussa.
+OL,12,GPirkanmaan hyvinvointialue haluaa t{ll{
+OL,13,Gyhten{ist{{ seksitautitestiin
+OL,14,Ghakeutumista.
+OL,15,FJatkossa seksitautitestiin hakeudutaan
+OL,16,Fkoko Pirkanmaalla samalla tavalla, eli
+OL,17,Fottamalla yhteytt{ ensin
+OL,18,Fterveydenhuoltoon. Ammattilainen arvioi
+OL,19,Fhoidon tarpeen ja ohjaa tarvittaviin
+OL,20,Ftutkimuksiin ja hoitoon.
+OL,21,GMuutoksella halutaan varmistaa, ett{
+OL,22,Gasiakas saa tilanteeseensa sopivaa
+OL,23,Ghoitoa eik{ hoidon aloitus viiv{sty.
+OL,26,@lDGNOh
+PN,51004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 4/5
+OL,2,K
+OL,3,BTampereen raitioliikenteess{ iso h{iri|
+OL,4,B- liikenn|inti Hakamets{n ja
+OL,5,BHervantaj{rven v{lill{ poikki jopa
+OL,6,Bvuorokauden
+OL,7,GRatikkalinja 3 liikenn|i Sorin aukiolta
+OL,8,GHakamets{n pys{kille. T{llaisia
+OL,9,Gonnettomuuksia tapahtuu noin kerran
+OL,10,Gvuodessa.
+OL,11,FTampereen ratikkaliikenne on
+OL,12,Ftoistaiseksi poikki Hakamets{n ja
+OL,13,FHervantaj{rven v{lill{.
+OL,14,GPirkanmaan pelastuslaitos sai
+OL,15,Gliikenneonnettomuusteht{v{n Hervannan
+OL,16,GInsin||rinkadulle tiistaina noin puoli
+OL,17,Gkahdeltatoista.
+OL,18,FPelastuslaitoksen mukaan kuorma-auton
+OL,19,Fkappaletavaranosturi osui raitiovaunun
+OL,20,Fajojohtimiin, mink{ seurauksena johdot
+OL,21,Ftippuivat maahan noin sadan metrin
+OL,22,Fmatkalta.
+OL,23,K
+OL,26,@ld@AOh
+PN,51005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 5/5
 OL,2,K
 OL,3,BTampereen sarjavalittaja ei luovuta:
 OL,4,Bjumiutti 26 miljoonan kaupat
@@ -53,85 +137,3 @@ OL,20,Ftieto- ja selvityspyynt|j{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 3/5
-OL,2,K
-OL,3,BPuoli miljoonaa k{vij{{ sai herra
-OL,4,BHakkaraisen nousemaan tervehtim{{n
-OL,5,Bvieraitaan unissaan
-OL,6,GLapset p{{sev{t leikkim{{n ilman
-OL,7,G{lylaitteita Herra Hakkaraisen talossa
-OL,8,GSastamalassa. Reilu puolet k{vij|ist{
-OL,9,Gtulee Pirkanmaan ulkopuolelta.
-OL,10,FPirkanmaalla Sastamalan Vammalassa
-OL,11,Fsijaitsevassa Herra Hakkaraisen talossa
-OL,12,Fvieraili talon historian 500 000:s
-OL,13,Fk{vij{ vuoden viimeisen viikon
-OL,14,Fmaanantaina.
-OL,15,GVierailijoita on laskettu siit{ asti,
-OL,16,Gkun talo avattiin kes{ll{ 2003.
-OL,17,FMarkkinointivastaava Minna Mellaj{rven
-OL,18,Fmukaan rajapyykki{ on odotettu koko
-OL,19,Fvuosi.
-OL,20,G- Onhan t{m{ aikamoinen saavutus
-OL,21,Gmeille.
-OL,22,FRajan ylitti espoolainen perhe. Perheen
-OL,23,F{iti on kotoisin Sastamalasta.
-OL,26,@|d@AOh
-PN,51004
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           MAANANTAI  G 4/5
-OL,2,K
-OL,3,BTampereella on surkea lumitilanne,
-OL,4,Bmutta hiiht{ji{ on ladulla ruuhkaksi
-OL,5,Basti
-OL,6,GTampereen hiihtoseuran puheenjohtaja
-OL,7,Guskoo Kaupin s{il|lumiladun kest{v{n,
-OL,8,Gvaikkei lunta ja pakkasta heti tulisi.
-OL,9,FS{{ ei suosi talviurheilijoita
-OL,10,Fetel{isess{ Suomessa. Vuoden
-OL,11,Fviimeisell{ viikolla s{{ on laajalti
-OL,12,Fpilvist{ ja lauhaa, ja tulevien p{ivien
-OL,13,Fsateiden ennustetaan etel{ss{ tulevan
-OL,14,Fveten{ ja tihkuna.
-OL,15,GIlmatieteen laitoksen mukaan
-OL,16,Gesimerkiksi Tampereella l{mp|tila oli
-OL,17,Gmaanantaina keskip{iv{ll{ 3,4 astetta
-OL,18,Gja lumen syvyys 0 senttimetri{.
-OL,19,FLeuto ja lumeton s{{ ei est{
-OL,20,Fhiiht{mist{. Esimerkiksi Tampereen
-OL,21,FKaupissa hiiht{ji{ oli maanantaina
-OL,22,Fl{hes ruuhkaksi asti.
-OL,23,K
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           MAANANTAI  G 5/5
-OL,2,K
-OL,3,BMuumien Amerikan valloitus jatkuu:
-OL,4,BTampere lainaa n{yttely{ Alaskaan
-OL,5,GN{yttely on n{hty aiemmin New Yorkissa
-OL,6,Gja Seattlessa. Tampere lainaa
-OL,7,Gn{yttelyit{ lis{t{kseen n{kyvyytt{{n
-OL,8,Gmaailman ainoan Muumimuseon
-OL,9,Gkotikaupunkina.
-OL,10,FAlaskan Anchoragessa avautuu
-OL,11,Ftoukokuussa Muumien seikkailuja ja Tove
-OL,12,FJanssonin el{m{{ juhlistava n{yttely.
-OL,13,GTampereella sijaitseva Muumimuseo on
-OL,14,Gtuottanut n{yttelyn Moomin Charactersin
-OL,15,Gkanssa.
-OL,16,FPop up -n{yttely perustuu Muumimuseon
-OL,17,Fkokoelmiin, mutta se ei sis{ll{ Tove
-OL,18,FJanssonin alkuper{isi{ teoksia.
-OL,19,FAnchorage-museo maksaa n{yttelyst{
-OL,20,Flainausmaksua.
-OL,21,GN{yttely on ollut aiemmin esill{ New
-OL,22,GYorkin Brooklyniss{ muumien 80-
-OL,23,Gvuotisjuhlavuonna 2025.

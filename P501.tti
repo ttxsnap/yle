@@ -3,7 +3,34 @@ PN,50101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       MAANANTAI  G 1/5
+OL,1,D]GEtel{-Karjala       TIISTAI    G 1/5
+OL,2,K
+OL,3,BSuomi tapasi Ven{j{n Nuijamaalla
+OL,4,GVen{l{iset pahoittelivat tapahtunutta,
+OL,5,GRajavartiolaitos kertoo.
+OL,6,FSuomen Rajavartiolaitoksen ja Ven{j{n
+OL,7,Frajavartiopalvelun edustajat tapasivat
+OL,8,Ft{n{{n tiistaina Nuijamaalla, kertoo
+OL,9,FRajavartiolaitos.
+OL,10,GTapaamisen syyn{ oli jouluaaton aattona
+OL,11,GPohjois-Pohjanmaan Pyh{j{rvelle
+OL,12,Gp{{tynyt ven{l{inen risteilyohjus.
+OL,13,FKaakkois-Suomen ja Viipurin alueen
+OL,14,Frajavaltuutetut totesivat yhteisesti
+OL,15,Ftapahtuneen olleen
+OL,16,Frajaj{rjestyssopimuksen vastainen ilma-
+OL,17,Faluksen laiton valtakunnan rajan ylitys
+OL,18,FVen{j{lt{ Suomeen.
+OL,19,GVen{l{iset my|nsiv{t, ett{ kyseess{ oli
+OL,20,Gven{l{inen H-101-risteilyohjus ja
+OL,21,Gpahoittelivat tapahtunutta,
+OL,22,Gtiedotteessa kerrotaan.
+OL,23,K
+PN,50102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Karjala       MAANANTAI  G 2/5
 OL,2,K
 OL,3,BRuokavirasto pienent{{ mets{stetyist{
 OL,4,Bvillisioista maksettavia palkkioita -
@@ -27,11 +54,11 @@ OL,21,FT{ll{ hetkell{ Ruokavirasto maksaa
 OL,22,Fmets{stetyst{ villisiasta otetusta
 OL,23,Fn{ytteest{ 500 euroa.
 OL,26,@ldReOh
-PN,50102
-SC,0002
+PN,50103
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       MAANANTAI  G 2/5
+OL,1,D]GEtel{-Karjala       MAANANTAI  G 3/5
 OL,2,K
 OL,3,BSaimaanharjun koulun v{ist|tilat
 OL,4,Bviiv{styv{t - 130 oppilasta muuttaa
@@ -55,26 +82,26 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldFMOh
-PN,50103
-SC,0003
+PN,50104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       MAANANTAI  G 3/5
+OL,1,D]GEtel{-Karjala       MAANANTAI  G 4/5
 OL,2,K
 OL,3,BTietomurto ohjelmistoyritykseen koskee
-OL,4,Bmy|s hyvinvointialueen, Lappeenrannan
-OL,5,Bja Imatran laskutustietoja
-OL,6,GEtel{-Karjalan hyvinvointialue ja
-OL,7,GImatran kaupunki jatkavat tapauksen
-OL,8,Gselvitt{mist{.
-OL,9,FEtel{-Karjalan hyvinvointialueen sek{
-OL,10,FLappeenrannan ja Imatran kaupunkien
-OL,11,Ftietoja on vuotanut suomalaiseen
-OL,12,FBasware-ohjelmistoyritykseen
-OL,13,Fkohdistuneen tietomurron takia.
-OL,14,GEtel{-Karjalan hyvinvointialue sek{
-OL,15,GLappeenrannan ja Imatran kaupungit
-OL,16,Garvioivat, ett{ niiden osalta
+OL,4,Bmy|s hyvinvointialueen,
+OL,5,BLappeenrannan,Imatran ja Savitaipaleen
+OL,6,Blaskutustietoja
+OL,7,GEtel{-Karjalan hyvinvointialue ja
+OL,8,GImatran kaupunki jatkavat tapauksen
+OL,9,Gselvitt{mist{.
+OL,10,FEtel{-Karjalan hyvinvointialueen sek{
+OL,11,FLappeenrannan, Imatran ja Savitaipaleen
+OL,12,Ftietoja on vuotanut suomalaiseen
+OL,13,FBasware-ohjelmistoyritykseen
+OL,14,Fkohdistuneen tietomurron takia.
+OL,15,GEtel{-Karjalan hyvinvointialue sek{
+OL,16,Gkaupungit arvioivat, ett{ niiden osalta
 OL,17,Gtietomurto koskee laskutus- ja
 OL,18,Gtoimittajatietoja. Esimerkiksi
 OL,19,Ghyvinvointialueen potilastietoja ei ole
@@ -82,11 +109,11 @@ OL,20,Gn{ill{ n{kymin vuotanut.
 OL,21,FLappeenrannan kaupungin tietojen mukaan
 OL,22,Ftietomurto ei ole kohdistunut
 OL,23,Fhenkil|tietoihin.
-PN,50104
-SC,0004
+PN,50105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BSaiPan kannattajayhdistys boikotoi
 OL,4,Buutta j{{kiekkosarjaa suunnittelevien
@@ -109,30 +136,3 @@ OL,20,Gse ole p{{tt{nyt uuteen sarjaan
 OL,21,Gosallistumisesta.
 OL,22,K
 OL,23,K
-PN,50105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Karjala       KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BRautj{rvelle voi nousta kunnan
-OL,4,Bensimm{inen datakeskus
-OL,5,G3FlashFinlandia kiinnostaa hy|dynt{{
-OL,6,Gdatakeskuksissa aurinkovoimaloiden
-OL,7,Gtuottamaa s{hk|{. Yhti|ll{ on
-OL,8,Gsuunnitteilla datakeskus
-OL,9,Gaurinkovoimalan viereen my|s
-OL,10,GLappeenrannassa.
-OL,11,F3Flash Finland -yhti| suunnittelee
-OL,12,Fdatakeskusta Rautj{rvelle.
-OL,13,GYhti| aloitti kev{{ll{ 2023
-OL,14,Gaurinkovoimalahankeen suunnittelun
-OL,15,GRautj{rvell{. Sen noin 150 hehtaarin
-OL,16,Galue rajoittuu Tulisuohon,
-OL,17,GM{kr{kivensuohon ja Sorronsuohon.
-OL,18,GDatakeskus sijoittuisi t{m{n alueen
-OL,19,Gsis{lle.
-OL,20,FDatakeskuksen koko olisi noin 50
-OL,21,Fhehtaaria. Sen maa-alueista on
-OL,22,Fallekirjoitettu kiinteist|kaupan
-OL,23,Fesisopimus maanomistajien kanssa.
