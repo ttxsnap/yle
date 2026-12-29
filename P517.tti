@@ -3,7 +3,34 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 1/5
+OL,1,D]GSatakunta           TIISTAI    G 1/5
+OL,2,K
+OL,3,BPotkurilaitteita valmistava raumalainen
+OL,4,BSteerprop teki kaupat Puolaan
+OL,5,GPotkurilaitteet tulevat
+OL,6,Gmeripelastustoimintaan tarkoitetettuun
+OL,7,Galukseen.
+OL,8,FRaumalainen Steerprop-yhti| toimittaa
+OL,9,Fpotkurilaitej{rjestelm{n Puolaan.
+OL,10,GKyse on Puolan
+OL,11,Gmeripelastusviranomaiselle
+OL,12,Grakennettavasta pelastusaluksesta,
+OL,13,Gjonka potkurilaitteet Steerprop
+OL,14,Gtoimittaa ensi vuoden lopulla. Aluksen
+OL,15,Gon tarkoitus valmistua vuonna 2029.
+OL,16,FSteerprop on aiemminkin tehnyt
+OL,17,Fyhteisty|t{ meripelastusaluksen
+OL,18,Frakentavan puolalaisen Remontowa-
+OL,19,Ftelakan kanssa. Raumalaisyhti| on
+OL,20,Ftoimittanut potkurilaitteita
+OL,21,Fvastaavanlaisiin, j{{olosuhteisiin
+OL,22,Fsuunniteltuihin aluksiin.
+OL,23,K
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           MAANANTAI  G 2/5
 OL,2,K
 OL,3,BEurajoen satamaan miljoonainvestointi -
 OL,4,Bsatamaoperaattori uskoo merkitt{v{{n
@@ -27,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdSgOh
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 2/5
+OL,1,D]GSatakunta           MAANANTAI  G 3/5
 OL,2,K
 OL,3,BEurajoen tulipalossa yksi kuolonuhri -
 OL,4,Bpoliisi tutkii syttymissyyt{
@@ -55,11 +82,11 @@ OL,21,Gasukas. Vainajan henkil|llisyys
 OL,22,Gvarmistuu my|hemmin.
 OL,23,K
 OL,26,@kDSfOh
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 3/5
+OL,1,D]GSatakunta           MAANANTAI  G 4/5
 OL,2,K
 OL,3,BTapon yrityksest{ Raumalla tuomittu
 OL,4,Balaik{inen ei saanut valituslupaa
@@ -82,11 +109,11 @@ OL,20,Flaittomasta uhkauksesta, joiden uhrina
 OL,21,Foli paikalla ollut nainen.
 OL,22,K
 OL,23,K
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 4/5
+OL,1,D]GSatakunta           MAANANTAI  G 5/5
 OL,2,K
 OL,3,BEurajoella paloi asuinrakennus
 OL,4,GPelastuslaitoksen p{{stess{ kohteeseen
@@ -109,31 +136,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 5/5
-OL,2,K
-OL,3,BVilla Maireassa k{vi enn{tysm{{r{
-OL,4,Bvierailijoita - Unescon
-OL,5,Bmaailmanperint|listalle p{{sy innosti
-OL,6,Bihmisi{
-OL,7,GPorin Noormarkussa olevassa
-OL,8,Garkkitehtuurikohteessa vieraili t{n{
-OL,9,Gvuonna noin 8 000 k{vij{{.
-OL,10,FAlvar ja Aino Aallon suunnittelema
-OL,11,FVilla Mairea Porin Noormarkussa teki
-OL,12,Fkuluvana vuonna 2000-luvun
-OL,13,Fk{vij{enn{tyksens{.
-OL,14,GArkkitehtuurikohteessa vieraili t{n{
-OL,15,Gvuonna noin 8 000 k{vij{{. Tavallisena
-OL,16,Gvuonna vierailijoita on ollut
-OL,17,G4 000-5 000, mutta jo toive Unesco-
-OL,18,Glistalle p{{syst{ lis{si ihmisten
-OL,19,Gkiinnostusta.
-OL,20,FVilla Mairea valittiin muiden Aalto
-OL,21,FWorks -kohteiden kanssa Unescon
-OL,22,Fmaailmanperint|kohteeksi viime
-OL,23,Fhein{kuussa.
-OL,26,@ldGOOhyDCFOh

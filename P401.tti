@@ -5,23 +5,23 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GIlmatieteen laitos 29.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GMaassamme vallitsee lauha etel{inen
 OL,7,Gilmavirtaus, ja paikoin sataa vett{,
 OL,8,Glunta tai tihkua.
 OL,9,K
-OL,10,GOdotettavissa huomisaamuun asti:
-OL,11,K
-OL,12,FMaan etel{osassa:GPilvist{ ja ajoittain
-OL,13,Gvesi-, r{nt{- tai tihkusadetta. Y|ll{
-OL,14,Glounaasta alkaen poutaa ja paikoin
-OL,15,Gselke{mp{{. L{mp|tila on 0...+4
-OL,16,Gastetta, y|st{ alkaen -2...+2 astetta.
-OL,17,GHeikkoa tai kohtalaista etel{n ja
-OL,18,Gkaakon v{list{ tuulta, iltap{iv{st{
-OL,19,Galkaen etel{n ja l{nnen v{list{ tuulta.
+OL,10,GOdotettavissa huomiseen iltap{iv{{n
+OL,11,Gasti:
+OL,12,K
+OL,13,FMaan etel{osassa:GPilvist{ ja ajoittain
+OL,14,Gvesi-, r{nt{- tai tihkusadetta. Y|ll{
+OL,15,Glounaasta alkaen poutaa ja paikoin
+OL,16,Gtilap{isesti selke{mp{{. L{mp|tila on
+OL,17,G0...+4 astetta, y|st{ alkaen -2...+2
+OL,18,Gastetta. Heikkoa tai kohtalaista etel{n
+OL,19,Gja l{nnen v{list{ tuulta.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GIlmatieteen laitos 29.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FMaan keskiosassa sek{ Pohjois-
@@ -42,13 +42,13 @@ OL,9,Gl{nsirannikon l{heisyydess{ my|s
 OL,10,Gpaikoin vesisadetta. L{mp|tila on
 OL,11,Genimm{kseen -1...+2 astetta. Heikkoa
 OL,12,Gtai kohtalaista etel{n ja id{n v{list{
-OL,13,Gtuulta.
+OL,13,Gtuulta. Y|ll{ tuuli heikkenee.
 OL,14,K
 OL,15,FLapissa:GEnimm{kseen pilvist{ ja
 OL,16,Gpaikoin heikkoa lumisadetta. L{mp|tila
-OL,17,Gon enimm{kseen +1...-8 astetta.
+OL,17,Gon enimm{kseen 0...-8 astetta.
 OL,18,GKohtalaista tai navakkaa etel{n ja
-OL,19,Glounaan v{list{ tuulta, illalla tuuli
+OL,19,Glounaan v{list{ tuulta. Illalla tuuli
 OL,20,Gheikkenee.
 OL,21,K
 OL,22,K
@@ -59,16 +59,16 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GIlmatieteen laitos 29.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CLiikennes{{ p{{teill{ l{hivuorokauden
-OL,7,Caikana:GAjokeli on huono Pirkanmaan,
-OL,8,GKeski-Suomen, Pohjois-Savon, Pohjois-
-OL,9,GKarjalan, Etel{-Pohjanmaan, Keski-
-OL,10,GPohjanmaan, Pohjois-Pohjanmaan ja
-OL,11,GKainuun maakunnissa sek{ Etel{-Lapissa
-OL,12,Glumi- tai r{nt{sateen vuoksi.
+OL,7,Caikana:GAjokeli on huono Keski-Suomen,
+OL,8,GPohjois-Savon, Pohjois-Karjalan, Etel{-
+OL,9,GPohjanmaan, Keski-Pohjanmaan, Pohjois-
+OL,10,GPohjanmaan ja Kainuun maakunnissa lumi-
+OL,11,Gtai r{nt{sateen vuoksi.
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K

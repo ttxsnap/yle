@@ -3,7 +3,34 @@ PN,50601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 1/5
+OL,1,D]GKeski-Suomi         TIISTAI    G 1/5
+OL,2,K
+OL,3,BPikaruokaketju KFC avasi ravintolan
+OL,4,BJyv{skyl{ss{, noin sata ihmist{ jonotti
+OL,5,Bsis{{n
+OL,6,GJyv{skyl{l{inen el{inoikeusryhm{
+OL,7,Gj{rjest{{ mielenosoituksen broilerin
+OL,8,Gtehotuotantoa vastaan ravintolan
+OL,9,Gedustalla.
+OL,10,FPikaruokaketju Kentucky Fried Chicken
+OL,11,Feli KFC avasi t{n{{n 29. joulukuuta
+OL,12,Fravintolan Jyv{skyl{ss{. Ravintola myy
+OL,13,Ffriteerattua kanaa.
+OL,14,GHieman ennen kuin ovet aukesivat,
+OL,15,Gpaikalla oli jonossa noin sata ihmist{.
+OL,16,FKetjulla on ennest{{n 11 ravintolaa
+OL,17,FSuomessa.
+OL,18,GJyv{skyl{ el{inten puolesta -ryhm{
+OL,19,Gj{rjest{{ mielenilmauksen
+OL,20,Gkanaravintolan avajaisten yhteydess{.
+OL,21,GRyhm{ vastustaa broilerin tehotuotantoa
+OL,22,Gja kehottaa v{hent{m{{n broilerinlihan
+OL,23,Gkulutusta.
+PN,50602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Suomi         MAANANTAI  G 2/5
 OL,2,K
 OL,3,BJyv{skyl{n Kukkulan rakentaminen voi
 OL,4,Balkaa valituksesta huolimatta -
@@ -27,11 +54,11 @@ OL,21,Fasemakaavan osittaiseen voimaantuloon.
 OL,22,K
 OL,23,K
 OL,26,@ldO_Oh
-PN,50602
-SC,0002
+PN,50603
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 2/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 3/5
 OL,2,K
 OL,3,BNammo kasvattaa ruudintuotantoaan
 OL,4,BVihtavuoressa
@@ -54,11 +81,11 @@ OL,20,Gtehdasalueelle rakennetaan sek{ uutta
 OL,21,Gtuotantotilaa ett{ laajennetaan
 OL,22,Golemassa olevia rakennuksia.
 OL,23,K
-PN,50603
-SC,0003
+PN,50604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 3/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 4/5
 OL,2,K
 OL,3,BPoliisi k{ytti kohdennettua
 OL,4,Bvaaratiedotetta joulup{iv{n{: puhelimet
@@ -81,11 +108,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50604
-SC,0004
+PN,50605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         MAANANTAI  G 4/5
+OL,1,D]GKeski-Suomi         MAANANTAI  G 5/5
 OL,2,K
 OL,3,BJyv{skyl{ss{ liikuntajohtajan poissaolo
 OL,4,Bjatkuu ainakin helmikuun alkuun saakka
@@ -108,31 +135,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Suomi         PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKinnulassa kiert{v{t t{n{{n
-OL,4,Btunnistamattomat retupukit - onko t{m{
-OL,5,BSuomen erikoisin jouluperinne?
-OL,6,GKinnulassa ihmiset pukeutuvat
-OL,7,Gnaamioihin ja kiert{v{t naapureita
-OL,8,Gretupukkeina joulup{iv{n iltana. Kyse
-OL,9,Gon paikallisesta perinteest{, jossa
-OL,10,Gtalonv{ki yritt{{ tunnistaa
-OL,11,Gnaamioituneet vieraat.
-OL,12,K
-OL,13,FMoni suomalainen noudattaa jouluna
-OL,14,Ftuttuja perinteit{, jotka ovat l{hes
-OL,15,Fsamanlaisia kaikkialla Suomessa.
-OL,16,GKinnulassa pohjoisessa Keski-Suomessa
-OL,17,Gon kuitenkin s{ilynyt t{ysin
-OL,18,Gomaleimainen perinne. Joulup{iv{n
-OL,19,Giltana Kinnulassa kiert{v{t retupukit,
-OL,20,Gjoita kutsutaan my|s resupukeiksi.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDN\Oh

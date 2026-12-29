@@ -3,7 +3,34 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 1/5
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 1/5
+OL,2,K
+OL,3,BMyyj{ pahoinpideltiin kaupassa Raahessa
+OL,4,GPoliisi otti ep{illyn kiinni kaupan
+OL,5,Gpihalta.
+OL,6,FMyyj{ pahoinpideltiin raahelaisessa
+OL,7,Fkaupassa maanantai-iltana.
+OL,8,GPoliisin mukaan kauppaan tullut henkil|
+OL,9,Gk{ytti v{kivaltaa yht{ henkil|kuntaan
+OL,10,Gkuulunutta myyj{{ kohtaan. Myyj{ ei
+OL,11,Gpoliisin tietojen mukaan saanut
+OL,12,Gtapahtumassa vakavia vammoja.
+OL,13,FPoliisi otti pahoinpitelyst{ ep{illyn
+OL,14,Fhenkil|n kiinni kaupan pihalta.
+OL,15,GKiinniotettua ep{ill{{n pahoinpitelyn
+OL,16,Glis{ksi my|s haitanteosta virkamiehelle
+OL,17,Gsek{ virkamiehen v{kivaltaisesta
+OL,18,Gvastustamisesta.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 2/5
 OL,2,K
 OL,3,BPoliisi k{ytti kohdennettua
 OL,4,Bvaaratiedotetta joulup{iv{n{: puhelimet
@@ -26,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 3/5
 OL,2,K
 OL,3,BPutin Stubbille: Ohjus tuli Suomeen
 OL,4,Bteknisen vian vuoksi
@@ -53,11 +80,11 @@ OL,20,FSuomi informoi siit{ liittolaisiaan
 OL,21,Fetuk{teen.
 OL,22,K
 OL,23,K
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 3/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 4/5
 OL,2,K
 OL,3,BVeden pinta nousee poikkeuksellisesti
 OL,4,BEtel{-Pohjanmaan ja Pohjanmaan joissa -
@@ -81,11 +108,11 @@ OL,21,FSippel. Sen j{lkeen vedenpinta k{{ntyy
 OL,22,Flaskuun.
 OL,23,K
 OL,26,@ldSgOh
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
 OL,2,K
 OL,3,BAutto ehdottaa: Puolustusvoimille p{{sy
 OL,4,BFI-Alert-vaaratiedotej{rjestelm{{n
@@ -108,31 +135,3 @@ OL,20,Fulkoasiainvaliokunnan puheenjohtaja
 OL,21,FJohannes Koskinen (sd.) ja
 OL,22,Fhallintovaliokunnan puheenjohtaja Mauri
 OL,23,FPeltokangas (ps.)
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   MAANANTAI  G 5/5
-OL,2,K
-OL,3,BKalajoessa on j{{pato, ja toinen voi
-OL,4,Bmuodostua - Pohjois-Pohjanmaalla jokien
-OL,5,Bpinnat korkealla
-OL,6,GAlavieskassa Ylik{{nn{n kyl{n kohdalla
-OL,7,Gon j{{pato, ja j{{ruuhkaa
-OL,8,GHihnalankosken alueella. Vesi on
-OL,9,Gnoussut l{helle paria kiinteist|{.
-OL,10,FKalajokeen on muodostunut j{{pato
-OL,11,Fmaanantaip{iv{n aikana, Lapin
-OL,12,Felinvoimakeskuksesta kerrotaan.
-OL,13,GJ{{pato on Alavieskassa Yli-K{{nn{n
-OL,14,Gkyl{n kohdalla. Lis{ksi Hihnalankosken
-OL,15,Galueella Alavieskan ja Kalajoen rajalla
-OL,16,Gon niin sanottua j{{ruuhkaa.
-OL,17,GMahdollisuus j{{patojen muodostumiselle
-OL,18,GKalajoella on viel{ olemassa.
-OL,19,FLapin elinvoimakeskuksen tiedotteen
-OL,20,Fmukaan vedenpinta on noussut Kalajoessa
-OL,21,FVantunkosken alueella.
-OL,22,K
-OL,23,K
-OL,26,@ldEKOh

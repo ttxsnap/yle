@@ -3,7 +3,35 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               MAANANTAI  G 1/5
+OL,1,D]GLappi               TIISTAI    G 1/5
+OL,2,K
+OL,3,BLapin liikenneturvallisuus heikkeni
+OL,4,Bselv{sti - vuokra-autoilla liikkuvat
+OL,5,Bturistit osallisena monessa
+OL,6,Bonnettomuudessa
+OL,7,GLiikenneonnettomuudet kasvoivat Lapissa
+OL,8,Gviime vuonna, kun samaan aikaan muualla
+OL,9,GSuomessa onnettomuudet ovat
+OL,10,Gv{hentyneet.
+OL,11,FLiikenneturvan ennakkoarvion mukaan
+OL,12,Fvuonna 2026 liikenneturvallisuudessa
+OL,13,Fotettiin askelia niin eteen- kuin
+OL,14,Ftaaksep{inkin. Valtakunnallisesti
+OL,15,Fsuunta on parempaan p{in ja kuolemaan
+OL,16,Fjohtaneiden onnettomuuksien m{{r{ on
+OL,17,Fpidemm{ll{ aikav{lill{ v{hentynyt.
+OL,18,GLapin osalta tilastot kertovat
+OL,19,Gp{invastaista.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDEJOh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               MAANANTAI  G 2/5
 OL,2,K
 OL,3,BTuristit ovat rauhallisina Lapissa,
 OL,4,Bvaikka Suomeen lensi ohjus kesken
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@mDDHO]gO]yd@AOh
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               MAANANTAI  G 2/5
+OL,1,D]GLappi               MAANANTAI  G 3/5
 OL,2,K
 OL,3,BAutto ehdottaa: Puolustusvoimille p{{sy
 OL,4,BFI-Alert-vaaratiedotej{rjestelm{{n
@@ -54,11 +82,11 @@ OL,20,Fulkoasiainvaliokunnan puheenjohtaja
 OL,21,FJohannes Koskinen (sd.) ja
 OL,22,Fhallintovaliokunnan puheenjohtaja Mauri
 OL,23,FPeltokangas (ps.)
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               MAANANTAI  G 3/5
+OL,1,D]GLappi               MAANANTAI  G 4/5
 OL,2,K
 OL,3,BAutoliikeketju Wetteriss{ kuohuu:
 OL,4,Btoimitusjohtajalle potkut
@@ -81,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 4/5
+OL,1,D]GLappi               SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,BLapin taivaalla k{vi sunnuntaina
 OL,4,Bvilske: laskeutuvia lentoja oli yli
@@ -109,30 +137,3 @@ OL,21,Fsunnuntaina laskeutua 38 lentokonetta.
 OL,22,K
 OL,23,K
 OL,26,@odDIOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               SUNNUNTAI  G 5/5
-OL,2,K
-OL,3,BYksi ihminen kuoli rakennuspalossa
-OL,4,BRovaniemell{ tapaninp{iv{n{
-OL,5,GYksi ihminen kuoli tapaninp{iv{n{
-OL,6,Grintamamiestalon palossa Rovaniemell{,
-OL,7,GLapin poliisilaitos tiedottaa.
-OL,8,FPoliisin mukaan palossa kuoli talon
-OL,9,Fi{k{s asukas. H{n oli talossa yksin.
-OL,10,GPalon syttymissyyst{ ei ole tietoa.
-OL,11,GSammutusty|t ovat yh{ meneill{{n, joten
-OL,12,Gpoliisi ja pelastuslaitos p{{sev{t
-OL,13,Galoittamaan tarkemmat tutkimukset vasta
-OL,14,Gpalopaikan j{{hdytty{. T{ll{ hetkell{
-OL,15,Gpoliisi ei ep{ile rikosta.
-OL,16,FRakennus on tuhoutunut
-OL,17,Fasumiskelvottomaksi. Poliisi tutkii
-OL,18,Fasiaa palonsyyn ja kuolemansyyn
-OL,19,Ftutkintana.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

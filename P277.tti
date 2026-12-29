@@ -10,11 +10,11 @@ OL,5,K
 OL,6, Boston       - Cleveland   B   134-120
 OL,7,B(31-26, 29-30, 35-37, 39-27)
 OL,8,K
-OL,9, Phoenix      - Golden StateF    93-86
-OL,10,F(21-26, 39-21, 31-33, 2-6)
+OL,9, Phoenix      - Golden StateB   110-107
+OL,10,B(21-26, 39-21, 31-33, 19-27)
 OL,11,K
-OL,12, Denver       - Minnesota   F    10-14
-OL,13,F(10-14)
+OL,12, Denver       - Minnesota   B   101-113
+OL,13,B(22-31, 27-37, 24-18, 28-27)
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

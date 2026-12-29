@@ -6,25 +6,25 @@ CT,8,T
 OL,1,D]D                              GG 1/5
 OL,2,D]GYle Radio Suomi   Tiistai 29.12.
 OL,3,T#######################################
-OL,4, 04.02GRadio Suomen Varhaisaamu - Markus
-OL,5,      GTurunen
-OL,6, 05.00GYle Uutiset ja s{{
-OL,7, 05.02GRadio Suomen Varhaisaamu - Markus
-OL,8,      GTurunen
-OL,9, 05.50GMeris{{
-OL,10, 05.53GRadio Suomen Varhaisaamu - Markus
-OL,11,      GTurunen
-OL,12, 06.00GYle Uutiset ja s{{
-OL,13, 06.05GRadio Suomen Aamu - Pirkkalainen
-OL,14,      Gja Yl|nenC>348
-OL,15, 07.00GYle Uutiset ja s{{
-OL,16, 07.05GUrheiluradio
-OL,17, 07.07GRadio Suomen Aamu - Pirkkalainen
-OL,18,      Gja Yl|nenC>348
-OL,19, 07.50GMeris{{
-OL,20, 07.53GRadio Suomen Aamu - Pirkkalainen
-OL,21,      Gja Yl|nen
-OL,22, 08.00GYle Uutiset ja s{{
+OL,4, 10.02GKoko Suomen RadioC>348
+OL,5, 11.00GYle Uutiset
+OL,6, 11.02GKoko Suomen RadioC>348
+OL,7, 12.00GYle Uutiset ja s{{
+OL,8, 12.05GUrheiluradio
+OL,9, 12.07GPaikka auringossa - Jyrki Hakanen
+OL,10, 12.45GMeris{{
+OL,11, 12.55GPaikka auringossa
+OL,12, 13.00GYle Uutiset
+OL,13, 13.02GRadio Suomi l{hell{siC>348
+OL,14, 14.00GYle Uutiset
+OL,15, 14.02GRadio Suomi l{hell{siC>348
+OL,16, 15.00GYle Uutiset
+OL,17, 15.02GRadio Suomi l{hell{siC>348
+OL,18, 16.00GYle Uutiset ja s{{
+OL,19, 16.07GUrheiluradio
+OL,20, 16.09GRadio Suomen Alkuilta - Anna
+OL,21,      GKer{nenC>348
+OL,22, 17.00GYle Uutiset ja s{{
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34202
 SC,0002
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,D]D                              GG 2/5
 OL,2,D]GYle Radio Suomi   Tiistai 29.12.
 OL,3,T#######################################
-OL,4, 08.07GRadio Suomen Aamu - Pirkkalainen
-OL,5,      Gja Yl|nen
-OL,6, 09.00GYle Uutiset
-OL,7, 09.03GUrheiluradio
-OL,8, 09.06GKoko Suomen RadioC>348
-OL,9, 10.00GYle Uutiset
-OL,10, 10.02GKoko Suomen RadioC>348
-OL,11, 11.00GYle Uutiset
-OL,12, 11.02GKoko Suomen RadioC>348
-OL,13, 12.00GYle Uutiset ja s{{
-OL,14, 12.05GUrheiluradio
-OL,15, 12.07GPaikka auringossa - Jyrki Hakanen
-OL,16, 12.45GMeris{{
-OL,17, 12.55GPaikka auringossa
-OL,18, 13.00GYle Uutiset
-OL,19, 13.02GRadio Suomi l{hell{si
-OL,20, 14.00GYle Uutiset
-OL,21, 14.02GRadio Suomi l{hell{si
-OL,22, 15.00GYle Uutiset
+OL,4, 17.05GUrheiluradio
+OL,5, 17.07GRadio Suomen Alkuilta - Anna
+OL,6,      GKer{nenC>348
+OL,7, 17.35GSadan vuoden Meris{{C>348
+OL,8, 17.55GRadio Suomen Ilta
+OL,9, 18.00GYle Uutiset
+OL,10, 18.02GIhmisten iltaC>348
+OL,11, 18.50GMeris{{
+OL,12, 18.55GIhmisten iltaC>348
+OL,13, 19.00GYle Uutiset ja s{{
+OL,14, 19.02GIhmisten iltaC>348
+OL,15, 20.00GYle Uutiset
+OL,16, 20.02GS{{
+OL,17, 20.03GRadio Suomen IltaC>348
+OL,18, 21.00GYle Uutiset
+OL,19, 21.02GUrheiluradio
+OL,20, 21.07GRadio Suomen IltaC>348
+OL,21, 21.50GMeris{{
+OL,22, 21.55GRadio Suomen Ilta
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34203
 SC,0003
@@ -60,52 +60,52 @@ CT,8,T
 OL,1,D]D                              GG 3/5
 OL,2,D]GYle Radio Suomi   Tiistai 29.12.
 OL,3,T#######################################
-OL,4, 15.02GRadio Suomi l{hell{si
-OL,5, 16.00GYle Uutiset ja s{{
-OL,6, 16.07GUrheiluradio
-OL,7, 16.09GRadio Suomen Alkuilta - Anna
-OL,8,      GKer{nenC>348
-OL,9, 17.00GYle Uutiset ja s{{
-OL,10, 17.05GUrheiluradio
-OL,11, 17.07GRadio Suomen Alkuilta - Anna
-OL,12,      GKer{nenC>348
-OL,13, 17.55GRadio Suomen Ilta
-OL,14, 18.00GYle Uutiset
-OL,15, 18.02GIhmisten iltaC>348
-OL,16, 18.50GMeris{{
-OL,17, 18.55GIhmisten iltaC>348
-OL,18, 19.00GYle Uutiset ja s{{
-OL,19, 19.02GIhmisten iltaC>348
-OL,20, 20.00GYle Uutiset
-OL,21, 20.02GS{{
-OL,22, 20.03GRadio Suomen IltaC>348
+OL,4, 22.00GYle Uutiset ja s{{
+OL,5, 22.03GUrheiluradio
+OL,6, 22.05GY|radio - Vellu Salminen
+OL,7, 23.00GYle Uutiset
+OL,8, 23.02GPaikka auringossa - Jyrki Hakanen
+OL,9, 23.40GY|radioC>348
+OL,10,K
+OL,11,     B  Keskiviikko 30.12.B
+OL,12, 00.00GYle Uutiset
+OL,13, 00.02GY|radio - toiveiden y| - Vellu
+OL,14,      GSalminen
+OL,15, 01.00GYle Uutiset ja s{{
+OL,16, 01.02GY|radio - toiveiden y| - Vellu
+OL,17,      GSalminen
+OL,18, 02.00GYle Uutiset
+OL,19, 02.02GY|radio
+OL,20, 02.15GMinna Pyyk|n maailma
+OL,21, 02.40GY|radio
+OL,22, 03.00GYle Uutiset
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34204
 SC,0004
 PS,8140
 CT,8,T
 OL,1,D]D                              GG 4/5
-OL,2,D]GYle Radio Suomi   Tiistai 29.12.
+OL,2,D]GYle Radio Suomi   Keskiviikko 30.12.
 OL,3,T#######################################
-OL,4, 21.00GYle Uutiset
-OL,5, 21.02GUrheiluradio
-OL,6, 21.07GRadio Suomen IltaC>348
-OL,7, 21.50GMeris{{
-OL,8, 21.55GRadio Suomen Ilta
-OL,9, 22.00GYle Uutiset ja s{{
-OL,10, 22.03GUrheiluradio
-OL,11, 22.05GY|radio - Vellu Salminen
-OL,12, 23.00GYle Uutiset
-OL,13, 23.02GPaikka auringossa - Jyrki Hakanen
-OL,14, 23.40GY|radioC>348
-OL,15,K
-OL,16,     B  Keskiviikko 30.12.B
-OL,17, 00.00GYle Uutiset
-OL,18, 00.02GY|radio - toiveiden y| - Vellu
-OL,19,      GSalminen
-OL,20, 01.00GYle Uutiset ja s{{
-OL,21, 01.02GY|radio - toiveiden y| - Vellu
-OL,22,      GSalminen
+OL,4, 03.02GSillanp{{n sunnuntai
+OL,5, 04.00GYle Uutiset ja s{{
+OL,6, 04.02GRadio Suomen Varhaisaamu - Mia
+OL,7,      GSivula
+OL,8, 05.00GYle Uutiset ja s{{
+OL,9, 05.02GRadio Suomen Varhaisaamu - Mia
+OL,10,      GSivula
+OL,11, 05.50GMeris{{
+OL,12, 05.53GRadio Suomen Varhaisaamu - Mia
+OL,13,      GSivula
+OL,14, 06.00GYle Uutiset ja s{{
+OL,15, 06.05GRadio Suomen Aamu - Pirkkalainen
+OL,16,      Gja Yl|nen
+OL,17, 07.00GYle Uutiset ja s{{
+OL,18, 07.05GUrheiluradio
+OL,19, 07.07GRadio Suomen Aamu - Pirkkalainen
+OL,20,      Gja Yl|nen
+OL,21, 07.50GMeris{{
+OL,22,K
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34205
 SC,0005
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]D                              GG 5/5
 OL,2,D]GYle Radio Suomi   Keskiviikko 30.12.
 OL,3,T#######################################
-OL,4, 02.00GYle Uutiset
-OL,5, 02.02GY|radio
-OL,6, 02.15GMinna Pyyk|n maailma
-OL,7, 02.40GY|radio
-OL,8, 03.00GYle Uutiset
-OL,9, 03.02GSillanp{{n sunnuntai
-OL,10, 04.00GYle Uutiset ja s{{
-OL,11, 04.02GRadio Suomen Varhaisaamu - Mia
-OL,12,      GSivula
-OL,13, 05.00GYle Uutiset ja s{{
-OL,14, 05.02GRadio Suomen Varhaisaamu - Mia
-OL,15,      GSivula
-OL,16, 05.50GMeris{{
-OL,17, 05.53GRadio Suomen Varhaisaamu - Mia
-OL,18,      GSivula
-OL,19, 06.00GYle Uutiset ja s{{
-OL,20, 06.05GRadio Suomen Aamu - Pirkkalainen
-OL,21,      Gja Yl|nen
-OL,22, 07.00GYle Uutiset ja s{{
+OL,4, 07.53GRadio Suomen Aamu - Pirkkalainen
+OL,5,      Gja Yl|nen
+OL,6, 08.00GYle Uutiset ja s{{
+OL,7, 08.07GRadio Suomen Aamu - Pirkkalainen
+OL,8,      Gja Yl|nen
+OL,9, 09.00GYle Uutiset
+OL,10, 09.03GUrheiluradio
+OL,11, 09.06GKoko Suomen Radio
+OL,12, 10.00GYle Uutiset
+OL,13, 10.02GKoko Suomen Radio
+OL,14, 11.00GYle Uutiset
+OL,15, 11.02GKoko Suomen Radio
+OL,16, 12.00GYle Uutiset ja s{{
+OL,17, 12.05GUrheiluradio
+OL,18, 12.07GPaikka auringossa - Jyrki Hakanen
+OL,19, 12.45GMeris{{
+OL,20, 12.55GPaikka auringossa
+OL,21, 13.00GYle Uutiset
+OL,22, 13.02GRadio Suomi l{hell{si
 OL,23,G]  GGDLis{tietoja sivuilla 344-348

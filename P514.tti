@@ -3,7 +3,35 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 1/5
+OL,1,D]GPohjois-Savo        TIISTAI    G 1/5
+OL,2,K
+OL,3,BViiden lapsen {iti neuloo pehmeit{
+OL,4,Bpaketteja tuntemattomille
+OL,5,Bkiitollisuudesta: "Olen saanut niin
+OL,6,Bpaljon apua"
+OL,7,GKuopiolainen Katja Lund sairastaa
+OL,8,Ganoreksiaa. H{n on saanut
+OL,9,Gterveydenhuollolta apua vuosikymmenten
+OL,10,Gajan. Nyt h{n neuloo kiitokseksi sukkia
+OL,11,Gtuntemattomille.
+OL,12,FKuopion yliopistollisen sairaalan
+OL,13,Fruokalan p|yd{ll{ odottaa pieni paketti
+OL,14,Fl|yt{j{{.
+OL,15,GSen sis{ll{ on kuviolliset villasukat
+OL,16,Gja kortti. Pian joku istahtaa p|yt{{n -
+OL,17,Gh{n ei viel{ tied{, ett{ saa lahjan.
+OL,18,FPaketin on j{tt{nyt kuopiolainen viiden
+OL,19,Flapsen {iti Katja Lund.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@mdISO]nDFLO]xdSgOh
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        MAANANTAI  G 2/5
 OL,2,K
 OL,3,BMuumeille ja hiiht{jille tulee h{{t|,
 OL,4,Bjos Lepp{virran hiihtoputkeen tulee
@@ -26,11 +54,11 @@ OL,20,FVesileppiksen toimitusjohtajan Esa
 OL,21,FSalmiheimon mukaan muumeja k{y
 OL,22,Fvuosittain katsomassa kolmisenkymment{
 OL,23,Ftuhatta ihmist{.
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        MAANANTAI  G 2/5
+OL,1,D]GPohjois-Savo        MAANANTAI  G 3/5
 OL,2,K
 OL,3,BJo l{hes umpeenkasvanut rantatontti sai
 OL,4,Buuden omistajan Kuopiossa - Kallaveden
@@ -54,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldM[Oh
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        SUNNUNTAI  G 3/5
+OL,1,D]GPohjois-Savo        SUNNUNTAI  G 4/5
 OL,2,K
 OL,3,BOhjus lensi Ven{j{lt{ Suomeen - enemm{n
 OL,4,Btietoa aiemmin, toivoo kaupunginjohtaja
@@ -82,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdO_Ohzd@AOh
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        SUNNUNTAI  G 4/5
+OL,1,D]GPohjois-Savo        SUNNUNTAI  G 5/5
 OL,2,K
 OL,3,B"Min{ unohdan pojat", nuori Jonna
 OL,4,BOjalammi kirjoitti - nyt p{iv{kirjat
@@ -110,31 +138,3 @@ OL,21,FMerkinn{t on tehnyt teologian
 OL,22,Fyliopistonlehtori Jonna Ojalammi 12-13-
 OL,23,Fvuotiaana.
 OL,26,@kd@AO]TO]lDJTOhuDGNO]wDGNO]~DRdOh
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BKuopion kaupungin entisten
-OL,4,Bty|ntekij|iden tietoja vuoti
-OL,5,Balihankkijan j{rjestelm{st{ - mukana
-OL,6,Bmy|s henkil|tunnuksia
-OL,7,GKuopion kaupungin entisten
-OL,8,Gty|ntekij|iden henkil|tiedot ovat
-OL,9,Gtodenn{k|isesti p{{tyneet
-OL,10,Gulkopuolisille. Vuoto tapahtui
-OL,11,Galihankkijan j{rjestelm{ss{.
-OL,12,FKuopion kaupungin entisten
-OL,13,Fty|ntekij|iden henkil|tietoja on
-OL,14,Fvuotanut ulkopuolisille.
-OL,15,GTietoturvaloukkaus havaittiin 13.
-OL,16,Gjoulukuuta. Tietovuoto on tapahtunut
-OL,17,GKuopion kaupungin Istekin alihankkijan
-OL,18,Gj{rjestelm{ss{. Istekki toimii
-OL,19,Gkaupungin ICT-palveluiden
-OL,20,Gsidosyksikk|n{.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@mdN]Oh

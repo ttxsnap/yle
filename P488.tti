@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G10 Slova.U20 - Ruots.U20     2-5  16,54
@@ -30,34 +30,61 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G 9 Minnesota - Vegas         3-3  14,10
-OL,5,K
-OL,6,CMONIVETO
-OL,7,G 1 Saksa U20 - Suomi U20     2-5
-OL,8,G   Sveit.U20 - Norja U20     2-2
-OL,9,G   1. voittoluokka               371,74
-OL,10,K
-OL,11,G 2 GS Warrio - MIN Twolv 105-104
-OL,12,G   LA Lakers - MEM Grizz  110-98
-OL,13,B Ei osumia, jakosumma jaetaan my|hemmin
-OL,14,K
-OL,15,G 3 JYP - HIFK                2-2
-OL,16,G   Lukko - KalPa             2-5
-OL,17,G   SaiPa - Pelicans          2-2
-OL,18,G   KooKoo - K{rp{t           1-1
-OL,19,G   1. voittoluokka           436 006,58
-OL,20,G   2. voittoluokka               485,49
-OL,21,K
+OL,5,G10 Slovaki.U20 - USA U20     3-4  37,17
+OL,6,G11 FC Porto - CD Naciona     3-1   6,51
+OL,7,G12 Kanad.U20 - Latvi.U20     8-1  18,01
+OL,8,G17 Carolina - Tampa Bay      6-2  27,97
+OL,9,G18 Florida - Nashville       2-2  15,38
+OL,10,G19 DET Lions - NY Giants   17-10 181,04
+OL,11,G20 DEN Nugge - MIN Twolv 101-113
+OL,12,BEi osumia, jakosumma jaetaan my|hemmin.
+OL,13,K
+OL,14,CMONIVETO
+OL,15,G 1 Saksa U20 - Suomi U20     2-5
+OL,16,G   Sveit.U20 - Norja U20     2-2
+OL,17,G   1. voittoluokka               371,74
+OL,18,K
+OL,19,G 2 GS Warrio - MIN Twolv 105-104
+OL,20,G   LA Lakers - MEM Grizz  110-98
+OL,21,B Ei osumia, jakosumma jaetaan my|hemmin
 OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
+OL,2,K
+OL,3,CMONIVETO
+OL,4,G 3 JYP - HIFK                2-2
+OL,5,G   Lukko - KalPa             2-5
+OL,6,G   SaiPa - Pelicans          2-2
+OL,7,G   KooKoo - K{rp{t           1-1
+OL,8,G   1. voittoluokka           436 006,58
+OL,9,G   2. voittoluokka               485,49
+OL,10,K
+OL,11,G 4 Maritimo - SC Braga       0-2
+OL,12,G   Gil Vicente - Arouca      1-1
+OL,13,G   FC Porto - CD Naciona     3-1
+OL,14,G   1. voittoluokka               378,85
+OL,15,K
+OL,16,G 5 Carolina - Tampa Bay      6-2
+OL,17,G   Florida - Nashville       2-2
+OL,18,G   1. voittoluokka               532,63
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -71,20 +98,47 @@ OL,11,G   B: 14 Veeti Ruotsalainen
 OL,12,G   Poissa: -
 OL,13,K
 OL,14,CP[IV[N TRIO
-OL,15,G 9 Otteluiden maalim{{r{t
-OL,16,G   A: Latvia U20 - Tshekki U20
-OL,17,G   B: Slovakia U20 - Ruotsi U20
-OL,18,G   C: Sveitsi U20 - Norja U20
-OL,19,G   A: 5 5 maalia                 401.52
-OL,20,G   B: 7 7 maalia
-OL,21,G   C: 4 4 maalia
+OL,15,G 3 Puoliaika/lopputulos
+OL,16,G   A: Maritimo - SC Braga
+OL,17,G   B: Gil Vicente - Arouca
+OL,18,G   C: FC Porto - CD Nacional
+OL,19,G   A: 6 X/2                       48.30
+OL,20,G   B: 5 X/X
+OL,21,G   C: 1 1/1
 OL,22,G   Poissa: -
 OL,23,K
-PN,48804
-SC,0004
+PN,48805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 5 Otteluiden maalim{{r{t
+OL,5,G   A: Minnesota - Vegas
+OL,6,G   B: Slovakia U20 - USA U20
+OL,7,G   C: Kanada U20 - Latvia U20
+OL,8,G   A: 6 6 maalia                 230.71
+OL,9,G   B: 7 7 maalia
+OL,10,G   C: 9 9 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 9 Otteluiden maalim{{r{t
+OL,14,G   A: Latvia U20 - Tshekki U20
+OL,15,G   B: Slovakia U20 - Ruotsi U20
+OL,16,G   C: Sveitsi U20 - Norja U20
+OL,17,G   A: 5 5 maalia                 401.52
+OL,18,G   B: 7 7 maalia
+OL,19,G   C: 4 4 maalia
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 2 Otteluiden maalim{{r{t
@@ -107,11 +161,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
+PN,48807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 5 M{kihyppy, naiset - Oberstdorf

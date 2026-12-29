@@ -3,7 +3,89 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           MAANANTAI  G 1/5
+OL,1,D]GPirkanmaa           TIISTAI    G 1/5
+OL,2,K
+OL,3,BTampereen ratikkaliikenne on poikki
+OL,4,BHallilan ja Hervantaj{rven v{lill{
+OL,5,GPirkanmaan pelastuslaitos sai
+OL,6,Gliikenneonnettomuusteht{v{n Hervannan
+OL,7,GInsin||rinkadulle noin kello puoli
+OL,8,Gkahdentoista aikaan.
+OL,9,FTiedotteen mukaan ajoneuvon nostopuomi
+OL,10,Fosunut raitiovaunun ajojohtoihin, jonka
+OL,11,Fseurauksena johdot ovat tippuneet
+OL,12,Fmaahan.
+OL,13,GPelastuslaitos on erist{nyt alueen.
+OL,14,FRatikan palvelu on keskeytetty v{lill{
+OL,15,FHallila-Hervantaj{rvi.
+OL,16,GUutinen p{ivittyy.
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 2/5
+OL,2,K
+OL,3,BTampereen sarjavalittaja ei luovuta:
+OL,4,Bjumiutti 26 miljoonan kaupat
+OL,5,Bjoulukuussa
+OL,6,GEduskunta valmistelee lakimuutosta
+OL,7,Gsarjavalittajien pys{ytt{miseksi.
+OL,8,GTampereen ja Helsingin mielest{
+OL,9,Gtarvitaan lis{{ keinoja.
+OL,10,FSarjavalittajana tunnettu mies jatkaa
+OL,11,Foikaisuvaatimusten ja
+OL,12,Fkunnallisvalitusten tehtailemista
+OL,13,FTampereella.
+OL,14,GYksist{{n t{n{ vuonna h{n on tehnyt
+OL,15,Gkaupungille 92 oikaisuvaatimusta. Se on
+OL,16,Gper{ti 13 prosenttia kaikista Tampereen
+OL,17,Gkaupungille tehdyist{
+OL,18,Goikaisuvaatimuksista.
+OL,19,FLis{ksi h{n on l{hett{nyt kymmeni{
+OL,20,Ftieto- ja selvityspyynt|j{.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,2,K
+OL,3,BPuoli miljoonaa k{vij{{ sai herra
+OL,4,BHakkaraisen nousemaan tervehtim{{n
+OL,5,Bvieraitaan unissaan
+OL,6,GLapset p{{sev{t leikkim{{n ilman
+OL,7,G{lylaitteita Herra Hakkaraisen talossa
+OL,8,GSastamalassa. Reilu puolet k{vij|ist{
+OL,9,Gtulee Pirkanmaan ulkopuolelta.
+OL,10,FPirkanmaalla Sastamalan Vammalassa
+OL,11,Fsijaitsevassa Herra Hakkaraisen talossa
+OL,12,Fvieraili talon historian 500 000:s
+OL,13,Fk{vij{ vuoden viimeisen viikon
+OL,14,Fmaanantaina.
+OL,15,GVierailijoita on laskettu siit{ asti,
+OL,16,Gkun talo avattiin kes{ll{ 2003.
+OL,17,FMarkkinointivastaava Minna Mellaj{rven
+OL,18,Fmukaan rajapyykki{ on odotettu koko
+OL,19,Fvuosi.
+OL,20,G- Onhan t{m{ aikamoinen saavutus
+OL,21,Gmeille.
+OL,22,FRajan ylitti espoolainen perhe. Perheen
+OL,23,F{iti on kotoisin Sastamalasta.
+OL,26,@|d@AOh
+PN,51004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           MAANANTAI  G 4/5
 OL,2,K
 OL,3,BTampereella on surkea lumitilanne,
 OL,4,Bmutta hiiht{ji{ on ladulla ruuhkaksi
@@ -26,11 +108,11 @@ OL,20,Fhiiht{mist{. Esimerkiksi Tampereen
 OL,21,FKaupissa hiiht{ji{ oli maanantaina
 OL,22,Fl{hes ruuhkaksi asti.
 OL,23,K
-PN,51002
-SC,0002
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           MAANANTAI  G 2/5
+OL,1,D]GPirkanmaa           MAANANTAI  G 5/5
 OL,2,K
 OL,3,BMuumien Amerikan valloitus jatkuu:
 OL,4,BTampere lainaa n{yttely{ Alaskaan
@@ -53,85 +135,3 @@ OL,20,Flainausmaksua.
 OL,21,GN{yttely on ollut aiemmin esill{ New
 OL,22,GYorkin Brooklyniss{ muumien 80-
 OL,23,Gvuotisjuhlavuonna 2025.
-PN,51003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           MAANANTAI  G 3/5
-OL,2,K
-OL,3,BSastamalassa sattui risteyskolari
-OL,4,Bvilkkaiden teiden risteyksess{
-OL,5,GTiell{ 11 sattui liikenneonnettomuus
-OL,6,GSastamalan Kiikoisten taajamassa
-OL,7,Gmaanantaina aamulla.
-OL,8,FSastamalassa, Kiikoisten taajamassa
-OL,9,Fsattui liikenneonnettomuus hieman ennen
-OL,10,Fpuolta kahdeksaa maanantaiaamuna.
-OL,11,GTarkempi paikka oli Porintien eli
-OL,12,Gvaltatie 11:n ja Pohjanmaantien eli
-OL,13,Gkantatie 44:n risteys.
-OL,14,FPirkanmaan pelastuslaitos tiedotti,
-OL,15,Fett{ risteyksess{ sattui kahden
-OL,16,Fhenkil|auton kylkikolari, jossa toinen
-OL,17,Fautoista ajautui ojaan osuman vuoksi.
-OL,18,GMolemmat autot vaurioituivat
-OL,19,Ghinauskuntoon.
-OL,20,FAutoissa oli kyydiss{ yhteens{ kolme
-OL,21,Fhenkil|{, jotka siirtyiv{t omin jaloin
-OL,22,Fensihoidon tarkistettavaksi.
-OL,23,K
-PN,51004
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           LAUANTAI   G 4/5
-OL,2,K
-OL,3,BKuusi sairaalaan Juupajoella
-OL,4,Bsattuneesta kolarista - poliisi tutkii
-OL,5,Bt|rke{n{ liikenneturvallisuuden
-OL,6,Bvaarantamisena
-OL,7,GPoliisin mukaan alkoholilla ei ollut
-OL,8,Gosuutta onnettomuudessa.
-OL,9,FPirkanmaalla Juupajoella sattui
-OL,10,Ftapaninp{iv{iltana kahden henkil|auton
-OL,11,Fkolari.
-OL,12,GSis{-Suomen poliisin p{ivyst{v{
-OL,13,Grikoskomisario Jani Ortamala kertoi
-OL,14,Gsunnuntaina, ett{ tapausta tutkitaan
-OL,15,Gt|rke{n{ liikenneturvallisuuden
-OL,16,Gvaarantamisena.
-OL,17,F- Onnettomuus tapahtui risteysalueella.
-OL,18,FToinen auto ajoi k{rkikolmion takaa
-OL,19,Ftoisen auton eteen. Alkoholilla ei
-OL,20,Follut osuutta asiaan.
-OL,21,GPirkanmaan pelastuslaitos sai
-OL,22,Gliikenneonnettomuusteht{v{n kantatielle
-OL,23,G58 kello 18 tapaninp{iv{n{.
-OL,26,@ldKWOhyd@AOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BEl{inl{{k{riaseman murtomiesten mukaan
-OL,4,Bl{hti Yl|j{rvell{ monenlaisia el{inten
-OL,5,Bl{{kkeit{
-OL,6,GMaanantaiaamuna tapahtuneen rikoksen
-OL,7,Gtutkinta on edennyt ripe{sti. Poliisi
-OL,8,Gei kerro, ep{ill{{nk| samoja miehi{
-OL,9,Gmy|s aseman syyskuisesta murrosta.
-OL,10,FPoliisi on edistynyt Yl|j{rven Kurussa
-OL,11,Fsijaitsevan el{inl{{k{riaseman murron
-OL,12,Ftutkinnassa. Ep{illyt tekij{t saatiin
-OL,13,Fmaanantaiaamuna nopeasti kiinni, ja he
-OL,14,Fmy|s tunnustivat tekonsa.
-OL,15,GEp{iltyn{ on kolme
-OL,16,Gvieraspaikkakuntalaista alle 30-
-OL,17,Gvuotiasta miest{. Tutkinnanjohtaja
-OL,18,GMarko Peltonen ei kommentoi sit{,
-OL,19,Govatko miehet poliisille entuudestaan
-OL,20,Gtuttuja.
-OL,21,K
-OL,22,K
-OL,23,K

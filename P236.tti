@@ -7,25 +7,25 @@ OL,1,D]GNHL-J[[KIEKKO         B]D29.12.D 1/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GCAR - TBLG6-2
+OL,5,GVAN - LAKG2-3
 OL,6,K
-OL,7,GAho         CAR F1+0  +1  7  -  18.06
-OL,8,K
-OL,9,GFLA - NSHG3-2 ja
+OL,7,GLankinen    VAN F24/27 torj.    57.39
+OL,8,GArmia       LAK F -   +1  3  -  11.59
+OL,9,GHaula       LAK F0+1  +1  -  7  14.25
 OL,10,K
-OL,11,GLuostarinen FLA F -    0  -  -  17.16
-OL,12,GLundell     FLA F1+0   0  3  4  16.05
-OL,13,GMikkola     FLA F1+0  +1  2  -  20.18
-OL,14,GBarkov      FLA F1+0   0  7  -  19.26
-OL,15,GAnnunen     NSH F41/44 torj.    62.44
+OL,11,GCAR - TBLG6-2
+OL,12,K
+OL,13,GAho         CAR F1+0  +1  7  -  18.06
+OL,14,K
+OL,15,GFLA - NSHG3-2 ja
 OL,16,K
-OL,17,GBUF - DETG2-6
-OL,18,K
-OL,19,GHelenius    BUF F -   -3  1  -  13.33
-OL,20,K
-OL,21,GWSH - EDMG4-2
+OL,17,GLuostarinen FLA F -    0  -  -  17.16
+OL,18,GLundell     FLA F1+0   0  3  4  16.05
+OL,19,GMikkola     FLA F1+0  +1  2  -  20.18
+OL,20,GBarkov      FLA F1+0   0  7  -  19.26
+OL,21,GAnnunen     NSH F41/44 torj.    62.44
 OL,22,K
-OL,23,GKapanen     EDM F -    0  -  -  15.21
+OL,23,K
 PN,23602
 SC,0002
 PS,8140
@@ -34,20 +34,20 @@ OL,1,D]GNHL-J[[KIEKKO         B]D29.12.D 2/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GWPG - SJSG0-5
+OL,5,GBUF - DETG2-6
 OL,6,K
-OL,7,K
-OL,8,GMIN - VGKG4-3 ja
-OL,9,K
-OL,10,GM{{tt{      MIN F -    0  -  -  13.57
-OL,11,K
+OL,7,GHelenius    BUF F -   -3  1  -  13.33
+OL,8,K
+OL,9,GWSH - EDMG4-2
+OL,10,K
+OL,11,GKapanen     EDM F -    0  -  -  15.21
 OL,12,K
-OL,13,K
+OL,13,GWPG - SJSG0-5
 OL,14,K
 OL,15,K
-OL,16,K
+OL,16,GMIN - VGKG4-3 ja
 OL,17,K
-OL,18,K
+OL,18,GM{{tt{      MIN F -    0  -  -  13.57
 OL,19,K
 OL,20,K
 OL,21,K

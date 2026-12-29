@@ -3,7 +3,35 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          MAANANTAI  G 1/5
+OL,1,D]GEtel{-Savo          TIISTAI    G 1/5
+OL,2,K
+OL,3,BSisko Kallioniemi, 84, ei tiennyt
+OL,4,Bvalokuitukaupasta - poika l|ysi
+OL,5,Bs{hk|postista kuuden vuoden sopimuksen
+OL,6,GKallioniemelle myytiin
+OL,7,Gvalokuituliittym{, jota h{n ei
+OL,8,Gtarvinnut. Kilpailu- ja
+OL,9,Gkuluttajavirasto vaatii tiukennuksia
+OL,10,Ghy|kk{{v{{n kotimyyntiin.
+OL,11,FLokakuussa 84-vuotiaan Sisko
+OL,12,FKallioniemen pihaan tuli myyj{, joka
+OL,13,Ftarjosi h{nelle valokuituyhteytt{.
+OL,14,GKallioniemen mukaan myyj{ perusteli
+OL,15,Gkauppaa sill{, ett{ kaikki muutkin
+OL,16,Gkadun asukkaat olivat jo hankkineet
+OL,17,Gvalokuidun.
+OL,18,FKallioniemi sai sen k{sityksen, ett{
+OL,19,Fkaapeli asennettaisiin ilmaiseksi, eik{
+OL,20,Fsen k{ytt{minen maksaisi mit{{n
+OL,21,Fensimm{isen vuoden aikana.
+OL,22,K
+OL,23,K
+OL,26,@ldISOh
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          MAANANTAI  G 2/5
 OL,2,K
 OL,3,BPaluuliikenne vilkastuu t{n{{n Etel{-
 OL,4,BSavossa
@@ -26,11 +54,11 @@ OL,20,Fsill{ n{kyvyys voi olla t{n{{n heikkoa
 OL,21,Fvesisateen ja sumun takia.
 OL,22,K
 OL,23,K
-PN,50202
-SC,0002
+PN,50203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          LAUANTAI   G 2/5
+OL,1,D]GEtel{-Savo          LAUANTAI   G 3/5
 OL,2,K
 OL,3,BUrho Kekkosen suosiman Orilammen majan
 OL,4,Btulevaisuus turvattiin kaupoilla, jotka
@@ -53,11 +81,11 @@ OL,20,Fmatkailijoita.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50203
-SC,0003
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TORSTAI    G 3/5
+OL,1,D]GEtel{-Savo          TORSTAI    G 4/5
 OL,2,K
 OL,3,BKangasniemell{ suojeltiin seitsem{n
 OL,4,Bhehtaaria 130-vuotiasta mets{{
@@ -80,11 +108,11 @@ OL,20,Fvinkin alun perin It{-Suomen
 OL,21,Felinvoimakeskukselta, joka oli
 OL,22,Fhuomannut tilan ja toivonut sen
 OL,23,Fsuojelua.
-PN,50204
-SC,0004
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BM{ntyharju aikoo lakkauttaa Keinulan ja
 OL,4,BKuuttilan p{iv{kodit
@@ -107,31 +135,3 @@ OL,20,Fp{iv{koti.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BH{t{majoituksen tarve kasvaa
-OL,4,Bjuhlapyhin{ - Eloisa lis{{ jouluksi
-OL,5,Bvalmiutta
-OL,6,GHyvinvointialue tarjoaa majoitusta
-OL,7,G{killisi{ h{t{tilanteita varten.
-OL,8,GMajoituspaikkojen m{{r{ on riitt{nyt
-OL,9,Gkysynt{{n Etel{-Savossa.
-OL,10,FTilap{isen asumisen palveluihin on
-OL,11,Fodotettavissa tavallista suurempaa
-OL,12,Ftarvetta.
-OL,13,GEtel{-Savon hyvinvointialueella on
-OL,14,Glis{tty juhlapyhi{ varten ty|ik{isten
-OL,15,Gsosiaalipalveluiden valmiutta
-OL,16,Gvastaamaan kasvavaan tarpeeseen.
-OL,17,GH{t{majoituksen palvelut on tarkoitettu
-OL,18,Ghenkil|ille tai perheille, jotka ovat
-OL,19,Gj{{neet {killisesti asunnottomiksi.
-OL,20,FEloisan johtava sosiaality|ntekij{ Eva
-OL,21,FDegerlund kertoo, ett{ valmiutta
-OL,22,Fnostetaan aiempien vuosien kokemusten
-OL,23,Fkautta.
-OL,26,@ldFMOh

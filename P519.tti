@@ -3,7 +3,61 @@ PN,51901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     MAANANTAI  G 1/5
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 1/5
+OL,2,K
+OL,3,BKela-taksin tilaajan pit{{ opetella
+OL,4,Buusi numero vuoden alusta
+OL,5,GKela-taksien toimijat vaihtuvat vuoden
+OL,6,Gvaihtuessa Etel{-Pohjanmaalla.
+OL,7,GAsiakkaalle suurin muutos on numero,
+OL,8,Gjosta Kela-taksi tilataan.
+OL,9,FKela-taksien puhelintilausnumerot ja
+OL,10,Fpalveluntarjoajat vaihtuvat vuoden
+OL,11,Falusta.
+OL,12,GAsiakkaalle muutos n{kyy eniten siin{,
+OL,13,Gett{ kaikki puhelintilausnumerot
+OL,14,Gmuuttuvat. My|s osa
+OL,15,Gtekstiviestitilausten numeroista
+OL,16,Gmuuttuu.
+OL,17,FKyse on siit{, ett{ Kela-kyydit
+OL,18,Fkilpailutettiin viime kes{n{ ja monessa
+OL,19,Fmaakunnassa toimijat vaihtuvat. Etel{-
+OL,20,FPohjanmaalla Kela-kyytien
+OL,21,Fkilpailutuksen voittivat kes{ll{
+OL,22,FValopilkku ja Tampereen aluetaksi.
+OL,23,K
+PN,51902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Pohjanmaa     TIISTAI    G 2/5
+OL,2,K
+OL,3,BKunnat ovat saaneet liki miljoonan
+OL,4,Beuron korvausvaatimukset Lakean
+OL,5,Basukkailta
+OL,6,GPohjalaiskunnat omistivat konkurssiin
+OL,7,Gmenneen kiinteist|yhti|n, jonka
+OL,8,Gasukkaat menettiv{t sijoittamansa
+OL,9,Grahat.
+OL,10,FLakean entiset Omaksi-sopijat ovat
+OL,11,Fl{hett{neet kunnille
+OL,12,Fvahingonkorvausvaatimuksia loppusyksyn
+OL,13,Faikana yhteens{ 850 000 euron arvosta.
+OL,14,GVahingonkorvauksia on vaadittu Lakean
+OL,15,Gomistajakunnilta, koska hakijoiden
+OL,16,Gmukaan kunnat ovat toimineet
+OL,17,Gomistajaohjaajina vastuuttomasti.
+OL,18,FLakea ei Omaksi-sopijoiden mukaan
+OL,19,Fk{ytt{nyt heid{n maksamiaan rahoja
+OL,20,Fsovitulla tavalla.
+OL,21,GLakea oli asuntorakennuttaja, joka
+OL,22,Gsuunnitteli, rakennutti, myi ja
+OL,23,Gvuokrasi asuntoja eri puolilla Suomea.
+PN,51903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Pohjanmaa     MAANANTAI  G 3/5
 OL,2,K
 OL,3,BL{{k{rit vaativat omal{{k{reit{ Etel{-
 OL,4,BPohjanmaalle: "Potilaan kanssa voi
@@ -27,11 +81,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldGOO]mdReO]
-PN,51902
-SC,0002
+PN,51904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     MAANANTAI  G 2/5
+OL,1,D]GEtel{-Pohjanmaa     MAANANTAI  G 4/5
 OL,2,K
 OL,3,BJoulua juhlittiin Pohjanmaan poliisin
 OL,4,Bn{k|kulmasta maltillisesti
@@ -54,11 +108,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51903
-SC,0003
+PN,51905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BLapualla ylim{{r{inen kokous ensi
 OL,4,Btiistaina sote-palvelujen turvaamiseksi
@@ -82,59 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@zd@AOh
-PN,51904
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BSein{joen p{ivystyksess{ on
-OL,4,Bjouluruuhka, mutta l{{k{ri lohduttaa:
-OL,5,B"Jos vaiva sen vaatii, niin kyll{ me
-OL,6,Bautamme"
-OL,7,GP{ivystys on ruuhkautunut jo ennen
-OL,8,Gjoulua. Ajoittain potilaat ovat
-OL,9,Gjoutuneet odottamaan jatkohoitopaikkaa
-OL,10,Gp{ivystyksess{.
-OL,11,FSein{joen keskussairaalan Y-talolla
-OL,12,Fakuuttip{ivystyksess{ n{ytt{{
-OL,13,Frauhalliselta, mutta ovi k{y tasaiseen
-OL,14,Ftahtiin. Kiire on alkanut jo ennen
-OL,15,Fjoulua ja pullonkaulaksi ovat
-OL,16,Fmuodostuneet potilaille j{rjestett{v{t
-OL,17,Fjatkohoitopaikat.
-OL,18,GOsastot ovat t{yttyneet viimeist{
-OL,19,Gpaikkaa my|den.
-OL,20,F- Ajoittain potilaat ovat joutuneet
-OL,21,Fodottamaan jatkohoitopaikkaa
-OL,22,Fp{ivystyksess{, kertoo
-OL,23,Fpalveluyksikk|johtaja Jussi Sarin.
-OL,26,@md@AO]nDDHO]|d@AOh
-PN,51905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BInfluenssakausi kiihtyy jouluviikolla
-OL,4,Bkaikissa pohjalaismaakunnissa
-OL,5,GTartunnat ovat kasvussa kaikissa
-OL,6,Gpohjalaismaakunnissa. Erityisen
-OL,7,Gvoimakkaana tauti jyll{{ Etel{-
-OL,8,GPohjanmaalla.
-OL,9,FKausi-influenssa on haastanut
-OL,10,Fterveydenhuoltoa joulukuussa etenkin
-OL,11,FEtel{-Pohjanmaalla. Taudin levi{minen
-OL,12,Fon kiihtynyt voimakkaasti
-OL,13,Fjouluviikolla, kertoo
-OL,14,Finfektioylil{{k{ri Elina K{rn{.
-OL,15,G- Tartunnat ovat kovassa nousussa, ja
-OL,16,Gniiden odotetaan nousevan yh{. Piikki
-OL,17,Gosuu poikkeuksellisen ik{v{sti
-OL,18,Gjoulunaikaan, K{rn{ sanoo.
-OL,19,FEtel{-Pohjanmaalla jopa 20 prosenttia
-OL,20,Fsairaalassa testatuista on saanut
-OL,21,Fpositiivisen tuloksen influenssa A:sta.
-OL,22,FMy|s koronavirusta on t{ll{ hetkell{
-OL,23,Fliikkeell{.
-OL,26,@wd@AOh

@@ -15,12 +15,12 @@ OL,10,          12:10 Son Pardo (78)
 OL,11,          19:37 Mons (84)
 OL,12,          13:20 Romme (55)B      Toto5
 OL,13,          17:10 Forus (67)F      Toto65
-OL,14,ke 30.12. 18:07 Jokimaa (03)F    Toto75
-OL,15,          19:40 Bjerke (68)F     Toto75
-OL,16,          13:20 ]by (55)B        Toto5
-OL,17,          15:35 Boden (53)B      Toto5
-OL,18,          16:00 ]rhus (62)F      Toto65
-OL,19,to 31.12. 14:30 Axevalla (50)F   Toto75
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -45,8 +45,8 @@ OL,14,F9. l{ht|
 OL,15,   3 Tuikun T{hti J 22.12. 33,9a   2 100
 OL,16,   9 Sonipes      J 22.12. 34,7ahlo6 338
 OL,17,K
-OL,18,K
-OL,19,K
+OL,18,FOhjastajanvaihdos:
+OL,19,  L{ht|  6 nro  8 ajaa Ville Pohjola
 OL,20,K
 OL,21,K
 OL,22,K
@@ -65,7 +65,7 @@ OL,8, G3 Hateful Eight    G3 Pennyroyal Tea
 OL,9, G4 Je Suis Martti   G4 Ironside Boost
 OL,10, G5 Kelly            G5 Oh My Luxi
 OL,11, G6 Sovereign        G6 Miss Vip Zip
-OL,12, G7 Fabulous Fis     G7 Key Boost
+OL,12, A7 Fabulous Fis     G7 Key Boost
 OL,13, G8 Untouchable Doc  G8 Ronaldo Ale
 OL,14, G9 Red Eye Jack     G9 Fuel For The Fir
 OL,15,G10 Grove's Photo PoG10 Maxi Pastirol
@@ -91,7 +91,7 @@ OL,8, G3 Caramel's Nuga   G3 Walene
 OL,9, G4 Hotline Luca     G4 Landen Vinkka
 OL,10, G5 Pielinen Boko*   G5 Bramee     F2140
 OL,11, G6 Riksu's Xpress   G6 Even Ekstaasi
-OL,12, G7 Prince Casper    G7 Lennon Rapina
+OL,12, G7 Prince Casper    A7 Lennon Rapina
 OL,13, G8 Next To Wheels   G8 Tangen SvenF2160
 OL,14, G9 Fine Way         G9 Harjujen Roomeo
 OL,15,G10 Niedermayer S.BoG10 Annan
