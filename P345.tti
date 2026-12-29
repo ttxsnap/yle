@@ -1,30 +1,301 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Ma 28.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.00 Musiikkiaitio: Jokiranta
-OL,5,GJalmari Laine juontaa. L{hde mukaan
-OL,6,Gmusiikin maailmankiertueelle.
-OL,7,GL{hetyksess{ mukana my|s
-OL,8,Gkulttuurikokemuksia ja kurkistuksia
-OL,9,Gkonserttien kulisseihin.
-OL,10,K
-OL,11,K
-OL,12,GKallio, Rantala: Trading eights (The
-OL,13,GFive Corners Quintet).
-OL,14,K
-OL,15,GM{enp{{: J{nn{ fiilis (Josen Pime{
-OL,16,GPuoli).
-OL,17,K
-OL,18,GLennon: Norwegian wood (Johanna
-OL,19,GGruessner laulu ja Ulf Karlsson
-OL,20,Gkitara).
-OL,21,K
-OL,22,GIversen: Valgun guoikan (Inga Juuso).
+OL,4,BKlo 06.30 Hartaita s{veli{
+OL,5,GMaasalo: Me lapset pienet rienn{mme
+OL,6,G(Oulaisten Nuorisokuoro/Tapani Tiril{,
+OL,7,Gja Veli Ainali, urut).
+OL,8,K
+OL,9,GTuntematon (sov. Julkunen): Ilon p{iv{
+OL,10,Gverraton (Cetus Noster sek{ Jarmo
+OL,11,GJulkunen, bassoluuttu).
+OL,12,K
+OL,13,GAnonyymi: Oi Herra, kaiken luoja
+OL,14,G(Ranuan kristillisen kansanopiston
+OL,15,Gkuoro/Jouko Juntunen).
+OL,16,K
+OL,17,GAnonyymi sisilialainen (sov.
+OL,18,GKarjalainen): Joulu riemukas, juhla
+OL,19,Gautuas (Lepp{vaaran Kirkon
+OL,20,GKamarikuoro/Kauko Perkki|, Kalevi
+OL,21,GKiviniemi, urut, Anniina Karjalainen ja
+OL,22,GHirofumi Yamauchi, trumpetti, Teemu
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 06.50 Aamuhartaus
+OL,5,G"Jumalan muuttoliike"
+OL,6,GVuodenvaihteen aamuissa kohti
+OL,7,Gloppiaista kuljettaa dogmatiikan
+OL,8,Gdosentti Jyri Komulainen Helsingist{.
+OL,9,GT{ss{ jaksossa puhutaan kristinuskon
+OL,10,GDNA:han kirjoitetusta siirtolaisuudesta
+OL,11,Gja muukalaisena liikkumisesta yli
+OL,12,Grajojen.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 07.06 Aamusoitto
+OL,5,GChopin - Rossini: Muunnelmia Rossinin
+OL,6,GTuhkimo-oopperan teemasta (Tapio Jalas,
+OL,7,Ghuilu, ja Ilkka Paananen, piano).
+OL,8,K
+OL,9,GAlfv`n: Vallflickans dans (Paimentyt|n
+OL,10,Gtanssi) balettisarj. Bergakungen
+OL,11,G(Vuorenkuningas) (Ruotsin radion
+OL,12,GSO/Esa-Pekka Salonen).
+OL,13,K
+OL,14,GReger: Marian kehtolaulu (Roland
+OL,15,GP|ntinen, piano).
+OL,16,K
+OL,17,GLauridsen: O nata lux de lumine (Valo
+OL,18,Gvalosta) (Voces8).
+OL,19,K
+OL,20,GW.A. Mozart: Kolme saksalaista tanssia
+OL,21,G(Orpheus-kamariork.).
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GSundgren: Kerran viel' (Irmeli M{kel{).
+OL,6,GMiller: Bin nur ein Tramp (Bill
+OL,7,GRamsey).
+OL,8,GHolland/Dozier/Holland: Pois sun vien
+OL,9,G(Markku Aro).
+OL,10,GKansans{v.: Tundra girl (The Delta
+OL,11,GRhythm Boys).
+OL,12,GWilliams: Hey, good lookin' (Hank
+OL,13,GWilliams).
+OL,14,GWaldteufel: Luistelijat (Matti
+OL,15,GViljanen).
+OL,16,GWise/Weisman: Talven kylm{t kyyneleet
+OL,17,G(Topi Sorsakoski & Agents).
+OL,18,GMason/Greenaway: There goes my first
+OL,19,Glove (Drifters).
+OL,20,GHelasvuo: Joka pojalla on siivet
+OL,21,G(Susanna Haavisto).
+OL,22,GMarfisi: O signore cosa c'e? (Tino
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@~dM[qr
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Sari Valto: Introvertti ei
+OL,5,Bole ep{sosiaalinen ihminen
+OL,6,GKirjailija Veera Salmea on joskus
+OL,7,Gep{ilty masentuneeksi, koska h{n on
+OL,8,Gkielt{ytynyt l{htem{st{ juhliin. Mutta
+OL,9,Gh{n on vain introvertti, joka
+OL,10,Gkuormittuu liiallisesta
+OL,11,Gsosiaalisuudesta. On kuitenkin my|s
+OL,12,Gtilanteita, joissa h{ness{ kuoriutuu
+OL,13,Gesille ekstrovertti, koska muutoin h{n
+OL,14,Gei saa mielipiteit{{n esille.
+OL,15,GKeskustelussa mukana
+OL,16,Gpersoonallisuustutkija Sointu Leikas.
+OL,17,K
+OL,18,GOhjelma on uusinta tammikuulta 2026.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Klasariparatiisi: Vapaa mutta
+OL,5,Biloinen? eli meh{n pid{mme Brahmsista
+OL,6,GRein-joen rannalla, kauniin kes{loman
+OL,7,Gaikana, Johannes Brahms alkoi s{velt{{
+OL,8,Gkolmatta sinfoniaansa.
+OL,9,GSe soi intohimoisena, suurenmoisena,
+OL,10,Gmutta my|s herkk{n{ ja surumielisen{.
+OL,11,GLiittyik| siihen Brahmsin nuoruuden
+OL,12,Gtuntemuksia, vai Rein-jokiko virtaa
+OL,13,Gs{veliss{?
+OL,14,GEva Tigerstedt avaa polkuja musiikkiin.
+OL,15,G(Uusinta tammikuulta).
+OL,16,K
+OL,17,GOhjelman musiikit:
+OL,18,K
+OL,19,GGeorges Auric/Johannes Brahms: Quand tu
+OL,20,Gdors pres de moi (Yves Montand, laulu,
+OL,21,GBob Castella, yhtye).
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.57 P{iv{n mietelause ja Turun
+OL,5,Btuomiokirkon kello ly| 12
+OL,6,GRainer Maria Rilke: Kirjeit{ nuorelle
+OL,7,Grunoilijalle, suomentanut Liisa Enwald,
+OL,8,GTAI-teos 1993.
+OL,9,A---------------------------------------
+OL,10,BKlo 12.05 Uusiutuva tiede: Egyptologia
+OL,11,B- Miss{ piilee Kleopatran hauta?
+OL,12,GMilloin ja miksi korkeakulttuuri alkoi
+OL,13,Gmuodostua Niilin varrelle, mik{ on
+OL,14,Gollut muinaisen Egyptin l{ht|piste?
+OL,15,GP{{ttyik| se puolestaan viimeisen
+OL,16,Gfaaraon eli Kleopatran kuolemaan?
+OL,17,GSynnyttik| Napoleon egyptologian, ent{
+OL,18,Gmiten tutkimusta tehd{{n nykyisin?
+OL,19,GMiss{ sijaitsevat Kleopatran ja
+OL,20,GAleksanteri Suuren haudat?
+OL,21,GHaastateltavana egyptologi Mia Meri.
+OL,22,GToimittajana Samppa Korhonen
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@sd@AOh
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.35 Aristoteleen kantap{{: Small
+OL,5,Btalk ei ole tyhj{{ puhetta vaan t{rke{{
+OL,6,Btoimintaa
+OL,7,GPasi Heikura selvitt{{, miksi on
+OL,8,Gt{rke{{ puhua s{{st{ ja voinnista ennen
+OL,9,Gkuin k{yd{{n asiaan. Vieraana ranskan
+OL,10,Gkielen apulaisprofessori Johanna
+OL,11,GIsos{vi. Ohjelmassa selvi{{ my|s, voiko
+OL,12,Gj{{peite lyhenty{, ja miten vietet{{n
+OL,13,Gjoulua ker{illen akkuja. Ohjelman ovat
+OL,14,Gtoimittaneet Pasi Heikura ja Tina
+OL,15,GCav`n.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.00 Tiedetrippi: K13J3 Arpa
+OL,5,Bkohtalon on sattumaa
+OL,6,GKaksi Yhdysvaltojen merkitt{v{{
+OL,7,Gpresidentti{, Abraham Lincoln ja John
+OL,8,GF. Kennedy, vaikuttivat eri
+OL,9,Gvuosisadoilla. Molemmat valittiin
+OL,10,Gkongressiin ja presidentiksi t{sm{lleen
+OL,11,Gsadan vuoden v{lein. Molemmat
+OL,12,Gpresidentit salamurhattiin perjantaina.
+OL,13,GSalamurhaajien nimet sis{lt{v{t
+OL,14,Gkumpikin kolme nime{ ja 15 kirjainta.
+OL,15,GSek{ Lincolnia ett{ Kennedy{ seurasi
+OL,16,Gpresidentiksi Johnson - syntyneet 1808
+OL,17,Gja 1908. Ovatko n{m{ h{kellytt{v{t
+OL,18,Gyht{l{isyydet pelkk{{ sattumaa vai
+OL,19,Gjotain muuta? (22.6.2026)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@xdKWOh
+PN,34510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.22 Yksi on hyv{{ seuraa
+OL,5,GBaden Powell: Samba Saravah (Stacey
+OL,6,GKent).
+OL,7,K
+OL,8,A---------------------------------------
+OL,9,BKlo 13.35 Aitiovieras: Toimittaja,
+OL,10,Btuottaja Juho-Pekka Rantala - Itse
+OL,11,Basiassa kuultuna on kuin kansakunnan
+OL,12,Bmuisti
+OL,13,GItse asiassa kuultuna on Ylen
+OL,14,Gpitk{aikainen keskusteluohjelma, jossa
+OL,15,Gmerkitt{v{t suomalaiset kertovat
+OL,16,Gurastaan omin sanoin. Vuodenvaihteessa
+OL,17,Gn{hd{{n taas kuusi haastattelua, joissa
+OL,18,Gpolitiikasta ja kulttuuriel{m{st{
+OL,19,Gtunnetut kansalaiset kertovat
+OL,20,Gel{m{st{{n ja ajatuksistaan. Viime
+OL,21,Gvuodet tv-ohjelmaa on toimittanut
+OL,22,Gkokenut toimittaja ja tuottaja Juho-
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34511
+SC,0011
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/11
+OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Musiikkiaitio: Nikolaksen
+OL,5,Bvalssi
+OL,6,GJuontajana Jalmari Laine. L{hde mukaan
+OL,7,Gmusiikin maailmankiertueelle.
+OL,8,GL{hetyksess{ mukana my|s
+OL,9,Gkulttuurikokemuksia ja kurkistuksia
+OL,10,Gkonserttien kulisseihin.
+OL,11,K
+OL,12,K
+OL,13,GFelder, Sigler, Tyson: I could have
+OL,14,Gdanced all night (Totte Bj|rkl|f med
+OL,15,Gorkester).
+OL,16,K
+OL,17,GDaniele Silvestri: A bocca chiusa.
+OL,18,K
+OL,19,GSara Tavares: Quando das um pouco mais.
+OL,20,K
+OL,21,GKansans{v.: Nikolaksen valssi
+OL,22,G(Kiharakolmio).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346

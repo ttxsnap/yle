@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,23500
-SC,0000
+PN,23501
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D28.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D28.12.D 1/3
 OL,2,K
 OL,3, Minnesota      - Vegas        B ja 4-3
 OL,4,FFoligno       12FStone         33
@@ -10,21 +11,72 @@ OL,5,FLorenz        27FKarlsson      46
 OL,6,FShabanov      38FBowman        56
 OL,7,EBoldy         60
 OL,8,K
-OL,9, Carolina       - Tampa Bay      G02.00
-OL,10,K
-OL,11, Florida        - Nashville      G02.00
-OL,12,K
-OL,13, Buffalo        - Detroit        G02.00
-OL,14,K
-OL,15, Washington     - Edmonton       G02.00
+OL,9, Carolina       - Tampa Bay    B    6-2
+OL,10,FRobinson       6FCirelli       36
+OL,11,BAho           13FMercuri       42
+OL,12,FHall          20
+OL,13,FMiller        22
+OL,14,FChatfield     24
+OL,15,FJarvis        59
 OL,16,K
-OL,17, Winnipeg       - San Jose       G02.00
+OL,17, Florida        - Nashville    B ja 3-2
+OL,18,BBarkov        36FJosi          31
+OL,19,BMikkola       41FDrury         51
+OL,20,ELundell       62
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D29.12.D 2/3
+OL,2,K
+OL,3, Buffalo        - Detroit      B    2-6
+OL,4,FThompson      29FRaymond       36
+OL,5,FBenson        53FKasper        37
+OL,6,                 FFinnie        38
+OL,7,                 FRaymond       49
+OL,8,                 FCopp          58
+OL,9,                 FKasper        59
+OL,10,K
+OL,11, Washington     - Edmonton     B    4-2
+OL,12,FProtas         3FMcDavid        0
+OL,13,FBeauvillier   16FBouchard       8
+OL,14,FChychrun      41
+OL,15,FProtas        59
+OL,16,K
+OL,17, Winnipeg       - San Jose     B    0-5
+OL,18,                 FMarchment      1
+OL,19,                 FSmith          7
+OL,20,                 FOrlov          8
+OL,21,                 FCelebrini     25
+OL,22,                 FToffoli       25
+OL,23,K
+PN,23503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D29.12.D 3/3
+OL,2,K
+OL,3,F04.30 (2-1,0-0,x-x)
+OL,4, Vancouver      - Los Angeles  F    2-1
+OL,5,F\hgren         7FPanarin        2
+OL,6,FO'Connor      16
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
-OL,19, Vancouver      - Los Angeles    G04.30
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

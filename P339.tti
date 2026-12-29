@@ -4,61 +4,6 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/6
-OL,2,C]AYle Klassinen     Maanantai 28.12.
-OL,3,S#######################################
-OL,4,B23.40GFaur`: Shylock (Jean-Paul
-OL,5,GFouch`court, tenori, sek{ Graham
-OL,6,GJohnson ja Ronan O'Hora, piano)
-OL,7,B23.57GWeber (sov. Sedlak): Sarja
-OL,8,Gpuhaltimille ja kontrabassolle oopp.
-OL,9,GTaika-ampuja (Consortium Classicum)
-OL,10,K
-OL,11,      B  Tiistai 29.12.B
-OL,12,B00.53GPlatti: Sonaatti sellolle ja
-OL,13,Gcontinuolle n:o 6 (Sebastian Hess,
-OL,14,Gbarokkisello, ja Axel Wolf, luuttu)
-OL,15,B01.05GBrahms: Serenadi n:o 1 D-duuri
-OL,16,G(alkuper{isversio) (Linos-yhtye)
-OL,17,B01.51GX. Scharwenka: Pianokonsertto n:o
-OL,18,G4 f-molli (Stephen Hough ja
-OL,19,GBirminghamin SO/Lawrence Foster)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,33902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/6
-OL,2,C]AYle Klassinen     Tiistai 29.12.
-OL,3,S#######################################
-OL,4,B02.31GSch|nberg (sov. Webern):
-OL,5,GKamarisinfonia n:o 1 E-duuri (Andr}s
-OL,6,GAdorj}n, huilu, Eduard Brunner,
-OL,7,Gklarinetti, Dmitri Sitkovetski, viulu,
-OL,8,GDavid Geringas, sello, ja Gerhard
-OL,9,GOppitz, piano)
-OL,10,B02.55GBeethoven: Pianokonsertto n:o 5
-OL,11,GEs-duuri (Keisarikonsertto) (Edwin
-OL,12,GFischer ja Lontoon Philharmonia-
-OL,13,Gork/Wilhelm Furtw{ngler)
-OL,14,B03.34GQuilter,: A Children's Overtur
-OL,15,G(Lasten alkusoitto) (Bratislavan radion
-OL,16,GSO/Adrian Leaper)
-OL,17,B03.46GKahn: Sonaatti viululle ja
-OL,18,Gpianolle n:o 2 a-molli (Elina V{h{l{ ja
-OL,19,GOliver Triendl)
-OL,20,B04.03GVierne: Psyche (Psyyke) (Steve
-OL,21,GDavislim, tenori, ja Queenslandin
-OL,22,Gork./Guillaume Tourniaire)
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-OL,26,@mdQcrpnDCFrp
-PN,33903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Tiistai 29.12.
 OL,3,S#######################################
 OL,4,B04.13GJ. Haydn: Sinfonia n:o 98 B-duuri
@@ -81,11 +26,11 @@ OL,20,B06.30GH{ndel: Concerto grosso A-duuri
 OL,21,Gop.6/11 (Handel and Haydn
 OL,22,GSociety/Christopher Hogwood)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33904
-SC,0004
+PN,33902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/6
+OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Tiistai 29.12.
 OL,3,S#######################################
 OL,4,B06.47GSaint-Saens: Barcarolle F-duuri
@@ -109,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@ldGOxr
-PN,33905
-SC,0005
+PN,33903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/6
+OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Tiistai 29.12.
 OL,3,S#######################################
 OL,4,B07.51GVilla-Lobos: Concerto grosso
@@ -137,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@wdISqr
-PN,33906
-SC,0006
+PN,33904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 6/6
+OL,1,C]C                              AD 4/6
 OL,2,C]AYle Klassinen     Tiistai 29.12.
 OL,3,S#######################################
 OL,4,B09.30GJ.S. Bach: Brandenburgilainen
@@ -165,3 +110,58 @@ OL,21,B11.06GW.A. Mozart: Divertimento B-duuri
 OL,22,G(Uuden Maailman basettitorvitrio)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@sdJUrp
+PN,33905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/6
+OL,2,C]AYle Klassinen     Tiistai 29.12.
+OL,3,S#######################################
+OL,4,B11.30GVivaldi: Konsertto fagotille,
+OL,5,Gjousille ja continuolle F-duuri RV485
+OL,6,G(Sherman Walt ja Zimbler Sinfonietta)
+OL,7,B11.42GTelemann: Soolo cembalolle C-
+OL,8,Gduuri (Annamari P|lh|)
+OL,9,B12.00GBrahms: Yksitoista
+OL,10,Gkoraalialkusoittoa (Olli Porthan,
+OL,11,GHattulan kirkon urut)
+OL,12,B12.30GLoeillet: Sarja n:o 1 g-molli
+OL,13,G(David Russell, kitara)
+OL,14,B12.47GRaison: Ou s'en vont ces gais
+OL,15,Gbergers (Kati H{m{l{inen, urut)
+OL,16,B12.56GSibelius (sov. Lindholm): Julvisa
+OL,17,G(Joululaulu) (Solistiyhtye
+OL,18,GImperial/Erkki Karjalainen)
+OL,19,B12.59GV. Hannikainen: On maassa hanget
+OL,20,Gpuhtahat (Risto Saarman, tenori, ja
+OL,21,GPentti Kotiranta, piano)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340
+PN,33906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 6/6
+OL,2,C]AYle Klassinen     Tiistai 29.12.
+OL,3,S#######################################
+OL,4,B13.02GTshaikovski: Sinfonia n:o 4 f-
+OL,5,Gmolli (New Yorkin FO/Leonard Bernstein)
+OL,6,B13.51GReger: Weihnachten (Markku
+OL,7,GHietaharju, urut)
+OL,8,B14.00GBuxtehude: Uudenvuodenp{iv{n
+OL,9,Gkantaatti Das Neugeborne Kindelein
+OL,10,G(Emma Kirkby, sopraano, Michael Chance,
+OL,11,Gkontratenori, Charles Daniels, tenori,
+OL,12,GPeter Harvey, basso, ja Purcell-
+OL,13,Gkvartetti)
+OL,14,B14.07GGiuliani: Gran Duo (James Galway,
+OL,15,Ghuilu, Kazuhito Yamashita, kitara)
+OL,16,B14.25GBartok: Nelj{kymment{nelj{ duoa
+OL,17,Gkahdelle viululle (Eugene Drucker ja
+OL,18,GPhilip Setzer)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340
+OL,26,@xdEKrw

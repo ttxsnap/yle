@@ -4,27 +4,27 @@ SC,0000
 PS,8140
 OL,1,D]GU20 MM-J[[KIEKKO      B]D        1/1
 OL,2,K
-OL,3,B28.12.
-OL,4, Slovakia  - USA               F22.30
-OL,5,K
-OL,6,B29.12.
-OL,7, Kanada    - Latvia            F01.00
-OL,8, Sveitsi   - Tshekki           F20.00
-OL,9, Suomi     - USA               F22.30
-OL,10,K
-OL,11,B30.12.
-OL,12, Norja     - Kanada            F01.00
-OL,13, Ruotsi    - Saksa             F03.30
-OL,14, Norja     - Latvia            F21.00
-OL,15,K
-OL,16,B31.12.
-OL,17, Saksa     - Slovakia          F00.30
-OL,18, Latvia    - Sveitsi           F20.00
-OL,19, Suomi     - Slovakia          F22.30
+OL,3,B29.12.
+OL,4, Sveitsi   - Tshekki           F20.00
+OL,5, Suomi     - USA               F22.30
+OL,6,K
+OL,7,B30.12.
+OL,8, Norja     - Kanada            F01.00
+OL,9, Ruotsi    - Saksa             F03.30
+OL,10, Norja     - Latvia            F21.00
+OL,11,K
+OL,12,B31.12.
+OL,13, Saksa     - Slovakia          F00.30
+OL,14, Latvia    - Sveitsi           F20.00
+OL,15, Suomi     - Slovakia          F22.30
+OL,16,K
+OL,17,B01.01.
+OL,18, Tshekki   - Kanada            F01.00
+OL,19, USA       - Ruotsi            F03.30
 OL,20,K
-OL,21,B01.01.
-OL,22, Tshekki   - Kanada            F01.00
-OL,23, USA       - Ruotsi            F03.30
+OL,21,K
+OL,22,K
+OL,23,K
 OL,24,
 OL,26,@
 FL,1FF,1FF,1FF,1FF,1FF,1FF

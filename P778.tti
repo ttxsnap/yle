@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,77800
-SC,0000
+PN,77801
+SC,0001
 PS,8140
-OL,1,A]GRadio   G]                     D  1/1
-OL,2,A]GX3M     G]D    M}ndag 28.12.
+CT,8,T
+OL,1,A]GRadio   G]                     D 1/2
+OL,2,A]GX3M     G]D    Tisdag 29.12.
 OL,3,Q#########^W############################
-OL,4, 22.03GYle Vega
-OL,5,K
-OL,6,     B  Tisdag 29.12.B
-OL,7, 00.00GNattklassiskt
-OL,8, 06.00GX3M Nonstop
-OL,9, 07.00GX3M Morgon
-OL,10, 09.00GX3M Jullov med Malin och Alwa!
-OL,11, 13.00GX3M Dag Remix
-OL,12, 15.00GX3M Eftermiddag Remix
-OL,13, 17.00GSupernova
-OL,14, 18.00GX3M Nonstop
-OL,15, 19.00GX3M Dag
-OL,16, 21.00GX3M Metall
-OL,17, 22.00GYle Vega
-OL,18,K
-OL,19,     B  Onsdag 30.12.B
-OL,20, 00.00GNattklassiskt
-OL,21, 06.00GX3M Nonstop
-OL,22, 07.00GX3M Morgon Remix
+OL,4, 00.00GNattklassiskt
+OL,5, 06.00GX3M Nonstop
+OL,6, 07.00GX3M Morgon
+OL,7, 09.00GX3M Jullov med Malin och Alwa!
+OL,8, 13.00GX3M Dag Remix
+OL,9, 15.00GX3M Eftermiddag Remix
+OL,10, 17.00GSupernova
+OL,11, 18.00GX3M Nonstop
+OL,12, 19.00GX3M Dag
+OL,13, 21.00GX3M Metall
+OL,14, 22.00GYle Vega
+OL,15,K
+OL,16,     B  Onsdag 30.12.B
+OL,17, 00.00GNattklassiskt
+OL,18, 06.00GX3M Nonstop
+OL,19, 07.00GX3M Morgon Remix
+OL,20, 09.00GX3M Special: X3M Jullov med Malin
+OL,21,      Goch Alwa!
+OL,22, 13.00GX3M Dag Remix
 OL,23,G]D    Nyheter 700
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,77802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GRadio   G]                     D 2/2
+OL,2,A]GX3M     G]D    Onsdag 30.12.
+OL,3,Q#########^W############################
+OL,4, 15.00GX3M Eftermiddag Remix
+OL,5, 17.00GSupernova
+OL,6, 18.00GX3M Nonstop
+OL,7, 19.00GX3M Dag
+OL,8, 21.00GYle Sportens NHL-podd
+OL,9, 21.31GX3M Nonstop
+OL,10, 22.00GYle Vega
+OL,11,K
+OL,12,     B  Torsdag 31.12.B
+OL,13, 00.00GNattklassiskt
+OL,14, 06.00GX3M Nonstop
+OL,15, 07.00GX3M Morgon Remix
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,G]D    Nyheter 700

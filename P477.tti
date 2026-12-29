@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/12
+OL,1,D]G         SUPERTRIPLA 1         G 1/13
 OL,2,K
 OL,3,BM M{kiviikko miehet, kokonaiskilpailu
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/12
+OL,1,D]G         SUPERTRIPLA 2         G 2/13
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -55,7 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/12
+OL,1,D]G         SUPERTRIPLA 3         G 3/13
 OL,2,K
 OL,3,BMAmpumahiihto, World Team Challenge - S
 OL,5,K
@@ -81,7 +81,7 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 4/12
+OL,1,D]G         SUPERTRIPLA 4         G 4/13
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -107,7 +107,7 @@ PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 6         G 5/12
+OL,1,D]G         SUPERTRIPLA 6         G 5/13
 OL,2,K
 OL,3,BM    M{kihyppy, miehet - Oberstdorf
 OL,5,K
@@ -133,7 +133,7 @@ PN,47706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 6/12
+OL,1,D]G         P[IV[N PARI 1         G 6/13
 OL,2,K
 OL,3,BM         Suomi U20 - USA U20
 OL,5,K
@@ -159,7 +159,7 @@ PN,47707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 7/12
+OL,1,D]G         P[IV[N PARI 1         G 7/13
 OL,2,K
 OL,3,BM         Suomi U20 - USA U20
 OL,5,K
@@ -185,7 +185,7 @@ PN,47708
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 8/12
+OL,1,D]G         P[IV[N TRIO 1         G 8/13
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -211,7 +211,7 @@ PN,47709
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 9/12
+OL,1,D]G         P[IV[N TRIO 1         G 9/13
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -237,7 +237,7 @@ PN,47710
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G10/12
+OL,1,D]G         P[IV[N TRIO 1         G10/13
 OL,2,K
 OL,3,BMTalviurheilu - M{kiviikko ja Tour de S
 OL,5,K
@@ -263,7 +263,7 @@ PN,47711
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G11/12
+OL,1,D]G         P[IV[N TRIO 2         G11/13
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -289,7 +289,33 @@ PN,47712
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G12/12
+OL,1,D]G         P[IV[N TRIO 3         G12/13
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Colorado - St.Louis
+OL,7,Bkilpailu 2: Seattle - Philadelphia
+OL,8,Bkilpailu 3: Anaheim - Toronto
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy ke 30.12. klo 04.00.
+PN,47713
+SC,0013
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 6         G13/13
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

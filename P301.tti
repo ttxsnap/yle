@@ -1,16 +1,71 @@
 DE,Yle TV1 HD
-PN,30100
-SC,0000
+PN,30101
+SC,0001
 PS,8140
-OL,1,A]         C]                   A   1/1
-OL,2,A]CTV1     C]A    Maanantai 28.12.
+CT,8,T
+OL,1,A]         C]                   A D 1/3
+OL,2,A]CTV1     C]A    Tiistai 29.12.
 OL,3,Q#########^S############################
-OL,4, 22.55GKokkonen KokkosestaETBAC>352
-OL,5, 23.52GLe bureau, vakoojaverkostoG(12)
-OL,6,      C>352
-OL,7,K
-OL,8,K
-OL,9,K
+OL,4, 07.00GHistoria: Euroopan suuret
+OL,5,      GmuuttoliikkeetG(7)ETBAC>351
+OL,6, 08.00GYle Uutiset 8.00ETFA
+OL,7, 08.05GAvara luonto: El{inten perhe-
+OL,8,      Gel{m{{ETBAC>351
+OL,9, 08.57GKirjava luontoBAC>351
+OL,10, 09.00GYle Uutiset 9.00ETFA
+OL,11, 09.05GKaipuu maalleBAC>351
+OL,12, 09.30GPeltsin toinen luontoETBAC>351
+OL,13, 10.00GYle Uutiset 10.00ETFA
+OL,14, 10.05GLa Promesa - Salaisuuksien
+OL,15,      GkartanoG(S)BAC>351
+OL,16, 11.00GHolmberg HolmbergeistaG(S)ETBA
+OL,17,      C>351
+OL,18, 12.00GTanskalainen maajussiBAC>351
+OL,19, 12.30GJoulukaupan mysteeritG(12)BAC>351
+OL,20, 13.11GOlin nahjuksen vaimoG(7)ETC>351
+OL,21,      C&357
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 2/3
+OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,3,Q#########^S############################
+OL,4, 14.45GTulossa: Lumikki ja seitsem{n
+OL,5,      Gj{tk{{G(S)ETC>351
+OL,6, 14.50GVuosirenkaitaETBAC>351
+OL,7, 14.55GVeljesten keitti|ss{BAC>351
+OL,8, 15.26GLapsivakoojaETBAC>351
+OL,9, 15.55GKieltolaki: UhoETBAC>351
+OL,10, 16.44GDigitreenitETBAC>351
+OL,11, 16.50GNovosti YleFA
+OL,12, 16.55GYle Uutiset viittomakielell{FA
+OL,13, 17.00GYle Uutiset 17.00ETFA
+OL,14, 17.10GJoulukaupan mysteeritG(7)BAC>351
+OL,15, 17.51GKuinka nainen sai housutETC>351
+OL,16, 18.00GYle Uutiset 18.00ETFA
+OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,18, 18.30GPeltsin toinen luontoETBAC>352
+OL,19, 19.00GChydeniukset ChydeniuksestaG(S)ET
+OL,20,      BAC>352
+OL,21, 20.00GVain muutaman gramman t{hdenET
+OL,22,      C>352
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+PN,30103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 3/3
+OL,2,A]CTV1     C]A    Tiistai 29.12.
+OL,3,Q#########^S############################
+OL,4, 20.29GYle Uutiset 20.30ETFA
+OL,5, 20.55GUrheiluruutuFA
+OL,6, 21.00GItse asiassa kuultuna: Ralf
+OL,7,      GGothoniETBAC>352
+OL,8, 21.57GSuuri vainoG(12)ETBAC>352
+OL,9, 22.50GEl{m{ni tarinaG(12)BAC>352
 OL,10,K
 OL,11,K
 OL,12,K
@@ -23,7 +78,5 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,A]C    TV-ohjelmien hakemisto s.C300

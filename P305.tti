@@ -1,18 +1,46 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Maanantai 28.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Tiistai 29.12.
 OL,3,S##########^Q###########################
-OL,4, 22.00GOhuella langallaG(12)BAC>360
-OL,5, 23.00GSolsidan - Onnea onkimassaG(7)BA
-OL,6,      C>360
-OL,7, 23.23GKuusi p{iv{{ elinaikaaG(7)BAC>360
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,4, 07.46GKysy l{{k{rilt{ terveydest{C>359
+OL,5, 08.30GTareq Taylorin ruokamatkaC>359
+OL,6, 09.00GEfter NioBAC>359
+OL,7, 09.59GBotnia ParadiseBAC>359
+OL,8, 12.00GKino: Monster - vaarallinen
+OL,9,      GleikkiG(12)BAC>359 &357
+OL,10, 14.05GPaul Newman ja ep{ilyksen varjo
+OL,11,      G(12)ETBAC>359
+OL,12, 15.00GLa Promesa - Salaisuuksien
+OL,13,      Gkartano (12)G(7)BAC>359
+OL,14, 16.00GRSO esitt{{: 100 toive-elokuvaaBA
+OL,15,      C>359
+OL,16, 16.10GHaave V{limerest{G(S)ETC>359
+OL,17, 16.55GPikku KakkonenETFA
+OL,18, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,19, 18.00GSata p{iv{{ kotonaG(S)BAC>360
+OL,20, 18.10GAikamatka: NoitajahtiG(7)C>360
+OL,21, 18.40GNorjaa ristiin rastiinBAC>360
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Tiistai 29.12.
+OL,3,R##########^W###########################
+OL,4, 18.45GLepplaxin hippiBAC>356
+OL,5, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,6, 19.40GS{landerG(12)BAC>360
+OL,7, 20.00GMakari - Sisilian murhamysteerit
+OL,8,      G(12)BAC>360
+OL,9, 21.00GOnnen maaG(12)ETBAC>360 &357
+OL,10, 22.00GKino: Sound of Music - laulava
+OL,11,      GTrappin perheG(S)BAC>360 &357
 OL,12,K
 OL,13,K
 OL,14,K
@@ -23,8 +51,6 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,26,@oDDHqp

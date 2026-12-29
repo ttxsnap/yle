@@ -21,7 +21,7 @@ OL,15,K
 OL,16,FRunkosarjassa pelataan 34 kierrosta
 OL,17,K
 OL,18,K
-OL,19,B         Otteluseuranta s. 271
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
@@ -32,26 +32,26 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/4
 OL,2,K
-OL,3,Bma 28.12.
-OL,4,GKipin{       - Pyrint|      B82-78
-OL,5,GKataja       - Korihait     B70-75
-OL,6,GVilpas       - KTP-Basket   B92-97
-OL,7,GSeagulls     - Bisons       B83-70
-OL,8,K
-OL,9,Bke 30.12.
-OL,10,GLahti        - Seagulls     Fklo 18.30
-OL,11,GKauhajoki    - Vilpas       Fklo 18.30
-OL,12,GKorihait     - Kipin{       Fklo 18.30
-OL,13,GKTP-Basket   - Kataja       Fklo 18.30
-OL,14,GPyrint|      - Kouvot       Fklo 18.30
-OL,15,GBisons       - Honka        Fklo 18.30
+OL,3,Bke 30.12.
+OL,4,GLahti        - Seagulls     Fklo 18.30
+OL,5,GKauhajoki    - Vilpas       Fklo 18.30
+OL,6,GKorihait     - Kipin{       Fklo 18.30
+OL,7,GKTP-Basket   - Kataja       Fklo 18.30
+OL,8,GPyrint|      - Kouvot       Fklo 18.30
+OL,9,GBisons       - Honka        Fklo 18.30
+OL,10,K
+OL,11,Bla 2.1.2027
+OL,12,GKipin{       - KTP-Basket   Fklo 15.00
+OL,13,GKouvot       - Korihait     Fklo 16.00
+OL,14,GKauhajoki    - Bisons       Fklo 18.00
+OL,15,GSeagulls     - Pyrint|      Fklo 19.00
 OL,16,K
-OL,17,Bla 2.1.2027
-OL,18,GKipin{       - KTP-Basket   Fklo 15.00
-OL,19,GKouvot       - Korihait     Fklo 16.00
-OL,20,GKauhajoki    - Bisons       Fklo 18.00
-OL,21,GSeagulls     - Pyrint|      Fklo 19.00
-OL,22,B         Otteluseuranta s. 271
+OL,17,Bsu 3.1.2027
+OL,18,GHonka        - Lahti        Fklo 17.00
+OL,19,K
+OL,20,Bti 5.1.2027
+OL,21,GKTP-Basket   - Kouvot       Fklo 18.30
+OL,22,K
 OL,23,K
 PN,27203
 SC,0003

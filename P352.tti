@@ -1,80 +1,105 @@
 DE,Yle TV1 HD
 PN,35201
-SC,0000
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.55 Kokkonen KokkosestaET
-OL,5,GEre Kokkonen oli yksi suomalaisen tv-
-OL,6,Gviihteen uranuurtajista. H{n ohjasi
-OL,7,Gmy|s Uuno
-OL,8,GTurhapuro- ja V{{peli K|rmy -elokuvia
-OL,9,Gja perusti komedialle omistetun
-OL,10,Gteatterin. Kiti
-OL,11,GKokkonen kertoo is{ns{ el{m{st{ ja
-OL,12,Gty|st{.
-OL,13,A---------------------------------------
-OL,14,BKlo 23.52 Le bureau, vakoojaverkosto
-OL,15,A(12)
-OL,16,GKausi 4, 1/10. Kylm{{ kyyti{.
-OL,17,GMoskovassa piilotteleva Moukka laatii
-OL,18,Gsuunnitelmaa, jolla p{{sisi palaamaan
-OL,19,GPariisiin. Ranskan salaisen palvelun
-OL,20,Guusi johtaja panee tuulemaan, mink{
-OL,21,Gjohdosta voi pian p{it{ tippua.
-OL,22,K
-OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,35202
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 29.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.00 Suuri vainoA(12)ET
-OL,5,G1/4. Utopia. Neuvosto-Ven{j{lle siirtyy
-OL,6,G35 000 suomalaista sis{llissodan ja
-OL,7,G1930-luvun laman ajamana.
-OL,8,GSatojatuhansia puolalaisia j{{
-OL,9,Gneuvostolaan rajamuutosten vuoksi.
-OL,10,GUtopiasta kasvaa vankileirien ja
-OL,11,Gterrorin pes{.
-OL,12,A---------------------------------------
-OL,13,BKlo 22.55 Kokkonen KokkosestaET
-OL,14,GEre Kokkonen oli yksi suomalaisen tv-
-OL,15,Gviihteen uranuurtajista. H{n ohjasi
-OL,16,Gmy|s Uuno
-OL,17,GTurhapuro- ja V{{peli K|rmy -elokuvia
-OL,18,Gja perusti komedialle omistetun
-OL,19,Gteatterin. Kiti
-OL,20,GKokkonen kertoo is{ns{ el{m{st{ ja
-OL,21,Gty|st{.
+OL,4,BKlo 18.30 Peltsin toinen luontoET
+OL,5,GKausi 6, 5/6. S{hk|py|r{ll{ J{{merelle.
+OL,6,GPeltsi kokeilee onnistuuko
+OL,7,Gs{hk|py|r{ily Lapissa. Reitti kulkee
+OL,8,GSuomen puolelta aina Norjan Altaan
+OL,9,Gasti. L|ytyyk| latauspisteit{
+OL,10,Griitt{v{sti?
+OL,11,A---------------------------------------
+OL,12,BKlo 19.00 Chydeniukset Chydeniuksesta
+OL,13,B(S)ET
+OL,14,GKaj Chydenius oli suomalaisen
+OL,15,Gpoliittisen laululiikkeen johtohahmo,
+OL,16,Gjoka s{velsi yli 10000 laulua. Kalle ja
+OL,17,GJussi kertovat is{ns{ el{m{st{ ja
+OL,18,Gty|st{ Arto Nybergin haastattelussa.
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-PN,35203
+PN,35202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ma 28.12.
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 29.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.52 Le bureau, vakoojaverkosto
-OL,5,A(12)
-OL,6,GKausi 4, 1/10. Kylm{{ kyyti{.
-OL,7,GMoskovassa piilotteleva Moukka laatii
-OL,8,Gsuunnitelmaa, jolla p{{sisi palaamaan
-OL,9,GPariisiin. Ranskan salaisen palvelun
-OL,10,Guusi johtaja panee tuulemaan, mink{
-OL,11,Gjohdosta voi pian p{it{ tippua.
+OL,4,BKlo 20.00 Vain muutaman gramman t{hden
+OL,5,ET
+OL,6,G"Lapiolla ei el{", tiet{v{t
+OL,7,Gkullankaivajat Jukka Kela ja
+OL,8,GMullisaukko. Silti ei lapio k{dest{
+OL,9,Gvaivu. Miten ja miksi miehet pit{v{t
+OL,10,Gelossa Lapin kultaperinnett{? O: Anja
+OL,11,GAhola. (2007) (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 21.00 Itse asiassa kuultuna: Ralf
+OL,14,BGothoniET
+OL,15,GPianisti, kamarimuusikko, professori
+OL,16,GRalf Gothoni on tehnyt huikean
+OL,17,Gkansainv{lisen uran. Haastattelijana
+OL,18,GJuho-Pekka Rantala.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.57 Suuri vainoA(12)ET
+OL,5,G2/4. Ep{luulo. Solovetskin
+OL,6,Gkeskitysleirille tuomittu
+OL,7,Gsuomalaisetsiv{ kohtaa Stalinin vainot.
+OL,8,GKulakkien jahti tiivistyy Ukrainaan,
+OL,9,Gjossa jopa 4 miljoonaa ihmist{ kuolee
+OL,10,Gtietoisen n{lkiinnytt{misen takia
+OL,11,Gvuosina 1932-33.
 OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
+PN,35204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 29.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.50 El{m{ni tarinaA(12)
+OL,5,G1/3. Ruth (Kate Winslet) seuraa
+OL,6,Gvoimattomana vierest{, kun h{nen teini-
+OL,7,Gik{inen tytt{rens{ Freya vet{ytyy yh{
+OL,8,Gsyvemm{lle omaan maailmaansa.
+OL,9,GSosiaalisen median myrkylliset paineet
+OL,10,Gja kasvava ahdistus murentavat nuoren
+OL,11,Gmielenterveytt{, ja Ruthin ep{toivoiset
+OL,12,Gyritykset auttaa lastaan muuttuvat
+OL,13,Gjatkuvaksi nuorallak{velyksi.
+OL,14,GL|yt{v{tk| {iti ja tyt{r en{{ yhteytt{
+OL,15,Gtoisiinsa ennen kuin on liian
+OL,16,Gmy|h{ist{?
 OL,17,K
 OL,18,K
 OL,19,K

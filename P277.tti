@@ -4,17 +4,17 @@ SC,0000
 PS,8140
 OL,1,B]DNBA-KORIPALLO         D]G29.12.  1/1
 OL,2,K
-OL,3, Toronto      - New Orleans     G02.30
-OL,4,K
-OL,5, Boston       - Cleveland       G03.00
-OL,6,K
-OL,7, Phoenix      - Golden State    G04.00
+OL,3, Toronto      - New Orleans B   108-95
+OL,4,B(27-26, 28-26, 31-17, 22-26)
+OL,5,K
+OL,6, Boston       - Cleveland   B   134-120
+OL,7,B(31-26, 29-30, 35-37, 39-27)
 OL,8,K
-OL,9, Denver       - Minnesota       G05.30
-OL,10,K
+OL,9, Phoenix      - Golden StateF    93-86
+OL,10,F(21-26, 39-21, 31-33, 2-6)
 OL,11,K
-OL,12,K
-OL,13,K
+OL,12, Denver       - Minnesota   F    10-14
+OL,13,F(10-14)
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +25,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

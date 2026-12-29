@@ -1,23 +1,78 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          Ma 28.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 15.35 Unelmakoti: dokumentti
-OL,5,GKausi 2. Ilman alkuper{isosia, osa 2.
-OL,6,GKuisti puretaan ja laajennusprojekti
-OL,7,Gvoi alkaa. Olohuoneen suunnittelu
-OL,8,Gtarjoaa haastetta, sill{ perhe
-OL,9,Gtarvitsee sohvan viereen pienen
-OL,10,Gjumppasalin.
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land:
+OL,5,BKoko Suomi
+OL,6,G10/10. Suomi koko kauneudessaan
+OL,7,Gilmakuvissa nietoksissa ja kes{n
+OL,8,Gkukkeudessa. Jaksossa matkataan l{pi
+OL,9,Gkoko Suomen Lapista Helsinkiin. Kooste
+OL,10,Gkauden parhaista kuvista. Suomalainen
+OL,11,Gslow-tv-ohjelmasarja. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 6.51 Nimip{iv{onnittelu: 29.12.
+OL,14,GOnnea, Rauha!
+OL,15,A---------------------------------------
+OL,16,BKlo 6.52 Kuu ja min{B(S)ET
+OL,17,GJupunen vierailee sillalla. Herra
+OL,18,GSipuli on iloinen, koska h{nen paras
+OL,19,Gyst{v{ns{ Jupunen lupaa tulla k{ym{{n
+OL,20,Gteell{ h{nen sillallaan. Herra Sipuli
+OL,21,Godottelee yst{v{{ns{, mutta mihin
+OL,22,GJupunen on joutunut?
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.15 MaijuliB(S)ET
+OL,5,GLumit|iss{. P{iv|l{n kaupungissa on
+OL,6,Gtupruttanut lunta. Maijulin perhe on
+OL,7,Gl{hd|ss{ ukin ja mummon luo
+OL,8,Gp{iv{lliselle, mutta auto onkin
+OL,9,Ghautautunut lumen alle. Ei auta muu
+OL,10,Gkuin kaivaa auto esiin.
+OL,11,A---------------------------------------
+OL,12,BKlo 7.21 RikkeB(S)ET
+OL,13,GS{{tytt|. Rikke, Topias ja Henrietta
+OL,14,Gleikkiv{t tv:t{. Heid{n on oltava
+OL,15,Ghiljaa, koska {iti kirjoittaa
+OL,16,Gartikkelia lehteen. Henrietta p{{tt{{
+OL,17,Gesitell{ s{{n, koska se on mukavaa ja
+OL,18,Ghiljaista.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.27 TipoB(S)ET
+OL,5,GJ{{tynyt p{{maja. On pakkasta ja
+OL,6,GTipotiimin p{{maja on j{{tynyt niin
+OL,7,Gpahasti, ett{ sinne ei p{{se sis{lle.
+OL,8,GNyt on keksitt{v{ keino, jolla
+OL,9,Gsulatetaan sen sein{t.
+OL,10,A---------------------------------------
+OL,11,BKlo 7.35 MuruB(S)ET
+OL,12,GLumity|t{. Muru ja Atte ovat l{hd|ss{
+OL,13,Gkelkkailemaan, mutta kelkka meneekin
+OL,14,Grikki. Yst{vykset p{{tt{v{t perustaa
+OL,15,Gyrityksen, jonka tarkoituksena on
+OL,16,Ghankkia rahat uuteen kelkkaan.
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +80,247 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.46 Pii ja PojuB(S)ET
+OL,5,GPii ja porsaat. Pii auttaa pient{
+OL,6,Gvuohipaimen Mollaa, t{m{n vuohia ja
+OL,7,Gkolmea pient{ porsasta rakentamaan
+OL,8,Gvahvan talon, jota iso paha
+OL,9,Grobosusikaan ei saa puhkuttua kumoon.
+OL,10,A---------------------------------------
+OL,11,BKlo 7.59 Oktonautit ja vesil{isten
+OL,12,BjouluB(S)ET
+OL,13,GOktonautit ja vesil{isten joulu.
+OL,14,GOktonautit joutuvat pulaan
+OL,15,Gtutkimusretkell{, ja vain Tumppi ja
+OL,16,Gvesil{iset voivat auttaa heit{.
+OL,17,GP{{sev{tk| yst{vykset jouluksi kotiin?
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.29 Rossi ja RymyB(S)ET
+OL,5,GViluista menoa. Lumimyr{k{n l{hestyess{
+OL,6,GRossi alkaa rakentaa maailman
+OL,7,Gmahtavinta j{{rataa, mutta flunssa
+OL,8,Gyll{tt{{ h{net. Vaikka kaverit neuvovat
+OL,9,Glep{{m{{n, Rossia ei pys{yt{ mik{{n.
+OL,10,A---------------------------------------
+OL,11,BKlo 8.40 Nimip{iv{onnittelu: 29.12.
+OL,12,GOnnea, Rauha!
+OL,13,A---------------------------------------
+OL,14,BKlo 8.44 AthleticusB(S)
+OL,15,GLeijaskeittaus. Norsun uudenkarhea
+OL,16,Gskeitti saa uuden ulottuvuuden
+OL,17,Gtuulisena p{iv{n{.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.46 Belfort & LupinB(S)ET
+OL,5,GKuninkaallinen hevosn{yt|s.
+OL,6,GVersaillesin hevosn{yt|s l{hestyy,
+OL,7,Gmutta Bukefalos-hevonen ei pysty
+OL,8,Gesiintym{{n. Belfort ja Lupin etsiv{t
+OL,9,Gapua linnan kirjastosta ja l{{ketieteen
+OL,10,Gparista.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.08 Patu-koiraA(7)ET
+OL,13,GEr{-Patu. Lolan perhe ja yst{v{t
+OL,14,Gl{htev{t telttaretkelle. El{imet
+OL,15,Gtekev{t tuttavuutta mets{ss{ asuvan
+OL,16,G{k{isen karhun kanssa, kun Lolan is{
+OL,17,Gkoettelee nuoruutensa
+OL,18,Ger{nk{yntitaitoja. Vaan miten k{y, kun
+OL,19,Glapset j{{v{t leiriin?
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.31 Quentin Blaken tarinoitaB(S)ET
+OL,5,GKatuenkelit. Enkeliyst{vykset Nopsu ja
+OL,6,GHupsu tahtovat auttaa katutaitelija
+OL,7,GSimoa, jotta kaikki kansa n{kisi t{m{n
+OL,8,Gupeat piirrokset. He lainaavat Simolle
+OL,9,Gtaikakyn{ns{ ja lenn{tt{v{t h{net
+OL,10,Gkaupungin halki piirustuskisaan.
+OL,11,A---------------------------------------
+OL,12,BKlo 10.00 Risto R{pp{{j{ ja Liukas
+OL,13,BLennartB(S)ET
+OL,14,GRauha etsii sopivaa is{hahmoa Ristolle.
+OL,15,GNiinp{ Lennart muuntautuu valepukuineen
+OL,16,Gerilaisiksi hurmureiksi tehd{kseen
+OL,17,Gvaikutuksen Rauhaan, ja pian lasten
+OL,18,Gkes{ on t{ynn{ hulluja k{{nteit{. O:
+OL,19,GTimo Koivusalo (Suomi 2014) (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35308
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.20 Stanley Tucci Italiassa
+OL,5,GKausi 2, 1/8. Venetsia. Venetsia on
+OL,6,Gperinteinen maustekaupan keskus.
+OL,7,GAsukkaat ovat osanneet hy|dynt{{
+OL,8,Ghedelm{llisen maaper{n antimia. Tucci
+OL,9,Gmaistelee lukuisia paikallisia
+OL,10,Gherkkuja, mm. cicchetti-v{lipaloja ja
+OL,11,Gmustekalarisottoa. (U)
+OL,12,K
+OL,13,A---------------------------------------
+OL,14,BKlo 12.00 ReinikainenB(S)ET
+OL,15,G1/15. Kun toimeen tartutaan.
+OL,16,GKomediasarja konstaapeli Reinikaisesta,
+OL,17,Gjoka muuttaa H{meenper{lt{ kaupunkiin,
+OL,18,Goppii puhumaan k{sill{{n ja tutustuu
+OL,19,Gj{rjestyspoliisin ty|h|n. (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35309
+SC,0009
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.35 Seitsem{s taivasET
+OL,5,GKun paniikki iskee, on parasta oppia
+OL,6,Ghengitt{misen taito. Vieraana Suomen
+OL,7,GKansallisteatterissa p{{johtajan
+OL,8,Gteht{viss{ juuri aloittanut Mika
+OL,9,GMyllyaho. (2011)(U)
+OL,10,A---------------------------------------
+OL,11,BKlo 13.25 Vintage-valtakuntaET
+OL,12,GK3, 4/10 Ulrika ensimm{inen ja
+OL,13,Gromuruhtinaat. Vanha sk|nari kutsuu
+OL,14,Gromuruhtinaat Haminaan. Ulrika
+OL,15,Gkruunataan Tervasaaren kuningattareksi.
+OL,16,GVintage-miehet l|yt{v{t palan Suomen
+OL,17,Gsotahistoriaa. (2020)(U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35310
+SC,0010
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.55 Islannin pojat Isossa-
+OL,5,BBritanniassa
+OL,6,GIslantilaiset Andri Freyr Vidarsson ja
+OL,7,GAndri Freyr Hilmarsson ovat yst{vi{ ja
+OL,8,Gnimikaimoja. Nyt he l{htev{t Isoon-
+OL,9,GBritanniaan etsim{{n Hilmarssonin
+OL,10,Gsuurta idolia, n{yttelij{ Rowan
+OL,11,GAtkinsonia, joka tunnetaan parhaiten
+OL,12,Groolihenkil|st{{n Mr. Bean. Samalla he
+OL,13,Gtutustuvat maan eri osiin ja
+OL,14,Gerikoisuuksiin Mr. Beanin
+OL,15,Gjalanj{ljiss{.
+OL,16,A---------------------------------------
+OL,17,BKlo 14.21 Er{tulillaET
+OL,18,GPitk{ soutumatka karun kauniissa
+OL,19,GLoviisan saaristossa huipentuu
+OL,20,Gnuotiolla valmistettuun kalasoppaan.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,26,@ndN]oy
+PN,35311
+SC,0011
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.50 Kauppakaupunkien aarteita
+OL,5,GKausi 4, 10/10. Asiantuntijat arvioivat
+OL,6,Gvanhoja tanskalaisia esineit{.
+OL,7,GOmistajan ilme muuttuu iloiseksi, kun
+OL,8,GJens Juelin taulu arvioidaan paljon
+OL,9,Galkuper{ist{ arvokkaammaksi. Kuka
+OL,10,Gostajista onnistuu saamaan Salton
+OL,11,Gmaljakon? (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 15.50 Unelmakoti: dokumentti
+OL,14,GKausi 2. Ilman alkuper{isosia, osa 3.
+OL,15,GLeikkauksen j{lkeen Alexanderilla on
+OL,16,Gedess{{n paljon treeni{. Potilaan
+OL,17,Gtoipuessa perheen koti valmistuu ja
+OL,18,Grinnetontista tehd{{n aiempaa
+OL,19,Gesteett|m{mpi.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35312
+SC,0012
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G12/12
+OL,2,Qj5$S]ATV2:n ohjelmia          Ti 29.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.20 Unelmakoti Sisiliassa -
+OL,5,Bvintagematka
+OL,6,G6/6. Marien ja Susannen reissu halki
+OL,7,GEuroopan alkaa l{het{ loppuaan.
+OL,8,GViimeinen pys{hdyspaikka ennen Sisiliaa
+OL,9,Gon kiivaana sykkiv{ Napoli. Kaupunki
+OL,10,Gkuitenkin yll{tt{{ siskokset, sill{
+OL,11,Gvain muutaman portaan p{{ss{ kaupungin
+OL,12,Gvilin{st{ on maan alle j{{nyt osa
+OL,13,Ghistoriallista Napolia. Napolin j{lkeen
+OL,14,Gsiskokset ovat lopulta perill{ Palazzo
+OL,15,GCirillossa Sisiliassa. Heill{ on
+OL,16,Gmukanaan kaikki l|yt|ns{, mutta my|s
+OL,17,Gmatkan aikana luodut muistot. Nyt on
+OL,18,Gaika j{rjest{{ yst{vien kanssa juhlat,
+OL,19,Gja siell{ siskoksia odottaakin
+OL,20,Gliikuttava yll{tys. (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354

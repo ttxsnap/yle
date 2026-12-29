@@ -3,7 +3,7 @@ PN,83701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/5
+OL,1,Q]SZ        uzW 6iV 7iR 7iW e:    G 1/6
 OL,2,Q]SZ        5jW 7kV 7!R 7!W j5
 OL,3,R  #dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#dp&#
 OL,4,T]QZ  6#S uzW 7iV k7U f3R k7Q }~S 6iW f3
@@ -30,7 +30,7 @@ PN,83702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,ZW              $           $    "G 2/5
+OL,1,ZW              $           $    "G 2/6
 OL,2,ZW   "            `      0          "
 OL,3,ZW        (                   `
 OL,4,ZW                 0    YS    `0p0p0
@@ -57,7 +57,7 @@ PN,83703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,K                                 G 3/5
+OL,1,K                                 G 3/6
 OL,2,G Q`||0     05     `||0     05
 OL,3,G Q~o4   py!     ~o4   py!
 OL,4,GW>sssss;4n$Q/~5    W>sssss;4n$Q/~5
@@ -84,7 +84,7 @@ PN,83704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,R?|, )fy.7*8{9;v8f8!`$ ,fy/7?9{92oG 4/5
+OL,1,R?|, )fy.7*8{9;v8f8!`$ ,fy/7?9{92oG 4/6
 OL,2,R!!) (+" !""* ^%+U|Rq, 8+* !!"*"  !*")"*
 OL,3,^U]Phyj(l7|kjoj:eh4H?'!
 OL,4,^U]Pjj*/u/z547~uzH'
@@ -111,7 +111,7 @@ PN,83705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,Rx|0xt xth|4xtF'sW(=R ,,,,$|h4`|tG 5/5
+OL,1,Rx|0xt xth|4xtF'sW(=R ,,,,$|h4`|tG 5/6
 OL,2,R*%j5k5j5  Qp|||pR cssh7z%~a?jaa?b
 OL,3,S+}0~5j5j7 Q./////-S ,$~o3h?%w!z%,
 OL,4,S|j5j5j5j5?W.////-S3h7"ja?j5k%?bs
@@ -134,3 +134,29 @@ OL,20,TguWk2S+!"q}.,|5j},-~r!V+!W`?Tj?w
 OL,21,T}tW#T `S"/|tppppp|/!T~0W #T`wo
 OL,22,T}||||tppppppppppx||||~
 OL,23,D]FIn all bad stores 25 December 2026!
+PN,83706
+SC,0006
+PS,8140
+CT,8,T
+OL,1,G  W   u5w5w5w555 7jzj;jjs"7jkkj{jG 6/6
+OL,2,D] W   %%%%% % *  -*****(. %*****(.
+OL,3,D]G    HYY[[ JOULUA JA UUTTA VUOTTA
+OL,4,E28
+OL,5,K
+OL,6,K
+OL,7,K
+OL,9,G Q   `~4
+OL,10,G  Q x?!j%S            `ppppppppppppppp
+OL,11,GQ  j5W S            j             j
+OL,12,GS`W              S j Q|$ S h,,,l|j{
+OL,13,GSj}|||tGZZZ          S jjW,GzzSjQ`Sj{j
+OL,14,^Sj        V|4   S^jSQt( Sj   j~j~
+OL,15,^SjQt     AQ5   ^Sjj/Q|~ Sj
+OL,16,^SjQW  V z0    Sjjhj5 55 jjj
+OL,17,GSj  k#k!    j             j
+OL,18,^Sjk  j j Q| Sj
+OL,19,^SjjQ|||WWQ~ S"sssssssssssssss
+OL,20,^Sj||||||||QWWQQ  S7#############k
+OL,21,GSj  h h 5 5             j
+OL,22,GSj  j j 5 5             j
+OL,23,D]GMore teletext goodness^W,,,,,,,,,,G>

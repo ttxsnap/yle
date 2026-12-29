@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Maanantai 28.12.
+CT,8,T
+OL,1,E]         G]                   E D 1/2
+OL,2,E]GNELONEN G]E    Tiistai 29.12.
 OL,3,U#########^W############################
-OL,4,G17.45GSuomen huutokauppakeisari
-OL,5,G18.45GYksin kotona 2 - eksynyt New
-OL,6,G     GYorkissa (7)
-OL,7,G21.00GTOKIO-TAMPERE
-OL,8,G22.00GTulossa: Pelkokerroin - Kauhujen
-OL,9,G     GKartano
-OL,10,G22.05GKorisliiga 360
-OL,11,G22.10GNuija ja tosinuija kaks (12)
-OL,12,G00.15GPoliisit 2022 (7)
-OL,13,G01.15GPoliisit 2022 (7)
-OL,14,G02.15GKuppilat kuntoon, Gordon Ramsay!
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4,G06.00GBing
+OL,5,G06.05GMuumilaakson tarinoita
+OL,6,G06.30GSunny Bunnies
+OL,7,G06.35GSunny Bunnies
+OL,8,G06.40GSmurffit
+OL,9,G06.50GLEGO Friends: Uusi luku
+OL,10,G07.00GLEGO Ninjago: Lohik{{rmeiden
+OL,11,G     Gnousu
+OL,12,G07.25GMiraculous: Ladybugin ja Cat
+OL,13,G     GNoirin seikkailut
+OL,14,G07.45GSonic Boom (7)
+OL,15,G08.00GHuvila & Huussi
+OL,16,G08.55GIS esitt{{: Sain sen videolle
+OL,17,G09.00GUusi alku etel{ss{
+OL,18,G10.00GMaryn helpot kokkailut
+OL,19,G10.30GJaksa paremmin
+OL,20,G11.00GSuomen huutokauppakeisari
+OL,21,G12.00GT{htiarpa
+OL,22,G13.45GValitut Palat Collection
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/2
+OL,2,E]GNELONEN G]E    Tiistai 29.12.
+OL,3,U#########^W############################
+OL,4,G14.00GValitut Palat Collection
+OL,5,G14.15GValitut Palat Collection
+OL,6,G14.30GValitut Palat Collection
+OL,7,G14.45GValitut Palat Collection
+OL,8,G15.00GUusi alku etel{ss{
+OL,9,G16.00GUusi alku etel{ss{
+OL,10,G17.00GKuppilat kuntoon, Gordon Ramsay!
+OL,11,G18.00GIS esitt{{: Sain sen videolle
+OL,12,G18.05GKorisliiga 360
+OL,13,G18.10GTulossa: The Voice of Finland
+OL,14,G18.15GPertsa ja Kilu (7)
+OL,15,G20.00GYksin kotona 3 (7)
+OL,16,G22.00GTulossa: Syke
+OL,17,G22.05GSuomen huutokauppakeisari
+OL,18,G23.05GTulossa: Poliisit 24/7
+OL,19,G23.10GTOKIO-TAMPERE
+OL,20,G00.10GPoliisit 2022 (7)
+OL,21,G01.10GPoliisit 2022 (7)
+OL,22,G02.10GKuppilat kuntoon, Gordon Ramsay!
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300
