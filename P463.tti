@@ -3,21 +3,21 @@ PN,46301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat ]lborg (63)  29.12G 1/4
-OL,3,F5.l{ht| T75-1      F6.l{ht| T75-2
-OL,4, L{mminveriset       L{mminveriset
-OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
-OL,6, G1 Lillie Vang*     G1 Klinton*
-OL,7, G2 Lady Gaga*       G2 Alvin C G*
-OL,8, G3 Red MadonnaF2160 G3 Ingmar Banker*
-OL,9, A4 Gaagaa Pearl*    G4 Landmark River*
-OL,10, G5 Eileen Edwards*  G5 Joy Me*
-OL,11, G6 Lafayette*       G6 Forest Jet*
-OL,12, G7 Linda Bork*      G7 Galant Lund*
-OL,13, G8 Just Time*       G8 Jomo Cash*
-OL,14, G9 Leonora by F2180
-OL,15,G10 Hej Bork*
-OL,16,G11 Hit Me*
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 1/4
+OL,3,F3.l{ht| T75-1      F4.l{ht| T75-2
+OL,4, L{mminveriset       Kylm{veriset
+OL,5, Ryhm{ajo 2640 m     Ryhm{ajo 2140 m
+OL,6, G1 Glamour Valley   G1 N.P. Armas
+OL,7, G2 Oligarch         G2 Lumi-Pete
+OL,8, G3 Mansester        G3 Aarteen Kruuna
+OL,9, G4 Hall of Hearts   G4 Saran Hurling
+OL,10, G5 Birchwood Beast  G5 Myrskyn S{vel
+OL,11, G6 Kronos           G6 Suurmies
+OL,12, G7 John Hoss        G7 Nuoralan Celeste
+OL,13, G8 Onassis Fortis   G8 Aamut{hti
+OL,14,                     G9 Tyrsky
+OL,15,                    A10 Wisker
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -29,76 +29,74 @@ PN,46302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat ]lborg (63)  29.12G 2/4
-OL,3,F7.l{ht| T75-3      F8.l{ht| T75-4
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 2/4
+OL,3,F5.l{ht| T75-3      F6.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Tasoitusajo 3140 m  Ryhm{ajo 1640 m
-OL,6, G1 Edz*             G1 Lille ]strup*
-OL,7, G2 Licorice Cash*   G2 Morten's K}sg}rd
-OL,8, G3 Hoss Power*      G3 Kong Arthur*
-OL,9, G4 Kaiser Faust*    G4 Lady Star K J*
-OL,10, G5 Precious Boy A J G5 Jeanne d'Arc*
-OL,11, G6 Greenday Tir*    G6 H|wings Fabio*
-OL,12, G7 Ice Cool SuF3160 G7 Marianne Banker*
-OL,13, G8 Jacks Cross*     G8 Kalina Magic*
-OL,14, G9 Gibson S H*      G9 Liverpool F C*
-OL,15,G10 Challenge AcceptG10 Lonely Shadow*
-OL,16,A11 Kaley D C* F3200G11 Paola Zandbergen
-OL,17,                    G12 Moxley L C*
+OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
+OL,6, G1 Goolagong Zet    G1 Neo Savoy
+OL,7, G2 Piece Of Anemone A2 Farmer's Rebelle
+OL,8, G3 Stoneisle Unique G3 Rigoletto
+OL,9, G4 Francoise S.H.   A4 Duo De La Vie
+OL,10, G5 Lady Marinet     G5 Shackhills Hero
+OL,11, G6 Stonecapes Unity G6 Sahara Comeundon
+OL,12, G7 Credit To Easy   G7 Sisu Sun
+OL,13, G8 Tropic Thunder   G8 Smoked Gekko
+OL,14,                     G9 Senorita
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-OL,26,@sdLYo|
 PN,46303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat ]lborg (63)  29.12G 3/4
-OL,3,F9.l{ht| T75-5      F10.l{ht| T75-6
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 3/4
+OL,3,F7.l{ht| T75-5      F8.l{ht| T75-6
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Letsdance*       G1 Demon*
-OL,7, G2 Luna Lovegood*   G2 E Type Cash*
-OL,8, G3 Showman*         G3 Jane Hall*
-OL,9, G4 Cecilia Banker*  G4 Lonesomerider*
-OL,10, G5 Runner Lobell*   G5 Go On Gardenia*
-OL,11, G6 Ivy League*      G6 Diamant \stervan
-OL,12, G7 Make Me Giggle*  G7 Karat C N*
-OL,13, G8 Ma Belle*        G8 Just Hans*
-OL,14, G9 Giovanni*        G9 Four Guys Dream*
-OL,15,G10 Lexciting*      G10 Coquaholy*
-OL,16,G11 Kaos*           G11 Daniel Hazelaar*
-OL,17,G12 Joe Roberts*
+OL,6, G1 Cold Heart       G1 Fly By Me
+OL,7, G2 Ms Fiery         G2 Global Beware
+OL,8, G3 Cold Case        G3 Com Milton
+OL,9, G4 Lapland Lights   G4 Consalvo
+OL,10, A5 Gulangyu Island  G5 Heradames
+OL,11, G6 Iron Vader       G6 Good Morning
+OL,12, G7 Goldhero         G7 Callela Ikaros
+OL,13, G8 Capum            A8 Astrum
+OL,14, G9 Galaxy Combo     G9 Amazing Player
+OL,15,G10 Sirene d'Inverne
+OL,16,G11 Seaside Vice
+OL,17,G12 Gabrielle Tie
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-OL,26,@sDP`ot
 PN,46304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat ]lborg (63)  29.12G 4/4
-OL,3,F11.l{ht| T75-7
-OL,4, L{mminveriset
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 4/4
+OL,3,F9.l{ht| T75-7
+OL,4, Kylm{veriset
 OL,5, Ryhm{ajo 2140 m
-OL,6, G1 Hyacinth*
-OL,7, G2 Jokes On Me*
-OL,8, G3 M T Top Notch*
-OL,9, G4 Last Blood*
-OL,10, G5 Grantorino Font*
-OL,11, G6 Huxi*
-OL,12, G7 Indian Summer*
-OL,13, G8 Kleopatra S F*
-OL,14, G9 Kissed by Rain*
-OL,15,G10 Lookerbie Diamon
-OL,16,G11 Toogoodtoulouse*
-OL,17,G12 Jacobite*
+OL,6, G1 Morison
+OL,7, G2 Tuuskanen
+OL,8, G3 Caijus
+OL,9, A4 Vixeli
+OL,10, A5 Tangen Ove*
+OL,11, G6 Paavolan Hurmos
+OL,12, G7 Elan
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

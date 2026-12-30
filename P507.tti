@@ -3,7 +3,35 @@ PN,50701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 1/5
+OL,1,D]GKymenlaakso         KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BYIT:lle kolmas datakeskus Kouvolan
+OL,4,Balueelle - arvo 290 miljoonaa euroa
+OL,5,GNyt ilmoitetun hankkeen arvioidaan
+OL,6,Gvalmistuvan vuonna 2028.
+OL,7,FRakennusyhti| YIT rakentaa
+OL,8,Fdatakeskusyhti| Atnorthille kolmannen
+OL,9,Fdatakeskuksen Kouvolan FIN04-
+OL,10,Fdatakeskuskampukselle Myllykoskelle,
+OL,11,Fyhti| tiedottaa.
+OL,12,GHankkeen arvo on noin 290 miljoonaa
+OL,13,Geuroa. Tiedotteen mukaan rakennusty|t
+OL,14,Gk{ynnistyv{t v{litt|m{sti.
+OL,15,FNoin 24 000 neli|metrin laajuisen
+OL,16,Fdatakeskuksen arvioidaan valmistuvan
+OL,17,Fvuonna 2028.
+OL,18,GAlueelle on jo ennest{{n rakennettu ja
+OL,19,Gsuunnitteilla useita datakeskuksia eri
+OL,20,Grakennuttajilta. T{ll{ hetkell{
+OL,21,GAtnorthin datakeskuskokonaisuuteen
+OL,22,Gkuuluu Myllykoskella ja Ummeljoella
+OL,23,Gyhteens{ 12 konesalirakennusta.
+OL,26,@lDEJOh
+PN,50702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKymenlaakso         TIISTAI    G 2/5
 OL,2,K
 OL,3,BSiniset vilkkuvalot v{istyv{t
 OL,4,Bsuojateiden varsilta, mutta E18-tiell{
@@ -27,11 +55,11 @@ OL,21,Guudistettu tieliikennelaki, jonka
 OL,22,Gmukaan sininen vilkkuva valo on varattu
 OL,23,Gvain h{lytysajoneuvoille.
 OL,26,@mdReOh
-PN,50702
-SC,0002
+PN,50703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 2/5
+OL,1,D]GKymenlaakso         TIISTAI    G 3/5
 OL,2,K
 OL,3,BNuoret suunnittelivat v{kivaltaista
 OL,4,Bpakoa lastensuojelun yksik|st{
@@ -55,11 +83,11 @@ OL,21,Fanastaneet auton ja jonkun
 OL,22,Fmaksuv{lineen sek{ poistuneet
 OL,23,Fp{{kaupunkiseudulle.
 OL,26,@mDFLOh
-PN,50703
-SC,0003
+PN,50704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 3/5
+OL,1,D]GKymenlaakso         TIISTAI    G 4/5
 OL,2,K
 OL,3,BKymenlaakson j{te varoittaa
 OL,4,Basiakkaitaan mahdollisesta
@@ -82,11 +110,11 @@ OL,20,Fhenkil|tietoja, kuten nimi{,
 OL,21,Fs{hk|postiosoitteita ja
 OL,22,Fpuhelinnumeroita.
 OL,23,K
-PN,50704
-SC,0004
+PN,50705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 4/5
+OL,1,D]GKymenlaakso         TIISTAI    G 5/5
 OL,2,K
 OL,3,BKahvilat eiv{t koskaan kannattaneet
 OL,4,BKotkan moottoritien varrella -
@@ -110,31 +138,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@lDO^Oh
-PN,50705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKymenlaakso         TIISTAI    G 5/5
-OL,2,K
-OL,3,BHotelli Leikarin entisille yritt{jille
-OL,4,Bsyytteet talousrikoksista Kotkassa
-OL,5,GSyytetyt py|rittiv{t Hotelli Leikaria
-OL,6,Gvuosina 2017-2022.
-OL,7,FSyytt{j{ on nostanut syytteen
-OL,8,Fkotkalaisen Hotelli Leikarin
-OL,9,Fmajoitustoimintaa harjoittanutta Hotel
-OL,10,FScandinavia oy:ta vastaan.
-OL,11,GYritys toimi Hotelli Leikarissa
-OL,12,G2.10.2017-29.12.2022.
-OL,13,FSyytt{j{n mukaan asiassa on kyse
-OL,14,Fep{illyst{ yhti|n varojen
-OL,15,Fv{{rink{yt|st{ ja kirjanpidon
-OL,16,Fep{selvyyksist{ sek{ kolmen osakkaan
-OL,17,Fomista veropetosep{ilyist{.
-OL,18,GYksi syytetyist{ on liikemies Artur
-OL,19,GKaraman.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ndFMOhtDEJOh

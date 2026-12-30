@@ -3,7 +3,34 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 1/5
+OL,1,D]GLappi               KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BValtiovarainministeri| ei k{ynnist{
+OL,4,BKemin esitt{m{{ erityist{
+OL,5,Bkuntajakoselvityst{
+OL,6,GP{{tt{j{t ovat linjanneet, ett{ asia
+OL,7,Gkannattaa hoitaa vasta sitten, kun se
+OL,8,Gon erityisen vaikeaa, kommentoi Kemin
+OL,9,Gkaupunginjohtaja Matti Ruotsalainen.
+OL,10,FValtiovarainministeri| ei m{{r{{
+OL,11,Ferityist{ kuntajakoselvityst{ Kemin,
+OL,12,FKeminmaan ja Simon v{lille. Selvityksen
+OL,13,Ftekemist{ esitti Kemi.
+OL,14,GKemi perusteli esityst{{n
+OL,15,Gtaloudellisilla seikoilla,
+OL,16,Gyhdyskuntarakenteella ja
+OL,17,Gv{est|kehityksell{.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               TIISTAI    G 2/5
 OL,2,K
 OL,3,BT{m{ kyl{tie j{rkytti turistit niin
 OL,4,Bpahasti, ett{ matkailuyritt{j{n piti
@@ -27,11 +54,11 @@ OL,21,Fmaanantai-iltaan menness{ sit{ oli
 OL,22,Fkatsottu yli 240 000 kertaa ja
 OL,23,Fkommentteja oli yli sata.
 OL,26,@mdHQOh
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 2/5
+OL,1,D]GLappi               TIISTAI    G 3/5
 OL,2,K
 OL,3,BTeuvo Lehtola kuvasi inarilaisia 40
 OL,4,Bvuotta, ja nyt tuhansille kasvoille
@@ -54,11 +81,11 @@ OL,20,Fkertoo, ett{ vanhojen kuvien katselu
 OL,21,Ftuo mukanaan iloisia muistoja, mutta
 OL,22,Fmy|s kaipuuta menneeseen aikaan.
 OL,23,K
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 3/5
+OL,1,D]GLappi               TIISTAI    G 4/5
 OL,2,K
 OL,3,BPoikkeuksellinen kokeilu paljasti:
 OL,4,Bl{{kint{helikopterin toimintamatka ei
@@ -81,11 +108,11 @@ OL,20,FKokeilusta on saatu p{{osin hyvi{
 OL,21,Fkokemuksia, ja yhteisty| on
 OL,22,Fosoittautunut tarpeelliseksi.
 OL,23,K
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TIISTAI    G 4/5
+OL,1,D]GLappi               TIISTAI    G 5/5
 OL,2,K
 OL,3,BKaksi kuljettajaa loukkaantui
 OL,4,Bnokkakolarissa Saarisel{ll{
@@ -107,31 +134,4 @@ OL,19,Fkuljettajan ensihoitoon.
 OL,20,GOnnettomuuspaikalla Laanilan
 OL,21,Getel{puolella on pelastuslaitoksen
 OL,22,Gmukaan tavallinen talvikeli.
-OL,23,K
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TIISTAI    G 5/5
-OL,2,K
-OL,3,BEpassilla on maksettu enn{tysm{{r{
-OL,4,Bkalastonhoitomaksuja
-OL,5,GLuontoharrastukset sis{ltyv{t ensi
-OL,6,Gvuodesta alkaen ty|nantajien tarjoamien
-OL,7,Gverottomien liikunta- ja
-OL,8,Gkulttuurietujen piiriin.
-OL,9,FLuontoharrastusten lis{{minen
-OL,10,Fverottomien liikunta- ja
-OL,11,Fkulttuurietujen piiriin on innostanut
-OL,12,Fkalastajat ostamaan
-OL,13,Fkalastonhoitomaksuja ty|suhde-edulla.
-OL,14,GMets{hallituksen mukaan kalastajat ovat
-OL,15,Glunastaneet jo 25 000 ensi vuoden
-OL,16,Gkalastonhoitomaksua. Niist{ noin 80
-OL,17,Gprosenttia eli noin 20 000 on maksettu
-OL,18,GEpassilla.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
 OL,23,K

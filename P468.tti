@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 1/6
-OL,2,D]GJokimaa (03)          18:07
+OL,2,D]GJokimaa (03)          18:07 klo 11:56
 OL,3,K
 OL,4,                   G1. l{ht|A
 OL,5,                   G2. l{ht|A
@@ -13,12 +13,12 @@ OL,7,F75-1              G3. l{ht|A
 OL,8,F75-2              G4. l{ht|A10
 OL,9,K
 OL,10,F75-3              G5. l{ht|A
-OL,11,F75-4BT4-1         G6. l{ht|A
+OL,11,F75-4BT4-1         G6. l{ht|A2,4
 OL,12,K
-OL,13,F75-5BT4-2CTro     G7. l{ht|A
+OL,13,F75-5BT4-2CTro     G7. l{ht|A5
 OL,14,F75-6FT4-3         G8. l{ht|A8
 OL,15,K
-OL,16,F75-7FT4-4CTro     G9. l{ht|A5
+OL,16,F75-7FT4-4CTro     G9. l{ht|A4,5
 OL,17,K
 OL,18,K
 OL,19,K
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 2/6
-OL,2,D]GBjerke (68)           19:40
+OL,2,D]GBjerke (68)           19:40 klo 11:56
 OL,3,K
 OL,4, 1:A                 G6:A
 OL,5, 2:A                 G7:A
@@ -39,11 +39,11 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A6                G9:A
 OL,8, 5:A1,2,5           G10:A
 OL,9,K
-OL,10,D]GDeauville (79)        14:55
+OL,10,D]GDeauville (79)        14:55 klo 11:56
 OL,11,K
 OL,12, 1:A                 G5:A9
 OL,13, 2:A                 G6:A2,13
-OL,14, 3:A                 G7:A
+OL,14, 3:A7                G7:A
 OL,15, 4:A                 G8:A2
 OL,16,K
 OL,17,K
@@ -58,19 +58,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 3/6
-OL,2,D]GVincennes (FR) (78)   15:12
+OL,2,D]GVincennes (FR) (78)   15:12 klo 11:56
 OL,3,K
 OL,4, 1:A                 G5:A
-OL,5, 2:A4                G6:A
-OL,6, 3:A                 G7:A
-OL,7, 4:A                 G8:A
+OL,5, 2:A4                G6:A9
+OL,6, 3:A                 G7:A1
+OL,7, 4:A15               G8:A
 OL,8,K
-OL,9,D]GVincennes (47)        15:12
+OL,9,D]GVincennes (47)        15:12 klo 11:56
 OL,10,K
 OL,11, 1:A                 G5:A
-OL,12, 2:A                 G6:A
-OL,13, 3:A                 G7:A
-OL,14, 4:A                 G8:A
+OL,12, 2:A4                G6:A9
+OL,13, 3:A                 G7:A1
+OL,14, 4:A15               G8:A
 OL,15,K
 OL,16,K
 OL,17,K
@@ -85,18 +85,18 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 4/6
-OL,2,D]GPontchateau (76)      12:19
+OL,2,D]GPontchateau (76)      12:19 klo 11:57
 OL,3,K
 OL,4, 1:A                 G5:A
 OL,5, 2:A                 G6:A3
 OL,6, 3:A                 G7:A
 OL,7, 4:A
 OL,8,K
-OL,9,D]GCagnes-Sur-Mer (FR) (714:35
+OL,9,D]GCagnes-Sur-Mer (FR) (714:35 klo 11:57
 OL,10,K
 OL,11, 1:A                 G5:A10
 OL,12, 2:A                 G6:A
-OL,13, 3:A                 G7:A
+OL,13, 3:A                 G7:A8
 OL,14, 4:A
 OL,15,K
 OL,16,K
@@ -112,13 +112,13 @@ SC,0005
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 5/6
-OL,2,D]GMons (84)             12:03
+OL,2,D]GMons (84)             12:03 klo 11:55
 OL,3,K
 OL,4, 1:A5                G4:A5
 OL,5, 2:A                 G5:A
-OL,6, 3:A8,11,12
+OL,6, 3:A5,8,11,12
 OL,7,K
-OL,8,D]G]by (55)              13:20
+OL,8,D]G]by (55)              13:20 klo 11:55
 OL,9,K
 OL,10, 1:A                 G5:A
 OL,11, 2:A6                G6:A10
@@ -139,20 +139,20 @@ SC,0006
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 30.12.    G 6/6
-OL,2,D]GBoden (53)            15:35
+OL,2,D]GBoden (53)            15:35 klo 11:55
 OL,3,K
-OL,4, 1:A                 G6:A1,9
+OL,4, 1:A6,9,11           G6:A1,9
 OL,5, 2:A                 G7:A10
 OL,6, 3:A                 G8:A
 OL,7, 4:A3                G9:A6,8
 OL,8, 5:A                G10:A8
 OL,9,K
-OL,10,D]G]rhus (62)            16:00
+OL,10,D]G]rhus (62)            16:00 klo 11:55
 OL,11,K
 OL,12, 1:A                 G5:A9
 OL,13, 2:A10               G6:A
-OL,14, 3:A                 G7:A
-OL,15, 4:A                 G8:A
+OL,14, 3:A                 G7:A12
+OL,15, 4:A                 G8:A14
 OL,16,K
 OL,17,K
 OL,18,K

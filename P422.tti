@@ -3,7 +3,7 @@ PN,42201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 1/4
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 1/3
 OL,2,K
 OL,3,CHimos
 OL,4,GL{nsikeskuksentie 11, 42100 J{ms{
@@ -30,7 +30,7 @@ PN,42202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 2/4
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 2/3
 OL,2,K
 OL,3,CKoli
 OL,4,GRantatie 27, 83960 Koli
@@ -41,7 +41,7 @@ OL,8,FLatuja aukiG0 km
 OL,9,K
 OL,10,CLaajis
 OL,11,GLaajavuorentie 15, 40740 Jyv{skyl{
-OL,12,Fp{ivitettyG29.12.
+OL,12,Fp{ivitettyG30.12.
 OL,13,FRinteetG3
 OL,14,FHissitG4
 OL,15,FLatuja aukiG2 km
@@ -57,7 +57,7 @@ PN,42203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 3/4
+OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 3/3
 OL,2,K
 OL,3,CRiihivuori
 OL,4,GRiihivuorentie 313, 40950 Muurame
@@ -68,42 +68,15 @@ OL,8,FLatuja aukiG0 km
 OL,9,K
 OL,10,CTahko
 OL,11,GTahkolaaksontie 1, 73310 Tahkovuori
-OL,12,Fp{ivitettyG29.12.
+OL,12,Fp{ivitettyG30.12.
 OL,13,FRinteetG6
 OL,14,FHissitG9
 OL,15,FLatuja aukiG11 km
 OL,16,K
-OL,17,CTornim{ki
-OL,18,GSkimbapolku 9, 50800 Mikkeli
+OL,17,C[{nem{ki
+OL,18,G[{nem{entie, 44100 [{nekoski
 OL,19,Fp{ivitettyG28.12.
-OL,20,FRinteetG2
-OL,21,FHissitG2
+OL,20,FRinteetG1
+OL,21,FHissitG1
 OL,22,FLatuja aukiG0 km
-OL,23,K
-PN,42204
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GRINNETIEDOT KESKI-SUOMI        G 4/4
-OL,2,K
-OL,3,C[{nem{ki
-OL,4,G[{nem{entie, 44100 [{nekoski
-OL,5,Fp{ivitettyG28.12.
-OL,6,FRinteetG1
-OL,7,FHissitG1
-OL,8,FLatuja aukiG0 km
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
 OL,23,K

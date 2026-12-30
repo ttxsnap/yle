@@ -3,7 +3,91 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TIISTAI    G 1/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BVarkaat iskiv{t ilotulitekontteihin
+OL,4,BRaisiossa ja Naantalissa - poliisi sai
+OL,5,Btekij{t kiinni
+OL,6,GPoliisi tutkii kahta
+OL,7,Gilotulitekontteihin kohdistunutta
+OL,8,Gvarkausyrityst{ Varsinais-Suomessa.
+OL,9,GEp{illyt tekij{t on otettu kiinni.
+OL,10,FVarkaat yrittiv{t pihist{{
+OL,11,Filotulitteita kahdesta kontista
+OL,12,Fmaanantaiy|n{, mutta ep{onnistuivat,
+OL,13,Fkertoo Lounais-Suomen poliisi.
+OL,14,GPoliisin tiedotteessa kerrotaan, ett{
+OL,15,GRaisiossa ja Naantalissa yritettiin
+OL,16,Gvarastaa ilotulitteita konteista.
+OL,17,GRaisiossa varkausyritys tapahtui
+OL,18,Gpuoleny|n j{lkeen, Naantalissa kolmen
+OL,19,Gj{lkeen y|ll{. Kummassakaan tapauksessa
+OL,20,Gvarkaat eiv{t saaneet anastettua
+OL,21,Gilotulitteita.
+OL,22,K
+OL,23,K
+OL,26,@lDMZOh
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BRemonttiyritt{j{ Vesa Arasmaa ei ota
+OL,4,Bkeikkoja keskustaan parkkimaksujen
+OL,5,Btakia - yritt{jilt{ tyrm{ys Turun
+OL,6,Bpys{k|innille
+OL,7,GTurun keskustan laajeneva maksullinen
+OL,8,Gpys{k|inti koettelee yritt{ji{. Osa on
+OL,9,Gjoutunut kielt{ytym{{n ty|keikoista tai
+OL,10,Gmuuttamaan pois keskustasta.
+OL,11,FTurkulaiset yritt{j{t kertovat
+OL,12,Fkeskustan pys{k|innin vaikeuttavan
+OL,13,Fyritystoimintaa.
+OL,14,GRemonttiyritt{j{ Vesa Arasmaa kertoo,
+OL,15,Gett{ h{n ei ota asiakkaikseen sellaisia
+OL,16,Gkeskustan kohteita, joissa autoa on
+OL,17,Gpidett{v{ maksullisella paikalla.
+OL,18,FSyyn{ ovat parkkimaksut. Pys{k|inti
+OL,19,FTurun keskustassa ykk|svy|hykkeell{
+OL,20,Fmaksaa 3,60 euroa tunnissa, mik{
+OL,21,Ftarkoittaa remontille noin kolmenkympin
+OL,22,Flis{kulua p{iv{ss{.
+OL,23,K
+OL,26,@mdCGOh
+PN,51803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 3/5
+OL,2,K
+OL,3,BPys{k|intiautomaatit eiv{t poistukaan
+OL,4,Bvuoden vaihtuessa Turusta -
+OL,5,Btekstiviestill{ maksamista hiotaan yh{
+OL,6,GAutomaatteja poistetaan v{hitellen. Jos
+OL,7,Gmobiilisovellusta ei voi k{ytt{{,
+OL,8,Gkehottaa kaupunki k{ytt{m{{n
+OL,9,Gparkkihalleja, joissa k{yt|ss{ on
+OL,10,Gkorttimaksu.
+OL,11,FPys{k|intiautomaatit s{ilyv{t Turun
+OL,12,Fkatukuvassa vuodenvaihteen j{lkeenkin.
+OL,13,GOsa niist{ on valvontap{{llikk| Tommi
+OL,14,GHietasen mukaan viel{ toiminnassa,
+OL,15,Gmutta ne poistuvat v{hitellen.
+OL,16,FAutomaatteja, jotka toimivat viel{, voi
+OL,17,Fk{ytt{{.
+OL,18,GVuodenvaihteen j{lkeen Turussa voi
+OL,19,Gmaksaa pys{k|intins{ p{{asiassa eri
+OL,20,Gpys{k|intisovellusten avulla. My|s
+OL,21,Gtekstiviestij{rjestelm{ on tulossa,
+OL,22,Gmutta sit{ joudutaan yh{ hiomaan. Se
+OL,23,Gotetaan k{ytt||n mahdollisimman pian.
+OL,26,@ldM[Oh
+PN,51804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     TIISTAI    G 4/5
 OL,2,K
 OL,3,BIs{ h{irik|i toistuvasti p{iv{kodissa -
 OL,4,Bm{{r{ttiin 10 varhaiskasvattajan
@@ -27,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdSgOh
-PN,51802
-SC,0002
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TIISTAI    G 2/5
+OL,1,D]GVarsinais-Suomi     TIISTAI    G 5/5
 OL,2,K
 OL,3,BTurun Kupittaan luistelumadon remontti
 OL,4,Bvoi veny{ kev{{seen asti - kaupungissa
@@ -55,84 +139,3 @@ OL,21,Gtasauskerroksia, kertoo Turun kaupungin
 OL,22,Gliikuntapaikkamestari Joni \sterlund.
 OL,23,K
 OL,26,@lDMZOh{d@AOh
-PN,51803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     TIISTAI    G 3/5
-OL,2,K
-OL,3,BJ{ik| m{ss{ily p{{lle jouluna? N{iden
-OL,4,Bkuvien katselu voi vied{ herkkuhimon
-OL,5,GHerkkuvideot voivat ohjata
-OL,6,Gterveellisempiin ruokavalintoihin,
-OL,7,Gosoittaa Turun yliopiston tutkimus.
-OL,8,FHimoitsetko pitsaa tai ranskalaisia?
-OL,9,FKokeile, riitt{isik| kuvien katselu
-OL,10,Fviem{{n herkkuhimon.
-OL,11,GTurun yliopiston tutkimus osoittaa,
-OL,12,Gett{ herkkuruokien sy|mist{ esitt{v{t
-OL,13,Gvideot voivat yll{tt{en ohjata katsojia
-OL,14,Gterveellisempiin ja v{h{isempiin
-OL,15,Gruokavalintoihin.
-OL,16,FTutkimusprofessori Anu Hopia Turun
-OL,17,Fyliopistosta kertoo t{llaisen
-OL,18,Fkokonaisvaltaisen, audiovisuaalisen
-OL,19,Fkokemuksen saavan katsojan mielen ik{{n
-OL,20,Fkuin osallistumaan ruokailuun
-OL,21,Fetuk{teen.
-OL,22,K
-OL,23,K
-PN,51804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     TIISTAI    G 4/5
-OL,2,K
-OL,3,BKukkia Citymarketin roskiksesta
-OL,4,Bdyykanneelle Ida Korhoselle h{vikin
-OL,5,Bhy|dynt{minen on periaatekysymys
-OL,6,GKesko teki kaupan lastausalueelta
-OL,7,Gkukkia j{teastiasta dyykanneesta
-OL,8,Gturkulaisopiskelijasta
-OL,9,Grikosilmoituksen.
-OL,10,FOikeustieteen opiskelija Ida Korhonen
-OL,11,Fkohtasi lain lokakuisella
-OL,12,Fdyykkausreissullaan.
-OL,13,GH{n noukki Turun Kupittaan Citymarketin
-OL,14,Glastausalueella olevasta roskiksesta
-OL,15,Gmuutaman kukkakimpun. Alue on aidattu,
-OL,16,Gmutta tapahtuma-aikaan portit olivat
-OL,17,Gavoinna. Korhonen sai per{{ns{ myyj{t
-OL,18,Gsek{ vartijat, lopulta paikalle
-OL,19,Gkutsuttiin my|s poliisi.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     MAANANTAI  G 5/5
-OL,2,K
-OL,3,BV{{r{{n aikaan ja varomattomasti
-OL,4,Bammuttu ilotulite sytytti auton
-OL,5,Bpalamaan Marttilassa
-OL,6,GAjoneuvo oli purkukuntoinen ja vahingot
-OL,7,Gj{iv{t pieniksi. Pelastuslaitos
-OL,8,Gmuistuttaa ilotulitteita koskevista
-OL,9,Gm{{r{yksist{ ja niiden noudattamisesta.
-OL,10,FVaromattomasti ammutut ilotulitteet
-OL,11,Fsytyttiv{t auton palamaan Varsinais-
-OL,12,FSuomen Marttilassa maanantaina.
-OL,13,GPelastuslaitoksen mukaan se sai
-OL,14,Gilmoituksen palavasta ajoneuvosta
-OL,15,Ghieman ennen iltaseitsem{{.
-OL,16,FPalo uhkasi levit{ vieress{ olevaan
-OL,17,Ftoiseen ajoneuvoon sek{ noin viiden
-OL,18,Fmetrin p{{ss{ sijainneeseen
-OL,19,Fulkorakennukseen.
-OL,20,GHenkil|auto tuhoutui palossa kokonaan,
-OL,21,Gmutta Marttilan sopimuspalokunnan
-OL,22,Gyksikk| sai estetty{ palon levi{misen
-OL,23,Gviereisiin kohteisiin.

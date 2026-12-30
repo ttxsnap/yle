@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,28101
-SC,0001
+PN,28100
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]DSHL-J[[KIEKKO         D]G28.12.G 1/2
+OL,1,C]DSHL-J[[KIEKKO         D]G30.12.  1/1
 OL,2,K
-OL,3, Djurg}rden     - HV 71        B    6-2
-OL,4,FLindstr|m      3FRegenda       45
-OL,5,FSalsten       26B(Heponiemi)
-OL,6,FWahlstrom     33FLagerberg     50
-OL,7,FVejdemo       49
-OL,8,FGunler        49
-OL,9,FHartmann      57
+OL,3, Bryn{s         - Djurg}rden     G20.00
+OL,4,K
+OL,5, F{rjestad      - Link|ping      G20.00
+OL,6,K
+OL,7, HV 71          - \rebro         G20.00
+OL,8,K
+OL,9, Bj|rkl|ven     - Skellefte}     G20.00
 OL,10,K
-OL,11, Bj|rkl|ven     - Malm|        B    3-5
-OL,12,FKovacs        27FBarnekow      14
-OL,13,FGiuseppe      46FDahlbeck      37
-OL,14,FGiuseppe      57B(Kuokkanen)
-OL,15,                 FSylveg}rd     42
-OL,16,                 FBarnekow      55
-OL,17,                 FEklind        59
-OL,18,K
-OL,19, Link|ping      - Lule}        B    0-3
-OL,20,                 BLaaksonen     48
-OL,21,                 BKoppanen      56
-OL,22,                 FAndreasson    58
-OL,23,                 B(Koppanen)
-PN,28102
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]DSHL-J[[KIEKKO         D]G28.12.G 2/2
-OL,2,K
-OL,3, R|gle          - F{rjestad    B ja 3-2
-OL,4,FZether         8FLodin          7
-OL,5,FOlofsson      50FZohorna       17
-OL,6,EOlofsson      61
-OL,7,K
-OL,8, Timr}          - Skellefte}   B    3-6
-OL,9,FMcLaughlin     3FVuollet        2
-OL,10,FEriksson       4FFasching      24
-OL,11,FEriksson      26FDavidsson     25
-OL,12,                 FAagaard       35
-OL,13,                 FAagaard       52
-OL,14,                 FGrahn         59
+OL,11, Lule}          - Timr}          G20.00
+OL,12,K
+OL,13, Malm|          - V{xj|          G20.00
+OL,14,K
 OL,15,K
-OL,16, V{xj|          - Bryn{s       B    2-3
-OL,17,BM{ntykivi      7FH{gg          19
-OL,18,B(E Suomi)       BRindell       29
-OL,19,FCehlarik      47FAndersson     42
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

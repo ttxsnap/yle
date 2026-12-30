@@ -3,7 +3,35 @@ PN,51701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           TIISTAI    G 1/5
+OL,1,D]GSatakunta           KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BVarusmies osoitteli aseella ja uhkaili
+OL,4,B- oikeus tuomitsi kolmesta rikoksesta
+OL,5,GSatakunnan k{r{j{oikeus langetti
+OL,6,Gmiehelle 60 p{iv{sakon rangaistuksen.
+OL,7,FVarusmiestovereitaan aseella ja
+OL,8,Fsanallisesti uhkaillut mies on tuomittu
+OL,9,Fsakkorangaistukseen Satakunnan
+OL,10,Fk{r{j{oikeudessa.
+OL,11,GTuomittu suoritti asepalvelustaan
+OL,12,GS{kyl{n varuskunnassa viime vuonna.
+OL,13,FOikeus katsoi, ett{ tuomittu oli muun
+OL,14,Fmuassa sotaharjoituksessa osoitellut
+OL,15,Faseella kohti toista varusmiest{ ja
+OL,16,Flaukaissut sys{yksenvahvistimella
+OL,17,Fvarustetun aseensa.
+OL,18,GH{n oli my|s uhkaillut sanallisesti
+OL,19,Gpalvelustovereitaan ja palveluksessa
+OL,20,Gniskoitellut esimiesten k{skyj{
+OL,21,Gvastaan. Lis{ksi mies oli heitt{nyt
+OL,22,Gmopin kohti toista varusmiest{.
+OL,23,K
+OL,26,@ld@AOh
+PN,51702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GSatakunta           TIISTAI    G 2/5
 OL,2,K
 OL,3,BTeko{lyll{ korvataan nyt jopa
 OL,4,Boikeusavustajia - ammattilaiset
@@ -27,11 +55,11 @@ OL,21,Gtai perusteettomiin vaatimuksiin.
 OL,22,K
 OL,23,K
 OL,26,@ldHQOh
-PN,51702
-SC,0002
+PN,51703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           TIISTAI    G 2/5
+OL,1,D]GSatakunta           TIISTAI    G 3/5
 OL,2,K
 OL,3,BPotkurilaitteita valmistava raumalainen
 OL,4,BSteerprop teki kaupat Puolaan
@@ -54,11 +82,11 @@ OL,20,Ftoimittanut potkurilaitteita
 OL,21,Fvastaavanlaisiin, j{{olosuhteisiin
 OL,22,Fsuunniteltuihin aluksiin.
 OL,23,K
-PN,51703
-SC,0003
+PN,51704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 3/5
+OL,1,D]GSatakunta           MAANANTAI  G 4/5
 OL,2,K
 OL,3,BEurajoen satamaan miljoonainvestointi -
 OL,4,Bsatamaoperaattori uskoo merkitt{v{{n
@@ -82,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kdSgOh
-PN,51704
-SC,0004
+PN,51705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 4/5
+OL,1,D]GSatakunta           MAANANTAI  G 5/5
 OL,2,K
 OL,3,BEurajoen tulipalossa yksi kuolonuhri -
 OL,4,Bpoliisi tutkii syttymissyyt{
@@ -110,30 +138,3 @@ OL,21,Gasukas. Vainajan henkil|llisyys
 OL,22,Gvarmistuu my|hemmin.
 OL,23,K
 OL,26,@kDSfOh
-PN,51705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GSatakunta           MAANANTAI  G 5/5
-OL,2,K
-OL,3,BTapon yrityksest{ Raumalla tuomittu
-OL,4,Balaik{inen ei saanut valituslupaa
-OL,5,Bkorkeimmalta oikeudelta
-OL,6,GTekohetkell{ 17-vuotias nuorukainen
-OL,7,Gtuomittiin hovioikeudessa 2 vuoden 8
-OL,8,Gkuukauden vankeuteen muun muassa tapon
-OL,9,Gyrityksest{.
-OL,10,FKorkein oikeus on ev{nnyt valitusluvan
-OL,11,FRaumalla alaik{isen{ v{kivaltarikoksiin
-OL,12,Fsyyllistyneelt{ pojalta.
-OL,13,GPoika l|i h{nelle tuntematonta miest{
-OL,14,Gpuukolla vatsaan elokuussa 2025.
-OL,15,GPuukotus tapahtui ravintolan edustalla
-OL,16,Gsen sulkemisajan j{lkeen.
-OL,17,FTapon yrityksen lis{ksi hovioikeus
-OL,18,Ftuomitsi pojan nuorena henkil|n{
-OL,19,Ftehdyist{ pahoinpitelyst{ ja
-OL,20,Flaittomasta uhkauksesta, joiden uhrina
-OL,21,Foli paikalla ollut nainen.
-OL,22,K
-OL,23,K

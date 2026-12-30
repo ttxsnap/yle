@@ -3,7 +3,7 @@ PN,46901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MG       Tulevat tapahtumat     G 1/5
+OL,1,D]MG       Tulevat tapahtumat     G 1/6
 OL,3,  Fpvm      klo rata
 OL,4,ke 30.12. 18:07 Jokimaa (03)F    Toto75
 OL,5,          19:40 Bjerke (68)F     Toto75
@@ -17,11 +17,11 @@ OL,12,          13:20 ]by (55)B        Toto5
 OL,13,          15:35 Boden (53)B      Toto5
 OL,14,          16:00 ]rhus (62)F      Toto65
 OL,15,to 31.12. 14:30 Axevalla (50)F   Toto75
-OL,16,pe  1. 1. 13:07 Jyv{skyl{ (08)B  Toto5
-OL,17,          14:45 Kalmar (54)F     Toto75
-OL,18,la  2. 1. 13:07 Sein{joki (10)F  Toto75
-OL,19,          14:30 Romme (50)F      Toto75
-OL,20,su  3. 1. 14:45 Bergs}ker (54)F  Toto75
+OL,16,          13:13 Vincennes ( (79)
+OL,17,          13:13 Vincennes (47)
+OL,18,          14:05 Cagnes-Sur- (76)
+OL,19,          17:42 Wolvega (NL (77)
+OL,20,          17:10 Mons (78)
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -29,7 +29,7 @@ PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Jokimaa (03) 30.12G 2/5
+OL,1,D]MGV{listartit Jokimaa (03) 30.12G 2/6
 OL,3,F1. l{ht|
 OL,4,   1 Grainfield Ro J 22.12. 18,8a  6  53
 OL,5,   1 Grainfield Ro T 23.12. 17,0a  7  80
@@ -55,7 +55,7 @@ PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Jokimaa (03) 30.12G 3/5
+OL,1,D]MGV{listartit Jokimaa (03) 30.12G 3/6
 OL,3,F6. l{ht|
 OL,4,  4 Duo De La Vie  H 26.12. 16,5a  7 209
 OL,5,  7 Sisu Sun       H 26.12. 16,3a  5 321
@@ -73,23 +73,49 @@ OL,16,  6 Good Morning   T 23.12. 15,1   3 232
 OL,17,  8 Astrum         T 23.12. 16,0   9 220
 OL,18,  9 Amazing Player T 23.12. 15,0   2  17
 OL,19,K
-OL,20,FOhjastajanvaihdos:
-OL,21,  L{ht|  4 nro  8 ajaa Tapio Perttunen
-OL,22,K
+OL,20,FOhjastajanvaihdokset:
+OL,21,  L{ht|  2 nro  3 ajaa Tuukka Varis
+OL,22,  L{ht|  3 nro  7 ajaa Tommi Kylli{inen
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 4/5
+OL,1,D]MG            Jokimaa (03) 30.12G 4/6
+OL,3,K
+OL,4,FOhjastajanvaihdokset:
+OL,5,  L{ht|  4 nro  8 ajaa Tapio Perttunen
+OL,6,  L{ht|  5 nro  3 ajaa Tuukka Varis
+OL,7,  L{ht|  6 nro  9 ajaa Esa Holopainen
+OL,8,  L{ht|  8 nro  7 ajaa Tommi Kylli{inen
+OL,9,  L{ht|  9 nro  2 ajaa Jarmo Saarela
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,D]G        460 RAVIEN OTSIKOT
+PN,46905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 5/6
 OL,3,F6.l{ht| T4-1       F7.l{ht| T4-2
 OL,4, L{mminveriset       L{mminveriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
 OL,6, G1 Neo Savoy        G1 Cold Heart
-OL,7, G2 Farmer's Rebelle G2 Ms Fiery
+OL,7, A2 Farmer's Rebelle G2 Ms Fiery
 OL,8, G3 Rigoletto        G3 Cold Case
-OL,9, G4 Duo De La Vie    G4 Lapland Lights
-OL,10, G5 Shackhills Hero  G5 Gulangyu Island
+OL,9, A4 Duo De La Vie    G4 Lapland Lights
+OL,10, G5 Shackhills Hero  A5 Gulangyu Island
 OL,11, G6 Sahara Comeundon G6 Iron Vader
 OL,12, G7 Sisu Sun         G7 Goldhero
 OL,13, G8 Smoked Gekko     G8 Capum
@@ -103,18 +129,18 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46905
-SC,0005
+PN,46906
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 5/5
+OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 6/6
 OL,3,F8.l{ht| T4-3       F9.l{ht| T4-4
 OL,4, L{mminveriset       Kylm{veriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
 OL,6, G1 Fly By Me        G1 Morison
 OL,7, G2 Global Beware    G2 Tuuskanen
 OL,8, G3 Com Milton       G3 Caijus
-OL,9, G4 Consalvo         G4 Vixeli
+OL,9, G4 Consalvo         A4 Vixeli
 OL,10, G5 Heradames        A5 Tangen Ove*
 OL,11, G6 Good Morning     G6 Paavolan Hurmos
 OL,12, G7 Callela Ikaros   G7 Elan

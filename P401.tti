@@ -5,24 +5,24 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GIlmatieteen laitos 30.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GS{{ on enimm{kseen pilvist{. Maan
-OL,7,Gkeski- ja pohjoisosassa tulee sateita
+OL,6,GS{{ on enimm{kseen pilvist{. Suuressa
+OL,7,Gosassa maata tulee ajoittain sateita
 OL,8,Geri olomuodoissa.
 OL,9,K
-OL,10,GOdotettavissa huomisaamuun asti:
-OL,11,K
-OL,12,FMaan etel{osassa:GPilvist{ ja
-OL,13,Genimm{kseen poutaa. P{iv{ll{ rannikolla
-OL,14,Gpilvipeite rakoilee, y|ll{ etel{st{
-OL,15,Glevi{{ v{h{isi{ sateita. L{mp|tila on -
-OL,16,G2...+3 astetta. Heikkoa tai kohtalaista
-OL,17,Getel{n ja l{nnen v{list{ tuulta.
-OL,18,K
-OL,19,K
-OL,20,K
+OL,10,GOdotettavissa huomiseen iltap{iv{{n
+OL,11,Gasti:
+OL,12,K
+OL,13,FMaan etel{osassa:GPilvist{ ja
+OL,14,Genimm{kseen poutaa, rannikolla
+OL,15,Gpilvipeite rakoilee. Illalla tai y|ll{
+OL,16,Getel{st{ levi{{ v{h{isi{ sateita.
+OL,17,GL{mp|tila on -1...+4 astetta. Heikkoa
+OL,18,Gtai kohtalaista etel{n ja l{nnen
+OL,19,Gv{list{ tuulta. Huomenna
+OL,20,Gkaakkoistuulta.
 OL,21,K
 OL,22,K
 OL,23,K
@@ -32,23 +32,23 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GIlmatieteen laitos 30.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,FMaan keskiosassa sek{ Pohjois-
 OL,7,FPohjanmaalla ja Kainuussa:GPilvist{ ja
 OL,8,Gajoittain lumisadetta, paikoin my|s
-OL,9,Gvesi- tai r{nt{sadetta. Illalla alueen
-OL,10,Gl{nsiosassa s{{ poutaantuu. L{mp|tila
-OL,11,Gon +1...-4 astetta. Heikkoa tai
-OL,12,Gkohtalaista etel{npuoleista tuulta.
-OL,13,K
-OL,14,FLapissa:GEnimm{kseen pilvist{ ja
-OL,15,Gpaikoin heikkoa lumisadetta. L{mp|tila
-OL,16,Gon enimm{kseen 0...-10 astetta,
-OL,17,GPohjois-Lapissa paikoin viile{mp{{.
-OL,18,GEnimm{kseen heikkoa tuulta.
-OL,19,K
+OL,9,Gvesi- tai r{nt{sadetta. Illasta alkaen
+OL,10,Gs{{ enimm{kseen poutaantuu ja
+OL,11,Gpilvipeite rakoilee paikoin. L{mp|tila
+OL,12,Gon +1...-4 astetta. Enimm{kseen heikkoa
+OL,13,Gtuulta.
+OL,14,K
+OL,15,FLapissa:GEnimm{kseen pilvist{ ja monin
+OL,16,Gpaikoin heikkoa lumisadetta. L{mp|tila
+OL,17,Gon enimm{kseen 0...-10 astetta,
+OL,18,GPohjois-Lapissa paikoin viile{mp{{.
+OL,19,GEnimm{kseen heikkoa tuulta.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -59,7 +59,7 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GIlmatieteen laitos 30.12.
-OL,3,D]Wx||}0 GS{{tiedotus klo 6
+OL,3,D]Wx||}0 GS{{tiedotus klo 12
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CLiikennes{{ p{{teill{ l{hivuorokauden

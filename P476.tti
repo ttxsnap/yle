@@ -3,34 +3,61 @@ PN,47601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 1/5
+OL,1,D]G          P[IV[N VEDOT         G 1/7
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 10.38           sivuilla 480,481
-OL,5,G13 Brisbane Roar - Perth Glory, Jalkapa
+OL,4,Fke klo 16.08           sivuilla 480,481
+OL,5,G20 Fr|lunda - Ilves, J{{kiekko
 OL,6,K
-OL,7,Fke klo 16.08
-OL,8,G20 Fr|lunda - Ilves, J{{kiekko
-OL,9,K
-OL,10,Fke klo 18.28
-OL,11,G 1 TPS - HPK, J{{kiekko
-OL,12,G 2 K{rp{t - Tappara, J{{kiekko
-OL,13,G 3 SaiPa - Lukko, J{{kiekko
-OL,14,G 4 KooKoo - Jokerit, J{{kiekko
-OL,15,G 5 JYP - Sport, J{{kiekko
-OL,16,G 6 K-Vantaa - TUTO Hockey, J{{kiekko
-OL,17,G 7 IPK - JoKP, J{{kiekko
-OL,18,K
-OL,19,Fke klo 20.58
-OL,20,G 8 Norja U20 - Latvia U20, J{{kiekko
-OL,21,K
-OL,22,K
+OL,7,Fke klo 18.28
+OL,8,G 1 TPS - HPK, J{{kiekko
+OL,9,G 2 K{rp{t - Tappara, J{{kiekko
+OL,10,G 3 SaiPa - Lukko, J{{kiekko
+OL,11,G 4 KooKoo - Jokerit, J{{kiekko
+OL,12,G 5 JYP - Sport, J{{kiekko
+OL,13,G 6 K-Vantaa - TUTO Hockey, J{{kiekko
+OL,14,G 7 IPK - JoKP, J{{kiekko
+OL,15,G14 Korihait - Kipin{ Basket, Koripallo
+OL,16,K
+OL,17,Fke klo 20.58
+OL,18,G 8 Norja U20 - Latvia U20, J{{kiekko
+OL,19,K
+OL,20,Fke klo 21.28
+OL,21,G 9 Fulham - Arsenal, Jalkapallo
+OL,22,G11 Manchester U - Sunderland, Jalkapall
 OL,23,K
 PN,47602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 2/5
+OL,1,D]G          P[IV[N VEDOT         G 2/7
+OL,2,K
+OL,3,CTULOSVETO             Fkertoimet
+OL,4,Fke klo 22.13           sivuilla 480,481
+OL,5,G12 Aston Villa - Liverpool, Jalkapallo
+OL,6,K
+OL,7,Fto klo 00.28
+OL,8,G15 Saksa U20 - Slovakia U20, J{{kiekko
+OL,9,K
+OL,10,Fto klo 01.58
+OL,11,G16 Florida - Buffalo, J{{kiekko
+OL,12,K
+OL,13,Fto klo 02.28
+OL,14,G17 Boston - Edmonton, J{{kiekko
+OL,15,K
+OL,16,Fto klo 02.58
+OL,17,G18 CHI Bulls - BOS Celtics, Koripallo
+OL,18,K
+OL,19,Fto klo 04.58
+OL,20,G19 Los Angeles - Toronto, J{{kiekko
+OL,21,K
+OL,22,Fto klo 22.28
+OL,23,G10 Suomi U20 - Slovakia U20, J{{kiekko
+PN,47603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 3/7
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fke klo 18.28                sivulla 482
@@ -53,11 +80,11 @@ OL,20,G    Florida - Buffalo
 OL,21,G    Boston - Edmonton
 OL,22,K
 OL,23,K
-PN,47603
-SC,0003
+PN,47604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 3/5
+OL,1,D]G          P[IV[N VEDOT         G 4/7
 OL,2,K
 OL,3,CMONIVETO              F     kertoimet
 OL,4,Fto klo 22.28                sivulla 482
@@ -73,6 +100,33 @@ OL,13,G 2 NBA-Moniveto
 OL,14,G    OKC Thunder - MIA Heat
 OL,15,G    PHX Suns - NY Knicks
 OL,16,K
+OL,17,Fpe klo 16.58
+OL,18,G 3 Futismoniveto
+OL,19,G    Wrexham - Bolton
+OL,20,G    Burnley - Sheffield U
+OL,21,G    Leeds U - Everton
+OL,22,K
+OL,23,K
+PN,47605
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G          P[IV[N VEDOT         G 5/7
+OL,2,K
+OL,3,CMONIVETO              F     kertoimet
+OL,4,Fpe klo 20.58                sivulla 482
+OL,5,G 4 NHL-Moniveto
+OL,6,G    Nashville - Florida
+OL,7,G    Chicago - Boston
+OL,8,G    Anaheim - New Jersey
+OL,9,K
+OL,10,Fla klo 03.28
+OL,11,G 5 NBA-Moniveto
+OL,12,G    HOU Rockets - DAL Mavericks
+OL,13,G    UTA Jazz - BOS Celtics
+OL,14,K
+OL,15,K
+OL,16,K
 OL,17,K
 OL,18,K
 OL,19,K
@@ -80,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47604
-SC,0004
+PN,47606
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 4/5
+OL,1,D]G          P[IV[N VEDOT         G 6/7
 OL,2,K
 OL,3,CSUPERTRIPLA           F     kertoimet
 OL,4,Fpe klo 15.15                sivulla 485
@@ -107,30 +161,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,47605
-SC,0005
+PN,47607
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G          P[IV[N VEDOT         G 5/5
+OL,1,D]G          P[IV[N VEDOT         G 7/7
 OL,2,K
 OL,3,CP[IV[N TRIO           F     kertoimet
-OL,4,Fto klo 02.00                sivulla 487
-OL,5,G 2 Otteluiden maalim{{r{t
-OL,6,G    Florida - Buffalo
-OL,7,G    Boston - Edmonton
-OL,8,G    Vancouver - Seattle
+OL,4,Fke klo 21.30                sivulla 487
+OL,5,G 3 Puoliaika/lopputulos
+OL,6,G    Newcastle U - Nottingham
+OL,7,G    Crystal P - Bournemouth
+OL,8,G    Coventry C - Brentford
 OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,10,Fto klo 02.00
+OL,11,G 2 Otteluiden maalim{{r{t
+OL,12,G    Florida - Buffalo
+OL,13,G    Boston - Edmonton
+OL,14,G    Vancouver - Seattle
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,16,Fke klo 18.30
+OL,17,G 1 Otteluiden maalim{{r{t
+OL,18,G    SaiPa - Lukko
+OL,19,G    K{rp{t - Tappara
+OL,20,G    KooKoo - Jokerit
 OL,21,K
 OL,22,K
 OL,23,K

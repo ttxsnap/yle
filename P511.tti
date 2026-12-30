@@ -3,7 +3,62 @@ PN,51101
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjanmaa           TIISTAI    G 1/5
+OL,1,D]GPohjanmaa           KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BVaasassa Gerbyn vanhalle
+OL,4,Bterveysasemalle avataan kirjastopiste
+OL,5,Bensi syksyn{
+OL,6,GOmatoimikirjaston mallia lis{t{{n
+OL,7,Gtulevaisuudessa my|s muihin Vaasan
+OL,8,Gkirjastoihin.
+OL,9,FVaasassa Gerby ja V{stervik saavat oman
+OL,10,Fkirjastopisteen ensi syksyn{. Se
+OL,11,Fsijoitetaan Gerbyn vanhalle
+OL,12,Fterveysasemalle.
+OL,13,GKyseess{ on omatoimikirjasto, eik{
+OL,14,Gsiell{ ole jatkuvasti henkil|kuntaa
+OL,15,Gpaikalle. Kirjastovirkailija k{y
+OL,16,Gpisteell{ muutaman kerran viikossa.
+OL,17,FIdea kirjastopisteeseen tuli
+OL,18,Fvaltuustoaloitteesta.
+OL,19,GKulttuuri- ja kirjastotoimenjohtaja
+OL,20,GSanna Bondas kertoo, ett{
+OL,21,Gkirjastopalvelua on toivottu jo
+OL,22,Gpidemp{{n.
+OL,23,K
+PN,51102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjanmaa           KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BGiga-Vaasan Microsoft-ty|maalle
+OL,4,Bmelulupa - lauantain r{j{ytykset
+OL,5,Bkiellettiin
+OL,6,GMicrosoftin datakeskusty|maalla on
+OL,7,Gtehty t|it{ jo koko syksyn. Nyt melua
+OL,8,Gaiheuttavat ty|t voidaan aloittaa.
+OL,9,FMicrosoftin datakeskusty|maalla Giga-
+OL,10,FVaasan alueella voidaan aloittaa melua
+OL,11,Faiheuttavat ty|t.
+OL,12,GLupa- ja valvontavirasto LVV on
+OL,13,Ghyv{ksynyt maanrakennusurakoitsija
+OL,14,GDestian melulupailmoituksen, kertoo
+OL,15,GSvenska Yle.
+OL,16,FMeluilmoitus on voimassa vuoden 2028
+OL,17,Fmarraskuuhun asti.
+OL,18,GK{yt{nn|ss{ ilmoitus koskee meluisimpia
+OL,19,Gty|vaiheita kuten esimerkiksi
+OL,20,Gporaamista, r{j{ytyst|it{,
+OL,21,Ghydraulivasarointia ja paalutusta.
+OL,22,K
+OL,23,K
+OL,26,@lDEJOh
+PN,51103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjanmaa           TIISTAI    G 3/5
 OL,2,K
 OL,3,BLaihian datakeskushanke pys{htyi -
 OL,4,Bsyyn{ hankala tontin muoto ja
@@ -27,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kDQbOh
-PN,51102
-SC,0002
+PN,51104
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjanmaa           TIISTAI    G 2/5
+OL,1,D]GPohjanmaa           TIISTAI    G 4/5
 OL,2,K
 OL,3,BKunnat ovat saaneet liki miljoonan
 OL,4,Beuron korvausvaatimukset Lakean
@@ -54,11 +109,11 @@ OL,20,Fsovitulla tavalla.
 OL,21,GLakea oli asuntorakennuttaja, joka
 OL,22,Gsuunnitteli, rakennutti, myi ja
 OL,23,Gvuokrasi asuntoja eri puolilla Suomea.
-PN,51103
-SC,0003
+PN,51105
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjanmaa           MAANANTAI  G 3/5
+OL,1,D]GPohjanmaa           MAANANTAI  G 5/5
 OL,2,K
 OL,3,BPietarsaaressa alkaa tammikuussa
 OL,4,Bomal{{k{rimallin pilotointi
@@ -81,57 +136,3 @@ OL,20,Fterveyskeskukseen on asiaa toistuvasti.
 OL,21,FApua saa omalta tiimilt{, mutta aina ei
 OL,22,Fkuitenkaan samalta l{{k{rilt{, jos
 OL,23,Ftiimiss{ on useita l{{k{reit{.
-PN,51104
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjanmaa           MAANANTAI  G 4/5
-OL,2,K
-OL,3,BVaasan ammattikorkeakoulun
-OL,4,Bkansainv{listen AMK-tutkintojen m{{r{
-OL,5,Bkasvoi reilusti
-OL,6,GTutkintojen suorittaneiden m{{r{ on yli
-OL,7,Gtuplaantunut edellisvuodesta ja
-OL,8,Gvalmistuneet my|s ty|llistyv{t
-OL,9,Gparemmin.
-OL,10,K
-OL,11,FVaasan ammattikorkeakoulun
-OL,12,Fkansainv{listen AMK-tutkintojen
-OL,13,Fm{{riss{ on tapahtunut hurja loikka.
-OL,14,FTutkinnon suorittaneiden m{{r{ on yli
-OL,15,Fkaksinkertaistunut edellisvuodesta.
-OL,16,GKuluneen syksyn aikana Vaasan
-OL,17,Gammattikorkeakoulusta valmistui jo 342
-OL,18,GAMK-tutkinnon suorittanutta, sek{ 122
-OL,19,GYAMK-tutkinnon suorittanutta osaajaa.
-OL,20,FLukukausimaksun maksaneiden ja EU:n
-OL,21,Fulkopuolelta tulleiden kansainv{listen
-OL,22,Fosaajien osuus oli nyt kaikista
-OL,23,Fvalmistuneista 24 %.
-PN,51105
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjanmaa           MAANANTAI  G 5/5
-OL,2,K
-OL,3,BJoulua juhlittiin Pohjanmaan poliisin
-OL,4,Bn{k|kulmasta maltillisesti
-OL,5,GPohjanmaan poliisilla oli teht{vi{,
-OL,6,Gmutta v{hemm{n kuin esimerkiksi viime
-OL,7,Gjoulun aikaan.
-OL,8,FJoulu on sujunut alueella edellisvuosia
-OL,9,Frauhallisemmin, kertoo Pohjanmaan
-OL,10,Fpoliisi.
-OL,11,GJouluaaton aamun ja sunnuntain v{lill{
-OL,12,Gpoliisille tuli l{hes 600
-OL,13,Gh{lytysteht{v{{.
-OL,14,FKotih{lytyksi{ ja pahoinpitelyj{ oli
-OL,15,Fv{hemm{n kuin edellisvuosina.
-OL,16,GPoliisi kertoo, ett{
-OL,17,Gkotih{lytysteht{vi{ hoidettiin joulun
-OL,18,Gaikana 33, kun viime vuonna vastaavana
-OL,19,Gaikana niit{ oli 51.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

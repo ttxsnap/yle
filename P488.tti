@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G10 Slovaki.U20 - USA U20     3-4  37,17
@@ -25,55 +25,55 @@ OL,19,G15 TUTO Hocke - K-Vantaa     5-0  95,20
 OL,20,G 5 Sveit.U20 - Tshek.U20     1-4  16,15
 OL,21,G 6 Tottenham - Brighton      1-1   7,32
 OL,22,G 7 Everton - Mancheste.C     0-0  22,26
-OL,23,K
+OL,23,G 8 Suomi U20 - USA U20       1-1  40,01
 PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
 OL,2,K
-OL,3,CMONIVETO
-OL,4,G 4 Maritimo - SC Braga       0-2
-OL,5,G   Gil Vicente - Arouca      1-1
-OL,6,G   FC Porto - CD Naciona     3-1
-OL,7,G   1. voittoluokka               378,85
-OL,8,K
-OL,9,G 5 Carolina - Tampa Bay      6-2
-OL,10,G   Florida - Nashville       2-2
-OL,11,G   1. voittoluokka               532,63
-OL,12,K
-OL,13,G 6 Jokerit - K-Espoo         4-1
-OL,14,G   Pelicans - KalPa          5-2
-OL,15,G   HPK - TPS                 3-5
-OL,16,G   1. voittoluokka            26 234,96
-OL,17,G   2. voittoluokka                78,80
-OL,18,K
-OL,19,G 7 Tottenham - Brighton      1-1
-OL,20,G   Hull - Leeds U            0-5
-OL,21,G   Everton - Mancheste.C     0-0
-OL,22,G   1. voittoluokka            19 946,98
+OL,3,CTULOSVETO
+OL,4,G 9 Norja U20 - Kanad.U20     1-7  14,20
+OL,5,G10 Pittsburgh - Carolina     4-7  76,17
+OL,6,G16 MEM Grizzl - SA Spurs 104-123 1386,3
+OL,7,G11 Ruots.U20 - Saksa U20     2-1  77,53
+OL,8,G12 Colorado - St.Louis       5-3  26,20
+OL,9,K
+OL,10,CMONIVETO
+OL,11,G 4 Maritimo - SC Braga       0-2
+OL,12,G   Gil Vicente - Arouca      1-1
+OL,13,G   FC Porto - CD Naciona     3-1
+OL,14,G   1. voittoluokka               378,85
+OL,15,K
+OL,16,G 5 Carolina - Tampa Bay      6-2
+OL,17,G   Florida - Nashville       2-2
+OL,18,G   1. voittoluokka               532,63
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
 OL,2,K
-OL,3,CVeikkaus.fi:st{ voit hakea pelien
-OL,4,Ctulokset helposti ja nopeasti.
-OL,5,K
-OL,6,CP[IV[N TRIO
-OL,7,G 4 Puoliaika/lopputulos
-OL,8,G   A: Tottenham - Brighton
-OL,9,G   B: Hull - Leeds U
-OL,10,G   C: Everton - Manchester C
-OL,11,G   A: 5 X/X                      169.46
-OL,12,G   B: 9 2/2
-OL,13,G   C: 5 X/X
-OL,14,G   Poissa: -
-OL,15,K
-OL,16,K
-OL,17,K
+OL,3,CMONIVETO
+OL,4,G 6 Jokerit - K-Espoo         4-1
+OL,5,G   Pelicans - KalPa          5-2
+OL,6,G   HPK - TPS                 3-5
+OL,7,G   1. voittoluokka            26 234,96
+OL,8,G   2. voittoluokka                78,80
+OL,9,K
+OL,10,G 7 Tottenham - Brighton      1-1
+OL,11,G   Hull - Leeds U            0-5
+OL,12,G   Everton - Mancheste.C     0-0
+OL,13,G   1. voittoluokka            19 946,98
+OL,14,K
+OL,15,G 8 Suomi U20 - USA U20       1-1
+OL,16,G   Norja U20 - Kanad.U20     1-7
+OL,17,G   1. voittoluokka               683,78
 OL,18,K
 OL,19,K
 OL,20,K
@@ -84,7 +84,61 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
+OL,2,K
+OL,3,CVeikkaus.fi:st{ voit hakea pelien
+OL,4,Ctulokset helposti ja nopeasti.
+OL,5,K
+OL,6,CP[IV[N PARI
+OL,7,G 1 Suomi U20 - USA U20
+OL,8,G   A: Lopputulos
+OL,9,G   B: Suomen avausmaalin tekij{
+OL,10,G   A: 18 Muu tulos                71.59
+OL,11,G   B: 8 Jere Somervuori
+OL,12,G   Poissa: -
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 6 Otteluiden maalim{{r{t
+OL,5,G   A: Suomi U20 - USA U20
+OL,6,G   B: Norja U20 - Kanada U20
+OL,7,G   C: Ruotsi U20 - Saksa U20
+OL,8,G   A: 2 2 maalia
+OL,9,G   B: 8 8 maalia
+OL,10,G   C: 3 3 maalia
+OL,11,G   Poissa: -
+OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,13,K
+OL,14,G 4 Puoliaika/lopputulos
+OL,15,G   A: Tottenham - Brighton
+OL,16,G   B: Hull - Leeds U
+OL,17,G   C: Everton - Manchester C
+OL,18,G   A: 5 X/X                      169.46
+OL,19,G   B: 9 2/2
+OL,20,G   C: 5 X/X
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Puoliaika/lopputulos
@@ -107,11 +161,11 @@ OL,20,G   Poissa: -
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48805
-SC,0005
+PN,48807
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 2 Otteluiden maalim{{r{t

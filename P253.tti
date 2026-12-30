@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,25301
-SC,0001
+PN,25300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]DLENTOPALLO ]GNAISET/LIIGA      G 1/2
+OL,1,B]DLENTOPALLO ]GNAISET/LIIGA
 OL,2,K
-OL,3,K
-OL,4, LP Viesti     B25B25B25B  B    B3
-OL,5, ArVo          B16B20B15B  B    B0
-OL,6,BNikkanen 16/+11   FKallinen 14/+9
-OL,7,BCzakan 13/+11     FMikkonen 6/-3
-OL,8,BPyh{j{rvi 13/+10  FJantunen 6/+4
+OL,3, PuMa
+OL,4, ArVo           Fklo 18.30
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
 OL,9,K
-OL,10,GYleis|{: 715
-OL,11,K
-OL,12, OrPo          B25B25B29B25B    B3
-OL,13, JymyVolley    B22B18B31B16B    B1
-OL,14,BMogridge 21/+18   FHautakanga 26/+11
-OL,15,BJames 21/+11      FJesipenko 23/+7
-OL,16,BPreston 12/+7     FKattelus 7/+3
-OL,17,K
-OL,18,GYleis|{: 358
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,25302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DLENTOPALLO ]GNAISET/LIIGA      G 2/2
-OL,2,K
-OL,3,K
-OL,4, LP-Vampula    B21B16B15B  B    B0
-OL,5, Puijo Wolley  B25B25B25B  B    B3
-OL,6,BHumphrey 8/+2     FR{s{nen 14/+8
-OL,7,BLipand 7/+4       FVuorenmaa 12/+10
-OL,8,BLehikoinen 4/+2   FAutere 10/+9
-OL,9,K
-OL,10,GYleis|{: 457
+OL,10,K
 OL,11,K
 OL,12,K
-OL,13, Pihtipudas    B13B21B25B17B    B1
-OL,14, Kuusamo       B25B25B23B25B    B3
-OL,15,BMosher 14/+8      FDambrehte 22/+14
-OL,16,BMaeder 12/+3      FSubotic 15/+6
-OL,17,BAmmerman 9/+1     FWagoner 12/+7
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
-OL,19,GYleis|{: 625
+OL,19,K
 OL,20,K
 OL,21,B          Taulukot s. 254
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

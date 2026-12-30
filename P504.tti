@@ -3,7 +3,35 @@ PN,50401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKainuu              TIISTAI    G 1/5
+OL,1,D]GKainuu              KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BIlotulitteiden luvaton pauke alkoi
+OL,4,Bliian aikaisin - poliisi toivoo malttia
+OL,5,GPoliisi muistuttaa, ett{ ilman
+OL,6,Gpelastusviranomaisen lupaa
+OL,7,Gilotulitteita saa ampua vasta huomenna
+OL,8,Guudenvuodenaattona iltakuudesta alkaen.
+OL,9,FOulun poliisilaitoksella on ollut
+OL,10,Fuseita teht{vi{ liittyen ilotulitteiden
+OL,11,Fampumiseen ennen sallittua ajankohtaa.
+OL,12,FIlmoituksia on tehty eri puolilta
+OL,13,Fpoliisilaitoksen toiminta-aluetta
+OL,14,FKainuussa ja Pohjois-Pohjanmaalla.
+OL,15,GPoliisi muistuttaa, ett{ ilman
+OL,16,Gpelastusviranomaiselta saatua lupaa
+OL,17,Gilotulitteiden ampuminen on sallittua
+OL,18,Gvain 31.12.2026 kello 18 ja 1.1.2027
+OL,19,Gkello 2 v{lisen{ aikana.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDHPOh
+PN,50402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKainuu              TIISTAI    G 2/5
 OL,2,K
 OL,3,BSotkamon Paakinm{en j{{lyhdyt eiv{t
 OL,4,Bsyty t{n{ loppiaisena
@@ -26,11 +54,11 @@ OL,20,Fpys{k|intipaikka tarvitaan tapahtuman
 OL,21,Fturvalliseen j{rjest{miseen. Pys{k|inti
 OL,22,Fpit{{ saada j{rjestetty{ samalle
 OL,23,Fpuolelle tiet{, miss{ j{{lyhdyt ovat.
-PN,50402
-SC,0002
+PN,50403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKainuu              TIISTAI    G 2/5
+OL,1,D]GKainuu              TIISTAI    G 3/5
 OL,2,K
 OL,3,BPoikkeuksellinen kokeilu paljasti:
 OL,4,Bl{{kint{helikopterin toimintamatka ei
@@ -53,11 +81,11 @@ OL,20,FKokeilusta on saatu p{{osin hyvi{
 OL,21,Fkokemuksia, ja yhteisty| on
 OL,22,Fosoittautunut tarpeelliseksi.
 OL,23,K
-PN,50403
-SC,0003
+PN,50404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKainuu              TIISTAI    G 3/5
+OL,1,D]GKainuu              TIISTAI    G 4/5
 OL,2,K
 OL,3,BKajaani arvioi uudelleen lumenaurauksen
 OL,4,Bik{rajaa - kaupunginhallitus k{sittelee
@@ -81,11 +109,11 @@ OL,21,Gsiirsi asian kaupunginhallituksen
 OL,22,Gratkaistavaksi.
 OL,23,K
 OL,26,@lDEJOh
-PN,50404
-SC,0004
+PN,50405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKainuu              KESKIVIIKKOG 4/5
+OL,1,D]GKainuu              KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BYlen chatissa keskusteltiin
 OL,4,Basiantuntijoiden kanssa ahdistuksesta
@@ -108,31 +136,3 @@ OL,20,GMist{ l|yt{{ lohtua toivottomuuteen ja
 OL,21,Ghelpotusta ahdistukseen?
 OL,22,K
 OL,23,K
-PN,50405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKainuu              KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BT{lt{ n{ytt{v{t futisharjoitukset
-OL,4,Bpakkasella - Kajaanissa treenataan
-OL,5,Bulkona, koska hallia ei t{n{ talvena
-OL,6,Bole
-OL,7,GKajaanissa jalkapalloilijat joutuvat
-OL,8,Gt{ll{ hetkell{ pelaamaan taivasalla,
-OL,9,Gsill{ pallohalli puuttuu. Pelaajille se
-OL,10,Gtarkoittaa harjoituksia vaikka
-OL,11,Glumipyryss{.
-OL,12,FKajaanissa jalkapalloilijat eiv{t
-OL,13,Fvalita, vaikka t{n{ talvena he joutuvat
-OL,14,Ftreenaamaan ulkona kera lumen ja
-OL,15,Fpakkasen.
-OL,16,GKaupungin vanha pallohalli jouduttiin
-OL,17,Gpurkamaan viime kes{n{ ja uuden
-OL,18,Grakentamisen on m{{r{ alkaa ensi
-OL,19,Gvuonna.
-OL,20,FMiten harjoittelu sitten k{yt{nn|ss{
-OL,21,Fonnistuu, j{{tyv{tk| varpaat
-OL,22,Fnappiksissa tai muuttuvatko pallot
-OL,23,Fkivikoviksi pakkasella?
-OL,26,@lDFLOh

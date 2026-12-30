@@ -3,7 +3,90 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 1/5
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 1/5
+OL,2,K
+OL,3,BNelostie oli poikki Kemin suuntaan
+OL,4,BOulun pohjoispuolella
+OL,5,GSillankaiteeseen t|rm{nnyt auto esti
+OL,6,Gpohjoiseen suuntautuvaa liikennett{.
+OL,7,GOnnettomuuspaikka saatiin raivattua
+OL,8,Gennen puolta p{iv{{.
+OL,9,FOnnettomuus haittasi liikennett{ Oulun
+OL,10,Fpohjoispuolella Nelostiell{
+OL,11,Fkeskiviikkona aamup{iv{ll{.
+OL,12,GPoliisin mukaan auto oli t|rm{nnyt
+OL,13,Gsillankaiteeseen ja esti liikennett{
+OL,14,Gonnettomuuspaikan ohi.
+OL,15,FOnnettomuuspaikalle tarvittiin
+OL,16,Fhinausautoa.
+OL,17,GLiikenne oli pahasti jonoutunut ja
+OL,18,Gautoja ohjattiin kiertotielle.
+OL,19,GOnnettomuuspaikka saatiin raivattua
+OL,20,Gyhdentoista j{lkeen ja liikenne alkaa
+OL,21,Gpalautua normaaliksi,
+OL,22,GTieliikennekeskuksesta kerrottiin puoli
+OL,23,Gkahdentoista aikaan.
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BYli puoli kilometri{ pitk{n j{{padon
+OL,4,Bpurkuty|t jatkuvat Alavieskassa - padon
+OL,5,Blaidoille kaivettiin vesiurat
+OL,6,GKalajoen vedenpintaa on saatu laskemaan
+OL,7,Gja talojen kastumisriski on
+OL,8,Gpienentynyt, mutta pato on pysynyt
+OL,9,Gpaikallaan.
+OL,10,FAlavieskan Yli-K{{nn{n kyl{n kohdalle
+OL,11,FKalajokeen muodostuneen j{{padon
+OL,12,Fpurkuty|t jatkuvat keskiviikkona.
+OL,13,GLapin elinvoimakeskus kaivoi alueelle
+OL,14,Gtiistaina kaivinkoneella vedenkulku-
+OL,15,Gurat. Niiden avulla vedenpintaa saatiin
+OL,16,Glaskemaan ja taloihin kohdistunut
+OL,17,Gtulvariski pieneni, Lapin
+OL,18,Gelinvoimakeskuksen vesist|yksik|n
+OL,19,Gp{{llikk| Tero V{is{nen kertoo.
+OL,20,FItse 600 metrin mittainen pato pysyi
+OL,21,Fkuitenkin paikallaan.
+OL,22,GVesiuran tekemist{ jatketaan t{n{{n, ja
+OL,23,Gtilannetta seurataan tarkasti.
+OL,26,@ldPaOh
+PN,51303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   KESKIVIIKKOG 3/5
+OL,2,K
+OL,3,BIlotulitteiden luvaton pauke alkoi
+OL,4,Bliian aikaisin - poliisi toivoo malttia
+OL,5,GPoliisi muistuttaa, ett{ ilman
+OL,6,Gpelastusviranomaisen lupaa
+OL,7,Gilotulitteita saa ampua vasta huomenna
+OL,8,Guudenvuodenaattona iltakuudesta alkaen.
+OL,9,FOulun poliisilaitoksella on ollut
+OL,10,Fuseita teht{vi{ liittyen ilotulitteiden
+OL,11,Fampumiseen ennen sallittua ajankohtaa.
+OL,12,FIlmoituksia on tehty eri puolilta
+OL,13,Fpoliisilaitoksen toiminta-aluetta
+OL,14,FKainuussa ja Pohjois-Pohjanmaalla.
+OL,15,GPoliisi muistuttaa, ett{ ilman
+OL,16,Gpelastusviranomaiselta saatua lupaa
+OL,17,Gilotulitteiden ampuminen on sallittua
+OL,18,Gvain 31.12.2026 kello 18 ja 1.1.2027
+OL,19,Gkello 2 v{lisen{ aikana.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDHPOh
+PN,51304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 4/5
 OL,2,K
 OL,3,BPakettiauton ja henkil|auton
 OL,4,Bnokkakolari Lumijoella, kaksi henkil|{
@@ -26,11 +109,11 @@ OL,20,Ftapahtui suoralla tieosuudella.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51302
-SC,0002
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 2/5
+OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 5/5
 OL,2,K
 OL,3,BSe oli vahinko, Putin vakuutteli -
 OL,4,Bmutta oliko se oikeasti? Yle tutki,
@@ -54,86 +137,3 @@ OL,21,Ftakia ja pahoitteli tapahtunutta
 OL,22,Fpresidentti Alexander Stubbille.
 OL,23,K
 OL,26,@kDQbOh
-PN,51303
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 3/5
-OL,2,K
-OL,3,BSuomi tapasi Ven{j{n Nuijamaalla
-OL,4,GVen{l{iset pahoittelivat tapahtunutta,
-OL,5,GRajavartiolaitos kertoo.
-OL,6,FSuomen Rajavartiolaitoksen ja Ven{j{n
-OL,7,Frajavartiopalvelun edustajat tapasivat
-OL,8,Ft{n{{n tiistaina Nuijamaalla, kertoo
-OL,9,FRajavartiolaitos.
-OL,10,GTapaamisen syyn{ oli jouluaaton aattona
-OL,11,GPohjois-Pohjanmaan Pyh{j{rvelle
-OL,12,Gp{{tynyt ven{l{inen risteilyohjus.
-OL,13,FKaakkois-Suomen ja Viipurin alueen
-OL,14,Frajavaltuutetut totesivat yhteisesti
-OL,15,Ftapahtuneen olleen
-OL,16,Frajaj{rjestyssopimuksen vastainen ilma-
-OL,17,Faluksen laiton valtakunnan rajan ylitys
-OL,18,FVen{j{lt{ Suomeen.
-OL,19,GVen{l{iset my|nsiv{t, ett{ kyseess{ oli
-OL,20,Gven{l{inen H-101-risteilyohjus ja
-OL,21,Gpahoittelivat tapahtunutta,
-OL,22,Gtiedotteessa kerrotaan.
-OL,23,K
-PN,51304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 4/5
-OL,2,K
-OL,3,BOhjus tippui Auvisten leirint{alueen
-OL,4,Bviereen - pian Puolustusvoimilta tuli
-OL,5,Berikoinen pyynt| yritt{j{pariskunnalle
-OL,6,GPauliina ja Matti Auvinen saivat
-OL,7,Gjouluaattona poikkeuksellisen
-OL,8,Gvarauskyselyn, kun Puolustusvoimat
-OL,9,Ghalusi vuokrata heid{n leirint{alueensa
-OL,10,GPyh{j{rvell{.
-OL,11,FPyh{j{rven rannalla sijaitseva
-OL,12,FMarjoniemi Camping on tavallisesti
-OL,13,Ft{h{n aikaan vuodesta suljettuna, mutta
-OL,14,Ft{n{ jouluna kaikki oli toisin.
-OL,15,GIlmavoimat ampui jouluaatonaattona
-OL,16,GPyh{j{rvell{ alas ven{l{isen
-OL,17,Gristeilyohjuksen. Jo samana iltap{iv{n{
-OL,18,GAuvisten puhelimet alkoivat soida.
-OL,19,GEnsin yhteytt{ ottivat tiedotusv{lineet
-OL,20,Gja sitten poliisi, joka k{vi pit{m{ss{
-OL,21,Gleirint{alueen pys{k|intipaikalla
-OL,22,Gpienen kokouksen.
-OL,23,K
-OL,26,@ldDIOh
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   TIISTAI    G 5/5
-OL,2,K
-OL,3,BVaalan puukotuksesta nostettu syytteet
-OL,4,B- syytt{j{ kuvailee tekoja raaoiksi ja
-OL,5,Bjulmiksi
-OL,6,GMiest{ ep{ill{{n muun muassa kahdesta
-OL,7,Gmurhan yrityksest{ ja t|rke{st{
-OL,8,Gpahoinpitelyst{. Ep{illyt teot
-OL,9,Gkohdistuivat l{heisiin.
-OL,10,FVaalan hein{kuussa tapahtuneesta
-OL,11,Fpuukotuksesta on nostettu syytteet.
-OL,12,GOululaismiehen ep{ill{{n tunkeutuneen
-OL,13,Gyksityisasuntoon Vaalassa ja
-OL,14,Gpuukottaneen siell{ kolmea henkil|{.
-OL,15,GEp{illyt teot ovat kohdistuneet
-OL,16,Gl{heisiin henkil|ihin.
-OL,17,FSyytt{j{n mukaan teot on tehty vakaasti
-OL,18,Fharkiten sek{ erityisen julmalla ja
-OL,19,Fraa'alla tavalla.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ld@AOh
