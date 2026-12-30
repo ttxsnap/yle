@@ -1,22 +1,50 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ti 29.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.51 Kuinka nainen sai housutET
-OL,5,GPula-ajan pojat. "Ain oli jalat sinisen
-OL,6,Gkirjavina". Naiset hiihtiv{t hame
-OL,7,Gp{{ll{ ja jalat kohmeessa, kunnes
-OL,8,Ghiihtohousut sallittiin. (2012)(U)
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4,BKlo 7.00 Historia: Euroopan suuret
+OL,5,BmuuttoliikkeetA(7)ET
+OL,6,G2/3. Yh{ kauemmas 1789 - 1848.
+OL,7,GTeollistuminen, vapauden aatteet ja
+OL,8,Gtaloudelliset vaikeudet kiihdyttiv{t
+OL,9,Gmuuttoa. Eurooppalaiset suuntasivat
+OL,10,GAmerikkaan, Brasiliaan ja Algeriaan,
+OL,11,Gmiss{ he kohtasivat uusia haasteita ja
+OL,12,Grakensivat el{m{{ns{ kaukana
+OL,13,Gkotiseudulta. (U)
+OL,14,A---------------------------------------
+OL,15,BKlo 7.54 Tarinoita tuntureiltaB(S)ET
+OL,16,GTalvi ja kaamos. Kaamoksen valo ja
+OL,17,Glumen kauneus luovat taianomaisen
+OL,18,Gtunnelman Lapin talveen. KK: Maija
+OL,19,GFlinkman. O: Marko R|hr. T: MRP Matila
+OL,20,GR|hr Productions Oy. (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.05 Avara luonto: El{inten perhe-
+OL,5,Bel{m{{ET
+OL,6,GKausi 1, 3/5. Tasangot. Tasangot
+OL,7,Gtarjoavat el{imille runsaasti ruokaa,
+OL,8,Gmutta ovat my|s t{ynn{ uhkia, joten
+OL,9,Gvanhempien pit{{ suojella pienokaisiaan
+OL,10,Gja opettaa nuorille selviytymistaitoja.
+OL,11,G(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 8.54 Kirjava luonto
+OL,14,GKausi 2, 9/25. Tornip|ll|. Seuraa
+OL,15,Gt|rnip|ll|n hiljaista mets{styst{.
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +53,192 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.05 Kaipuu maalle
+OL,5,GKausi 3, 6/6. Villa Enfaldenin tuparit.
+OL,6,GEnnen Villa Enfaldenin lopputarkastusta
+OL,7,Gelet{{n hikisi{ p{ivi{, mutta kun Kim
+OL,8,Gja Amanda saavat vihre{{ valoa, he
+OL,9,Gottavat kimpsunsa ja kampsunsa ja
+OL,10,Gmuuttavat sis{{n samana p{iv{n{.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.30 Peltsin toinen luontoET
+OL,13,GKausi 6, 5/6. S{hk|py|r{ll{ J{{merelle.
+OL,14,GPeltsi kokeilee onnistuuko
+OL,15,Gs{hk|py|r{ily Lapissa. Reitti kulkee
+OL,16,GSuomen puolelta aina Norjan Altaan
+OL,17,Gasti. L|ytyyk| latauspisteit{
+OL,18,Griitt{v{sti?
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.05 La Promesa - Salaisuuksien
+OL,5,BkartanoA(7)
+OL,6,GKausi 3, 250/250. Totuuksien aika.
+OL,7,GEp{toivo syvenee. Manuel etsii Janaa
+OL,8,Gsairaalasta, jossa on n{hty h{nt{
+OL,9,Gmuistuttava nainen. Catalina tekee
+OL,10,Gp{{t|ksen ja kertoo sen serkulleen.
+OL,11,GSitten puutarhassa kajahtaa laukaus...
+OL,12,A---------------------------------------
+OL,13,BKlo 11.00 Chydeniukset Chydeniuksesta
+OL,14,B(S)ET
+OL,15,GKaj Chydenius oli suomalaisen
+OL,16,Gpoliittisen laululiikkeen johtohahmo,
+OL,17,Gjoka s{velsi yli 10000 laulua. Kalle ja
+OL,18,GJussi kertovat is{ns{ el{m{st{ ja
+OL,19,Gty|st{ Arto Nybergin haastattelussa.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.00 TervanpolttajaB(S)ET
+OL,5,GInarin mets{ss{ porisee pata. Ensio
+OL,6,G"Enska" M{ntykangas siell{ yksin{isyys
+OL,7,Gyst{v{n{{n polttaa huippulaatuista
+OL,8,Gtervaa, vaikka sen tuoksu on h{nest{
+OL,9,Gmaailman hirvein haju. (2011)(U)
+OL,10,A---------------------------------------
+OL,11,BKlo 12.30 Joulukaupan mysteeritA(7)
+OL,12,GKausi 2, 1/6. J{{kylm{{ 1/2. Emily ja
+OL,13,GSam tapaavat vuoden erossaolon j{lkeen.
+OL,14,GSamin harmiksi ja kielloista huolimatta
+OL,15,GEmily ei voi olla tutkimatta
+OL,16,Gshakkivalmentajan katoamista. Violet
+OL,17,Gpuolestaan unelmoi p{{sev{ns{ koulun
+OL,18,Gtanssiaisiin ihastuksensa kanssa.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.11 Lumikki ja 7 j{tk{{B(S)ET
+OL,5,GTuttuun satuun perustuva
+OL,6,Gmusikaalikomedia nuoresta neidosta,
+OL,7,Gjoka ryhtyy tukkilaisten em{nn{ksi. O:
+OL,8,GVille Salminen. N: Eija Inkeri, Heikki
+OL,9,GHeino, Pentti Viljanen, Hannes Veivo,
+OL,10,GReino Valkama. (1953) (Mv) (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 14.20 El{v{ arkisto: Bensiini -
+OL,13,Bliikenteemme elinnesteB(S)ET
+OL,14,GAjelu oman kullan kanssa on mukavaa
+OL,15,Gsiihen asti, kun tankki on t{ynn{ ja
+OL,16,Gbensiini{ riitt{{. (1948) (Mv) (U)
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35107
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.30 Muisti: Uutinen RissalastaET
+OL,5,GRissalan lento-onnettomuus v. 1978
+OL,6,Gvaati 15 uhria, joukossa useita
+OL,7,Gpolitiikan ja talousel{m{n vaikuttajia.
+OL,8,GMy|s presidentti Tarja Halosta
+OL,9,Godotettiin mukaan kohtalokkaalle
+OL,10,Glennolle, mutta raskaus esti
+OL,11,Gl{htemisen. (2013)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 15.00 Miljoonan taalan kierukkaET
+OL,14,GDokumentti hormonikierukan
+OL,15,Gsuomalaisista kehitt{jist{ ja ehk{isyn
+OL,16,Ghistoriasta. O: Matts Dumell. (2008)
+OL,17,G(U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35108
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.55 Kieltolaki: TuhoET
+OL,5,G3/3. Tuho. K{r{j{t tukkeutuvat
+OL,6,Gkieltolakirikoksista 1930-lukua
+OL,7,Gl{hestytt{ess{. Syv{ lama runtelee
+OL,8,GSuomea ja viinarahat valuvat
+OL,9,Grikollisille. Miten hankalasta laista
+OL,10,Gp{{st{{n eroon? (2021)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 16.44 N{in kirjaudut Yle Areenan
+OL,13,Bsovellukseen {lytelevisiollaET
+OL,14,GTelevision Yle Areena pyyt{{ nyky{{n
+OL,15,Gkirjautumaan. Anna-Liisa Tilus neuvoo
+OL,16,Gaskel askeleelta, kuinka kirjaudut
+OL,17,Gpuhelimen ja kaukos{{timen avulla.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35109
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/9
+OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.10 Joulukaupan mysteeritA(12)
+OL,5,GKausi 2, 1/6. J{{kylm{{ 2/2. Emily
+OL,6,Gtutkii shakkivalmentajan murhaa koulun
+OL,7,Gsis{lt{ k{sin, kun taas Sam on murhan
+OL,8,Glis{ksi huolissaan Violetin treffeist{.
+OL,9,GKetk{ ovat vaarassa kun talvitansseissa
+OL,10,Galkaa takaa-ajo murhaajan kanssa?
+OL,11,A---------------------------------------
+OL,12,BKlo 17.50 Kuinka nainen sai housutET
+OL,13,GFarmarin vermeiss{. Farkkumuoti toi
+OL,14,Gnaisellekin housut - muttei nyt sent{{n
+OL,15,Gsamanlaisia kuin miehille! (2012)(U)
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352

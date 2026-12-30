@@ -1,30 +1,298 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Ti 29.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.00 Musiikkiaitio: Nikolaksen
-OL,5,Bvalssi
-OL,6,GJuontajana Jalmari Laine. L{hde mukaan
-OL,7,Gmusiikin maailmankiertueelle.
-OL,8,GL{hetyksess{ mukana my|s
-OL,9,Gkulttuurikokemuksia ja kurkistuksia
-OL,10,Gkonserttien kulisseihin.
+OL,4,BKlo 06.30 Hartaita s{veli{
+OL,5,GAnonyymi: Maa on niin kaunis - H{rlig
+OL,6,G{r jorden (Iiris Viljanen, laulu ja
+OL,7,Gpiano).
+OL,8,K
+OL,9,GAlmqvist: Oi Jeesus, muuta minua (virsi
+OL,10,G951) (Gospel Covertajat).
 OL,11,K
-OL,12,K
-OL,13,GFelder, Sigler, Tyson: I could have
-OL,14,Gdanced all night (Totte Bj|rkl|f med
-OL,15,Gorkester).
-OL,16,K
-OL,17,GDaniele Silvestri: A bocca chiusa.
+OL,12,GTuntematon: Jo vanha vuosi mennyt on
+OL,13,G(Psallamus/Ilmo Riihim{ki, sek{ Juhani
+OL,14,GHaapasalo, urut).
+OL,15,K
+OL,16,GS. Heikkil{: Aika on (Sakari Heikkil{,
+OL,17,Glaulu ja yhtye).
 OL,18,K
-OL,19,GSara Tavares: Quando das um pouco mais.
+OL,19,K
 OL,20,K
-OL,21,GKansans{v.: Nikolaksen valssi
-OL,22,G(Kiharakolmio).
+OL,21,K
+OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 06.50 Aamuhartaus
+OL,5,G"Jumalan monet j{ljet"
+OL,6,GVuodenvaihteen aamuissa kohti
+OL,7,Gloppiaista kuljettaa dogmatiikan
+OL,8,Gdosentti Jyri Komulainen Helsingist{.
+OL,9,GT{ss{ jaksossa puhutaan Jumalan
+OL,10,Gl{hestymisest{ ihmiskuntaa eri tavoin
+OL,11,Gjo ennen Kristusta.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 07.06 Aamusoitto
+OL,5,GJ. Haydn: Adagio - Allegro sinf. n:o 6
+OL,6,GD-duuri (Aamu) (Freiburgin
+OL,7,Gbarokkiork.).
+OL,8,K
+OL,9,GMusorgski: Impromptu passionn`
+OL,10,G(Margarita Glebov, piano).
+OL,11,K
+OL,12,GLauro: Maria Luisa (Eliot Fisk,
+OL,13,Gkitara).
+OL,14,K
+OL,15,GSenaill` (sov. Perkins): Allegro
+OL,16,Gspiritoso (Laurence Perkins, fagotti,
+OL,17,Gja The New London Orchestra/Ronald
+OL,18,GCorp).
+OL,19,K
+OL,20,GFoster (sov. Heifetz): Jeanie with the
+OL,21,Glight brown hair (Leila Josefowicz,
+OL,22,Gviulu, ja John Novacek, piano).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GCoslow: Romance in the dark (Billie
+OL,6,GHoliday).
+OL,7,GPockriss/Hackady: Leijat (Kirka ja The
+OL,8,GIslanders).
+OL,9,GVillard: Les trois cloches (Edith
+OL,10,GPiaf).
+OL,11,GBarbour/Lee: I don't know enough about
+OL,12,Gyou (Brook Benton).
+OL,13,GAdler/Alpert/Cooke: Wonderful world
+OL,14,G(Sam Cooke).
+OL,15,GMerrill: Was kostet das Hundchen dort
+OL,16,Gim Fenster? (Lys Assia).
+OL,17,GWilson: God only knows (The Beach
+OL,18,GBoys).
+OL,19,GPisano/Grano: Sata kelloa (Taisto
+OL,20,GTammi).
+OL,21,GFerr`: Est-ce ainsi que les hommes
+OL,22,Gvivent? (Catherine Sauvage).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Havaintoja muutoksesta:
+OL,5,BKaunokirjallisuus kuljettaa kohti
+OL,6,Bkokemuksellista ymm{rryst{
+OL,7,GKaunokirjallisuus voi tehd{ n{kyv{ksi
+OL,8,Gjaettua ihmisyytt{ ja siihen liittyv{{
+OL,9,Gmonimutkaisuutta, tilanteisuutta ja
+OL,10,Gsuhteisuutta. Millainen pedagoginen
+OL,11,Gty|kalu kirjallisuus on ja voisi olla?
+OL,12,GMiten kirjallisuus voi rakentaa
+OL,13,Gtulevaisuutta?
+OL,14,GToimittaja Satu Kivel{ keskustelee
+OL,15,Gaiheesta kirjailija ja
+OL,16,Gdokumenttielokuvien ohjaaja Elina
+OL,17,GHirvosen ja Diakonia-
+OL,18,Gammattikorkeakoulun Helsingin kampuksen
+OL,19,Glehtori Tiina Lintusen kanssa. Ohjelma
+OL,20,Gon uusinta ajalta 9.9.2026.
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Klassinen kattaus
+OL,5,GJ. Strauss (nuor.): Alkusoitto oper. Y|
+OL,6,GVenetsiassa (Wienin
+OL,7,Gfilharmonikot/Mariss Jansons).
+OL,8,K
+OL,9,GMilhaud (sov. Morita): Scaramouche
+OL,10,G(Suomalainen klarinettiyhtye, joht.
+OL,11,GOsmo V{nsk{).
+OL,12,K
+OL,13,GGodefroid: Venetsian karnevaali (Xavier
+OL,14,Gde Maistre, harppu).
+OL,15,K
+OL,16,GKortekangas: Venetsia teoks. V{limeri
+OL,17,G(Candomino-kuoro/Tauno Satomaa).
+OL,18,K
+OL,19,GVivaldi: Konsertto viola d'amorelle,
+OL,20,Gjousille ja continuolle a-molli
+OL,21,G(Alessandro Tampieri ja Accademia
+OL,22,GBizantina/Ottavio Dantone).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.57 P{iv{n mietelause ja Turun
+OL,5,Btuomiokirkon kello ly| 12
+OL,6,GJames Joyce: Dublinilaisia, suomentaja
+OL,7,GHeikki Saloj{rvi, Basam Books 2012.
+OL,8,A---------------------------------------
+OL,9,BKlo 12.05 12 diktaattoria: Kameleontti
+OL,10,BMathieu Kerekou
+OL,11,GLaskuvarjomajuri Mathieu Kerekou
+OL,12,Ghallitsi Benini{ presidenttin{ vuosina
+OL,13,G1972-1991 ja 1996-2006. Meill{ alue
+OL,14,Gtunnetaan ehk{ paremmin Afrikan t{hti -
+OL,15,Gpelist{ orjarannikkona. Uutisp{{llikk|
+OL,16,GMikko Mets{m{ki on toimittaja Raimo
+OL,17,GTyykiluodon vieraana. (v.2021)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.30 Musiikkikamari
+OL,5,GVivaldi, Antonio (1678-1741)
+OL,6,GKonsertto viululle, jousille ja
+OL,7,Gcontinuolle f-molli RV297 op.8/4
+OL,8,G(L'inverno, Talvi) kokoelmasta Il
+OL,9,Gcimento dell'armonia e dell'inventione
+OL,10,G(Vuodenajat) op.8.
+OL,11,GKreeta-Maria Kentala, viulu, Barocco
+OL,12,GBoreale
+OL,13,K
+OL,14,GTelemann: Sonaatti viululle,
+OL,15,Galttoviululle ja continuolle a-molli
+OL,16,G(Ingeborg Scheerer ja Andreas Gerhardus
+OL,17,Gsek{ La Stagione Frankfurt/Michael
+OL,18,GSchneider).
+OL,19,K
+OL,20,GW.A. Mozart: Teema ja muunnelmia
+OL,21,Gserenadista B-duuri (Skotlannin
+OL,22,Gkansallisorkesterin puhallinyhtye/Paavo
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.00 Tiedetrippi: K13J4 Nykyajan
+OL,5,Balkemia
+OL,6,GAlkemia oli keskiajan vakavasti
+OL,7,Gotettavaa tiedett{. Alkemistien t{rkein
+OL,8,Gtavoite oli kunnianhimoinen: he
+OL,9,Gyrittiv{t l|yt{{ viisasten kiven,
+OL,10,Gmystisen salaisen ainesosan, jonka
+OL,11,Gavulla lyijy{ voisi muuttaa arvokkaaksi
+OL,12,Gkullaksi. Alkemistit eiv{t kuitenkaan
+OL,13,Gtunteneet ydinfysiikkaa, joten teht{v{
+OL,14,Goli heille mahdoton. Nykyajan tutkijat
+OL,15,Govat kuitenkin onnistuneet siin{, mist{
+OL,16,Galkemistit unelmoivat.
+OL,17,A---------------------------------------
+OL,18,BKlo 13.25 Yksi on hyv{{ seuraa
+OL,19,GMiettinen: Rakastaa, rakastaa (Juho
+OL,20,GPunkeri, laulu).
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.35 Aitiovieras: Tangokuningas,
+OL,5,Btenori Juho Punkeri: "Haluan olla aito
+OL,6,Bja vilpit|n esiintyj{"
+OL,7,GJuho Punkeri on tenori, kanttori ja
+OL,8,Glaulunopettaja, joka voitti viime
+OL,9,Gkes{n{ Tangomarkkinoiden laulukilpailun
+OL,10,Gja on nyt siis my|s tangokuningas. Mit{
+OL,11,Gkaikkea tango on tuonut h{nen
+OL,12,Gel{m{{ns{? Kati Turtola haastattelee.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34511
+SC,0011
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/11
+OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Musiikkiaitio
+OL,5,GJuontajana Joni Timonen. L{hde mukaan
+OL,6,Gmusiikin maailmankiertueelle.
+OL,7,GL{hetyksess{ mukana my|s
+OL,8,Gkulttuurikokemuksia ja kurkistuksia
+OL,9,Gkonserttien kulisseihin.
+OL,10,K
+OL,11,K
+OL,12,GHilliard: Our day will come (The Wade
+OL,13,GMikkola Quintet).
+OL,14,K
+OL,15,GThais Morell: Zen.
+OL,16,K
+OL,17,GPinto: Valsa (Dom La Nena).
+OL,18,K
+OL,19,GWidenius: Arktik traktor (Joonas
+OL,20,GWidenius Trio ja Iiro Rantala).
+OL,21,K
+OL,22,GAndriamalalaharijaona: Bozy (Samy Izy).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346

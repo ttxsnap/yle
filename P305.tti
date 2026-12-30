@@ -1,30 +1,56 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Tiistai 29.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Keskiviikko 30.12.
 OL,3,S##########^Q###########################
-OL,4, 22.00GKino: Sound of Music - laulava
-OL,5,      GTrappin perheG(S)BAC>357 &360
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,4, 08.04GKysy l{{k{rilt{ terveydest{C>359
+OL,5, 08.49GTareq Taylorin ruokamatkaBAC>359
+OL,6, 09.18GEl{m{ni el{imet: El{insairaalassa
+OL,7,      C>359
+OL,8, 09.46GEgenlandETBAC>359
+OL,9, 10.15GLepplaxin hippiBAC>356
+OL,10, 11.00GJuuret lumessaBAC>359
+OL,11, 11.30GStr|ms| 2023BAC>359
+OL,12, 12.00GJoutsenlampi-syndroomaG(7)ETBA
+OL,13,      C>359
+OL,14, 13.00GEl{v{ arkisto: JouluvalkoETBA
+OL,15,      C>359
+OL,16, 13.20GP{hkin{ns{rkij{BAC>359
+OL,17, 15.00GLa Promesa - Salaisuuksien
+OL,18,      Gkartano (12)G(7)BAC>359
+OL,19, 16.00GMakari - Sisilian murhamysteerit
+OL,20,      G(12)BAC>359
+OL,21, 17.00GSuperstarG(7)ETBAC>359
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@{DDHqp
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Keskiviikko 30.12.
+OL,3,R##########^W###########################
+OL,4, 17.15GSimo k{vi t{{ll{G(S)BAC>359
+OL,5, 17.18GMusiikkia kuvinaETBAC>359
+OL,6, 17.25GMakuja ja mietteit{BAC>359
+OL,7, 17.50GNorjaa ristiin rastiinBAC>359
+OL,8, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,9, 18.00GSata p{iv{{ kotonaG(S)BAC>360
+OL,10, 18.07GAikamatka: NoitajahtiG(12)C>360
+OL,11, 18.38GPakko huutaaBAC>360
+OL,12, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,13, 19.40GS{landerG(S)BAC>360
+OL,14, 20.00GLa Favorita - unelmien ravintola
+OL,15,      G(12)BAC>360
+OL,16, 20.52GPaikan kertomaaETBAC>360
+OL,17, 21.00GKino: The Shape of WaterG(16)FA
+OL,18,      C>360 &357
+OL,19, 23.00GToive-elokuva: Rare ExportsG(12)
+OL,20,      ETC>360 &357
+OL,21,K
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317

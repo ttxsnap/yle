@@ -3,256 +3,173 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 1/11
-OL,2,FKertoimet 23.46, vaihto 266 E
+OL,1,D]G         SUPERTRIPLA 2         G 1/8
+OL,2,FKertoimet 05.46, vaihto 271 E
 OL,3,BTour de Ski - Miesten kokonaiskilpailu
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Klaebo  3 Amunds  5 Ree An  14.75
-OL,7,G 2. 1 Klaebo  3 Amunds  8 Stensh  16.67
-OL,8,G 3. 1 Klaebo  3 Amunds  2 Heggen  21.36
-OL,9,F 4. 1 Klaebo  2 Heggen  3 Amunds  24.41
-OL,10,G 5. 1 Klaebo  3 Amunds  7 Iverse  26.98
-OL,11,G 6. 1 Klaebo  5 Ree An  3 Amunds  32.04
-OL,12,G 7. 1 Klaebo  2 Heggen  5 Ree An  33.07
-OL,13,F 8. 1 Klaebo  8 Stensh  3 Amunds  46.60
-OL,14,G 9. 1 Klaebo  8 Stensh  7 Iverse  48.82
-OL,15,G10. 1 Klaebo  2 Heggen  7 Iverse  50.01
-OL,16,G11. 1 Klaebo  2 Heggen  8 Stensh  50.01
-OL,17,F12. 1 Klaebo  8 Stensh  2 Heggen  50.01
-OL,18,G13. 1 Klaebo  8 Stensh  5 Ree An  52.58
-OL,19,G14. 1 Klaebo  3 Amunds 15 Muu 3.  53.96
-OL,20,G15. 1 Klaebo  5 Ree An  2 Heggen  53.96
-OL,21,F16. 3 Amunds  2 Heggen  1 Klaebo  66.15
-OL,22,G17. 3 Amunds  2 Heggen  5 Ree An  70.71
+OL,6,G 1. 1 Klaebo  3 Amunds  5 Ree An  15.03
+OL,7,G 2. 1 Klaebo  3 Amunds  8 Stensh  16.71
+OL,8,G 3. 1 Klaebo  3 Amunds  2 Heggen  21.32
+OL,9,F 4. 1 Klaebo  2 Heggen  3 Amunds  24.29
+OL,10,G 5. 1 Klaebo  3 Amunds  7 Iverse  27.49
+OL,11,G 6. 1 Klaebo  2 Heggen  5 Ree An  32.64
+OL,12,G 7. 1 Klaebo  5 Ree An  3 Amunds  32.64
+OL,13,F 8. 1 Klaebo  8 Stensh  3 Amunds  45.41
+OL,14,G 9. 1 Klaebo  2 Heggen  8 Stensh  48.58
+OL,15,G10. 1 Klaebo  8 Stensh  2 Heggen  48.58
+OL,16,G11. 1 Klaebo  8 Stensh  7 Iverse  49.74
+OL,17,F12. 1 Klaebo  2 Heggen  7 Iverse  50.95
+OL,18,G13. 1 Klaebo  8 Stensh  5 Ree An  53.56
+OL,19,G14. 1 Klaebo  3 Amunds 15 Muu 3.  54.97
+OL,20,G15. 1 Klaebo  5 Ree An  2 Heggen  54.97
+OL,21,F16. 3 Amunds  2 Heggen  1 Klaebo  63.30
+OL,22,G17. 3 Amunds  1 Klaebo  2 Heggen  69.63
 OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
 OL,26,@jdN]Ok
 PN,48502
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/11
+OL,1,D]G         SUPERTRIPLA 2         G 2/8
 OL,2,K
-OL,3,G18. 3 Amunds  1 Klaebo  2 Heggen  73.23
-OL,4,G19. 3 Amunds  1 Klaebo  5 Ree An  73.23
-OL,5,F20. 1 Klaebo  3 Amunds 11 Korost  75.94
-OL,6,G21. 1 Klaebo  5 Ree An  8 Stensh  89.15
-OL,7,G22. 3 Amunds  1 Klaebo  7 Iverse  89.15
-OL,8,G23. 3 Amunds  8 Stensh  7 Iverse 102.53
-OL,9,F24. 3 Amunds  2 Heggen  7 Iverse 107.92
-OL,10,G25. 3 Amunds  1 Klaebo  8 Stensh 120.62
-OL,11,G26. 3 Amunds  2 Heggen  8 Stensh 120.62
-OL,12,G27. 3 Amunds  8 Stensh  2 Heggen 120.62
-OL,13,F28. 5 Ree An  1 Klaebo  3 Amunds 128.16
-OL,14,G29. 1 Klaebo  3 Amunds  6 Schuma 136.70
-OL,15,G30. 3 Amunds  8 Stensh  1 Klaebo 136.70
-OL,16,G31. 3 Amunds  8 Stensh  5 Ree An 136.70
-OL,17,F32. 8 Stensh  1 Klaebo  2 Heggen 136.70
-OL,18,G33. 8 Stensh  1 Klaebo  3 Amunds 136.70
-OL,19,G34. 8 Stensh  1 Klaebo  5 Ree An 136.70
-OL,20,G35. 8 Stensh  1 Klaebo  7 Iverse 136.70
-OL,21,F36. 8 Stensh  2 Heggen  1 Klaebo 136.70
-OL,22,G37. 8 Stensh  2 Heggen  3 Amunds 136.70
-OL,23,G38. 8 Stensh  2 Heggen  5 Ree An 136.70
+OL,3,G18. 3 Amunds  2 Heggen  5 Ree An  72.03
+OL,4,G19. 3 Amunds  1 Klaebo  5 Ree An  74.61
+OL,5,F20. 1 Klaebo  3 Amunds 11 Korost  77.37
+OL,6,G21. 1 Klaebo  5 Ree An  8 Stensh  90.83
+OL,7,G22. 3 Amunds  1 Klaebo  7 Iverse  90.83
+OL,8,G23. 3 Amunds  8 Stensh  7 Iverse 104.45
+OL,9,F24. 3 Amunds  1 Klaebo  8 Stensh 109.95
+OL,10,G25. 3 Amunds  2 Heggen  7 Iverse 109.95
+OL,11,G26. 3 Amunds  2 Heggen  8 Stensh 109.95
+OL,12,G27. 3 Amunds  8 Stensh  2 Heggen 109.95
+OL,13,F28. 3 Amunds  8 Stensh  1 Klaebo 122.88
+OL,14,G29. 8 Stensh  1 Klaebo  2 Heggen 122.88
+OL,15,G30. 8 Stensh  1 Klaebo  3 Amunds 122.88
+OL,16,G31. 8 Stensh  2 Heggen  1 Klaebo 122.88
+OL,17,F32. 8 Stensh  2 Heggen  3 Amunds 122.88
+OL,18,G33. 8 Stensh  3 Amunds  1 Klaebo 122.88
+OL,19,G34. 8 Stensh  3 Amunds  2 Heggen 122.88
+OL,20,G35. 2 Heggen  1 Klaebo  3 Amunds 130.56
+OL,21,F36. 5 Ree An  1 Klaebo  3 Amunds 130.56
+OL,22,G37. 1 Klaebo  3 Amunds  6 Schuma 139.27
+OL,23,G38. 3 Amunds  8 Stensh  5 Ree An 139.27
 PN,48503
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 3/11
-OL,2,FKertoimet 23.46, vaihto 242 E
+OL,1,D]G         SUPERTRIPLA 3         G 3/8
+OL,2,FKertoimet 05.46, vaihto 258 E
 OL,3,BAmpumahiihto, World Team Challenge - Sc
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 4 M.Joha  8 L.Jean  1 J.Hett  27.38
-OL,7,G 2. 4 M.Joha  6 E.\ber  8 L.Jean  31.03
-OL,8,G 3. 4 M.Joha  6 E.\ber 10 S.Mink  33.25
-OL,9,F 4. 4 M.Joha  8 L.Jean  6 E.\ber  33.85
-OL,10,G 5. 4 M.Joha  1 J.Hett  6 E.\ber  35.13
-OL,11,G 6. 4 M.Joha  8 L.Jean  2 P.Nawr  35.13
-OL,12,G 7. 4 M.Joha  6 E.\ber  1 J.Hett  35.81
-OL,13,F 8. 4 M.Joha  6 E.\ber  2 P.Nawr  35.81
-OL,14,G 9. 4 M.Joha  1 J.Hett  8 L.Jean  36.51
-OL,15,G10. 8 L.Jean  6 E.\ber  2 P.Nawr  41.37
-OL,16,G11. 6 E.\ber  4 M.Joha  8 L.Jean  50.32
-OL,17,F12. 6 E.\ber  8 L.Jean  2 P.Nawr  50.32
-OL,18,G13. 6 E.\ber  8 L.Jean  4 M.Joha  51.72
-OL,19,G14. 8 L.Jean  4 M.Joha  1 J.Hett  51.72
-OL,20,G15. 4 M.Joha  1 J.Hett  2 P.Nawr  53.20
-OL,21,F16. 8 L.Jean  4 M.Joha  6 E.\ber  58.18
-OL,22,G17. 4 M.Joha  8 L.Jean  3 D.Irwi  60.06
+OL,6,G 1. 4 M.Joha  8 L.Jean  1 J.Hett  28.36
+OL,7,G 2. 4 M.Joha  6 E.\ber  8 L.Jean  32.02
+OL,8,G 3. 4 M.Joha  8 L.Jean  6 E.\ber  33.65
+OL,9,F 4. 4 M.Joha  8 L.Jean  2 P.Nawr  34.83
+OL,10,G 5. 4 M.Joha  6 E.\ber 10 S.Mink  35.45
+OL,11,G 6. 4 M.Joha  6 E.\ber  1 J.Hett  36.76
+OL,12,G 7. 4 M.Joha  6 E.\ber  2 P.Nawr  36.76
+OL,13,F 8. 4 M.Joha  1 J.Hett  6 E.\ber  37.45
+OL,14,G 9. 4 M.Joha  1 J.Hett  8 L.Jean  38.92
+OL,15,G10. 8 L.Jean  6 E.\ber  2 P.Nawr  40.51
+OL,16,G11. 6 E.\ber  4 M.Joha  8 L.Jean  48.42
+OL,17,F12. 8 L.Jean  4 M.Joha  1 J.Hett  49.63
+OL,18,G13. 6 E.\ber  8 L.Jean  2 P.Nawr  50.90
+OL,19,G14. 6 E.\ber  8 L.Jean  4 M.Joha  52.24
+OL,20,G15. 8 L.Jean  4 M.Joha  6 E.\ber  52.24
+OL,21,F16. 4 M.Joha  6 E.\ber  3 D.Irwi  53.65
+OL,22,G17. 8 L.Jean  4 M.Joha  2 P.Nawr  55.14
 OL,23,BPeliaika p{{ttyy ke 30.12. klo 19.15
 OL,26,@jdN]Ok
 PN,48504
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 4/11
+OL,1,D]G         SUPERTRIPLA 3         G 4/8
 OL,2,K
-OL,3,G18. 6 E.\ber  4 M.Joha  1 J.Hett  60.06
-OL,4,G19. 8 L.Jean  4 M.Joha  2 P.Nawr  62.06
-OL,5,F20. 6 E.\ber  4 M.Joha  2 P.Nawr  64.20
-OL,6,G21. 6 E.\ber  8 L.Jean  1 J.Hett  64.20
-OL,7,G22. 8 L.Jean  6 E.\ber  4 M.Joha  66.50
-OL,8,G23. 4 M.Joha  1 J.Hett  3 D.Irwi  68.96
-OL,9,F24. 4 M.Joha  6 E.\ber  3 D.Irwi  68.96
-OL,10,G25. 8 L.Jean  4 M.Joha 10 S.Mink  71.61
-OL,11,G26. 8 L.Jean  6 E.\ber  1 J.Hett  77.58
-OL,12,G27. 6 E.\ber  2 P.Nawr  4 M.Joha  80.95
-OL,13,F28. 4 M.Joha  2 P.Nawr  8 L.Jean  84.63
-OL,14,G29. 8 L.Jean  6 E.\ber 10 S.Mink  84.63
-OL,15,G30. 1 J.Hett  4 M.Joha  6 E.\ber  88.66
-OL,16,G31. 1 J.Hett  4 M.Joha  8 L.Jean  88.66
-OL,17,F32. 6 E.\ber  8 L.Jean 10 S.Mink 103.44
-OL,18,G33. 8 L.Jean  6 E.\ber  3 D.Irwi 103.44
-OL,19,G34. 1 J.Hett  8 L.Jean  4 M.Joha 109.52
-OL,20,G35. 6 E.\ber  2 P.Nawr  8 L.Jean 109.52
-OL,21,F36. 8 L.Jean  2 P.Nawr  6 E.\ber 109.52
-OL,22,G37. 1 J.Hett  4 M.Joha 10 S.Mink 116.37
-OL,23,G38. 3 D.Irwi  4 M.Joha  8 L.Jean 116.37
+OL,3,G18. 4 M.Joha  1 J.Hett  2 P.Nawr  56.72
+OL,4,G19. 6 E.\ber  4 M.Joha  1 J.Hett  56.72
+OL,5,F20. 8 L.Jean  6 E.\ber  4 M.Joha  62.03
+OL,6,G21. 4 M.Joha  8 L.Jean  3 D.Irwi  64.03
+OL,7,G22. 6 E.\ber  4 M.Joha  2 P.Nawr  64.03
+OL,8,G23. 6 E.\ber  8 L.Jean  1 J.Hett  64.03
+OL,9,F24. 8 L.Jean  4 M.Joha 10 S.Mink  70.90
+OL,10,G25. 8 L.Jean  6 E.\ber  1 J.Hett  70.90
+OL,11,G26. 4 M.Joha  1 J.Hett  3 D.Irwi  73.52
+OL,12,G27. 6 E.\ber  2 P.Nawr  4 M.Joha  86.31
+OL,13,F28. 4 M.Joha  2 P.Nawr  8 L.Jean  90.23
+OL,14,G29. 8 L.Jean  6 E.\ber 10 S.Mink  90.23
+OL,15,G30. 1 J.Hett  4 M.Joha  6 E.\ber  94.53
+OL,16,G31. 1 J.Hett  4 M.Joha  8 L.Jean  94.53
+OL,17,F32. 8 L.Jean  6 E.\ber  3 D.Irwi  99.25
+OL,18,G33. 8 L.Jean  2 P.Nawr  6 E.\ber 104.48
+OL,19,G34. 6 E.\ber  8 L.Jean 10 S.Mink 110.28
+OL,20,G35. 1 J.Hett  8 L.Jean  4 M.Joha 116.77
+OL,21,F36. 6 E.\ber  2 P.Nawr  8 L.Jean 116.77
+OL,22,G37. 1 J.Hett  4 M.Joha 10 S.Mink 124.07
+OL,23,G38. 3 D.Irwi  4 M.Joha  8 L.Jean 124.07
 PN,48505
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 5/11
-OL,2,FKertoimet 23.56, vaihto 270 E
+OL,1,D]G         SUPERTRIPLA 4         G 5/8
+OL,2,FKertoimet 05.46, vaihto 276 E
 OL,3,BTour de Ski - Naisten kokonaiskilpailu
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Svahn   2 Karlss  6 Anders  17.90
-OL,7,G 2. 1 Svahn   2 Karlss  3 Weng H  23.86
-OL,8,G 3. 2 Karlss  3 Weng H  6 Anders  24.14
-OL,9,F 4. 2 Karlss  1 Svahn   6 Anders  26.61
-OL,10,G 5. 2 Karlss  1 Svahn   4 Carl V  28.83
-OL,11,G 6. 2 Karlss  3 Weng H  1 Svahn   30.09
-OL,12,G 7. 1 Svahn   2 Karlss  4 Carl V  30.98
-OL,13,F 8. 2 Karlss  1 Svahn   3 Weng H  31.45
-OL,14,G 9. 2 Karlss  3 Weng H  4 Carl V  32.44
-OL,15,G10. 4 Carl V  2 Karlss  1 Svahn   42.37
-OL,16,G11. 1 Svahn   3 Weng H  4 Carl V  46.13
-OL,17,F12. 2 Karlss  4 Carl V  3 Weng H  47.18
-OL,18,G13. 1 Svahn   4 Carl V  2 Karlss  48.28
-OL,19,G14. 2 Karlss  4 Carl V  1 Svahn   50.63
-OL,20,G15. 2 Karlss  6 Anders  3 Weng H  53.23
-OL,21,F16. 2 Karlss  4 Carl V  6 Anders  54.63
-OL,22,G17. 4 Carl V  2 Karlss  6 Anders  54.63
+OL,6,G 1. 1 Svahn   2 Karlss  6 Anders  18.04
+OL,7,G 2. 1 Svahn   2 Karlss  3 Weng H  23.91
+OL,8,G 3. 2 Karlss  3 Weng H  6 Anders  24.19
+OL,9,F 4. 2 Karlss  1 Svahn   6 Anders  26.60
+OL,10,G 5. 2 Karlss  1 Svahn   4 Carl V  29.56
+OL,11,G 6. 2 Karlss  3 Weng H  1 Svahn   29.98
+OL,12,G 7. 2 Karlss  1 Svahn   3 Weng H  31.30
+OL,13,F 8. 1 Svahn   2 Karlss  4 Carl V  31.77
+OL,14,G 9. 2 Karlss  3 Weng H  4 Carl V  33.25
+OL,15,G10. 4 Carl V  2 Karlss  1 Svahn   43.43
+OL,16,G11. 1 Svahn   3 Weng H  4 Carl V  47.30
+OL,17,F12. 2 Karlss  4 Carl V  3 Weng H  48.37
+OL,18,G13. 1 Svahn   4 Carl V  2 Karlss  49.49
+OL,19,G14. 2 Karlss  4 Carl V  1 Svahn   51.91
+OL,20,G15. 2 Karlss  6 Anders  3 Weng H  51.91
+OL,21,F16. 2 Karlss  4 Carl V  6 Anders  56.01
+OL,22,G17. 4 Carl V  2 Karlss  6 Anders  56.01
 OL,23,BPeliaika p{{ttyy pe 01.01. klo 15.15
 OL,26,@jdN]Ok
 PN,48506
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 6/11
+OL,1,D]G         SUPERTRIPLA 4         G 6/8
 OL,2,K
-OL,3,G18. 1 Svahn   3 Weng H  2 Karlss  59.31
-OL,4,G19. 1 Svahn   4 Carl V  3 Weng H  59.31
-OL,5,F20. 1 Svahn   3 Weng H  6 Anders  61.06
-OL,6,G21. 2 Karlss  3 Weng H 15 Muu 3.  61.06
-OL,7,G22. 2 Karlss  6 Anders  1 Svahn   64.87
-OL,8,G23. 1 Svahn   4 Carl V  6 Anders  69.20
-OL,9,F24. 3 Weng H  2 Karlss  1 Svahn   69.20
-OL,10,G25. 4 Carl V  2 Karlss  3 Weng H  71.58
-OL,11,G26. 4 Carl V  6 Anders  2 Karlss  74.14
-OL,12,G27. 6 Anders  2 Karlss  1 Svahn   74.14
-OL,13,F28. 2 Karlss  6 Anders  4 Carl V  76.89
-OL,14,G29. 2 Karlss  1 Svahn   5 Ilar M  79.84
-OL,15,G30. 4 Carl V  1 Svahn   2 Karlss  79.84
-OL,16,G31. 4 Carl V  3 Weng H  6 Anders  79.84
-OL,17,F32. 6 Anders  2 Karlss  3 Weng H  79.84
-OL,18,G33. 4 Carl V  3 Weng H  1 Svahn   83.04
-OL,19,G34. 2 Karlss  3 Weng H  5 Ilar M  86.50
-OL,20,G35. 2 Karlss  3 Weng H  7 Fosnae  90.26
-OL,21,F36. 4 Carl V  1 Svahn   3 Weng H  90.26
-OL,22,G37. 4 Carl V  3 Weng H  2 Karlss  90.26
-OL,23,G38. 1 Svahn   2 Karlss  5 Ilar M 103.80
+OL,3,G18. 1 Svahn   3 Weng H  2 Karlss  57.52
+OL,4,G19. 1 Svahn   3 Weng H  6 Anders  59.12
+OL,5,F20. 1 Svahn   4 Carl V  3 Weng H  60.81
+OL,6,G21. 2 Karlss  3 Weng H 15 Muu 3.  62.60
+OL,7,G22. 2 Karlss  6 Anders  1 Svahn   62.60
+OL,8,G23. 3 Weng H  2 Karlss  1 Svahn   66.51
+OL,9,F24. 1 Svahn   4 Carl V  6 Anders  70.94
+OL,10,G25. 6 Anders  2 Karlss  1 Svahn   70.94
+OL,11,G26. 4 Carl V  2 Karlss  3 Weng H  73.39
+OL,12,G27. 4 Carl V  6 Anders  2 Karlss  76.01
+OL,13,F28. 6 Anders  2 Karlss  3 Weng H  76.01
+OL,14,G29. 2 Karlss  6 Anders  4 Carl V  78.83
+OL,15,G30. 2 Karlss  1 Svahn   5 Ilar M  81.86
+OL,16,G31. 4 Carl V  1 Svahn   2 Karlss  81.86
+OL,17,F32. 4 Carl V  3 Weng H  6 Anders  81.86
+OL,18,G33. 4 Carl V  3 Weng H  1 Svahn   85.13
+OL,19,G34. 2 Karlss  3 Weng H  5 Ilar M  88.68
+OL,20,G35. 2 Karlss  3 Weng H  7 Fosnae  92.53
+OL,21,F36. 4 Carl V  1 Svahn   3 Weng H  92.53
+OL,22,G37. 4 Carl V  3 Weng H  2 Karlss  92.53
+OL,23,G38. 1 Svahn   2 Karlss  5 Ilar M 106.41
 PN,48507
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 7/11
-OL,2,FKertoimet 23.56, vaihto 0,00 E
-OL,3,BM{kihyppy miehet - Oberstdorf Osal. 477
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,K
-OL,7,F  Kertoimia ei ole saatavilla.
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,C            KOHDE SULJETTU
-OL,26,@jDO^Ok
-PN,48508
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 8/11
-OL,2,FKertoimet 23.56, vaihto 1931 E
-OL,3,BM{kihyppy, naiset - Oberstdorf Osal. 47
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Prevc   5 Maruay  6 Stroem  22.06
-OL,7,G 2. 5 Maruay  1 Prevc   6 Stroem  30.04
-OL,8,G 3. 1 Prevc   5 Maruay 13 Pagnie  36.81
-OL,9,F 4. 5 Maruay  1 Prevc   4 Ito Yu  36.81
-OL,10,G 5. 5 Maruay  1 Prevc   3 Kvanda  40.85
-OL,11,G 6. 1 Prevc   5 Maruay  3 Kvanda  44.52
-OL,12,G 7. 1 Prevc   5 Maruay  4 Ito Yu  44.65
-OL,13,F 8. 5 Maruay  1 Prevc  13 Pagnie  51.10
-OL,14,G 9. 1 Prevc   4 Ito Yu  3 Kvanda  56.11
-OL,15,G10. 5 Maruay  6 Stroem  1 Prevc   60.94
-OL,16,G11. 1 Prevc   4 Ito Yu  5 Maruay  63.27
-OL,17,F12. 4 Ito Yu  1 Prevc   3 Kvanda  75.10
-OL,18,G13. 1 Prevc   6 Stroem  5 Maruay  77.85
-OL,19,G14. 1 Prevc   3 Kvanda  5 Maruay  80.81
-OL,20,G15. 1 Prevc   3 Kvanda  4 Ito Yu  89.04
-OL,21,F16. 4 Ito Yu  1 Prevc   5 Maruay  95.32
-OL,22,G17. 1 Prevc  13 Pagnie  5 Maruay  96.56
-OL,23,C            KOHDE SULJETTU
-OL,26,@jDO^Ok
-PN,48509
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 9/11
-OL,2,K
-OL,3,G18. 5 Maruay  4 Ito Yu  1 Prevc  101.85
-OL,4,G19. 6 Stroem  1 Prevc   5 Maruay 101.85
-OL,5,F20. 1 Prevc   4 Ito Yu  6 Stroem 110.14
-OL,6,G21. 1 Prevc   3 Kvanda  6 Stroem 118.01
-OL,7,G22. 5 Maruay  4 Ito Yu  6 Stroem 124.95
-OL,8,G23. 5 Maruay  3 Kvanda  1 Prevc  128.19
-OL,9,F24. 5 Maruay 13 Pagnie  1 Prevc  130.43
-OL,10,G25. 1 Prevc  13 Pagnie  6 Stroem 132.76
-OL,11,G26. 1 Prevc   5 Maruay 16 Muu 3. 133.96
-OL,12,G27. 1 Prevc   6 Stroem 13 Pagnie 140.28
-OL,13,F28. 6 Stroem  5 Maruay  1 Prevc  144.36
-OL,14,G29. 1 Prevc   5 Maruay  2 Midtsk 147.22
-OL,15,G30.13 Pagnie  1 Prevc   5 Maruay 148.69
-OL,16,G31. 5 Maruay  4 Ito Yu  3 Kvanda 148.69
-OL,17,F32. 5 Maruay 13 Pagnie  6 Stroem 151.73
-OL,18,G33. 5 Maruay  6 Stroem 13 Pagnie 151.73
-OL,19,G34. 5 Maruay  1 Prevc  16 Muu 3. 153.29
-OL,20,G35. 1 Prevc   6 Stroem  3 Kvanda 156.52
-OL,21,F36. 3 Kvanda  1 Prevc   4 Ito Yu 159.89
-OL,22,G37. 1 Prevc   5 Maruay 12 Westma 161.62
-OL,23,G38.13 Pagnie  5 Maruay  1 Prevc  161.62
-PN,48510
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 6         G10/11
-OL,2,FKertoimet 23.46, vaihto 6669 E
+OL,1,D]G         SUPERTRIPLA 6         G 7/8
+OL,2,FKertoimet 05.46, vaihto 6669 E
 OL,3,BM{kihyppy, miehet - Oberstdorf Osal. 47
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -275,11 +192,11 @@ OL,21,F16. 1 Lindvi  7 Kobaya  3 Nikaid  94.92
 OL,22,G17. 1 Lindvi 16 Muu 2. 16 Muu 3.  95.98
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48511
-SC,0011
+PN,48508
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 6         G11/11
+OL,1,D]G         SUPERTRIPLA 6         G 8/8
 OL,2,K
 OL,3,G18. 1 Lindvi  2 Tomasi  5 Tschof  96.52
 OL,4,G19. 1 Lindvi 11 Embach  2 Tomasi  97.25

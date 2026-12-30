@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Tiistai 29.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Keskiviikko 30.12.
 OL,3,R#########^W############################
-OL,4,G22.00GTulossa: Pelkokerroin - Kauhujen
-OL,5,G     GKartano
-OL,6,G22.05GBurgerimiehet kes{lomalla
-OL,7,G23.05GKetonen & Myllyrinne
-OL,8,G23.40GKetonen & Myllyrinne
-OL,9,G00.15GSami Kieksi - Digihuijaukset
-OL,10,G01.15GKuppilat kuntoon, Gordon Ramsay!
-OL,11,G02.10GPoliisit 2017 (S)
-OL,12,G02.40GPoliisit 2017 (7)
-OL,13,G03.10GErikoisjoukot
+OL,4,G09.00GSuomen huutokauppakeisari
+OL,5,G09.50G100 Places to Be
+OL,6,G09.55GBurgerimiehet V{limerell{
+OL,7,G10.55GAustralian rajalla
+OL,8,G11.25GAustralian rajalla
+OL,9,G11.50GSuuri seikkailu
+OL,10,G13.10GAlaskan j{{lentokentt{
+OL,11,G14.05GSuomen tulli (S)
+OL,12,G15.00GBurgerimiehet V{limerell{
+OL,13,G16.00GKuppilat kuntoon, Gordon Ramsay!
+OL,14,G17.00GPoliisit 2017 (7)
+OL,15,G17.30GPoliisit 2017 (7)
+OL,16,G18.00GEnnakkostudio
+OL,17,G18.30GKorisliiga LIVE: Kauhajoki -
+OL,18,G     GSalon Vilpas
+OL,19,G21.00GNokia Arena - viisi vuotta
+OL,20,G     Gel{mysten eturiviss{
+OL,21,G21.30GPanttilainaamo
+OL,22,G22.25GTulossa: Pelkokerroin - Kauhujen
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Keskiviikko 30.12.
+OL,3,R#########^W############################
+OL,4,G21.30GPanttilainaamo
+OL,5,G22.25GTulossa: Pelkokerroin - Kauhujen
+OL,6,G     GKartano
+OL,7,G22.30GErikoisjoukot
+OL,8,G23.25GBurgerimiehet kes{lomalla
+OL,9,G00.25GKetonen & Myllyrinne
+OL,10,G01.00GKetonen & Myllyrinne
+OL,11,G01.35GSami Kieksi - Digihuijaukset
+OL,12,G02.30GErikoisjoukot
+OL,13,G03.25GKuppilat kuntoon, Gordon Ramsay!
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300

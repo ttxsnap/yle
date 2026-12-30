@@ -1,21 +1,76 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Tiistai 29.12.
+CT,8,T
+OL,1,E]         G]                   E D 1/3
+OL,2,E]GNELONEN G]E    Keskiviikko 30.12.
 OL,3,U#########^W############################
-OL,4,G18.15GPertsa ja Kilu (7)
-OL,5,G20.00GYksin kotona 3 (7)
-OL,6,G22.00GTulossa: Syke
-OL,7,G22.05GSuomen huutokauppakeisari
-OL,8,G23.05GTulossa: Poliisit 24/7
-OL,9,G23.10GTOKIO-TAMPERE
-OL,10,G00.10GPoliisit 2022 (7)
-OL,11,G01.10GPoliisit 2022 (7)
-OL,12,G02.10GKuppilat kuntoon, Gordon Ramsay!
-OL,13,K
-OL,14,K
+OL,4,G06.00GBing
+OL,5,G06.05GMuumilaakson tarinoita
+OL,6,G06.30GSunny Bunnies
+OL,7,G06.35GSunny Bunnies
+OL,8,G06.40GSmurffit
+OL,9,G06.50GLEGO Friends: Uusi luku
+OL,10,G07.00GLEGO Ninjago: Lohik{{rmeiden
+OL,11,G     Gnousu
+OL,12,G07.25GMiraculous: Ladybugin ja Cat
+OL,13,G     GNoirin seikkailut
+OL,14,G07.45GSonic Boom (S)
+OL,15,G08.00GHuvila & Huussi
+OL,16,G09.00GUusi alku etel{ss{
+OL,17,G10.00GUusi alku etel{ss{
+OL,18,G11.00GIS esitt{{: Sain sen videolle
+OL,19,G11.05GSuomen huutokauppakeisari
+OL,20,G12.00GT{htiarpa
+OL,21,G13.45GValitut Palat Collection
+OL,22,G14.00GValitut Palat Collection
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/3
+OL,2,E]GNELONEN G]E    Keskiviikko 30.12.
+OL,3,U#########^W############################
+OL,4,G14.15GValitut Palat Collection
+OL,5,G14.30GValitut Palat Collection
+OL,6,G14.45GValitut Palat Collection
+OL,7,G15.00GMaryn helpot kokkailut
+OL,8,G15.30G100 Places to Be
+OL,9,G15.35G100 Places to Be
+OL,10,G15.40GUusi alku etel{ss{
+OL,11,G16.40GKuppilat kuntoon, Gordon Ramsay!
+OL,12,G17.35GIS esitt{{: Sain sen videolle
+OL,13,G17.40GIS esitt{{: Sain sen videolle
+OL,14,G17.50GSuomen huutokauppakeisari
+OL,15,G18.50GTulossa: Pient{ pintaremonttia
+OL,16,G18.55GYksin kotona 3 (7)
+OL,17,G20.50GTulossa: The Voice of Finland
+OL,18,G20.55GTulossa: Poliisit 24/7
+OL,19,G21.00GDie Hard 2 - vain kuolleen
+OL,20,G     Gruumiini yli (16)
+OL,21,G23.25GTulossa: Pelkokerroin - Kauhujen
+OL,22,G     GKartano
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+PN,30403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 3/3
+OL,2,E]GNELONEN G]E    Keskiviikko 30.12.
+OL,3,U#########^W############################
+OL,4,G18.50GTulossa: Pient{ pintaremonttia
+OL,5,G18.55GYksin kotona 3 (7)
+OL,6,G20.50GTulossa: The Voice of Finland
+OL,7,G20.55GTulossa: Poliisit 24/7
+OL,8,G21.00GDie Hard 2 - vain kuolleen
+OL,9,G     Gruumiini yli (16)
+OL,10,G23.25GTulossa: Pelkokerroin - Kauhujen
+OL,11,G     GKartano
+OL,12,G23.30GStarsky & Hutch (12)
+OL,13,G01.35GPoliisit 2022 (7)
+OL,14,G02.35GKuppilat kuntoon, Gordon Ramsay!
 OL,15,K
 OL,16,K
 OL,17,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

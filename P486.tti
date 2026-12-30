@@ -1,56 +1,30 @@
 DE,Yle TV1 HD
-PN,48601
-SC,0001
+PN,48600
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 1/2
-OL,2,FKertoimet 23.56, vaihto 236 E
-OL,3,BSaksa U20 - Suomi U20         Osal. 477
-OL,4,B1.Lopputulos
-OL,5,B2.Suomen avausmaalin tekij{
-OL,6,K
-OL,7,F    1.kilpailu     2.kilpailu
-OL,8,G 1.  18 Muu tulos 16 Muu pelaaja  17.57
-OL,9,G 2.  18 Muu tulos  1 Oliver Suva  19.72
-OL,10,G 3.  18 Muu tulos  2 Oscar Hemmi  23.29
-OL,11,F 4.  18 Muu tulos  3 Matias Vanh  32.21
-OL,12,G 5.  18 Muu tulos  6 Luca Santal  33.32
-OL,13,G 6.  18 Muu tulos  5 Jeremi Virt  35.14
-OL,14,G 7.  18 Muu tulos  4 Max Westerg  42.95
-OL,15,F 8.  18 Muu tulos  7 Paavo Fugle  48.32
-OL,16,G 9.  18 Muu tulos  8 Jere Somerv  48.32
-OL,17,G10.         2 1-6  5 Jeremi Virt  48.32
-OL,18,G11.         5 2-4  4 Max Westerg  48.32
-OL,19,F12.         6 2-5  3 Matias Vanh  48.32
-OL,20,G13.  18 Muu tulos 11 Anttoni Uro  55.22
-OL,21,G14.  18 Muu tulos 13 Lasse Boeli  55.22
-OL,22,K
-OL,23,C            KOHDE SULJETTU
-OL,26,@jdN]Ok
-PN,48602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G 2/2
+OL,1,D]G          P[IV[N PARI           1/1
 OL,2,K
-OL,3,G15.         3 1-7  7 Paavo Fugle  55.22
-OL,4,F16.  18 Muu tulos  9 Jesse P{rss  64.42
-OL,5,G17.         3 1-7  5 Jeremi Virt  64.42
-OL,6,G18.         7 2-6  2 Oscar Hemmi  64.42
-OL,7,G19.  18 Muu tulos 14 Veeti Ruots  69.03
-OL,8,F20.  18 Muu tulos   10 Atte Joki  77.31
-OL,9,G21.  18 Muu tulos 12 Rasmus K{m{  77.31
-OL,10,G22.         2 1-6  7 Paavo Fugle  77.31
-OL,11,G23.         6 2-5  1 Oliver Suva  77.31
-OL,12,F24.         6 2-5  2 Oscar Hemmi  77.31
-OL,13,G25.         1 1-5 16 Muu pelaaja  96.64
-OL,14,G26.         1 1-5  2 Oscar Hemmi  96.64
-OL,15,G27.         1 1-5  3 Matias Vanh  96.64
-OL,16,F28.         1 1-5  4 Max Westerg  96.64
-OL,17,G29.        10 3-4   10 Atte Joki  96.64
-OL,18,G30.        10 3-4  5 Jeremi Virt  96.64
-OL,19,G31.        10 3-4  7 Paavo Fugle  96.64
-OL,20,F32.  18 Muu tulos 15 Max Laatika  96.64
-OL,21,G33.         2 1-6   10 Atte Joki  96.64
-OL,22,G34.         3 1-7  1 Oliver Suva  96.64
+OL,3,K
+OL,4,FPeliss{ ei ole avoimia kohteita t{n{{n.
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

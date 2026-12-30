@@ -4,33 +4,6 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 1/6
-OL,2,C]AYle Klassinen     Tiistai 29.12.
-OL,3,S#######################################
-OL,4,B23.40GPiatti: Kaksitoista kapriisia
-OL,5,Gsellolle (Andreas Brantelid)
-OL,6,K
-OL,7,      B  Keskiviikko 30.12.B
-OL,8,B00.22GBossi: Sinfoninen etydi uruille
-OL,9,G(Simon Preston)
-OL,10,B00.28GH{ndel: Herkules, oratorio (Gidon
-OL,11,GSaks, bassobaritoni, Anne Sofie von
-OL,12,GOtter, mezzosopraano, Richard Croft,
-OL,13,Gtenori, Lynne Dawson, sopraano, David
-OL,14,GDaniels, kontratenori, Marcos Pujol,
-OL,15,Gbasso, sek{ Les Musiciens du Louvre -
-OL,16,Gkuoro ja -ork./Marc Minkowski)
-OL,17,B03.26GGade: Sonaatti viululle ja
-OL,18,Gpianolle n:o 1 A-duuri (Hasse Borup ja
-OL,19,GHeather Conner)
-OL,20,B03.50GTshaikovski: 1812, juhla-
-OL,21,Galkusoitto orkesterille (Chicagon
-OL,22,GSO/Daniel Barenboim).
-OL,23,K
-PN,33902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4,B04.07GSibelius: Sinfonia n:o 5 Es-duuri
@@ -53,11 +26,11 @@ OL,20,GKing's Noyse ja Paul O'Dette, sisteri)
 OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33903
-SC,0003
+PN,33902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/6
+OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4,B06.30GD. Gabrielli: Sonaatti
@@ -80,11 +53,11 @@ OL,20,GTapiola Sinfonietta/Jean-Jacques
 OL,21,GKantorow)
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33904
-SC,0004
+PN,33903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/6
+OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4,B08.26GJ.A.P. Schulz: Neujahrslied
@@ -107,11 +80,11 @@ OL,20,Gmolli (Joulukonsertto) (I Musici)
 OL,21,B09.26GKansans{v.: The First Nowell
 OL,22,G(Chanticleer/Joseph Jennings).
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33905
-SC,0005
+PN,33904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/6
+OL,1,C]C                              AD 4/6
 OL,2,C]AYle Klassinen     Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4,B09.30GFranck: Preludi, aaria ja finaali
@@ -135,11 +108,11 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@tDP`qwwDP`qw
-PN,33906
-SC,0006
+PN,33905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 6/6
+OL,1,C]C                              AD 5/6
 OL,2,C]AYle Klassinen     Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4,B11.29GSpohr: Sekstetto jousille C-duuri
@@ -163,3 +136,30 @@ OL,21,G(Hyunsun Na ja Joy of Strings -
 OL,22,Gjousiork.)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@vDRdrpwDABrpxDABrpHrpydParp
+PN,33906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 6/6
+OL,2,C]AYle Klassinen     Keskiviikko 30.12.
+OL,3,S#######################################
+OL,4,B13.01GA.L. Mendelssohn: Lobt Gott, ihr
+OL,5,GChristen (Nyt kiitosvirsi nouskohon),
+OL,6,Gmotetti (Stuttgartin radion
+OL,7,Gvokaaliyhtye/Frieder Bernius)
+OL,8,B13.16GVaughan Williams: Three Choral
+OL,9,Ghymns (Kolme hymni{). (Jonathan
+OL,10,GLangridge, tenori, Cambridgen Clare
+OL,11,GCollegen kuoro ja Ashok Gupta, urut)
+OL,12,B13.29GMelartin: Trio huilulle,
+OL,13,Gklarinetille ja fagotille. (Mikael
+OL,14,GHelasvuo, Reino Simola ja Juhani
+OL,15,GTapaninen)
+OL,16,B13.44GW.A. Mozart - Koetsier:
+OL,17,GTaikahuilu-muunnelmia (RSO:n
+OL,18,Gpuhaltajat/Michael H|ltzel)
+OL,19,B14.00GSchumann: Manfred-alkusoitto
+OL,20,G(Philharmonia-ork./Christian
+OL,21,GThielemann)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340

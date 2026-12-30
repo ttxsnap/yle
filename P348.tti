@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         Ti 29.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 23.40 Y|radio
-OL,5,GVellu Salminen
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,4,BKlo 06.05 Radio Suomen Aamu -
+OL,5,BPirkkalainen ja Yl|nen
+OL,6,GParasta huomenta! Sanna ja Matti
+OL,7,Gkoostavat joka arkiaamu t{ydellisen
+OL,8,Gaamiaisen: asiaa, ilmi|it{ ja huumoria
+OL,9,Graikkaalla musiikilla h|ystettyn{.
+OL,10,A---------------------------------------
+OL,11,BKlo 07.07 Radio Suomen Aamu -
+OL,12,BPirkkalainen ja Yl|nen
+OL,13,GParasta huomenta! Sanna ja Matti
+OL,14,Gkoostavat joka arkiaamu t{ydellisen
+OL,15,Gaamiaisen: asiaa, ilmi|it{ ja huumoria
+OL,16,Graikkaalla musiikilla h|ystettyn{.
+OL,17,A---------------------------------------
+OL,18,BKlo 09.06 Koko Suomen Radio
+OL,19,GJuontajina ovat Janne Jauhiainen ja
+OL,20,GPauliina Puurila. WhatsApp -viesti
+OL,21,Gstudioon 040 14 55 666.
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.02 Koko Suomen Radio
+OL,5,GJuontajina ovat Janne Jauhiainen ja
+OL,6,GPauliina Puurila. WhatsApp -viesti
+OL,7,Gstudioon 040 14 55 666.
+OL,8,A---------------------------------------
+OL,9,BKlo 11.02 Koko Suomen Radio
+OL,10,GJuontajina ovat Janne Jauhiainen ja
+OL,11,GPauliina Puurila. WhatsApp -viesti
+OL,12,Gstudioon 040 14 55 666.
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +53,167 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.09 Radio Suomen Alkuilta
+OL,5,Besitt{{: Kysymys vai vastaus
+OL,6,GKiinnostavia kysymyksi{ ja joukko{lyn
+OL,7,Gvoimaa! Ohjelmaan voi osallistua
+OL,8,Gsoittamalla suoraan l{hetykseen -
+OL,9,Gkysy{ksesi jotain mielt{ askarruttavaa
+OL,10,Gtai vastataksesi jonkun toisen jo
+OL,11,Gesitt{m{{n kysymykseen. Puhelinnumero
+OL,12,Gohjelmaan l{hetyksen aikana on 0203 17
+OL,13,G600 (pvm/mpm). Juontajana on Jenny
+OL,14,GLehtinen.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@pdPaOh
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.07 Radio Suomen Alkuilta
+OL,5,Besitt{{: Kysymys vai vastaus
+OL,6,GKiinnostavia kysymyksi{ ja joukko{lyn
+OL,7,Gvoimaa! Ohjelmaan voi osallistua
+OL,8,Gsoittamalla suoraan l{hetykseen -
+OL,9,Gkysy{ksesi jotain mielt{ askarruttavaa
+OL,10,Gtai vastataksesi jonkun toisen jo
+OL,11,Gesitt{m{{n kysymykseen. Puhelinnumero
+OL,12,Gohjelmaan l{hetyksen aikana on 0203 17
+OL,13,G600 (pvm/mpm). Juontajana on Jenny
+OL,14,GLehtinen.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+OL,26,@pdPaOh
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.35 Sadan vuoden Meris{{
+OL,5,GEnimm{kseen hyv{ n{kyvyys. Meris{{ on
+OL,6,Gkaikille radionkuuntelijoille tuttu
+OL,7,Gohjelmaosuus, mutta ketk{ sit{
+OL,8,Gerityisesti tarvitsevat. Tapaamme t{ss{
+OL,9,Gjaksossa ammattikalastajan ja
+OL,10,Gintohimoisen veneilij{n, joille
+OL,11,Gmolemmille merelliset s{{tietiedot ovat
+OL,12,Gelinehto. Ohjelman on toimittanut Antti
+OL,13,GKarhum{ki.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.02 Luonto-Suomi: Vuoden parhaat
+OL,5,Bluontokokemukset
+OL,6,GMik{ oli sinulle vuoden syk{hdytt{vin
+OL,7,Gluontokokemus t{n{ vuonna? N{itk|
+OL,8,Gharvinaisen el{imen tai linnun, koitko
+OL,9,Gilahduttavan s{{ilmi|n tai j{ik| jokin
+OL,10,Gel{myksellinen luontohetki tai -maisema
+OL,11,Gmieleesi? Soita ja kerro meille
+OL,12,Gkokemuksesi tai tarinasi. Studiossa
+OL,13,Gvuoden parhaita luontokokemuksia
+OL,14,Gihastelevat Pirkka-Pekka Petelius ja
+OL,15,GP{ivikki Koskinen.
+OL,16,K
+OL,17,GSuoran l{hetyksen aikana voit soittaa
+OL,18,G0203 17 600 (pvm/mpm) tai l{hett{{
+OL,19,GWhatsApp-viestin 040 14 55 666.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.02 Luonto-Suomi: Vuoden parhaat
+OL,5,Bluontokokemukset
+OL,6,GMik{ oli sinulle vuoden syk{hdytt{vin
+OL,7,Gluontokokemus t{n{ vuonna? N{itk|
+OL,8,Gharvinaisen el{imen tai linnun, koitko
+OL,9,Gilahduttavan s{{ilmi|n tai j{ik| jokin
+OL,10,Gel{myksellinen luontohetki tai -maisema
+OL,11,Gmieleesi? Soita ja kerro meille
+OL,12,Gkokemuksesi tai tarinasi. Studiossa
+OL,13,Gvuoden parhaita luontokokemuksia
+OL,14,Gihastelevat Pirkka-Pekka Petelius ja
+OL,15,GP{ivikki Koskinen. Suoran l{hetyksen
+OL,16,Gaikana voit soittaa 0203 17 600
+OL,17,G(pvm/mpm) tai l{hett{{ WhatsApp-viestin
+OL,18,G040 14 55 666.
+OL,19,A---------------------------------------
+OL,20,BKlo 20.10 Minna Pyyk|n maailma
+OL,21,GLuontodokumentaristi Kimmo Ohtonheimon
+OL,22,Gmatka karhujen ja metsojen maahan
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,2,Sj5$Q]CYle Radio Suomi         Ke 30.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.35 Radio Suomen Ilta
+OL,5,GMarkus Turunen
+OL,6,A---------------------------------------
+OL,7,BKlo 20.40 Juha Laaksosen luontoretki
+OL,8,GMiten Suomen kanikannat saivat alkunsa?
+OL,9,A---------------------------------------
+OL,10,BKlo 20.52 Radio Suomen Ilta
+OL,11,GMarkus Turunen
+OL,12,A---------------------------------------
+OL,13,BKlo 21.07 Radio Suomen Ilta
+OL,14,GMarkus Turunen
+OL,15,A---------------------------------------
+OL,16,BKlo 23.40 Y|radio
+OL,17,GVellu Salminen
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342

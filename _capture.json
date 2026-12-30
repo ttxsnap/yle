@@ -2,49 +2,41 @@
  "service": "Yle TV1 HD",
  "pid": 49,
  "pages": 490,
- "subpages": 1835,
+ "subpages": 1893,
  "hex_pages": [],
- "saved": "2026-12-29T21:58:11+0000",
+ "saved": "2026-12-30T03:55:05+0000",
  "header": {
   "page": "100",
-  "raw": "100 YLE TEKSTI-TV 29.12.23:57:59"
+  "raw": "100 YLE TEKSTI-TV 30.12.05:54:49"
  },
- "x26_pages": 469,
+ "x26_pages": 446,
  "rolling_pages": [
   "100"
  ],
  "data_pages": {},
  "dvr_overflows": 0,
- "cn_db": 31.21,
+ "cn_db": 31.1,
  "mhz": 290,
  "kept_missing": {
   "110": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-29T09:58:43+0000"
   },
   "111": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-29T09:58:43+0000"
   },
   "114": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-29T09:58:43+0000"
   },
   "115": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-29T09:58:43+0000"
   },
   "139": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-29T09:58:43+0000"
-  },
-  "271": {
-   "runs": 3,
-   "last_seen": "2026-12-29T03:55:03+0000"
-  },
-  "671": {
-   "runs": 3,
-   "last_seen": "2026-12-29T03:55:03+0000"
   }
  }
 }

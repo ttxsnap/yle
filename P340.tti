@@ -6,25 +6,25 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Tiistai 29.12.
 OL,3,S#######################################
-OL,4, 22.49GKulttuurikokemusC>346
-OL,5, 22.55GRadio 1 soiC>346
-OL,6, 23.09G12 diktaattoria: Ugandan kauhu
-OL,7,      GMilton Obote
-OL,8, 23.40GY|klassinen
-OL,9,K
-OL,10,     B  Keskiviikko 30.12.B
-OL,11, 06.30GHartaita s{veli{
-OL,12, 06.50GAamuhartaus
-OL,13, 07.00GYle Uutiset ja s{{
-OL,14, 07.06GAamusoitto
-OL,15, 08.00GYle Uutiset ja s{{
-OL,16, 08.07GRadio 1:n aamu
-OL,17, 09.00GYle Uutiset
-OL,18, 09.04GMuistojen bulevardi
-OL,19, 10.00GHavaintoja muutoksesta:
-OL,20,      GKaunokirjallisuus kuljettaa kohti
-OL,21,      Gkokemuksellista ymm{rryst{
-OL,22, 10.50GYksi on hyv{{ seuraa
+OL,4, 23.40GY|klassinen
+OL,5,K
+OL,6,     B  Keskiviikko 30.12.B
+OL,7, 06.30GHartaita s{veli{C>345
+OL,8, 06.50GAamuhartausC>345
+OL,9, 07.00GYle Uutiset ja s{{
+OL,10, 07.06GAamusoittoC>345
+OL,11, 08.00GYle Uutiset ja s{{
+OL,12, 08.07GRadio 1:n aamu
+OL,13, 09.00GYle Uutiset
+OL,14, 09.04GMuistojen bulevardiC>345
+OL,15, 10.00GHavaintoja muutoksesta:
+OL,16,      GKaunokirjallisuus kuljettaa kohti
+OL,17,      Gkokemuksellista ymm{rryst{C>345
+OL,18, 10.50GYksi on hyv{{ seuraa
+OL,19, 11.00GKlassinen kattausC>345
+OL,20, 11.57GP{iv{n mietelause ja Turun
+OL,21,      Gtuomiokirkon kello ly| 12C>345
+OL,22, 12.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34002
 SC,0002
@@ -33,27 +33,27 @@ CT,8,T
 OL,1,C]C                              AD 2/5
 OL,2,C]AYle Radio 1       Keskiviikko 30.12.
 OL,3,S#######################################
-OL,4, 11.00GKlassinen kattaus
-OL,5, 11.57GP{iv{n mietelause ja Turun
-OL,6,      Gtuomiokirkon kello ly| 12
-OL,7, 12.00GYle Uutiset ja s{{
-OL,8, 12.05G12 diktaattoria: Kameleontti
-OL,9,      GMathieu Kerekou
-OL,10, 12.30GMusiikkikamari
-OL,11, 13.00GTiedetrippi: K13J4 Nykyajan
-OL,12,      Galkemia
-OL,13, 13.25GYksi on hyv{{ seuraa
-OL,14, 13.35GAitiovieras: Tangokuningas,
-OL,15,      Gtenori Juho Punkeri: "Haluan olla
-OL,16,      Gaito ja vilpit|n esiintyj{"
-OL,17, 14.00GMusiikkiaitio
-OL,18, 15.00GIna Mikkola ja portinvartijat:
-OL,19,      G"Pelon ilmapiirill{ me ei
-OL,20,      Guskalleta kehitt{{ meid{n alaa"
-OL,21, 16.00GYle Uutiset ja s{{
-OL,22, 16.07GFaunin iltap{iv{
+OL,4, 12.05G12 diktaattoria: Kameleontti
+OL,5,      GMathieu KerekouC>345
+OL,6, 12.30GMusiikkikamariC>345
+OL,7, 13.00GTiedetrippi: K13J4 Nykyajan
+OL,8,      GalkemiaC>345
+OL,9, 13.25GYksi on hyv{{ seuraaC>345
+OL,10, 13.35GAitiovieras: Tangokuningas,
+OL,11,      Gtenori Juho Punkeri: "Haluan olla
+OL,12,      Gaito ja vilpit|n esiintyj{"C>345
+OL,13, 14.00GMusiikkiaitioC>345
+OL,14, 15.00GIna Mikkola ja portinvartijat:
+OL,15,      G"Pelon ilmapiirill{ me ei
+OL,16,      Guskalleta kehitt{{ meid{n alaa"
+OL,17,      C>346
+OL,18, 16.00GYle Uutiset ja s{{
+OL,19, 16.07GFaunin iltap{iv{C>346
+OL,20, 17.00GYle Uutiset ja s{{
+OL,21,K
+OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@{dCGOU|dReO]
+OL,26,@wdCGOUxdReO]
 PN,34003
 SC,0003
 PS,8140
@@ -61,27 +61,27 @@ CT,8,T
 OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Keskiviikko 30.12.
 OL,3,S#######################################
-OL,4, 17.00GYle Uutiset ja s{{
-OL,5, 17.05GUutispodcast: Parhaat 2026: Kiina
-OL,6,      Gja Vietnam rakentavat kilpaa
-OL,7,      Gtekosaaria - miksi?
-OL,8, 17.30GYksi on hyv{{ seuraa
-OL,9, 17.35GJazzklubi: Moninkertainen
-OL,10,      Gjuhlavuosi pit{{ Jazzliiton
-OL,11,      Gkiireisen{ - vieraina Maria
-OL,12,      GSilvennoinen ja Valtteri Pokela
-OL,13, 18.35GHartaita s{veli{
-OL,14, 18.50GIltahartaus
+OL,4, 17.05GUutispodcast: Parhaat 2026: Kiina
+OL,5,      Gja Vietnam rakentavat kilpaa
+OL,6,      Gtekosaaria - miksi?C>346
+OL,7, 17.30GYksi on hyv{{ seuraa
+OL,8, 17.35GJazzklubi: Moninkertainen
+OL,9,      Gjuhlavuosi pit{{ Jazzliiton
+OL,10,      Gkiireisen{ - vieraina Maria
+OL,11,      GSilvennoinen ja Valtteri Pokela
+OL,12,      C>346
+OL,13, 18.35GHartaita s{veli{C>346
+OL,14, 18.50GIltahartausC>346
 OL,15, 19.00GYle Uutiset ja s{{
 OL,16, 19.02GKlassisen musiikin iltakonsertti
-OL,17, 21.00GTiedetrippi: K13J4 Nykyajan
-OL,18,      Galkemia
-OL,19, 21.31GHavaintoja muutoksesta:
-OL,20,      GKaunokirjallisuus kuljettaa kohti
-OL,21,      Gkokemuksellista ymm{rryst{
-OL,22,K
+OL,17,      C>346
+OL,18, 21.00GTiedetrippi: K13J4 Nykyajan
+OL,19,      GalkemiaC>346
+OL,20, 21.31GHavaintoja muutoksesta:
+OL,21,      GKaunokirjallisuus kuljettaa kohti
+OL,22,      Gkokemuksellista ymm{rryst{C>346
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@oDIROh
+OL,26,@nDIROh
 PN,34004
 SC,0004
 PS,8140
@@ -90,7 +90,7 @@ OL,1,C]C                              AD 4/5
 OL,2,C]AYle Radio 1       Keskiviikko 30.12.
 OL,3,S#######################################
 OL,4, 22.42GSanna Marin - miljoonat seuraa:
-OL,5,      GMiljoonan seuraajan tanssi
+OL,5,      GMiljoonan seuraajan tanssiC>346
 OL,6, 23.22GUlkolinja-podcast: Trump nosti
 OL,7,      GGr|nlannin my|s tanskalaisten
 OL,8,      Gtietoisuuteen
@@ -125,14 +125,15 @@ OL,9, 12.05GMaailma tarinoina: Dickensin
 OL,10,      GUudenvuoden kellot tarjoaa
 OL,11,      Gajattomia opetuksia
 OL,12,      Geriarvoisuudesta
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,13, 13.00GTiedetrippi: K13J5 Peliteoria -
+OL,14,      Gyhteisty| syntyy pelosta
+OL,15, 13.24GYksi on hyv{{ seuraa
+OL,16, 13.35GAitiovieras: Niko Sahlman -
+OL,17,      GKansallisteatterin
+OL,18,      Gperuukkitaikuri
+OL,19, 14.00GMusiikkiaitio
+OL,20, 15.00GIna Mikkola & portinvartijat:
+OL,21,      G"Kyll{ siell{ haaveita my|s
+OL,22,      Gmurskataan"
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@}dCGOU~dHQO]

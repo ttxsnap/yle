@@ -1,19 +1,211 @@
 DE,Yle TV1 HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]AYle Teema & Fem         Ti 29.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.55 Yle Nyheter TV-nytt 17.55
-OL,5,GViimeisimm{t uutiset, uutisanalyysit ja
-OL,6,Greportaasit ruotsinkieliselt{
-OL,7,Grannikkoseudulta, muualta Suomesta ja
-OL,8,Gmaailmalta.
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,4,BKlo 8.04 Kysy l{{k{rilt{ terveydest{
+OL,5,GOsa 3/18. Palovammat ja kudosviljely.
+OL,6,GRuotsalaisessa sarjassa l{{k{ri vastaa
+OL,7,Gkatsojien kysymyksiin. Emma kertoo
+OL,8,Gmiten h{n sai hengenvaarallisia
+OL,9,Gpalovammoja pelastaessaan lapsiaan
+OL,10,Gpalavasta talosta. T: SVT, 2022
+OL,11,A---------------------------------------
+OL,12,BKlo 8.49 Tareq Taylorin ruokamatka
+OL,13,G4/6. Kokki Tareq Taylor vierailee
+OL,14,GPalestiinan matkallaan Jerusalemin
+OL,15,Gvanhimmilla markkinoilla. H{n saa my|s
+OL,16,Gyll{tyskutsun h{{p{iv{llisille
+OL,17,GBetlehemiss{. Autiomaassa Tareq
+OL,18,Gvalmistaa arabialaista pizzaa. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.18 El{m{ni el{imet:
+OL,5,BEl{insairaalassa
+OL,6,G4/10. Intiassa pel{t{{n vesikauhua, ja
+OL,7,Gkaikki kyl{n koirat on rokotettava,
+OL,8,Gkunhan ne saadaan ensin kiinni.
+OL,9,GManolito-hevosella on paha {hky, ja
+OL,10,Gomistaja joutuu jopa miettim{{n hevosen
+OL,11,Glopettamista. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 9.46 EgenlandET
+OL,14,GKausi 1, 4/10. Katsojien vihjeet viev{t
+OL,15,Gihastelemaan retroglamouria Somerolle,
+OL,16,Gveneilem{{n vanhan V{{ksyn kanavalla
+OL,17,Gsek{ entisajan oppitunnille Napialan
+OL,18,Gkoulumuseoon. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35903
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Juuret lumessa
+OL,5,G2/4. Taimien istutusta. Juhannus
+OL,6,Gl{hestyy, ja esikasvatetut taimet
+OL,7,Gpit{isi saada kiireesti ulos, jotta ne
+OL,8,Gehtiv{t kasvaa keskiy|n auringon
+OL,9,Gvalossa. Linnean pihassa L}kktajokkossa
+OL,10,Gon kuitenkin viel{ lunta.
+OL,11,A---------------------------------------
+OL,12,BKlo 11.30 Str|ms| 2023
+OL,13,GUudenvuodenaatto on jo ovella. Elin
+OL,14,GSkagersten-Str|m valmistelee verannalla
+OL,15,Gpidett{vi{ etkoja, joissa tarjotaan
+OL,16,Gnopeasti valmistuvia lohirullia ja
+OL,17,Gkuplivia juomia. Lis{ksi Elin n{ytt{{
+OL,18,Gjuhlaideoita Str|ms|n aiemmilta
+OL,19,Gkausilta. Yrttiasiantuntija Alexandra
+OL,20,Gtekee helpon hiuskiinteen sitruunasta
+OL,21,Gja sokerista. Anders puolestaan leipoo
+OL,22,Gnopean puolukkakakun. Ylij{{neest{
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35904
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.00 Joutsenlampi-syndroomaA(7)ET
+OL,5,GDokumenttielokuva kuvaa pyrkimyksi{
+OL,6,Gmuuttaa ty|kulttuuria Suomen
+OL,7,Gkansallisbaletissa. Voiko {{rimm{isen
+OL,8,Gkilpailullisen ja kunnianhimoisen
+OL,9,Gyhteis|n toimintatapoja muuttaa? Ohj.
+OL,10,GCharlotte Airaksinen, tuotanto Making
+OL,11,GMovies.
+OL,12,A---------------------------------------
+OL,13,BKlo 13.00 El{v{ arkisto: JouluvalkoET
+OL,14,GMik{ on jouluvalko? Joulutunnelman se
+OL,15,Gainakin tuo. Ohjelmassa kerrotaan t{st{
+OL,16,Gh{m{l{isest{ jouluperinteest{. Ohjaus
+OL,17,GAntero Ruuhonen. (1966)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.20 P{hkin{ns{rkij{
+OL,5,GEnglannin kansallisbaletin esitys
+OL,6,GTsaikovskin rakastetusta joulubaletista
+OL,7,Gsyksylt{ 2025. Koreografien Aaron S.
+OL,8,GWatkinin ja Arielle Smithin tulkinta on
+OL,9,Gtuore, ja kekseli{{t lavasteet viev{t
+OL,10,G1900-luvun alun Britanniaan.
+OL,11,A---------------------------------------
+OL,12,BKlo 15.00 La Promesa - Salaisuuksien
+OL,13,BkartanoA(7)
+OL,14,GKausi 5, 88/250. Tunnettu nimi.
+OL,15,GVastustuksista huolimatta Curro ja
+OL,16,G]ngela ilmoittavat h{ist{{n. Pian
+OL,17,Ganteeksipyynn|t eiv{t saa vastakaikua,
+OL,18,Gja Teresalla on ep{ilyksi{ uudesta
+OL,19,Gsis{k|st{.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,26,@nDAByxd@Ar`_rt
+PN,35906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.00 Makari - Sisilian
+OL,5,BmurhamysteeritA(12)
+OL,6,GKausi 4, 8/8. El{m{npolkuja 2/2.
+OL,7,GLopullinen totuus on yht{ helppo l|yt{{
+OL,8,Gkuin neulaa hein{suovasta. Kotona on
+OL,9,Gkire{{, Saverio on kahden tulen
+OL,10,Gv{liss{, ja sitten viel{ Arianna
+OL,11,Gkatoaa. Kuinka heid{n oikein k{y?
+OL,12,A---------------------------------------
+OL,13,BKlo 17.00 SuperstarA(7)ET
+OL,14,GLinda haluaa olla parempi {iti teini-
+OL,15,Gik{iselle tytt{relleen ja keinoja
+OL,16,Gkaihtamatta yritt{{ auttaa t{t{
+OL,17,Gtoteuttamaan suurimman unelmansa.
+OL,18,GP{{osissa Seidi Haarla ja Miro Lopperi.
+OL,19,GOhjaaja Jan Forsstr|m.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,26,@lDFLqp
+PN,35907
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.15 Simo k{vi t{{ll{B(S)
+OL,5,GSimo Salminen vierailee maauimalassa ja
+OL,6,Ghauskuuttaa lapsia. Lyhytelokuva on
+OL,7,Gkoostettu viime aikoina l|ytyneest{,
+OL,8,G1990-luvun lopulla kuvatusta
+OL,9,Gmateriaalista. N: Simo Salminen O: PV
+OL,10,GLehtinen (Suomi 2026)
+OL,11,A---------------------------------------
+OL,12,BKlo 17.18 Musiikkia kuvinaET
+OL,13,GJean Sibeliuksella oli matkoillaan
+OL,14,Gmukana pala Ainolan mets{{.
+OL,15,GTulitikkurasiassa tuoksuivat sammal ja
+OL,16,Ghavunneulaset. Ne inspiroivat
+OL,17,GSibeliusta s{velt{m{{n. Ainolan
+OL,18,Gpuutarha kukkii, mets{ humisee ja
+OL,19,Glumihiutaleet leijailevat. Matleena
+OL,20,GNyman soittaa Ainolan flyygelill{
+OL,21,GSibeliuksen rakastetun pianokappaleen
+OL,22,GKuusi. Ohjaus Joonas Josefsson. (U)
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,35908
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.25 Makuja ja mietteit{
+OL,5,G3/4. Miten voisi v{ltt{{ uuteen vuoteen
+OL,6,Gliittyv{t lupausten paineet? Malin ja
+OL,7,GTara leipovat onnenkeksej{ ja siivoavat
+OL,8,Gm|kin. Tuotanto: Character House, 2022.
+OL,9,G(U)
+OL,10,A---------------------------------------
+OL,11,BKlo 17.50 Norjaa ristiin rastiin
+OL,12,GLohikalastusta Lemmijoella.
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +217,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

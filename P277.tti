@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,27700
-SC,0000
+PN,27701
+SC,0001
 PS,8140
-OL,1,B]DNBA-KORIPALLO         D]G30.12.  1/1
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G30.12.G 1/2
 OL,2,K
-OL,3, Charlotte    - Orlando         G02.00
-OL,4,K
-OL,5, Atlanta      - Chicago         G02.00
-OL,6,K
-OL,7, Indiana      - LA Clippers     G02.00
+OL,3, Charlotte    - Orlando     B   102-79
+OL,4,B(31-23, 19-23, 29-16, 23-17)
+OL,5,K
+OL,6, Atlanta      - Chicago     B   112-111
+OL,7,B(22-28, 22-22, 33-22, 35-39)
 OL,8,K
-OL,9, Dallas       - Miami           G03.00
-OL,10,K
-OL,11, Memphis      - San Antonio     G03.00
-OL,12,K
-OL,13, Oklahoma     - Milwaukee       G03.00
+OL,9, Indiana      - LA Clippers B   120-118
+OL,10,B(30-30, 18-37, 32-30, 40-21)
+OL,11,K
+OL,12, Dallas       - Miami       B   115-99
+OL,13,B(41-17, 28-26, 23-34, 23-22)
 OL,14,K
-OL,15, Sacramento   - Philadelphia    G05.00
+OL,15, Memphis      - San Antonio B   104-123
+OL,16,B(17-24, 18-41, 41-29, 28-29)
+OL,17,K
+OL,18, Oklahoma     - Milwaukee   B   116-104
+OL,19,B(30-25, 32-22, 26-30, 28-27)
+OL,20,K
+OL,21, Sacramento   - PhiladelphiaF    21-44
+OL,22,F(11-33, 10-11)
+OL,23,K
+PN,27702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G30.12.G 2/2
+OL,2,K
+OL,3, Portland     - Brooklyn    F    50-36
+OL,4,F(29-28, 21-8)
+OL,5,K
+OL,6, LA Lakers    - Houston     F    11-7
+OL,7,F(11-7)
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17, Portland     - Brooklyn        G05.00
+OL,17,K
 OL,18,K
-OL,19, LA Lakers    - Houston         G05.30
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

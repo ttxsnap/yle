@@ -3,101 +3,74 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
 OL,2,K
 OL,3,CTULOSVETO
-OL,4,G10 Slova.U20 - Ruots.U20     2-5  16,54
-OL,5,G24 KC Chiefs - SF 49ers     20-9
-OL,6,BEi osumia, jakosumma jaetaan my|hemmin.
-OL,7,G11 Sveit.U20 - Norja U20     2-2  18,73
-OL,8,G20 Columbus - Edmonton       3-3  15,60
-OL,9,G21 SAC Kings - UTA Jazz  117-122 562,48
-OL,10,G22 Montreal - Dallas         2-2  11,92
-OL,11,G23 Anaheim - Colorado        4-3  31,35
-OL,12,G12 Saksa U20 - Suomi U20     2-5  19,86
-OL,13,G13 Sydney FC - Macart.FC     1-1   9,46
-OL,14,G 6 Langnau - Ilves           2-0  84,56
-OL,15,G14 Altrincha - Barro.AFC     1-1   4,44
-OL,16,G 1 K-Espoo - Tappara         3-6  56,28
-OL,17,G 2 SaiPa - Pelicans          2-2  12,99
-OL,18,G 3 Lukko - KalPa             2-5  44,76
-OL,19,G 4 JYP - HIFK                2-2  12,41
-OL,20,G 5 KooKoo - K{rp{t           1-1  25,34
-OL,21,G 7 SPV - Indians             4-4  19,54
-OL,22,G15 Vilpas - KTP            92-97 2089,3
-OL,23,G16 Maritimo - SC Braga       0-2   7,14
+OL,4,G10 Slovaki.U20 - USA U20     3-4  37,17
+OL,5,G11 FC Porto - CD Naciona     3-1   6,51
+OL,6,G12 Kanad.U20 - Latvi.U20     8-1  18,01
+OL,7,G17 Carolina - Tampa Bay      6-2  27,97
+OL,8,G18 Florida - Nashville       2-2  15,38
+OL,9,G19 DET Lions - NY Giants   17-10 181,04
+OL,10,G20 DEN Nugge - MIN Twolv 101-113
+OL,11,BEi osumia, jakosumma jaetaan my|hemmin.
+OL,12,G13 Melbour.V - Welli.Ph.     1-2  12,29
+OL,13,G18 Ilves - Davos             4-3  35,47
+OL,14,G 1 [ss{t - Jukurit           4-4  33,59
+OL,15,G 2 HPK - TPS                 3-5  31,42
+OL,16,G 3 Pelicans - KalPa          5-2  25,75
+OL,17,G 4 Jokerit - K-Espoo         4-1  22,62
+OL,18,G14 JoKP - IPK                3-2  16,17
+OL,19,G15 TUTO Hocke - K-Vantaa     5-0  95,20
+OL,20,G 5 Sveit.U20 - Tshek.U20     1-4  16,15
+OL,21,G 6 Tottenham - Brighton      1-1   7,32
+OL,22,G 7 Everton - Mancheste.C     0-0  22,26
+OL,23,K
 PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
 OL,2,K
-OL,3,CTULOSVETO
-OL,4,G 9 Minnesota - Vegas         3-3  14,10
-OL,5,G10 Slovaki.U20 - USA U20     3-4  37,17
-OL,6,G11 FC Porto - CD Naciona     3-1   6,51
-OL,7,G12 Kanad.U20 - Latvi.U20     8-1  18,01
-OL,8,G17 Carolina - Tampa Bay      6-2  27,97
-OL,9,G18 Florida - Nashville       2-2  15,38
-OL,10,G19 DET Lions - NY Giants   17-10 181,04
-OL,11,G20 DEN Nugge - MIN Twolv 101-113
-OL,12,BEi osumia, jakosumma jaetaan my|hemmin.
-OL,13,G13 Melbour.V - Welli.Ph.     1-2  12,29
-OL,14,G18 Ilves - Davos             4-3  35,47
-OL,15,G 1 [ss{t - Jukurit           4-4  33,59
-OL,16,G 2 HPK - TPS                 3-5  31,42
-OL,17,G 3 Pelicans - KalPa          5-2  25,75
-OL,18,G 4 Jokerit - K-Espoo         4-1  22,62
-OL,19,G14 JoKP - IPK                3-2  16,17
-OL,20,G15 TUTO Hocke - K-Vantaa     5-0  95,20
-OL,21,G 5 Sveit.U20 - Tshek.U20     1-4  16,15
-OL,22,G 6 Tottenham - Brighton      1-1   7,32
+OL,3,CMONIVETO
+OL,4,G 4 Maritimo - SC Braga       0-2
+OL,5,G   Gil Vicente - Arouca      1-1
+OL,6,G   FC Porto - CD Naciona     3-1
+OL,7,G   1. voittoluokka               378,85
+OL,8,K
+OL,9,G 5 Carolina - Tampa Bay      6-2
+OL,10,G   Florida - Nashville       2-2
+OL,11,G   1. voittoluokka               532,63
+OL,12,K
+OL,13,G 6 Jokerit - K-Espoo         4-1
+OL,14,G   Pelicans - KalPa          5-2
+OL,15,G   HPK - TPS                 3-5
+OL,16,G   1. voittoluokka            26 234,96
+OL,17,G   2. voittoluokka                78,80
+OL,18,K
+OL,19,G 7 Tottenham - Brighton      1-1
+OL,20,G   Hull - Leeds U            0-5
+OL,21,G   Everton - Mancheste.C     0-0
+OL,22,G   1. voittoluokka            19 946,98
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
 OL,2,K
-OL,3,CMONIVETO
-OL,4,G 1 Saksa U20 - Suomi U20     2-5
-OL,5,G   Sveit.U20 - Norja U20     2-2
-OL,6,G   1. voittoluokka               371,74
-OL,7,K
-OL,8,G 2 GS Warrio - MIN Twolv 105-104
-OL,9,G   LA Lakers - MEM Grizz  110-98
-OL,10,B Ei osumia, jakosumma jaetaan my|hemmin
-OL,11,K
-OL,12,G 3 JYP - HIFK                2-2
-OL,13,G   Lukko - KalPa             2-5
-OL,14,G   SaiPa - Pelicans          2-2
-OL,15,G   KooKoo - K{rp{t           1-1
-OL,16,G   1. voittoluokka           436 006,58
-OL,17,G   2. voittoluokka               485,49
-OL,18,K
-OL,19,G 4 Maritimo - SC Braga       0-2
-OL,20,G   Gil Vicente - Arouca      1-1
-OL,21,G   FC Porto - CD Naciona     3-1
-OL,22,G   1. voittoluokka               378,85
-OL,23,K
-PN,48804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/9
-OL,2,K
-OL,3,CMONIVETO
-OL,4,G 5 Carolina - Tampa Bay      6-2
-OL,5,G   Florida - Nashville       2-2
-OL,6,G   1. voittoluokka               532,63
-OL,7,K
-OL,8,G 6 Jokerit - K-Espoo         4-1
-OL,9,G   Pelicans - KalPa          5-2
-OL,10,G   HPK - TPS                 3-5
-OL,11,G   1. voittoluokka            26 234,96
-OL,12,G   2. voittoluokka                78,80
-OL,13,K
-OL,14,K
+OL,3,CVeikkaus.fi:st{ voit hakea pelien
+OL,4,Ctulokset helposti ja nopeasti.
+OL,5,K
+OL,6,CP[IV[N TRIO
+OL,7,G 4 Puoliaika/lopputulos
+OL,8,G   A: Tottenham - Brighton
+OL,9,G   B: Hull - Leeds U
+OL,10,G   C: Everton - Manchester C
+OL,11,G   A: 5 X/X                      169.46
+OL,12,G   B: 9 2/2
+OL,13,G   C: 5 X/X
+OL,14,G   Poissa: -
 OL,15,K
 OL,16,K
 OL,17,K
@@ -107,101 +80,47 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 3 Puoliaika/lopputulos
+OL,5,G   A: Maritimo - SC Braga
+OL,6,G   B: Gil Vicente - Arouca
+OL,7,G   C: FC Porto - CD Nacional
+OL,8,G   A: 6 X/2                       48.30
+OL,9,G   B: 5 X/X
+OL,10,G   C: 1 1/1
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,G 5 Otteluiden maalim{{r{t
+OL,14,G   A: Minnesota - Vegas
+OL,15,G   B: Slovakia U20 - USA U20
+OL,16,G   C: Kanada U20 - Latvia U20
+OL,17,G   A: 6 6 maalia                 230.71
+OL,18,G   B: 7 7 maalia
+OL,19,G   C: 9 9 maalia
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
 PN,48805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/9
-OL,2,K
-OL,3,CVeikkaus.fi:st{ voit hakea pelien
-OL,4,Ctulokset helposti ja nopeasti.
-OL,5,K
-OL,6,CP[IV[N PARI
-OL,7,G 1 Saksa U20 - Suomi U20
-OL,8,G   A: Lopputulos
-OL,9,G   B: Suomen avausmaalin tekij{
-OL,10,G   A: 6 2-5                      386.55
-OL,11,G   B: 14 Veeti Ruotsalainen
-OL,12,G   Poissa: -
-OL,13,K
-OL,14,CP[IV[N TRIO
-OL,15,G 3 Puoliaika/lopputulos
-OL,16,G   A: Maritimo - SC Braga
-OL,17,G   B: Gil Vicente - Arouca
-OL,18,G   C: FC Porto - CD Nacional
-OL,19,G   A: 6 X/2                       48.30
-OL,20,G   B: 5 X/X
-OL,21,G   C: 1 1/1
-OL,22,G   Poissa: -
-OL,23,K
-PN,48806
-SC,0006
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/9
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 5 Otteluiden maalim{{r{t
-OL,5,G   A: Minnesota - Vegas
-OL,6,G   B: Slovakia U20 - USA U20
-OL,7,G   C: Kanada U20 - Latvia U20
-OL,8,G   A: 6 6 maalia                 230.71
+OL,4,G 2 Otteluiden maalim{{r{t
+OL,5,G   A: HPK - TPS
+OL,6,G   B: Pelicans - KalPa
+OL,7,G   C: Jokerit - K-Espoo
+OL,8,G   A: 8 8 maalia                 642.08
 OL,9,G   B: 7 7 maalia
-OL,10,G   C: 9 9 maalia
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 2 Otteluiden maalim{{r{t
-OL,14,G   A: HPK - TPS
-OL,15,G   B: Pelicans - KalPa
-OL,16,G   C: Jokerit - K-Espoo
-OL,17,G   A: 8 8 maalia                 642.08
-OL,18,G   B: 7 7 maalia
-OL,19,G   C: 5 5 maalia
-OL,20,G   Poissa: -
-OL,21,K
-OL,22,K
-OL,23,K
-PN,48807
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/9
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 9 Otteluiden maalim{{r{t
-OL,5,G   A: Latvia U20 - Tshekki U20
-OL,6,G   B: Slovakia U20 - Ruotsi U20
-OL,7,G   C: Sveitsi U20 - Norja U20
-OL,8,G   A: 5 5 maalia                 401.52
-OL,9,G   B: 7 7 maalia
-OL,10,G   C: 4 4 maalia
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 2 Otteluiden maalim{{r{t
-OL,14,G   A: Montreal - Dallas
-OL,15,G   B: Anaheim - Colorado
-OL,16,G   C: Saksa U20 - Suomi U20
-OL,17,G   A: 4 4 maalia                 214.38
-OL,18,G   B: 7 7 maalia
-OL,19,G   C: 7 7 maalia
-OL,20,G   Poissa: -
-OL,21,K
-OL,22,K
-OL,23,K
-PN,48808
-SC,0008
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/9
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 4 Otteluiden maalim{{r{t
-OL,5,G   A: JYP - HIFK
-OL,6,G   B: Lukko - KalPa
-OL,7,G   C: SaiPa - Pelicans
-OL,8,G   A: 4 4 maalia                 208.35
-OL,9,G   B: 7 7 maalia
-OL,10,G   C: 4 4 maalia
+OL,10,G   C: 5 5 maalia
 OL,11,G   Poissa: -
 OL,12,K
 OL,13,CSUPERTRIPLA
@@ -213,32 +132,5 @@ OL,18,G   1: 1 Lindvik Marius           122.93
 OL,19,G   2: 13 Prevc Domen
 OL,20,G   3: 11 Embacher Stephan
 OL,21,G   Poissa: -
-OL,22,K
-OL,23,K
-PN,48809
-SC,0009
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/9
-OL,2,K
-OL,3,CSUPERTRIPLA
-OL,4,G 5 M{kihyppy, naiset - Oberstdorf
-OL,5,G   1: Voittaja
-OL,6,G   2: 2. sija
-OL,7,G   3: 3. sija
-OL,8,G   1: 3 Kvandal Eirin Maria      243.53
-OL,9,G   2: 1 Prevc Nika
-OL,10,G   3: 5 Maruayama Nozomi
-OL,11,G   Poissa: 14
-OL,12,K
-OL,13,G 5 M{kihyppy miehet - Oberstdorf
-OL,14,G   1: Voittaja
-OL,15,G   2: 2. sija
-OL,16,G   3: 3. sija
-OL,17,G   Poissa: -
-OL,18,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,19,K
-OL,20,K
-OL,21,K
 OL,22,K
 OL,23,K
