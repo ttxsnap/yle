@@ -5,33 +5,61 @@ PS,8140
 CT,8,T
 OL,1,D]GPirkanmaa           KESKIVIIKKOG 1/5
 OL,2,K
-OL,3,BHervannan ratikkamotti kest{{ viel{
-OL,4,Biltap{iv{{n saakka - korjattavaa olikin
-OL,5,Bodotettua enemm{n
-OL,6,GTampereen Hervannassa kadulle
-OL,7,Gpudonnutta ajolankaa on korjattu koko
-OL,8,Gy|n ja aamun. Korjaust|iden arvioidaan
-OL,9,Gkest{v{n kello 15 saakka.
-OL,10,FTampereen ratikkaliikenne on edelleen
-OL,11,Fpoikki kolmoslinjalla Hakamets{n ja
-OL,12,FHervantaj{rven v{lill{.
-OL,13,GKuorma-auton nosturi osui Hervannassa
-OL,14,Gratikan ajojohtimiin tiistaina puolilta
-OL,15,Gp{ivin ja pudotti johdot noin sadan
-OL,16,Gmetrin matkalta alas.
-OL,17,FKorjaust|it{ on tehty koko y|n ja
-OL,18,Faamun.
-OL,19,GUusi ajolanka saatiin asennettua y|n
-OL,20,Gtunteina, ja tarkkaa s{{t|ty|t{ on
-OL,21,Gtehty aamun ajan.
+OL,3,BV{kivaltatilanne Tampereen
+OL,4,BKeskustorilla - uhri vietiin
+OL,5,Bsairaalahoitoon
+OL,6,GPoliisi otti ep{illyn kiinni nopeasti.
+OL,7,GKeskustorilla oli useita
+OL,8,Gpoliisipartioita.
+OL,9,FTampereen keskustassa oli
+OL,10,Fv{kivaltatilanne keskiviikkona
+OL,11,Filtap{iv{ll{.
+OL,12,GPoliisi kertoo, ett{ sill{ oli henkeen
+OL,13,Gja terveyteen kohdistunut teht{v{
+OL,14,GTampereen Keskustorilla.
+OL,15,FSis{-Suomen poliisin mukaan
+OL,16,Ftapahtumapaikalla oli vahingoitettu
+OL,17,Fihmist{ ennen kello kolmea. Poliisi ei
+OL,18,Fkertonut Ylelle tarkemmin vammojen
+OL,19,Flaadusta tai vahingoittamisen
+OL,20,Ftekotavasta.
+OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@lDJTOh
+OL,26,@ldGOOh
 PN,51002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 2/5
+OL,1,D]GPirkanmaa           KESKIVIIKKOG 2/5
+OL,2,K
+OL,3,BHervannan ratikkamotti kesti pitk{lle
+OL,4,Biltap{iv{{n saakka - nyt ratikka kulkee
+OL,5,Btaas
+OL,6,GTampereen Hervannassa kadulle
+OL,7,Gpudonnutta ajolankaa korjattiin koko y|
+OL,8,Gja aamu.
+OL,9,FTampereen ratikkaliikenne kulkee taas
+OL,10,Fkolmoslinjalla Hakamets{n ja
+OL,11,FHervantaj{rven v{lill{, kerrotaan
+OL,12,FNyssen poikkeustilanne-sivulla.
+OL,13,GKuorma-auton nosturi osui Hervannassa
+OL,14,Gratikan ajojohtimiin tiistaina puolilta
+OL,15,Gp{ivin ja pudotti johdot noin sadan
+OL,16,Gmetrin matkalta alas.
+OL,17,FKorjaust|it{ tehtiin koko y|n ja aamun.
+OL,18,GUusi ajolanka saatiin asennettua y|n
+OL,19,Gtunteina, ja tarkkaa s{{t|ty|t{ tehtiin
+OL,20,Gaamun ajan.
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDJTOh
+PN,51003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TIISTAI    G 3/5
 OL,2,K
 OL,3,BTAYSin Acutassa on pahat ruuhkat
 OL,4,GInfluenssa ja korona ovat reippaassa
@@ -54,11 +82,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51003
-SC,0003
+PN,51004
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 3/5
+OL,1,D]GPirkanmaa           TIISTAI    G 4/5
 OL,2,K
 OL,3,B"Hankalinta on pimeys" - virtolaiset
 OL,4,Btestasivat 72 tuntia ilman s{hk|{ ja
@@ -82,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@kd@AO]VO]XOh
-PN,51004
-SC,0004
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 4/5
+OL,1,D]GPirkanmaa           TIISTAI    G 5/5
 OL,2,K
 OL,3,BSeksitautien et{testaus p{{ttyy
 OL,4,BPirkanmaalla - my|s YTHS on luopunut
@@ -110,31 +138,3 @@ OL,21,GMuutoksella halutaan varmistaa, ett{
 OL,22,Gasiakas saa tilanteeseensa sopivaa
 OL,23,Ghoitoa eik{ hoidon aloitus viiv{sty.
 OL,26,@lDGNOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TIISTAI    G 5/5
-OL,2,K
-OL,3,BTampereen raitioliikenteess{ iso h{iri|
-OL,4,B- liikenn|inti Hakamets{n ja
-OL,5,BHervantaj{rven v{lill{ poikki jopa
-OL,6,Bvuorokauden
-OL,7,GRatikkalinja 3 liikenn|i Sorin aukiolta
-OL,8,GHakamets{n pys{kille. T{llaisia
-OL,9,Gonnettomuuksia tapahtuu noin kerran
-OL,10,Gvuodessa.
-OL,11,FTampereen ratikkaliikenne on
-OL,12,Ftoistaiseksi poikki Hakamets{n ja
-OL,13,FHervantaj{rven v{lill{.
-OL,14,GPirkanmaan pelastuslaitos sai
-OL,15,Gliikenneonnettomuusteht{v{n Hervannan
-OL,16,GInsin||rinkadulle tiistaina noin puoli
-OL,17,Gkahdeltatoista.
-OL,18,FPelastuslaitoksen mukaan kuorma-auton
-OL,19,Fkappaletavaranosturi osui raitiovaunun
-OL,20,Fajojohtimiin, mink{ seurauksena johdot
-OL,21,Ftippuivat maahan noin sadan metrin
-OL,22,Fmatkalta.
-OL,23,K
-OL,26,@ld@AOh

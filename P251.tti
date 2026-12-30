@@ -4,20 +4,20 @@ SC,0000
 PS,8140
 OL,1,B]DLENTOPALLO ]GMIEHET/LIIGA
 OL,2,K
-OL,3, Hurrikaani
-OL,4, Loimu          Fklo 18.30
-OL,5,K
-OL,6, ACO Volley
-OL,7, VaLePa         Fklo 18.30
-OL,8,K
-OL,9, Akaa-Volley
-OL,10, Kyyj{rvi       Fklo 18.30
-OL,11,K
-OL,12, Savo Volley
-OL,13, Tiikerit       Fklo 18.30
+OL,3,K
+OL,4, Hurrikaani
+OL,5, Loimu          Fklo 18.30
+OL,6,K
+OL,7,K
+OL,8, ACO Volley
+OL,9, VaLePa         Fklo 18.30
+OL,10,K
+OL,11, Akaa-Volley
+OL,12, Kyyj{rvi       Fklo 18.30
+OL,13,K
 OL,14,K
-OL,15,K
-OL,16,K
+OL,15, Savo Volley
+OL,16, Tiikerit       Fklo 18.30
 OL,17,K
 OL,18,K
 OL,19,K
@@ -25,6 +25,5 @@ OL,20,K
 OL,21,B          Taulukot s. 252
 OL,22,K
 OL,23,K
-OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

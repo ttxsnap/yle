@@ -1,55 +1,84 @@
 DE,Yle TV1 HD
 PN,30101
+SC,0000
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A   1/1
+OL,2,A]CTV1     C]A    Keskiviikko 30.12.
+OL,3,Q#########^S############################
+OL,4, 16.55GYle Uutiset viittomakielell{BA
+OL,5, 17.00GYle Uutiset 17.00ETBA
+OL,6, 17.10GJoulukaupan mysteeritG(12)BAC>351
+OL,7, 17.50GKuinka nainen sai housutETC>351
+OL,8, 18.00GYle Uutiset 18.00ETFA
+OL,9, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,10, 18.30GPeltsin toinen luontoETBAC>352
+OL,11, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,12,      C>352
+OL,13, 20.00GAmerikan JennyETBAC>352
+OL,14, 20.29GYle Uutiset 20.30ETFA
+OL,15, 20.55GUrheiluruutuFA
+OL,16, 21.05GItse asiassa kuultuna: Osmo
+OL,17,      GSoininvaaraETBAC>352
+OL,18, 22.05GSuuri vainoG(12)ETBAC>352
+OL,19, 22.57GBlue Lights - Belfastin poliisit
+OL,20,      G(16)BAC>352
+OL,21,K
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30102
 SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/2
 OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
-OL,4, 10.05GLa Promesa - Salaisuuksien
-OL,5,      GkartanoG(7)BAC>351
-OL,6, 11.00GChydeniukset ChydeniuksestaG(S)ET
-OL,7,      BAC>351
-OL,8, 12.00GTervanpolttajaG(S)ETBAC>351
-OL,9, 12.30GJoulukaupan mysteeritG(7)BAC>351
-OL,10, 13.11GLumikki ja 7 j{tk{{G(S)ETBAC>357
-OL,11,      C&351
-OL,12, 14.20GEl{v{ arkisto: Bensiini -
-OL,13,      Gliikenteemme elinnesteG(S)ETBA
-OL,14,      C>351
-OL,15, 14.30GMuisti: Uutinen RissalastaETC>351
-OL,16, 15.00GMiljoonan taalan kierukkaETBA
-OL,17,      C>351
-OL,18, 15.55GKieltolaki: TuhoETBAC>351
-OL,19, 16.44GN{in kirjaudut Yle Areenan
-OL,20,      Gsovellukseen {lytelevisiollaETBA
-OL,21,      C>351
+OL,4, 16.44GN{in kirjaudut Yle Areenan
+OL,5,      Gsovellukseen {lytelevisiollaETBA
+OL,6,      C>351
+OL,7, 16.50GNovosti YleBA
+OL,8, 16.55GYle Uutiset viittomakielell{BA
+OL,9, 17.00GYle Uutiset 17.00ETBA
+OL,10, 17.10GJoulukaupan mysteeritG(12)BAC>351
+OL,11, 17.50GKuinka nainen sai housutETC>351
+OL,12, 18.00GYle Uutiset 18.00ETFA
+OL,13, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,14, 18.30GPeltsin toinen luontoETBAC>352
+OL,15, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,16,      C>352
+OL,17, 20.00GAmerikan JennyETBAC>352
+OL,18, 20.29GYle Uutiset 20.30ETFA
+OL,19, 20.55GUrheiluruutuFA
+OL,20, 21.05GItse asiassa kuultuna: Osmo
+OL,21,      GSoininvaaraETBAC>352
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30102
+PN,30103
 SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/2
 OL,2,A]CTV1     C]A    Keskiviikko 30.12.
 OL,3,Q#########^S############################
-OL,4, 16.50GNovosti YleFA
-OL,5, 16.55GYle Uutiset viittomakielell{FA
-OL,6, 17.00GYle Uutiset 17.00ETFA
-OL,7, 17.10GJoulukaupan mysteeritG(12)BAC>351
-OL,8, 17.50GKuinka nainen sai housutETC>351
-OL,9, 18.00GYle Uutiset 18.00ETFA
-OL,10, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,11, 18.30GPeltsin toinen luontoETBAC>352
-OL,12, 19.00GChydeniukset KorhosestaG(S)ETBA
-OL,13,      C>352
-OL,14, 20.00GAmerikan JennyETBAC>352
-OL,15, 20.29GYle Uutiset 20.30ETFA
-OL,16, 20.55GUrheiluruutuFA
-OL,17, 21.05GItse asiassa kuultuna: Osmo
-OL,18,      GSoininvaaraETBAC>352
-OL,19, 22.05GSuuri vainoG(12)ETBAC>352
-OL,20, 22.57GBlue Lights - Belfastin poliisit
-OL,21,      G(16)BAC>352
+OL,4, 19.00GChydeniukset KorhosestaG(S)ETBA
+OL,5,      C>352
+OL,6, 20.00GAmerikan JennyETBAC>352
+OL,7, 20.29GYle Uutiset 20.30ETFA
+OL,8, 20.55GUrheiluruutuFA
+OL,9, 21.05GItse asiassa kuultuna: Osmo
+OL,10,      GSoininvaaraETBAC>352
+OL,11, 22.05GSuuri vainoG(12)ETBAC>352
+OL,12, 22.57GBlue Lights - Belfastin poliisit
+OL,13,      G(16)BAC>352
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,C]ATV1 huomennaA310  ylihuomennaA315

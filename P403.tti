@@ -3,9 +3,9 @@ PN,40301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 1/5
+OL,1,FSH ` IG                          G 1/7
 OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
 OL,6,GVaroitukset merialueilla
@@ -19,91 +19,91 @@ OL,13,GPohjois-Atlantilta ja J{{merelt{
 OL,14,GFennoskandiaan. Per{merell{ oleva
 OL,15,Gosakeskus liikkuu koilliseen.
 OL,16,K
-OL,17,FSuomenlahden it{osa:GV{hitellen
-OL,18,Gheikkenev{{ etel{n ja lounaan v{list{
-OL,19,Gtuulta, aluksi 7-12 m/s, aamuy|ll{ 5-8
-OL,20,Gm/s. Aluksi paikoin vesikuuroja, muuten
-OL,21,Ghyv{ n{kyvyys.
-OL,22,K
-OL,23,K
+OL,17,FSuomenlahden it{osa:GEtel{tuulta 6-11
+OL,18,Gm/s. Aamuy|st{ alkaen voimistuvaa
+OL,19,Gtuulta, iltap{iv{ll{ kaakkoon k{{ntyv{{
+OL,20,Gtuulta 8-11 m/s. Aluksi paikoin
+OL,21,Gvesisadetta, joka muuttuu
+OL,22,Gtihkusateeksi, enimm{kseen hyv{
+OL,23,Gn{kyvyys.
 PN,40302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 2/5
+OL,1,FSH ` IG                          G 2/7
 OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSuomenlahden l{nsiosa:GLounaanpuoleista
-OL,7,Gtuulta 6-11 m/s. Aamuy|ll{ etel{n ja
-OL,8,Gkaakon v{lille k{{ntyv{{ tuulta.
-OL,9,GAamusta alkaen paikoin vesikuuroja,
-OL,10,Gmuuten hyv{ n{kyvyys.
-OL,11,K
-OL,12,FPohjois-It{meren it{osa:GL{nnen ja
-OL,13,Glounaan v{list{ tuulta 5-10 m/s.
-OL,14,GAamuy|ll{ etel{n ja kaakon v{lille
-OL,15,Gk{{ntyv{{ tuulta. Aamulla paikoin
-OL,16,Gvesisadetta.
-OL,17,K
-OL,18,FPohjois-It{meren l{nsiosa:GL{nnen ja
-OL,19,Glounaan v{list{ tuulta 4-8 m/s.
-OL,20,GIltay|st{ alkaen etel{n ja kaakon
-OL,21,Gv{lille k{{ntyv{{ tuulta. Hyv{
-OL,22,Gn{kyvyys.
+OL,6,FSuomenlahden l{nsiosa:GEtel{npuoleista
+OL,7,Gtuulta 6-11 m/s. Aamusta alkaen
+OL,8,Gkaakkoon k{{ntyv{{ tuulta. Aluksi
+OL,9,Gpaikoin vesikuuroja. Aamulla ja
+OL,10,Gp{iv{ll{ paikoin vesisadetta, muuten
+OL,11,Ghyv{ n{kyvyys.
+OL,12,K
+OL,13,FPohjois-It{meren it{osa:GVoimistuvaa
+OL,14,Gl{nnen ja lounaan v{list{ tuulta,
+OL,15,Galuksi 3-6 m/s, iltay|st{ alkaen etel{n
+OL,16,Gja kaakon v{lille k{{ntyv{{ tuulta,
+OL,17,Giltap{iv{ll{ 7-10 m/s. Paikoin
+OL,18,Gvesikuuroja, muuten hyv{ n{kyvyys.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,40303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 3/5
+OL,1,FSH ` IG                          G 3/7
 OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FAhvenanmeri:GL{nnen ja lounaan v{list{
-OL,7,Gtuulta 4-8 m/s. Iltay|st{ alkaen etel{n
-OL,8,Gja kaakon v{lille k{{ntyv{{ tuulta.
-OL,9,GY|ll{ paikoin vesi- tai r{nt{kuuroja,
-OL,10,Genimm{kseen hyv{ n{kyvyys.
-OL,11,K
-OL,12,FSaaristomeri:GL{nnen ja lounaan v{list{
-OL,13,Gtuulta 3-7 m/s. Aamuy|ll{ voimistuvaa
-OL,14,Gkaakkoon k{{ntyv{{ tuulta 5-9 m/s.
-OL,15,GY|ll{ paikoin vesikuuroja, enimm{kseen
-OL,16,Ghyv{ n{kyvyys.
-OL,17,K
-OL,18,FSelk{meren etel{osa:GL{nnen ja lounaan
-OL,19,Gv{list{ tuulta 4-7 m/s. Iltap{iv{st{
-OL,20,Galkaen v{hitellen voimistuvaa tuulta,
-OL,21,Gillasta alkaen etel{{n k{{ntyv{{
-OL,22,Gtuulta, aamuy|ll{ 6-11 m/s. Hyv{
-OL,23,Gn{kyvyys.
+OL,6,FPohjois-It{meren l{nsiosa:
+OL,7,GLounaanpuoleista tuulta 2-6 m/s,
+OL,8,Gylimmill{{n 8 m/s. Illasta alkaen
+OL,9,Getel{n ja kaakon v{lille k{{ntyv{{
+OL,10,Gtuulta, iltap{iv{ll{ id{n puolelle
+OL,11,Gk{{ntyv{{ tuulta. Iltay|st{ alkaen
+OL,12,Gpaikoin vesisadetta, muuten hyv{
+OL,13,Gn{kyvyys.
+OL,14,K
+OL,15,FAhvenanmeri:GLounaistuulta 4-8 m/s.
+OL,16,GIltay|st{ alkaen kaakkoon k{{ntyv{{
+OL,17,Gtuulta. Hyv{ n{kyvyys.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,40304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 4/5
+OL,1,FSH ` IG                          G 4/7
 OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSelk{meren pohjoisosa:GL{nnen ja
-OL,7,Gluoteen v{list{ tuulta 3-6 m/s.
-OL,8,GIltap{iv{st{ alkaen voimistuvaa etel{{n
-OL,9,Gk{{ntyv{{ tuulta, aamuy|ll{ 6-9 m/s.
-OL,10,GAluksi paikoin heikkoa lumisadetta,
-OL,11,Genimm{kseen hyv{ n{kyvyys.
+OL,6,FSaaristomeri:GLounaistuulta 2-6 m/s.
+OL,7,GIltay|st{ alkaen voimistuvaa id{n ja
+OL,8,Gkaakon v{lille k{{ntyv{{ tuulta,
+OL,9,Gaamulla 4-8 m/s. Aamulla ja p{iv{ll{
+OL,10,Gpaikoin vesisadetta, muuten hyv{
+OL,11,Gn{kyvyys.
 OL,12,K
-OL,13,FMerenkurkku:GL{nnen ja luoteen v{list{
-OL,14,Gtuulta 2-5 m/s. Aamusta alkaen
-OL,15,Gvoimistuvaa tuulta, illalla lounaan
-OL,16,Gpuolelle k{{ntyv{{ tuulta, aamuy|ll{
-OL,17,Getel{n puolelle k{{ntyv{{ tuulta 4-8
-OL,18,Gm/s. Aluksi paikoin heikkoa lumisadetta
-OL,19,Gja j{{t{v{{ tihkusadetta, enimm{kseen
-OL,20,Ghyv{ n{kyvyys.
+OL,13,FSelk{meren etel{osa:GV{hitellen
+OL,14,Gvoimistuvaa etel{n ja lounaan v{list{
+OL,15,Gtuulta, aluksi 3-6 m/s, aamuy|st{
+OL,16,Galkaen kaakkoon k{{ntyv{{ tuulta,
+OL,17,Gaamusta alkaen 7-11 m/s. Keskiy|st{
+OL,18,Galkaen paikoin vesisadetta, muuten hyv{
+OL,19,Gn{kyvyys.
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
@@ -111,26 +111,80 @@ PN,40305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 5/5
+OL,1,FSH ` IG                          G 5/7
 OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FPer{meren etel{osa:GLuoteenpuoleista
-OL,7,Gtuulta 3-7 m/s, ylimmill{{n 9 m/s.
-OL,8,GIltap{iv{st{ alkaen lounaan puolelle
-OL,9,Gk{{ntyv{{ tuulta. Aluksi paikoin
-OL,10,Gheikkoa lumi- tai vesisadetta.
+OL,6,FSelk{meren pohjoisosa:GV{hitellen
+OL,7,Gvoimistuvaa etel{tuulta, aluksi 2-5
+OL,8,Gm/s, aamuy|st{ alkaen id{n ja kaakon
+OL,9,Gv{lille k{{ntyv{{ tuulta 6-11 m/s. Hyv{
+OL,10,Gn{kyvyys.
 OL,11,K
-OL,12,FPer{meren pohjoisosa:
-OL,13,GKoillisenpuoleista tuulta 3-7 m/s.
-OL,14,GIltap{iv{st{ alkaen luoteen puolelle
-OL,15,Gk{{ntyv{{ tuulta, iltay|st{ alkaen
-OL,16,Glounaan puolelle k{{ntyv{{ tuulta.
-OL,17,GAluksi paikoin lumi- tai vesikuuroja.
+OL,12,FMerenkurkku:GL{nnenpuoleista tuulta 2-6
+OL,13,Gm/s. Iltay|st{ alkaen voimistuvaa
+OL,14,Gtuulta, aamuy|st{ alkaen kaakkoon
+OL,15,Gk{{ntyv{{ tuulta, aamulla 5-9 m/s.
+OL,16,GKeskiy|st{ alkaen paikoin lumikuuroja,
+OL,17,Genimm{kseen hyv{ n{kyvyys.
 OL,18,K
-OL,19,FSaimaa:GEtel{n ja lounaan v{list{
-OL,20,Gtuulta 2-6 m/s. Y|ll{ paikoin
-OL,21,Glumikuuroja, enimm{kseen hyv{ n{kyvyys.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,40306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,FSH ` IG                          G 6/7
+OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
+OL,3,D] W5 G Meris{{ennuste klo 15.00
+OL,4,Q  "##
+OL,5,K
+OL,6,FPer{meren etel{osa:GL{nsituulta 4-8
+OL,7,Gm/s. Iltay|st{ alkaen lounaan puolelle
+OL,8,Gk{{ntyv{{ tuulta, iltap{iv{ll{ kaakkoon
+OL,9,Gk{{ntyv{{ tuulta. Aluksi paikoin
+OL,10,Gheikkoa lumisadetta ja j{{t{v{{
+OL,11,Gtihkusadetta, enimm{kseen hyv{
+OL,12,Gn{kyvyys.
+OL,13,K
+OL,14,FPer{meren pohjoisosa:GL{nnenpuoleista
+OL,15,Gtuulta 2-6 m/s, ylimmill{{n 8 m/s.
+OL,16,GAamuy|st{ alkaen lounaan puolelle
+OL,17,Gk{{ntyv{{ tuulta. Paikoin lumikuuroja.
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,40307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,FSH ` IG                          G 7/7
+OL,2,F] Q~4 D Ilmatieteen laitos 30.12.
+OL,3,D] W5 G Meris{{ennuste klo 15.00
+OL,4,Q  "##
+OL,5,K
+OL,6,FSaimaa:GEtel{tuulta 2-6 m/s. Huomenna
+OL,7,Giltap{iv{ll{ id{n ja kaakon v{lille
+OL,8,Gk{{ntyv{{ tuulta. Y|ll{ paikoin lumi-
+OL,9,Gtai vesikuuroja. Torstaina aamulla
+OL,10,Gpaikoin sumua, enimm{kseen hyv{
+OL,11,Gn{kyvyys.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K

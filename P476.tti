@@ -6,25 +6,25 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 1/7
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 16.08           sivuilla 480,481
-OL,5,G20 Fr|lunda - Ilves, J{{kiekko
-OL,6,K
-OL,7,Fke klo 18.28
-OL,8,G 1 TPS - HPK, J{{kiekko
-OL,9,G 2 K{rp{t - Tappara, J{{kiekko
-OL,10,G 3 SaiPa - Lukko, J{{kiekko
-OL,11,G 4 KooKoo - Jokerit, J{{kiekko
-OL,12,G 5 JYP - Sport, J{{kiekko
-OL,13,G 6 K-Vantaa - TUTO Hockey, J{{kiekko
-OL,14,G 7 IPK - JoKP, J{{kiekko
-OL,15,G14 Korihait - Kipin{ Basket, Koripallo
+OL,4,Fke klo 18.28           sivuilla 480,481
+OL,5,G 1 TPS - HPK, J{{kiekko
+OL,6,G 2 K{rp{t - Tappara, J{{kiekko
+OL,7,G 3 SaiPa - Lukko, J{{kiekko
+OL,8,G 4 KooKoo - Jokerit, J{{kiekko
+OL,9,G 5 JYP - Sport, J{{kiekko
+OL,10,G 6 K-Vantaa - TUTO Hockey, J{{kiekko
+OL,11,G 7 IPK - JoKP, J{{kiekko
+OL,12,G14 Korihait - Kipin{ Basket, Koripallo
+OL,13,K
+OL,14,Fke klo 20.58
+OL,15,G 8 Norja U20 - Latvia U20, J{{kiekko
 OL,16,K
-OL,17,Fke klo 20.58
-OL,18,G 8 Norja U20 - Latvia U20, J{{kiekko
-OL,19,K
-OL,20,Fke klo 21.28
-OL,21,G 9 Fulham - Arsenal, Jalkapallo
-OL,22,G11 Manchester U - Sunderland, Jalkapall
+OL,17,Fke klo 21.28
+OL,18,G 9 Fulham - Arsenal, Jalkapallo
+OL,19,G11 Manchester U - Sunderland, Jalkapall
+OL,20,K
+OL,21,Fke klo 22.13
+OL,22,G12 Aston Villa - Liverpool, Jalkapallo
 OL,23,K
 PN,47602
 SC,0002
@@ -33,26 +33,26 @@ CT,8,T
 OL,1,D]G          P[IV[N VEDOT         G 2/7
 OL,2,K
 OL,3,CTULOSVETO             Fkertoimet
-OL,4,Fke klo 22.13           sivuilla 480,481
-OL,5,G12 Aston Villa - Liverpool, Jalkapallo
+OL,4,Fto klo 00.28           sivuilla 480,481
+OL,5,G15 Saksa U20 - Slovakia U20, J{{kiekko
 OL,6,K
-OL,7,Fto klo 00.28
-OL,8,G15 Saksa U20 - Slovakia U20, J{{kiekko
+OL,7,Fto klo 01.58
+OL,8,G16 Florida - Buffalo, J{{kiekko
 OL,9,K
-OL,10,Fto klo 01.58
-OL,11,G16 Florida - Buffalo, J{{kiekko
+OL,10,Fto klo 02.28
+OL,11,G17 Boston - Edmonton, J{{kiekko
 OL,12,K
-OL,13,Fto klo 02.28
-OL,14,G17 Boston - Edmonton, J{{kiekko
+OL,13,Fto klo 02.58
+OL,14,G18 CHI Bulls - BOS Celtics, Koripallo
 OL,15,K
-OL,16,Fto klo 02.58
-OL,17,G18 CHI Bulls - BOS Celtics, Koripallo
+OL,16,Fto klo 04.58
+OL,17,G19 Los Angeles - Toronto, J{{kiekko
 OL,18,K
-OL,19,Fto klo 04.58
-OL,20,G19 Los Angeles - Toronto, J{{kiekko
+OL,19,Fto klo 22.28
+OL,20,G10 Suomi U20 - Slovakia U20, J{{kiekko
 OL,21,K
-OL,22,Fto klo 22.28
-OL,23,G10 Suomi U20 - Slovakia U20, J{{kiekko
+OL,22,K
+OL,23,K
 PN,47603
 SC,0003
 PS,8140

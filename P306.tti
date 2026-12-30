@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30601
-SC,0001
+PN,30600
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]         D]                   F G 1/2
+OL,1,C]         D]                   F   1/1
 OL,2,C]DAva     D]F    Keskiviikko 30.12.
 OL,3,S#########^T############################
-OL,4,G10.35GEmmerdale
-OL,5,G11.05GOnnela
-OL,6,G11.30GKotoisa
-OL,7,G12.20GSupernanny Suomi
-OL,8,G13.10GMasterChef Suomi
-OL,9,G14.05GUnelma-asunto auringon alta
-OL,10,G14.55GKoko Suomi leipoo
-OL,11,G16.00GLemmen viem{{
-OL,12,G17.05GElokuva: T{htien loisteessa
-OL,13,G19.00GUnelma-asunto auringon alta
-OL,14,G20.00GSullivan's Crossing
-OL,15,G21.00GBachelor Suomi
-OL,16,G21.50GEscort Boys
-OL,17,G22.35GSiskoni on noita
-OL,18,G23.20GSunnuntailounas
-OL,19,G23.40GBig Brother Suomi
-OL,20,G00.35GMurha paratiisissa
-OL,21,G01.25GBachelor Suomi
-OL,22,G02.10GDaydreamer
-OL,23,C]    DTV-ohjelmien hakemisto s.D300
-PN,30602
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]         D]                   F G 2/2
-OL,2,C]DAva     D]F    Keskiviikko 30.12.
-OL,3,S#########^T############################
-OL,4,G22.35GSiskoni on noita
-OL,5,G23.20GSunnuntailounas
-OL,6,G23.40GBig Brother Suomi
-OL,7,G00.35GMurha paratiisissa
-OL,8,G01.25GBachelor Suomi
-OL,9,G02.10GDaydreamer
-OL,10,G03.00GIholla
-OL,11,G03.25GMaria Kallio
-OL,12,G04.10GMTV Uutiset Live
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,G16.00GLemmen viem{{
+OL,5,G17.05GElokuva: T{htien loisteessa
+OL,6,G19.00GUnelma-asunto auringon alta
+OL,7,G20.00GSullivan's Crossing
+OL,8,G21.00GBachelor Suomi
+OL,9,G21.50GEscort Boys
+OL,10,G22.35GSiskoni on noita
+OL,11,G23.20GSunnuntailounas
+OL,12,G23.40GBig Brother Suomi
+OL,13,G00.35GMurha paratiisissa
+OL,14,G01.25GBachelor Suomi
+OL,15,G02.10GDaydreamer
+OL,16,G03.00GIholla
+OL,17,G03.25GMaria Kallio
+OL,18,G04.10GMTV Uutiset Live
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,C]    DTV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

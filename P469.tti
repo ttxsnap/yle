@@ -10,12 +10,12 @@ OL,5,          19:40 Bjerke (68)F     Toto75
 OL,6,          14:55 Deauville (79)
 OL,7,          15:12 Vincennes ( (78)
 OL,8,          15:12 Vincennes (47)
-OL,9,          12:19 Pontchateau (76)
-OL,10,          14:35 Cagnes-Sur- (77)
-OL,11,          12:03 Mons (84)
-OL,12,          13:20 ]by (55)B        Toto5
-OL,13,          15:35 Boden (53)B      Toto5
-OL,14,          16:00 ]rhus (62)F      Toto65
+OL,9,          15:35 Boden (53)B      Toto5
+OL,10,          16:01 ]rhus (62)F      Toto65
+OL,11,          12:19 Pontchateau (76)
+OL,12,          14:35 Cagnes-Sur- (77)
+OL,13,          12:03 Mons (84)
+OL,14,          13:20 ]by (55)B        Toto5
 OL,15,to 31.12. 14:30 Axevalla (50)F   Toto75
 OL,16,          13:13 Vincennes ( (79)
 OL,17,          13:13 Vincennes (47)
@@ -73,9 +73,9 @@ OL,16,  6 Good Morning   T 23.12. 15,1   3 232
 OL,17,  8 Astrum         T 23.12. 16,0   9 220
 OL,18,  9 Amazing Player T 23.12. 15,0   2  17
 OL,19,K
-OL,20,FOhjastajanvaihdokset:
-OL,21,  L{ht|  2 nro  3 ajaa Tuukka Varis
-OL,22,  L{ht|  3 nro  7 ajaa Tommi Kylli{inen
+OL,20,FRata:GRASKAS_KESARATA
+OL,21,K
+OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46904
 SC,0004
@@ -84,13 +84,13 @@ CT,8,T
 OL,1,D]MG            Jokimaa (03) 30.12G 4/6
 OL,3,K
 OL,4,FOhjastajanvaihdokset:
-OL,5,  L{ht|  4 nro  8 ajaa Tapio Perttunen
-OL,6,  L{ht|  5 nro  3 ajaa Tuukka Varis
-OL,7,  L{ht|  6 nro  9 ajaa Esa Holopainen
-OL,8,  L{ht|  8 nro  7 ajaa Tommi Kylli{inen
-OL,9,  L{ht|  9 nro  2 ajaa Jarmo Saarela
-OL,10,K
-OL,11,K
+OL,5,  L{ht|  2 nro  3 ajaa Tuukka Varis
+OL,6,  L{ht|  3 nro  7 ajaa Tommi Kylli{inen
+OL,7,  L{ht|  4 nro  8 ajaa Tapio Perttunen
+OL,8,  L{ht|  5 nro  3 ajaa Tuukka Varis
+OL,9,  L{ht|  6 nro  9 ajaa Esa Holopainen
+OL,10,  L{ht|  8 nro  7 ajaa Tommi Kylli{inen
+OL,11,  L{ht|  9 nro  2 ajaa Jarmo Saarela
 OL,12,K
 OL,13,K
 OL,14,K
