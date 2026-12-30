@@ -5,26 +5,26 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 1/3
 OL,2,K
-OL,3,GArsenal         17 11  5  1  29-15   38
+OL,3,GArsenal         18 12  5  1  31-16   41
 OL,4,GMan City        18 10  5  3  34-22   35
 OL,5,GBrighton        18 10  4  4  37-12   34
 OL,6,GLeeds           18  8  6  4  27-14   30
 OL,7,GLiverpool       17  8  6  3  24-17   30
-OL,8,GAston Villa     17  7  7  3  31-23   28
-OL,9,GBrentford       17  6  8  3  29-17   26
+OL,8,GBrentford       18  7  8  3  32-18   29
+OL,9,GAston Villa     17  7  7  3  31-23   28
 OL,10,GChelsea         17  8  2  7  33-30   26
-OL,11,GNewcastle       17  7  4  6  26-23   25
-OL,12,GHull            18  6  7  5  23-22   25
-OL,13,GTottenham       18  6  6  6  19-18   24
-OL,14,GBournemouth     17  6  5  6  22-23   23
-OL,15,GEverton         18  4  7  7  18-25   19
-OL,16,GNottingham      17  4  6  7  17-23   18
-OL,17,GSunderland      17  4  5  8  16-25   17
-OL,18,GCoventry        17  5  1 11  18-37   16
-OL,19,GMan Utd         17  3  5  9  23-35   14
-OL,20,FFulham          17  2  7  8  15-27   13
-OL,21,FCrystal P       17  3  4 10  23-39   13
-OL,22,FIpswich         17  3  4 10  18-35   13
+OL,11,GNewcastle       18  7  5  6  28-25   26
+OL,12,GBournemouth     18  7  5  6  24-23   26
+OL,13,GHull            18  6  7  5  23-22   25
+OL,14,GTottenham       18  6  6  6  19-18   24
+OL,15,GNottingham      18  4  7  7  19-25   19
+OL,16,GEverton         18  4  7  7  18-25   19
+OL,17,GMan Utd         18  4  5  9  25-35   17
+OL,18,GSunderland      18  4  5  9  16-27   17
+OL,19,GCoventry        18  5  1 12  19-40   16
+OL,20,FFulham          18  2  7  9  16-29   13
+OL,21,FIpswich         17  3  4 10  18-35   13
+OL,22,FCrystal P       18  3  4 11  23-41   13
 OL,23,K
 PN,67402
 SC,0002
@@ -32,51 +32,51 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 2/3
 OL,2,K
-OL,3,B30.12.
-OL,4, Coventry      - Brentford    F21.30
-OL,5, Crystal P     - Bournemouth  F21.30
-OL,6, Fulham        - Arsenal      F21.30
-OL,7, Man Utd       - Sunderland   F21.30
-OL,8, Newcastle     - Nottingham   F21.30
-OL,9, Aston Villa   - Liverpool    F22.15
-OL,10, Ipswich       - Chelsea      F22.15
-OL,11,K
-OL,12,B01.01.
-OL,13, Leeds         - Everton      F22.00
+OL,3,B01.01.
+OL,4, Leeds         - Everton      F22.00
+OL,5,K
+OL,6,B02.01.
+OL,7, Brighton      - Man Utd      F14.30
+OL,8, Arsenal       - Ipswich      F17.00
+OL,9, Brentford     - Crystal P    F17.00
+OL,10, Liverpool     - Coventry     F17.00
+OL,11, Nottingham    - Fulham       F17.00
+OL,12, Sunderland    - Hull         F17.00
+OL,13, Bournemouth   - Aston Villa  F19.30
 OL,14,K
-OL,15,B02.01.
-OL,16, Brighton      - Man Utd      F14.30
-OL,17, Arsenal       - Ipswich      F17.00
-OL,18, Brentford     - Crystal P    F17.00
-OL,19, Liverpool     - Coventry     F17.00
-OL,20, Nottingham    - Fulham       F17.00
-OL,21, Sunderland    - Hull         F17.00
-OL,22, Bournemouth   - Aston Villa  F19.30
-OL,23,K
+OL,15,B03.01.
+OL,16, Chelsea       - Newcastle    F16.00
+OL,17, Man City      - Tottenham    F18.30
+OL,18,K
+OL,19,B05.01.
+OL,20, Arsenal       - Brentford    F21.30
+OL,21, Brighton      - Bournemouth  F21.30
+OL,22, Everton       - Aston Villa  F21.30
+OL,23, Nottingham    - Hull         F21.30
 PN,67403
 SC,0003
 PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 3/3
 OL,2,K
-OL,3,BMAALIP\RSSI 29.12.
+OL,3,BMAALIP\RSSI 30.12.
 OL,4,K
 OL,5,GErling Haaland              MCI    16
 OL,6,FDominic Calvert-Lewin       LEE    11
-OL,7,GNicolas Jackson             AVL    10
-OL,8,FAlysson                     AVL     8
-OL,9,FHarvey Barnes               NEW     8
-OL,10,FJoao Pedro                  CHE     8
-OL,11,GAlexander Isak              LIV     7
-OL,12,GBruno Fernandes             MUN     7
+OL,7,GHarvey Barnes               NEW    10
+OL,8,GNicolas Jackson             AVL    10
+OL,9,FAlysson                     AVL     8
+OL,10,FBruno Fernandes             MUN     8
+OL,11,FJoao Pedro                  CHE     8
+OL,12,GAlexander Isak              LIV     7
 OL,13,GKai Havertz                 ARS     7
 OL,14,GOli McBurnie                HUL     7
 OL,15,GThierno Barry               EVE     7
 OL,16,FCharalampos Kostoulas       BHA     6
 OL,17,FEvanilson                   BOU     6
-OL,18,FMarcus Tavernier            BOU     6
-OL,19,FMorgan Rogers               CHE     6
-OL,20,FPascal Gross                BHA     6
-OL,21,GJames Maddison              TOT     5
+OL,18,FLiam Delap                  NFO     6
+OL,19,FMarcus Tavernier            BOU     6
+OL,20,FMorgan Rogers               CHE     6
+OL,21,FPascal Gross                BHA     6
 OL,22,K
 OL,23,K

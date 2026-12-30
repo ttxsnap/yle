@@ -1,77 +1,20 @@
 DE,Yle TV1 HD
-PN,32301
+PN,32300
 SC,0000
 PS,8140
-CT,8,T
 OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Keskiviikko 30.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 16.00GNimip{iv{onnittelu: 30.12.
-OL,6, 16.25GKatsojien kesken HoopiETBA
-OL,7, 16.55GKieltolaki: TuhoETBA
-OL,8, 17.45GOlaus ja amerikkalainen unelma
-OL,9,      G(S)ETBA
-OL,10, 18.10GSalatut museot: Autotallin
-OL,11,      Gfilmit{hdetETBA
-OL,12, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,13, 18.40GKaipuu maalleBA
-OL,14, 19.05GS{landerG(S)BA
-OL,15, 19.29GYle Uutiset 20.30ETFA
-OL,16, 19.55GUrheiluruutuFA
-OL,17, 20.05GItse asiassa kuultuna: Osmo
-OL,18,      GSoininvaaraETBA
-OL,19, 21.05GLuottomies-elokuva: All inG(7)ET
-OL,20,      BA
-OL,21, 22.35GAmerikan JennyETBA
-OL,22,K
-OL,23,D]G    Lis{tietoja sivullaG326
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,32302
-SC,0001
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
-OL,2,G]DTV FINLANDD]G   Keskiviikko 30.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 14.40GRisto R{pp{{j{ ja Sevillan
-OL,6,      GsaituriG(S)ETBA
-OL,7, 16.00GNimip{iv{onnittelu: 30.12.
-OL,8, 16.25GKatsojien kesken HoopiETBA
-OL,9, 16.55GKieltolaki: TuhoETBA
-OL,10, 17.45GOlaus ja amerikkalainen unelma
-OL,11,      G(S)ETBA
-OL,12, 18.10GSalatut museot: Autotallin
-OL,13,      Gfilmit{hdetETBA
-OL,14, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,15, 18.40GKaipuu maalleBA
-OL,16, 19.05GS{landerG(S)BA
-OL,17, 19.29GYle Uutiset 20.30ETFA
-OL,18, 19.55GUrheiluruutuFA
-OL,19, 20.05GItse asiassa kuultuna: Osmo
-OL,20,      GSoininvaaraETBA
-OL,21, 21.05GLuottomies-elokuva: All inG(7)ET
-OL,22,      BA
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32303
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Keskiviikko 30.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 18.40GKaipuu maalleBA
-OL,6, 19.05GS{landerG(S)BA
-OL,7, 19.29GYle Uutiset 20.30ETFA
-OL,8, 19.55GUrheiluruutuFA
-OL,9, 20.05GItse asiassa kuultuna: Osmo
-OL,10,      GSoininvaaraETBA
-OL,11, 21.05GLuottomies-elokuva: All inG(7)ET
-OL,12,      BA
-OL,13, 22.35GAmerikan JennyETBA
+OL,5, 21.05GLuottomies-elokuva: All inG(7)ET
+OL,6,      BA
+OL,7, 22.35GAmerikan JennyETBA
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -81,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

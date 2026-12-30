@@ -3,134 +3,134 @@ PN,22201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G   JYP     - Sport             G 1/5
-OL,2,R#######################################
-OL,3,BJYP
-OL,4,F    Salminen / Set{nen
-OL,5,GLiljamo      Lassila      Tukiainen
-OL,6,G     Peltola      Ohtamaa
-OL,7,FM{kinen      Newkirk      Ojantakanen
-OL,8,F     Arola        Bourque
-OL,9,GTorgersson   True         Vidgren
-OL,10,G     Setkov       Liikonen
-OL,11,FKorjus       Jaatinen     Heikkala
-OL,12,F     Pihlman      V{is{nen
-OL,13,K
-OL,14,BSport
-OL,15,F    H{rk|nen / Ortio
-OL,16,GHarrison     Palve        Granath
-OL,17,G     Koivisto     Johnsson
-OL,18,FPietil{      Sundstr|m    Heikkinen
-OL,19,F     ]kerstr|m    Ervasti
-OL,20,GNieminen     Grainger     Walther
-OL,21,G     B~rger       Kangas
-OL,22,FTimonen      Str}ka       H{rm{
-OL,23,F     Valtanen     V{nninen
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 30.12. G 1/5
+OL,2,T#######################################
+OL,3, JYP     - Sport   B   5-2 (2-1,0-0,3-1)
+OL,4,K
+OL,5,F05.29F0-1 Harrison (Ervasti,Granath) yv
+OL,6,B13.37B1-1 Tukiainen (Lassila) yv
+OL,7,B16.33B2-1 Liljamo (Bourque,Lassila)
+OL,8,B45.20B3-1 Peltola (M{kinen,Tukiaine) sr
+OL,9,B56.24B4-1 Liljamo (Ojantakanen,Bour) tm
+OL,10,F57.55F4-2 Grainger (Koivisto,Johnsson)
+OL,11,B58.19B5-2 Liljamo tm
+OL,12,K
+OL,13,GMaalivahdit       Yleis|{: 2828
+OL,14,BSalminen           6+ 8+ 9 = 23
+OL,15,FH{rk|nen          16+10+ 8 = 34
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G   KooKoo  - Jokerit           G 2/5
-OL,2,R#######################################
-OL,3,BKooKoo
-OL,4,F    Randelin / Patrikainen
-OL,5,GVee Miettine Davidsson    Tossavainen
-OL,6,G     Berger       Pakaslahti
-OL,7,FRuuttu       Linden       Rooba
-OL,8,F     Vuontisvaara Puhakka
-OL,9,GLuoto        Siikonen     Meskanen
-OL,10,G     Stephens     Riekkinen
-OL,11,FGallo        Valkeej{rvi  M{kel{
-OL,12,F     M{kinen      Gr|ndahl
-OL,13,K
-OL,14,BJokerit
-OL,15,F    Karhunen / Eriksson ek
-OL,16,GForslund     Curry        Tuulola
-OL,17,G     Tuomola      Lucas
-OL,18,FH{nnik{inen  Nikkanen     Rask
-OL,19,F     Elorinne     Caito
-OL,20,GMcgregor     Mustonen     Henriksson
-OL,21,G     Pulli        Larsen
-OL,22,FNalli        Huttunen     Kallio
-OL,23,F     Manninen     Juolevi
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 30.12. G 2/5
+OL,2,T#######################################
+OL,3, KooKoo  - Jokerit Bvl 2-3 (0-0,0-2,2-0)
+OL,4,K
+OL,5,F20.44F0-1 Curry (Forslund,Tuulola)
+OL,6,F21.04F0-2 Rask (Elorinne,H{nnik{inen)
+OL,7,B50.13B1-2 Meskanen (Berger,Siikonen) yv
+OL,8,B56.43B2-2 Linden (Rooba,Puhakka)
+OL,9,E65.00F2-3 Nikkanen vl
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 3485
+OL,12,BRandelin           7+11+ 7+ 1 = 26
+OL,13,FKarhunen          11+ 6+11+ 3 = 31
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G   K{rp{t  - Tappara           G 3/5
-OL,2,R#######################################
-OL,3,BK{rp{t
-OL,4,F       Rubin / Vedenp{{
-OL,5,GS|derlund    Koivistoinen Kantner
-OL,6,G     Paaso        Matinmikko
-OL,7,FP{kkil{      Hirvonen     Fortier
-OL,8,F     Tichacek     Soini
-OL,9,GOkany        Tikka        E Erholtz
-OL,10,G     Rissanen     Loponen
-OL,11,FKylm{l{      Korpim{ki    T|rnqvist
-OL,12,F     Hermonen     Salmela
-OL,13,K
-OL,14,BTappara
-OL,15,F    Heljanko / Metsola
-OL,16,GRautiainen   Ju Mattila   Blichfeld
-OL,17,G     Je Mattila   Pulkkinen
-OL,18,FHaapala      Rauhala      Simontaival
-OL,19,F     Almari       Strandell
-OL,20,GVanhatalo    Sallinen     Lindqvist
-OL,21,G     Tuulola      Kulonummi
-OL,22,FNyk{nen      Pavel        Noiva
-OL,23,F     Wi}          Niemel{inen
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 30.12. G 3/5
+OL,2,T#######################################
+OL,3, K{rp{t  - Tappara Bja 4-5 (2-2,1-1,1-1)
+OL,4,K
+OL,5,F04.54F0-1 Blichfeld (Simontaival,Pu) yv
+OL,6,F07.22F0-2 Ju Mattila (Pulkkinen,Rau) yv
+OL,7,B09.00B1-2 P{kkil{ av
+OL,8,B11.33B2-2 Korpim{ki (T|rnqvist,Soini)
+OL,9,B34.46B3-2 Rissanen (E Erholtz,S|derlun)
+OL,10,F38.00F3-3 Rautiainen (Blichfeld,Je Mat)
+OL,11,B50.44B4-3 P{kkil{ (Salmela,Loponen)
+OL,12,F52.39F4-4 Sallinen (Haapala,Lindqvi) yv
+OL,13,E64.21F4-5 Pavel (Tuulola,Lindqvist) ja
+OL,14,K
+OL,15,GMaalivahdit       Yleis|{: 4556
+OL,16,BRubin             11+13+ 8+ 1 = 33
+OL,17,FHeljanko           5+ 6+ 9+ 2 = 22
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G   SaiPa   - Lukko             G 4/5
-OL,2,R#######################################
-OL,3,BSaiPa
-OL,4,F     Grigals / Piiroinen
-OL,5,GEmanuelsson  Intonen      Fridrich
-OL,6,G     Airola       Niinisaari
-OL,7,FPalmu        Salom{ki     Zabaneh
-OL,8,F     Salminen     Peski
-OL,9,GSiikanen     Perttu       Zezelj
-OL,10,G     Kramer       Trejbal
-OL,11,FTauslahti    Hokkanen     Heikkil{
-OL,12,F     Moilanen     Aho
-OL,13,K
-OL,14,BLukko
-OL,15,F      Raanta / Salonen
-OL,16,GLiedes       Ruohomaa     Beaucage
-OL,17,G     Sepp{l{      Stenqvist
-OL,18,FAn Saarela   Robert       Al Saarela
-OL,19,F     V{lil{       Tukiainen
-OL,20,GKumpulainen  Vanninen     Tuuva
-OL,21,G     Harpur       Olsson
-OL,22,FHaapanen     Krannila     Ikonen
-OL,23,F     Mensonen     Pulli
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 30.12. G 4/5
+OL,2,T#######################################
+OL,3, SaiPa   - Lukko   Bvl 2-3 (0-1,2-1,0-0)
+OL,4,K
+OL,5,F04.30F0-1 An Saarela (Beaucage)
+OL,6,F25.58F0-2 Robert (Al Saarela,Harpur)
+OL,7,B37.46B1-2 Fridrich (Airola,Intonen) yv
+OL,8,B39.26B2-2 Zezelj (Siikanen,Perttu) yv
+OL,9,E65.00F2-3 Beaucage vl
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 3742
+OL,12,BGrigals           11+ 8+ 6+ 5 = 30
+OL,13,FRaanta             6+13+ 8+ 4 = 31
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
 PN,22205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G   TPS     - HPK               G 5/5
-OL,2,R#######################################
-OL,3,BTPS
-OL,4,F       Ruusu / M{kiniemi
-OL,5,GBryggman     Haudum       Wernblom
-OL,6,G     Friman       Rafkin
-OL,7,FUusikartano  Yliniemi     Koivu
-OL,8,F     Lehtonen     Landen
-OL,9,GM{{tt{       Paajanen     St}l Lyren{s
-OL,10,G     Binner       Tuhkala
-OL,11,FYlitalo      Kuru         Pikkarainen
-OL,12,F     Kallio       Salin
-OL,13,K
-OL,14,BHPK
-OL,15,F    Saarinen / Crespin
-OL,16,GKrastenbergs Korhonen     Tedenby
-OL,17,G     Jokirinne    Kukkonen
-OL,18,FHakulinen    P{iv{rinta   Oden
-OL,19,F     Nychuk       Lehtonen
-OL,20,GVesterinen   Kalapudas    Ranford
-OL,21,G     Gabrielson   Piipponen
-OL,22,FM{kinen      Kainulainen  De Jong
-OL,23,F     Pyke         Andzans
+OL,1,B]DJ[[KIEKKO   ]G SM-LIIGA 30.12. G 5/5
+OL,2,T#######################################
+OL,3, TPS     - HPK     B   1-4 (0-1,0-2,1-1)
+OL,4,K
+OL,5,F09.02F0-1 De Jong (Gabrielson)
+OL,6,F28.41F0-2 Krastenbergs (Tedenby,Kukkon)
+OL,7,F32.23F0-3 Hakulinen (P{iv{rinta,Lehton)
+OL,8,F50.37F0-4 Gabrielson (P{iv{rinta,Ka) yv
+OL,9,B55.42B1-4 Bryggman (Wernblom,Binner) yv
+OL,10,K
+OL,11,GMaalivahdit       Yleis|{: 7939
+OL,12,BRuusu             11+ 6+ 6 = 23
+OL,13,FSaarinen           8+ 8+ 5 = 21
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

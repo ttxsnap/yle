@@ -1,109 +1,30 @@
 DE,Yle TV1 HD
-PN,23501
-SC,0001
+PN,23500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 1/4
+OL,1,D]GNHL-J[[KIEKKO         B]D30.12.  1/1
 OL,2,K
-OL,3, NY Rangers     - Detroit      B    5-4
-OL,4,FTarasenko      1FChiarot        9
-OL,5,FGavrikov       4FDanielson     26
-OL,6,FDorofejev     16FDeBrincat     28
-OL,7,FLafreniere    26FFaulk         57
-OL,8,FTarasenko     27
+OL,3,F23.00 (0-0,x-x,x-x)
+OL,4, NY Islanders   - Washington   F    0-0
+OL,5,K
+OL,6, Florida        - Buffalo        G02.00
+OL,7,K
+OL,8, Boston         - Edmonton       G02.30
 OL,9,K
-OL,10, Pittsburgh     - Carolina     B    4-7
-OL,11,BKoivunen       4FNikishin       8
-OL,12,FCrosby        15FCarrier       12
-OL,13,B(Koivunen)      B(Aho)
-OL,14,FNovak         21FJarvis        13
-OL,15,FCrosby        30FMiller        19
-OL,16,                 FHall          47
-OL,17,                 FSvetshnikov   54
-OL,18,                 B(Aho)
-OL,19,                 FJarvis        56
+OL,10, Vancouver      - Seattle        G04.30
+OL,11,K
+OL,12, Los Angeles    - Toronto        G05.00
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,23502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 2/4
-OL,2,K
-OL,3, Tampa Bay      - Nashville    B vl 4-5
-OL,4,FMercuri        1FKerfoot        2
-OL,5,FMercuri       15FStruble       30
-OL,6,FSabourin      25FStamkos       57
-OL,7,FPoint         26FForsberg      59
-OL,8,                 EForsberg      65
-OL,9,K
-OL,10, Montreal       - Columbus     B    3-4
-OL,11,FCaufield      20FJohnson       17
-OL,12,FCarrier       53FCoyle         18
-OL,13,FHutson        58FProvorov      28
-OL,14,                 FWilliams      55
-OL,15,K
-OL,16, Ottawa         - Dallas       B    5-2
-OL,17,FPinto          2FJohnston      11
-OL,18,FBurakovsky     4FJohnston      45
-OL,19,FStutzle        7
-OL,20,B(Matinpalo)
-OL,21,FGiroux        13
-OL,22,FHodgson       48
-OL,23,B(Matinpalo)
-PN,23503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 3/4
-OL,2,K
-OL,3, Chicago        - Vegas        B    2-5
-OL,4,FDonato        12FKarlsson      34
-OL,5,FDonato        43FMcNabb        38
-OL,6,                 FStone         54
-OL,7,                 FR|ndbjerg     55
-OL,8,                 FR|ndbjerg     57
-OL,9,K
-OL,10, Calgary        - San Jose     B    5-1
-OL,11,FNemec          1FSmith         30
-OL,12,FCastagna      13
-OL,13,FCoronato      26
-OL,14,FGridin        28
-OL,15,FCoronato      37
-OL,16,K
-OL,17, Colorado       - St. Louis    B    5-3
-OL,18,FRoy           13FMcTavish      17
-OL,19,FKadri         19FToropchenko   25
-OL,20,FMacKinnon     41FThomas        47
-OL,21,B(Lehkonen)
-OL,22,FMakar         53
-OL,23,FNecas         58
-PN,23504
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 4/4
-OL,2,K
-OL,3, Utah           - New Jersey   B    5-2
-OL,4,FCooley        18FHischier      11
-OL,5,FSchmaltz      48FEvangelista   24
-OL,6,FBorikov       50
-OL,7,FLee           52
-OL,8,FGuenther      56
-OL,9,K
-OL,10, Seattle        - Philadelphia B    3-1
-OL,11,FEberle        30FDvorak        56
-OL,12,FMcCann        37
-OL,13,BKakko         59
-OL,14,K
-OL,15, Anaheim        - Toronto      B    2-5
-OL,16,FLaCombe        9FCowan          3
-OL,17,FCaulfield     35FCowan         10
-OL,18,                 FDuhaime       29
-OL,19,                 FMcKenna       36
-OL,20,                 FPaul          56
-OL,21,K
-OL,22,K
-OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

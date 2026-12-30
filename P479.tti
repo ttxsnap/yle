@@ -6,24 +6,24 @@ CT,8,T
 OL,1,D]G     Lauantaivakio 1 KRS 53    G 1/13
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 17.46, vaihto 49653 E
+OL,4,FPelijakauma 23.55, vaihto 51887 E
 OL,5,B                                1  X  2
 OL,6, 1. Arsenal     - Ipswich T  FME78G14G 8
-OL,7, 2. Liverpool   - Coventry C FME78G14G 8
+OL,7, 2. Liverpool   - Coventry C FME79G14G 8
 OL,8, 3. Brentford   - Crystal P  FME56G24G20
 OL,9,B---------------------------------------
-OL,10, 4. Sunderland  - Hull       FME45G29G26
-OL,11, 5. Nottingham  - Fulham     FME48G27G25
-OL,12, 6. Bournemouth - Aston VillaFME40G26G33
+OL,10, 4. Sunderland  - Hull       FME45G29G27
+OL,11, 5. Nottingham  - Fulham     FME48G27G24
+OL,12, 6. Bournemouth - Aston VillaFME40G26G34
 OL,13,B---------------------------------------
 OL,14, 7. Plymouth A  - Luton      FMG27G26E47
 OL,15, 8. Stockport   - Burto.Albio  E73G16G11
-OL,16, 9. Cambridge U - Mansfield    E44G26G29
+OL,16, 9. Cambridge U - Mansfield    E45G26G29
 OL,17,B---------------------------------------
-OL,18,10. Gillingh.FC - Exeter       E40G29G30
-OL,19,11. Northampt.T - Bristol R    E36G30G34
-OL,20,12. Levante     - Valencia     E38G28G34
-OL,21,13. Real Socied - Osasuna      E57G22G20
+OL,18,10. Gillingh.FC - Exeter       E41G29G30
+OL,19,11. Northampt.T - Bristol R    E37G30G33
+OL,20,12. Levante     - Valencia     E37G28G34
+OL,21,13. Real Socied - Osasuna      E58G22G20
 OL,22,BPelaaminen p{{ttyy la 02.01. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
 OL,26,@ldPaOkDO^Ok
@@ -34,24 +34,24 @@ CT,8,T
 OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 2/13
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 17.45, vaihto 1083 E
+OL,4,FPelijakauma 23.55, vaihto 1217 E
 OL,5,B                                1  X  2
 OL,6, 1. Chelsea     - Newcastle UFME63G23G14
-OL,7, 2. Mancheste.C - Tottenham  FME67G27G 6
-OL,8, 3. Como        - Lecce      FME81G13G 6
+OL,7, 2. Mancheste.C - Tottenham  FME66G27G 7
+OL,8, 3. Como        - Lecce      FME80G14G 6
 OL,9,B---------------------------------------
-OL,10, 4. Udinese     - Atalanta   FMG24G33E43
+OL,10, 4. Udinese     - Atalanta   FMG24G32E44
 OL,11, 5. Parma       - Napoli     FMG 7G15E78
-OL,12, 6. Bologna     - Juventus   FMG14G28E58
+OL,12, 6. Bologna     - Juventus   FMG13G29E57
 OL,13,B---------------------------------------
-OL,14, 7. Real Madrid - Getafe     FME89G 8G 2
-OL,15, 8. Racin.Sant. - Athletic     G21G35E44
-OL,16, 9. Malaga      - Elche        E49G21G30
+OL,14, 7. Real Madrid - Getafe     FME89G 8G 3
+OL,15, 8. Racin.Sant. - Athletic     G20G36E44
+OL,16, 9. Malaga      - Elche        E49G22G29
 OL,17,B---------------------------------------
-OL,18,10. Celta       - Deportivo    G37E41G23
-OL,19,11. Le Mans     - Lyon         G 5G16E79
+OL,18,10. Celta       - Deportivo    G36E41G23
+OL,19,11. Le Mans     - Lyon         G 5G17E78
 OL,20,12. Lille       - Strasbourg   E70G18G13
-OL,21,13. Paris FC    - Le Havre     E73G22G 5
+OL,21,13. Paris FC    - Le Havre     E72G22G 6
 OL,22,BPelaaminen p{{ttyy su 03.01. klo 15.58
 OL,23,BPelinumero 2. Rivihinta 0,10 E
 OL,26,@lDP`OkDO^Ok
@@ -62,7 +62,7 @@ CT,8,T
 OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 3/13
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 17.45, vaihto 1083 E
+OL,4,FPelijakauma 23.55, vaihto 1217 E
 OL,5,B                                1  X  2
 OL,6,14. Lens        - PSG          G14G15E71
 OL,7,K
@@ -146,27 +146,27 @@ CT,8,T
 OL,1,D]G      Futisvakio 7 KRS 53      G 6/13
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 17.45, vaihto 46392 E
+OL,4,FPelijakauma 21.28, vaihto 70581 E
 OL,5,B                                1  X  2
-OL,6, 1. Fulham      - Arsenal    FMG 9G19E72
-OL,7, 2. Aston Villa - Liverpool  FME36G31G33
-OL,8, 3. Ipswich T   - Chelsea    FMG12G20E68
+OL,6, 1. Fulham      - Arsenal    FMG10G19E71
+OL,7, 2. Aston Villa - Liverpool  FME36G30G33
+OL,8, 3. Ipswich T   - Chelsea    FMG13G20E66
 OL,9,B---------------------------------------
-OL,10, 4. Mancheste.U - Sunderland FME64G22G15
+OL,10, 4. Mancheste.U - Sunderland FME64G22G14
 OL,11, 5. Coventry C  - Brentford  FMG19G27E54
-OL,12, 6. Crystal P   - BournemouthFMG35G30E36
+OL,12, 6. Crystal P   - BournemouthFMG33G29E37
 OL,13,B---------------------------------------
-OL,14, 7. Newcastle U - Nottingham FME57G26G17
+OL,14, 7. Newcastle U - Nottingham FME56G26G18
 OL,15, 8. Dundee U    - Celtic       G14G20E66
 OL,16, 9. Rangers     - Dundee       E87G 9G 4
 OL,17,B---------------------------------------
-OL,18,10. St Johnston - Hearts       G14G23E63
-OL,19,11. Hibernian   - St Mirren    E47G31G23
-OL,20,12. Aberdeen    - Motherwell   E44G30G26
+OL,18,10. St Johnston - Hearts       G15G23E62
+OL,19,11. Hibernian   - St Mirren    E49G30G22
+OL,20,12. Aberdeen    - Motherwell   E43G30G27
 OL,21,K
-OL,22,BPelaaminen p{{ttyy ke 30.12. klo 21.28
-OL,23,BPelinumero 7. Rivihinta 0,10 E
-OL,26,@ldPaOkDO^Ok
+OL,22,K
+OL,23,C            KOHDE SULJETTU
+OL,26,@ldPaOk
 PN,47907
 SC,0007
 PS,8140
@@ -174,23 +174,23 @@ CT,8,T
 OL,1,D]G      L{tk{vakio 8 KRS 53      G 7/13
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 3015 E
+OL,4,FPelijakauma 23.45, vaihto 3691 E
 OL,5,B                                1  X  2
-OL,6, 1. Suomi U20   - Slovaki.U20FME81G11G 8
-OL,7, 2. Latvia U20  - Sveitsi U20FMG10G14E76
-OL,8, 3. Tshekki U20 - Kanada U20 FMG14G22E63
+OL,6, 1. Suomi U20   - Slovaki.U20FME80G12G 9
+OL,7, 2. Latvia U20  - Sveitsi U20FMG11G15E74
+OL,8, 3. Tshekki U20 - Kanada U20 FMG14G23E63
 OL,9,B---------------------------------------
-OL,10, 4. USA U20     - Ruotsi U20 FME46G25G29
-OL,11, 5. Tampa Bay   - Montreal   FME59G22G18
-OL,12, 6. Detroit     - Carolina   FMG20G14E66
+OL,10, 4. USA U20     - Ruotsi U20 FME48G24G28
+OL,11, 5. Tampa Bay   - Montreal   FME55G24G21
+OL,12, 6. Detroit     - Carolina   FMG19G14E67
 OL,13,B---------------------------------------
-OL,14, 7. Ottawa      - Pittsburgh FME73G14G13
-OL,15, 8. Columbus    - Washington   G23G29E49
-OL,16, 9. Vegas       - St.Louis     E59G20G20
+OL,14, 7. Ottawa      - Pittsburgh FME73G15G12
+OL,15, 8. Columbus    - Washington   G23G29E48
+OL,16, 9. Vegas       - St.Louis     E60G19G20
 OL,17,B---------------------------------------
-OL,18,10. Utah        - Colorado     G18G15E67
-OL,19,11. Calgary     - Winnipeg     G33G23E44
-OL,20,12. Dallas      - NY Rangers   E46G22G32
+OL,18,10. Utah        - Colorado     G20G16E64
+OL,19,11. Calgary     - Winnipeg     G34G23E42
+OL,20,12. Dallas      - NY Rangers   E47G23G29
 OL,21,K
 OL,22,BPelaaminen p{{ttyy to 31.12. klo 19.58
 OL,23,BPelinumero 8. Rivihinta 0,10 E
@@ -202,22 +202,22 @@ CT,8,T
 OL,1,D]G      Futisvakio 9 KRS 53      G 8/13
 OL,2,K
 OL,3,CBonusrahaa - 15 000 e lis{t{{n t{ysosum
-OL,4,FPelijakauma 17.45, vaihto 1625 E
+OL,4,FPelijakauma 23.45, vaihto 1952 E
 OL,5,B                                1  X  2
-OL,6, 1. Leeds U     - Everton    FME66G23G11
-OL,7, 2. Middlesbrou - Preston    FME75G15G11
-OL,8, 3. West Bromwi - Stoke      FME34G32G34
+OL,6, 1. Leeds U     - Everton    FME65G24G11
+OL,7, 2. Middlesbrou - Preston    FME76G14G10
+OL,8, 3. West Bromwi - Stoke      FME34G33G33
 OL,9,B---------------------------------------
-OL,10, 4. Birmingham  - Portsmouth FME74G19G 7
+OL,10, 4. Birmingham  - Portsmouth FME73G19G 8
 OL,11, 5. Southampton - Cardiff C  FME54G27G19
 OL,12, 6. Swansea     - Charlton   FME76G18G 6
 OL,13,B---------------------------------------
-OL,14, 7. Bristol C   - West Ham   FMG 8G24E68
-OL,15, 8. Watford     - QPR          G31G34E36
-OL,16, 9. Wrexham     - Bolton       E52G28G20
+OL,14, 7. Bristol C   - West Ham   FMG 8G23E69
+OL,15, 8. Watford     - QPR          G29G35E36
+OL,16, 9. Wrexham     - Bolton       E54G27G19
 OL,17,B---------------------------------------
-OL,18,10. Norwich C   - Lincoln C    E82G10G 8
-OL,19,11. Derby       - Blackburn    E42G32G26
+OL,18,10. Norwich C   - Lincoln C    E80G11G 9
+OL,19,11. Derby       - Blackburn    E41G33G26
 OL,20,12. Burnley     - Sheffield U  G25G33E43
 OL,21,K
 OL,22,BPelaaminen p{{ttyy pe 01.01. klo 16.58
@@ -286,19 +286,19 @@ CT,8,T
 OL,1,D]G   Valioliiga-Vakio 10 KRS 53  G11/13
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.45, vaihto 587 E
+OL,4,FPelijakauma 23.55, vaihto 706 E
 OL,5,B                                1  X  2
-OL,6, 1. Leeds U     - Everton    FME56G31G13
-OL,7, 2. Brighton    - Mancheste.UFME43G34G22
-OL,8, 3. Arsenal     - Ipswich T  FME88G 8G 4
+OL,6, 1. Leeds U     - Everton    FME57G30G13
+OL,7, 2. Brighton    - Mancheste.UFME44G34G22
+OL,8, 3. Arsenal     - Ipswich T  FME89G 7G 4
 OL,9,B---------------------------------------
-OL,10, 4. Liverpool   - Coventry C FME90G 5G 4
-OL,11, 5. Brentford   - Crystal P  FME60G21G19
-OL,12, 6. Sunderland  - Hull       FMG32E36G33
+OL,10, 4. Liverpool   - Coventry C FME90G 6G 4
+OL,11, 5. Brentford   - Crystal P  FME59G22G19
+OL,12, 6. Sunderland  - Hull       FMG33E35G32
 OL,13,B---------------------------------------
 OL,14, 7. Nottingham  - Fulham       E62G28G10
 OL,15, 8. Bournemouth - Aston Villa  G20G31E49
-OL,16, 9. Chelsea     - Newcastle U  E65G23G11
+OL,16, 9. Chelsea     - Newcastle U  E66G23G11
 OL,17,B---------------------------------------
 OL,18,10. Mancheste.C - Tottenham    E80G13G 7
 OL,19,K
@@ -314,23 +314,23 @@ CT,8,T
 OL,1,D]G      NFL-Vakio 12 KRS 53      G12/13
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.55, vaihto 623 E
+OL,4,FPelijakauma 23.55, vaihto 675 E
 OL,5,B                                1  X  2
-OL,6, 1. CIN Bengals - BAL Ravens FME76G 9G14
-OL,7, 2. JAX Jaguars - WSH CommandFME79G 4G17
+OL,6, 1. CIN Bengals - BAL Ravens FME78G 9G14
+OL,7, 2. JAX Jaguars - WSH CommandFME80G 4G16
 OL,8, 3. LA Chargers - KC Chiefs  FMG14G 3E83
 OL,9,B---------------------------------------
-OL,10, 4. TEN Titans  - PIT SteelerFMG39G 7E54
+OL,10, 4. TEN Titans  - PIT SteelerFMG39G 7E53
 OL,11, 5. NY Jets     - MIN VikingsFMG23G 8E69
-OL,12, 6. CAR Panther - SEA SeahawkFMG27G 7E66
+OL,12, 6. CAR Panther - SEA SeahawkFMG27G 8E65
 OL,13,B---------------------------------------
-OL,14, 7. DAL Cowboys - NY Giants  FME49G10G42
-OL,15, 8. MIA Dolphin - BUF Bills    G 9G 5E87
-OL,16, 9. CLE Browns  - IND Colts    E78G 5G17
+OL,14, 7. DAL Cowboys - NY Giants  FME48G10G42
+OL,15, 8. MIA Dolphin - BUF Bills    G 8G 4E87
+OL,16, 9. CLE Browns  - IND Colts    E79G 5G16
 OL,17,B---------------------------------------
-OL,18,10. TB Buccanee - LA Rams      G32G 5E63
-OL,19,11. ATL Falcons - NO Saints    G39G12E50
-OL,20,12. ARI Cardina - LV Raiders   G18G 6E76
+OL,18,10. TB Buccanee - LA Rams      G32G 6E62
+OL,19,11. ATL Falcons - NO Saints    G39G11E49
+OL,20,12. ARI Cardina - LV Raiders   G18G 6E77
 OL,21,13. SF 49ers    - PHI Eagles   E90G 5G 5
 OL,22,BPelaaminen p{{ttyy pe 01.01. klo 03.13
 OL,23,BPelinumero 12. Rivihinta 0,10 E
@@ -342,12 +342,12 @@ CT,8,T
 OL,1,D]G      NFL-Vakio 12 KRS 53      G13/13
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 17.55, vaihto 623 E
+OL,4,FPelijakauma 23.55, vaihto 675 E
 OL,5,B                                1  X  2
-OL,6,14. CHI Bears   - DET Lions    E48G14G38
-OL,7,15. NE Patriots - DEN Broncos  G18G 6E76
+OL,6,14. CHI Bears   - DET Lions    E49G14G37
+OL,7,15. NE Patriots - DEN Broncos  G19G 7E75
 OL,8,B---------------------------------------
-OL,9,16. GB Packers  - HOU Texans   E67G 6G27
+OL,9,16. GB Packers  - HOU Texans   E68G 5G27
 OL,10,K
 OL,11,K
 OL,12,K

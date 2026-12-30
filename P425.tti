@@ -32,8 +32,8 @@ PS,8140
 CT,8,T
 OL,1,D]G         TAMPERE-PIRKKALA      G 2/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G00:20 Helsinki   AY269
-OL,4,F]D00:55 Riika      BT357
+OL,3,D]G00:20 Helsinki   AY269  Arvioit 00:40
+OL,4,F]D00:55 Riika      BT357  Arvioit 00:36
 OL,5,F]D11:55 Oulu       AY644
 OL,6,D]G14:50 Riika      BT355
 OL,7,D]G
@@ -59,10 +59,10 @@ PS,8140
 CT,8,T
 OL,1,D]G         TURKU                 G 3/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D17:35 Gdansk     W61752 L{hteny 17:26
-OL,4,D]G06:00 Helsinki   AY230
-OL,5,D]G08:40 Gdansk     W61752
-OL,6,F]D11:55 Helsinki   AY654
+OL,3,F]D06:00 Helsinki   AY230
+OL,4,D]G08:40 Gdansk     W61752
+OL,5,D]G11:55 Helsinki   AY654
+OL,6,F]D
 OL,7,F]D
 OL,8,D]G
 OL,9,D]G
@@ -113,13 +113,13 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 5/6
 OL,2,D]G       L{htev{t/Departures
-OL,3,F]D17:45 Helsinki   AY444  Viimein 17:55
-OL,4,D]G22:15 Helsinki   AY456
-OL,5,D]G05:35 Helsinki   AY450
-OL,6,F]D08:55 Helsinki   AY434
-OL,7,F]D10:55 Tampere    AY644
-OL,8,D]G14:20 Helsinki   AY438
-OL,9,D]G17:45 Helsinki   AY444
+OL,3,F]D05:35 Helsinki   AY450
+OL,4,D]G08:55 Helsinki   AY434
+OL,5,D]G10:55 Tampere    AY644
+OL,6,F]D14:20 Helsinki   AY438
+OL,7,F]D17:45 Helsinki   AY444
+OL,8,D]G22:15 Helsinki   AY456
+OL,9,D]G
 OL,10,F]D
 OL,11,F]D
 OL,12,D]G
@@ -140,13 +140,13 @@ PS,8140
 CT,8,T
 OL,1,D]G         OULU                  G 6/6
 OL,2,F]D        Saapuvat/Arrivals
-OL,3,D]G17:05 Helsinki   AY443  LaskeutE17:20
-OL,4,F]D21:35 Helsinki   AY455
-OL,5,F]D01:05 Helsinki   AY449
-OL,6,D]G08:15 Helsinki   AY433
-OL,7,D]G10:30 Helsinki   AY435
-OL,8,F]D13:40 Helsinki   AY437
-OL,9,F]D17:05 Helsinki   AY443
+OL,3,D]G01:05 Helsinki   AY449
+OL,4,F]D08:15 Helsinki   AY433
+OL,5,F]D10:30 Helsinki   AY435
+OL,6,D]G13:40 Helsinki   AY437
+OL,7,D]G17:05 Helsinki   AY443
+OL,8,F]D21:35 Helsinki   AY455
+OL,9,F]D
 OL,10,D]G
 OL,11,D]G
 OL,12,F]D

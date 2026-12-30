@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B17.50 Kuinka nainen sai housut
-OL,3,G       18.00 Yle Uutiset 18.00
-OL,4,G       18.21 Yle Uutiset Uutis-Suomi
-OL,5,G       18.30 Peltsin toinen luonto
-OL,6,G TV2  B17.00 Pikku Kakkonen
-OL,7,G       18.00 Stanley Tucci Italiassa
-OL,8,G       18.45 Reinikainen (S)
-OL,9,G       19.13 Reinikainen (S)
-OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
-OL,11,G Fem   18.00 Sata p{iv{{ kotona (7)
-OL,12,G       18.07 Aikamatka: Noitajahti (12)
-OL,13,G       18.38 Pakko huutaa
-OL,14,G MTV3 B17.05 Stadi vs. Lande
-OL,15,G       18.00 Kauniit ja rohkeat
-OL,16,G 4    B17.50 Suomen huutokauppakeisari
-OL,17,G       18.50 Tulossa: Pient{ pintaremon
-OL,18,G SUB  B16.35 Harjunp{{
-OL,19,G       18.00 Big Brother Suomi
-OL,20,G Jim  B17.30 Poliisit 2017 (7)
-OL,21,G       18.00 Ennakkostudio
-OL,22,G Ava  B17.05 Elokuva: T{htien loisteess
-OL,23,G       19.00 Unelma-asunto auringon alt
+OL,2,G TV1  B22.57 Blue Lights - Belfastin po
+OL,3,G       07.00 Historia: Euroopan suuret
+OL,4,G       08.00 Yle Uutiset 8.00
+OL,5,G       08.05 Avara luonto: El{inten per
+OL,6,G TV2  B23.00 Toive-elokuva: Rosso (12)
+OL,7,G       06.20 Meid{n maamme - V}rt land
+OL,8,G       06.50 Pikku Kakkonen
+OL,9,G       06.51 Nimip{iv{onnittelu: 31.12.
+OL,10,G TeemaB23.00 Toive-elokuva: Rare Export
+OL,11,G Fem   08.00 Kysy l{{k{rilt{ terveydest
+OL,12,G       08.44 Tareq Taylorin ruokamatka
+OL,13,G       09.13 Pakkotango
+OL,14,G MTV3 B23.30 Pit{{k| olla huolissaan?
+OL,15,G       00.25 Bachelor Suomi
+OL,16,G 4    B23.30 Starsky & Hutch (12)
+OL,17,G       01.35 Poliisit 2022 (7)
+OL,18,G SUB  B23.10 Elokuva: Wallander: Salais
+OL,19,G       00.50 Liikennepoliisit UK
+OL,20,G Jim  B23.25 Burgerimiehet kes{lomalla
+OL,21,G       00.25 Ketonen & Myllyrinne
+OL,22,G Ava  B23.40 Big Brother Suomi
+OL,23,G       00.35 Murha paratiisissa
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

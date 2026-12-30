@@ -5,18 +5,18 @@ PS,8140
 CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 1/4
 OL,2,K
-OL,3,GKipin{        17 12  5 1585-1499 24
-OL,4,GKTP-Basket    17 12  5 1562-1459 24
-OL,5,GSeagulls      17 10  7 1427-1401 20
-OL,6,GVilpas        16  9  7 1403-1314 18
-OL,7,GKataja        17  9  8 1421-1348 18
-OL,8,GKorihait      16  9  7 1414-1420 18
-OL,9,FKauhajoki     17  8  9 1431-1363 16
-OL,10,FHonka         17  8  9 1626-1714 16
-OL,11,FLahti         17  7 10 1385-1437 14
-OL,12,FPyrint|       17  7 10 1386-1428 14
-OL,13,GKouvot        17  7 10 1482-1506 14
-OL,14,GBisons        17  3 14 1295-1528  6
+OL,3,GKTP-Basket    18 13  5 1662-1542 26
+OL,4,GKipin{        18 12  6 1671-1603 24
+OL,5,GSeagulls      18 11  7 1503-1467 22
+OL,6,GVilpas        17 10  7 1491-1396 20
+OL,7,GKorihait      17 10  7 1518-1506 20
+OL,8,GHonka         18  9  9 1712-1786 18
+OL,9,FKataja        18  9  9 1504-1448 18
+OL,10,FKauhajoki     18  8 10 1513-1451 16
+OL,11,FPyrint|       18  8 10 1479-1514 16
+OL,12,FKouvot        18  7 11 1568-1599 14
+OL,13,GLahti         18  7 11 1451-1513 14
+OL,14,GBisons        18  3 15 1367-1614  6
 OL,15,K
 OL,16,FRunkosarjassa pelataan 34 kierrosta
 OL,17,K
@@ -33,12 +33,12 @@ CT,8,T
 OL,1,B]DKORIPALLO ]GMIESTEN KORISLIIGA G 2/4
 OL,2,K
 OL,3,Bke 30.12.
-OL,4,GLahti        - Seagulls     Fklo 18.30
-OL,5,GKauhajoki    - Vilpas       Fklo 18.30
-OL,6,GKorihait     - Kipin{       Fklo 18.30
-OL,7,GKTP-Basket   - Kataja       Fklo 18.30
-OL,8,GPyrint|      - Kouvot       Fklo 18.30
-OL,9,GBisons       - Honka        Fklo 18.30
+OL,4,GLahti        - Seagulls     B66-76
+OL,5,GKauhajoki    - Vilpas       B82-88
+OL,6,GKorihait     - Kipin{       B104-86
+OL,7,GKTP-Basket   - Kataja       B100-83
+OL,8,GPyrint|      - Kouvot       B93-86
+OL,9,GBisons       - Honka        B72-86
 OL,10,K
 OL,11,Bla 2.1.2027
 OL,12,GKipin{       - KTP-Basket   Fklo 15.00

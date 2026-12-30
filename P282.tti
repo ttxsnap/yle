@@ -59,20 +59,20 @@ PS,8140
 CT,8,T
 OL,1,C]DSHL (52 OTTELUA)      D]G      G 3/4
 OL,2,K
-OL,3,FF{rjestad   26 17  4  2  3  96- 47  61
-OL,4,FSkellefte}  26 15  2  2  7  92- 69  51
+OL,3,FF{rjestad   27 18  4  2  3  99- 47  64
+OL,4,FSkellefte}  27 16  2  2  7  96- 70  54
 OL,5,FFr|lunda    27 14  2  3  8  82- 59  49
-OL,6,F\rebro      26 13  2  3  8  66- 71  46
-OL,7,FBryn{s      26 13  2  1 10  84- 60  44
-OL,8,FMalm|       26  9  5  4  8  69- 58  41
-OL,9,BLule}       26 11  1  5  9  69- 68  40
+OL,6,F\rebro      27 13  2  3  9  67- 75  46
+OL,7,FBryn{s      27 13  2  2 10  86- 63  45
+OL,8,FMalm|       27 10  5  4  8  75- 60  44
+OL,9,BLule}       27 12  1  5  9  71- 68  43
 OL,10,BR|gle       27 10  3  2 12  71- 74  38
-OL,11,BDjurg}rden  26  9  3  3 11  57- 71  36
-OL,12,BV{xj|       26  9  3  1 13  63- 72  34
-OL,13,GTimr}       26  8  3  2 13  63- 74  32
-OL,14,GBj|rkl|ven  26  7  4  1 14  56- 81  30
-OL,15,BLink|ping   26  6  1  4 15  55- 90  24
-OL,16,BHV 71       26  4  3  5 14  57- 86  23
+OL,11,BDjurg}rden  27  9  4  3 11  60- 73  38
+OL,12,BV{xj|       27  9  3  1 14  65- 78  34
+OL,13,GTimr}       27  8  3  2 14  63- 76  32
+OL,14,GBj|rkl|ven  27  7  4  1 15  57- 85  30
+OL,15,BHV 71       27  5  3  5 14  61- 87  26
+OL,16,BLink|ping   27  6  1  4 16  55- 93  24
 OL,17,K
 OL,18,K
 OL,19,K
@@ -86,23 +86,23 @@ PS,8140
 CT,8,T
 OL,1,C]DSHL-J[[KIEKKO         D]G      G 4/4
 OL,2,K
-OL,3,B30.12.
-OL,4, Bryn{s        - Djurg}rden    F20.00
-OL,5, F{rjestad     - Link|ping     F20.00
-OL,6, HV 71         - \rebro        F20.00
-OL,7, Bj|rkl|ven    - Skellefte}    F20.00
-OL,8, Lule}         - Timr}         F20.00
-OL,9, Malm|         - V{xj|         F20.00
-OL,10,K
-OL,11,B02.01.
-OL,12, Djurg}rden    - Malm|         F16.15
-OL,13, F{rjestad     - Timr}         F16.15
-OL,14, Lule}         - Bj|rkl|ven    F16.15
-OL,15, Link|ping     - Fr|lunda      F19.00
-OL,16, R|gle         - Bryn{s        F19.00
-OL,17, Skellefte}    - \rebro        F19.00
-OL,18, V{xj|         - HV 71         F19.00
-OL,19,K
+OL,3,B02.01.
+OL,4, Djurg}rden    - Malm|         F16.15
+OL,5, F{rjestad     - Timr}         F16.15
+OL,6, Lule}         - Bj|rkl|ven    F16.15
+OL,7, Link|ping     - Fr|lunda      F19.00
+OL,8, R|gle         - Bryn{s        F19.00
+OL,9, Skellefte}    - \rebro        F19.00
+OL,10, V{xj|         - HV 71         F19.00
+OL,11,K
+OL,12,B05.01.
+OL,13, Bryn{s        - Link|ping     F20.00
+OL,14, Djurg}rden    - V{xj|         F20.00
+OL,15, F{rjestad     - Skellefte}    F20.00
+OL,16, Fr|lunda      - HV 71         F20.00
+OL,17, Bj|rkl|ven    - \rebro        F20.00
+OL,18, Malm|         - Timr}         F20.00
+OL,19, R|gle         - Lule}         F20.00
 OL,20,K
 OL,21,K
 OL,22,K

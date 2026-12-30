@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,46200
-SC,0000
+PN,46201
+SC,0001
 PS,8140
-OL,1,D]GJOKIMAA (03)         TILANNE 17:55:11
+CT,8,T
+OL,1,D]G          JOKIMAA 30.12.       G 1/2
+OL,2,B]D      TOTO75-PELIN TULOKSET
+OL,3,K
+OL,4,   BL[HT\ NO NIMI              POISSA
+OL,5, L3/T75-1  4 Hall of Hearts    -
+OL,6,K
+OL,7, L4/T75-2  8 Aamut{hti         10
+OL,8,K
+OL,9, L5/T75-3  2 Piece Of Anemone  -
+OL,10,K
+OL,11, L6/T75-4  8 Smoked Gekko      2,4
+OL,12,K
+OL,13, L7/T75-5 11 Seaside Vice      5
+OL,14,K
+OL,15, L8/T75-6  1 Fly By Me         8
+OL,16,K
+OL,17, L9/T75-7  6 Paavolan Hurmos   4,5
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,BVOITTO-OSUUS
+OL,22, 6 oikein 113,54 e
+OL,23, 5 oikein   5,95 e
+PN,46202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G          JOKIMAA 30.12.       G 2/2
 OL,2,B]D  TOTO75-PELIN PROSENTTIJAKAUMA
 OL,3,    B75-1B75-2B75-3B75-4B75-5B75-6B75-7
-OL,4, B1   G18  F68   G3  G33  F29  G25  F46
-OL,5, B2    G1   G1  G22   A0  G13   G1   G2
-OL,6, B3    G5   G1  F45   G2   G0   G2   G8
-OL,7, B4   G26   G1  G15   A0  G19   G3   A0
-OL,8, B5   F35   G8   G1  F37   A0   G2   A0
-OL,9, B6   G11  G14   G8   G2   G6   G4  G31
-OL,10, B7    G3   G1   G6   G1   G4  F45  G12
-OL,11, B8    G1   G6   G1  G24   G1   A0
+OL,4, B1   G18  F65   G3  G31  F27  G25  F46
+OL,5, B2    G1   G1  G20   A0  G14   G1   G2
+OL,6, B3    G5   G2  F47   G2   G0   G2   G7
+OL,7, B4   G25   G1  G16   A0  G20   G3   A0
+OL,8, B5   F35   G8   G1  F38   A0   G2   A0
+OL,9, B6   G12  G15   G8   G2   G7   G5  G32
+OL,10, B7    G3   G1   G5   G1   G5  F46  G12
+OL,11, B8    G1   G8   G1  G26   G1   A0
 OL,12,K
-OL,13, B9         G0        G0  G11  G18
+OL,13, B9         G0        G0  G12  G17
 OL,14,B10         A0             G1
 OL,15,B11                        G1
-OL,16,B12                       G15
+OL,16,B12                       G13
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,FPeli sulkeutuu ke 30.12. n. klo 19.00
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    49 778,25 e  F]D    32 355,85 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,D]G    82 733,99 e  F]D    53 777,09 e

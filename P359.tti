@@ -1,75 +1,19 @@
 DE,Yle TV1 HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/3
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
 OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 16.00 Makari - Sisilian
-OL,5,BmurhamysteeritA(12)
-OL,6,GKausi 4, 8/8. El{m{npolkuja 2/2.
-OL,7,GLopullinen totuus on yht{ helppo l|yt{{
-OL,8,Gkuin neulaa hein{suovasta. Kotona on
-OL,9,Gkire{{, Saverio on kahden tulen
-OL,10,Gv{liss{, ja sitten viel{ Arianna
-OL,11,Gkatoaa. Kuinka heid{n oikein k{y?
-OL,12,A---------------------------------------
-OL,13,BKlo 17.00 SuperstarA(7)ET
-OL,14,GLinda haluaa olla parempi {iti teini-
-OL,15,Gik{iselle tytt{relleen ja keinoja
-OL,16,Gkaihtamatta yritt{{ auttaa t{t{
-OL,17,Gtoteuttamaan suurimman unelmansa.
-OL,18,GP{{osissa Seidi Haarla ja Miro Lopperi.
-OL,19,GOhjaaja Jan Forsstr|m.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,26,@lDFLqp
-PN,35902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/3
-OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.15 Simo k{vi t{{ll{B(S)
-OL,5,GSimo Salminen vierailee maauimalassa ja
-OL,6,Ghauskuuttaa lapsia. Lyhytelokuva on
-OL,7,Gkoostettu viime aikoina l|ytyneest{,
-OL,8,G1990-luvun lopulla kuvatusta
-OL,9,Gmateriaalista. N: Simo Salminen O: PV
-OL,10,GLehtinen (Suomi 2026)
-OL,11,A---------------------------------------
-OL,12,BKlo 17.18 Musiikkia kuvinaET
-OL,13,GJean Sibeliuksella oli matkoillaan
-OL,14,Gmukana pala Ainolan mets{{.
-OL,15,GTulitikkurasiassa tuoksuivat sammal ja
-OL,16,Ghavunneulaset. Ne inspiroivat
-OL,17,GSibeliusta s{velt{m{{n. Ainolan
-OL,18,Gpuutarha kukkii, mets{ humisee ja
-OL,19,Glumihiutaleet leijailevat. Matleena
-OL,20,GNyman soittaa Ainolan flyygelill{
-OL,21,GSibeliuksen rakastetun pianokappaleen
-OL,22,GKuusi. Ohjaus Joonas Josefsson. (U)
-OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-PN,35903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/3
-OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
-OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.25 Makuja ja mietteit{
-OL,5,G3/4. Miten voisi v{ltt{{ uuteen vuoteen
-OL,6,Gliittyv{t lupausten paineet? Malin ja
-OL,7,GTara leipovat onnenkeksej{ ja siivoavat
-OL,8,Gm|kin. Tuotanto: Character House, 2022.
-OL,9,G(U)
-OL,10,A---------------------------------------
-OL,11,BKlo 17.50 Norjaa ristiin rastiin
-OL,12,GLohikalastusta Lemmijoella.
+OL,4,BKlo 17.55 Yle Nyheter TV-nytt 17.55
+OL,5,GViimeisimm{t uutiset, uutisanalyysit ja
+OL,6,Greportaasit ruotsinkieliselt{
+OL,7,Grannikkoseudulta, muualta Suomesta ja
+OL,8,Gmaailmalta.
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -81,3 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
