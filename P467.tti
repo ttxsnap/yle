@@ -1,105 +1,5 @@
 DE,Yle TV1 HD
 PN,46701
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]GJOKIMAA (03)         TILANNE 17:52:35
-OL,2,D]
-OL,3,K
-OL,4,K
-OL,5,K
-OL,6,D]MG         KOKONAISVAIHTO
-OL,8,D]MG          204 202,41 e
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46702
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]MGJOKIMAA 30.12.        L[HT\  9 L
-OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
-OL,4,D]G                  KERROIN    KERROIN
-OL,5,   BM1 D- -  G 6        2,99       1,04
-OL,7,   BM2 D- -  G 1                   1,02
-OL,9,   BM3 D- -  G 7                   1,06
-OL,11,BMKAKSARI    G1-6                  1,81
-OL,13,BML[HT\VAIHTO                 G7 913,48
-OL,15,B TROIKKA    G6-1-7                8,33
-OL,16,B TROIKKAVAIHTO               G4 468,30
-OL,17,B DUO        G1-6                 12,05
-OL,18,B DUOVAIHTO                   G3 932,17
-OL,19,B TOTO4                     G1 165,35 e
-OL,20,B TAKAISINMAKSUG4,5
-OL,21,B Km-aika: G26,5a
-OL,22,K
-OL,23,K
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46703
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]GJOKIMAA (03)         TILANNE 17:51:05
-OL,2,D]
-OL,3,K
-OL,4,K
-OL,5,K
-OL,6,D]MG         KOKONAISVAIHTO
-OL,8,D]MG          204 202,41 e
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46704
-SC,0000
-PS,8140
-CT,8,T
-OL,1,D]MGJOKIMAA (03)            L[HT\  9
-OL,3,D]G TULOJ[RJESTYS   VOITTAJA       SIJA
-OL,4,D]G                  KERROIN    KERROIN
-OL,5,   BM1 D- -  G 6        2,99       1,04
-OL,7,   BM2 D- -  G 1                   1,02
-OL,9,   BM3 D- -  G 7                   1,06
-OL,11,BMKAKSARI    G1-6                  1,81
-OL,13,BML[HT\VAIHTO                 G7 913,48
-OL,15,B TROIKKA    G6-1-7                8,33
-OL,16,B TROIKKAVAIHTO               G4 468,30
-OL,17,B DUO        G1-6                 12,05
-OL,18,B DUOVAIHTO                   G3 932,17
-OL,19,B TOTO4                     G1 165,35 e
-OL,20,B TAKAISINMAKSUG4,5
-OL,21,B Km-aika: G26,5a
-OL,22,K
-OL,23,K
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,46705
 SC,0001
 PS,8140
 CT,8,T
@@ -119,7 +19,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46706
+PN,46702
 SC,0002
 PS,8140
 CT,8,T
@@ -139,7 +39,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46707
+PN,46703
 SC,0003
 PS,8140
 CT,8,T
@@ -159,7 +59,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46708
+PN,46704
 SC,0004
 PS,8140
 CT,8,T
@@ -178,7 +78,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46709
+PN,46705
 SC,0005
 PS,8140
 CT,8,T
@@ -198,7 +98,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46710
+PN,46706
 SC,0006
 PS,8140
 CT,8,T
@@ -217,7 +117,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46711
+PN,46707
 SC,0007
 PS,8140
 CT,8,T
@@ -234,7 +134,7 @@ OL,17,BMTROIKKAVAIHTO              G13 764,78
 OL,19,BMTAKAISINMAKSUG5
 OL,21,BMKm-aika: G16,9a
 OL,23,K
-PN,46712
+PN,46708
 SC,0008
 PS,8140
 CT,8,T
@@ -253,7 +153,7 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,46713
+PN,46709
 SC,0009
 PS,8140
 CT,8,T

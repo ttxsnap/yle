@@ -5,105 +5,105 @@ PS,8140
 CT,8,T
 OL,1,D]G         HELSINKI-VANTAA       G 1/4
 OL,2,D]G       L{htev{t/Departures        C
-OL,3,F]D16:50 New York  AY015  L{ht 17:54 200
-OL,4,D]G16:55 Varsova M FR8908 Arvi 18:50 400
-OL,5,D]G17:25 Bangkok   AY143  L{ht 17:48 200
-OL,6,F]D17:35 Pariisi C AF1071 L{ht 17:31 300
-OL,7,F]D17:35 Praha     AY1223 L{ht 17:39 200
-OL,8,D]G17:35 Frankfurt VL851  L{ht 17:36 400
-OL,9,D]G17:35 Soul      AY041  L{ht 17:55 200
-OL,10,F]D17:45 Berliini  AY1435 Sulj 17:55 200
-OL,11,F]D17:50 Varsova C AY1145 Sulj       200
-OL,12,D]G17:55 K||penham AY961  Sulj       200
-OL,13,D]G18:00 Tokio     AY061  Arvi 20:15 200
-OL,14,F]D18:00 Delhi     AY121  Sulj       200
-OL,15,F]D18:20 Kemi      AY519  Sulj       200
-OL,16,D]G18:20 Amsterdam KL1254 Viim       300
-OL,17,D]G18:30 Vaasa     AY317  Port       200
-OL,18,F]D18:50 Istanbul  PC1314 L{hd       400
-OL,19,F]D18:55 Kittil{   AY589             200
-OL,20,D]G18:55 Rovaniemi D82522            400
-OL,21,D]G19:05 Istanbul  TK1764            100
-OL,22,F]D19:15 Vilna     AY1107            200
-OL,23,F]D19:30 Oslo      AY917             200
+OL,3,F]D18:55 Kittil{   AY589  Peru       200
+OL,4,D]G23:35 Rovaniemi AY539  L{ht 23:37 200
+OL,5,D]G23:50 Tukholma  AY825  L{ht 23:39 200
+OL,6,F]D23:50 Kuopio    AY375  L{ht 23:43 200
+OL,7,F]D23:50 Tampere   AY269  Sulj       200
+OL,8,D]G23:50 Turku     AY229  L{ht 23:45 200
+OL,9,D]G23:55 Oulu      AY449  L{ht 23:47 200
+OL,10,F]D23:55 Tallinna  AY1035 Viim 00:10 200
+OL,11,F]D00:05 Singapore AY131  Viim       200
+OL,12,D]G00:15 Bangkok   AY145  Port       200
+OL,13,D]G00:20 Tartto    AY1045 Port       200
+OL,14,F]D00:50 Hong Kong AY099             200
+OL,15,F]D05:30 Riika     BT326             400
+OL,16,D]G06:25 Malaga    AY1671            200
+OL,17,D]G06:40 Amsterdam KL1248            300
+OL,18,F]D06:45 Ivalo     AY601             200
+OL,19,F]D06:45 Kittil{   AY571             200
+OL,20,D]G06:55 G|teborg  AY861             200
+OL,21,D]G07:00 Tukholma  AY801             200
+OL,22,F]D07:00 Berliini  AY1431            200
+OL,23,F]D07:00 Maarianha AY211             200
 PN,42602
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         HELSINKI-VANTAA       G 2/4
 OL,2,D]G       L{htev{t/Departures        C
-OL,3,F]D19:35 Lontoo He AY1339            200
-OL,4,D]G19:35 Beijing D CZ8172            300
-OL,5,D]G19:40 G|teborg  AY867             200
-OL,6,F]D19:40 Rovaniemi AY537             200
-OL,7,F]D20:10 Tallinna  AY1027            200
-OL,8,D]G20:25 Oulu      AY455             200
-OL,9,D]G20:30 Tukholma  AY819             200
-OL,10,F]D20:30 Pariisi C AY1581            200
-OL,11,F]D20:40 Riika     AY1077            200
-OL,12,D]G20:45 Charleroi FR9327            400
-OL,13,D]G20:50 Bryssel   AY1549            200
-OL,14,F]D20:55 Kittil{   AY577             200
-OL,15,F]D21:40 Tallinna  AY1031            200
-OL,16,D]G22:05 Lontoo St FR9144            400
-OL,17,D]G23:15 K||penham AY963             200
-OL,18,F]D23:35 Rovaniemi AY539             200
-OL,19,F]D23:50 Turku     AY229             200
-OL,20,D]G23:50 Tukholma  AY825             200
-OL,21,D]G23:50 Tampere   AY269             200
-OL,22,F]D23:50 Kuopio    AY375             200
-OL,23,F]D23:55 Oulu      AY449             200
+OL,3,F]D07:05 Rovaniemi AY531             200
+OL,4,D]G07:10 Rovaniemi AY541             200
+OL,5,D]G07:10 Tallinna  AY1011            200
+OL,6,F]D07:15 Oulu      AY433             200
+OL,7,F]D07:15 Budapest  AY1251            200
+OL,8,D]G07:20 Valencia  AY1703            200
+OL,9,D]G07:20 Oslo      AY911             200
+OL,10,F]D07:20 Reykjavik AY991             200
+OL,11,F]D07:20 Kuusamo   AY485             200
+OL,12,D]G07:25 Tukholma  AY805             200
+OL,13,D]G07:25 Varsova C AY1141            200
+OL,14,F]D07:25 Rooma     AY1761            200
+OL,15,F]D07:25 Krakova   AY1161            200
+OL,16,D]G07:30 Riika     AY1071            200
+OL,17,D]G07:30 Gr.Canari AY1721            200
+OL,18,F]D07:30 K||penham AY953             200
+OL,19,F]D07:40 D~sseldor AY1391            200
+OL,20,D]G07:40 Pariisi C AY1571            200
+OL,21,D]G07:40 Tukholma  AY823             200
+OL,22,F]D07:45 Bryssel   AY1541            200
+OL,23,F]D07:45 Frankfurt AY1411            200
 PN,42603
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         HELSINKI-VANTAA       G 3/4
 OL,2,D]G       L{htev{t/Departures        C
-OL,3,F]D23:55 Tallinna  AY1035            200
-OL,4,D]G00:05 Singapore AY131             200
-OL,5,D]G00:15 Bangkok   AY145             200
-OL,6,F]D00:20 Tartto    AY1045            200
-OL,7,F]D00:50 Hong Kong AY099             200
-OL,8,D]G05:30 Riika     BT326             400
-OL,9,D]G06:25 Malaga    AY1671            200
-OL,10,F]D06:40 Amsterdam KL1248            300
-OL,11,F]D06:45 Kittil{   AY571             200
-OL,12,D]G06:45 Ivalo     AY601             200
-OL,13,D]G06:55 G|teborg  AY861             200
-OL,14,F]D07:00 Maarianha AY211             200
-OL,15,F]D07:00 Tukholma  AY801             200
-OL,16,D]G07:00 Berliini  AY1431            200
-OL,17,D]G07:05 Rovaniemi AY531             200
-OL,18,F]D07:10 Tallinna  AY1011            200
-OL,19,F]D07:10 Rovaniemi AY541             200
-OL,20,D]G07:15 Oulu      AY433             200
-OL,21,D]G07:15 Budapest  AY1251            200
-OL,22,F]D07:20 Reykjavik AY991             200
-OL,23,F]D07:20 Oslo      AY911             200
+OL,3,F]D07:45 Vilna     AY1101            200
+OL,4,D]G07:50 Lontoo He AY1331            200
+OL,5,D]G07:55 Geneve    AY1531            200
+OL,6,F]D07:55 M~nchen   AY1401            200
+OL,7,F]D08:00 Z~rich    AY1511            200
+OL,8,D]G08:00 Rovaniemi D82522            400
+OL,9,D]G08:00 Milan Mal AY1751            200
+OL,10,F]D08:05 Mancheste AY1361            200
+OL,11,F]D08:15 Lontoo Ga D82766            400
+OL,12,D]G08:15 Amsterdam AY1301            200
+OL,13,D]G08:15 Edinburgh AY1371            200
+OL,14,F]D08:25 Hurghada  D82990            400
+OL,15,F]D08:35 Teneriffa AY1691            200
+OL,16,D]G09:00 Riika     BT302             400
+OL,17,D]G09:05 Oulu      AY435             200
+OL,18,F]D09:05 Tukholma  AY807             200
+OL,19,F]D09:10 Tallinna  AY1013            200
+OL,20,D]G09:25 Wien      AY1471            200
+OL,21,D]G09:40 Praha     AY1221            200
+OL,22,F]D10:00 Gr.Canari DK1344            400
+OL,23,F]D10:20 Teneriffa D82876
 PN,42604
 SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         HELSINKI-VANTAA       G 4/4
 OL,2,D]G       L{htev{t/Departures        C
-OL,3,F]D07:20 Valencia  AY1703            200
-OL,4,D]G07:20 Kuusamo   AY485             200
-OL,5,D]G07:25 Varsova C AY1141            200
-OL,6,F]D07:25 Krakova   AY1161            200
-OL,7,F]D07:25 Rooma     AY1761            200
-OL,8,D]G07:25 Tukholma  AY805             200
-OL,9,D]G07:30 K||penham AY953             200
-OL,10,F]D07:30 Gr.Canari AY1721            200
-OL,11,F]D07:30 Riika     AY1071            200
-OL,12,D]G07:40 Pariisi C AY1571            200
-OL,13,D]G07:40 D~sseldor AY1391            200
-OL,14,F]D07:40 Tukholma  AY823             200
-OL,15,F]D07:45 Bryssel   AY1541            200
-OL,16,D]G07:45 Frankfurt AY1411            200
-OL,17,D]G07:45 Vilna     AY1101            200
-OL,18,F]D07:50 Lontoo He AY1331            200
-OL,19,F]D07:55 M~nchen   AY1401            200
-OL,20,D]G07:55 Geneve    AY1531            200
-OL,21,D]G08:00 Z~rich    AY1511            200
-OL,22,F]D08:00 Rovaniemi D82522            400
-OL,23,F]D08:00 Milan Mal AY1751            200
+OL,3,F]D10:40 Hampuri   AY1423            200
+OL,4,D]G10:50 Ivalo     AY603             200
+OL,5,D]G10:50 G|teborg  AY863             200
+OL,6,F]D10:50 Rovaniemi AY551             200
+OL,7,F]D10:55 Luxembour LG5402            400
+OL,8,D]G11:00 Tallinna  AY1019            200
+OL,9,D]G11:10 Oslo      AY913             200
+OL,10,F]D11:10 Kittil{   AY573             200
+OL,11,F]D11:10 K||penham SK1707            400
+OL,12,D]G11:20 Kajaani   AY413             200
+OL,13,D]G11:20 Vilna     AY1103            200
+OL,14,F]D11:25 Gr.Canari D82872            400
+OL,15,F]D11:25 Lontoo St FR9144            300
+OL,16,D]G11:30 Fuerteven AY1701            200
+OL,17,D]G11:35 K||penham AY957             200
+OL,18,F]D11:35 Kemi      AY515             200
+OL,19,F]D11:40 Vaasa     AY313             200
+OL,20,D]G11:40 Varsova C AY1143            200
+OL,21,D]G11:40 Berliini  AY1433            200
+OL,22,F]D11:55 Funchal   AY1731            200
+OL,23,F]D11:55 Istanbul  TK1762            100

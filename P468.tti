@@ -4,7 +4,7 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 31.12.    G 1/4
-OL,2,D]GAxevalla (50)         14:30 klo 18:01
+OL,2,D]GAxevalla (50)         14:30 klo 23:54
 OL,3,K
 OL,4,     BT4-1CTro     G1. l{ht|A
 OL,5,     BT4-2CTro     G2. l{ht|A8
@@ -31,7 +31,7 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 31.12.    G 2/4
-OL,2,D]GVincennes (FR) (79)   13:13 klo 18:01
+OL,2,D]GVincennes (FR) (79)   13:13 klo 23:54
 OL,3,K
 OL,4, 1:A                 G6:A
 OL,5, 2:A                 G7:A
@@ -39,13 +39,13 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A                 G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GWolvega (NL) (77)     17:42 klo 18:01
+OL,10,D]GVincennes (47)        13:15 klo 23:54
 OL,11,K
-OL,12, 1:A8                G4:A3
-OL,13, 2:A                 G5:A4
-OL,14, 3:A
-OL,15,K
-OL,16,K
+OL,12, 1:A                 G6:A
+OL,13, 2:A                 G7:A
+OL,14, 3:A                 G8:A
+OL,15, 4:A                 G9:A
+OL,16, 5:A
 OL,17,K
 OL,18,K
 OL,19,K
@@ -58,19 +58,19 @@ SC,0003
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 31.12.    G 3/4
-OL,2,D]GMons (78)             17:10 klo 18:02
+OL,2,D]GCagnes-Sur-Mer (FR) (714:05 klo 23:54
 OL,3,K
-OL,4, 1:A                 G4:A4,6
-OL,5, 2:A                 G5:A5
-OL,6, 3:A                 G6:A5
+OL,4, 1:A                 G4:A9
+OL,5, 2:A                 G5:A
+OL,6, 3:A                 G6:A
 OL,7,K
-OL,8,D]GVincennes (47)        13:15 klo 18:02
+OL,8,D]GMons (78)             17:10 klo 23:54
 OL,9,K
-OL,10, 1:A                 G6:A
-OL,11, 2:A                 G7:A
-OL,12, 3:A                 G8:A
-OL,13, 4:A                 G9:A
-OL,14, 5:A
+OL,10, 1:A                 G4:A4,6
+OL,11, 2:A                 G5:A5
+OL,12, 3:A                 G6:A5
+OL,13,K
+OL,14,K
 OL,15,K
 OL,16,K
 OL,17,K
@@ -85,11 +85,11 @@ SC,0004
 PS,8140
 CT,8,T
 OL,1,D]G         POISJ[[NNIT 31.12.    G 4/4
-OL,2,D]GCagnes-Sur-Mer (FR) (714:05 klo 18:02
+OL,2,D]GWolvega (NL) (77)     17:42 klo 23:53
 OL,3,K
-OL,4, 1:A                 G4:A9
-OL,5, 2:A                 G5:A
-OL,6, 3:A                 G6:A
+OL,4, 1:A8                G4:A3
+OL,5, 2:A                 G5:A4
+OL,6, 3:A
 OL,7,K
 OL,8,K
 OL,9,K

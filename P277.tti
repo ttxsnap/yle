@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,27700
-SC,0000
+PN,27701
+SC,0001
 PS,8140
-OL,1,B]DNBA-KORIPALLO         D]G31.12.  1/1
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G31.12.G 1/2
 OL,2,K
-OL,3, Charlotte    - San Antonio     G20.00
-OL,4,K
-OL,5, Indiana      - Orlando         G22.00
-OL,6,K
-OL,7, Cleveland    - LA Clippers     G22.00
+OL,3, Charlotte    - San Antonio B    93-115
+OL,4,B(29-24, 29-31, 14-27, 21-33)
+OL,5,K
+OL,6, Indiana      - Orlando     F    72-97
+OL,7,F(19-32, 27-29, 26-36)
 OL,8,K
-OL,9, Atlanta      - Milwaukee       G22.00
-OL,10,K
-OL,11, Minnesota    - Denver          G23.00
-OL,12,K
-OL,13, Sacramento   - Brooklyn        G01.00
+OL,9, Cleveland    - LA Clippers F   103-85
+OL,10,F(35-24, 30-39, 36-22, 2-0)
+OL,11,K
+OL,12, Atlanta      - Milwaukee   F   100-88
+OL,13,F(31-26, 25-20, 37-34, 7-8)
 OL,14,K
-OL,15, Oklahoma     - Miami           G03.00
+OL,15, Minnesota    - Denver      F    33-38
+OL,16,F(25-32, 8-6)
+OL,17,K
+OL,18, Sacramento   - Brooklyn        G01.00
+OL,19,K
+OL,20, Oklahoma     - Miami           G03.00
+OL,21,K
+OL,22, New Orleans  - LA Lakers       G03.00
+OL,23,K
+PN,27702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DNBA-KORIPALLO         D]G01.01.G 2/2
+OL,2,K
+OL,3, Phoenix      - New York        G04.00
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
-OL,17, New Orleans  - LA Lakers       G03.00
+OL,17,K
 OL,18,K
-OL,19, Phoenix      - New York        G04.00
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

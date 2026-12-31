@@ -1,14 +1,43 @@
 DE,Yle TV1 HD
-PN,48300
-SC,0000
+PN,48301
+SC,0001
 PS,8140
-OL,1,D]G          VOITTAJAVETO          1/1
-OL,2,K
-OL,3,K
-OL,4,FPeliss{ ei ole avoimia kohteita t{n{{n.
-OL,5,K
-OL,6,K
-OL,7,K
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 1        G 1/2
+OL,2,FKertoimet 23.46, vaihto 9,00 E
+OL,3,BSprintti naiset (p) - Les Rousses Osal.
+OL,4,K
+OL,5,G 1. 1 Svahn Linn                 1.31
+OL,6,G 2. 2 Dahlqvist Maja             7.83
+OL,7,G 3. 4 Joensuu Jasmi              7.83
+OL,8,F 4. 7 Del Rio Gina               7.83
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPeliaika p{{ttyy pe 01.01. klo 09.30
+OL,26,@jDO^Ok
+PN,48302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 2        G 2/2
+OL,2,FKertoimet 23.46, vaihto 7,00 E
+OL,3,BSprintti miehet (p) - Les Rousses Osal.
+OL,4,K
+OL,5,G 1. 1 Klaebo Johannes            1.52
+OL,6,G 2. 3 Heggen Lars                3.05
+OL,7,G 3. 5 Chappaz Jules              6.09
 OL,8,K
 OL,9,K
 OL,10,K
@@ -24,7 +53,5 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,K
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,BPeliaika p{{ttyy pe 01.01. klo 09.30
+OL,26,@jDO^Ok

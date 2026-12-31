@@ -6,24 +6,24 @@ CT,8,T
 OL,1,C]C                              AD 1/5
 OL,2,C]AYle Radio 1       Torstai 31.12.
 OL,3,S#######################################
-OL,4, 17.00GYle Uutiset ja s{{
-OL,5, 17.05GUutispodcast: Parhaat 2026: N{in
-OL,6,      Gsyntyy Suomen tarkin
-OL,7,      GtalousennusteC>346
-OL,8, 17.30GYksi on hyv{{ seuraa
-OL,9, 17.35GTuuli Saksalan keidasC>346
-OL,10, 18.25GKulttuurikokemusC>346
-OL,11, 18.35GHartaita s{veli{C>346
-OL,12, 18.50GIltahartausC>346
-OL,13, 19.00GYle Uutiset ja s{{
-OL,14, 19.02GJazzklubin viikon keikka: Joe
-OL,15,      GLovano / Leo Genovese / Antti
-OL,16,      GL|tj|nen / Joonas Riippa Turku
-OL,17,      GJazzissa.C>346
-OL,18, 20.15GHelsingin Barokkiorkesterin uuden
-OL,19,      Gvuoden juhlakonserttiC>346
-OL,20, 21.50GMusiikkikamariC>346
-OL,21, 22.30GAitiovieras
+OL,4, 22.30GAitiovieras
+OL,5, 22.55GMusiikkia vuodenvaihtumista
+OL,6,      GodotellessaC>346
+OL,7, 23.55GHymyilev{ Apollo
+OL,8,K
+OL,9,     B  Perjantai 1.1.B
+OL,10, 00.00GHelsingin tuomiokirkon kello ly|
+OL,11,      G24
+OL,12, 00.02GRadio 1 toivottaa hyv{{ uutta
+OL,13,      Gvuotta
+OL,14, 00.10GY|klassinen
+OL,15, 08.00GYle Uutiset ja s{{
+OL,16, 08.05GAamusoitto
+OL,17, 09.00GYle Uutiset
+OL,18, 09.04GMuistojen bulevardi
+OL,19, 09.56GTervetuloa jumalanpalvelukseen
+OL,20, 10.00GJumalanpalvelus Turun
+OL,21,      GMikaelinkirkosta
 OL,22,K
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 PN,34002
@@ -31,28 +31,29 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 2/5
-OL,2,C]AYle Radio 1       Torstai 31.12.
+OL,2,C]AYle Radio 1       Perjantai 1.1.
 OL,3,S#######################################
-OL,4, 22.55GMusiikkia vuodenvaihtumista
-OL,5,      GodotellessaC>346
-OL,6, 23.55GHymyilev{ Apollo
-OL,7,K
-OL,8,     B  Perjantai 1.1.B
-OL,9, 00.00GHelsingin tuomiokirkon kello ly|
-OL,10,      G24
-OL,11, 00.02GRadio 1 toivottaa hyv{{ uutta
-OL,12,      Gvuotta
-OL,13, 00.10GY|klassinen
-OL,14, 08.00GYle Uutiset ja s{{
-OL,15, 08.05GAamusoitto
-OL,16, 09.00GYle Uutiset
-OL,17, 09.04GMuistojen bulevardi
-OL,18, 09.56GTervetuloa jumalanpalvelukseen
-OL,19, 10.00GJumalanpalvelus Turun
-OL,20,      GMikaelinkirkosta
-OL,21, 11.00GNarrin aamulaulu - Joululauluja
-OL,22,      Govelta ovelle
+OL,4, 11.00GNarrin aamulaulu - Joululauluja
+OL,5,      Govelta ovelle
+OL,6, 12.00GTasavallan presidentin
+OL,7,      Guudenvuodenpuhe
+OL,8, 12.15GMusiikkikamari: Uudelle vuodelle
+OL,9, 12.30GTiedeykk|nen: Aurinkovoiman
+OL,10,      Gvallankumous etenee -
+OL,11,      Gratkaisevatko uudenlaiset akut
+OL,12,      Genergian varastoinnin?
+OL,13, 13.20GYksi on hyv{{ seuraa
+OL,14, 13.35GKirjani tarina
+OL,15, 14.00GMusiikkiaitio: Aika
+OL,16, 15.00GIna Mikkola & portinvartijat:
+OL,17,      G"Oon unelmien mahdollistaja tai
+OL,18,      Gest{j{"
+OL,19, 16.00GYle Uutiset ja s{{
+OL,20, 16.07GFaunin iltap{iv{n kuuntelijoiden
+OL,21,      Gtoiveita
+OL,22, 17.00GYle Uutiset ja s{{
 OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@rdM[OhydCGOUzdFMO]
 PN,34003
 SC,0003
 PS,8140
@@ -60,59 +61,31 @@ CT,8,T
 OL,1,C]C                              AD 3/5
 OL,2,C]AYle Radio 1       Perjantai 1.1.
 OL,3,S#######################################
-OL,4, 12.00GTasavallan presidentin
-OL,5,      Guudenvuodenpuhe
-OL,6, 12.15GMusiikkikamari: Uudelle vuodelle
-OL,7, 12.30GTiedeykk|nen: Aurinkovoiman
-OL,8,      Gvallankumous etenee -
-OL,9,      Gratkaisevatko uudenlaiset akut
-OL,10,      Genergian varastoinnin?
-OL,11, 13.20GYksi on hyv{{ seuraa
-OL,12, 13.35GKirjani tarina
-OL,13, 14.00GMusiikkiaitio: Aika
-OL,14, 15.00GIna Mikkola & portinvartijat:
-OL,15,      G"Oon unelmien mahdollistaja tai
-OL,16,      Gest{j{"
-OL,17, 16.00GYle Uutiset ja s{{
-OL,18, 16.07GFaunin iltap{iv{n kuuntelijoiden
-OL,19,      Gtoiveita
-OL,20, 17.00GYle Uutiset ja s{{
-OL,21, 17.05GN{ist{ levyist{ en luovu: Antti
-OL,22,      GL.J. P{{kk|nen
+OL,4, 17.05GN{ist{ levyist{ en luovu: Antti
+OL,5,      GL.J. P{{kk|nen
+OL,6, 18.00GMusiikkiaition vuoden 2026
+OL,7,      Gvalitut levyt
+OL,8, 19.00GYle Uutiset ja s{{
+OL,9, 19.02GLiszt-Akatemian ja Unkarin radion
+OL,10,      Gsinfoniaorkesterin
+OL,11,      Guudenvuodenkonsertti
+OL,12, 21.00GAitiovieras: Toimittaja, tuottaja
+OL,13,      GJuho-Pekka Rantala - Itse asiassa
+OL,14,      Gkuultuna on kuin kansakunnan
+OL,15,      Gmuisti
+OL,16, 21.24GSari Valto: Introvertti ei ole
+OL,17,      Gep{sosiaalinen ihminen
+OL,18, 22.18GTuuli Saksalan keidas
+OL,19, 23.07GRadio 1 soi
+OL,20, 23.15GTiedetrippi: K13J5 Peliteoria -
+OL,21,      Gyhteisty| syntyy pelosta
+OL,22, 23.40GY|klassinen
 OL,23,C]  GGALis{tietoja sivuilla 344-348
-OL,26,@pdM[OhwdCGOUxdFMO]
 PN,34004
 SC,0004
 PS,8140
 CT,8,T
 OL,1,C]C                              AD 4/5
-OL,2,C]AYle Radio 1       Perjantai 1.1.
-OL,3,S#######################################
-OL,4, 18.00GMusiikkiaition vuoden 2026
-OL,5,      Gvalitut levyt
-OL,6, 19.00GYle Uutiset ja s{{
-OL,7, 19.02GLiszt-Akatemian ja Unkarin radion
-OL,8,      Gsinfoniaorkesterin
-OL,9,      Guudenvuodenkonsertti
-OL,10, 21.00GAitiovieras: Toimittaja, tuottaja
-OL,11,      GJuho-Pekka Rantala - Itse asiassa
-OL,12,      Gkuultuna on kuin kansakunnan
-OL,13,      Gmuisti
-OL,14, 21.24GSari Valto: Introvertti ei ole
-OL,15,      Gep{sosiaalinen ihminen
-OL,16, 22.18GTuuli Saksalan keidas
-OL,17, 23.07GRadio 1 soi
-OL,18, 23.15GTiedetrippi: K13J5 Peliteoria -
-OL,19,      Gyhteisty| syntyy pelosta
-OL,20, 23.40GY|klassinen
-OL,21,K
-OL,22,K
-OL,23,C]  GGALis{tietoja sivuilla 344-348
-PN,34005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 5/5
 OL,2,C]AYle Radio 1       Lauantai 2.1.
 OL,3,S#######################################
 OL,4, 07.30GKirjani tarina
@@ -136,3 +109,31 @@ OL,21, 11.57GP{iv{n mietelause ja Turun
 OL,22,      Gtuomiokirkon kello ly| 12
 OL,23,C]  GGALis{tietoja sivuilla 344-348
 OL,26,@xDRdOh
+PN,34005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/5
+OL,2,C]AYle Radio 1       Lauantai 2.1.
+OL,3,S#######################################
+OL,4, 12.00GYle Uutiset ja s{{
+OL,5, 12.05GMaailma tarinoina: Dickensin
+OL,6,      GUudenvuoden kellot tarjoaa
+OL,7,      Gajattomia opetuksia
+OL,8,      Geriarvoisuudesta
+OL,9, 09.04GMuistojen bulevardiFA
+OL,10, 10.00GMaailmanpolitiikan arkip{iv{{FA
+OL,11, 10.25GUusiutuva tiede: Egyptologia -
+OL,12,      GMiss{ piilee Kleopatran hauta?BA
+OL,13, 11.00GVirtasen taloushistoria:
+OL,14,      GKananmunatkin aseina
+OL,15,      Gmets{kiistoissaBA
+OL,16, 11.57GP{iv{n mietelause ja Turun
+OL,17,      Gtuomiokirkon kello ly| 12FA
+OL,18, 12.00GYle Uutiset ja s{{
+OL,19, 12.05GMaailma tarinoina: Dickensin
+OL,20,      GUudenvuoden kellot tarjoaa
+OL,21,      Gajattomia opetuksia
+OL,22,      GeriarvoisuudestaBA
+OL,23,C]  GGALis{tietoja sivuilla 344-348
+OL,26,@sDRdOh

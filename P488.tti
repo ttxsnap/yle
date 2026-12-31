@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/9
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G 7 Everton - Mancheste.C     0-0  22,26
@@ -30,7 +30,7 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/9
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G11 Manches.U - Sunderlan     2-0   9,08
@@ -43,21 +43,21 @@ OL,10,G19 Los Angeles - Toronto     3-2  24,55
 OL,11,G13 Cent.Coas - Melbour.C     2-5  67,44
 OL,12,G21 US Collegi - Fr|lunda     5-4  75,94
 OL,13,G14 K|ln - Bremerhaven        2-2  10,93
-OL,14,K
-OL,15,CMONIVETO
-OL,16,G 7 Tottenham - Brighton      1-1
-OL,17,G   Hull - Leeds U            0-5
-OL,18,G   Everton - Mancheste.C     0-0
-OL,19,G   1. voittoluokka            19 946,98
-OL,20,K
-OL,21,K
+OL,14,G 9 Latvi.U20 - Sveit.U20     3-7  97,35
+OL,15,G20 Columbus - Washington     3-8 197,70
+OL,16,K
+OL,17,CMONIVETO
+OL,18,G 7 Tottenham - Brighton      1-1
+OL,19,G   Hull - Leeds U            0-5
+OL,20,G   Everton - Mancheste.C     0-0
+OL,21,G   1. voittoluokka            19 946,98
 OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/9
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G 8 Suomi U20 - USA U20       1-1
@@ -84,7 +84,7 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/9
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G11 Florida - Buffalo         3-3
@@ -111,7 +111,7 @@ PN,48805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/9
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -138,7 +138,7 @@ PN,48806
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/9
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Otteluiden maalim{{r{t
@@ -165,7 +165,7 @@ PN,48807
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/9
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 3 Puoliaika/lopputulos
@@ -192,7 +192,7 @@ PN,48808
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/8
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/9
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 4 Puoliaika/lopputulos
@@ -205,13 +205,40 @@ OL,10,G   C: 5 X/X
 OL,11,G   Poissa: -
 OL,12,K
 OL,13,CSUPERTRIPLA
-OL,14,G 3 Ampumahiihto, World Team Challenge -
+OL,14,G 1 M{kihyppy, naiset - Garmisch-Partenk
 OL,15,G   1: Voittaja
 OL,16,G   2: 2. sija
 OL,17,G   3: 3. sija
-OL,18,G   1: 4 M.Johansen - S.Laegre     84.49
-OL,19,G   2: 8 L.Jeanmonnot - Fa.Cla
-OL,20,G   3: 10 S.Minkkinen - T.Sepp
-OL,21,G   Poissa: 11
+OL,18,G   1: 12 Stroem Anna-Odine       457.46
+OL,19,G   2: 2 Prevc Nika
+OL,20,G   3: 16 Muu 3. sija
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48809
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/9
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 3 Ampumahiihto, World Team Challenge -
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 4 M.Johansen - S.Laegre     84.49
+OL,9,G   2: 8 L.Jeanmonnot - Fa.Cla
+OL,10,G   3: 10 S.Minkkinen - T.Sepp
+OL,11,G   Poissa: 11
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K

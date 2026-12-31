@@ -1,48 +1,20 @@
 DE,Yle TV1 HD
-PN,30501
-SC,0001
+PN,30500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
+OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Torstai 31.12.
 OL,3,S##########^Q###########################
-OL,4, 16.55GPikku KakkonenETBA
-OL,5, 17.55GYle Nyheter TV-nytt 17.55BAC>359
-OL,6, 18.00GSata p{iv{{ kotonaG(S)BAC>360
-OL,7, 18.06GTyra-pennun seikkailutG(S)BA
-OL,8, 18.10GAikamatka: NoitajahtiG(12)C>360
-OL,9, 18.39GNorjan RSO: Klassisia hittej{BA
-OL,10,      C>360
-OL,11, 19.26GRuotsalaiset designklassikotBA
-OL,12,      C>360
-OL,13, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,14, 19.40GS{landerG(7)BAC>360
-OL,15, 19.53GNorjaa ristiin rastiinBAC>360
-OL,16, 20.00GLa Favorita - unelmien ravintola
-OL,17,      G(12)BAC>360
-OL,18, 20.50GVesi v{syy lumen alleG(7)ETBA
-OL,19,      C>360
-OL,20, 21.00GBecoming Led ZeppelinG(12)BAC>360
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Torstai 31.12.
-OL,3,R##########^W###########################
-OL,4, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,5, 19.40GS{landerG(7)BAC>360
-OL,6, 19.53GNorjaa ristiin rastiinBAC>360
-OL,7, 20.00GLa Favorita - unelmien ravintola
-OL,8,      G(12)BAC>360
-OL,9, 20.50GVesi v{syy lumen alleG(7)ETBA
-OL,10,      C>360
-OL,11, 21.00GBecoming Led ZeppelinG(12)BAC>360
-OL,12, 23.00GEppu Normaali: j{{hyv{iset
-OL,13,      GRatinassaETBAC>360
+OL,4, 21.00GBecoming Led ZeppelinG(12)BAC>360
+OL,5, 23.00GEppu Normaali: j{{hyv{iset
+OL,6,      GRatinassaETBAC>360
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -51,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

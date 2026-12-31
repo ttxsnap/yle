@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,20200
-SC,0000
+PN,20201
+SC,0001
 PS,8140
-OL,1,B]DURHEILUS[HKEET  D]  GTORSTAI
+CT,8,T
+OL,1,B]DURHEILUS[HKEET  D]  GTORSTAI   G 1/2
 OL,2,T#######################################
 OL,3,BJ[[KIEKKO:GHy|kk{{j{ Balasz Seb|k on
 OL,4,Gtehnyt loppukauden mittaisen sopimuksen
 OL,5,GVaasan Sportin kanssa. Urallaan 461
-OL,6,Gliigaottelua pelannut unkarilainen on
-OL,7,Gedustanut kuluvalla kaudella Porin
-OL,8,G[ssi{.
+OL,6,Gliigaottelua pelannut on edustanut
+OL,7,Gkuluvalla kaudella Porin [ssi{.
+OL,8,K
+OL,9,BJ[[KIEKKO:GTommi Kivist|, 35, ei jatka
+OL,10,GTapparassa.Tappara ei k{ytt{nyt
+OL,11,GKivist|n sopimuksessa ollutta optiota.
+OL,12,K
+OL,13,BMAASTOHIIHTO:GTour de Skin avausp{iv{n
+OL,14,Gkilpailut aikaistuvat myrskyn vuoksi.
+OL,15,GSprinttikarsinta alkaa jo kello 9.30
+OL,16,GSuomen aikaa ja er{vaihe kello 11.
+OL,17,K
+OL,18,BJ[[KIEKKO:GK{rppien hy|kk{{j{ Tommi
+OL,19,GTikka on saanut yhden ottelun peli-
+OL,20,Kkiellon. Tikka taklasi Tapparan Joachim
+OL,21,KBlichfeldi{ laitaan.
+OL,22,K
+OL,23,K
+PN,20202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DURHEILUS[HKEET  D]  GTORSTAI   G 2/2
+OL,2,T#######################################
+OL,3,BJ[[KIEKKO:GJYPin puolustaja V{in|
+OL,4,GLiikonen on saanut yhden ottelun peli-
+OL,5,Gkiellon. Liikonen taklasi keskiviikkona
+OL,6,GSportin Oula Palvea p{{h{n.
+OL,7,K
+OL,8,K
 OL,9,K
-OL,10,BJ[[KIEKKO:GTommi Kivist|, 35, ei jatka
-OL,11,GTapparassa.Tappara ei k{ytt{nyt
-OL,12,GKivist|n sopimuksessa ollutta optiota.
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
-OL,14,BMAASTOHIIHTO:GTour de Skin avausp{iv{n
-OL,15,Gkilpailut aikaistuvat myrskyn vuoksi.
-OL,16,GSprinttikarsinta alkaa jo kello 9.30
-OL,17,GSuomen aikaa ja er{vaihe kello 11.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

@@ -3,7 +3,7 @@ PN,18301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 1/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -21,20 +21,20 @@ OL,15, ICEJASTINA 145,52 EUR 30 C+1,38 C+20,56
 OL,16, ICEJASTINB 299,25 EUR 30 C+1,38 C+25,23
 OL,17, ICEUSSTINA 346,46 EUR 30 F-0,44 C+13,48
 OL,18, ICEUSSTINB 708,00 EUR 30 F-0,44 C+18,23
-OL,19, INVEMAEQFE  19,94 EUR 30 C+0,71G      -
-OL,20, INVEMAEQFS  20,16 USD 30 C+0,00G      -
-OL,21, INVGLEQINS  18,74 USD 30 F-0,27G      -
+OL,19, INVEMAEQFE  19,93 EUR 31 F-0,05G      -
+OL,20, INVEMAEQFS  20,12 USD 31 F-0,20G      -
+OL,21, INVGLEQINS  18,52 USD 31 F-1,17G      -
 OL,22, INVGLESGEA 102,83 USD 30 F-0,56G      -
-OL,23, INVGLFOWFS  11,32 EUR 30 C+0,53G      -
+OL,23, INVGLFOWFS  11,22 EUR 31 F-0,88G      -
 PN,18302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 2/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, INVPESMCES  12,57 EUR 30 F-0,16G      -
+OL,5, INVPESMCES  12,49 EUR 31 F-0,64G      -
 OL,6, ISCOREEMEA  47,50 USD 30 F-0,22  C+5,81
 OL,7, ISCOREEURA 108,04 EUR 30 C+0,18 C+15,18
 OL,8, ISCOREJAPA  78,70 USD 30 C+0,84 C+13,95
@@ -46,7 +46,7 @@ OL,13, ISSPSWAPEA  12,33 USD 30 F-0,84  C+7,45
 OL,14, ISUSAESGEA  15,24 USD 30 F-0,84  C+6,28
 OL,15, ISWORESGA   13,12 USD 30 F-0,62  C+6,00
 OL,16, JAPANIIK    26,35 EUR 30 C+1,21 C+21,86
-OL,17, JEGIE       85,44 EUR 30 C+0,22 C+18,85
+OL,17, JEGIE       85,29 EUR 31 F-0,18 C+18,80
 OL,18, JFASEEADU  117,97 USD 30 F-0,46  F-8,34
 OL,19, JFASEEAE    26,05 EUR 30 C+0,08  C+3,33
 OL,20, JFASEEAU    27,67 USD 30 F-0,43  F-6,74
@@ -57,7 +57,7 @@ PN,18303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 3/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -78,13 +78,13 @@ OL,18, JFUSSEAAE  401,80 EUR 30 C+0,14 C+12,30
 OL,19, JFUSSEAAU   61,58 USD 30 F-0,39  C+1,37
 OL,20, JFUSSEAAUD  60,03 USD 30 F-0,40  C+1,33
 OL,21, JFUSSEAUS  921,15 USD 30 F-0,47  C+1,04
-OL,22, JGFLE       35,77 EUR 30 C+0,17  C+7,55
-OL,23, JISLE       34,23 EUR 30 C+0,03  C+1,21
+OL,22, JGFLE       35,67 EUR 31 F-0,28  C+7,60
+OL,23, JISLE       34,52 EUR 31 C+0,85  C+0,52
 PN,18304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 4/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -111,7 +111,7 @@ PN,18305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 5/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -138,7 +138,7 @@ PN,18306
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 6/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -165,7 +165,7 @@ PN,18307
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 7/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -192,7 +192,7 @@ PN,18308
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 8/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -219,7 +219,7 @@ PN,18309
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G 9/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -246,7 +246,7 @@ PN,18310
 SC,0010
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G10/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -273,7 +273,7 @@ PN,18311
 SC,0011
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G11/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -300,13 +300,13 @@ PN,18312
 SC,0012
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G12/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, JPUVAAULX   49,81 USD 30 F-0,24 C+13,88
 OL,6, JRDM1       41,48 USD  3 F-1,23 C+14,00
-OL,7, JUPGLOBVL   49,82 EUR 30 C+0,69 C+16,67
+OL,7, JUPGLOBVL   49,69 EUR 31 F-0,26 C+16,04
 OL,8, MACEMERMAI  42,28 USD  3 F-0,79 C+44,08
 OL,9, MACEMERMAS  26,77 USD  3 F-0,78 C+44,86
 OL,10, MACSUGLLI2  15,51 EUR 16 C+0,00G      -
@@ -327,7 +327,7 @@ PN,18313
 SC,0013
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G13/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -354,7 +354,7 @@ PN,18314
 SC,0014
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G14/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -374,14 +374,14 @@ OL,17, N1LATAMEQ   18,73 EUR 30 C+0,51 C+11,82
 OL,18, N1NESCFA    58,75 EUR 30 C+0,25 C+10,53
 OL,19, N1NORDICEQ 150,18 EUR 30 C+0,18  C+6,91
 OL,20, N1SEMEFA    91,29 USD 30 C+0,64 C+14,51
-OL,21, NAMERIKPCK  30,24 EUR 30 C+0,56 C+24,77
-OL,22, NAMERIKPCT  24,60 EUR 30 C+0,56 C+21,14
+OL,21, NAMERIKPCK  30,01 EUR 31 F-0,78 C+23,97
+OL,22, NAMERIKPCT  24,41 EUR 31 F-0,78 C+20,36
 OL,23, NBGLOEMTFE  16,94 EUR 30 F-0,24G      -
 PN,18315
 SC,0015
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G15/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -408,7 +408,7 @@ PN,18316
 SC,0016
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G16/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -435,15 +435,15 @@ PN,18317
 SC,0017
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G17/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
 OL,5, NMAAILMAIK  48,75 EUR 30 C+0,31 C+24,10
 OL,6, NMAAILMAK    1,14 EUR 30 C+0,31 C+23,61
 OL,7, NMAAILMAT    0,66 EUR 30 C+0,31 C+21,18
-OL,8, NNAEK       35,42 EUR 30 C+0,30 C+19,44
-OL,9, NNAET       28,66 EUR 30 C+0,30 C+15,82
+OL,8, NNAEK       35,14 EUR 31 F-0,82 C+18,55
+OL,9, NNAET       28,42 EUR 31 F-0,82 C+14,96
 OL,10, NNGLOI125A 180,30 EUR 30 F-0,63 C+16,73
 OL,11, NNIDXDAN1  313,52 DKK 29 C+0,16 C+13,74
 OL,12, NNIDXEMA   157,98 EUR 30 C+0,93 C+11,79
@@ -457,16 +457,16 @@ OL,19, NNIDXUSAA  275,17 EUR 30 F-0,71 C+18,34
 OL,20, NNINSELEFA  10,67 EUR 30 C+0,18G      -
 OL,21, NNSMASWEIA 117,81 SEK 29 C+0,54 C+16,11
 OL,22, NOMGLMTEFU 208,82 USD 30 F-0,13G      -
-OL,23, NOMGLSEQFU 203,26 USD 30 F-0,27G      -
+OL,23, NOMGLSEQFU 201,11 USD 31 F-1,05G      -
 PN,18318
 SC,0018
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G18/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
-OL,5, NOMINDEQFU 252,58 USD 30 F-0,14G      -
+OL,5, NOMINDEQFU 253,55 USD 31 C+0,39G      -
 OL,6, NOMJAPSCEE 153,75 EUR 30 C+1,32G      -
 OL,7, NOMJAPSCEJ 15,83T JPY 30 C+0,66G      -
 OL,8, NOMJAPSECJ 25,71T JPY 30 C+0,91G      -
@@ -489,7 +489,7 @@ PN,18319
 SC,0019
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G19/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -516,7 +516,7 @@ PN,18320
 SC,0020
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G20/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -543,7 +543,7 @@ PN,18321
 SC,0021
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G21/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK
@@ -554,9 +554,9 @@ OL,8, NPBEQOPPCT  18,11 EUR 30 C+0,34 C+17,27
 OL,9, NPBEQOPPIK  22,74 EUR 30 C+0,34 C+19,50
 OL,10, NPBEQOPPIT  19,29 EUR 30 C+0,34 C+17,84
 OL,11, NPBNAA      4,95T NOK 30 F-0,09 C+20,50
-OL,12, NPOHJAMERI  52,86 EUR 30 C+0,56 C+24,84
-OL,13, NPOHJAMERK  52,02 EUR 30 C+0,56 C+24,34
-OL,14, NPOHJAMERT  28,56 EUR 30 C+0,56 C+20,73
+OL,12, NPOHJAMERI  52,45 EUR 31 F-0,78 C+24,03
+OL,13, NPOHJAMERK  51,61 EUR 31 F-0,78 C+23,54
+OL,14, NPOHJAMERT  28,34 EUR 31 F-0,78 C+19,95
 OL,15, NPOHJMAATK   0,31 EUR 30 C+0,14  C+7,80
 OL,16, NPOHJMAATT   0,17 EUR 30 C+0,14  C+4,48
 OL,17, NPROSUOMCT  14,91 EUR 30 C+0,32  C+8,13
@@ -570,7 +570,7 @@ PN,18322
 SC,0022
 PS,8140
 CT,8,T
-OL,1,D]GRahastojen arvot 31.12. 17:40
+OL,1,D]GRahastojen arvot 31.12. 20:40
 OL,2,D]FOsakerahastot I-N             G22/22
 OL,3,D]F            OSUUDEN    MUUTOS  MUUTOS
 OL,4,D]F               ARVO PV %EDELL   %12KK

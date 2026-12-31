@@ -6,33 +6,6 @@ CT,8,T
 OL,1,C]C                              AD 1/6
 OL,2,C]AYle Klassinen     Torstai 31.12.
 OL,3,S#######################################
-OL,4,B16.28GSibelius: Viisi kappaletta
-OL,5,Gviululle ja pianolle op.81 (Annemarie
-OL,6,G]str|m ja Sonja Fr{ki)
-OL,7,B16.45GVilla-Lobos: Kitarakonsertto
-OL,8,G(Timo Korhonen ja RSO/Sakari Oramo)
-OL,9,B17.05GGershwin: Rhapsody in Blue
-OL,10,Gpianolle ja jazzorkesterille
-OL,11,G(alkuper{isversio) (William Tritt ja
-OL,12,GCincinnati Pops/Erich Kunzel).
-OL,13,B17.23GJosef Strauss: El{m{ni on
-OL,14,Grakkautta ja riemua, valssi (Chicagon
-OL,15,GSO/Fritz Reiner)
-OL,16,B17.31GGrandi: Vespro della Beata
-OL,17,GVergine (Maria-vesper) (Deborah York,
-OL,18,Gsopraano, Daniel Taylor, kontratenori,
-OL,19,GEd Lyon, tenori, ja Peter Harvey,
-OL,20,Gbasso, sek{ Stuttgartin G{chinger
-OL,21,GKantorei ja Stuttgartin Bach-
-OL,22,GCollegium/Matthew Halls)
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/6
-OL,2,C]AYle Klassinen     Torstai 31.12.
-OL,3,S#######################################
 OL,4,B18.30GLumbye: Nyt}rshilsen (Uudenvuoden
 OL,5,Gtervehdys) (K||penhaminan tivolin
 OL,6,Gkonserttiork./Giordano Bellincampi)
@@ -54,11 +27,11 @@ OL,21,Gpianolle G-duuri (Ivan Zenaty ja
 OL,22,GAntonin Kubalek)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@zdACst|dEKrp
-PN,33903
-SC,0003
+PN,33902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 3/6
+OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Torstai 31.12.
 OL,3,S#######################################
 OL,4,B20.01GCrusell: Klarinettikonsertto n:o
@@ -82,11 +55,11 @@ OL,21,GMozartin ooppera- ja konserttiaarioita
 OL,22,G(Dresdenin valtionork./Hans Vonk)
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@zDABsr
-PN,33904
-SC,0004
+PN,33903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/6
+OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Perjantai 1.1.
 OL,3,S#######################################
 OL,4,B22.34GElgar: Kolme baijerilaista
@@ -110,11 +83,11 @@ OL,21,GPipo, piano)
 OL,22,K
 OL,23,K
 OL,26,@}DBDrw
-PN,33905
-SC,0005
+PN,33904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/6
+OL,1,C]C                              AD 4/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
 OL,4,B00.39GRoman: Drottningholmsmusiken
@@ -137,11 +110,11 @@ OL,20,Gviululle n:o 2 op.7 (Luciano Tortorelli
 OL,21,Gja Mauro Tortorelli)
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33906
-SC,0006
+PN,33905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 6/6
+OL,1,C]C                              AD 5/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
 OL,4,B01.58GKarlowicz: Viulukonsertto A-duuri
@@ -165,3 +138,30 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@ydEKrp
+PN,33906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 6/6
+OL,2,C]AYle Klassinen     Lauantai 2.1.
+OL,3,S#######################################
+OL,4,B04.29GFinzi: Uuden vuoden musiikkia
+OL,5,G(St. Martin-in-the-Fields -
+OL,6,Gkamariork./Neville Marriner)
+OL,7,B04.40GNystroem: S}nger vid havet
+OL,8,G(Lauluja meren rannalla) (Melis
+OL,9,GJaatinen, mezzosopraano, ja Juho
+OL,10,GAlak{rpp{, piano)
+OL,11,B04.57GHummel: Trumpettikonsertto Es-
+OL,12,Gduuri (Ludwig G~ttler ja Leipzigin Uusi
+OL,13,GBachin Collegium Musicum/Max Pommer)
+OL,14,B05.15Gde S`verac: Le Chant de la terre
+OL,15,G(Maan laulu) (Izumi Tateno, piano)
+OL,16,B05.41GBuxtehude: Uudenvuodenp{iv{n
+OL,17,Gkantaatti Das Neugeborne Kindelein.
+OL,18,G(Emma Kirkby, sopraano, Michael Chance,
+OL,19,Gkontratenori, Charles Daniels, tenori,
+OL,20,GPeter Harvey, basso, ja Purcell-
+OL,21,Gkvartetti)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340

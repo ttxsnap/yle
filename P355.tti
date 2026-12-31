@@ -4,26 +4,26 @@ SC,0000
 PS,8140
 OL,1,D]GYLE URHEILUN TULEVAT L[HETYKSET
 OL,2,K
-OL,3,G     BTorstai 31.12.
+OL,3,G     BPerjantai 1.1.
 OL,4,K
-OL,5,F13.10 TV2   GM{kihyppy: Mc, N karsinta
-OL,6,F14.55 TV2   GM{kihyppy: Mc, N HS 142
-OL,7,F17.25 TV2   GM{kihyppy: Mc, M karsinta
+OL,5,F17.25 TV2   GM{kihyppy: Mc, M HS 142
+OL,6,K
+OL,7,G     BLauantai 2.1.
 OL,8,K
-OL,9,G     BPerjantai 1.1.
-OL,10,K
-OL,11,F17.25 TV2   GM{kihyppy: Mc, M HS 142
+OL,9,F12.20 TV2   GAmpumahiihto: Mc, M 10 km
+OL,10,F15.05 TV2   GAmpumahiihto: Mc, N 7,5 km
+OL,11,F16.45 AreenaGBandy: Akilles - HIFK
 OL,12,K
-OL,13,G     BLauantai 2.1.
+OL,13,G     BSunnuntai 3.1.
 OL,14,K
-OL,15,F12.20 TV2   GAmpumahiihto: Mc, M 10 km
-OL,16,F15.05 TV2   GAmpumahiihto: Mc, N 7,5 km
-OL,17,F16.45 AreenaGBandy: Akilles - HIFK
+OL,15,F12.30 TV2   GAmpumahiihto: Mc, M viesti
+OL,16,F15.10 TV2   GAmpumahiihto: Mc, N viesti
+OL,17,K
 OL,18,K
-OL,19,G     BSunnuntai 3.1.
+OL,19,K
 OL,20,K
-OL,21,F12.30 TV2   GAmpumahiihto: Mc, M viesti
-OL,22,F15.10 TV2   GAmpumahiihto: Mc, N viesti
+OL,21,K
+OL,22,K
 OL,23,K
 OL,24,
 OL,26,@

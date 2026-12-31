@@ -3,7 +3,85 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 1/5
+OL,1,D]G         VOITTAJAVETO 1        G 1/8
+OL,2,K
+OL,3,BM  Sprintti naiset (p) - Les Rousses
+OL,5,K
+OL,6,K
+OL,7,G 1 Svahn Linn       16 Weber Anja
+OL,8,G 2 Dahlqvist Maja   17 Schmidt Sonjaa
+OL,9,G 3 Hagstr|m Johanna 18 Muu voittaja
+OL,10,G 4 Joensuu Jasmi
+OL,11,G 5 Gimmler Laura
+OL,12,G 6 Ribom Emma
+OL,13,G 7 Del Rio Gina
+OL,14,G 8 Haugen Helene
+OL,15,G 9 Matintalo Johann
+OL,16,G10 Aabrekk Ingrid
+OL,17,G11 Carl Victoria
+OL,18,G12 Karlsson Frida
+OL,19,G13 Andreassen Milla
+OL,20,G14 Rydzek Coletta
+OL,21,G15 De Martin Pinter
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+PN,47702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         VOITTAJAVETO 2        G 2/8
+OL,2,K
+OL,3,BM  Sprintti miehet (p) - Les Rousses
+OL,5,K
+OL,6,K
+OL,7,G 1 Klaebo Johannes  16 Chanavat Lucas
+OL,8,G 2 Vike Oskar Opsta 17 Schoonmaker Jc
+OL,9,G 3 Heggen Lars      18 Muu voittaja
+OL,10,G 4 Valnes Erik
+OL,11,G 5 Chappaz Jules
+OL,12,G 6 Mocellini Simone
+OL,13,G 7 Ogden Ben
+OL,14,G 8 Ersson George
+OL,15,G 9 Grahn Anton
+OL,16,G10 Anger Edvin
+OL,17,G11 Amundsen Harald
+OL,18,G12 Grond Valerio
+OL,19,G13 Graz Davide
+OL,20,G14 Liekari Emil
+OL,21,G15 Schumacher Gus
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+PN,47703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 1         G 3/8
+OL,2,K
+OL,3,BMM{kihyppy miehet - Garmisch-Partenkirc
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Prevc Domen      15 Zajc Timi
+OL,9,G 2 Tschofenig Danie 16 Muu voittaja
+OL,10,G 3 Embacher Stephan
+OL,11,G 4 Lindvik Marius
+OL,12,G 5 Nikaido Ren
+OL,13,G 6 Tomasiak Kacper
+OL,14,G 7 Kobayashi Ryoyu
+OL,15,G 8 Ortner Maximilia
+OL,16,G 9 Aigner Clemens
+OL,17,G10 Granerud Halvor
+OL,18,G11 Hoerl Jan
+OL,19,G12 Zimmermann Raffa
+OL,20,G13 Wasek Pawel
+OL,21,G14 Deschwanden Greg
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 17.30.
+PN,47704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 4/8
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -24,12 +102,38 @@ OL,19,G12 Anger Edvin
 OL,20,G13 Anttola Niko
 OL,21,G14 Poromaa William
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47702
-SC,0002
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 11.00.
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 2/5
+OL,1,D]G         SUPERTRIPLA 3         G 5/8
+OL,2,K
+OL,3,BM  sprintti naiset (p) - Les Rousses
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Svahn Linn       15 De Martin Pinter
+OL,9,G 2 Dahlqvist Maja   16 Muu voittaja
+OL,10,G 3 Hagstr|m Johanna
+OL,11,G 4 Joensuu Jasmi
+OL,12,G 5 Gimmler Laura
+OL,13,G 6 Ribom Emma
+OL,14,G 7 Del Rio Gina
+OL,15,G 8 Haugen Helene
+OL,16,G 9 Matintalo Johann
+OL,17,G10 Aabrekk Ingrid
+OL,18,G11 Carl Victoria
+OL,19,G12 Karlsson Frida
+OL,20,G13 Andreassen Milla
+OL,21,G14 Rydzek Coletta
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+PN,47706
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G 6/8
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -50,64 +154,38 @@ OL,19,G12 Hoffmann Helen
 OL,20,G13 Weng Tiril Udnes
 OL,21,G14 Groetting Karoli
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47703
-SC,0003
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 11.00.
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 3/5
+OL,1,D]G         SUPERTRIPLA 5         G 7/8
 OL,2,K
-OL,3,BM        Otteluiden maalim{{r{t
+OL,3,BM  Sprintti miehet (p) - Les Rousses
 OL,5,K
-OL,6,Bkilpailu 1: Detroit - Carolina
-OL,7,Bkilpailu 2: Vegas - St.Louis
-OL,8,Bkilpailu 3: Suomi U20 - Slovakia U20
-OL,9,K
-OL,10,G 1 0-1 maalia
-OL,11,G 2 2 maalia
-OL,12,G 3 3 maalia
-OL,13,G 4 4 maalia
-OL,14,G 5 5 maalia
-OL,15,G 6 6 maalia
-OL,16,G 7 7 maalia
-OL,17,G 8 8 maalia
-OL,18,G 9 9 maalia
-OL,19,G10 10 maalia
-OL,20,G11 11 maalia
-OL,21,G12 12 maalia tai yli
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Klaebo Johannes  15 Schumacher Gus
+OL,9,G 2 Vike Oskar Opsta 16 Muu voittaja
+OL,10,G 3 Heggen Lars
+OL,11,G 4 Valnes Erik
+OL,12,G 5 Chappaz Jules
+OL,13,G 6 Mocellini Simone
+OL,14,G 7 Ogden Ben
+OL,15,G 8 Ersson George
+OL,16,G 9 Grahn Anton
+OL,17,G10 Anger Edvin
+OL,18,G11 Amundsen Harald
+OL,19,G12 Grond Valerio
+OL,20,G13 Graz Davide
+OL,21,G14 Liekari Emil
 OL,22,K
-OL,23,BPelaaminen p{{ttyy to 31.12. klo 21.00.
-PN,47704
-SC,0004
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+PN,47708
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 4/5
-OL,2,K
-OL,3,BM        Otteluiden pistem{{r{t
-OL,5,K
-OL,6,Bkilpailu 1: IND Pacers - ORL Magic
-OL,7,Bkilpailu 2: ATL Hawks - MIL Bucks
-OL,8,Bkilpailu 3: CLE Cavaliers - LA Clippers
-OL,9,K
-OL,10,G 1 190 p tai alle   13 246-250 pistett{
-OL,11,G 2 191-195 pistett{ 14 251-255 pistett{
-OL,12,G 3 196-200 pistett{ 15 256-260 pistett{
-OL,13,G 4 201-205 pistett{ 16 261 p tai yli
-OL,14,G 5 206-210 pistett{
-OL,15,G 6 211-215 pistett{
-OL,16,G 7 216-220 pistett{
-OL,17,G 8 221-225 pistett{
-OL,18,G 9 226-230 pistett{
-OL,19,G10 231-235 pistett{
-OL,20,G11 236-240 pistett{
-OL,21,G12 241-245 pistett{
-OL,22,K
-OL,23,BPelaaminen p{{ttyy to 31.12. klo 22.00.
-PN,47705
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 5/5
+OL,1,D]G         P[IV[N TRIO 3         G 8/8
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

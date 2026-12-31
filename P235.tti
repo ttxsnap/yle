@@ -1,57 +1,55 @@
 DE,Yle TV1 HD
 PN,23501
-SC,0000
+SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D31.12.  1/1
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 1/3
 OL,2,K
-OL,3, Detroit        - Carolina       G21.00
-OL,4,K
-OL,5, Columbus       - Washington     G21.00
-OL,6,K
-OL,7, Ottawa         - Pittsburgh     G21.00
-OL,8,K
-OL,9, Tampa Bay      - Montreal       G21.00
-OL,10,K
-OL,11, Vegas          - St. Louis      G22.00
-OL,12,K
-OL,13, Utah           - Colorado       G01.00
-OL,14,K
-OL,15, Calgary        - Winnipeg       G03.00
-OL,16,K
-OL,17, Dallas         - NY Rangers     G04.00
-OL,18,K
+OL,3, Detroit        - Carolina     B    3-5
+OL,4,FSeider        16FSlavin         6
+OL,5,FJohansson     24FStankoven     12
+OL,6,FKolesar       42FMartinook     13
+OL,7,                 FCarrier       50
+OL,8,                 BAho           58
+OL,9,K
+OL,10, Columbus       - Washington   B    3-8
+OL,11,FCoyle         10FDubois         0
+OL,12,FCoyle         14FHutson         4
+OL,13,FSillinger     32FOvetshkin     22
+OL,14,                 FProtas        23
+OL,15,                 FStrome        26
+OL,16,                 FProtas        37
+OL,17,                 FTuch          41
+OL,18,                 FStrome        49
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,23502
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 1/2
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 1/3
 OL,2,K
-OL,3, NY Islanders   - Washington   B    2-4
-OL,4,FHeineman      24FDubois        35
-OL,5,FPageau        33FTuch          49
-OL,6,                 FDubois        52
-OL,7,                 FProtas        58
+OL,3, Detroit        - Carolina     B    3-5
+OL,4,FSeider        16FSlavin         6
+OL,5,FJohansson     24FStankoven     12
+OL,6,FKolesar       42FMartinook     13
+OL,7,                 FCarrier       50
 OL,8,K
-OL,9, Florida        - Buffalo      B vl 4-3
-OL,10,FBalinskis      0FKulich         8
-OL,11,FReinhart      24FPolin          9
-OL,12,B(Barkov)        FBenson        15
-OL,13,FM Tkachuk     36
-OL,14,EM Tkachuk     65
-OL,15,K
-OL,16, Boston         - Edmonton     B    1-4
-OL,17,FJeannot        8FBouchard       3
-OL,18,                 FBrazeau        8
-OL,19,                 FDach          48
-OL,20,                 FPodkolzin     57
+OL,9, Columbus       - Washington   B    3-8
+OL,10,FCoyle         10FDubois         0
+OL,11,FCoyle         14FHutson         4
+OL,12,FSillinger     32FOvetshkin     22
+OL,13,                 FProtas        23
+OL,14,                 FStrome        26
+OL,15,                 FProtas        37
+OL,16,                 FTuch          41
+OL,17,                 FStrome        49
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
@@ -59,17 +57,71 @@ PN,23503
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/2
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/3
 OL,2,K
-OL,3, Vancouver      - Seattle      B    3-1
-OL,4,FO'Connor       0FWood          35
-OL,5,FGallagher      6
-OL,6,F\hgren        57
-OL,7,K
-OL,8, Los Angeles    - Toronto      B    3-2
-OL,9,FLaferriere    34FRoslovic      12
-OL,10,FLaferriere    44FTavares       18
-OL,11,BArmia         54
+OL,3, Ottawa         - Pittsburgh   B    6-3
+OL,4,FGiroux        12FStastney      42
+OL,5,FBatherson     16B(Koivunen)
+OL,6,FGiroux        18FCrosby        49
+OL,7,FPinto         21FS|derblom     57
+OL,8,B(Matinpalo)
+OL,9,FZetterlund    34
+OL,10,K
+OL,11, Tampa Bay      - Montreal     B    1-4
+OL,12,FGuentzel      15FReinbacher    17
+OL,13,                 B(Kapanen)
+OL,14,                 FHutson        20
+OL,15,                 FAnderson      38
+OL,16,                 FCaufield      42
+OL,17,K
+OL,18,F22.00 (2-1,0-2,x-x)
+OL,19, Vegas          - St. Louis    F    2-3
+OL,20,FMarner         1FMcMichael     11
+OL,21,FBowman        17FBroberg       24
+OL,22,                 FHolloway      32
+OL,23,K
+PN,23504
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/3
+OL,2,K
+OL,3, Ottawa         - Pittsburgh   B    6-3
+OL,4,FGiroux        12FStastney      42
+OL,5,FBatherson     16B(Koivunen)
+OL,6,FGiroux        18FCrosby        49
+OL,7,FPinto         21FS|derblom     57
+OL,8,B(Matinpalo)
+OL,9,FZetterlund    34
+OL,10,FAmadio        59
+OL,11,K
+OL,12, Tampa Bay      - Montreal     B    1-4
+OL,13,FGuentzel      15FReinbacher    17
+OL,14,                 B(Kapanen)
+OL,15,                 FHutson        20
+OL,16,                 FAnderson      38
+OL,17,                 FCaufield      42
+OL,18,K
+OL,19,F22.00 (2-1,0-2,x-x)
+OL,20, Vegas          - St. Louis    F    2-3
+OL,21,FMarner         1FMcMichael     11
+OL,22,FBowman        17FBroberg       24
+OL,23,                 FHolloway      32
+PN,23505
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D01.01.D 3/3
+OL,2,K
+OL,3, Utah           - Colorado       G01.00
+OL,4,K
+OL,5, Calgary        - Winnipeg       G03.00
+OL,6,K
+OL,7, Dallas         - NY Rangers     G04.00
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
 OL,12,K
 OL,13,K
 OL,14,K
