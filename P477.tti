@@ -3,7 +3,33 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 1/2
+OL,1,D]G         SUPERTRIPLA 1         G 1/6
+OL,2,K
+OL,3,BMM{kihyppy, naiset - Garmisch-Partenkir
+OL,5,K
+OL,6,BVoittaja
+OL,7,K
+OL,8,G 1 Kvandal Eirin Ma 15 Fettner Lisa
+OL,9,G 2 Prevc Nika       16 Muu voittaja
+OL,10,G 3 Maruyama Nozomi
+OL,11,G 4 Westman Frida
+OL,12,G 5 Freitag Selina
+OL,13,G 6 Hansen Westwold
+OL,14,G 7 Ito Yuki
+OL,15,G 8 Traaserud Heidi
+OL,16,G 9 Pagnier Josephin
+OL,17,G10 Midtskogen Ingvi
+OL,18,G11 Loutitt Alexandr
+OL,19,G12 Stroem Anna-Odin
+OL,20,G13 Mattila Sofia
+OL,21,G14 Vodan Nika
+OL,22,K
+OL,23,BPelaaminen p{{ttyy to 31.12. klo 15.00.
+PN,47702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 2/6
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -25,11 +51,11 @@ OL,20,G13 Anttola Niko
 OL,21,G14 Poromaa William
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47702
-SC,0002
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 2/2
+OL,1,D]G         SUPERTRIPLA 4         G 3/6
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -51,3 +77,81 @@ OL,20,G13 Weng Tiril Udnes
 OL,21,G14 Groetting Karoli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
+PN,47704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 1         G 4/6
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Detroit - Carolina
+OL,7,Bkilpailu 2: Vegas - St.Louis
+OL,8,Bkilpailu 3: Suomi U20 - Slovakia U20
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy to 31.12. klo 21.00.
+PN,47705
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 2         G 5/6
+OL,2,K
+OL,3,BM        Otteluiden pistem{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: IND Pacers - ORL Magic
+OL,7,Bkilpailu 2: ATL Hawks - MIL Bucks
+OL,8,Bkilpailu 3: CLE Cavaliers - LA Clippers
+OL,9,K
+OL,10,G 1 190 p tai alle   13 246-250 pistett{
+OL,11,G 2 191-195 pistett{ 14 251-255 pistett{
+OL,12,G 3 196-200 pistett{ 15 256-260 pistett{
+OL,13,G 4 201-205 pistett{ 16 261 p tai yli
+OL,14,G 5 206-210 pistett{
+OL,15,G 6 211-215 pistett{
+OL,16,G 7 216-220 pistett{
+OL,17,G 8 221-225 pistett{
+OL,18,G 9 226-230 pistett{
+OL,19,G10 231-235 pistett{
+OL,20,G11 236-240 pistett{
+OL,21,G12 241-245 pistett{
+OL,22,K
+OL,23,BPelaaminen p{{ttyy to 31.12. klo 22.00.
+PN,47706
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G 6/6
+OL,2,K
+OL,3,BM        Otteluiden maalim{{r{t
+OL,5,K
+OL,6,Bkilpailu 1: Tshekki U20 - Kanada U20
+OL,7,Bkilpailu 2: USA U20 - Ruotsi U20
+OL,8,Bkilpailu 3: Dallas - NY Rangers
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
+OL,22,K
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 01.00.

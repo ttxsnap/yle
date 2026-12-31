@@ -13,16 +13,16 @@ OL,8,          17:42 Wolvega (NL (77)
 OL,9,          17:10 Mons (78)
 OL,10,pe  1. 1. 13:07 Jyv{skyl{ (08)B  Toto5
 OL,11,          14:45 Kalmar (54)F     Toto75
-OL,12,          19:40 Jarlsberg (64)F  Toto64
-OL,13,la  2. 1. 13:07 Sein{joki (10)F  Toto75
-OL,14,          14:30 Romme (50)F      Toto75
-OL,15,          19:10 Charlottenl (62)FToto65
-OL,16,su  3. 1. 14:45 Bergs}ker (54)F  Toto75
-OL,17,          19:02 Bergen (67)F     Toto65
-OL,18,ma  4. 1. 18:07 Teivo (02)
-OL,19,          19:20 F{rjestad (51)F  Toto64
-OL,20,          13:45 Skive (62)F      Toto65
-OL,21,K
+OL,12,          13:13 Vincennes ( (79)
+OL,13,          13:13 Vincennes (47)
+OL,14,          12:55 Pau (76)
+OL,15,          14:20 Meydan (77)
+OL,16,          16:43 Gelsenkirch (78)
+OL,17,          19:40 Jarlsberg (64)F  Toto64
+OL,18,          19:20 USA (58)
+OL,19,la  2. 1. 13:07 Sein{joki (10)F  Toto75
+OL,20,          14:30 Romme (50)F      Toto75
+OL,21,          19:10 Charlottenl (62)FToto65
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46902
@@ -31,12 +31,12 @@ PS,8140
 CT,8,T
 OL,1,D]MGV{listartit Jyv{skyl{(08) 1.01G 2/5
 OL,3,F2. l{ht|
-OL,4,  2 Caramel's Tiger Ku29.12. 20,6  1 202
+OL,4,  2 Caramel's Tige Ku29.12. 20,6   1 202
 OL,5,F3. l{ht|
-OL,6,  2 Top Class Kemp  Ku29.12. 18,3  4 176
-OL,7,  3 Coktail Cake    Ku29.12. 17,0  2  90
+OL,6,  2 Top Class Kemp Ku29.12. 18,3   4 176
+OL,7,  3 Coktail Cake   Ku29.12. 17,0   2  90
 OL,8,F6. l{ht|
-OL,9,  6 Wichita Lineman L 30.12.
+OL,9,  6 Wichita Linema L 30.12. 18,1a  6 368
 OL,10,K
 OL,11,K
 OL,12,K
@@ -60,7 +60,7 @@ OL,3,F4.l{ht| T5-1       F5.l{ht| T5-2
 OL,4, L{mminveriset       Kylm{veriset
 OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
 OL,6, G1 Who's Yer Daddy  G1 R.R. Bastian
-OL,7, G2 Rim Bay Lion     G2 Nauriskyd|n Orig
+OL,7, G2 Rim Bay Lion     A2 Nauriskyd|n Orig
 OL,8, G3 Devushka         G3 Kiit{v{
 OL,9, G4 Floorstar        G4 Lemmen Sisu
 OL,10, G5 Tootsie Lane     G5 Rimpauttaja

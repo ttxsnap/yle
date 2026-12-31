@@ -6,25 +6,25 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 1/3
 OL,2,B]D    Fem  G]D   Torsdag 31.12.
 OL,3,R##########^W###########################
-OL,4, 08.00GFr}ga doktornETC>775
-OL,5, 08.44GTareq Taylors matresaETC>775
-OL,6, 09.13GTv}ngstangoETC>775
-OL,7, 09.42GEgenlandBAC>775
-OL,8, 10.11GKAJ 10ETBAC>775
-OL,9, 12.00GBoy George & Culture ClubG(S)BA
-OL,10,      C>775
-OL,11, 13.31GReetta & Remu - Vet du inte vem
-OL,12,      Gjag {r?BAC>775
-OL,13, 14.45GL|nedagenG(7)BAC>775
-OL,14, 14.57GSimo var h{rG(S)BAC>775
-OL,15, 15.00GLa Promesa - hemligheternas
-OL,16,      Gherrg}rdG(7)BAC>775
-OL,17, 15.55GLa Favorita - dr|mmarnas
-OL,18,      GrestaurangG(12)BAC>775
-OL,19, 16.47GUngarna p} H|gholmenBAC>775
-OL,20, 16.55GLilla Tv}anFA
-OL,21, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,22, 18.00GHundra dagar hemmaG(S)ETBAC>776
+OL,4, 10.11GKAJ 10ETBAC>775
+OL,5, 12.00GBoy George & Culture ClubG(S)BA
+OL,6,      C>775
+OL,7, 13.31GReetta & Remu - Vet du inte vem
+OL,8,      Gjag {r?BAC>775
+OL,9, 14.45GL|nedagenG(7)BAC>775
+OL,10, 14.57GSimo var h{rG(S)BAC>775
+OL,11, 15.00GLa Promesa - hemligheternas
+OL,12,      Gherrg}rdG(7)BAC>775
+OL,13, 15.55GLa Favorita - dr|mmarnas
+OL,14,      GrestaurangG(12)BAC>775
+OL,15, 16.47GUngarna p} H|gholmenBAC>775
+OL,16, 16.55GLilla Tv}anBA
+OL,17, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,18, 18.00GHundra dagar hemmaG(S)ETBAC>776
+OL,19, 18.06GTyras {ventyrG(S)ETBA
+OL,20, 18.10GTidsresan: H{xjaktenG(12)ETC>776
+OL,21, 18.39GKlassiska hits med norska
+OL,22,      GradioorkesternBAC>776
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   Torsdag 31.12.
 OL,3,R##########^W###########################
-OL,4, 18.06GTyras {ventyrG(S)ETBA
-OL,5, 18.10GTidsresan: H{xjaktenG(12)ETC>776
-OL,6, 18.39GKlassiska hits med norska
-OL,7,      GradioorkesternBAC>776
-OL,8, 19.26GSvenska designklassikerETBAC>776
-OL,9, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,10, 19.40GS{landerG(7)ETBAC>776
-OL,11, 19.53GNorge runtBAC>776
-OL,12, 20.00GLa Favorita - dr|mmarnas
-OL,13,      GrestaurangG(12)BAC>776
-OL,14, 20.50GVattnet tr|ttnar under sn|nG(7)BA
-OL,15,      C>776
-OL,16, 21.00GBecoming Led ZeppelinG(12)BAC>776
-OL,17, 23.00GEppu Normaali: farv{l p} RatinaBA
-OL,18,      C>776
-OL,19,K
-OL,20,     B  Fredag 1.1.B
-OL,21, 07.44GFr}ga doktornET
-OL,22, 08.28GEn hippie i LepplaxETBA
+OL,4, 19.26GSvenska designklassikerETBAC>776
+OL,5, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,6, 19.40GS{landerG(7)ETBAC>776
+OL,7, 19.53GNorge runtBAC>776
+OL,8, 20.00GLa Favorita - dr|mmarnas
+OL,9,      GrestaurangG(12)BAC>776
+OL,10, 20.50GVattnet tr|ttnar under sn|nG(7)BA
+OL,11,      C>776
+OL,12, 21.00GBecoming Led ZeppelinG(12)BAC>776
+OL,13, 23.00GEppu Normaali: farv{l p} RatinaBA
+OL,14,      C>776
+OL,15,K
+OL,16,     B  Fredag 1.1.B
+OL,17, 07.44GFr}ga doktornET
+OL,18, 08.28GEn hippie i LepplaxETBA
+OL,19, 09.13GEgenlandBA
+OL,20, 09.43GGamb{mark: Bakom KAJETBA
+OL,21, 10.07GGamb{markET
+OL,22, 12.00GMysteriet RygseckG(7)BA
 OL,23,B]D    NyheterD700
 PN,77403
 SC,0003
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 3/3
 OL,2,B]D    Fem  G]D   Fredag 1.1.
 OL,3,R##########^W###########################
-OL,4, 09.13GEgenlandBA
-OL,5, 09.43GGamb{mark: Bakom KAJETBA
-OL,6, 10.07GGamb{markET
-OL,7, 12.00GMysteriet RygseckG(7)BA
-OL,8, 13.45GVem m|rdade fru Skrof?G(7)BA
-OL,9, 15.20GStj{rnorna, kommissarie Palmu,
-OL,10,      Gstj{rnorna ...G(7)BA
-OL,11, 16.55GLilla Tv}anFA
-OL,12, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,13, 18.00GBUU-tornetG(S)ETFA
-OL,14, 18.15GHundra dagar hemmaG(7)ETBA
-OL,15, 18.23GTidsresan: H{xjaktenG(7)ET
-OL,16, 18.51GSverige forskarETBA
-OL,17, 19.00GInte till saluET
-OL,18, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,19, 19.40GS{landerG(7)ETBA
-OL,20, 20.00GLa Favorita - dr|mmarnas
-OL,21,      GrestaurangG(7)BA
-OL,22, 21.00GBio Klassiker: NiagaraG(12)
+OL,4, 13.45GVem m|rdade fru Skrof?G(7)BA
+OL,5, 15.20GStj{rnorna, kommissarie Palmu,
+OL,6,      Gstj{rnorna ...G(7)BA
+OL,7, 16.55GLilla Tv}anFA
+OL,8, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,9, 18.00GBUU-tornetG(S)ETFA
+OL,10, 18.15GHundra dagar hemmaG(7)ETBA
+OL,11, 18.23GTidsresan: H{xjaktenG(7)ET
+OL,12, 18.51GSverige forskarETBA
+OL,13, 19.00GInte till saluET
+OL,14, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,15, 19.40GS{landerG(7)ETBA
+OL,16, 20.00GLa Favorita - dr|mmarnas
+OL,17,      GrestaurangG(7)BA
+OL,18, 20.47GF|rnimmelser fr}n det f|rflutna
+OL,19,      G(S)BA
+OL,20, 21.00GBio Klassiker: NiagaraG(12)
+OL,21, 22.25GMellanrumG(S)BA
+OL,22, 22.55GNy Film: F|rd{rva inte festen med
 OL,23,B]D    NyheterD700

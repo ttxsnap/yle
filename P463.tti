@@ -3,22 +3,22 @@ PN,46301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 1/4
-OL,3,F3.l{ht| T75-1      F4.l{ht| T75-2
-OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2640 m     Ryhm{ajo 2140 m
-OL,6, G1 Glamour Valley   G1 N.P. Armas
-OL,7, G2 Oligarch         G2 Lumi-Pete
-OL,8, G3 Mansester        G3 Aarteen Kruuna
-OL,9, G4 Hall of Hearts   G4 Saran Hurling
-OL,10, G5 Birchwood Beast  G5 Myrskyn S{vel
-OL,11, G6 Kronos           G6 Suurmies
-OL,12, G7 John Hoss        G7 Nuoralan Celeste
-OL,13, G8 Onassis Fortis   G8 Aamut{hti
-OL,14,                     G9 Tyrsky
-OL,15,                    A10 Wisker
-OL,16,K
-OL,17,K
+OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 1/4
+OL,3,F5.l{ht| T75-1      F6.l{ht| T75-2
+OL,4, L{mminveriset       L{mminveriset
+OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
+OL,6, G1 Pure Bliss*      G1 Halina S.H.*
+OL,7, G2 V{sterbo Monroe* G2 Dats Bella*
+OL,8, G3 Miss Countess*   G3 Lainy K.W.*
+OL,9, G4 Miss Nude*       G4 PrincessoftheDaw
+OL,10, G5 Numina*          G5 Annabelle*
+OL,11, G6 Andromeda*       G6 Tangerina*
+OL,12, G7 Sainz Zon* F2160 G7 Kapucine d'Inver
+OL,13, G8 Fr|ken Crawly*   A8 Ebba Kuce*
+OL,14, G9 Boutique Garde*  G9 Be My Baby*
+OL,15,G10 Stepping Gogo GiG10 Honey Dun Girl*
+OL,16,G11 Moni Talks*     G11 Ace of Marke*
+OL,17,G12 Fleetfoot S.S.* G12 Parfait A.F.*
 OL,18,K
 OL,19,K
 OL,20,K
@@ -29,25 +29,25 @@ PN,46302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 2/4
-OL,3,F5.l{ht| T75-3      F6.l{ht| T75-4
+OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 2/4
+OL,3,F7.l{ht| T75-3      F8.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Goolagong Zet    G1 Neo Savoy
-OL,7, G2 Piece Of Anemone A2 Farmer's Rebelle
-OL,8, G3 Stoneisle Unique G3 Rigoletto
-OL,9, G4 Francoise S.H.   A4 Duo De La Vie
-OL,10, G5 Lady Marinet     G5 Shackhills Hero
-OL,11, G6 Stonecapes Unity G6 Sahara Comeundon
-OL,12, G7 Credit To Easy   G7 Sisu Sun
-OL,13, G8 Tropic Thunder   G8 Smoked Gekko
-OL,14,                     G9 Senorita
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
+OL,6, G1 Rafaele Boko*    G1 Uncommon Tile*
+OL,7, G2 Global Gunsmoke* G2 Konstapel Sisu*
+OL,8, G3 Campdemar Pellin G3 Je T'aime le Ver
+OL,9, A4 Bacchus B.*      G4 Global Edition*
+OL,10, G5 Don't LeaveF2160 A5 Com Valentin*
+OL,11, G6 Andy Field*      G6 Crazy Cash*
+OL,12, G7 Budets Arne*     G7 Mamadou Pellini*
+OL,13, G8 Jet Zet*         G8 Stensj|s Farit*
+OL,14, G9 Logan Huntzberge G9 Never Ending Pac
+OL,15,G10 Nema Problema*  G10 Ibrox Zet*
+OL,16,G11 Teton Lineasy*  G11 Kingston Flaming
+OL,17,G12 Artus B.*       G12 Hitting Hard*
+OL,18,G13 Edwin*          G13 Wizer*
+OL,19,G14 Bitte Lock*     G14 Halle Westwood*
+OL,20,G15 LilliPilli TemplG15 Ici Teemer*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,22 +55,22 @@ PN,46303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 3/4
-OL,3,F7.l{ht| T75-5      F8.l{ht| T75-6
+OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 3/4
+OL,3,F9.l{ht| T75-5      F10.l{ht| T75-6
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Cold Heart       G1 Fly By Me
-OL,7, G2 Ms Fiery         G2 Global Beware
-OL,8, G3 Cold Case        G3 Com Milton
-OL,9, G4 Lapland Lights   G4 Consalvo
-OL,10, A5 Gulangyu Island  G5 Heradames
-OL,11, G6 Iron Vader       G6 Good Morning
-OL,12, G7 Goldhero         G7 Callela Ikaros
-OL,13, G8 Capum            A8 Astrum
-OL,14, G9 Galaxy Combo     G9 Amazing Player
-OL,15,G10 Sirene d'Inverne
-OL,16,G11 Seaside Vice
-OL,17,G12 Gabrielle Tie
+OL,5, Ryhm{ajo 3140 m     Ryhm{ajo 2140 m
+OL,6, G1 Marco Polo Sisu* G1 Nash Keeper*
+OL,7, G2 Tyson Henna*     G2 Jackson La Marc*
+OL,8, G3 Laruns*          G3 Home Safe*
+OL,9, G4 O.M.Lewis*       G4 Moore*
+OL,10, A5 Matrix*          G5 M.H.Harderthanca
+OL,11, G6 Granit Hall*     G6 Indeed*
+OL,12, G7 White Wood*      G7 Wellerman*
+OL,13, G8 Sphagnum Art*    G8 Mr Birdman*
+OL,14, G9 Vikens Move it*  G9 Armand Dee*
+OL,15,G10 Xman*           G10 Bonus Credit*
+OL,16,G11 V{sterbo OutsideG11 Fancy Free*
+OL,17,G12 Kommend|r Henry*G12 Followthatdream
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,25 +81,25 @@ PN,46304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jokimaa (03) 30.12G 4/4
-OL,3,F9.l{ht| T75-7
-OL,4, Kylm{veriset
-OL,5, Ryhm{ajo 2140 m
-OL,6, G1 Morison
-OL,7, G2 Tuuskanen
-OL,8, G3 Caijus
-OL,9, A4 Vixeli
-OL,10, A5 Tangen Ove*
-OL,11, G6 Paavolan Hurmos
-OL,12, G7 Elan
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 4/4
+OL,3,F11.l{ht| T75-7
+OL,4, L{mminveriset
+OL,5, Tasoitusajo 2640 m
+OL,6, G1 Passarella Boko*
+OL,7, G2 Joakim Palema*
+OL,8, G3 Paleo Boko*
+OL,9, G4 Amorcino*
+OL,10, G5 Leverage*  F2660
+OL,11, G6 Tretiak*
+OL,12, G7 Fly Express*
+OL,13, G8 Twelve O'Clock*
+OL,14, G9 Fangio*
+OL,15,G10 Messi Westwood*
+OL,16,G11 Who's in Charge*
+OL,17,G12 De ChambeauF2680
+OL,18,G13 King Okay*
+OL,19,G14 Underground Arti
+OL,20,G15 Hobart*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT

@@ -6,12 +6,12 @@ CT,8,T
 OL,1,B]DNBA/IT[ (82 OTTELUA)  D]G      G 1/5
 OL,2,K
 OL,3,FBoston             33 25  8  75,8
-OL,4,FPhiladelphia       33 22 11  66,7
+OL,4,FPhiladelphia       34 22 12  64,7
 OL,5,FDetroit            33 20 13  60,6
 OL,6,FMiami              33 20 13  60,6
 OL,7,FAtlanta            32 19 13  59,4
 OL,8,FOrlando            32 17 15  53,1
-OL,9,BNew York           32 16 16  50,0
+OL,9,BNew York           33 17 16  51,5
 OL,10,BCleveland          33 15 18  45,5
 OL,11,BIndiana            33 15 18  45,5
 OL,12,BCharlotte          32 14 18  43,8
@@ -34,16 +34,16 @@ OL,1,B]DNBA/L[NSI (82 OTTELUA)D]G      G 2/5
 OL,2,K
 OL,3,FSan Antonio        35 29  6  82,9
 OL,4,FLA Lakers          33 25  8  75,8
-OL,5,FHouston            32 22 10  68,8
+OL,5,FHouston            33 22 11  66,7
 OL,6,FMinnesota          34 22 12  64,7
 OL,7,FDallas             31 20 11  64,5
 OL,8,FMemphis            35 22 13  62,9
 OL,9,BDenver             31 18 13  58,1
 OL,10,BOklahoma           33 19 14  57,6
 OL,11,BPortland           33 18 15  54,5
-OL,12,BPhoenix            32 16 16  50,0
-OL,13,GGolden State       33 16 17  48,5
-OL,14,GUtah               33  9 24  27,3
+OL,12,BPhoenix            33 17 16  51,5
+OL,13,GGolden State       34 17 17  50,0
+OL,14,GUtah               34  9 25  26,5
 OL,15,GNew Orleans        35  8 27  22,9
 OL,16,GLA Clippers        32  6 26  18,8
 OL,17,GSacramento         31  4 27  12,9
@@ -94,17 +94,17 @@ OL,7,GShai Gilgeous-Alexander   OKC    31,0
 OL,8,GStephen Curry             GSW    28,4
 OL,9,GScottie Barnes            TOR    28,1
 OL,10,GCooper Flagg              DAL    28,0
-OL,11,GJayson Tatum              BOS    27,6
-OL,12,GDevin Booker              PHX    26,8
+OL,11,GJayson Tatum              BOS    27,4
+OL,12,GDevin Booker              PHX    27,1
 OL,13,GGiannis Antetokounmpo     MIA    26,7
 OL,14,GJamal Murray              DEN    26,3
 OL,15,GJalen Brunson             NYK    25,7
 OL,16,GAustin Reaves             LAL    25,4
 OL,17,GDonovan Mitchell          CLE    25,2
-OL,18,GFranz Wagner              ORL    24,7
-OL,19,GDarius Acuff Jr.          SAC    24,6
+OL,18,GTyrese Maxey              PHI    24,8
+OL,19,GFranz Wagner              ORL    24,7
 OL,20,K
-OL,21,FLauri Markkanen           UTA    18,5
+OL,21,FLauri Markkanen           UTA    18,8
 OL,22,K
 OL,23,K
 PN,27905
@@ -131,6 +131,6 @@ OL,17,GAlperen Seng~n            HOU     9,2
 OL,18,GJoel Embiid               PHI     9,0
 OL,19,GJalen Johnson             ATL     8,9
 OL,20,K
-OL,21,FLauri Markkanen           UTA     6,2
+OL,21,FLauri Markkanen           UTA     6,3
 OL,22,K
 OL,23,K

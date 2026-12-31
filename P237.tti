@@ -25,7 +25,7 @@ OL,19,GTampa Bay    40 17  3  6 14 122-126  46
 OL,20,GBuffalo      40 14  6  6 14 131-132  46
 OL,21,GBoston       40 16  5  1 18 133-126  43
 OL,22,GDetroit      40 13  2  5 20 112-125  35
-OL,23,GToronto      41 11  2  7 21 115-138  33
+OL,23,GToronto      42 11  2  7 22 117-141  33
 PN,23702
 SC,0002
 PS,8140
@@ -49,10 +49,10 @@ OL,16,FEdmonton     42 21  8  4  9 151-113  62
 OL,17,FVegas        41 18  3 11  9 140-124  53
 OL,18,FSan Jose     43 11 10  3 19 127-156  45
 OL,19,GAnaheim      41 17  2  3 19 146-149  41
-OL,20,GSeattle      37 13  3  7 14 125-134  39
-OL,21,GLos Angeles  37 12  5  3 17 117-119  37
+OL,20,GLos Angeles  38 13  5  3 17 120-121  39
+OL,21,GSeattle      38 13  3  7 15 126-137  39
 OL,22,GCalgary      40 15  1  4 20 101-140  36
-OL,23,GVancouver    41  5  3  2 31 105-170  18
+OL,23,GVancouver    42  6  3  2 31 108-171  20
 PN,23703
 SC,0003
 PS,8140

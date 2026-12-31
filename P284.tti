@@ -5,10 +5,10 @@ PS,8140
 CT,8,T
 OL,1,D]GPWHL-J[[KIEKKO        B]D31.12.D 1/3
 OL,2,K
-OL,3,F05.00 (1-1,x-x,x-x)
-OL,4, San Jose       - Boston       F    1-1
-OL,5,FGuilday        8FGoodwin        5
-OL,6,K
+OL,3, San Jose       - Boston       B vl 3-2
+OL,4,FO'Neill        8FGoodwin        5
+OL,5,FHartmetz      21FNewhook       59
+OL,6,EO'Neill       65B(Tapani)
 OL,7,K
 OL,8,K
 OL,9,K
@@ -34,7 +34,7 @@ OL,1,D]GPWHL-J[[KIEKKO        B]D      D 2/3
 OL,2,K
 OL,3,BIT[ (30 OTTELUA)
 OL,4,K
-OL,5,BBoston        7  3  1  1  2  13-16   12
+OL,5,BBoston        8  3  1  2  2  15-19   13
 OL,6,BToronto       7  2  2  1  2  27-19   11
 OL,7,BOttawa        7  0  4  1  2  17-18    9
 OL,8,BMontreal      6  2  0  1  3  13-14    7
@@ -47,8 +47,8 @@ OL,14,K
 OL,15,BSeattle       6  4  0  0  2  23-10   12
 OL,16,BMinnesota     6  4  0  0  2  16-13   12
 OL,17,BDetroit       5  3  0  2  0  16-15   11
-OL,18,BLas Vegas     6  2  2  0  2  14-14   10
-OL,19,GSan Jose      7  2  0  2  3  14-22    8
+OL,18,BSan Jose      8  2  1  2  3  17-24   10
+OL,19,GLas Vegas     6  2  2  0  2  14-14   10
 OL,20,GVancouver     5  2  0  0  3   7-8     6
 OL,21,K
 OL,22,K

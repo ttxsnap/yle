@@ -37,7 +37,7 @@ OL,4, OMX Helsinki Cap       9 856,60  C+0,17
 OL,5, OMX Helsinki 25        6 297,97  C+0,08
 OL,6, OMX Stockholm 30       3 380,71  C+0,01
 OL,7, OMX Copenhagen 20      1 687,47  C+0,10
-OL,8, OMX Nordic 40          2 726,95  C+0,18
+OL,8, OMX Nordic 40          2 725,04  F-0,07
 OL,9,D]FENITEN VAIHDETUT OSAKKEET         EUR
 OL,10, Nokia                            60,49M
 OL,11, Nordea Bank                       33,3M
@@ -60,25 +60,25 @@ CT,8,T
 OL,1,D]GHelsingin P|rssi 30.12. 18:35  G 3/4
 OL,2,D]F10 nousijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, F-Secure        B19:00G  801872  C+7,15
+OL,4, F-Secure        B30.12G  801872  C+7,15
 OL,5,  1,884    1,89   1,758    1,898   1,888
-OL,6, Tecnotree       B19:00G   84983  C+5,88
+OL,6, Tecnotree       B30.12G   84983  C+5,88
 OL,7,   5,20    5,32    4,93     5,47    5,40
-OL,8, Martela Ser. A  B19:00G   17790  C+4,90
+OL,8, Martela Ser. A  B30.12G   17790  C+4,90
 OL,9,   0,45   0,451   0,437    0,459    0,45
-OL,10, Solteq          B19:00G   10251  C+4,72
+OL,10, Solteq          B30.12G   10251  C+4,72
 OL,11,  0,234   0,238    0,23    0,244   0,244
-OL,12, Toivo Group NPV B19:00G   68464  C+4,66
+OL,12, Toivo Group NPV B30.12G   68464  C+4,66
 OL,13,   0,72   0,758    0,70    0,764   0,764
-OL,14, Talenom         B19:00G  419188  C+3,83
+OL,14, Talenom         B30.12G  419188  C+3,83
 OL,15,  0,996   1,016   0,962     1,05   1,004
-OL,16, YIT Oyj         B19:00G   2,16M  C+3,37
+OL,16, YIT Oyj         B30.12G   2,16M  C+3,37
 OL,17,  3,665   3,675   3,635    3,735    3,68
-OL,18, Saga Furs C     B19:00G   19063  C+3,36
+OL,18, Saga Furs C     B30.12G   19063  C+3,36
 OL,19,  15,25   15,40   14,85    15,40   15,40
-OL,20, Mets{ Board A   B19:00G   26794  C+2,99
+OL,20, Mets{ Board A   B30.12G   26794  C+2,99
 OL,21,   3,04    3,09    2,99     3,10    3,10
-OL,22, Auroora Group   B19:00G  627834  C+2,91
+OL,22, Auroora Group   B30.12G  627834  C+2,91
 OL,23,  11,26   11,34   11,00    11,40   11,30
 PN,18004
 SC,0004
@@ -87,23 +87,23 @@ CT,8,T
 OL,1,D]GHelsingin P|rssi 30.12. 18:35  G 4/4
 OL,2,D]F10 laskijaa     AIKA VAIHTO/e MUUTOS%
 OL,3,D]FOSTO  MYYNTI    ALIN     YLIN    VIIM
-OL,4, Digitalist GroupB19:00G   12839 F-11,45
+OL,4, Digitalist GroupB30.12G   12839 F-11,45
 OL,5,   1,14    1,19    1,12    1,295    1,16
-OL,6, QPR Software    B19:00G   16108  F-4,32
+OL,6, QPR Software    B30.12G   16108  F-4,32
 OL,7,  0,387   0,399   0,382     0,42   0,399
-OL,8, Kesla A         B19:00G   19636  F-3,80
+OL,8, Kesla A         B30.12G   19636  F-3,80
 OL,9,   3,80    3,90    3,74     3,94    3,80
-OL,10, Alisa Bank      B19:00G   19079  F-2,95
+OL,10, Alisa Bank      B30.12G   19079  F-2,95
 OL,11,  0,092  0,0926   0,092   0,0932  0,0922
-OL,12, Wisa Group      B19:00G   1,62M  F-2,79
+OL,12, Wisa Group      B30.12G   1,62M  F-2,79
 OL,13, 0,5294  0,5304  0,5288   0,5436  0,5302
-OL,14, Siili Solutions B19:00G  127893  F-2,64
+OL,14, Siili Solutions B30.12G  127893  F-2,64
 OL,15,   2,55    2,60    2,58     2,68    2,58
-OL,16, Investors House B19:00G   54953  F-2,52
+OL,16, Investors House B30.12G   54953  F-2,52
 OL,17,   2,31    2,32    2,29     2,40    2,32
-OL,18, Etteplan        B19:00G  103113  F-2,35
+OL,18, Etteplan        B30.12G  103113  F-2,35
 OL,19,   5,84    5,86    5,82     5,96    5,82
-OL,20, Raute A         B19:00G  128613  F-2,23
+OL,20, Raute A         B30.12G  128613  F-2,23
 OL,21,  13,15   13,30   13,15    13,55   13,15
-OL,22, Musti Group     B19:00G   62017  F-2,08
+OL,22, Musti Group     B30.12G   62017  F-2,08
 OL,23,  14,15   14,20   14,10    14,35   14,10

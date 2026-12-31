@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,23600
-SC,0000
+PN,23601
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D31.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 1/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GBOS - EDMG1-4
+OL,5,GLAK - TORG3-2
 OL,6,K
-OL,7,GJokiharju   BOS F -   -1  -  2  16.30
-OL,8,GKapanen     EDM F -    0  3  -  17.52
+OL,7,GHaula       LAK F -    0  1  -  16.01
+OL,8,GArmia       LAK F1+0   0  3  -  12.34
 OL,9,K
-OL,10,GFLA - BUFG4-3 vl
+OL,10,GVAN - SEAG3-1
 OL,11,K
-OL,12,GBarkov      FLA F0+1  -1  -  -  20.27
-OL,13,GMikkola     FLA F -   +1  1  -  19.11
-OL,14,GLundell     FLA F -    0  -  -  15.03
-OL,15,GLuostarinen FLA F -    0  3  -  13.09
-OL,16,GHelenius    BUF F -    0  4  -  17.55
-OL,17,GLuukkonen   BUF F34/37 torj.    65.00
-OL,18,K
-OL,19,GNYI - WSHG2-4
+OL,12,GMeril{inen  VAN F28/29 torj.    57.01
+OL,13,GLankinen    VAN F0/0 torj.       2.59
+OL,14,GKakko       SEA F -    0  1  -  15.05
+OL,15,K
+OL,16,GBOS - EDMG1-4
+OL,17,K
+OL,18,GJokiharju   BOS F -   -1  -  2  16.30
+OL,19,GKapanen     EDM F -    0  3  -  17.52
 OL,20,K
-OL,21,GMaccelli    NYI F -   -1  -  -  15.47
+OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,23602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/2
+OL,2,K
+OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
+OL,4,K
+OL,5,GFLA - BUFG4-3 vl
+OL,6,K
+OL,7,GBarkov      FLA F0+1  -1  -  -  20.27
+OL,8,GMikkola     FLA F -   +1  1  -  19.11
+OL,9,GLundell     FLA F -    0  -  -  15.03
+OL,10,GLuostarinen FLA F -    0  3  -  13.09
+OL,11,GHelenius    BUF F -    0  4  -  17.55
+OL,12,GLuukkonen   BUF F34/37 torj.    65.00
+OL,13,K
+OL,14,GNYI - WSHG2-4
+OL,15,K
+OL,16,GMaccelli    NYI F -   -1  -  -  15.47
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

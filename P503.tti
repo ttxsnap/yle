@@ -5,33 +5,88 @@ PS,8140
 CT,8,T
 OL,1,D]GKanta-H{me          TORSTAI    G 1/5
 OL,2,K
-OL,3,BForssan keskustassa palaa vanha
-OL,4,Bhuoltamorakennus
-OL,5,GAlueelle on annettu vaaratiedote
-OL,6,Gpalosta levi{v{n savun vuoksi.
-OL,7,FForssan keskustassa Turuntiell{ palaa
-OL,8,Fvanha huoltamorakennus, Kanta-H{meen
-OL,9,Fpelastuslaitos kertoo tiedotteessaan.
-OL,10,GPelastuslaitoksen mukaan rakennus on
-OL,11,Gnoin 300 neli|metrin kokoinen, ja se on
-OL,12,Gt{yden palon vaiheessa. Paikalla on 11
-OL,13,Gpelastuslaitoksen yksikk|{ ja
-OL,14,Gavustavien viranomaisten yksik|it{.
-OL,15,F- Rakennuksen katto on osittain
-OL,16,Fromahtanut, mik{ hidastaa
-OL,17,Fsammutuspes{kkeiden sammuttamista,
-OL,18,Ftiedotteessa kerrotaan.
-OL,19,GTiedossa ei ole henkil|vahinkoja.
+OL,3,BEntinen vanki Lauri Helminen:
+OL,4,BVankiloissa palataan takaisin
+OL,5,Bkivikaudelle
+OL,6,GSuomessa on kolme {lyvankilaa, joissa
+OL,7,Gvangeilla oli selleiss{ tietokoneet. Ne
+OL,8,Gon otettu pois. Rikosseuraamuslaitos
+OL,9,Gperustelee muutosta muun muassa tasa-
+OL,10,Garvolla.
+OL,11,F- Tuntuu k{sitt{m{tt|m{lt{, ett{
+OL,12,Fpalataan takaisin kivikaudelle, entinen
+OL,13,Fvanki Lauri Helminen puuskahtaa
+OL,14,Fhaastattelussa.
+OL,15,GH{nen on vaikea ymm{rt{{, miksi
+OL,16,Gkolmessa {lyvankilassa k{yt|ss{ olleet
+OL,17,Ghenkil|kohtaiset sellip{{tteet on
+OL,18,Gker{tty vangeilta pois.
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,26,@wd@AOh
+OL,26,@sd@AOh
 PN,50302
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GKanta-H{me          TORSTAI    G 2/5
+OL,2,K
+OL,3,BVaara ohi: Kanta-H{me
+OL,4,GVaaratilanne ohi. Forssassa aamuy|st{
+OL,5,Gsyttyneen tulipalon takia annettu
+OL,6,Gvaaratiedote puretaan pois 7:04.
+OL,7,GTulipalon aiheuttama savu ei en{{
+OL,8,Gaiheuta vaaraa.
+OL,9,FFaran |ver. Varningen till allm{nheten,
+OL,10,Fsom utf{rdades med anledning av en
+OL,11,Fbrand som br|t ut i Forssa tidigt p}
+OL,12,Fmorgonen, h{vs klockan 07.04. R|ken
+OL,13,Ffr}n branden orsakar inte l{ngre fara.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          TORSTAI    G 3/5
+OL,2,K
+OL,3,BForssan keskustassa tuhoutui vanha
+OL,4,Bhuoltamorakennus tulipalossa
+OL,5,GL{hialueelle annettu vaaratiedote
+OL,6,Gpurettiin hieman kello seitsem{n
+OL,7,Gj{lkeen aamulla.
+OL,8,FForssan keskustassa Turuntiell{
+OL,9,Ftuhoutui vanha k{yt|st{ poistettu
+OL,10,Fhuoltamorakennus tulipalossa, Kanta-
+OL,11,FH{meen pelastuslaitos kertoo
+OL,12,Ftiedotteessaan.
+OL,13,GP{ivyst{v{n palomestarin Eero
+OL,14,GHellgr`nin mukaan pelastuslaitos
+OL,15,Gluovutti rakennuksen kello kymmenelt{
+OL,16,Gkiinteist|nomistajan j{lkiarviointiin.
+OL,17,FOmistaja valvoo, ettei palo ala
+OL,18,Fuudestaan. Tarvittaessa omistaja tekee
+OL,19,Fmy|s sammutust|it{ ja ottaa yhteytt{
+OL,20,Fpelastuslaitokseen.
+OL,21,G- Kiinteist|nomistaja tekee
+OL,22,Gj{lkiarviontia kuuden tunnin ajan,
+OL,23,GHellgr`n sanoo.
+OL,26,@}d@AOh
+PN,50304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          TORSTAI    G 4/5
 OL,2,K
 OL,3,BVaaratiedote Kanta-H{meeseen
 OL,4,GTerveydelle vaarallista savua ilmassa.
@@ -54,11 +109,11 @@ OL,20,GVaaratiedote voimassa toistaiseksi,
 OL,21,Gkunnes sen p{{ttymisest{ ilmoitetaan.
 OL,22,GKanta-H{meen pelastuslaitos.
 OL,23,FFaromeddelande
-PN,50303
-SC,0003
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 3/5
+OL,1,D]GKanta-H{me          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BRiihim{elle haettiin valeilmoituksella
 OL,4,Bpuuautonkuljettajaa - hakijat
@@ -82,59 +137,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldJUOh
-PN,50304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BTulipalossa tuhoutunut leipomo sai
-OL,4,Buuden alun - ensimm{iset taikinat
-OL,5,Bkulkevat jo linjastolla
-OL,6,GJokioisten leiv{n uusi leipomo on
-OL,7,Gotettu k{ytt||n helmikuisen tulipalon
-OL,8,Gj{lkeen. T{yteen vauhtiin tehtaan on
-OL,9,Gtarkoitus p{{st{ kev{{ll{.
-OL,10,FJokioisten leip{ on aloittanut uuden
-OL,11,Fleipomonsa k{ytt||noton.
-OL,12,FRakennusvalvonta my|nsi leipomolle
-OL,13,Fk{ytt||nottoluvan t{ll{ viikolla,
-OL,14,Fvaikka rakennusty|t jatkuvat viel{
-OL,15,Frakennuksen ulkopuolella.
-OL,16,GToimitusjohtaja Mikko Virtanen kertoo,
-OL,17,Gett{ ensimm{iset taikinat on ajettu
-OL,18,Glinjaston l{pi. H{n sanoo
-OL,19,Gherkistyneens{, kun ensimm{iset
-OL,20,Gkardemummas{kit avattiin. Tuoreen
-OL,21,Gtaikinan tuoksu levisi leipomoon ja
-OL,22,Gkorvasi rakennustuoksun.
-OL,23,K
-OL,26,@lDFLOh
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          TIISTAI    G 5/5
-OL,2,K
-OL,3,BV{{rennettyj{ seteleit{ l|ytynyt
-OL,4,BH{meenlinnassa 600 euron edest{ -
-OL,5,Bpoliisille tehty useita
-OL,6,Brikosilmoituksia
-OL,7,GV{{rennetyill{ seteleill{ on maksettu
-OL,8,Gesimerkiksi kotiin toimitetuista
-OL,9,Gtavaroista ja palveluista.
-OL,10,FH{meen poliisi kertoo, ett{ sen
-OL,11,Falueelta on l|ytynyt v{{rennetty{
-OL,12,Frahaa. Poliisi on kirjannut seitsem{n
-OL,13,Frikosilmoitusta v{{rennettyjen setelien
-OL,14,Fk{yt|st{. Tapaukset ovat H{meenlinnan
-OL,15,Fseudulta.
-OL,16,GV{{r{{ rahaa on p{{tynyt poliisin
-OL,17,Ghaltuun 600 euroa v{{rennettyin{
-OL,18,Gsetelein{: kaksi 50 euron seteli{ ja
-OL,19,Gviisi 100 euron seteli{. Poliisin
-OL,20,Gmukaan on mahdollista, ett{
-OL,21,Gv{{rennettyj{ seteleit{ on edelleen
-OL,22,Gliikkeell{.
-OL,23,K
-OL,26,@ldPaOh

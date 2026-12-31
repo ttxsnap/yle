@@ -3,28 +3,26 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B07.00 Historia: Euroopan suuret
-OL,3,G       08.00 Yle Uutiset 8.00
-OL,4,G       08.05 Avara luonto: El{inten per
-OL,5,G       08.55 Kirjava luonto
-OL,6,G TV2  B06.20 Meid{n maamme - V}rt land
-OL,7,G       06.50 Pikku Kakkonen
-OL,8,G       06.51 Nimip{iv{onnittelu: 31.12.
-OL,9,G       06.53 Hyrr{p{{t (S)
-OL,10,G TeemaB08.00 Kysy l{{k{rilt{ terveydest
-OL,11,G Fem   08.44 Tareq Taylorin ruokamatka
-OL,12,G       09.13 Pakkotango
-OL,13,G       09.42 Egenland
-OL,14,G MTV3 B07.00 Fr|belin Palikat
-OL,15,G       07.45 Lucky Luken uudet seikkail
-OL,16,G 4    B06.00 Bing
-OL,17,G       06.05 Bing ja yst{v{t
-OL,18,G SUB  B06.00 MTV s{{kamera
-OL,19,G       07.30 Monchhichi
-OL,20,G Jim  B09.00 Suomen huutokauppakeisari
-OL,21,G       09.50 IS esitt{{: Sain sen video
-OL,22,G Ava  B04.10 MTV Uutiset Live
-OL,23,G       06.00 MTV Uutiset Live
-OL,24,
-OL,26,@
+OL,2,G TV1  B11.00 Chydeniukset Korhosesta
+OL,3,G       12.00 J{nk{n unelma
+OL,4,G       12.30 Joulukaupan mysteerit (12)
+OL,5,G       13.11 Herrojen Eeva (7)
+OL,6,G TV2  B11.27 Stanley Tucci Italiassa
+OL,7,G       12.10 Reinikainen (S)
+OL,8,G       12.38 Reinikainen (S)
+OL,9,G       13.10 M{kihypyn maailmancup, nai
+OL,10,G TeemaB10.11 KAJ 10
+OL,11,G Fem   12.00 Boy George & Culture Club
+OL,12,G       13.31 Reetta ja Remu - Et s{ tie
+OL,13,G       14.45 Palkkap{iv{ (7)
+OL,14,G MTV3 B11.30 Kauniit ja rohkeat
+OL,15,G       12.00 Big Brother Suomi
+OL,16,G 4    B11.00 J{ttil{iskoira Clifford (7
+OL,17,G       12.45 Vinski ja n{kym{tt|myyspul
+OL,18,G SUB  B11.25 Kuokkavieras Kataja
+OL,19,G       12.20 Kolmosvaihde
+OL,20,G Jim  B11.55 100 Places to Be
+OL,21,G       12.00 Australian rajalla
+OL,22,G Ava  B11.30 Kotoisa
+OL,23,G       12.20 Kuokkavieras Kataja
 FL,4FF,4FF,4FF,4FF,4FF,4FF
