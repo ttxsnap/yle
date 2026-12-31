@@ -3,33 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/6
-OL,2,K
-OL,3,BMM{kihyppy, naiset - Garmisch-Partenkir
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Kvandal Eirin Ma 15 Fettner Lisa
-OL,9,G 2 Prevc Nika       16 Muu voittaja
-OL,10,G 3 Maruyama Nozomi
-OL,11,G 4 Westman Frida
-OL,12,G 5 Freitag Selina
-OL,13,G 6 Hansen Westwold
-OL,14,G 7 Ito Yuki
-OL,15,G 8 Traaserud Heidi
-OL,16,G 9 Pagnier Josephin
-OL,17,G10 Midtskogen Ingvi
-OL,18,G11 Loutitt Alexandr
-OL,19,G12 Stroem Anna-Odin
-OL,20,G13 Mattila Sofia
-OL,21,G14 Vodan Nika
-OL,22,K
-OL,23,BPelaaminen p{{ttyy to 31.12. klo 15.00.
-PN,47702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 2/6
+OL,1,D]G         SUPERTRIPLA 2         G 1/5
 OL,2,K
 OL,3,BMTour de Ski - Miesten kokonaiskilpailu
 OL,5,K
@@ -51,11 +25,11 @@ OL,20,G13 Anttola Niko
 OL,21,G14 Poromaa William
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47703
-SC,0003
+PN,47702
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 3/6
+OL,1,D]G         SUPERTRIPLA 4         G 2/5
 OL,2,K
 OL,3,BMTour de Ski - Naisten kokonaiskilpailu
 OL,5,K
@@ -77,11 +51,11 @@ OL,20,G13 Weng Tiril Udnes
 OL,21,G14 Groetting Karoli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy pe 1.1. klo 15.15.
-PN,47704
-SC,0004
+PN,47703
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 1         G 4/6
+OL,1,D]G         P[IV[N TRIO 1         G 3/5
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -103,11 +77,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy to 31.12. klo 21.00.
-PN,47705
-SC,0005
+PN,47704
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 2         G 5/6
+OL,1,D]G         P[IV[N TRIO 2         G 4/5
 OL,2,K
 OL,3,BM        Otteluiden pistem{{r{t
 OL,5,K
@@ -129,11 +103,11 @@ OL,20,G11 236-240 pistett{
 OL,21,G12 241-245 pistett{
 OL,22,K
 OL,23,BPelaaminen p{{ttyy to 31.12. klo 22.00.
-PN,47706
-SC,0006
+PN,47705
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G 6/6
+OL,1,D]G         P[IV[N TRIO 3         G 5/5
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 1/2
+OL,1,E]         G]                   E   1/1
 OL,2,E]GNELONEN G]E    Torstai 31.12.
 OL,3,U#########^W############################
-OL,4,G10.50GTulossa: The Voice of Finland
-OL,5,G10.55GIS esitt{{: Sain sen videolle
-OL,6,G11.00GJ{ttil{iskoira Clifford (7)
-OL,7,G12.45GVinski ja n{kym{tt|myyspulveri
-OL,8,G     G(7)
-OL,9,G14.20GMatka
-OL,10,G14.55GTulossa: The Voice of Finland
-OL,11,G15.00GKuppilat kuntoon, Gordon Ramsay!
-OL,12,G16.00GKyll{ is{ osaa (7)
-OL,13,G17.50GTulossa: Pient{ pintaremonttia
-OL,14,G17.55GKorisliiga 360
-OL,15,G18.00GEp{tyypillisesti
-OL,16,G19.00GPMMP - KOKO SHOW
-OL,17,G22.30GTulossa: Pelkokerroin - Kauhujen
-OL,18,G     GKartano
-OL,19,G22.35GHaloo Helsinki! - Voiko
-OL,20,G     Genkelitkin eksy{ -
-OL,21,G     Gmusiikkidokumentti
-OL,22,G23.40GVilkku-Maa Nokia Arenalla
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
-PN,30402
-SC,0002
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 2/2
-OL,2,E]GNELONEN G]E    Torstai 31.12.
-OL,3,U#########^W############################
-OL,4,G17.50GTulossa: Pient{ pintaremonttia
-OL,5,G17.55GKorisliiga 360
-OL,6,G18.00GEp{tyypillisesti
-OL,7,G19.00GPMMP - KOKO SHOW
-OL,8,G22.30GTulossa: Pelkokerroin - Kauhujen
-OL,9,G     GKartano
-OL,10,G22.35GHaloo Helsinki! - Voiko
-OL,11,G     Genkelitkin eksy{ -
-OL,12,G     Gmusiikkidokumentti
-OL,13,G23.40GVilkku-Maa Nokia Arenalla
-OL,14,G02.30GPoliisit 2022 (7)
-OL,15,G03.25GKuppilat kuntoon, Gordon Ramsay!
-OL,16,K
+OL,4,G16.00GKyll{ is{ osaa (7)
+OL,5,G17.50GTulossa: Pient{ pintaremonttia
+OL,6,G17.55GKorisliiga 360
+OL,7,G18.00GEp{tyypillisesti
+OL,8,G19.00GPMMP - KOKO SHOW
+OL,9,G22.30GTulossa: Pelkokerroin - Kauhujen
+OL,10,G     GKartano
+OL,11,G22.35GHaloo Helsinki! - Voiko
+OL,12,G     Genkelitkin eksy{ -
+OL,13,G     Gmusiikkidokumentti
+OL,14,G23.40GVilkku-Maa Nokia Arenalla
+OL,15,G02.30GPoliisit 2022 (7)
+OL,16,G03.25GKuppilat kuntoon, Gordon Ramsay!
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

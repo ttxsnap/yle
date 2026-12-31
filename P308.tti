@@ -1,50 +1,22 @@
 DE,Yle TV1 HD
-PN,30801
-SC,0001
+PN,30800
+SC,0000
 PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 1/2
+OL,1,F]G        B]                   D   1/1
 OL,2,F]DSUB     B]DD   Torstai 31.12.
 OL,3,V#########^R############################
-OL,4,G09.50GThe Summit Australia
-OL,5,G11.00GPanttilainaamo
-OL,6,G11.25GKuokkavieras Kataja
-OL,7,G12.20GKolmosvaihde
-OL,8,G12.50GLiikennepoliisit UK
-OL,9,G13.45GSunnuntailounas
-OL,10,G14.05GSunnuntailounas
-OL,11,G14.30GT{m{ on t{m{
-OL,12,G15.15GSuurmestari UK
-OL,13,G16.10GSuomen Vahvin
-OL,14,G17.05GSuurmestari UK: Uuden vuoden
-OL,15,G     Gerikoinen
-OL,16,G18.00GBig Brother Suomi
-OL,17,G19.00GT{m{ on t{m{
-OL,18,G20.00GSuurmestari: Comeback
-OL,19,G21.00GElokuva: Sleeping Dogs
-OL,20,G22.50GElokuva: Corrective Measures
-OL,21,G00.40GLiikennepoliisit UK
-OL,22,G01.30GSiskoni on noita
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,F]G        B]                   D D 2/2
-OL,2,F]DSUB     B]DD   Torstai 31.12.
-OL,3,V#########^R############################
-OL,4,G18.00GBig Brother Suomi
-OL,5,G19.00GT{m{ on t{m{
-OL,6,G20.00GSuurmestari: Comeback
-OL,7,G21.00GElokuva: Sleeping Dogs
-OL,8,G22.50GElokuva: Corrective Measures
-OL,9,G00.40GLiikennepoliisit UK
-OL,10,G01.30GSiskoni on noita
-OL,11,G02.20GPit{{k| olla huolissaan?
-OL,12,G03.05GStadi vs. Lande
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4,G16.10GSuomen Vahvin
+OL,5,G17.05GSuurmestari UK: Uuden vuoden
+OL,6,G     Gerikoinen
+OL,7,G18.00GBig Brother Suomi
+OL,8,G19.00GT{m{ on t{m{
+OL,9,G20.00GSuurmestari: Comeback
+OL,10,G21.00GElokuva: Sleeping Dogs
+OL,11,G22.50GElokuva: Corrective Measures
+OL,12,G00.40GLiikennepoliisit UK
+OL,13,G01.30GSiskoni on noita
+OL,14,G02.20GPit{{k| olla huolissaan?
+OL,15,G03.05GStadi vs. Lande
 OL,16,K
 OL,17,K
 OL,18,K
@@ -52,4 +24,7 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,F]D    TV-ohjelmien hakemisto s.D300
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

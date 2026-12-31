@@ -1,48 +1,77 @@
 DE,Yle TV1 HD
 PN,30901
+SC,0000
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D   1/1
+OL,2,B]DJIM     G]D    Torstai 31.12.
+OL,3,R#########^W############################
+OL,4,G17.00GIS esitt{{: Sain sen videolle
+OL,5,G17.10GBurgerimiehet V{limerell{
+OL,6,G18.00GPoliisit 2017 (7)
+OL,7,G18.30GPoliisit 2017 (7)
+OL,8,G19.00GTulossa: Pelkokerroin - Kauhujen
+OL,9,G     GKartano
+OL,10,G19.05GKuppilat kuntoon, Gordon Ramsay!
+OL,11,G20.00GPanttilainaamo
+OL,12,G20.55GTulossa: Poliisit 24/7
+OL,13,G21.00GErikoisjoukot
+OL,14,G22.00GBurgerimiehet kes{lomalla
+OL,15,G23.00GKetonen & Myllyrinne
+OL,16,G23.35GKetonen & Myllyrinne
+OL,17,G00.10GKuppilat kuntoon, Gordon Ramsay!
+OL,18,G01.00GPoliisit 2017 (7)
+OL,19,G01.30GPoliisit 2017 (7)
+OL,20,G02.00GPoliisit 2017 (7)
+OL,21,G02.30GErikoisjoukot
+OL,22,K
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30902
 SC,0001
 PS,8140
 CT,8,T
 OL,1,B]D        G]                   D D 1/2
 OL,2,B]DJIM     G]D    Torstai 31.12.
 OL,3,R#########^W############################
-OL,4,G10.55GBurgerimiehet V{limerell{
-OL,5,G11.50G100 Places to Be
-OL,6,G11.55G100 Places to Be
-OL,7,G12.00GAustralian rajalla
-OL,8,G12.30GAustralian rajalla
-OL,9,G13.00GSuuri seikkailu
-OL,10,G14.20GSuomen huutokauppakeisari
-OL,11,G15.10GAlaskan j{{lentokentt{
-OL,12,G16.05GSuomen tulli (S)
-OL,13,G16.55GIS esitt{{: Sain sen videolle
-OL,14,G17.00GIS esitt{{: Sain sen videolle
-OL,15,G17.10GBurgerimiehet V{limerell{
-OL,16,G18.00GPoliisit 2017 (7)
-OL,17,G18.30GPoliisit 2017 (7)
-OL,18,G19.00GTulossa: Pelkokerroin - Kauhujen
-OL,19,G     GKartano
-OL,20,G19.05GKuppilat kuntoon, Gordon Ramsay!
-OL,21,G20.00GPanttilainaamo
-OL,22,G20.55GTulossa: Poliisit 24/7
+OL,4,G16.05GSuomen tulli (S)
+OL,5,G16.55GIS esitt{{: Sain sen videolle
+OL,6,G17.00GIS esitt{{: Sain sen videolle
+OL,7,G17.10GBurgerimiehet V{limerell{
+OL,8,G18.00GPoliisit 2017 (7)
+OL,9,G18.30GPoliisit 2017 (7)
+OL,10,G19.00GTulossa: Pelkokerroin - Kauhujen
+OL,11,G     GKartano
+OL,12,G19.05GKuppilat kuntoon, Gordon Ramsay!
+OL,13,G20.00GPanttilainaamo
+OL,14,G20.55GTulossa: Poliisit 24/7
+OL,15,G21.00GErikoisjoukot
+OL,16,G22.00GBurgerimiehet kes{lomalla
+OL,17,G23.00GKetonen & Myllyrinne
+OL,18,G23.35GKetonen & Myllyrinne
+OL,19,G00.10GKuppilat kuntoon, Gordon Ramsay!
+OL,20,G01.00GPoliisit 2017 (7)
+OL,21,G01.30GPoliisit 2017 (7)
+OL,22,G02.00GPoliisit 2017 (7)
 OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30902
+PN,30903
 SC,0002
 PS,8140
 CT,8,T
 OL,1,B]D        G]                   D D 2/2
 OL,2,B]DJIM     G]D    Torstai 31.12.
 OL,3,R#########^W############################
-OL,4,G20.55GTulossa: Poliisit 24/7
-OL,5,G21.00GErikoisjoukot
-OL,6,G22.00GBurgerimiehet kes{lomalla
-OL,7,G23.00GKetonen & Myllyrinne
-OL,8,G23.35GKetonen & Myllyrinne
-OL,9,G00.10GKuppilat kuntoon, Gordon Ramsay!
-OL,10,G01.00GPoliisit 2017 (7)
-OL,11,G01.30GPoliisit 2017 (7)
-OL,12,G02.00GPoliisit 2017 (7)
-OL,13,G02.30GErikoisjoukot
+OL,4,G21.00GErikoisjoukot
+OL,5,G22.00GBurgerimiehet kes{lomalla
+OL,6,G23.00GKetonen & Myllyrinne
+OL,7,G23.35GKetonen & Myllyrinne
+OL,8,G00.10GKuppilat kuntoon, Gordon Ramsay!
+OL,9,G01.00GPoliisit 2017 (7)
+OL,10,G01.30GPoliisit 2017 (7)
+OL,11,G02.00GPoliisit 2017 (7)
+OL,12,G02.30GErikoisjoukot
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K

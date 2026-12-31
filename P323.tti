@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,32301
-SC,0001
+PN,32300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 1/2
+OL,1,G]D          D]                 G   1/1
 OL,2,G]DTV FINLANDD]G   Torstai 31.12.
 OL,3,W###########^T##########################
 OL,4, (CET)
-OL,5, 09.15GRevontulien armoillaETBA
-OL,6, 10.10GChydeniukset ChydeniuksestaG(S)ET
-OL,7,      BA
-OL,8, 11.05GSuuri vainoG(12)ETBA
-OL,9, 12.00GJoutsenlampi-syndroomaG(7)ETBA
-OL,10, 13.00GHerrojen EevaG(7)ET
-OL,11, 14.12GReetta ja Remu - Et s{ tied{ kuka
-OL,12,      Gm{ oon?ETBA
-OL,13, 15.25GJ{nk{n unelmaETBA
-OL,14, 16.00GNimip{iv{onnittelu: 31.12.
-OL,15, 16.05GSuolahden m{kimiehetET
-OL,16, 16.35GVennisen testamenttiETBA
-OL,17, 17.05GOnnen maaG(12)ETBA
-OL,18, 18.05GEl{v{ arkisto: JouluvalkoETBA
-OL,19, 18.22GPaikan kertomaaETBA
-OL,20, 18.30GYle Nyheter TV-nytt 19.30FA
-OL,21, 18.40GTervanpolttajaG(S)ETBA
-OL,22, 19.10GS{landerG(7)BA
-OL,23,D]G    Lis{tietoja sivullaG326
-PN,32302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]D          D]                 G G 2/2
-OL,2,G]DTV FINLANDD]G   Torstai 31.12.
-OL,3,W###########^T##########################
-OL,4, (CET)
-OL,5, 19.29GYle Uutiset 20.30ETFA
-OL,6, 19.55GUrheiluruutuFA
-OL,7, 20.05GToive-elokuva: Levoton Tuhkimo
-OL,8,      G(7)ETBA
-OL,9, 21.35GVuosi vaihtuu 2026ETFA
-OL,10, 23.15GMoneylabETBA
-OL,11, 23.35GBelzebubsG(7)ETBA
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5, 16.00GNimip{iv{onnittelu: 31.12.
+OL,6, 16.05GSuolahden m{kimiehetET
+OL,7, 16.35GVennisen testamenttiETBA
+OL,8, 17.05GOnnen maaG(12)ETBA
+OL,9, 18.05GEl{v{ arkisto: JouluvalkoETBA
+OL,10, 18.22GPaikan kertomaaETBA
+OL,11, 18.30GYle Nyheter TV-nytt 19.30FA
+OL,12, 18.40GTervanpolttajaG(S)ETBA
+OL,13, 19.10GS{landerG(7)BA
+OL,14, 19.29GYle Uutiset 20.30ETFA
+OL,15, 19.55GUrheiluruutuFA
+OL,16, 20.05GToive-elokuva: Levoton Tuhkimo
+OL,17,      G(7)ETBA
+OL,18, 21.35GVuosi vaihtuu 2026ETFA
+OL,19, 23.15GMoneylabETBA
+OL,20, 23.35GBelzebubsG(7)ETBA
 OL,21,K
 OL,22,K
-OL,23,G]D    Lis{tietoja sivullaD326
+OL,23,D]G    Lis{tietoja sivullaG326
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

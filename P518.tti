@@ -5,6 +5,61 @@ PS,8140
 CT,8,T
 OL,1,D]GVarsinais-Suomi     TORSTAI    G 1/5
 OL,2,K
+OL,3,BPoliisille jo 50 h{iri|ilmoitusta
+OL,4,Bilotulitteista Lounais-Suomessa
+OL,5,GIlotulitteiden varomattomasta
+OL,6,Gk{sittelyst{, r{j{hdes{{nn|sten
+OL,7,Grikkomisesta tai j{rjestysrikkomuksesta
+OL,8,Gseuraa aina sakkorangaistus.
+OL,9,FLounais-Suomen poliisille on t{ll{
+OL,10,Fviikolla ilmoitettu 50 ilotulitteesta
+OL,11,Fjohtuneesta h{iri|st{.
+OL,12,GH{iri|ilmoitusten kasvu on ollut
+OL,13,Gnopeaa. Viel{ keskiviikkona poliisi
+OL,14,Gkertoi ilmoituksia tulleen Lounais-
+OL,15,GSuomessa 34.
+OL,16,FTYKSin p{ivystyksest{ kerrotaan, ett{
+OL,17,Filotulitteet eiv{t ole tuoneet
+OL,18,Fpotilaita ainakaan viel{ sinne.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
+OL,2,K
+OL,3,BKulttuuri siivitt{{ Turun matkailua -
+OL,4,BFuuga ja WAM vahvoja vetovoimatekij|it{
+OL,5,GTurun hotelleissa sivutaan koronasulun
+OL,6,Gj{lkeist{ y|pymisenn{tyst{.
+OL,7,GLyhytvuokrauksen voimakas kasvu
+OL,8,Gkiritt{{ kokonaisluvut todenn{k|isesti
+OL,9,Gvuoden 2023 edelle.
+OL,10,FMatkailijoiden y|pymism{{riss{ sivutaan
+OL,11,FTurussa enn{tyksi{ kuluneena vuonna,
+OL,12,Fennakoi kaupungin strategiajohtaja Timo
+OL,13,FAro.
+OL,14,GLokakuun loppuun menness{ Turussa
+OL,15,Grekister|itiin Tilastokeskuksen mukaan
+OL,16,Gyli 761 000 hotelliy|pymist{.
+OL,17,FM{{r{ on vuonna 1995 alkaneen
+OL,18,Fmittaushistorian toiseksi suurin. Vain
+OL,19,Fmatkailun vapauduttua koronakriisin
+OL,20,Fj{lkeen vuonna 2023 y|pymisten m{{r{
+OL,21,Fylitti kuluvan vuoden kehityksen.
+OL,22,K
+OL,23,K
+OL,26,@kdReOh
+PN,51803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
+OL,2,K
 OL,3,BTurku pit{ytyy isoissa ilotulituksissa
 OL,4,B- hetken juhla jokirannassa on halvempi
 OL,5,Bja helpompi j{rjest{{ kuin valoshow
@@ -27,11 +82,11 @@ OL,21,Filmaisuun t{m{ ei vaikuta, sill{
 OL,22,Filotulitustuotteet ovat kehittyneet,
 OL,23,Fkertoo Raita.
 OL,26,@ld@AOhxd@AOh
-PN,51802
-SC,0002
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 2/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BIL: Koronarajoituksia Turussa rikkoneen
 OL,4,Bravintoloitsijan sakkotuomiot kumottiin
@@ -54,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51803
-SC,0003
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 3/5
+OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BJoulun herkut lis{{v{t
 OL,4,Blemmikkipotilaiden m{{r{{ Raisiossa -
@@ -82,59 +137,3 @@ OL,21,Fsy|m{t jouluherkut.
 OL,22,K
 OL,23,K
 OL,26,@ldReOh
-PN,51804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BKatso t{st{, miten uusi vuosi otetaan
-OL,4,Bvastaan eri puolilla Suomea ja paljonko
-OL,5,Bse maksaa
-OL,6,GOsa kaupungeista pit{{ kiinni
-OL,7,Gperinteisest{ ilotulituksesta, sill{
-OL,8,Gvaloshow't voivat maksaa jopa
-OL,9,Gmoninkertaisesti ilotulituksia enemm{n.
-OL,10,FYh{ useampi Suomen kaupunki on
-OL,11,Fvaihtanut vuodenvaihteen ilotulituksen
-OL,12,Fvalo-, musiikki- ja tuliesityksiin.
-OL,13,GNe eiv{t kuitenkaan tule halvemmaksi
-OL,14,Gkuin perinteiset ilotulitukset.
-OL,15,FEsimerkiksi Helsingin pyro- ja
-OL,16,Flaservaloshow maksaa 35 000 euroa, kun
-OL,17,FTurun ilotulitus maksaa 5 000 euroa.
-OL,18,FRovaniemi kertoo ilotulittavansa, koska
-OL,19,Fse on valoesityst{ halvempaa.
-OL,20,GYle kysyi, miten uusi vuosi otetaan
-OL,21,Gvastaan eri puolilla Suomea.
-OL,22,GS{hk|postikyselyyn vastasi 18
-OL,23,Gkaupunkia.
-OL,26,@pdDIo\
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BVarkaat iskiv{t ilotulitekontteihin
-OL,4,BRaisiossa ja Naantalissa - poliisi sai
-OL,5,Btekij{t kiinni
-OL,6,GPoliisi tutkii kahta
-OL,7,Gilotulitekontteihin kohdistunutta
-OL,8,Gvarkausyrityst{ Varsinais-Suomessa.
-OL,9,GEp{illyt tekij{t on otettu kiinni.
-OL,10,FVarkaat yrittiv{t pihist{{
-OL,11,Filotulitteita kahdesta kontista
-OL,12,Fmaanantaiy|n{, mutta ep{onnistuivat,
-OL,13,Fkertoo Lounais-Suomen poliisi.
-OL,14,GPoliisin tiedotteessa kerrotaan, ett{
-OL,15,GRaisiossa ja Naantalissa yritettiin
-OL,16,Gvarastaa ilotulitteita konteista.
-OL,17,GRaisiossa varkausyritys tapahtui
-OL,18,Gpuoleny|n j{lkeen, Naantalissa kolmen
-OL,19,Gj{lkeen y|ll{. Kummassakaan tapauksessa
-OL,20,Gvarkaat eiv{t saaneet anastettua
-OL,21,Gilotulitteita.
-OL,22,K
-OL,23,K
-OL,26,@lDMZOh

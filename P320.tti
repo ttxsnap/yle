@@ -3,26 +3,27 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.00 Chydeniukset Korhosesta
-OL,3,G       12.00 J{nk{n unelma
-OL,4,G       12.30 Joulukaupan mysteerit (12)
-OL,5,G       13.11 Herrojen Eeva (7)
-OL,6,G TV2  B11.27 Stanley Tucci Italiassa
-OL,7,G       12.10 Reinikainen (S)
-OL,8,G       12.38 Reinikainen (S)
-OL,9,G       13.10 M{kihypyn maailmancup, nai
-OL,10,G TeemaB10.11 KAJ 10
-OL,11,G Fem   12.00 Boy George & Culture Club
-OL,12,G       13.31 Reetta ja Remu - Et s{ tie
-OL,13,G       14.45 Palkkap{iv{ (7)
-OL,14,G MTV3 B11.30 Kauniit ja rohkeat
-OL,15,G       12.00 Big Brother Suomi
-OL,16,G 4    B11.00 J{ttil{iskoira Clifford (7
-OL,17,G       12.45 Vinski ja n{kym{tt|myyspul
-OL,18,G SUB  B11.25 Kuokkavieras Kataja
-OL,19,G       12.20 Kolmosvaihde
-OL,20,G Jim  B11.55 100 Places to Be
-OL,21,G       12.00 Australian rajalla
-OL,22,G Ava  B11.30 Kotoisa
-OL,23,G       12.20 Kuokkavieras Kataja
+OL,2,G TV1  B18.00 Yle Uutiset 18.00
+OL,3,G       18.21 Yle Uutiset Uutis-Suomi
+OL,4,G       18.30 [itee - Sisulla voittoon
+OL,5,G       19.00 Dokumentti: Pauli Mustaj{r
+OL,6,G TV2  B17.25 M{kihypyn maailmancup, mie
+OL,7,G       18.45 Reinikainen (S)
+OL,8,G       19.12 Reinikainen (S)
+OL,9,G       19.40 Er{tulilla
+OL,10,G TeemaB18.00 Sata p{iv{{ kotona (7)
+OL,11,G Fem   18.06 Tyra-pennun seikkailut
+OL,12,G       18.10 Aikamatka: Noitajahti (12)
+OL,13,G       18.39 Norjan RSO: Klassisia hitt
+OL,14,G MTV3 B17.15 Stadi vs. Lande
+OL,15,G       18.05 Kauniit ja rohkeat
+OL,16,G 4    B18.00 Ep{tyypillisesti
+OL,17,G       19.00 PMMP - KOKO SHOW
+OL,18,G SUB  B18.00 Big Brother Suomi
+OL,19,G       19.00 T{m{ on t{m{
+OL,20,G Jim  B18.00 Poliisit 2017 (7)
+OL,21,G       18.30 Poliisit 2017 (7)
+OL,22,G Ava  B17.10 Elokuva: Uudenvuoden lupau
+OL,23,G       19.00 Unelma-asunto auringon alt
+OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

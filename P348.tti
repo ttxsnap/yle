@@ -3,62 +3,7 @@ PN,34801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
-OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 10.02 Koko Suomen Radio
-OL,5,GJuontajana Janne Jauhiainen. WhatsApp -
-OL,6,Gviesti studioon 040 14 55 666.
-OL,7,A---------------------------------------
-OL,8,BKlo 11.02 Koko Suomen Radio
-OL,9,GJuontajana Janne Jauhiainen. WhatsApp -
-OL,10,Gviesti studioon 040 14 55 666.
-OL,11,A---------------------------------------
-OL,12,BKlo 12.07 Paikka auringossa - Jyrki
-OL,13,BHakanen
-OL,14,GJuontajana Jyrki Hakanen.
-OL,15,K
-OL,16,GRUMBA TRE - Oili Aili
-OL,17,GANITA HIRVONEN - Etk| voisi alkaa
-OL,18,Guudestaan
-OL,19,GHENKKA - Pelottaako sua
-OL,20,GPAULA KOIVUNIEMI - Kapteeni Aika
-OL,21,GFREDERIK - Jos ollaan yhdess{ viimeisen
-OL,22,Gkerran
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-PN,34802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
-OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 13.02 Radio Suomi l{hell{si
-OL,5,GJuontajana Anna Sir`n.
-OL,6,A---------------------------------------
-OL,7,BKlo 14.02 Radio Suomi l{hell{si
-OL,8,GJuontajana Anna Sir`n.
-OL,9,A---------------------------------------
-OL,10,BKlo 15.02 Radio Suomi l{hell{si
-OL,11,GJuontajana Anna Sir`n.
-OL,12,A---------------------------------------
-OL,13,BKlo 16.09 Radio Suomen Alkuilta - Jenny
-OL,14,BLehtinen
-OL,15,GSuorassa l{hetyksess{ nautitaan
-OL,16,Gmonipuolisesta musiikista,
-OL,17,Gajankohtaisista liikennetiedoista ja
-OL,18,Gp{iv{n puheenaiheista rennolla
-OL,19,Gotteella. Hypp{{ mukaan miss{ ja
-OL,20,Gmilloin vain - autossa, kotona tai
-OL,21,Gty|paikalla. L{het{ viesti studioon
-OL,22,GWhatsAppilla numeroon 040 1455 666.
-OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,26,@|DGNOh
-PN,34803
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
 OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.07 Radio Suomen Alkuilta - Jenny
@@ -82,11 +27,11 @@ OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
 OL,26,@sDGNOh
-PN,34804
-SC,0004
+PN,34802
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
 OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 17.35 Sadan vuoden Meris{{
@@ -103,11 +48,65 @@ OL,14,GLis{ksi selvit{mme miten omaan Meris{{-
 OL,15,Gtiedotteisiinsa suhtautuvat briti ja
 OL,16,Gruotsalaiset. Toimittajana on Antti
 OL,17,GKarhum{ki.
-OL,18,A---------------------------------------
-OL,19,BKlo 18.02 Radio Suomen Urheiluilta
-OL,20,GRadio Suomen Urheiluilta kertoo t{m{n
-OL,21,Ghetken t{rkeimm{t asiat ja ilmi|t
-OL,22,Gurheilusta. Markus Turunen
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.02 Radio Suomen Urheiluilta
+OL,5,GRadio Suomen Urheiluilta kertoo t{m{n
+OL,6,Ghetken t{rkeimm{t asiat ja ilmi|t
+OL,7,Gurheilusta. Juontajina ovat Markus
+OL,8,GTurunen ja Vesa Winberg.
+OL,9,K
+OL,10,GL{hetyksess{ niputetaan urheiluvuotta
+OL,11,G2026 ja katsahdetaan my|s tulevaan
+OL,12,Gvuoteen 2027.
+OL,13,K
+OL,14,GAvaustunnin raadissa ovat
+OL,15,Gurheilutoimittajat Pekka Holopainen ja
+OL,16,GAtte Husu.
+OL,17,A---------------------------------------
+OL,18,BKlo 19.02 Radio Suomen Urheiluilta
+OL,19,GRadio Suomen Urheiluilta kertoo t{m{n
+OL,20,Ghetken t{rkeimm{t asiat ja ilmi|t
+OL,21,Gurheilusta. Markus Turunen
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.03 Radio Suomen Urheiluilta
+OL,5,GRadio Suomen Urheiluilta kertoo t{m{n
+OL,6,Ghetken t{rkeimm{t asiat ja ilmi|t
+OL,7,Gurheilusta. Markus Turunen
+OL,8,A---------------------------------------
+OL,9,BKlo 22.03 Uusivuosi Radio Suomessa
+OL,10,GAnna Ker{nen
+OL,11,A---------------------------------------
+OL,12,BKlo 23.02 Vuosi vaihtuu
+OL,13,GAnna Ker{nen
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
 PN,34805
 SC,0005
@@ -116,21 +115,21 @@ CT,8,T
 OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
 OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 19.02 Radio Suomen Urheiluilta
+OL,4,BKlo 20.03 Radio Suomen Urheiluilta
 OL,5,GRadio Suomen Urheiluilta kertoo t{m{n
 OL,6,Ghetken t{rkeimm{t asiat ja ilmi|t
 OL,7,Gurheilusta. Markus Turunen
 OL,8,A---------------------------------------
-OL,9,BKlo 20.03 Radio Suomen Urheiluilta
-OL,10,GRadio Suomen Urheiluilta kertoo t{m{n
-OL,11,Ghetken t{rkeimm{t asiat ja ilmi|t
-OL,12,Gurheilusta. Markus Turunen
-OL,13,A---------------------------------------
-OL,14,BKlo 22.03 Uusivuosi Radio Suomessa
-OL,15,GAnna Ker{nen
-OL,16,A---------------------------------------
-OL,17,BKlo 23.02 Vuosi vaihtuu
-OL,18,GAnna Ker{nen
+OL,9,BKlo 22.03 Uusivuosi Radio Suomessa
+OL,10,GAnna Ker{nen
+OL,11,A---------------------------------------
+OL,12,BKlo 23.02 Vuosi vaihtuu
+OL,13,GAnna Ker{nen
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

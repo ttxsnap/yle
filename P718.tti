@@ -1,30 +1,84 @@
 DE,Yle TV1 HD
-PN,71800
-SC,0000
+PN,71801
+SC,0001
 PS,8140
-OL,1,D]FSPORT         INDEXF700 TORSDAG  1/1
-OL,2,K
-OL,3,GSidan anv{nds inte f|r n}gon nyhet.
-OL,4,GListan p} nyheter hittar du p}
-OL,5,GL|psedeln 700. Vi uppdaterar nyheterna
-OL,6,Gregelbundet.
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 TISDAG G 1/3
+OL,2,BTvisten om ishockeyligan forts{tter
+OL,3,Befter }rsskiftet - parterna {nnu oeniga
+OL,4,GRepresentanter f|r de sex
+OL,5,Gutbrytarklubbarna tr{ffade f|retr{dare
+OL,6,Gf|r FM-ligan p} m}ndagen. [nnu p}
+OL,7,Gtisdagen var man inte |verens om hur
+OL,8,Gman skulle informera om l{get.
+OL,9,FEn diskussion mellan FM-ligan och de
+OL,10,Fsex klubbarna som vill grunda en ny
+OL,11,Fishockeyliga f|rdes p} m}ndagen. De sex
+OL,12,Fklubbarna best}r av HIFK, Jokerit,
+OL,13,FTappara, TPS, Kiekko-Espoo och JYP.
+OL,14,GFM-ligans |vriga klubbar har meddelat
+OL,15,Gatt de inte {mnar delta i en ny liga.
+OL,16,FEnligt FM-ligan f|rdes diskussionerna
+OL,17,Fp} m}ndagen i god anda. Enligt ligans
+OL,18,Ftolkning kommer den p}g}ende FM-
+OL,19,Fligas{songen att spelas klart som
+OL,20,Fplanerat, skriver ligan i sitt
+OL,21,Fpressmeddelande.
+OL,22,K
+OL,23,D]F                svenska.yle.fi/sport
+OL,26,@kDIROh
+PN,71802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 TISDAG G 2/3
+OL,2,BSonja Leinamo {r }rets |verraskning
+OL,3,Butan utropstecken
+OL,4,GSonja Leinamo g|r en succ`s{song s} h{r
+OL,5,Gl}ngt efter f|r{ndringar i skyttet. N{r
+OL,6,Gv{rldscupen forts{tter f}r vi se om den
+OL,7,Gfina inledningen h}ller i sig.
+OL,8,FD{r som de finska skidskyttarna med
+OL,9,FSuvi Minkkinen i spetsen inte n}tt
+OL,10,F|nskad niv} har Sonja Leinamo varit
+OL,11,Fmotsatsen.
+OL,12,G24-}ringen har tagit ett stort steg
+OL,13,Gfram}t och har haft en pangstart p}
+OL,14,Gs{songen.
+OL,15,FSonja Leinamo skr{llde redan i fjol i
+OL,16,Fs{songs|ppningen genom att knipa en
+OL,17,Fandra plats. Den h{r s{songen gjorde
+OL,18,Fhon det igen p} hemmaplan.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]F                svenska.yle.fi/sport
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,71803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]FSPORT         INDEXF700 TISDAG G 3/3
+OL,2,BBorde Anaheim trejda Mikael Granlund?
+OL,3,BNHL-podden tar tempen p} finl{ndska
+OL,4,Bspelarmarknaden
+OL,5,GMikael Granlund g|r sitt livs s{song i
+OL,6,GAnaheim - borde han f} chansen att
+OL,7,Gvinna Stanley Cup {nnu i v}r?
+OL,8,FSpelarmarknaden tar s} sm}ningom fart i
+OL,9,FNHL och en stor fr}ga {r s}klart vilka
+OL,10,Ffinl{ndare som kan f} flytta d}
+OL,11,Ftopplagen rustar upp.
+OL,12,GDen med l{gsta odds just nu verkar vara
+OL,13,GTeuvo Ter{v{inen, som g|r en stabil
+OL,14,Gs{song i Chicago Blackhawks.
+OL,15,FRasmus Ristolainen och Jesperi
+OL,16,FKotkaniemi {r andra namn som n{mns i
+OL,17,Fspekulationerna, men om man fr}gar
+OL,18,FAnders Nordenswan borde Mikael Granlund
+OL,19,Ftv{rtom vara det hetaste namnet.
+OL,20,GMen hur sannolikt {r det att Anaheim
+OL,21,Gskulle vilja s{lja sin nya lagkapten?
+OL,22,K
+OL,23,D]F                svenska.yle.fi/sport
+OL,26,@ndDIOh

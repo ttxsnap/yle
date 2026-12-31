@@ -6,33 +6,6 @@ CT,8,T
 OL,1,D]D                              GG 1/5
 OL,2,D]GYle Radio Suomi   Torstai 31.12.
 OL,3,T#######################################
-OL,4, 10.02GKoko Suomen RadioC>348
-OL,5, 11.00GYle Uutiset
-OL,6, 11.02GKoko Suomen RadioC>348
-OL,7, 12.00GYle Uutiset ja s{{
-OL,8, 12.05GUrheiluradio
-OL,9, 12.07GPaikka auringossa - Jyrki Hakanen
-OL,10,      C>348
-OL,11, 12.45GMeris{{
-OL,12, 12.55GPaikka auringossa
-OL,13, 13.00GYle Uutiset
-OL,14, 13.02GRadio Suomi l{hell{siC>348
-OL,15, 14.00GYle Uutiset
-OL,16, 14.02GRadio Suomi l{hell{siC>348
-OL,17, 15.00GYle Uutiset
-OL,18, 15.02GRadio Suomi l{hell{siC>348
-OL,19, 16.00GYle Uutiset ja s{{
-OL,20, 16.07GUrheiluradio
-OL,21, 16.09GRadio Suomen Alkuilta - Jenny
-OL,22,      GLehtinenC>348
-OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]D                              GG 2/5
-OL,2,D]GYle Radio Suomi   Torstai 31.12.
-OL,3,T#######################################
 OL,4, 17.00GYle Uutiset ja s{{
 OL,5, 17.05GUrheiluradio
 OL,6, 17.07GRadio Suomen Alkuilta - Jenny
@@ -53,11 +26,11 @@ OL,20, 21.02GUrheiluradio
 OL,21, 21.07GUusivuosi Radio Suomessa - Anna
 OL,22,      GKer{nen
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34203
-SC,0003
+PN,34202
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 3/5
+OL,1,D]D                              GG 2/5
 OL,2,D]GYle Radio Suomi   Torstai 31.12.
 OL,3,T#######################################
 OL,4, 21.50GMeris{{
@@ -80,11 +53,11 @@ OL,20, 03.00GYle Uutiset
 OL,21, 03.02GKissankehto - Susanna Vainiola
 OL,22, 03.57GY|radio
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34204
-SC,0004
+PN,34203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 4/5
+OL,1,D]D                              GG 3/5
 OL,2,D]GYle Radio Suomi   Perjantai 1.1.
 OL,3,T#######################################
 OL,4, 04.00GYle Uutiset ja s{{
@@ -107,11 +80,11 @@ OL,20, 07.53GUusivuosi Radio Suomessa
 OL,21, 08.00GYle Uutiset ja s{{
 OL,22, 08.05GUusivuosi Radio Suomessa
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
-PN,34205
-SC,0005
+PN,34204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]D                              GG 5/5
+OL,1,D]D                              GG 4/5
 OL,2,D]GYle Radio Suomi   Perjantai 1.1.
 OL,3,T#######################################
 OL,4, 08.10GJuha Laaksosen luontoretki
@@ -133,4 +106,31 @@ OL,19, 13.02GPaikka auringossa - Jyrki Hakanen
 OL,20, 14.00GYle Uutiset
 OL,21, 14.02GUusivuosi Radio Suomessa
 OL,22, 15.00GYle Uutiset
+OL,23,G]  GGDLis{tietoja sivuilla 344-348
+PN,34205
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]D                              GG 5/5
+OL,2,D]GYle Radio Suomi   Perjantai 1.1.
+OL,3,T#######################################
+OL,4, 15.02GUusivuosi Radio Suomessa
+OL,5, 12.55GUusivuosi Radio Suomessa
+OL,6, 13.00GYle UutisetFA
+OL,7, 13.02GPaikka auringossa - Jyrki Hakanen
+OL,8,      FA
+OL,9, 14.00GYle UutisetFA
+OL,10, 14.02GUusivuosi Radio Suomessa
+OL,11, 15.00GYle UutisetFA
+OL,12, 15.02GUusivuosi Radio Suomessa
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,G]  GGDLis{tietoja sivuilla 344-348

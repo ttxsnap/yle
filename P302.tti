@@ -1,55 +1,29 @@
 DE,Yle TV1 HD
-PN,30201
-SC,0001
+PN,30200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 1/2
+OL,1,D]         G]                    D  1/1
 OL,2,D]GTV2     G]D    Torstai 31.12.
 OL,3,T#########^W############################
-OL,4, 10.00GViidakkokirjaG(7)ETC>357 &353
-OL,5, 11.16GLuontop{iv{kirjaBAC>353
-OL,6, 11.27GStanley Tucci ItaliassaBAC>353
-OL,7, 12.10GReinikainenG(S)ETBAC>353
-OL,8, 12.38GReinikainenG(S)ETBAC>353
-OL,9, 13.10GM{kihypyn maailmancup, naisten
-OL,10,      Gsuurm{en karsintaFA
-OL,11, 14.20GEr{tulillaETBAC>353
-OL,12, 14.55GM{kihypyn maailmancup, naisten
-OL,13,      Gsuurm{kiFA
-OL,14, 16.35GBMX - Do or dieETBAC>353
-OL,15, 16.53GSuolahden m{kimiehetETC>353
-OL,16, 17.25GM{kihypyn maailmancup, miesten
-OL,17,      Gsuurm{en karsintaFA
-OL,18, 18.45GReinikainenG(S)ETBAC>354
-OL,19, 19.12GReinikainenG(S)ETBAC>354
-OL,20, 19.40GEr{tulillaETC>354
-OL,21, 20.10GMoneylabETBAC>354
+OL,4, 15.04GM{kihypyn maailmancup, naisten
+OL,5,      Gsuurm{kiBA
+OL,6, 17.10GSuolahden m{kimiehetETC>353
+OL,7, 17.25GM{kihypyn maailmancup, miesten
+OL,8,      Gsuurm{en karsintaFA
+OL,9, 18.45GReinikainenG(S)ETBAC>354
+OL,10, 19.12GReinikainenG(S)ETBAC>354
+OL,11, 19.40GEr{tulillaETC>354
+OL,12, 20.10GMoneylabETBAC>354
+OL,13, 20.30GNo Plan BG(S)ETBAC>354
+OL,14, 21.00GHormonit!G(7)ETBAC>354
+OL,15, 21.45GBelzebubsG(7)ETBAC>354
+OL,16, 22.10GR{j{hdysherkk{G(16)ETBAC>354
+OL,17, 22.30G[l{ koske!G(7)ETBAC>354
+OL,18, 23.01GOlaus ja amerikkalainen unelma
+OL,19,      G(S)ETBAC>354
+OL,20, 23.25GMetsuriETBAC>354
+OL,21,K
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]         G]                    DD 2/2
-OL,2,D]GTV2     G]D    Torstai 31.12.
-OL,3,T#########^W############################
-OL,4, 20.30GNo Plan BG(S)ETBAC>354
-OL,5, 21.00GHormonit!G(7)ETBAC>354
-OL,6, 21.45GBelzebubsG(7)ETBAC>354
-OL,7, 22.10GR{j{hdysherkk{G(16)ETBAC>354
-OL,8, 22.30G[l{ koske!G(7)ETBAC>354
-OL,9, 23.01GOlaus ja amerikkalainen unelma
-OL,10,      G(S)ETBAC>354
-OL,11, 23.25GMetsuriETBAC>354
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,G]DTV2 huomennaD311  ylihuomennaD316
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

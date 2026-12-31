@@ -5,25 +5,25 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 19
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GMolnigheten {r riklig. S|derifr}n ett
-OL,7,Gvidstr{ckt nederb|rdsomr}de drar in, i
-OL,8,Glandets s|dra del det kommer mest regn
-OL,9,Goch i mellersta och norra delar sn|
-OL,10,Geller sn|blandat regn.
-OL,11,K
-OL,12,FUtsikterna fram till i morgon
-OL,13,Feftermiddag:G
-OL,14,K
-OL,15,FI landets s|dra del:G
-OL,16,GMulet, regn eller sn|blandat regn. I
-OL,17,Gmorgon bitti t{mligen uppeh}ll, i
-OL,18,Gmorgon p} dagen igen regn eller
-OL,19,Gsn|blandat regn. Temperaturen {r 0...+4
+OL,6,GV{dret {r ostadigt. Det f|rekommer
+OL,7,Gtidvis regn, sn|blandat regn eller
+OL,8,Gsn|fall n{stan i hela landet under de
+OL,9,Gn{rmaste dygnet.
+OL,10,K
+OL,11,FUtsikterna fram till i morgon kv{ll:G
+OL,12,K
+OL,13,FI landets s|dra del:G
+OL,14,GMulet och allm{nt regn eller duggregn.
+OL,15,GI morgon bitti tillf{lligt mest
+OL,16,Guppeh}ll, men p} dagen }ter regn eller
+OL,17,Gsn|blandat regn. Senare p}
+OL,18,Geftermiddagen fr}n sydv{st mest
+OL,19,Guppeh}ll. Temperaturen {r +1...+4
 OL,20,Ggrader. Svag eller m}ttlig vind mellan
-OL,21,G|st och syd|st.
+OL,21,Gsyd och ost.
 OL,22,K
 OL,23,K
 PN,76102
@@ -32,48 +32,48 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 19
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets mellersta del:G
-OL,7,GMulet och i b|rjan mest uppeh}ll, fr}n
-OL,8,Gi kv{ll sn|blandat regn eller sn|.
-OL,9,GTemperaturen {r +2...-3 grader. Svag
-OL,10,Geller m}ttlig |stlig vind.
-OL,11,K
-OL,12,FI landets norra del:G
-OL,13,GMulet och lokalt l{tt sn|fall. I natt
-OL,14,Gsydifr}n sn|blandat regn eller sn|, i
-OL,15,Gnorra lappland uppeh}ll. Temperaturen
-OL,16,G{r mest -1...-10 grader, i norra
-OL,17,GLappland -8...-20 grader. Svag vind,
-OL,18,Gfr}n i natt mest m}ttlig |stlig vind.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
+OL,6,FI landets mellersta del samt i v{stra
+OL,7,Fdelen av Norra \sterbotten och
+OL,8,FKajanaland:G
+OL,9,GMulet och s|derifr}n regn, sn|blandat
+OL,10,Gregn eller sn|fall. I morgon bitti
+OL,11,Gtillf{lligt mest uppeh}ll, men p} dagen
+OL,12,Gs|derifr}n }ter regn, sn|blandat regn
+OL,13,Geller sn|fall. Temperaturen {r -2...+2
+OL,14,Ggrader. Svag eller m}ttlig ostlig till
+OL,15,Gsydostlig vind.
+OL,16,K
+OL,17,FI nord|stra \sterbotten och Lappland:G
+OL,18,GMest mulet och lokalt l{tt sn|fall. I
+OL,19,Gmorgon bitti s|derifr}n mera allm{nt
+OL,20,Gsn|fall, i norra Lappland f|rst i
+OL,21,Gkv{ll. Temperaturen {r -2...-10 grader,
+OL,22,Gi norra Lappland {r det lokalt kallare.
+OL,23,GSm}ningom tilltagande vind omkring ost.
 PN,76103
 SC,0003
 PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 12
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 19
 OL,4,WW +/o//!
 OL,5,K
 OL,6,CTrafikv{dret:G
-OL,7,GV{glaget blir d}ligt p} kv{llen och
-OL,8,Gnatten i landskapen S|dra Karelen och
-OL,9,GS|dra Savolax p.g.a. sn|fall eller
-OL,10,Gsn|blandat regn.
-OL,11,K
-OL,12,GV{glaget blir d}ligt p} natten och
-OL,13,Gmorgonen i landets mellersta del och i
-OL,14,Glandskapen Norra \sterbotten och
-OL,15,GKajanaland p.g.a. sn|fall eller
-OL,16,Gsn|blandat regn.
-OL,17,K
+OL,7,GV{glaget blir d}ligt fr}n och med
+OL,8,Gnatten i landets mellersta del och i
+OL,9,Glandskapen Norra \sterbotten och
+OL,10,GKajanaland p.g.a. sn|fall eller
+OL,11,Gsn|blandat regn.
+OL,12,K
+OL,13,GV{glaget blir d}ligt i morgon p}
+OL,14,Geftermiddagen i landskapen P{ij{nne-
+OL,15,GTavastland, Kymmenedalen, S|dra Karelen
+OL,16,Goch Lappland p.g.a. sn|fall eller
+OL,17,Gsn|blandat regn.
 OL,18,K
 OL,19,K
 OL,20,K
