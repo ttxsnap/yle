@@ -3,51 +3,78 @@ PN,76101
 SC,0001
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 1/2
+OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 30.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,GV{dret {r molnigt. I stora delar av
-OL,7,Glandet f|rekommer det tidvis l{tt
-OL,8,Gsn|fall, som f|rsvagas under natten.
-OL,9,K
-OL,10,FUtsikterna fram till i morgon kv{ll:G
+OL,6,GMolnigheten {r riklig. Lokalt
+OL,7,Gf|rekommer det l{tt sn|fall, i s|der
+OL,8,Gocks} regn. P} eftermiddagen drar ett
+OL,9,Gvidstr{ckt nederb|rdsomr}de in
+OL,10,Gs|derifr}n.
 OL,11,K
-OL,12,FI landets s|dra del:G
-OL,13,GMolet och lokalt regnskurar. Fr}n i
-OL,14,Gmorgon bitti lokalt dimma. P}
-OL,15,Geftermiddagen s|derifr}n regn.
-OL,16,GTemperaturen {r 0...+4 grader. Svag
-OL,17,Gvind, p} eftermiddagen m}ttlig
-OL,18,Gsydostlig vind.
-OL,19,K
-OL,20,FI landets mellersta:G
-OL,21,GMulet och till en b|rjan lokalt
-OL,22,Gsn|fall. Temperaturen {r +1...-3
-OL,23,Ggrader. Mest svag vind.
+OL,12,FUtsikterna fram till i morgon bitti:G
+OL,13,K
+OL,14,FI landets s|dra del:G
+OL,15,GMolnigt och lokalt regnskurar eller
+OL,16,Gbyar av sn|blandat regn. P} f|rmiddagen
+OL,17,Gp} m}nga h}ll dimma. Fr}n eftermiddagen
+OL,18,Gregn. Temperaturen {r 0...+4 grader.
+OL,19,GSvag vind, p} eftermiddagen m}ttlig
+OL,20,Gsydostlig vind.
+OL,21,K
+OL,22,K
+OL,23,K
 PN,76102
 SC,0002
 PS,8140
 CT,8,T
-OL,1, S `"rr(  G                       G 2/2
+OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 30.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets norra del:G
-OL,7,GMulet och lokalt l{tt sn|fall.
-OL,8,GTemperaturen {r mest 0...-5 grader, i
-OL,9,Gmellersta och norra Lappland -5...-15
-OL,10,Ggrader. Svag vind.
+OL,6,FI landets mellersta del:G
+OL,7,GMolnigt och lokalt l{tta sn|byar. P}
+OL,8,Gkv{llen fr}n omr}dets s|dra del
+OL,9,Gsn|blandat regn och sn|. Temperaturen
+OL,10,G{r +2...-3 grader. Mest svag vind.
 OL,11,K
-OL,12,CTrafikv{dret:G
-OL,13,GV{glaget {r d}ligt till en b|rjan i
-OL,14,Glandskapen Norra Savolax, Norra Karelen
-OL,15,Goch Kajanaland och i f|ljande kommuner
-OL,16,Gi Norra \sterbotten: Pudasj{rvi,
-OL,17,GTaivalkoski och Kuusamo p.g.a. sn|fall
-OL,18,Geller sn|blandat regn.
+OL,12,FI landets norra del:G
+OL,13,GMolnigt och lokalt l{tt sn|fall.
+OL,14,GTemperaturen {r mest -1...-10 grader, i
+OL,15,Gnorra Lappland -8...-15 grader. Svag
+OL,16,Gvind.
+OL,17,K
+OL,18,CTrafikv{dret:G
+OL,19,GV{glaget blir d}ligt p} kv{llen och
+OL,20,Gnatten i landskapen S|dra Karelen och
+OL,21,GS|dra Savolax p.g.a. sn|fall eller
+OL,22,Gsn|blandat regn.
+OL,23,K
+PN,76103
+SC,0003
+PS,8140
+CT,8,T
+OL,1, S `"rr(  G                       G 3/3
+OL,2,D]S$.-b  GMeteorologiska Institutet
+OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 6
+OL,4,WW +/o//!
+OL,5,K
+OL,6,GV{glaget blir d}ligt p} efternatten i
+OL,7,Glandets mellersta del och i landskapen
+OL,8,GNorra \sterbotten och Kajanaland p.g.a.
+OL,9,Gsn|fall eller sn|blandat regn.
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

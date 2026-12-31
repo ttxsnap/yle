@@ -5,20 +5,20 @@ PS,8140
 CT,8,T
 OL,1,B]DNBA/IT[ (82 OTTELUA)  D]G      G 1/5
 OL,2,K
-OL,3,FBoston             32 24  8  75,0
+OL,3,FBoston             33 25  8  75,8
 OL,4,FPhiladelphia       33 22 11  66,7
-OL,5,FMiami              33 20 13  60,6
-OL,6,FAtlanta            32 19 13  59,4
-OL,7,FDetroit            32 19 13  59,4
+OL,5,FDetroit            33 20 13  60,6
+OL,6,FMiami              33 20 13  60,6
+OL,7,FAtlanta            32 19 13  59,4
 OL,8,FOrlando            32 17 15  53,1
 OL,9,BNew York           32 16 16  50,0
 OL,10,BCleveland          33 15 18  45,5
 OL,11,BIndiana            33 15 18  45,5
 OL,12,BCharlotte          32 14 18  43,8
-OL,13,GToronto            32 13 19  40,6
-OL,14,GChicago            32 13 19  40,6
+OL,13,GToronto            33 14 19  42,4
+OL,14,GChicago            33 13 20  39,4
 OL,15,GBrooklyn           33 12 21  36,4
-OL,16,GWashington         33 12 21  36,4
+OL,16,GWashington         34 12 22  35,3
 OL,17,GMilwaukee          34  5 29  14,7
 OL,18,K
 OL,19,K
@@ -44,7 +44,7 @@ OL,11,BPortland           33 18 15  54,5
 OL,12,BPhoenix            32 16 16  50,0
 OL,13,GGolden State       33 16 17  48,5
 OL,14,GUtah               33  9 24  27,3
-OL,15,GNew Orleans        34  8 26  23,5
+OL,15,GNew Orleans        35  8 27  22,9
 OL,16,GLA Clippers        32  6 26  18,8
 OL,17,GSacramento         31  4 27  12,9
 OL,18,K
@@ -60,26 +60,26 @@ CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G      G 3/5
 OL,2,K
 OL,3,B31.12.
-OL,4, Detroit       - New Orleans   F02.00
-OL,5, Toronto       - Washington    F02.30
-OL,6, Chicago       - Boston        F03.00
-OL,7, Utah          - New York      F04.00
-OL,8, Phoenix       - Philadelphia  F04.00
-OL,9, Golden State  - Houston       F05.00
-OL,10, Charlotte     - San Antonio   F20.00
-OL,11, Indiana       - Orlando       F22.00
-OL,12, Cleveland     - LA Clippers   F22.00
-OL,13, Atlanta       - Milwaukee     F22.00
-OL,14, Minnesota     - Denver        F23.00
+OL,4, Charlotte     - San Antonio   F20.00
+OL,5, Indiana       - Orlando       F22.00
+OL,6, Cleveland     - LA Clippers   F22.00
+OL,7, Atlanta       - Milwaukee     F22.00
+OL,8, Minnesota     - Denver        F23.00
+OL,9,K
+OL,10,B01.01.
+OL,11, Sacramento    - Brooklyn      F01.00
+OL,12, Oklahoma      - Miami         F03.00
+OL,13, New Orleans   - LA Lakers     F03.00
+OL,14, Phoenix       - New York      F04.00
 OL,15,K
-OL,16,B01.01.
-OL,17, Sacramento    - Brooklyn      F01.00
-OL,18, Oklahoma      - Miami         F03.00
-OL,19, New Orleans   - LA Lakers     F03.00
-OL,20, Phoenix       - New York      F04.00
-OL,21,K
-OL,22,B02.01.
-OL,23, Washington    - San Antonio   F00.00
+OL,16,B02.01.
+OL,17, Washington    - San Antonio   F00.00
+OL,18, Toronto       - LA Clippers   F02.30
+OL,19, Detroit       - Orlando       F02.30
+OL,20, Milwaukee     - Philadelphia  F03.00
+OL,21, Houston       - Dallas        F03.30
+OL,22, Utah          - Boston        F04.30
+OL,23, Charlotte     - Cleveland     F20.00
 PN,27904
 SC,0004
 PS,8140

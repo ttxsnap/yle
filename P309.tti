@@ -1,22 +1,50 @@
 DE,Yle TV1 HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8140
-OL,1,B]D        G]                   D   1/1
-OL,2,B]DJIM     G]D    Keskiviikko 30.12.
+CT,8,T
+OL,1,B]D        G]                   D D 1/2
+OL,2,B]DJIM     G]D    Torstai 31.12.
 OL,3,R#########^W############################
-OL,4,G21.30GPanttilainaamo
-OL,5,G22.25GTulossa: Pelkokerroin - Kauhujen
-OL,6,G     GKartano
-OL,7,G22.30GErikoisjoukot
-OL,8,G23.25GBurgerimiehet kes{lomalla
-OL,9,G00.25GKetonen & Myllyrinne
-OL,10,G01.00GKetonen & Myllyrinne
-OL,11,G01.35GSami Kieksi - Digihuijaukset
-OL,12,G02.30GErikoisjoukot
-OL,13,G03.25GKuppilat kuntoon, Gordon Ramsay!
-OL,14,K
-OL,15,K
+OL,4,G09.00GSuomen huutokauppakeisari
+OL,5,G09.50GIS esitt{{: Sain sen videolle
+OL,6,G09.55GIS esitt{{: Sain sen videolle
+OL,7,G10.05GAlaskan j{{lentokentt{
+OL,8,G10.55GBurgerimiehet V{limerell{
+OL,9,G11.50G100 Places to Be
+OL,10,G11.55G100 Places to Be
+OL,11,G12.00GAustralian rajalla
+OL,12,G12.30GAustralian rajalla
+OL,13,G13.00GSuuri seikkailu
+OL,14,G14.20GSuomen huutokauppakeisari
+OL,15,G15.10GAlaskan j{{lentokentt{
+OL,16,G16.05GSuomen tulli (S)
+OL,17,G16.55GIS esitt{{: Sain sen videolle
+OL,18,G17.00GIS esitt{{: Sain sen videolle
+OL,19,G17.10GBurgerimiehet V{limerell{
+OL,20,G18.00GPoliisit 2017 (7)
+OL,21,G18.30GPoliisit 2017 (7)
+OL,22,G19.00GTulossa: Pelkokerroin - Kauhujen
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+PN,30902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D        G]                   D D 2/2
+OL,2,B]DJIM     G]D    Torstai 31.12.
+OL,3,R#########^W############################
+OL,4,G19.05GKuppilat kuntoon, Gordon Ramsay!
+OL,5,G20.00GPanttilainaamo
+OL,6,G20.55GTulossa: Poliisit 24/7
+OL,7,G21.00GErikoisjoukot
+OL,8,G22.00GBurgerimiehet kes{lomalla
+OL,9,G23.00GKetonen & Myllyrinne
+OL,10,G23.35GKetonen & Myllyrinne
+OL,11,G00.10GKuppilat kuntoon, Gordon Ramsay!
+OL,12,G01.00GPoliisit 2017 (7)
+OL,13,G01.30GPoliisit 2017 (7)
+OL,14,G02.00GPoliisit 2017 (7)
+OL,15,G02.30GErikoisjoukot
 OL,16,K
 OL,17,K
 OL,18,K
@@ -24,7 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,B]D    TV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,G]D    TV-ohjelmien hakemisto s.D300

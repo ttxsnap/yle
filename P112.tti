@@ -3,52 +3,106 @@ PN,11201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKOTIMAA              25.12.2026G 1/2
+OL,1,D]GKOTIMAA              31.12.2026G 1/4
 OL,2,K
-OL,3,CVaaratiedote: Keski-Suomi,
-OL,4,CPohjois-Pohjanmaa
-OL,5,K
-OL,6,GPuolustusvoimat on raivannut
-OL,7,Gonnistuneesti Pyh{j{rvelle Havukkam{en
-OL,8,Galueelle pudotetun ohjuksen
-OL,9,G25.12.2026. Tilanne on ohi, mutta alue
-OL,10,Gon edelleen eristetty eik{ alueella
-OL,11,Gole turvallista liikkua. Lentokielto
-OL,12,Gon yh{ voimassa.
-OL,13,K
-OL,14,GOulun poliisilaitos
-OL,15,K
-OL,16,GOulun poliisilaitos
-OL,17,K
-OL,18,GLis{tietoa vaaratiedottamisesta s. 866
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,3,CVaaratiedote: Kanta-H{me
+OL,4,K
+OL,5,GVaaratiedote
+OL,6,GTerveydelle vaarallista savua ilmassa.
+OL,7,GTulipalo
+OL,8,GTulipalosta johtuvaa savua Forssan
+OL,9,Gkaupungissa Turuntien ja Vierem{ntien
+OL,10,Gristeysalueella
+OL,11,G31.12.2026, klo. 4:25. Savu levi{{
+OL,12,GTalsoilan asuinalueelle p{in. Ihmisi{
+OL,13,Gkehotetaan v{ltt{m{{n
+OL,14,Gliikkumista alueella ja sulkemaan
+OL,15,Gikkunat, ovet ja ilmastointi alueella.
+OL,16,GAlueen ihmisi{ kehotetaan pysym{{n
+OL,17,Gsis{tiloissa ja sulkemaan ilmanvaihto
+OL,18,Gsek{ odottamaan
+OL,19,Gtiedotetta vaaratilanteen
+OL,20,Gp{{ttymisest{
+OL,21,GAlueella liikkumista kehotetaan
+OL,22,Gv{ltt{m{{n ennen kuin vaaratilanteen
 OL,23,K
 PN,11202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GKOTIMAA              25.12.2026G 2/2
-OL,2,K
-OL,3,CVarningsmeddelande: Mellersta Finland,
-OL,4,CNorra \sterbotten
-OL,5,K
-OL,6,GFaran |ver. F|rsvarsmakten har den
-OL,7,G25.12.2026 framg}ngsrikt r|jt missilen
-OL,8,Gsom sk|ts ned i Pyh{j{rvi Havukkam{ki
-OL,9,Gomr}det. Situationen {r |ver men
-OL,10,Gomr}det {r forts{ttningsvis avsp{rrat
-OL,11,Goch det {r inte s{kert att r|ra sig i
-OL,12,Gomr}det. Flygf|rbudet {r
-OL,13,Gforts{ttningsvis i kraft.
+OL,1,D]GKOTIMAA              31.12.2026G 2/4
+OL,2,Gp{{ttymisest{ on
+OL,3,Gtiedotettu
+OL,4,GVaaratiedote voimassa toistaiseksi,
+OL,5,Gkunnes sen p{{ttymisest{ ilmoitetaan.
+OL,6,GKanta-H{meen pelastuslaitos
+OL,7,K
+OL,8,GKanta-H{meen pelastuslaitos
+OL,9,K
+OL,10,GLis{tietoa vaaratiedottamisesta s. 866
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15,GPolisinr{ttningen i Ule}borg.
+OL,15,K
 OL,16,K
-OL,17,GOulun poliisilaitos
+OL,17,K
 OL,18,K
-OL,19,GMer info om varningsmeddelanden s. 866
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,11203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKOTIMAA              31.12.2026G 3/4
+OL,2,K
+OL,3,CVarningsmeddelande: Egentliga
+OL,4,CTavastland
+OL,5,K
+OL,6,GFaromeddelande
+OL,7,GH{lsofarlig r|k i luften. Brand
+OL,8,GH{lytystaso
+OL,9,GR|k fr}n en brand har rapporterats i
+OL,10,Gstaden Forssa, n{ra korsningen mellan
+OL,11,GTuruntie och
+OL,12,GVierem{ntie, den 31 december 2026
+OL,13,Gklockan 04.25. R|ken sprider sig mot
+OL,14,Gbostadsomr}det
+OL,15,GTalsoila. Allm{nheten uppmanas att
+OL,16,Gundvika omr}det samt att h}lla
+OL,17,Gf|nster, d|rrar och
+OL,18,Gventilationssystem st{ngda.
+OL,19,GAlla i omr}det uppmanas h}lla sig
+OL,20,Ginomhus och st{nga av ventilationen
+OL,21,Gsamt inv{nta
+OL,22,Gmeddelande om att faran {r |ver
+OL,23,K
+PN,11204
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GKOTIMAA              31.12.2026G 4/4
+OL,2,GUndvik att r|ra dig i omr}det innan
+OL,3,Gmeddelande om att faran {r |ver getts
+OL,4,GFarovarningen kvarst}r tills vidare.
+OL,5,GCentrala Tavastlands r{ddningsverk
+OL,6,K
+OL,7,GKanta-H{meen pelastuslaitos
+OL,8,K
+OL,9,GMer info om varningsmeddelanden s. 866
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K

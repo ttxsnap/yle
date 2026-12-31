@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia          Ke 30.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/2
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 31.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.05 Suuri vainoA(12)ET
-OL,5,G3/4. Kauna. Kommunistien kansanedustaja
-OL,6,GJuho Per{l{ joutuu neuvostoterrorin
-OL,7,Grattaisiin. Kavaltajista tehd{{n
-OL,8,Glauluja. Ukraina puhdistetaan
-OL,9,Gtaiteilijoista. Ihmisten pakkosiirrot
-OL,10,Gja orjatalous saavat teolliset mitat.
-OL,11,A---------------------------------------
-OL,12,BKlo 22.57 Blue Lights - Belfastin
-OL,13,BpoliisitA(16)
-OL,14,GKausi 4, 1/6. Ihmiskilpi. Grace ja
-OL,15,GStevie partioivat
-OL,16,Gmaahanmuuttajakeskuksen luona, kun
-OL,17,Gkadulle lappaa mielenosoittajia. Toinen
-OL,18,Gaggressiivinen ryhm{ saapuu paikalle,
-OL,19,Gja poliisi j{{ tukalasti kahden
-OL,20,Grintaman v{liin.
+OL,4,BKlo 18.30 [itee - Sisulla voittoonET
+OL,5,GDokumentti hiihtolegenda Siiri
+OL,6,GRantasesta. Naishiihdon alkutaipaleella
+OL,7,Garvostus t{ytyi ansaita mitali
+OL,8,Gmitalilta. Rantanen tunnetaan
+OL,9,Gsuorapuheisena oikeudenmukaisuuden
+OL,10,Gpuolustajana. Ohj. Jani Wallenius.
+OL,11,G(2020)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 19.00 Dokumentti: Pauli Mustaj{rvi
+OL,14,B(S)ET
+OL,15,GVuoden 2025 aikana kuvattu dokumentti
+OL,16,Gsis{lt{{ Paulin ja h{nen l{hipiirins{
+OL,17,Ghaastatteluja sek{ runsaasti ennen
+OL,18,Gn{kem{t|nt{ livemateriaalia koko kansan
+OL,19,Grakastaman rokkikukon viimeiseksi
+OL,20,Gj{{neelt{ keikkavuodelta.
 OL,21,K
 OL,22,K
 OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/2
+OL,2,Sj5$Q]CTV1:n ohjelmia          To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.05 Toive-elokuva: Levoton
+OL,5,BTuhkimoA(7)ET
+OL,6,GTosiel{m{n inspiroima tarina kertoo
+OL,7,GNeumannin silmin Dingon
+OL,8,Gr{j{hdysm{isest{ l{pimurrosta,
+OL,9,Gj{risytt{v{st{ Dingomaniasta ja
+OL,10,Gdramaattisesta lopusta. O: Mari
+OL,11,GRantasila (Suomi 2024) Kuvailutulkattu.
+OL,12,A---------------------------------------
+OL,13,BKlo 0.15 Keikalla Vesterinen Yhtyeineen
+OL,14,ET
+OL,15,GSuurta keikkasuosiota nauttiva
+OL,16,GVesterinen Yhtyeineen koko kolmentoista
+OL,17,Ghengen komeudessaan Ylen studiossa
+OL,18,Gfaniyleis|n edess{. Keikalla kuullaan
+OL,19,Gensiesityksin{ aivan uusia kappaleita
+OL,20,Gja totta kai yhtyeen suurimpia hittej{.
+OL,21,K
+OL,22,K
+OL,23,A]C      Teksti-TV:n ohjelmaopas s. 350

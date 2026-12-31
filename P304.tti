@@ -1,22 +1,77 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Keskiviikko 30.12.
+CT,8,T
+OL,1,E]         G]                   E D 1/3
+OL,2,E]GNELONEN G]E    Torstai 31.12.
 OL,3,U#########^W############################
-OL,4,G18.50GTulossa: Pient{ pintaremonttia
-OL,5,G18.55GYksin kotona 3 (7)
-OL,6,G20.50GTulossa: The Voice of Finland
-OL,7,G20.55GTulossa: Poliisit 24/7
-OL,8,G21.00GDie Hard 2 - vain kuolleen
-OL,9,G     Gruumiini yli (16)
-OL,10,G23.25GTulossa: Pelkokerroin - Kauhujen
-OL,11,G     GKartano
-OL,12,G23.30GStarsky & Hutch (12)
-OL,13,G01.35GPoliisit 2022 (7)
-OL,14,G02.35GKuppilat kuntoon, Gordon Ramsay!
-OL,15,K
+OL,4,G06.00GBing
+OL,5,G06.05GBing ja yst{v{t
+OL,6,G06.20GMuumilaakson tarinoita
+OL,7,G06.45GSunny Bunnies
+OL,8,G06.50GSunny Bunnies
+OL,9,G06.55GSmurffit
+OL,10,G07.05GLEGO Friends: Uusi luku
+OL,11,G07.20GLEGO Friends: Uusi luku
+OL,12,G07.30GLEGO Ninjago: Lohik{{rmeiden
+OL,13,G     Gnousu
+OL,14,G07.55GMiraculous: Ladybugin ja Cat
+OL,15,G     GNoirin seikkailut
+OL,16,G08.15GSonic Boom (S)
+OL,17,G08.30GSonic Boom (7)
+OL,18,G08.45GMiraculous World: New York,
+OL,19,G     GYhdistyneet sankarit
+OL,20,G09.50GMiraculous World: Shanghai, Lady
+OL,21,G     GDragonin legenda
+OL,22,G10.50GTulossa: The Voice of Finland
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/3
+OL,2,E]GNELONEN G]E    Torstai 31.12.
+OL,3,U#########^W############################
+OL,4,G10.55GIS esitt{{: Sain sen videolle
+OL,5,G11.00GJ{ttil{iskoira Clifford (7)
+OL,6,G12.45GVinski ja n{kym{tt|myyspulveri
+OL,7,G     G(7)
+OL,8,G14.20GMatka
+OL,9,G14.55GTulossa: The Voice of Finland
+OL,10,G15.00GKuppilat kuntoon, Gordon Ramsay!
+OL,11,G16.00GKyll{ is{ osaa (7)
+OL,12,G17.50GTulossa: Pient{ pintaremonttia
+OL,13,G17.55GKorisliiga 360
+OL,14,G18.00GEp{tyypillisesti
+OL,15,G19.00GPMMP - KOKO SHOW
+OL,16,G22.30GTulossa: Pelkokerroin - Kauhujen
+OL,17,G     GKartano
+OL,18,G22.35GHaloo Helsinki! - Voiko
+OL,19,G     Genkelitkin eksy{ -
+OL,20,G     Gmusiikkidokumentti
+OL,21,G23.40GVilkku-Maa Nokia Arenalla
+OL,22,G02.30GPoliisit 2022 (7)
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+PN,30403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 3/3
+OL,2,E]GNELONEN G]E    Torstai 31.12.
+OL,3,U#########^W############################
+OL,4,G17.50GTulossa: Pient{ pintaremonttia
+OL,5,G17.55GKorisliiga 360
+OL,6,G18.00GEp{tyypillisesti
+OL,7,G19.00GPMMP - KOKO SHOW
+OL,8,G22.30GTulossa: Pelkokerroin - Kauhujen
+OL,9,G     GKartano
+OL,10,G22.35GHaloo Helsinki! - Voiko
+OL,11,G     Genkelitkin eksy{ -
+OL,12,G     Gmusiikkidokumentti
+OL,13,G23.40GVilkku-Maa Nokia Arenalla
+OL,14,G02.30GPoliisit 2022 (7)
+OL,15,G03.25GKuppilat kuntoon, Gordon Ramsay!
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

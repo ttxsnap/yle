@@ -3,28 +3,28 @@ PN,40700
 SC,0000
 PS,8140
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk ennuste
-OL,2,Tj5$D]G30.12. klo 23.45  selitteet s.419
+OL,2,Tj5$D]G31.12. klo 05.45  selitteet s.419
 OL,3,T*/%Cklo 15    PE        LA        SU
-OL,4,GHelsinki   +4vs  S7  +2pi  S6  +2pi  W4
-OL,5,GHki-Vanta  +4vs  S5  +1pi  S4  +1pi  W3
-OL,6,BJoensuu    +1rs SE5  +1pi  S4  +1Ls  S3
-OL,7,BJyv{skyl{  +1vs SE3  +1pi  S3  +0Ls  N1
-OL,8,GKajaani    +0pi SE3  +1Ls  S4  -1vs NE2
-OL,9,GKokkola    +1pi SE4  +0pp  S5  -1Ls NE3
-OL,10,BKuopio     +1rs SE3  +1pi  S5  +0Ls NE2
-OL,11,BKuusamo    -2vs  E5  -1vs  S4  -3pi NE3
-OL,12,GLahti      +2vs SE4  +1pi SE4  +1rs  W2
-OL,13,GLappeenra  +0Ls SE4  +1pi  S4  +2pi  S3
-OL,14,BMikkeli    +0rs SE3  +1pi SE3  +0pi  S1
-OL,15,BOulu       +1pi  E5  +0pi SE4  -2pi NE3
-OL,16,GPori       +2pi SE3  +1pi SE2  +0pi NW2
-OL,17,GRovaniemi  -3Ls  E4  +0pi  S4  -3pi NE2
-OL,18,BSein{joki  +2pi SE2  +0pi  S3  -1Ls NW2
+OL,4,GHelsinki   +2vs SW7  +2pi  S6  +2pi  W4
+OL,5,GHki-Vanta  +2vs  S4  +1pi SE4  +1pi  W3
+OL,6,BJoensuu    +1rs SE6  +1pi SE4  +1Ls  S3
+OL,7,BJyv{skyl{  +1rs SE3  +0pi  S4  +0Ls  N1
+OL,8,GKajaani    +0pi SE4  +0Ls  S4  -1vs NE2
+OL,9,GKokkola    +1pi SE3  +0pi  S5  -1Ls NE3
+OL,10,BKuopio     +0Ls SE4  +1pi  S4  +0Ls NE2
+OL,11,BKuusamo    -2Ls  E5  -1pi  S5  -3pi NE3
+OL,12,GLahti      +1rs SE4  +1pi SE4  +1rs  W2
+OL,13,GLappeenra  +0Ls  S5  +0pi SE4  +2pi  S3
+OL,14,BMikkeli    +0Ls SE4  +0pi SE3  +0pi  S1
+OL,15,BOulu       +0Ls  E5  +0pi SE4  -2pi NE3
+OL,16,GPori       +2vs SE1  +0pi SE2  +0pi NW2
+OL,17,GRovaniemi  -3Ls  E4  +0Ls  S4  -3pi NE2
+OL,18,BSein{joki  +1pi SE3  +0pi  S3  -1Ls NW2
 OL,19,BSodankyl{  -4Ls NE4  +0Ls  S5  -4pi NE2
-OL,20,GTampere    +3vs  S4  +1rs  S3  +0pi NW3
-OL,21,GTurku      +3vs  S3  +1pi SE3  +1pi NW3
-OL,22,BUtsjoki   -10pi NW1  -3pi  S2  -8pi NE2
-OL,23,BVaasa      +2vs SE4  +0pi  S4  +0pi  N2
+OL,20,GTampere    +3vs SE5  +1rs SE3  +0pi NW3
+OL,21,GTurku      +4vs SW6  +1pi SE3  +1pi NW3
+OL,22,BUtsjoki   -11pi  W1  -3Ls SW2  -8pi NE2
+OL,23,BVaasa      +1rs  E3  +0Ls  S4  +0pi  N2
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

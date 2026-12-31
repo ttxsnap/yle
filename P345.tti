@@ -1,30 +1,273 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             Ke 30.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 06.30 Hartaita s{veli{
+OL,5,GNicolai: Synkk{ y| maan peitti aivan
+OL,6,G(Kampin Laulu/Timo Lehtovaara, ja
+OL,7,GPertti Eerola, urut).
+OL,8,K
+OL,9,GAnonyymi: Kun on turva Jumalassa (Erkki
+OL,10,Gja tyt|t).
+OL,11,K
+OL,12,GHolst: In the bleak mid-winter (The
+OL,13,GKing's Singers).
+OL,14,K
+OL,15,G\ien: On suuri ihme seurakunta Herran
+OL,16,G(RKK/Timo Nuoranne, ja Harri Viitanen,
+OL,17,Gurut).
+OL,18,K
+OL,19,GJuontajana on Tuija Kurvinen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 06.50 Aamuhartaus
+OL,5,G"Katakombien sopimus"
+OL,6,GVuodenvaihteen aamuissa kohti
+OL,7,Gloppiaista kuljettaa dogmatiikan
+OL,8,Gdosentti Jyri Komulainen Helsingist{.
+OL,9,GT{ss{ jaksossa puhutaan vallan
+OL,10,Gsymboleista ja hierarkioista
+OL,11,Gluopumisesta sek{ solidaarisuuden ja
+OL,12,Gkohtuullisuuden valitsemisesta.
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 07.06 Aamusoitto
+OL,5,GCairos-Rego: Firelight (Takkatuli)
+OL,6,G(Katie Zhukov, piano).
+OL,7,K
+OL,8,GTshaikovski: Lumihiutaleiden tanssi
+OL,9,Gbal. P{hkin{ns{rkij{ (New Yorkin
+OL,10,GFO/Kurt Masur).
+OL,11,K
+OL,12,GReinecke: Notturno (Gregory Hustis,
+OL,13,Gk{yr{torvi, Steven Harlos, piano).
+OL,14,K
+OL,15,GBarrios - Romero: Aire de zamba d-molli
+OL,16,G(Angel Romero, kitara).
+OL,17,K
+OL,18,GAgrell: Sinfonia F-duuri (Tukholman
+OL,19,Gkansallismuseon kamariork./Claude
+OL,20,GGenetay).
+OL,21,K
+OL,22,GH{ndel: Allegro konsertosta F-duuri
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GPrima: Sing, sing, sing (Benny
+OL,6,GGoodman).
+OL,7,GKansans{v.: Billy Boy (Kai Lind).
+OL,8,GStyne: Fontana di Trevi (Katyna
+OL,9,GRanieri).
+OL,10,GStyne: Time after time (Chet Baker).
+OL,11,GDenny: Who knows where the time goes
+OL,12,G(Fairport Convention).
+OL,13,GK{rki: Laivat puuta, miehet rautaa
+OL,14,G(Vesa-Matti Loiri).
+OL,15,GBrooks: Some of these days (Pentti
+OL,16,GLasanen).
+OL,17,GSiegmann/Clarkson: Suklaasyd{n (Brita
+OL,18,GKoivunen).
+OL,19,GFisher: Just an old fashioned girl
+OL,20,G(Eartha Kitt).
+OL,21,GDan: Te he prometido (Leo Dan).
+OL,22,GChristopher/Thompson/James: Always on
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Marko Gustafsson:
+OL,5,BK{{nnekohdissa Jukka Lindstr|m
+OL,6,GHarvoja lajeja on opeteltava yleis|n
+OL,7,Gedess{, mutta stand-up komiikka on
+OL,8,Gsellaista.
+OL,9,GOma sanottava el{{ yleis|kontaktista ja
+OL,10,Gsit{ hiotaan suhteessa yleis||n. "Raaka
+OL,11,Glaji, mutta mit{ pidemp{{n sit{ tekee,
+OL,12,Gniin tajuaa ettei v{li{, kunhan pystyy
+OL,13,Gylitt{m{{n h{pe{n ", sanoo koomikko
+OL,14,GJukka Lindstr|m Marko Gustafssonin
+OL,15,Ghaastattelussa.
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Ep{ilytt{v{n uutta - Aki Yli-
+OL,5,BSalom{ki: Kaikki ei lopu t{h{n
+OL,6,GMilloin viimeksi l|ysit musiikkia, joka
+OL,7,Gtuntuu yst{v{n halaukselta? Aki Yli-
+OL,8,GSalom{ki poimii digitaalisen
+OL,9,Gs{velavaruuden katkeamattomasta
+OL,10,Gvirrasta uutta musiikkia, jonka {{ress{
+OL,11,Gaika pys{htyy ja mieli saa lev{t{.
+OL,12,A---------------------------------------
+OL,13,BKlo 11.57 P{iv{n mietelause ja Turun
+OL,14,Btuomiokirkon kello ly| 12
+OL,15,GRagnar J{ndelin runo Rajamaa kirjassa
+OL,16,GViesti Mereen. Antologia Ruotsin uutta
+OL,17,Grunoutta, toimittaneet Otto Varhia ja
+OL,18,GViljo Kajava, WSOY 1945. Lukijana on
+OL,19,GTuija Kurvinen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.05 Maailma tarinoina: Dickensin
+OL,5,BUudenvuoden kellot tarjoaa ajattomia
+OL,6,Bopetuksia eriarvoisuudesta
+OL,7,G1800-luvun kirjailijoilla oli
+OL,8,Gmerkitt{v{ rooli yhteiskunnallisina
+OL,9,Gkommentoijina ja ep{kohtien osoittajina
+OL,10,G- yksi heist{ oli Charles Dickens, jota
+OL,11,Gvoisi kuvata aikansa
+OL,12,Gk|yhyysaktivistiksi. H{n nosti esiin
+OL,13,Gaikansa Englannin ongelmakohtia, ja
+OL,14,Gt{m{ n{kyy yhdess{ h{nen
+OL,15,Gklassikkotarinoistaan Uudenvuoden
+OL,16,Gkellot. Kuinka ajattomasti Dickens
+OL,17,Gonnistuu kuvaamaan k|yh{n
+OL,18,Gkokemusmaailmaa, k|yhyyden
+OL,19,Gperiytyvyytt{ ja lasten haavoittuvaa
+OL,20,Gasemaa? Mik{ paino on
+OL,21,Gyhteis|llisyydell{ ja toivolla? Miten
+OL,22,GDickens johdattelee tarkastelemaan
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@rd@AOh
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.00 Tiedetrippi: K13J5 Peliteoria
+OL,5,B- yhteisty| syntyy pelosta
+OL,6,GKaksi vankia on eri
+OL,7,Gkuulusteluhuoneissa, eiv{tk{ he voi
+OL,8,Gkommunikoida kesken{{n - kummankin
+OL,9,Gt{ytyy valita yhteisty|n tai petoksen
+OL,10,Gv{lill{ tiet{m{tt{ toisen valintaa. Jos
+OL,11,Gmolemmat vaikenevat, molemmat saavat
+OL,12,Gliev{n tuomion, mutta jos toinen
+OL,13,Gtunnustaa ja toinen vaikenee,
+OL,14,Gtunnustaja p{{see vapaaksi ja vaiennut
+OL,15,Gsaa ankaran tuomion. Miten sin{
+OL,16,Gtekisit? (6.7.2026)
+OL,17,A---------------------------------------
+OL,18,BKlo 13.24 Yksi on hyv{{ seuraa
+OL,19,GKeipi/Ray: Marudds jubileumspolska
+OL,20,G(Luomuduo).
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@pDLXOh
+PN,34509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.35 Aitiovieras: Niko Sahlman -
+OL,5,BKansallisteatterin peruukkitaikuri
+OL,6,GVieraana on Niko Sahlman, joka toimii
+OL,7,Gnaamioitsijana Kansallisteatterissa.
+OL,8,GErityisen vahvaa osaamista Sahlmanilla
+OL,9,Gon peruukkien suunnittelussa ja
+OL,10,Gvalmistuksessa. Miia Lahti
+OL,11,Ghaastattelee.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Sj5$Q]CYle Radio 1             To 31.12.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.00 Musiikkiaitio
 OL,5,GJuontajana Joni Timonen. L{hde mukaan
 OL,6,Gmusiikin maailmankiertueelle.
 OL,7,GL{hetyksess{ mukana my|s
 OL,8,Gkulttuurikokemuksia ja kurkistuksia
-OL,9,Gkonserttien kulisseihin.
+OL,9,Gkonsertin kulisseihin.
 OL,10,K
 OL,11,K
-OL,12,GHilliard: Our day will come (The Wade
-OL,13,GMikkola Quintet).
-OL,14,K
-OL,15,GThais Morell: Zen.
-OL,16,K
-OL,17,GPinto: Valsa (Dom La Nena).
-OL,18,K
-OL,19,GWidenius: Arktik traktor (Joonas
-OL,20,GWidenius Trio ja Iiro Rantala).
-OL,21,K
-OL,22,GAndriamalalaharijaona: Bozy (Samy Izy).
+OL,12,K
+OL,13,K
+OL,14,GDjavan: O grande bem.
+OL,15,K
+OL,16,GSkoglund: Vart ska du (La La Lars).
+OL,17,K
+OL,18,GK{h{r{: Hopeinen laulu (Pirjo
+OL,19,GAittom{ki).
+OL,20,K
+OL,21,GHirvonen: Mets{n tytt| (P{ivi
+OL,22,GHirvonen).
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

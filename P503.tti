@@ -3,7 +3,62 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 1/5
+OL,1,D]GKanta-H{me          TORSTAI    G 1/5
+OL,2,K
+OL,3,BForssan keskustassa palaa vanha
+OL,4,Bhuoltamorakennus
+OL,5,GAlueelle on annettu vaaratiedote
+OL,6,Gpalosta levi{v{n savun vuoksi.
+OL,7,FForssan keskustassa Turuntiell{ palaa
+OL,8,Fvanha huoltamorakennus, Kanta-H{meen
+OL,9,Fpelastuslaitos kertoo tiedotteessaan.
+OL,10,GPelastuslaitoksen mukaan rakennus on
+OL,11,Gnoin 300 neli|metrin kokoinen, ja se on
+OL,12,Gt{yden palon vaiheessa. Paikalla on 11
+OL,13,Gpelastuslaitoksen yksikk|{ ja
+OL,14,Gavustavien viranomaisten yksik|it{.
+OL,15,F- Rakennuksen katto on osittain
+OL,16,Fromahtanut, mik{ hidastaa
+OL,17,Fsammutuspes{kkeiden sammuttamista,
+OL,18,Ftiedotteessa kerrotaan.
+OL,19,GTiedossa ei ole henkil|vahinkoja.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@wd@AOh
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          TORSTAI    G 2/5
+OL,2,K
+OL,3,BVaaratiedote Kanta-H{meeseen
+OL,4,GTerveydelle vaarallista savua ilmassa.
+OL,5,GTulipalo.
+OL,6,FTulipalosta johtuvaa savua Forssan
+OL,7,Fkaupungissa Turuntien ja Vierem{ntien
+OL,8,Fristeysalueella 31.12.2026, klo. 4:25.
+OL,9,FSavu levi{{ Talsoilan asuinalueelle
+OL,10,Fp{in. Ihmisi{ kehotetaan v{ltt{m{{n
+OL,11,Fliikkumista alueella ja sulkemaan
+OL,12,Fikkunat, ovet ja ilmastointi alueella.
+OL,13,GAlueen ihmisi{ kehotetaan pysym{{n
+OL,14,Gsis{tiloissa ja sulkemaan ilmanvaihto
+OL,15,Gsek{ odottamaan tiedotetta
+OL,16,Gvaaratilanteen p{{ttymisest{.
+OL,17,FAlueella liikkumista kehotetaan
+OL,18,Fv{ltt{m{{n ennen kuin vaaratilanteen
+OL,19,Fp{{ttymisest{ on tiedotettu.
+OL,20,GVaaratiedote voimassa toistaiseksi,
+OL,21,Gkunnes sen p{{ttymisest{ ilmoitetaan.
+OL,22,GKanta-H{meen pelastuslaitos.
+OL,23,FFaromeddelande
+PN,50303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BRiihim{elle haettiin valeilmoituksella
 OL,4,Bpuuautonkuljettajaa - hakijat
@@ -27,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ldJUOh
-PN,50302
-SC,0002
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 2/5
+OL,1,D]GKanta-H{me          KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BTulipalossa tuhoutunut leipomo sai
 OL,4,Buuden alun - ensimm{iset taikinat
@@ -55,11 +110,11 @@ OL,21,Gtaikinan tuoksu levisi leipomoon ja
 OL,22,Gkorvasi rakennustuoksun.
 OL,23,K
 OL,26,@lDFLOh
-PN,50303
-SC,0003
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TIISTAI    G 3/5
+OL,1,D]GKanta-H{me          TIISTAI    G 5/5
 OL,2,K
 OL,3,BV{{rennettyj{ seteleit{ l|ytynyt
 OL,4,BH{meenlinnassa 600 euron edest{ -
@@ -83,59 +138,3 @@ OL,21,Gv{{rennettyj{ seteleit{ on edelleen
 OL,22,Gliikkeell{.
 OL,23,K
 OL,26,@ldPaOh
-PN,50304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          SUNNUNTAI  G 4/5
-OL,2,K
-OL,3,BP{ivisin IT-konsultti, iltaisin
-OL,4,Bhatuntekij{ - k{sity|harrastuksesta voi
-OL,5,Btulla viel{ ammatti
-OL,6,GK{sity|l{isyys kiinnostaa ihmisi{. Moni
-OL,7,Galoittaa ensin sivutoimisena, kuten
-OL,8,Ghuopahattujen tekij{ Juho H{m{l{inen.
-OL,9,FH{meenlinnalainen Juho H{m{l{inen
-OL,10,Fty|skentelee p{ivisin IT-alalla
-OL,11,Fratkaisukonsulttina. Iltaisin h{n
-OL,12,Fvalmistaa kotonaan huopahattuja
-OL,13,Fkaninkarvasta.
-OL,14,GHattuja viimeistelless{{n h{n liekitt{{
-OL,15,Gne rivitaloasuntonsa takapihalla. T{m{
-OL,16,Gn{ytt{v{ vaihe hatunteossa poistaa
-OL,17,Girtokarvoja ja v{hent{{ tarvetta hioa.
-OL,18,F- Ehk{ t{ss{ on my|s pient{ show-
-OL,19,Fmeininki{, H{m{l{inen my|nt{{.
-OL,20,GK{sill{ tekeminen kiinnostaa
-OL,21,Gsuomalaisia, mutta harrastuksesta
-OL,22,Gammatiksi on pitk{ matka.
-OL,23,K
-OL,26,@ldFMOhzd@AOh
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTeemu Saarinen valittiin Riihim{en
-OL,4,Buudeksi kirkkoherraksi: "Oli j{nnitt{v{
-OL,5,Bp{iv{"
-OL,6,GUusi kirkkoherra on teologian maisteri
-OL,7,Gja toiminut Riihim{en seurakunnan
-OL,8,Gjohtavana kappalaisena vuodesta 2022
-OL,9,Gl{htien.
-OL,10,FRiihim{en seurakunnan uudeksi
-OL,11,Fkirkkoherraksi on valittu johtava
-OL,12,Fkappalainen Teemu Saarinen.
-OL,13,GKirkkovaltuusto p{{tti asiasta
-OL,14,Gmaanantai-iltana. Saarinen sai
-OL,15,G{{nestyksess{ 24 {{nt{. Kaksi muuta
-OL,16,Gehdokasta sai kumpikin yhden {{nen.
-OL,17,GKolme j{i ilman {{ni{.
-OL,18,FTuomiokapituli oli asettanut
-OL,19,Fehdokkaista ykk|seksi Lopen kirkkoherra
-OL,20,FTuomas Hynysen, mutta kirkkovaltuusto
-OL,21,Fp{{tti toisin.
-OL,22,K
-OL,23,K
-OL,26,@ldLYO]mDCFO]

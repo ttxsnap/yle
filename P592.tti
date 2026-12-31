@@ -3,7 +3,7 @@ PN,59201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F31.12.2026 - 31.12.2026
 OL,4,F\r|, Saaristomeri
@@ -30,7 +30,7 @@ PN,59202
 SC,0002
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F3.1.2027 - 4.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -57,7 +57,7 @@ PN,59203
 SC,0003
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F5.1.2027 - 9.1.2027
 OL,4,FPahkaj{rvi, Kouvola
@@ -84,7 +84,7 @@ PN,59204
 SC,0004
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -111,7 +111,7 @@ PN,59205
 SC,0005
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -138,7 +138,7 @@ PN,59206
 SC,0006
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 6/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 6/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 9.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -165,7 +165,7 @@ PN,59207
 SC,0007
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 7/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 7/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F11.1.2027 - 14.1.2027
 OL,4,FH{til{, H{meenlinna
@@ -192,7 +192,7 @@ PN,59208
 SC,0008
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 8/8
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 8/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F12.1.2027 - 13.1.2027
 OL,4,F\r|, Saaristomeri
@@ -210,6 +210,60 @@ OL,15,GRannikkolaivasto.
 OL,16,GLis{tietoja p. 0299 316 800 ja Meri-VHF
 OL,17,Gkanavalla 16.
 OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59209
+SC,0009
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 9/10
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F14.1.2027 - 14.1.2027
+OL,4,FIlveskallio, Hattula
+OL,5,GMillog Oy ampuu panssarivaunuaseilla
+OL,6,GRuttanm{en ampumapaikalla 14.1.2027
+OL,7,Gkello 9:00-15:00 v{lisen{ aikana.
+OL,8,GToiminnasta aiheutuu melua.
+OL,9,GToiminnasta vastaa Millog.
+OL,10,GLis{tietoja p. 040 315 7585.
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59210
+SC,0010
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G10/10
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F14.1.2027 - 15.1.2027
+OL,4,FKirkonmaa-Rankki, Suomenlahti
+OL,5,GPuolustusvoimat ampuu
+OL,6,Glaivatykist|aseilla Kirkonmaa-Rankin
+OL,7,Gampuma-alueilla 14.-15.1.2027 klo 08:00
+OL,8,G- 20:00.
+OL,9,GVaarallisen alueen pohjoisraja on
+OL,10,GKirkonmaa - Rankki, l{nsiraja
+OL,11,GKaunissaari - Ristisaari - Elo 2 -
+OL,12,GSuomen aluevesiraja, etel{raja Suomen
+OL,13,Galuevesiraja ja it{raja Kirkonmaa -
+OL,14,GHaapasaari -Suomen aluevesiraja.
+OL,15,GAmpuva joukko-osasto on
+OL,16,GRannikkolaivasto.
+OL,17,GLis{tietoja p. 0299 317 100 ja Meri-VHF
+OL,18,Gkanavalla 16.
 OL,19,K
 OL,20,K
 OL,21,K

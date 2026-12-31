@@ -3,7 +3,35 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 1/5
+OL,1,D]GPohjois-Savo        TORSTAI    G 1/5
+OL,2,K
+OL,3,BUutta vuotta vietet{{n Pohjois-Savossa
+OL,4,Bmonissa tapahtumissa - poliisi valvoo
+OL,5,Bjuhlintaa
+OL,6,GVarkauden kaupunki pit{{ katuvalot
+OL,7,Gp{{ll{ l{pi y|n kaikissa
+OL,8,Gkaupunginosissa, jotta liikkuminen
+OL,9,Golisi turvallisempaa.
+OL,10,FUusi vuosi otetaan vastaan monissa
+OL,11,Ftapahtumissa eri puolilla Pohjois-
+OL,12,FSavoa.
+OL,13,GSiilinj{rvell{ ilotulitus j{rjestet{{n
+OL,14,GKunnonpaikan ranta-alueella.
+OL,15,FKuopiossa ilotulituksia j{rjestet{{n
+OL,16,FTahkolla ja Bellanrannassa.
+OL,17,FMatkailukeskus Saanan rantaan
+OL,18,Fsytytet{{n j{tk{nkynttil{meri kello 22
+OL,19,Falkaen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+OL,26,@lDKVOh
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 2/5
 OL,2,K
 OL,3,BKes{ll{ Saimaa k{rsi kuivuudesta - nyt
 OL,4,Bvesi uhkaa l{ikky{ yli
@@ -27,11 +55,11 @@ OL,21,Gmenossa normaalivy|hykkeen alarajalta
 OL,22,Gsen yl{rajalle.
 OL,23,K
 OL,26,@kDQbOh
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 2/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 3/5
 OL,2,K
 OL,3,BTy|ryhm{ selvitt{{ ensi vuonna Saimaan
 OL,4,Bpelastus- ja |ljyntorjuntavalmiutta
@@ -54,11 +82,11 @@ OL,20,Gik{{ntyv{t.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 3/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BInfluenssa kaataa nyt potilaita s{nkyyn
 OL,4,BPohjois-Savossa
@@ -81,11 +109,11 @@ OL,20,Fpotilaita, joilla on usein perussairaus
 OL,21,Ftaustalla.
 OL,22,K
 OL,23,K
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 4/5
+OL,1,D]GPohjois-Savo        KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BJ{{kiekkosarjan tulevaisuus edelleen
 OL,4,Bep{selv{, Kuopiossa pelaajien
@@ -108,31 +136,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BAsukkaat huolestuivat savolaiskunnassa
-OL,4,B- Lapinlahti teett{{ oman selvityksen
-OL,5,Bdatakeskuksien melusta
-OL,6,GKunta ottaa asukkaiden huolen melusta
-OL,7,Gvakavasti.
-OL,8,FPohjoissavolainen Lapinlahden kunta
-OL,9,Fteett{{ oman vertailevan
-OL,10,Fmeluselvityksen Alapitk{n alueelta,
-OL,11,Fjonne suunnitellaan kahta datakeskusta.
-OL,12,FSelvitys valmistuu tammikuun loppuun
-OL,13,Fmenness{.
-OL,14,GLapinlahdelle on suunnitteilla Helios
-OL,15,GNordic Energy Finlandin 500 megawatin
-OL,16,Gdatakeskuskokonaisuus. Hankkeesta on
-OL,17,Gtehty useita valituksia It{-Suomen
-OL,18,Ghallinto-oikeuteen.
-OL,19,FToisen yrityksen, Greensky Datan,
-OL,20,Ftavoitteena on rakentaa Alapitk{lle yli
-OL,21,F100 megawatin datakeskuskokonaisuus.
-OL,22,K
-OL,23,K
-OL,26,@ld@AOh

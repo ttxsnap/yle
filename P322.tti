@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 1/14
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
 OL,4, 06.20GMeid{n maamme - V}rt landBA
 OL,5, 06.50GPikku Kakkonen
-OL,6, 06.51GNimip{iv{onnittelu: 2.1.
-OL,7, 06.52GPikku Kakkonen pienimmilleET
-OL,8, 07.20GPipsa PossuG(S)ET
-OL,9, 07.26GNeponen laulaaBA
-OL,10, 07.27GArvaa kuinka paljon sinua
-OL,11,      GrakastanG(S)ET
-OL,12, 07.38GApina Apunen, asentaja-apinaG(S)
-OL,13,      ET
-OL,14, 07.45GSanttuG(S)ETBA
-OL,15, 07.52GPikku Kakkonen: SeikkailukoneET
-OL,16, 08.13GTuuriG(S)ET
-OL,17, 08.21GBarbapapaG(S)ET
-OL,18, 08.32GRollen remmiG(S)ET
-OL,19, 08.44GPelastajapartioG(S)ET
-OL,20, 08.56GNimip{iv{onnittelu: 2.1.
-OL,21, 08.58GPikku Kakkonen
+OL,6, 06.51GNimip{iv{onnittelu: 3.1.
+OL,7, 06.52GPikkil{n katrasG(S)ET
+OL,8, 07.05GKaapoG(S)ETBA
+OL,9, 07.16GLaululeikitETBA
+OL,10, 07.17GVegesauruksetG(S)ETBA
+OL,11, 07.22GTommi ja MummiG(S)ETBA
+OL,12, 07.33GOktonautitG(S)ET
+OL,13, 07.45GRyhm{ HauG(S)ETBA
+OL,14, 08.07GMadagascar: Pikkuvillil{G(S)ETBA
+OL,15, 08.29GSalasaaren seikkailijatET
+OL,16, 08.55GNimip{iv{onnittelu: 3.1.
+OL,17, 08.57GPikku Kakkonen
+OL,18, 08.59GN{in meill{G(7)ET
+OL,19, 09.11G3 muskettisoturiaG(7)ETBA
+OL,20, 09.23GN{{t{setG(S)ETBA
+OL,21, 09.30GSukellus veneess{G(7)ETBA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,32202
@@ -31,187 +31,187 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 2/14
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
-OL,4, 09.00GLate lammasG(S)
-OL,5, 09.07GJ{nisakatemiaG(7)ETFA
-OL,6, 09.18GVoihan PoniG(S)ET
-OL,7, 09.30GTipu TouhukasG(S)BA
-OL,8, 09.31GLohik{{rmeet: Yhdeks{n
-OL,9,      GvaltakuntaaG(7)ETBA
-OL,10, 09.53GAntiikin aikaan keksitty{G(7)ETBA
-OL,11, 10.00GOptimistin opas planeetalleBA
-OL,12, 10.50GTavarataivasETBA
-OL,13, 12.11GSyk{hdytt{vin urheiluhetkiETFA
-OL,14, 12.20GAmpumahiihdon maailmancup,
-OL,15,      Gmiesten pikamatkaFA
-OL,16, 13.50GSportlivBA
-OL,17, 14.00GKun hockey Suomeen tuli...ETBA
-OL,18, 14.31GPaikan p{{ll{ Bubi WalleniusETBA
-OL,19, 15.05GAmpumahiihdon maailmancup,
-OL,20,      Gnaisten pikamatkaFA
-OL,21, 16.25GReinikainenG(S)ETBA
-OL,22, 16.56GReinikainenG(S)ETBA
+OL,4, 09.41GMit{ jos?G(S)ETBA
+OL,5, 09.44GMit{ jos?G(S)ETBA
+OL,6, 09.47GTutkapariG(S)ETBA
+OL,7, 10.00GIso kiltti j{ttiG(7)FAC>358
+OL,8, 11.57G[itee - Sisulla voittoonET
+OL,9, 12.30GAmpumahiihdon maailmancup,
+OL,10,      Gmiesten viestiFA
+OL,11, 14.00GLohi - luonnon ihmeBA
+OL,12, 14.55GSisujuoksu - 50 ultramaratonia 50
+OL,13,      Gp{iv{{ETBA
+OL,14, 15.10GAmpumahiihdon maailmancup,
+OL,15,      Gnaisten viestiFA
+OL,16, 16.30GReinikainenG(S)ETBA
+OL,17, 16.58GReinikainenG(S)ETBA
+OL,18, 17.22GReinikainenG(S)ETBA
+OL,19, 17.53GReinikainenG(S)ETBA
+OL,20, 18.25GLuottomies 2G(7)ETBA
+OL,21, 18.55GLuottomies-elokuva: All inG(7)ET
+OL,22,      BAC>358
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32203
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 3/14
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
-OL,4, 17.26GReinikainenG(S)ETBA
-OL,5, 17.58GReinikainenG(S)ETBA
-OL,6, 18.27GReinikainenG(S)ETBA
-OL,7, 18.55GPoliisiopiskelijatG(7)ETBA
-OL,8, 19.25GYhdysvaltojen mahtava etel{BA
-OL,9, 20.15GMoneylabETBA
-OL,10, 20.35GNo Plan BG(S)ETBA
-OL,11, 21.00GLakeuden kutsuG(S)ETC>358
-OL,12, 22.35GR{j{hdysherkk{G(16)ETBA
-OL,13, 22.55GHormonit!G(7)ETBA
-OL,14, 23.40GOlaus ja amerikkalainen unelma
-OL,15,      G(S)ETBA
-OL,16,K
-OL,17,     B  Sunnuntai 3.1.B
-OL,18, 06.20GMeid{n maamme - V}rt landBA
-OL,19, 06.50GPikku Kakkonen
-OL,20, 06.51GNimip{iv{onnittelu: 3.1.
-OL,21, 06.52GPikkil{n katrasG(S)ET
-OL,22, 07.05GKaapoG(S)ETBA
+OL,4, 20.26GSyk{hdytt{vin urheiluhetkiETFA
+OL,5, 20.30GPohjolan sudetG(S)ET
+OL,6, 21.00GJared Leto: Hollywood vaikenee
+OL,7,      G(16)BA
+OL,8, 21.55GIhmeiden {{rell{G(12)BA
+OL,9, 22.40GKohtalon vuodet
+OL,10, 23.05G[l{ koske!G(7)ETBA
+OL,11, 23.35GSuoran toiminnan SuomiG(S)ETBA
+OL,12,K
+OL,13,     B  Maanantai 4.1.B
+OL,14, 06.20GMeid{n maamme - V}rt landBA
+OL,15, 06.50GPikku Kakkonen
+OL,16, 06.51GNimip{iv{onnittelu: 4.1.
+OL,17, 06.52GFantti MusikanttiG(S)ETBA
+OL,18, 07.04GPusseG(S)ET
+OL,19, 07.15GPikku KakkonenFA
+OL,20, 07.16GDinotassutG(S)ET
+OL,21, 07.28GHannes HamsteriG(S)ETBA
+OL,22, 07.35GIlona ja luonnon ihmeetG(S)ET
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32204
 SC,0004
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 4/14
-OL,2,D]GTV2     G]D    Sunnuntai 3.1.
+OL,2,D]GTV2     G]D    Maanantai 4.1.
 OL,3,T#########^W############################
-OL,4, 07.16GLaululeikitETBA
-OL,5, 07.17GVegesauruksetG(S)ETBA
-OL,6, 07.22GTommi ja MummiG(S)ETBA
-OL,7, 07.33GOktonautitG(S)ET
-OL,8, 07.45GRyhm{ HauG(S)ETBA
-OL,9, 08.07GMadagascar: Pikkuvillil{G(S)ETBA
-OL,10, 08.29GSalasaaren seikkailijatET
-OL,11, 08.55GNimip{iv{onnittelu: 3.1.
-OL,12, 08.57GPikku Kakkonen
-OL,13, 08.59GN{in meill{G(7)ET
-OL,14, 09.11G3 muskettisoturiaG(7)ETBA
-OL,15, 09.23GN{{t{setG(S)ETBA
-OL,16, 09.30GSukellus veneess{G(7)ETBA
-OL,17, 09.41GMit{ jos?G(S)ETBA
-OL,18, 09.44GMit{ jos?G(S)ETBA
-OL,19, 09.47GTutkapariG(S)ETBA
-OL,20, 10.00GIso kiltti j{ttiG(7)FAC>358
-OL,21, 11.57G[itee - Sisulla voittoonET
-OL,22,K
+OL,4, 07.48GPii ja PojuG(S)ET
+OL,5, 08.10GPikku Kakkonen
+OL,6, 08.11GTuuriG(S)ET
+OL,7, 08.19GRyhm{ HauG(S)ET
+OL,8, 08.41GNimip{iv{onnittelu: 4.1.
+OL,9, 08.43GPikku Kakkonen
+OL,10, 08.44GOlipa kerran keksint|G(7)ETBA
+OL,11, 08.51GVoihan PoniG(7)ET
+OL,12, 09.04GLeo Lohik{{rmeG(S)ET
+OL,13, 09.31GMimi ja Liisa: PuutarhaG(7)ET
+OL,14, 10.00GKansansankari: Tuomari NurmioETBA
+OL,15, 10.45GReinikainenG(S)ETBA
+OL,16, 11.16GReinikainenG(S)ETBA
+OL,17, 11.50GSeitsem{s taivasET
+OL,18, 12.40GVintage-valtakuntaETBA
+OL,19, 13.10GIslannin pojat Isossa-
+OL,20,      GBritanniassa
+OL,21, 13.35GPaluumuuttajatET
+OL,22, 14.05GOmavaraiset: Kirveelle t|it{ETBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32205
 SC,0005
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 5/14
-OL,2,D]GTV2     G]D    Sunnuntai 3.1.
+OL,2,D]GTV2     G]D    Maanantai 4.1.
 OL,3,T#########^W############################
-OL,4, 12.30GAmpumahiihdon maailmancup,
-OL,5,      Gmiesten viestiFA
-OL,6, 14.00GLohi - luonnon ihmeBA
-OL,7, 14.55GSisujuoksu - 50 ultramaratonia 50
-OL,8,      Gp{iv{{ETBA
-OL,9, 15.10GAmpumahiihdon maailmancup,
-OL,10,      Gnaisten viestiFA
-OL,11, 16.30GReinikainenG(S)ETBA
-OL,12, 16.58GReinikainenG(S)ETBA
-OL,13, 17.22GReinikainenG(S)ETBA
-OL,14, 17.53GReinikainenG(S)ETBA
-OL,15, 18.25GLuottomies 2G(7)ETBA
-OL,16, 18.55GLuottomies-elokuva: All inG(7)ET
-OL,17,      BAC>358
-OL,18, 20.26GSyk{hdytt{vin urheiluhetkiETFA
-OL,19, 20.30GPohjolan sudetG(S)ET
-OL,20, 21.00GJared Leto: Hollywood vaikenee
-OL,21,      G(16)BA
-OL,22, 21.55GIhmeiden {{rell{G(12)BA
+OL,4, 14.25GSyk{hdytt{vin urheiluhetkiETFA
+OL,5, 14.30GTanskalainen maajussiBA
+OL,6, 15.00GAntiikkimakasiini
+OL,7, 15.30GAntiikkikaksintaistelu
+OL,8, 16.00GUnelmakoti
+OL,9, 17.00GPikku KakkonenETFA
+OL,10, 18.00GStanley Tucci ItaliassaBA
+OL,11, 18.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,12, 18.45GReinikainenG(S)ETBA
+OL,13, 19.15GReinikainenG(S)ETBA
+OL,14, 19.50GKansallismaisemat: PorvooETBA
+OL,15, 20.00GViki sy| televisionETBA
+OL,16, 20.40GPikku Kakkosen syntt{rilaulu:
+OL,17,      GMeill{ juhlat onETBA
+OL,18, 20.45GAtlantis PasilaG(12)ETBA
+OL,19, 21.00G[l{ koske!G(7)ETBA
+OL,20, 21.31GOlaus ja amerikkalainen unelma
+OL,21,      G(S)ETBA
+OL,22, 22.00GSuoran toiminnan SuomiG(S)ETBA
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32206
 SC,0006
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 6/14
-OL,2,D]GTV2     G]D    Sunnuntai 3.1.
+OL,2,D]GTV2     G]D    Maanantai 4.1.
 OL,3,T#########^W############################
-OL,4, 22.40GKohtalon vuodet
-OL,5, 23.05G[l{ koske!G(7)ETBA
-OL,6, 23.35GSuoran toiminnan SuomiG(S)ETBA
+OL,4, 22.30GOptimistin opas planeetalleBA
+OL,5, 23.20GMoneylabETBA
+OL,6, 23.40GBelzebubsG(7)ETBA
 OL,7,K
-OL,8,     B  Maanantai 4.1.B
+OL,8,     B  Tiistai 5.1.B
 OL,9, 06.20GMeid{n maamme - V}rt landBA
 OL,10, 06.50GPikku Kakkonen
-OL,11, 06.51GNimip{iv{onnittelu: 4.1.
-OL,12, 06.52GFantti MusikanttiG(S)ETBA
-OL,13, 07.04GPusseG(S)ET
-OL,14, 07.15GPikku KakkonenFA
-OL,15, 07.16GDinotassutG(S)ET
-OL,16, 07.28GHannes HamsteriG(S)ETBA
-OL,17, 07.35GIlona ja luonnon ihmeetG(S)ET
-OL,18, 07.48GPii ja PojuG(S)ET
-OL,19, 08.10GPikku Kakkonen
-OL,20, 08.11GTuuriG(S)ET
-OL,21, 08.19GRyhm{ HauG(S)ET
-OL,22, 08.41GNimip{iv{onnittelu: 4.1.
+OL,11, 06.51GNimip{iv{onnittelu: 5.1.
+OL,12, 06.52GKuu ja min{G(S)ET
+OL,13, 07.15GPikku Kakkonen
+OL,14, 07.18GMaijuliG(S)ET
+OL,15, 07.24GOliviaG(S)ET
+OL,16, 07.46GRikkeG(S)ET
+OL,17, 07.51GPikku KakkonenFA
+OL,18, 07.52GTipoG(S)ET
+OL,19, 07.59GMuruG(S)ET
+OL,20, 08.11GPikku KakkonenFA
+OL,21, 08.12GPii ja PojuG(S)ET
+OL,22, 08.23GAskarrellaanET
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32207
 SC,0007
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 7/14
-OL,2,D]GTV2     G]D    Maanantai 4.1.
+OL,2,D]GTV2     G]D    Tiistai 5.1.
 OL,3,T#########^W############################
-OL,4, 08.43GPikku Kakkonen
-OL,5, 08.44GOlipa kerran keksint|G(7)ETBA
-OL,6, 08.51GVoihan PoniG(7)ET
-OL,7, 09.04GLeo Lohik{{rmeG(S)ET
-OL,8, 09.31GMimi ja Liisa: PuutarhaG(7)ET
-OL,9, 10.00GKansansankari: Tuomari NurmioETBA
-OL,10, 10.45GReinikainenG(S)ETBA
-OL,11, 11.16GReinikainenG(S)ETBA
-OL,12, 11.50GSeitsem{s taivasET
-OL,13, 12.40GVintage-valtakuntaETBA
-OL,14, 13.10GIslannin pojat Isossa-
-OL,15,      GBritanniassa
-OL,16, 13.35GPaluumuuttajatET
-OL,17, 14.05GOmavaraiset: Kirveelle t|it{ETBA
-OL,18, 14.25GSyk{hdytt{vin urheiluhetkiETFA
-OL,19, 14.30GTanskalainen maajussiBA
-OL,20, 15.00GAntiikkimakasiini
-OL,21, 15.30GAntiikkikaksintaistelu
-OL,22, 16.00GUnelmakoti
+OL,4, 08.29GRossi ja RymyG(S)ET
+OL,5, 08.40GNimip{iv{onnittelu: 5.1.
+OL,6, 08.42GPikku Kakkonen
+OL,7, 08.43GAthleticusG(S)BA
+OL,8, 08.45GBelfort & LupinG(S)ETBA
+OL,9, 09.08GKarhunmets{st{j{tG(S)ET
+OL,10, 09.33GLinnunpel{ttien h{{tG(7)ET
+OL,11, 10.00GStanley Tucci ItaliassaBA
+OL,12, 10.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,13, 10.45GReinikainenG(S)ETBA
+OL,14, 11.15GReinikainenG(S)ETBA
+OL,15, 11.50GSeitsem{s taivasET
+OL,16, 12.40GVintage-valtakuntaETBA
+OL,17, 13.10GIslannin pojat Isossa-
+OL,18,      GBritanniassa
+OL,19, 13.35GPaluumuuttajatET
+OL,20, 14.05GOmavaraiset: Irti verkoistaETBA
+OL,21, 14.30GTanskalainen maajussiBA
+OL,22, 15.00GAntiikkimakasiini
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32208
 SC,0008
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 8/14
-OL,2,D]GTV2     G]D    Maanantai 4.1.
+OL,2,D]GTV2     G]D    Tiistai 5.1.
 OL,3,T#########^W############################
-OL,4, 17.00GPikku KakkonenETFA
-OL,5, 18.00GStanley Tucci ItaliassaBA
-OL,6, 18.39GSyk{hdytt{vin urheiluhetkiETFA
-OL,7, 18.45GReinikainenG(S)ETBA
-OL,8, 19.15GReinikainenG(S)ETBA
-OL,9, 19.50GKansallismaisemat: PorvooETBA
-OL,10, 20.00GViki sy| televisionETBA
-OL,11, 20.40GPikku Kakkosen syntt{rilaulu:
-OL,12,      GMeill{ juhlat onETBA
-OL,13, 20.45GAtlantis PasilaG(12)ETBA
-OL,14, 21.00G[l{ koske!G(7)ETBA
-OL,15, 21.31GOlaus ja amerikkalainen unelma
-OL,16,      G(S)ETBA
-OL,17, 22.00GSuoran toiminnan SuomiG(S)ETBA
-OL,18, 22.30GOptimistin opas planeetalleBA
-OL,19, 23.20GMoneylabETBA
-OL,20, 23.40GBelzebubsG(7)ETBA
+OL,4, 15.30GAntiikkikaksintaistelu
+OL,5, 16.00GUnelmakoti
+OL,6, 17.00GPikku KakkonenETFA
+OL,7, 18.00GStanley Tucci ItaliassaBA
+OL,8, 18.39GPikku Kakkosen syntt{rilaulu:
+OL,9,      GMeill{ juhlat onETBA
+OL,10, 18.45GReinikainenG(S)ETBA
+OL,11, 19.14GReinikainenG(7)ETBA
+OL,12, 19.50GKansallismaisemat: OulankajokiET
+OL,13,      BA
+OL,14, 20.00GYhdysvaltojen mahtava etel{BA
+OL,15, 20.45GEr{tulillaET
+OL,16, 21.15GKolariG(16)ETFA
+OL,17, 22.05GSolsidan - Onnea onkimassaG(S)FA
+OL,18, 22.30GLinnamurhatG(12)BA
+OL,19, 23.20GJared Leto: Hollywood vaikenee
+OL,20,      G(16)BA
 OL,21,K
 OL,22,K
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
@@ -220,154 +220,154 @@ SC,0009
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 9/14
-OL,2,D]GTV2     G]D    Tiistai 5.1.
+OL,2,D]GTV2     G]D    Keskiviikko 6.1.
 OL,3,T#########^W############################
 OL,4, 06.20GMeid{n maamme - V}rt landBA
 OL,5, 06.50GPikku Kakkonen
-OL,6, 06.51GNimip{iv{onnittelu: 5.1.
-OL,7, 06.52GKuu ja min{G(S)ET
-OL,8, 07.15GPikku Kakkonen
-OL,9, 07.18GMaijuliG(S)ET
-OL,10, 07.24GOliviaG(S)ET
-OL,11, 07.46GRikkeG(S)ET
-OL,12, 07.51GPikku KakkonenFA
-OL,13, 07.52GTipoG(S)ET
-OL,14, 07.59GMuruG(S)ET
-OL,15, 08.11GPikku KakkonenFA
-OL,16, 08.12GPii ja PojuG(S)ET
-OL,17, 08.23GAskarrellaanET
-OL,18, 08.29GRossi ja RymyG(S)ET
-OL,19, 08.40GNimip{iv{onnittelu: 5.1.
-OL,20, 08.42GPikku Kakkonen
-OL,21, 08.43GAthleticusG(S)BA
-OL,22, 08.45GBelfort & LupinG(S)ETBA
+OL,6, 06.51GNimip{iv{onnittelu: 6.1.
+OL,7, 06.52GHau Hau, Piip ja VeliG(S)ET
+OL,8, 07.04GTouhukkaatG(S)ET
+OL,9, 07.26GPikku Kakkonen
+OL,10, 07.27GPusseG(S)ET
+OL,11, 07.49GPikku Kakkonen
+OL,12, 07.51GRuskea pikkukarhuG(S)ET
+OL,13, 07.58GPetran poppooG(S)ET
+OL,14, 08.10GMira ja ViksuG(S)ETBA
+OL,15, 08.17GPikku Kakkonen
+OL,16, 08.19GOktonautitG(S)ET
+OL,17, 08.40GNimip{iv{onnittelu: 6.1.
+OL,18, 08.42GPikku Kakkonen
+OL,19, 08.43GExtreme-futiskikatG(S)ETBA
+OL,20, 08.45GEllun kamutG(7)ET
+OL,21, 08.56GMeid{n isk{G(S)ETBA
+OL,22, 09.08GLaiva on lastattuG(S)ETBA
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32210
 SC,0010
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD10/14
-OL,2,D]GTV2     G]D    Tiistai 5.1.
+OL,2,D]GTV2     G]D    Keskiviikko 6.1.
 OL,3,T#########^W############################
-OL,4, 09.08GKarhunmets{st{j{tG(S)ET
-OL,5, 09.33GLinnunpel{ttien h{{tG(7)ET
-OL,6, 10.00GStanley Tucci ItaliassaBA
-OL,7, 10.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,4, 09.34GTiikeri keitti|ss{G(S)ET
+OL,5, 10.00GStanley Tucci ItaliassaBA
+OL,6, 10.39GPikku Kakkosen syntt{rilaulu:
+OL,7,      GMeill{ juhlat onETBA
 OL,8, 10.45GReinikainenG(S)ETBA
-OL,9, 11.15GReinikainenG(S)ETBA
+OL,9, 11.14GReinikainenG(7)ETBA
 OL,10, 11.50GSeitsem{s taivasET
 OL,11, 12.40GVintage-valtakuntaETBA
-OL,12, 13.10GIslannin pojat Isossa-
-OL,13,      GBritanniassa
-OL,14, 13.35GPaluumuuttajatET
-OL,15, 14.05GOmavaraiset: Irti verkoistaETBA
-OL,16, 14.30GTanskalainen maajussiBA
-OL,17, 15.00GAntiikkimakasiini
-OL,18, 15.30GAntiikkikaksintaistelu
-OL,19, 16.00GUnelmakoti
-OL,20, 17.00GPikku KakkonenETFA
+OL,12, 13.09GEr{tulillaET
+OL,13, 13.38GPaluumuuttajatET
+OL,14, 14.05GOmavaraiset: L{pimurtoETBA
+OL,15, 14.30GTanskalainen maajussiBA
+OL,16, 15.00GJuhat luonnossaET
+OL,17, 15.10GAmpumahiihdon maailmancup,
+OL,18,      Gnaisten viestiFA
+OL,19, 16.35GLapin luontoG(S)ETBA
+OL,20, 17.00GPikku KakkonenFA
 OL,21, 18.00GStanley Tucci ItaliassaBA
-OL,22,K
+OL,22, 18.45GReinikainenG(S)ETBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32211
 SC,0011
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD11/14
-OL,2,D]GTV2     G]D    Tiistai 5.1.
+OL,2,D]GTV2     G]D    Keskiviikko 6.1.
 OL,3,T#########^W############################
-OL,4, 18.39GPikku Kakkosen syntt{rilaulu:
-OL,5,      GMeill{ juhlat onETBA
-OL,6, 18.45GReinikainenG(S)ETBA
-OL,7, 19.14GReinikainenG(7)ETBA
-OL,8, 19.50GKansallismaisemat: OulankajokiET
-OL,9,      BA
-OL,10, 20.00GYhdysvaltojen mahtava etel{BA
-OL,11, 20.45GEr{tulillaET
-OL,12, 21.15GKolariG(16)ETFA
-OL,13, 22.05GSolsidan - Onnea onkimassaG(S)FA
-OL,14, 22.30GLinnamurhatG(12)BA
-OL,15, 23.20GJared Leto: Hollywood vaikenee
-OL,16,      G(16)BA
-OL,17,K
-OL,18,     B  Keskiviikko 6.1.B
-OL,19, 06.20GMeid{n maamme - V}rt landBA
-OL,20, 06.50GPikku Kakkonen
-OL,21, 06.51GNimip{iv{onnittelu: 6.1.
-OL,22, 06.52GHau Hau, Piip ja VeliG(S)ET
+OL,4, 19.15GReinikainenG(S)ETBA
+OL,5, 19.50GKansallismaisemat: TapiolaETBA
+OL,6, 20.00GRipariG(S)ETFA
+OL,7, 20.23GSyk{hdytt{vin urheiluhetkiETFA
+OL,8, 20.30GEr{tulillaETFA
+OL,9, 21.00GKylm{ kausiG(12)ETBA
+OL,10, 21.51GKolariG(16)ETFA
+OL,11, 22.40GR{j{hdysherkk{G(16)ETBA
+OL,12, 23.00GOptimistin opas planeetalleBA
+OL,13, 23.50GIlmastoaktivistin p{iv{kirjaETBA
+OL,14,K
+OL,15,     B  Torstai 7.1.B
+OL,16, 06.20GMeid{n maamme - V}rt landBA
+OL,17, 06.50GPikku Kakkonen
+OL,18, 06.51GNimip{iv{onnittelu: 7.1.
+OL,19, 06.52GHyrr{p{{tG(S)ET
+OL,20, 07.04GPopi KissaG(S)ET
+OL,21, 07.15GPikku Kakkonen
+OL,22, 07.16GUrheat pupusetG(S)ET
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32212
 SC,0012
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD12/14
-OL,2,D]GTV2     G]D    Keskiviikko 6.1.
+OL,2,D]GTV2     G]D    Torstai 7.1.
 OL,3,T#########^W############################
-OL,4, 07.04GTouhukkaatG(S)ET
-OL,5, 07.26GPikku Kakkonen
-OL,6, 07.27GPusseG(S)ET
-OL,7, 07.49GPikku Kakkonen
-OL,8, 07.51GRuskea pikkukarhuG(S)ET
-OL,9, 07.58GPetran poppooG(S)ET
-OL,10, 08.10GMira ja ViksuG(S)ETBA
-OL,11, 08.17GPikku Kakkonen
-OL,12, 08.19GOktonautitG(S)ET
-OL,13, 08.40GNimip{iv{onnittelu: 6.1.
-OL,14, 08.42GPikku Kakkonen
-OL,15, 08.43GExtreme-futiskikatG(S)ETBA
-OL,16, 08.45GEllun kamutG(7)ET
-OL,17, 08.56GMeid{n isk{G(S)ETBA
-OL,18, 09.08GLaiva on lastattuG(S)ETBA
-OL,19, 09.34GTiikeri keitti|ss{G(S)ET
-OL,20, 10.00GStanley Tucci ItaliassaBA
-OL,21, 10.39GPikku Kakkosen syntt{rilaulu:
-OL,22,      GMeill{ juhlat onETBA
+OL,4, 07.23GTie t{htiinG(S)ET
+OL,5, 07.35GPikku Kakkonen
+OL,6, 07.37GSanni SateenkaariG(S)ET
+OL,7, 07.49GOnni-siiliG(S)ET
+OL,8, 07.56GPikku Kakkonen
+OL,9, 07.58GManu MonikoneG(S)ETBA
+OL,10, 08.09GNimip{iv{onnittelu: 7.1.
+OL,11, 08.10GPikku Kakkonen
+OL,12, 08.12GPikku Kakkosen postipyynt|ETBA
+OL,13, 08.12GPikku Kakkosen syntt{rilaulu:
+OL,14,      GMeill{ juhlat onETBA
+OL,15, 08.16GK{tkij{tG(S)ETBA
+OL,16, 08.27GK{rp{sten Harri (7)G(7)ETFA
+OL,17, 08.39GKotikadun jengi ja vihre{ valo
+OL,18,      G(7)ET
+OL,19, 08.50GJumppahetkiETBA
+OL,20, 09.00GKirjollaETBA
+OL,21, 09.28GKirjollaETBA
+OL,22, 10.00GStanley Tucci ItaliassaBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32213
 SC,0013
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD13/14
-OL,2,D]GTV2     G]D    Keskiviikko 6.1.
+OL,2,D]GTV2     G]D    Torstai 7.1.
 OL,3,T#########^W############################
 OL,4, 10.45GReinikainenG(S)ETBA
-OL,5, 11.14GReinikainenG(7)ETBA
-OL,6, 11.50GSeitsem{s taivasET
-OL,7, 12.40GVintage-valtakuntaETBA
-OL,8, 13.09GEr{tulillaET
-OL,9, 13.38GPaluumuuttajatET
-OL,10, 14.05GOmavaraiset: L{pimurtoETBA
-OL,11, 14.30GTanskalainen maajussiBA
-OL,12, 15.00GJuhat luonnossaET
-OL,13, 15.10GAmpumahiihdon maailmancup,
-OL,14,      Gnaisten viestiFA
-OL,15, 16.35GLapin luontoG(S)ETBA
-OL,16, 17.00GPikku KakkonenFA
-OL,17, 18.00GStanley Tucci ItaliassaBA
-OL,18, 18.39GSiskonpeti: Aijai nelikymppinen
-OL,19,      G(7)ET
-OL,20, 18.45GReinikainenG(S)ETBA
-OL,21, 19.15GReinikainenG(S)ETBA
-OL,22, 19.50GKansallismaisemat: TapiolaETBA
+OL,5, 11.15GReinikainenG(S)ETBA
+OL,6, 11.45GSeitsem{s taivasETFA
+OL,7, 12.35GVintage-valtakuntaETBA
+OL,8, 13.05GEr{tulillaETFA
+OL,9, 13.33GPaluumuuttajatET
+OL,10, 14.00GVanhasta uudeksi -
+OL,11,      Gkierr{tysvinkkej{
+OL,12, 14.30GTanskalainen maajussiBA
+OL,13, 15.00GJuhat luonnossaET
+OL,14, 15.10GAmpumahiihdon maailmancup,
+OL,15,      Gmiesten viestiFA
+OL,16, 16.35GLapin luontoG(S)ETBA
+OL,17, 17.00GPikku KakkonenETFA
+OL,18, 18.00GStanley Tucci ItaliassaBA
+OL,19, 18.45GKyll{ is{ osaaG(S)ETBA
+OL,20, 19.14GSyk{hdytt{vin urheiluhetkiETFA
+OL,21, 19.20GEr{tulillaETFA
+OL,22, 20.00GNukketohtoriET
 OL,23,D]G    TV-ohjelmien hakemisto s.G300
 PN,32214
 SC,0014
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD14/14
-OL,2,D]GTV2     G]D    Keskiviikko 6.1.
+OL,2,D]GTV2     G]D    Torstai 7.1.
 OL,3,T#########^W############################
-OL,4, 20.00GRipariG(S)ETFA
-OL,5, 20.23GSyk{hdytt{vin urheiluhetkiETFA
-OL,6, 20.30GEr{tulillaETFA
-OL,7, 21.00GKylm{ kausiG(12)ETBA
-OL,8, 21.51GKolariG(16)ETFA
-OL,9, 22.40GR{j{hdysherkk{G(16)ETBA
-OL,10, 23.00GOptimistin opas planeetalleBA
-OL,11, 23.50GIlmastoaktivistin p{iv{kirjaETBA
-OL,12,K
-OL,13,K
-OL,14,K
+OL,4, 20.30GNo Plan BG(S)ETBA
+OL,5, 21.00GHormonit!G(12)ETBA
+OL,6, 21.45GR{j{hdysherkk{G(7)ETBA
+OL,7, 22.05GKaksi sinkkua ja ColinG(S)
+OL,8, 22.40GBelzebubsG(7)ETBA
+OL,9, 23.05GViki sy| televisionETBA
+OL,10, 23.47G[l{ koske!G(7)ETBA
+OL,11,K
+OL,12,     B  Perjantai 8.1.B
+OL,13, 00.20GOlaus ja amerikkalainen unelma
+OL,14,      G(S)ETBA
 OL,15,K
 OL,16,K
 OL,17,K

@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30300
-SC,0000
+PN,30301
+SC,0001
 PS,8140
-OL,1,G]         A]                   G   1/1
-OL,2,G]AMTV3    A]G    Keskiviikko 30.12.
+CT,8,T
+OL,1,G]         A]                   G G 1/2
+OL,2,G]AMTV3    A]G    Torstai 31.12.
 OL,3,W#########^Q############################
-OL,4,G22.20GMilli arvontal{hetys
-OL,5,G22.21GP{iv{n s{{
-OL,6,G22.25GTulosruutu
-OL,7,G22.35GBig Brother Suomi
-OL,8,G23.30GPit{{k| olla huolissaan?
-OL,9,G00.25GBachelor Suomi
-OL,10,G01.15GSullivan's Crossing
-OL,11,G02.05GPutous
-OL,12,G03.20GThank God, s{ tulit!
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,4,G07.00GFr|belin Palikat
+OL,5,G07.45GLucky Luken uudet seikkailut
+OL,6,G08.05GLucky Luken uudet seikkailut
+OL,7,G08.35GSukuni salat
+OL,8,G09.35GPirunpeli
+OL,9,G11.00GEmmerdale
+OL,10,G11.30GKauniit ja rohkeat
+OL,11,G12.00GBig Brother Suomi
+OL,12,G13.00GOstoskanava Vitadora.fi
+OL,13,G13.30GRace Across The World Suomi
+OL,14,G14.20GJulkkisten tietotoimisto
+OL,15,G14.45GJulkkisten tietotoimisto
+OL,16,G15.10GK{mppikset
+OL,17,G16.05GJanne Katajan Uskoisitko?
+OL,18,G17.15GStadi vs. Lande
+OL,19,G18.05GKauniit ja rohkeat
+OL,20,G18.30GEmmerdale
+OL,21,G19.00GSeitsem{n Uutiset
+OL,22,G19.10GP{iv{n s{{
+OL,23,A]   GGTV-ohjelmien hakemisto s.G300
+PN,30302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         A]                   G G 2/2
+OL,2,G]AMTV3    A]G    Torstai 31.12.
+OL,3,W#########^Q############################
+OL,4,G19.15GTulosruutu
+OL,5,G19.35GOnnela
+OL,6,G20.00GHuomenta Suomen parhaat
+OL,7,G21.00GSuurmestari UK: Uuden vuoden
+OL,8,G     Gerikoinen
+OL,9,G22.00GKymmenen Uutiset
+OL,10,G22.15GMilli arvontal{hetys
+OL,11,G22.16GP{iv{n s{{
+OL,12,G22.20GTulosruutu
+OL,13,G22.30GBig Brother Suomi
+OL,14,G23.20GSuurmestari: Comeback
+OL,15,G00.10GSuurmestari UK: Uuden vuoden
+OL,16,G     Gerikoinen
+OL,17,G01.05GK{mppikset
+OL,18,G01.55GSullivan's Crossing
+OL,19,G02.45GPutous
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,A]   GGTV-ohjelmien hakemisto s.G300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,23,]A    TV-ohjelmien hakemisto s.A300

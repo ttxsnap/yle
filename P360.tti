@@ -1,30 +1,137 @@
 DE,Yle TV1 HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]AYle Teema & Fem         Ke 30.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.00 Kino: The Shape of WaterA(16)
-OL,5,GNelj{ll{ Oscarilla palkittu elokuva
-OL,6,Gsiivoojan ja salaper{isen vangitun
-OL,7,Golennon kohtaamisesta 1960-luvun alun
-OL,8,Gsalaisessa laboratoriossa. N: Sally
-OL,9,GHawkins, Octavia Spencer, Michael
-OL,10,GShannon O: Guillermo del Toro (USA
-OL,11,G2017)
+OL,4,BKlo 18.00 Sata p{iv{{ kotonaB(S)
+OL,5,GNike ja Mia j{rjest{v{t Hildingille
+OL,6,Gansan.
+OL,7,A---------------------------------------
+OL,8,BKlo 18.10 Aikamatka: NoitajahtiA(12)
+OL,9,G6/8. Yst{v{ vai vihollinen? Piispa
+OL,10,GPeter on k{ynnist{nyt inkvisition ja
+OL,11,Gsaanut aikakoneen avulla kuninkaan
+OL,12,Gpuolelleen. Laurentiuksen kaksoisolento
+OL,13,Gpuolestaan tuntuu viihtyv{n hyvin
+OL,14,Gpahantahtoisessa seurassaan.
+OL,15,A---------------------------------------
+OL,16,BKlo 18.39 Norjan RSO: Klassisia hittej{
+OL,17,GKlassisen musiikin hittej{ viimeisen
+OL,18,G500 vuoden ajalta norjan radion
+OL,19,Gsinfoniaorkesterin esitt{min{. Mukana
+OL,20,Govat my|s jazzlaulaja Hilde Marie
+OL,21,GKjersem ja kontratenori David Hansen.
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.26 Ruotsalaiset designklassikot
+OL,5,GLilla ]land -pinnatuoli - Carl
+OL,6,GMalmsten. K{sity|kurssilla
+OL,7,GAhvenanmaalla maineikas muotoilija Carl
+OL,8,GMalmsten n{ki yksinkertaisen
+OL,9,Gk{sintehdyn pinnatuolin. Siit{ h{n sai
+OL,10,Ginnoituksen Lilla ]land -tuoliin, josta
+OL,11,Gtuli ruotsalaisen pinnatuolin perikuva.
 OL,12,A---------------------------------------
-OL,13,BKlo 23.00 Toive-elokuva: Rare Exports
-OL,14,A(12)ET
-OL,15,GJalmari Helanderin vinksahtaneen
-OL,16,Ghuumorin t{ytt{m{ j{nnitysfantasia ja
-OL,17,Guusi tulkinta joulun myyteist{. T{n{
-OL,18,Gjouluna jokainen uskoo joulupukkiin. N:
-OL,19,GJorma Tommila, Tommi Korpela, Rauno
-OL,20,GJuvonen, Onni Tommila. (2010) (U)
+OL,13,BKlo 19.40 S{landerA(7)
+OL,14,G4/7. Sydinin toimittaja Britta ja
+OL,15,Gvalokuvaaja G|ran ovat paikalla, kun
+OL,16,Ghukkunut Sj|kvist l|ytyy. He jatkavat
+OL,17,Gtotuuden etsimist{ Kaskisten
+OL,18,GSj|bobackenilla ja Marianrannalla. Ralf
+OL,19,Gja Bertil saunovat.
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.53 Norjaa ristiin rastiin
+OL,5,GMoni osallistuu ymp{rist|n siistin{
+OL,6,Gpit{miseen ker{{m{ll{ roskia.
+OL,7,GN|tter|yssa er{{ll{ koiranomistajalla
+OL,8,Gon apunaan nelijalkaisia
+OL,9,Groskanker{{ji{.
+OL,10,A---------------------------------------
+OL,11,BKlo 20.00 La Favorita - unelmien
+OL,12,BravintolaA(12)
+OL,13,GKausi 1, 2/12. Avajaiset. La Favorita
+OL,14,Gavataan suurin toivein. Asiakkaita vain
+OL,15,Gei kuulu, ja kun ovi lopulta k{y,
+OL,16,Gsyntyy uusia vaikeuksia. Elena ei aio
+OL,17,Galistua miesten pompoteltavaksi en{{
+OL,18,Gkoskaan.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,26,@oDABo|Go|
+PN,36004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.50 Vesi v{syy lumen alleA(7)ET
+OL,5,GKuvafantasia hyv{n ja pahan
+OL,6,Gtaistelusta. Mukana Tapiolan kuoro.
+OL,7,GK{sik. ja ohj. Finn Lyckoberg. R: Vesa
+OL,8,GVierikko, Helmi Pet{j{, Arthur Bergman.
+OL,9,G(1993) (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 21.00 Becoming Led ZeppelinA(12)
+OL,12,GDokumentti Led Zeppelinin noususta
+OL,13,Gmaailman kuumimmaksi rockb{ndiksi.
+OL,14,GB{ndin j{senet kertovat lapsuudestaan
+OL,15,Gsodanj{lkeisess{ Britanniassa ja
+OL,16,Gtapaamisestaan 1968. Mukana runsaasti
+OL,17,Gennen julkaisematonta
+OL,18,Gkeikkamateriaalia. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 23.00 Eppu Normaali: j{{hyv{iset
+OL,5,BRatinassaET
+OL,6,GSuomirockin kivijalka Eppu Normaali
+OL,7,Gesiintyi viimeist{ kertaa elokuussa
+OL,8,G2026 Tampereella, Ratinan stadionilla.
+OL,9,GKonsertissa kuultiin keskeiset Eppujen
+OL,10,Gbiisit kuten Kitara, taivas ja t{hdet
+OL,11,Gja Poliisi pamputtaa taas.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358

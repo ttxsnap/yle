@@ -3,15 +3,15 @@ PN,48001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/10
-OL,2,FKertoimet 23.45,   vaihto          50 E
+OL,1,D]G     TULOSVETO 1  J{{kiekko    G 1/9
+OL,2,FKertoimet 05.45,   vaihto          52 E
 OL,3,BHIFK        - Tappara
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 6- 2   3,85  4- 4   5,50  1- 4   6,41
-OL,6,G 4- 1   6,41  1- 1   7,70  2- 4  19,25
-OL,7,G 4- 2  19,25  2- 2   7,70  0-10  38,50
-OL,8,F 3- 2  38,50  3- 3  12,83  2- 3  38,50
-OL,9,G                           3- 5  38,50
+OL,5,G 6- 2   4,00  4- 4   5,72  1- 4   6,67
+OL,6,G 4- 1   6,67  2- 2   6,67  2- 4  20,02
+OL,7,G 4- 2  13,34  1- 1   8,00  0-10  40,04
+OL,8,F 3- 2  40,04  3- 3  13,34  2- 3  40,04
+OL,9,G                           3- 5  40,04
 OL,10,K
 OL,11,K
 OL,12,K
@@ -31,13 +31,13 @@ PN,48002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 2  J{{kiekko    G 2/10
-OL,2,FKertoimet 23.45,   vaihto          14 E
+OL,1,D]G     TULOSVETO 2  J{{kiekko    G 2/9
+OL,2,FKertoimet 05.45,   vaihto          15 E
 OL,3,BPelicans    - Jukurit
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 2   5,39  2- 2   2,69  2- 4   5,39
-OL,6,G 4- 1  10,78  3- 3   5,39  1- 4  10,78
-OL,7,G              4- 4   5,39
+OL,5,G 4- 2   5,77  2- 2   2,31  2- 4   5,77
+OL,6,G 4- 1  11,55  3- 3   5,77  1- 4  11,55
+OL,7,G              4- 4   5,77
 OL,8,K
 OL,9,K
 OL,10,K
@@ -59,14 +59,14 @@ PN,48003
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 3  J{{kiekko    G 3/10
-OL,2,FKertoimet 23.45,   vaihto        6,00 E
+OL,1,D]G     TULOSVETO 3  J{{kiekko    G 3/9
+OL,2,FKertoimet 05.45,   vaihto          12 E
 OL,3,BLukko       - KooKoo
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1   4,62  2- 2   2,31  1- 4   4,62
-OL,6,G              3- 3   2,31
-OL,7,K
-OL,8,K
+OL,5,G 3- 1   9,24  2- 2   3,08  1- 3   9,24
+OL,6,G 4- 1   9,24  3- 3   4,62  1- 4   9,24
+OL,7,G              0- 0   9,24  2- 4   9,24
+OL,8,F              1- 1   9,24
 OL,9,K
 OL,10,K
 OL,11,K
@@ -87,12 +87,12 @@ PN,48004
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 4  J{{kiekko    G 4/10
-OL,2,FKertoimet 23.55,   vaihto        6,00 E
+OL,1,D]G     TULOSVETO 4  J{{kiekko    G 4/9
+OL,2,FKertoimet 05.45,   vaihto        9,00 E
 OL,3,BK{rp{t      - HPK
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1   4,62  2- 2   2,31  1- 4   4,62
-OL,6,G              3- 3   2,31
+OL,5,G 4- 1   6,93  2- 2   2,31  1- 4   6,93
+OL,6,G 4- 3   6,93  3- 3   2,31
 OL,7,K
 OL,8,K
 OL,9,K
@@ -115,16 +115,16 @@ PN,48005
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/10
-OL,2,FKertoimet 23.55,   vaihto          21 E
+OL,1,D]G     TULOSVETO 5  J{{kiekko    G 5/9
+OL,2,FKertoimet 05.45,   vaihto          31 E
 OL,3,BK-Espoo     - JYP
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1  16,17  2- 2   8,08  2- 4   3,23
-OL,6,G              3- 3   8,08  2- 5   3,23
-OL,7,G                           2- 6   3,23
-OL,8,F                           1- 4  16,17
-OL,9,K
-OL,10,K
+OL,5,G 2- 0  23,87  2- 2   5,96  2- 4   3,97
+OL,6,G 4- 0  23,87  3- 3  11,93  2- 5   4,77
+OL,7,G 4- 1  23,87  0- 0  23,87  2- 6   4,77
+OL,8,F 4- 2  23,87  4- 4  23,87  0- 2  23,87
+OL,9,G                           0- 4  23,87
+OL,10,G                           1- 4  23,87
 OL,11,K
 OL,12,K
 OL,13,K
@@ -143,13 +143,13 @@ PN,48006
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/10
-OL,2,FKertoimet 23.55,   vaihto          15 E
+OL,1,D]G     TULOSVETO 6  J{{kiekko    G 6/9
+OL,2,FKertoimet 05.45,   vaihto          18 E
 OL,3,BJokerit     - KalPa
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 4- 1   5,77  2- 2   2,88  2- 4   5,77
-OL,6,G 4- 2   5,77  3- 3   5,77  1- 4  11,55
-OL,7,G              4- 4   5,77
+OL,5,G 4- 1   6,93  2- 2   2,77  2- 4   6,93
+OL,6,G 4- 2   6,93  3- 3   6,93  1- 2  13,86
+OL,7,G 3- 1  13,86  4- 4   6,93  1- 4  13,86
 OL,8,K
 OL,9,K
 OL,10,K
@@ -171,14 +171,14 @@ PN,48007
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 7  J{{kiekko    G 7/10
-OL,2,FKertoimet 23.55,   vaihto          24 E
+OL,1,D]G     TULOSVETO 7  J{{kiekko    G 7/9
+OL,2,FKertoimet 05.45,   vaihto          29 E
 OL,3,B[ss{t       - Sport
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 5- 3   2,05  2- 2   4,62  2- 4   9,24
-OL,6,G 4- 2   9,24  3- 3   9,24  1- 4  18,48
-OL,7,G 3- 2  18,48  4- 4   9,24
-OL,8,F 4- 1  18,48
+OL,5,G 5- 3   2,48  2- 2   4,46  1- 4  11,16
+OL,6,G 4- 1  11,16  4- 4   7,44  2- 4  11,16
+OL,7,G 4- 2  11,16  3- 3  11,16
+OL,8,F 3- 2  22,33  1- 1  22,33
 OL,9,K
 OL,10,K
 OL,11,K
@@ -199,12 +199,12 @@ PN,48008
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 8  J{{kiekko    G 8/10
-OL,2,FKertoimet 23.55,   vaihto       10,00 E
+OL,1,D]G     TULOSVETO 8  J{{kiekko    G 8/9
+OL,2,FKertoimet 05.45,   vaihto          12 E
 OL,3,BIlves       - TPS
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 6- 2   2,56  2- 2   3,85  2- 6   2,56
-OL,6,G              3- 3   3,85
+OL,5,G 6- 2   3,08  2- 2   3,08  2- 6   3,08
+OL,6,G 4- 2   9,24  3- 3   4,62
 OL,7,K
 OL,8,K
 OL,9,K
@@ -227,12 +227,12 @@ PN,48009
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     TULOSVETO 9  J{{kiekko    G 9/10
-OL,2,FKertoimet 23.55,   vaihto        0,00 E
+OL,1,D]G     TULOSVETO 9  J{{kiekko    G 9/9
+OL,2,FKertoimet 05.45,   vaihto        6,30 E
 OL,3,BLatvia U20  - Sveitsi U20
 OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,K
-OL,6,K
+OL,5,G              2- 2   4,85  2- 4   1,61
+OL,6,G                           2- 6   2,10
 OL,7,K
 OL,8,K
 OL,9,K
@@ -249,33 +249,5 @@ OL,19,K
 OL,20,K
 OL,21,FMuut=muut kertoimet v{hint{{n
 OL,22,BPeliaika p{{ttyy to 31.12. klo 19.58
-OL,23,K
-OL,26,@jdSgOk
-PN,48010
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G    TULOSVETO 10  J{{kiekko    G10/10
-OL,2,FKertoimet 23.45,   vaihto        2911 E
-OL,3,BSuomi U20   - Slovakia U20
-OL,4,FKotivoitto   Tasapeli     Vierasvoitto
-OL,5,G 5- 2  11,49  2- 2   4,59  2- 3  93,39
-OL,6,G 4- 2  16,98  3- 3   4,66  1- 2 160,10
-OL,7,G 6- 2  18,29  1- 1   8,15  3- 4 160,10
-OL,8,F 5- 3  20,56  4- 4  13,66  1- 3 186,78
-OL,9,G 6- 3  23,10  5- 5  40,02  2- 5 186,78
-OL,10,G 4- 1  26,52  0- 0 320,21  2- 4 224,14
-OL,11,G 5- 1  28,55  6- 6 1120,7  3- 5 224,14
-OL,12,F 3- 1  30,91               1- 4 373,57
-OL,13,G 3- 2  41,50               4- 5 373,57
-OL,14,G 4- 3  43,95               0- 2 448,29
-OL,15,G 4- 0  60,58               0- 3 747,15
-OL,16,F 7- 2  60,58               1- 5 747,15
-OL,17,G 7- 3  77,29               2- 6 747,15
-OL,18,G 2- 1  89,65               0- 1 1120,7
-OL,19,G 3- 0  89,65               3- 6 1120,7
-OL,20,FMuut   93,39              Muut  2241,5
-OL,21,FMuut=muut kertoimet v{hint{{n
-OL,22,BPeliaika p{{ttyy to 31.12. klo 22.28
 OL,23,K
 OL,26,@jdSgOk

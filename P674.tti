@@ -8,11 +8,11 @@ OL,2,K
 OL,3,GArsenal         18 12  5  1  31-16   41
 OL,4,GMan City        18 10  5  3  34-22   35
 OL,5,GBrighton        18 10  4  4  37-12   34
-OL,6,GLeeds           18  8  6  4  27-14   30
-OL,7,GLiverpool       17  8  6  3  24-17   30
+OL,6,GLiverpool       18  9  6  3  29-19   33
+OL,7,GLeeds           18  8  6  4  27-14   30
 OL,8,GBrentford       18  7  8  3  32-18   29
-OL,9,GAston Villa     17  7  7  3  31-23   28
-OL,10,GChelsea         17  8  2  7  33-30   26
+OL,9,GChelsea         18  9  2  7  37-30   29
+OL,10,GAston Villa     18  7  7  4  33-28   28
 OL,11,GNewcastle       18  7  5  6  28-25   26
 OL,12,GBournemouth     18  7  5  6  24-23   26
 OL,13,GHull            18  6  7  5  23-22   25
@@ -23,8 +23,8 @@ OL,17,GMan Utd         18  4  5  9  25-35   17
 OL,18,GSunderland      18  4  5  9  16-27   17
 OL,19,GCoventry        18  5  1 12  19-40   16
 OL,20,FFulham          18  2  7  9  16-29   13
-OL,21,FIpswich         17  3  4 10  18-35   13
-OL,22,FCrystal P       18  3  4 11  23-41   13
+OL,21,FCrystal P       18  3  4 11  23-41   13
+OL,22,FIpswich         18  3  4 11  18-39   13
 OL,23,K
 PN,67402
 SC,0002
@@ -65,18 +65,18 @@ OL,5,GErling Haaland              MCI    16
 OL,6,FDominic Calvert-Lewin       LEE    11
 OL,7,GHarvey Barnes               NEW    10
 OL,8,GNicolas Jackson             AVL    10
-OL,9,FAlysson                     AVL     8
-OL,10,FBruno Fernandes             MUN     8
-OL,11,FJoao Pedro                  CHE     8
-OL,12,GAlexander Isak              LIV     7
-OL,13,GKai Havertz                 ARS     7
-OL,14,GOli McBurnie                HUL     7
-OL,15,GThierno Barry               EVE     7
-OL,16,FCharalampos Kostoulas       BHA     6
-OL,17,FEvanilson                   BOU     6
-OL,18,FLiam Delap                  NFO     6
-OL,19,FMarcus Tavernier            BOU     6
-OL,20,FMorgan Rogers               CHE     6
-OL,21,FPascal Gross                BHA     6
+OL,9,FJoao Pedro                  CHE     9
+OL,10,GAlysson                     AVL     8
+OL,11,GBruno Fernandes             MUN     8
+OL,12,FAlexander Isak              LIV     7
+OL,13,FKai Havertz                 ARS     7
+OL,14,FMorgan Rogers               CHE     7
+OL,15,FOli McBurnie                HUL     7
+OL,16,FThierno Barry               EVE     7
+OL,17,GCharalampos Kostoulas       BHA     6
+OL,18,GEvanilson                   BOU     6
+OL,19,GLiam Delap                  NFO     6
+OL,20,GMarcus Tavernier            BOU     6
+OL,21,GPascal Gross                BHA     6
 OL,22,K
 OL,23,K

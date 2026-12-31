@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,23500
-SC,0000
+PN,23501
+SC,0001
 PS,8140
-OL,1,D]GNHL-J[[KIEKKO         B]D30.12.  1/1
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D30.12.D 1/2
 OL,2,K
-OL,3,F23.00 (0-0,x-x,x-x)
-OL,4, NY Islanders   - Washington   F    0-0
-OL,5,K
-OL,6, Florida        - Buffalo        G02.00
+OL,3, NY Islanders   - Washington   B    2-4
+OL,4,FHeineman      24FDubois        35
+OL,5,FPageau        33FTuch          49
+OL,6,                 FDubois        52
+OL,7,                 FProtas        58
+OL,8,K
+OL,9, Florida        - Buffalo      B vl 4-3
+OL,10,FBalinskis      0FKulich         8
+OL,11,FReinhart      24FPolin          9
+OL,12,B(Barkov)        FBenson        15
+OL,13,FM Tkachuk     36
+OL,14,EM Tkachuk     65
+OL,15,K
+OL,16, Boston         - Edmonton     B    1-4
+OL,17,FJeannot        8FBouchard       3
+OL,18,                 FBrazeau        8
+OL,19,                 FDach          48
+OL,20,                 FPodkolzin     57
+OL,21,K
+OL,22,K
+OL,23,K
+PN,23502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/2
+OL,2,K
+OL,3,F04.30 (2-0,0-0,x-x)
+OL,4, Vancouver      - Seattle      F    2-0
+OL,5,FO'Connor       0
+OL,6,FGallagher      6
 OL,7,K
-OL,8, Boston         - Edmonton       G02.30
-OL,9,K
-OL,10, Vancouver      - Seattle        G04.30
-OL,11,K
-OL,12, Los Angeles    - Toronto        G05.00
+OL,8,F05.00 (0-2,x-x,x-x)
+OL,9, Los Angeles    - Toronto      F    0-2
+OL,10,                 FRoslovic      12
+OL,11,                 FTavares       18
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

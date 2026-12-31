@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Torstai 31.12.
+OL,2,A]CTV1     C]A    Perjantai 1.1.
 OL,3,Q#########^S############################
-OL,4, 07.00GHistoria: Euroopan suuret
-OL,5,      GmuuttoliikkeetG(12)ETBA
-OL,6, 08.00GYle Uutiset 8.00ETFA
-OL,7, 08.05GAvara luonto: El{inten perhe-
-OL,8,      Gel{m{{ETBA
-OL,9, 08.55GKirjava luontoBA
-OL,10, 09.00GYle Uutiset 9.00ETFA
-OL,11, 09.05GRuokki - lent{v{ pingviiniG(S)ET
-OL,12,      BA
-OL,13, 09.30GPeltsin toinen luontoETBA
-OL,14, 10.00GYle Uutiset 10.00ETFA
-OL,15, 10.05GRevontulien armoillaETBA
-OL,16, 11.00GChydeniukset KorhosestaG(S)ETBA
-OL,17, 12.00GJ{nk{n unelmaETBA
-OL,18, 12.30GJoulukaupan mysteeritG(12)BA
-OL,19, 13.11GHerrojen EevaG(7)ETC>357
-OL,20, 14.25GVennisen testamenttiETBA
-OL,21, 14.52GVuoksi virtaa vuolaastiETBA
+OL,4, 07.00GYksityinen KoivistoETBA
+OL,5, 08.00GAvara luonto: El{inten perhe-
+OL,6,      Gel{m{{ETBA
+OL,7, 08.51GEl{v{ arkisto: Sujutteli
+OL,8,      GsuksillansaETBA
+OL,9, 09.00GHullu mies tuo LaukkanenETBA
+OL,10, 10.00GKirkkovierasETFA
+OL,11, 11.00GIllallinen yhdelleG(S)FA
+OL,12, 11.20GEgenlandin matkakohteetETBA
+OL,13, 11.30GKuin kaikki muutBA
+OL,14, 12.00GTasavallan presidentin
+OL,15,      Guudenvuodenpuhe 2027ETFA
+OL,16, 12.30GUudenvuoden konsertti Wienist{ET
+OL,17,      FA
+OL,18, 15.00GSuomisen Ollin tempausG(S)ETC>358
+OL,19, 16.29GTulossa: Meilt{h{n t{m{ k{yG(S)ET
+OL,20, 16.32GEgenlandin matkakohteetETBA
+OL,21, 16.50GYle NovostiFA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31002
@@ -31,25 +31,25 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Torstai 31.12.
+OL,2,A]CTV1     C]A    Perjantai 1.1.
 OL,3,Q#########^S############################
-OL,4, 15.45GIhme esineit{ SuomestaETBA
-OL,5, 15.54GMeren kutsuETBA
-OL,6, 16.50GNovosti YleFA
-OL,7, 16.55GYle Uutiset viittomakielell{FA
-OL,8, 17.00GYle Uutiset 17.00ETFA
-OL,9, 17.10GVuosi vaihtuu perheille 2026ETFA
-OL,10, 18.00GYle Uutiset 18.00ETFA
-OL,11, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,12, 18.30G[itee - Sisulla voittoonET
-OL,13, 19.00GDokumentti: Pauli Mustaj{rviG(S)
-OL,14,      ETBA
-OL,15, 20.29GYle Uutiset 20.30ETFA
-OL,16, 20.55GUrheiluruutuFA
-OL,17, 21.05GToive-elokuva: Levoton Tuhkimo
-OL,18,      G(7)ETBAC>357
-OL,19, 22.35GVuosi vaihtuu 2026ETFA
-OL,20, 00.15GKeikalla Vesterinen YhtyeineenET
-OL,21,      BA
+OL,4, 16.55GYle Uutiset viittomakielell{FA
+OL,5, 17.00GYle Uutiset 17.00ETFA
+OL,6, 17.10GJoulukaupan mysteeritG(7)BA
+OL,7, 17.50GKuinka nainen sai housutET
+OL,8, 18.00GYle Uutiset 18.00ETFA
+OL,9, 18.10GTanssikieltoETBA
+OL,10, 19.10GTaiderikosten tutkijatG(12)BA
+OL,11, 20.00GToisinajattelijaETBA
+OL,12, 20.29GYle Uutiset 20.30ETFA
+OL,13, 20.45GUrheiluruutuFA
+OL,14, 20.55GPer ja Marie - Roxetten tarina
+OL,15,      G(S)BA
+OL,16, 21.47GPerjantai-dokkariETFA
+OL,17, 22.00GSuuri vainoG(12)ETBA
+OL,18, 22.55GSyvyyksien arvoitusBA
+OL,19, 23.25GTaru Sormusten herrasta:
+OL,20,      GMahtisormuksetG(12)BA
+OL,21,K
 OL,22,K
 OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315
