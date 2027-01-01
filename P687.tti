@@ -1,7 +1,8 @@
 DE,Yle TV1 HD
-PN,68700
+PN,68701
 SC,0000
 PS,8140
+CT,8,T
 OL,1,D]GRANSKAN LIIGA         A]G13.12.  1/1
 OL,2,K
 OL,3, Lorient       - Lille        B2-0 (0-0)
@@ -28,3 +29,30 @@ OL,23,K
 OL,24,
 OL,26,@
 FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,68702
+SC,0000
+PS,8140
+CT,8,T
+OL,1,D]GRANSKAN LIIGA         A]G13.12.  1/1
+OL,2,K
+OL,3, Lorient       - Lille        B2-0 (0-0)
+OL,4,FMbamba       84AMukau      # 18
+OL,5,FBernardeau rp90
+OL,6,K
+OL,7, Rennes        - Monaco       B4-2 (2-1)
+OL,8,FMayenda      25FBalogun      29
+OL,9,FLepaul     45+3GBalogun   erp67
+OL,10,FNordin       73FBalogun      67
+OL,11,FDia          78
+OL,12,K
+OL,13,GNice            14  6  2  6  22-19   20
+OL,14,GToulouse        14  4  6  4  20-20   18
+OL,15,GLe Mans         14  3  6  5  17-24   15
+OL,16,GTroyes          14  4  2  8  13-24   14
+OL,17,GStrasbourg      14  4  1  9  21-27   13
+OL,18,BAuxerre         14  3  4  7  16-29   13
+OL,19,FAngers          14  3  2  9  13-30   11
+OL,20,FLe Havre        14  2  2 10  14-28    8
+OL,21,K
+OL,22,K
+OL,23,K

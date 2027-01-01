@@ -1,9 +1,8 @@
 DE,Yle TV1 HD
-PN,70901
-SC,0001
+PN,70900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,D]FINRIKES       INDEXF700 TISDAG G 1/2
+OL,1,D]FINRIKES       INDEXF700 TISDAG   1/1
 OL,2,BD{rf|r skickades inget
 OL,3,Bvarningsmeddelande n{r roboten fl|g mot
 OL,4,BFinland
@@ -27,30 +26,4 @@ OL,21,K
 OL,22,K
 OL,23,D]F              svenska.yle.fi/inrikes
 OL,26,@xd@AOh
-PN,70902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]FINRIKES       INDEXF700 TISDAG G 2/2
-OL,2,BGr{nsbevakningen f}r mer makt: kan
-OL,3,Bstoppa fartyg utan flagg och ingripa
-OL,4,Bmot dr|nare
-OL,5,GGr{nsbevakningen betonar att de
-OL,6,Gf|rb{ttrade befogenheterna g|r det
-OL,7,Gm|jligt att reagera p} of|rklarade
-OL,8,Gavvikelser effektivare {n tidigare.
-OL,9,FFr}n }rsskiftet f}r
-OL,10,FGr{nsbevakningsv{sendet nya
-OL,11,Fbefogenheter att kontrollera fartyg och
-OL,12,Fingripa mot obemannade fordon, enligt
-OL,13,Fett pressmeddelande fr}n myndigheten.
-OL,14,GGr{nsbevakningen betonar att de
-OL,15,Gf|rb{ttrade befogenheterna g|r det
-OL,16,Gm|jligt att bilda en omfattande
-OL,17,Gl{gesbild av rikets alla gr{nser och
-OL,18,Greagera p} of|rklarade avvikelser
-OL,19,Geffektivare {n tidigare.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,D]F              svenska.yle.fi/inrikes
+FL,8FF,8FF,8FF,8FF,8FF,8FF

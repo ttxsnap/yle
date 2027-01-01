@@ -3,7 +3,62 @@ PN,50301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TORSTAI    G 1/5
+OL,1,D]GKanta-H{me          PERJANTAI  G 1/5
+OL,2,K
+OL,3,BKaksi henkil|{ loukkaantui, kun auto
+OL,4,Brys{hti vauhdilla p{in puuta
+OL,5,BRiihim{ell{
+OL,6,GPelastuslaitoksen mukaan uusi vuosi on
+OL,7,Gsujunut Kanta-H{meess{ rauhallisesti.
+OL,8,FKaksi ihmist{ on loukkaantunut
+OL,9,Fliikenneonnettomuudessa Riihim{ell{
+OL,10,Fperjantaiaamuna.
+OL,11,GOnnettomuus sattui, kun henkil|auto
+OL,12,Gajoi reilua vauhtia p{in puuta noin
+OL,13,Gpuoli seitsem{n aikaan aamulla
+OL,14,GTienhaarassa taajama-alueella. Tie
+OL,15,Gonnettomuuspaikalla ei ollut liukas.
+OL,16,FAutossa oli kaksi henkil|{. Heist{
+OL,17,Ftoinen ei p{{ssyt ulos autosta ilman
+OL,18,Fpelastuslaitoksen apua. Henkil|t
+OL,19,Floukkaantuivat onnettomuudessa ja
+OL,20,Fheid{t kuljetettiin sairaalaan.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          PERJANTAI  G 2/5
+OL,2,K
+OL,3,BKoti j{i junaradan alle ja palopommi
+OL,4,Bkatosi - n{m{ jutut kiinnostivat Kanta-
+OL,5,BH{meess{ vuonna 2026
+OL,6,GT{st{ jutusta l|yd{t muutaman noston
+OL,7,Gviime vuonna ihmisi{ puhuttaneista ja
+OL,8,Gverkossa kiinnostaneista aiheista.
+OL,9,FVuosi on vaihtunut, mutta luodaan viel{
+OL,10,Ftoviksi silm{ys kantah{m{l{iseen
+OL,11,Fuutisvuoteen 2026.
+OL,12,GH{meenlinnassa muun muassa p{{tettiin
+OL,13,GYkk|skorttelin purkamisesta,
+OL,14,GRiihim{ell{ tavattiin presidentti ja
+OL,15,GForssassa vietiin eteenp{in
+OL,16,Gdatakeskusta.
+OL,17,FJanakkalassa Tervakosken tehtaalla
+OL,18,Fjuhlittiin mittavia investointeja,
+OL,19,FHattula sai uuden kunnanjohtajan ja
+OL,20,FHausj{rvell{ Oitin p{iv{koti p{{si
+OL,21,Fmukaan tutkimukseen.
+OL,22,K
+OL,23,K
+OL,26,@lDDHOh
+PN,50303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKanta-H{me          TORSTAI    G 3/5
 OL,2,K
 OL,3,BEntinen vanki Lauri Helminen:
 OL,4,BVankiloissa palataan takaisin
@@ -27,11 +82,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@sd@AOh
-PN,50302
-SC,0002
+PN,50304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TORSTAI    G 2/5
+OL,1,D]GKanta-H{me          TORSTAI    G 4/5
 OL,2,K
 OL,3,BVaara ohi: Kanta-H{me
 OL,4,GVaaratilanne ohi. Forssassa aamuy|st{
@@ -54,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50303
-SC,0003
+PN,50305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKanta-H{me          TORSTAI    G 3/5
+OL,1,D]GKanta-H{me          TORSTAI    G 5/5
 OL,2,K
 OL,3,BForssassa tuhoutui vanha
 OL,4,Bhuoltamorakennus tulipalossa
@@ -82,58 +137,3 @@ OL,21,G- Kiinteist|nomistaja tekee
 OL,22,Gj{lkiarviontia kuuden tunnin ajan,
 OL,23,GHellgr`n sanoo.
 OL,26,@}d@AOh
-PN,50304
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          TORSTAI    G 4/5
-OL,2,K
-OL,3,BVaaratiedote Kanta-H{meeseen
-OL,4,GTerveydelle vaarallista savua ilmassa.
-OL,5,GTulipalo.
-OL,6,FTulipalosta johtuvaa savua Forssan
-OL,7,Fkaupungissa Turuntien ja Vierem{ntien
-OL,8,Fristeysalueella 31.12.2026, klo. 4:25.
-OL,9,FSavu levi{{ Talsoilan asuinalueelle
-OL,10,Fp{in. Ihmisi{ kehotetaan v{ltt{m{{n
-OL,11,Fliikkumista alueella ja sulkemaan
-OL,12,Fikkunat, ovet ja ilmastointi alueella.
-OL,13,GAlueen ihmisi{ kehotetaan pysym{{n
-OL,14,Gsis{tiloissa ja sulkemaan ilmanvaihto
-OL,15,Gsek{ odottamaan tiedotetta
-OL,16,Gvaaratilanteen p{{ttymisest{.
-OL,17,FAlueella liikkumista kehotetaan
-OL,18,Fv{ltt{m{{n ennen kuin vaaratilanteen
-OL,19,Fp{{ttymisest{ on tiedotettu.
-OL,20,GVaaratiedote voimassa toistaiseksi,
-OL,21,Gkunnes sen p{{ttymisest{ ilmoitetaan.
-OL,22,GKanta-H{meen pelastuslaitos.
-OL,23,FFaromeddelande
-PN,50305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKanta-H{me          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BRiihim{elle haettiin valeilmoituksella
-OL,4,Bpuuautonkuljettajaa - hakijat
-OL,5,Bsaattoivat luovuttaa tietoja huijarille
-OL,6,GRiihim{elle haettiin tekaistuilla
-OL,7,Gilmoituksilla kuljettajia. Huijari otti
-OL,8,Gyhteytt{ puhelinpalveluun ja esiintyi
-OL,9,Gyrityksen edustajana.
-OL,10,FEtel{-H{meen ty|llisyysalue on
-OL,11,Fjulkaissut kaksi ty|paikkailmoitusta,
-OL,12,Fjoiden taustalla ei ole ollut
-OL,13,Ftodellista ty|paikkaa. Ilmoitukset
-OL,14,Fjulkaistiin 22. joulukuuta ja
-OL,15,Fpoistettiin kuusi p{iv{{ my|hemmin.
-OL,16,GTy|paikkailmoituksissa ty|nantajaksi
-OL,17,Goli kerrottu Puunhoito Antti Virkki.
-OL,18,GIlmoituksissa Riihim{elle haettiin
-OL,19,Gpuuauton sek{ polttoaineauton
-OL,20,Gkuljettajia.
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@ldJUOh

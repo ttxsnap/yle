@@ -7,11 +7,11 @@ OL,1,B]DNBA/IT[ (82 OTTELUA)  D]G      G 1/5
 OL,2,K
 OL,3,FBoston             33 25  8  75,8
 OL,4,FPhiladelphia       34 22 12  64,7
-OL,5,FMiami              34 20 14  58,8
-OL,6,FAtlanta            33 20 13  60,6
-OL,7,FDetroit            33 20 13  60,6
+OL,5,FAtlanta            33 20 13  60,6
+OL,6,FDetroit            33 20 13  60,6
+OL,7,FMiami              34 20 14  58,8
 OL,8,FOrlando            33 18 15  54,5
-OL,9,BNew York           33 17 16  51,5
+OL,9,BNew York           34 17 17  50,0
 OL,10,BCleveland          34 16 18  47,1
 OL,11,BIndiana            34 15 19  44,1
 OL,12,BCharlotte          33 14 19  42,4
@@ -36,12 +36,12 @@ OL,3,FSan Antonio        36 30  6  83,3
 OL,4,FLA Lakers          34 26  8  76,5
 OL,5,FHouston            33 22 11  66,7
 OL,6,FDallas             31 20 11  64,5
-OL,7,FMemphis            35 22 13  62,9
-OL,8,FMinnesota          35 22 13  62,9
+OL,7,FMinnesota          35 22 13  62,9
+OL,8,FMemphis            35 22 13  62,9
 OL,9,BDenver             32 19 13  59,4
 OL,10,BOklahoma           34 20 14  58,8
 OL,11,BPortland           33 18 15  54,5
-OL,12,BPhoenix            33 17 16  51,5
+OL,12,BPhoenix            34 18 16  52,9
 OL,13,GGolden State       34 17 17  50,0
 OL,14,GUtah               34  9 25  26,5
 OL,15,GNew Orleans        36  8 28  22,2
@@ -94,13 +94,13 @@ OL,7,GShai Gilgeous-Alexander   OKC    31,3
 OL,8,GStephen Curry             GSW    28,4
 OL,9,GScottie Barnes            TOR    28,1
 OL,10,GCooper Flagg              DAL    28,0
-OL,11,GJayson Tatum              BOS    27,4
-OL,12,GDevin Booker              PHX    27,1
+OL,11,GDevin Booker              PHX    27,4
+OL,12,GJayson Tatum              BOS    27,4
 OL,13,GGiannis Antetokounmpo     MIA    26,7
 OL,14,GJamal Murray              DEN    26,5
 OL,15,GDonovan Mitchell          CLE    25,7
-OL,16,GJalen Brunson             NYK    25,7
-OL,17,GAustin Reaves             LAL    25,7
+OL,16,GAustin Reaves             LAL    25,7
+OL,17,GJalen Brunson             NYK    25,6
 OL,18,GTyrese Maxey              PHI    24,8
 OL,19,GFranz Wagner              ORL    24,7
 OL,20,K
@@ -115,7 +115,7 @@ OL,1,B]DNBA-KORIPALLO         D]G      G 5/5
 OL,2,K
 OL,3,BLEVYPALLOT (min 8 ottelua)
 OL,4,K
-OL,5,GKarl-Anthony Towns        NYK    13,4
+OL,5,GKarl-Anthony Towns        NYK    13,6
 OL,6,GVictor Wembanyama         SAS    12,6
 OL,7,GDomantas Sabonis          SAC    12,5
 OL,8,GGiannis Antetokounmpo     MIA    12,3

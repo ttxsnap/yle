@@ -3,7 +3,90 @@ PN,51001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 1/5
+OL,1,D]GPirkanmaa           PERJANTAI  G 1/5
+OL,2,K
+OL,3,BIlotulitteita ammuttiin levottomasti,
+OL,4,Bmutta Helsingiss{ ei ollut aamuun
+OL,5,Bmenness{ hoidettu yht{{n silm{vammaa
+OL,6,GYle kysyi sairaanhoitopiireist{ eri
+OL,7,Gpuolilta Suomea, miten uusi vuosi on
+OL,8,Gn{kynyt silm{vammojen osalta.
+OL,9,FUutena vuotena ammuttavat ilotulitteet
+OL,10,Fajavat vuosittain juhlijoille matkan
+OL,11,Fkohti l{{k{rin vastaanottoa.
+OL,12,GKysyimme uudenvuodenaaton j{lkeisen{
+OL,13,Gaamuna Helsingin ja Uudenmaan
+OL,14,Gsairaanhoitopiirist{ HUSista sek{
+OL,15,Ghyvinvointialueilta ymp{ri Suomea, mik{
+OL,16,Gtilanne on silm{vammojen osalta.
+OL,17,FHUSin silm{tautien ylil{{k{ri Tero
+OL,18,FKivel{ kertoo Ylelle kello 10 aikaan
+OL,19,Fperjantaina, ett{ sairaanhoitopiirin
+OL,20,Ftiedossa on kymmenen ilotulitevamman
+OL,21,Fsaanutta potilasta.
+OL,22,K
+OL,23,K
+PN,51002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           PERJANTAI  G 2/5
+OL,2,K
+OL,3,BPirkanmaalla ammuttiin ilotulitteita
+OL,4,Btoisia kohti, Taysissa hoidettiin
+OL,5,Byksitt{isi{ lievi{ silm{vammoja
+OL,6,GVakavilta silm{vammoilta v{ltyttiin,
+OL,7,Gvaikka poliisin mukaan nuoret ampuivat
+OL,8,Graketteja ihmisi{ kohti.
+OL,9,FIlotulitteet eiv{t tiett{v{sti ole
+OL,10,Faiheuttaneet vakavia silm{vammoja
+OL,11,FPirkanmaalla.
+OL,12,GTampereen yliopistollisessa sairaalassa
+OL,13,Gon hoidettu vuodenvaihteessa
+OL,14,Gyksitt{isi{ lievi{ silm{vammoja, kertoo
+OL,15,Gp{ivyst{v{ silm{l{{k{ri Akseli
+OL,16,GVuolteenaho.
+OL,17,F- Rakettien osalta on ollut hyvinkin
+OL,18,Frauhallista. Olemme hoitaneet
+OL,19,Fyksitt{isi{ tapauksia, jotka ovat
+OL,20,Folleet tyyppi{ "kipin{{ silm{ss{".
+OL,21,GSilm{p{ivystyksess{ ei ole hoidettu
+OL,22,Gyht{{n vakavaa silm{vammaa, joka olisi
+OL,23,Gvaatinut esimerkiksi leikkaushoitoa.
+OL,26,@yd@AOh|DHPO]aO]
+PN,51003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           PERJANTAI  G 3/5
+OL,2,K
+OL,3,BAnastettu auto putosi Valtatie 3:lle
+OL,4,BTampereella, kuljettajaa ei l|ydetty:
+OL,5,B"Oli otettu jalat alle"
+OL,6,GAuto putosi Lemp{{l{ntielt{ alla
+OL,7,Gkulkevalle valtatielle. Onnettomuuden
+OL,8,Gsyy on toistaiseksi tuntematon.
+OL,9,FTampereella tapahtui uudenvuodenaattona
+OL,10,Ftorstaina onnettomuus, jossa
+OL,11,Fhenkil|auto putosi Lemp{{l{ntielt{
+OL,12,Falapuolella kulkevalle Valtatie 3:lle.
+OL,13,GPirkanmaan pelastuslaitoksen mukaan
+OL,14,Gauto putosi valtatielle Jyv{skyl{n ja
+OL,15,GNokian suuntaan erkautuville
+OL,16,Gkaistoille. Onnettomuus tapahtui
+OL,17,Giltakymmenen aikaan.
+OL,18,FSyy tapahtuneelle on toistaiseksi
+OL,19,Ftuntematon. Palomestari Tomi-Pekka
+OL,20,FOlkkonen Pirkanmaan pelastuslaitokselta
+OL,21,Fkertoo, ettei pelastuslaitos l|yt{nyt
+OL,22,Fonnettomuuspaikalta ket{{n.
+OL,23,K
+OL,26,@md@AO]WO]
+PN,51004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPirkanmaa           TORSTAI    G 4/5
 OL,2,K
 OL,3,BKoronan ja influenssan epidemiahuiput
 OL,4,Biskiv{t samaan aikaan Pirkanmaalle
@@ -27,11 +110,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@yd@AOh
-PN,51002
-SC,0002
+PN,51005
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 2/5
+OL,1,D]GPirkanmaa           TORSTAI    G 5/5
 OL,2,K
 OL,3,BTaksinkuljettajien v{lille syntyi riita
 OL,4,BTampereen Keskustorilla - toista
@@ -55,87 +138,3 @@ OL,21,GPoliisin mukaan iltap{iv{ll{ ennen
 OL,22,Gkolmea tapahtuneella v{kivallanteolla
 OL,23,Goli useita silminn{kij|it{.
 OL,26,@ldLYOhyd@AOh
-PN,51003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 3/5
-OL,2,K
-OL,3,BEmpatiataulu nostatti {l{k{n,
-OL,4,Bty|tt|myys syveni - n{m{ asiat
-OL,5,Bleimasivat Tampereen poliittista vuotta
-OL,6,GNyt p{{ttyv{ vuosi muistetaan
-OL,7,GTampereella kaupunginvaltuuston
-OL,8,Gkiristyneest{ ilmapiirist{,
-OL,9,Gempatiataulusta ja syvenev{st{
-OL,10,Gtalousahdingoista.
-OL,11,FVuonna 2026 Tampereen politiikassa
-OL,12,Fkuohui.
-OL,13,GKev{{ll{ valtuuston ilmapiiri oli
-OL,14,Gharvinaisen kire{ ja kokoukset
-OL,15,Gkarkasivat sivuraiteille.
-OL,16,FSyksyll{ {{ni kellossa muuttui:
-OL,17,Fmarraskuussa ensi vuoden budjetista
-OL,18,Fp{{tettiin huomattavasti sopuisammin
-OL,19,Fkuin viime kerralla.
-OL,20,GKer{simme yhteen Tampereen politiikan
-OL,21,Gviisi isointa puheenaihetta p{{ttyv{lt{
-OL,22,Gvuodelta.
-OL,23,K
-OL,26,@ldISOh
-PN,51004
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 4/5
-OL,2,K
-OL,3,BEntinen vanki Lauri Helminen:
-OL,4,BVankiloissa palataan takaisin
-OL,5,Bkivikaudelle
-OL,6,GSuomessa on kolme {lyvankilaa, joissa
-OL,7,Gvangeilla oli selleiss{ tietokoneet. Ne
-OL,8,Gon otettu pois. Rikosseuraamuslaitos
-OL,9,Gperustelee muutosta muun muassa tasa-
-OL,10,Garvolla.
-OL,11,F- Tuntuu k{sitt{m{tt|m{lt{, ett{
-OL,12,Fpalataan takaisin kivikaudelle, entinen
-OL,13,Fvanki Lauri Helminen puuskahtaa
-OL,14,Fhaastattelussa.
-OL,15,GH{nen on vaikea ymm{rt{{, miksi
-OL,16,Gkolmessa {lyvankilassa k{yt|ss{ olleet
-OL,17,Ghenkil|kohtaiset sellip{{tteet on
-OL,18,Gker{tty vangeilta pois.
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@sd@AOh
-PN,51005
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPirkanmaa           TORSTAI    G 5/5
-OL,2,K
-OL,3,BHoitotarvikkeiden kustannukset uhkaavat
-OL,4,Bkarata k{sist{ Pirkanmaalla -
-OL,5,Bdiabeteskulut kasvavat erityisen
-OL,6,Bnopeasti
-OL,7,GEnnusteen mukaan hoitotarvikkeisiin
-OL,8,Gkuluu vuonna 2026 vajaat nelj{
-OL,9,Gmiljoonaa euroa enemm{n kuin oli
-OL,10,Gennakoitu.
-OL,11,FPirkanmaan hyvinvointialue (Pirha)
-OL,12,Fpyrkii est{m{{n sen, ett{
-OL,13,Fhoitotarvikkeiden kustannukset
-OL,14,Fkarkaisivat liian korkeiksi.
-OL,15,GEnnusteen mukaan hoitotarvikkeisiin
-OL,16,Gkuluu vuonna 2026 vajaat nelj{
-OL,17,Gmiljoonaa euroa enemm{n kuin oli
-OL,18,Gennakoitu.
-OL,19,FPirha perustaa ty|ryhm{n valmistelemaan
-OL,20,Fsuunnitelmaa kustannusten
-OL,21,Fhallitsemiseksi.
-OL,22,GEniten rahanmeno on kasvanut
-OL,23,Gdiabetestarvikkeissa ja -pumpuissa.
-OL,26,@ldN]Oh

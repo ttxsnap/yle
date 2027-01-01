@@ -3,7 +3,35 @@ PN,50801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 1/5
+OL,1,D]GLappi               PERJANTAI  G 1/5
+OL,2,K
+OL,3,BUimarengas auttoi sotilaskarkurin
+OL,4,Bjokien yli - Aleksandr Korotetski
+OL,5,Bpatikoi Ven{j{n metsien l{pi Suomeen
+OL,6,GSuomeen tuli id{n maastorajan kautta
+OL,7,Gviime vuonna 13 ihmist{. Yle
+OL,8,Ghaastatteli loikkaria, jota ven{l{inen
+OL,9,Gkansalaisj{rjest| auttoi it{rajan
+OL,10,Gylitse.
+OL,11,FAleksandr Korotetski patikoi
+OL,12,Farmeijakaverinsa Artjom Malysevin
+OL,13,Fkanssa Karjalan tasavallan metsien
+OL,14,Fkautta Suomeen viime kes{kuussa.
+OL,15,FVen{l{inen kansalaisj{rjest| Tvjordyi
+OL,16,Fznak antoi heille ohjeet rajan
+OL,17,Fylitt{miseen.
+OL,18,G- Meit{ pyydettiin menem{{n ensin
+OL,19,GSuomen rajan l{helle Petroskoihin.
+OL,20,GSiell{ Tvjordyi znakin edustaja neuvoi
+OL,21,Gmeille puhelimessa ja verkossa reitin,
+OL,22,Gjota pitkin kuljimme metsien kautta
+OL,23,GSuomeen, kertoo Korotetski.
+OL,26,@lDFLOhtdN]yzd@AOh
+PN,50802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GLappi               TORSTAI    G 2/5
 OL,2,K
 OL,3,BKelohirsim|kki syttyi tuleen Kuusamossa
 OL,4,B- Levill{ k{r{hti oluthanan
@@ -27,11 +55,11 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@ld@AOh
-PN,50802
-SC,0002
+PN,50803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 2/5
+OL,1,D]GLappi               TORSTAI    G 3/5
 OL,2,K
 OL,3,BPosiolla juhlitaan soihtupellolla
 OL,4,Bsatavuotiasta kuntaa, Lapissa my|s
@@ -54,11 +82,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50803
-SC,0003
+PN,50804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 3/5
+OL,1,D]GLappi               TORSTAI    G 4/5
 OL,2,K
 OL,3,BLapin yliopistosta on vuotanut
 OL,4,Bvalmistuneiden opiskelijoiden
@@ -82,11 +110,11 @@ OL,21,Gpyydet{{n ilmoittamaan, jos omien
 OL,22,Ghenkil|tietojen k{yt|ss{ ilmenee jotain
 OL,23,Gpoikkeavaa, h{n kertoo.
 OL,26,@mDHPOh{d@AOh
-PN,50804
-SC,0004
+PN,50805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GLappi               TORSTAI    G 4/5
+OL,1,D]GLappi               TORSTAI    G 5/5
 OL,2,K
 OL,3,BJ{{nmurtajalla Kemiin, lentokoneella
 OL,4,Btakaisin - Meri-Lapin luksuslaivaan
@@ -110,31 +138,3 @@ OL,21,FHarmittavasti l{mp|tila on ollut viime
 OL,22,Faikoina plussan puolella eik{
 OL,23,Fkumpaakaan ollut paljoa tarjolla.
 OL,26,@lDEJOh
-PN,50805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GLappi               TORSTAI    G 5/5
-OL,2,K
-OL,3,BAuraamatta j{tt{minen ei ole
-OL,4,Bhyv{ksytt{v{ tapa v{ltt{{ tien
-OL,5,Bj{{tymist{ - viranomainen vaatii
-OL,6,Bselvityst{ urakoitsijalta
-OL,7,GKittil{ss{ lumen valtaamalla
-OL,8,GTepasto-Lompolo-tiell{ elettiin kauhun
-OL,9,Ghetki{ viime sunnuntaina.
-OL,10,GElinvoimakeskus selvitt{{ syyt{ Destian
-OL,11,Gkanssa.
-OL,12,FLapin elinvoimakeskus ei ole
-OL,13,Ftyytyv{inen Destian vastuulla olevien
-OL,14,FKittil{n Tepasto-Raattama ja
-OL,15,FTepasto-Lompolo-tieosuuksien
-OL,16,Fkunnossapitoon joulun pyhien
-OL,17,Flumisateiden aikana. Teiden
-OL,18,Fkunnossapidon valvonnasta vastaavat
-OL,19,FSuomessa elinvoimakeskukset.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@mDFLOhpDDHOhvdHQOhwDDHOh

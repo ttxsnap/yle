@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G12 Asto.Vill - Liverpool     2-5 115,89
@@ -18,60 +18,60 @@ OL,12,G14 K|ln - Bremerhaven        2-2  10,93
 OL,13,G 9 Latvi.U20 - Sveit.U20     3-7  97,35
 OL,14,G15 Detroit - Carolina        3-5  23,81
 OL,15,G20 Columbus - Washington     3-8 197,70
-OL,16,K
-OL,17,CMONIVETO
-OL,18,G10 Fulham - Arsenal          1-2
-OL,19,G   Manches.U - Sunderlan     2-0
-OL,20,G   Asto.Vill - Liverpool     2-5
-OL,21,G   Ipswich T - Chelsea       0-4
-OL,22,G   2. voittoluokka               983,72
+OL,16,G10 Suomi U20 - Slova.U20     6-2  19,85
+OL,17,G16 MIN Twolv - DEN Nugge 114-123 717,31
+OL,18,G11 Tshek.U20 - Kanad.U20     1-5  26,63
+OL,19,G17 Utah - Colorado           2-1  54,03
+OL,20,G18 CIN Benga - BAL Raven   30-30 781,16
+OL,21,G12 USA U20 - Ruotsi U20      6-2  20,29
+OL,22,G19 Dallas - NY Rangers       4-5  93,27
 OL,23,K
 PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
 OL,2,K
 OL,3,CMONIVETO
-OL,4,G11 Florida - Buffalo         3-3
-OL,5,G   Boston - Edmonton         1-4
-OL,6,G   1. voittoluokka               361,39
-OL,7,K
-OL,8,K
+OL,4,G10 Fulham - Arsenal          1-2
+OL,5,G   Manches.U - Sunderlan     2-0
+OL,6,G   Asto.Vill - Liverpool     2-5
+OL,7,G   Ipswich T - Chelsea       0-4
+OL,8,G   2. voittoluokka               983,72
 OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,10,G11 Florida - Buffalo         3-3
+OL,11,G   Boston - Edmonton         1-4
+OL,12,G   1. voittoluokka               361,39
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,14,G 1 Suomi U20 - Slova.U20     6-2
+OL,15,G   Tshek.U20 - Kanad.U20     1-5
+OL,16,G   USA U20 - Ruotsi U20      6-2
+OL,17,G   1. voittoluokka            22 298,26
+OL,18,G   2. voittoluokka                65,53
 OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,20,G 2 OKC Thunde - MIA Heat 114-109
+OL,21,G   PHX Suns - NY Knicks  121-102
+OL,22,B Ei osumia, jakosumma jaetaan my|hemmin
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
 OL,5,K
 OL,6,CP[IV[N TRIO
-OL,7,G 2 Otteluiden pistem{{r{t
-OL,8,G   A: IND Pacers - ORL Magic
-OL,9,G   B: ATL Hawks - MIL Bucks
-OL,10,G   C: CLE Cavaliers - LA Clippers
-OL,11,G   A: 12 241-245 pistett{
-OL,12,G   B: 11 236-240 pistett{
-OL,13,G   C: 15 256-260 pistett{
+OL,7,G 1 Otteluiden maalim{{r{t
+OL,8,G   A: Detroit - Carolina
+OL,9,G   B: Vegas - St.Louis
+OL,10,G   C: Suomi U20 - Slovakia U20
+OL,11,G   A: 8 8 maalia                 196.75
+OL,12,G   B: 6 6 maalia
+OL,13,G   C: 8 8 maalia
 OL,14,G   Poissa: -
-OL,15,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -84,7 +84,34 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/4
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 2 Otteluiden pistem{{r{t
+OL,5,G   A: IND Pacers - ORL Magic
+OL,6,G   B: ATL Hawks - MIL Bucks
+OL,7,G   C: CLE Cavaliers - LA Clippers
+OL,8,G   A: 12 241-245 pistett{
+OL,9,G   B: 11 236-240 pistett{
+OL,10,G   C: 15 256-260 pistett{
+OL,11,G   Poissa: -
+OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,13,K
+OL,14,G 3 Otteluiden maalim{{r{t
+OL,15,G   A: Tshekki U20 - Kanada U20
+OL,16,G   B: USA U20 - Ruotsi U20
+OL,17,G   C: Dallas - NY Rangers
+OL,18,G   A: 6 6 maalia                 923.81
+OL,19,G   B: 8 8 maalia
+OL,20,G   C: 9 9 maalia
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
 OL,2,K
 OL,3,CP[IV[N TRIO
 OL,4,G 2 Otteluiden maalim{{r{t

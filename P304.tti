@@ -3,61 +3,34 @@ PN,30401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,E]         G]                   E D 1/3
+OL,1,E]         G]                   E D 1/2
 OL,2,E]GNELONEN G]E    Perjantai 1.1.
 OL,3,U#########^W############################
-OL,4,G06.00GBing
-OL,5,G06.05GBing
-OL,6,G06.15GMuumilaakson tarinoita
-OL,7,G06.40GSunny Bunnies
-OL,8,G06.45GSunny Bunnies
-OL,9,G06.50GSunny Bunnies
-OL,10,G06.55GSmurffit
-OL,11,G07.05GLEGO Ninjago: Lohik{{rmeiden
-OL,12,G     Gnousu
-OL,13,G07.30GMiraculous: Ladybugin ja Cat
-OL,14,G     GNoirin seikkailut
-OL,15,G07.55GSonic Boom (7)
-OL,16,G08.05GHein{hattu, Vilttitossu ja
-OL,17,G     G{rh{kk{ koululainen
-OL,18,G08.30GHein{hattu, Vilttitossu ja
-OL,19,G     G{rh{kk{ koululainen
-OL,20,G09.00GJ{ttil{iskoira Clifford (7)
-OL,21,G10.50GTulossa: The Voice of Finland
-OL,22,G10.55GMiraculous World: New York,
+OL,4,G10.50GTulossa: The Voice of Finland
+OL,5,G10.55GMiraculous World: New York,
+OL,6,G     GYhdistyneet sankarit
+OL,7,G12.00GIS esitt{{: Sain sen videolle
+OL,8,G12.05GTulossa: Pient{ pintaremonttia
+OL,9,G12.10GKorkeasaari
+OL,10,G13.05GTulossa: The Voice of Finland
+OL,11,G13.10GPertsa ja Kilu (7)
+OL,12,G14.45GMaryn helpot kokkailut
+OL,13,G15.10GNokia Arena - viisi vuotta
+OL,14,G     Gel{mysten eturiviss{
+OL,15,G15.40GSuomen huutokauppakeisari
+OL,16,G16.35GIS esitt{{: Sain sen videolle
+OL,17,G16.40GAir (7)
+OL,18,G18.45GKorisliiga 360
+OL,19,G18.50GTulossa: The Voice of Finland
+OL,20,G18.55GTulossa: Pient{ pintaremonttia
+OL,21,G19.00GEp{tyypillisesti
+OL,22,G20.00GMielens{pahoittaja (S)
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
 PN,30402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,E]         G]                   E D 2/3
-OL,2,E]GNELONEN G]E    Perjantai 1.1.
-OL,3,U#########^W############################
-OL,4,G12.00GIS esitt{{: Sain sen videolle
-OL,5,G12.05GTulossa: Pient{ pintaremonttia
-OL,6,G12.10GKorkeasaari
-OL,7,G13.05GTulossa: The Voice of Finland
-OL,8,G13.10GPertsa ja Kilu (7)
-OL,9,G14.45GMaryn helpot kokkailut
-OL,10,G15.10GNokia Arena - viisi vuotta
-OL,11,G     Gel{mysten eturiviss{
-OL,12,G15.40GSuomen huutokauppakeisari
-OL,13,G16.35GIS esitt{{: Sain sen videolle
-OL,14,G16.40GAir (7)
-OL,15,G18.45GKorisliiga 360
-OL,16,G18.50GTulossa: The Voice of Finland
-OL,17,G18.55GTulossa: Pient{ pintaremonttia
-OL,18,G19.00GEp{tyypillisesti
-OL,19,G20.00GMielens{pahoittaja (S)
-OL,20,G22.05GTulossa: Poliisit 24/7
-OL,21,G22.10GTulossa: Pelkokerroin - Kauhujen
-OL,22,G     GKartano
-OL,23,E]   GGTV-ohjelmien hakemisto s.G300
-PN,30403
-SC,0003
-PS,8140
-CT,8,T
-OL,1,E]         G]                   E D 3/3
+OL,1,E]         G]                   E D 2/2
 OL,2,E]GNELONEN G]E    Perjantai 1.1.
 OL,3,U#########^W############################
 OL,4,G20.00GMielens{pahoittaja (S)
@@ -79,4 +52,4 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,G]   EETV-ohjelmien hakemisto s.E300
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300

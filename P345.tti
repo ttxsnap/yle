@@ -3,62 +3,7 @@ PN,34501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
-OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 08.05 Aamusoitto
-OL,5,GTurina: Fandanguillo (Osmo Palmu,
-OL,6,Gkitara).
-OL,7,K
-OL,8,GPalmgren: Tammikuu "Uuden vuoden
-OL,9,Gkellot" sarj. Aurinkoa ja pilvi{ (Izumi
-OL,10,GTateno, piano).
-OL,11,K
-OL,12,GDubois: Jo vanha vuosi mennyt on (Kari
-OL,13,GKarjalainen, trumpetti, ja Kalevi
-OL,14,GKiviniemi, urut).
-OL,15,K
-OL,16,GDufay (sov. Savall): Ce jour de l'an
-OL,17,G(T{n{ uudenvuodenp{iv{n{) (Hesperion
-OL,18,GXXI/Jordi Savall).
-OL,19,K
-OL,20,GMendelssohn: Neujahrslied (Uudenvuoden
-OL,21,Glaulu) (Leipzigin radiokuoro/Horst
-OL,22,GNeumann).
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
-OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
-OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 09.04 Muistojen bulevardi
-OL,5,GDrake: It was a very good year (Frank
-OL,6,GSinatra).
-OL,7,GBerlin: This year's kisses (Nina
-OL,8,GSimone).
-OL,9,GBrandt/Morgan: Happy new year (Spike
-OL,10,GJones).
-OL,11,GR~no/Ahllrott: Ett gott nytt }r (Edvard
-OL,12,GPersson).
-OL,13,GK{rki: Toivematka (Eila Pienim{ki).
-OL,14,GBrel: La valse a mille temps (Jacques
-OL,15,GBrel).
-OL,16,GWhite: This will be our year (The
-OL,17,GZombies).
-OL,18,GLindqvist: Rai rii - oikea pakkasy|
-OL,19,G(Cumulus).
-OL,20,GKansans{v.: Auld lang syne (Duke
-OL,21,GEllington).
-OL,22,GParker/Catron/Frierson: New Year's
-OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,26,@vDHPqp
-PN,34503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 10.00 Jumalanpalvelus Turun
@@ -82,11 +27,11 @@ OL,21,GYksi t{llainen perinne oli Carol
 OL,22,GSingers, sill{ ainakin jo keskiaikana
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
 OL,26,@xdBEO]SO]
-PN,34504
-SC,0004
+PN,34502
+SC,0002
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 12.15 Musiikkikamari: Uudelle
@@ -109,11 +54,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34505
-SC,0005
+PN,34503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 12.30 Tiedeykk|nen: Aurinkovoiman
@@ -137,11 +82,11 @@ OL,21,GHaastateltavana teknillisen fysiikan
 OL,22,Gemeritusprofessori Peter Lund sek{
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
 OL,26,@mdJUOh
-PN,34506
-SC,0006
+PN,34504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.20 Yksi on hyv{{ seuraa
@@ -164,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34507
-SC,0007
+PN,34505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 13.35 Kirjani tarina
@@ -191,11 +136,11 @@ OL,20,GKirjani tarinan vieraana kirjailija
 OL,21,GHeikki K{nn|.
 OL,22,K
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-PN,34508
-SC,0008
+PN,34506
+SC,0006
 PS,8140
 CT,8,T
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
 OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,BKlo 14.00 Musiikkiaitio: Aika

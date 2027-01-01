@@ -3,25 +3,25 @@ PN,46301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 1/4
-OL,3,F5.l{ht| T75-1      F6.l{ht| T75-2
+OL,1,D]MGL{ht|listat Kalmar (54)   1.01G 1/4
+OL,3,F4.l{ht| T75-1      F5.l{ht| T75-2
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
-OL,6, G1 Pure Bliss*      G1 Halina S.H.*
-OL,7, G2 V{sterbo Monroe* G2 Dats Bella*
-OL,8, G3 Miss Countess*   G3 Lainy K.W.*
-OL,9, G4 Miss Nude*       G4 PrincessoftheDaw
-OL,10, G5 Numina*          G5 Annabelle*
-OL,11, G6 Andromeda*       G6 Tangerina*
-OL,12, G7 Sainz Zon* F2160 G7 Kapucine d'Inver
-OL,13, G8 Fr|ken Crawly*   A8 Ebba Kuce*
-OL,14, G9 Boutique Garde*  G9 Be My Baby*
-OL,15,G10 Stepping Gogo GiG10 Honey Dun Girl*
-OL,16,G11 Moni Talks*     G11 Ace of Marke*
-OL,17,G12 Fleetfoot S.S.* G12 Parfait A.F.*
-OL,18,K
-OL,19,K
-OL,20,K
+OL,5, Tasoitusajo 2140 m  Tasoitusajo 2140 m
+OL,6, G1 Baron D.Sox*     A1 AlfasGameofthron
+OL,7, G2 Ilex P.R.*       G2 Peace Follo*
+OL,8, G3 Niki Lauda*      G3 Fontanaditrevi*
+OL,9, G4 Bovary Face*     G4 Spader Tourmalin
+OL,10, G5 Everglow*        G5 Nemesis*
+OL,11, G6 Good as Caviar*  G6 Caroline T.T.*
+OL,12, G7 King of TwiF2160 G7 Misty Silvio*
+OL,13, G8 Bootsman*        G8 Lady's CandF2160
+OL,14, G9 Not for Sale*    G9 Pica Pica*
+OL,15,                    G10 Chocolicious*
+OL,16,                    G11 Estelle S.H.*
+OL,17,                    G12 Miss Baroness*
+OL,18,                    G13 Suntory Ibiki*
+OL,19,                    G14 Billie Jean P.C.
+OL,20,                    G15 The Rising Hope*
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -29,25 +29,25 @@ PN,46302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 2/4
-OL,3,F7.l{ht| T75-3      F8.l{ht| T75-4
+OL,1,D]MGL{ht|listat Kalmar (54)   1.01G 2/4
+OL,3,F6.l{ht| T75-3      F7.l{ht| T75-4
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Tasoitusajo 2140 m  Ryhm{ajo 2140 m
-OL,6, G1 Rafaele Boko*    G1 Uncommon Tile*
-OL,7, G2 Global Gunsmoke* G2 Konstapel Sisu*
-OL,8, G3 Campdemar Pellin G3 Je T'aime le Ver
-OL,9, A4 Bacchus B.*      G4 Global Edition*
-OL,10, G5 Don't LeaveF2160 A5 Com Valentin*
-OL,11, G6 Andy Field*      G6 Crazy Cash*
-OL,12, G7 Budets Arne*     G7 Mamadou Pellini*
-OL,13, G8 Jet Zet*         G8 Stensj|s Farit*
-OL,14, G9 Logan Huntzberge G9 Never Ending Pac
-OL,15,G10 Nema Problema*  G10 Ibrox Zet*
-OL,16,G11 Teton Lineasy*  G11 Kingston Flaming
-OL,17,G12 Artus B.*       G12 Hitting Hard*
-OL,18,G13 Edwin*          G13 Wizer*
-OL,19,G14 Bitte Lock*     G14 Halle Westwood*
-OL,20,G15 LilliPilli TemplG15 Ici Teemer*
+OL,5, Ryhm{ajo 2140 m     Tasoitusajo 2640 m
+OL,6, G1 Cayenne Lane*    G1 Classic Roper*
+OL,7, G2 Finess Ligus*    G2 Reigo Tooma*
+OL,8, G3 A Chance on Me*  G3 Lots of Care*
+OL,9, G4 Caisa T.T.*      G4 I Am Srivilai*
+OL,10, G5 Pintora de Cerve G5 Ecco Vendil*
+OL,11, G6 SofarSogood Toom G6 Roland Tooma*
+OL,12, G7 Pearl Hart*      G7 R.K.MajestyF2660
+OL,13, A8 Kiss Me Goodbye* G8 Niras Inachis*
+OL,14, G9 Katja*           G9 Emil Jons*
+OL,15,G10 Raya Maya Fly*  G10 Tactical*
+OL,16,G11 Dagny*          G11 Bombardier Maano
+OL,17,                    A12 Mirchi Star*
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
@@ -55,22 +55,22 @@ PN,46303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 3/4
-OL,3,F9.l{ht| T75-5      F10.l{ht| T75-6
+OL,1,D]MGL{ht|listat Kalmar (54)   1.01G 3/4
+OL,3,F8.l{ht| T75-5      F9.l{ht| T75-6
 OL,4, L{mminveriset       L{mminveriset
-OL,5, Ryhm{ajo 3140 m     Ryhm{ajo 2140 m
-OL,6, G1 Marco Polo Sisu* G1 Nash Keeper*
-OL,7, G2 Tyson Henna*     G2 Jackson La Marc*
-OL,8, G3 Laruns*          G3 Home Safe*
-OL,9, G4 O.M.Lewis*       G4 Moore*
-OL,10, A5 Matrix*          G5 M.H.Harderthanca
-OL,11, G6 Granit Hall*     G6 Indeed*
-OL,12, G7 White Wood*      G7 Wellerman*
-OL,13, G8 Sphagnum Art*    G8 Mr Birdman*
-OL,14, G9 Vikens Move it*  G9 Armand Dee*
-OL,15,G10 Xman*           G10 Bonus Credit*
-OL,16,G11 V{sterbo OutsideG11 Fancy Free*
-OL,17,G12 Kommend|r Henry*G12 Followthatdream
+OL,5, Ryhm{ajo 1640 m     Ryhm{ajo 1640 m
+OL,6, G1 Dencos J.D.*     G1 Gladys R.*
+OL,7, G2 Pippi Schermer*  G2 Sweet Day*
+OL,8, G3 Buyandhold*      G3 Autumn Shine L.A
+OL,9, G4 Trafford*        G4 Rapid Pal*
+OL,10, G5 Phineas T.Boko*  G5 Noblesse Brodda*
+OL,11, G6 V{sterbo Benefit G6 Man After Midnig
+OL,12, G7 Northstream Valu G7 Merlene Boko*
+OL,13, G8 Ville B.T.*      G8 Yantra Slave Cal
+OL,14, G9 Leona*           G9 Muscle Rex*
+OL,15,G10 Ruby Rhapsody*  G10 Mondo Diablo*
+OL,16,G11 Charlene In*    G11 Scarybeary Lixar
+OL,17,G12 Flawless W.F.*  A12 Fighter Marke*
 OL,18,K
 OL,19,K
 OL,20,K
@@ -81,25 +81,25 @@ PN,46304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Axevalla(50) 31.12G 4/4
-OL,3,F11.l{ht| T75-7
+OL,1,D]MGL{ht|listat Kalmar (54)   1.01G 4/4
+OL,3,F10.l{ht| T75-7
 OL,4, L{mminveriset
-OL,5, Tasoitusajo 2640 m
-OL,6, G1 Passarella Boko*
-OL,7, G2 Joakim Palema*
-OL,8, G3 Paleo Boko*
-OL,9, G4 Amorcino*
-OL,10, G5 Leverage*  F2660
-OL,11, G6 Tretiak*
-OL,12, G7 Fly Express*
-OL,13, G8 Twelve O'Clock*
-OL,14, G9 Fangio*
-OL,15,G10 Messi Westwood*
-OL,16,G11 Who's in Charge*
-OL,17,G12 De ChambeauF2680
-OL,18,G13 King Okay*
-OL,19,G14 Underground Arti
-OL,20,G15 Hobart*
+OL,5, Ryhm{ajo 2140 m
+OL,6, G1 Zickzack Zack*
+OL,7, G2 Nicole Silvio*
+OL,8, G3 Wheeljack P.W.R*
+OL,9, G4 Kanasta*
+OL,10, G5 Ulla Rols*
+OL,11, G6 Digital Aircraft
+OL,12, G7 Piernas Largas*
+OL,13, G8 Amelia Earhart*
+OL,14, G9 Jackson Storm*
+OL,15,G10 Samino Jons*
+OL,16,G11 Free Day*
+OL,17,G12 Express A.V.*
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT

@@ -3,59 +3,59 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/7
+OL,1,D]G         VOITTAJAVETO 1        G 1/13
 OL,2,K
-OL,3,BM  Sprintti naiset (p) - Les Rousses
+OL,3,BM   Naiset sprintti 10km - Pokljuka
 OL,5,K
 OL,6,K
-OL,7,G 1 Svahn Linn       16 Weber Anja
-OL,8,G 2 Dahlqvist Maja   17 Schmidt Sonjaa
-OL,9,G 3 Hagstr|m Johanna 18 Muu voittaja
-OL,10,G 4 Joensuu Jasmi
-OL,11,G 5 Gimmler Laura
-OL,12,G 6 Ribom Emma
-OL,13,G 7 Del Rio Gina
-OL,14,G 8 Haugen Helene
-OL,15,G 9 Matintalo Johann
-OL,16,G10 Aabrekk Ingrid
-OL,17,G11 Carl Victoria
-OL,18,G12 Karlsson Frida
-OL,19,G13 Andreassen Milla
-OL,20,G14 Rydzek Coletta
-OL,21,G15 De Martin Pinter
+OL,7,G 1 \berg Elvira     16 Davidova Marketa
+OL,8,G 2 Jeanmonnot Lou   17 Muu voittaja
+OL,9,G 3 Vittozzi Lisa
+OL,10,G 4 Kirkeeide Maren
+OL,11,G 5 Michelon Oceane
+OL,12,G 6 Braisaz Bouchet
+OL,13,G 7 Simon Julia
+OL,14,G 8 Knotten Karoline
+OL,15,G 9 Tandrevold Ingri
+OL,16,G10 Arnekleiv Juni
+OL,17,G11 Minkkinen Suvi
+OL,18,G12 Magnusson Anna
+OL,19,G13 Leinamo Sonja
+OL,20,G14 Tannheimer Julia
+OL,21,G15 Johansen Marthe
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
 PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 2        G 2/7
+OL,1,D]G         VOITTAJAVETO 2        G 2/13
 OL,2,K
-OL,3,BM  Sprintti miehet (p) - Les Rousses
+OL,3,BM   Miehet sprintti 10km - Pokljuka
 OL,5,K
 OL,6,K
-OL,7,G 1 Klaebo Johannes  16 Chanavat Lucas
-OL,8,G 2 Vike Oskar Opsta 17 Schoonmaker Jc
-OL,9,G 3 Heggen Lars      18 Muu voittaja
-OL,10,G 4 Valnes Erik
-OL,11,G 5 Chappaz Jules
-OL,12,G 6 Mocellini Simone
-OL,13,G 7 Ogden Ben
-OL,14,G 8 Ersson George
-OL,15,G 9 Grahn Anton
-OL,16,G10 Anger Edvin
-OL,17,G11 Amundsen Harald
-OL,18,G12 Grond Valerio
-OL,19,G13 Graz Davide
-OL,20,G14 Liekari Emil
-OL,21,G15 Schumacher Gus
+OL,7,G 1 Hedegart Einar   16 Strelow Justus
+OL,8,G 2 Perrot Eric      17 Muu voittaja
+OL,9,G 3 Botn Johan-Olav
+OL,10,G 4 Laegreid Sturla
+OL,11,G 5 Wright Campbell
+OL,12,G 6 Samuelsson Sebas
+OL,13,G 7 Giacomel Tommaso
+OL,14,G 8 Ponsiluoma Marti
+OL,15,G 9 Uldal Martin
+OL,16,G10 Christiansen Vet
+OL,17,G11 Nawrath Philipp
+OL,18,G12 Horn Philipp
+OL,19,G13 Lombardot Oscar
+OL,20,G14 Brandt Viktor
+OL,21,G15 Sepp{l{ Tero
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.
 PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/7
+OL,1,D]G         SUPERTRIPLA 1         G 3/13
 OL,2,K
 OL,3,BMM{kihyppy miehet - Garmisch-Partenkirc
 OL,5,K
@@ -81,103 +81,259 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 4/7
+OL,1,D]G         SUPERTRIPLA 2         G 4/13
 OL,2,K
-OL,3,BMTour de Ski - Miesten kokonaiskilpailu
+OL,3,BM   Naiset sprintti 10km - Pokljuka
 OL,5,K
 OL,6,BVoittaja
 OL,7,K
-OL,8,G 1 Klaebo Johannes  15 Muu voittaja
-OL,9,G 2 Heggen Lars
-OL,10,G 3 Amundsen Harald
-OL,11,G 4CPOISSA
-OL,12,G 5 Ree Andreas
-OL,13,G 6 Schumacher Gus
-OL,14,G 7 Iversen Emil
-OL,15,G 8 Stenshagen Matti
-OL,16,G 9 Barp Elia
-OL,17,G10 Schely Theo
-OL,18,G11 Korostelev Savel
-OL,19,G12 Anger Edvin
-OL,20,G13 Anttola Niko
-OL,21,G14 Poromaa William
+OL,8,G 1 \berg Elvira     15 Johansen Marthe
+OL,9,G 2 Jeanmonnot Lou   16 Muu voittaja
+OL,10,G 3 Vittozzi Lisa
+OL,11,G 4 Kirkeeide Maren
+OL,12,G 5 Michelon Oceane
+OL,13,G 6 Braisaz Bouchet
+OL,14,G 7 Simon Julia
+OL,15,G 8 Knotten Karoline
+OL,16,G 9 Tandrevold Ingri
+OL,17,G10 Arnekleiv Juni
+OL,18,G11 Minkkinen Suvi
+OL,19,G12 Magnusson Anna
+OL,20,G13 Leinamo Sonja
+OL,21,G14 Tannheimer Julia
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 11.00.
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
 PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 5/7
+OL,1,D]G         SUPERTRIPLA 3         G 5/13
 OL,2,K
-OL,3,BM  sprintti naiset (p) - Les Rousses
+OL,3,BM   Miehet sprintti 10km - Pokljuka
 OL,5,K
 OL,6,BVoittaja
 OL,7,K
-OL,8,G 1 Svahn Linn       15 De Martin Pinter
-OL,9,G 2 Dahlqvist Maja   16 Muu voittaja
-OL,10,G 3 Hagstr|m Johanna
-OL,11,G 4 Joensuu Jasmi
-OL,12,G 5 Gimmler Laura
-OL,13,G 6 Ribom Emma
-OL,14,G 7 Del Rio Gina
-OL,15,G 8 Haugen Helene
-OL,16,G 9 Matintalo Johann
-OL,17,G10 Aabrekk Ingrid
-OL,18,G11 Carl Victoria
-OL,19,G12 Karlsson Frida
-OL,20,G13 Andreassen Milla
-OL,21,G14 Rydzek Coletta
+OL,8,G 1 Hedegart Einar   15 Sepp{l{ Tero
+OL,9,G 2 Perrot Eric      16 Muu voittaja
+OL,10,G 3 Botn Johan-Olav
+OL,11,G 4 Laegreid Sturla
+OL,12,G 5 Wright Campbell
+OL,13,G 6 Samuelsson Sebas
+OL,14,G 7 Giacomel Tommaso
+OL,15,G 8 Ponsiluoma Marti
+OL,16,G 9 Uldal Martin
+OL,17,G10 Christiansen Vet
+OL,18,G11 Nawrath Philipp
+OL,19,G12 Horn Philipp
+OL,20,G13 Lombardot Oscar
+OL,21,G14 Brandt Viktor
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.
 PN,47706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 6/7
+OL,1,D]G         P[IV[N TRIO 1         G 6/13
 OL,2,K
-OL,3,BMTour de Ski - Naisten kokonaiskilpailu
+OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Svahn Linn       15 Muu voittaja
-OL,9,G 2 Karlsson Frida
-OL,10,G 3 Weng Heidi
-OL,11,G 4 Carl Victoria
-OL,12,G 5 Ilar Moa
-OL,13,G 6 Andersson Ebba
-OL,14,G 7 Fosnaes Kristin
-OL,15,G 8 Terenteva Natali
-OL,16,G 9CPOISSA
-OL,17,G10 Joensuu Jasmi
-OL,18,G11 Sanness Nora
-OL,19,G12 Hoffmann Helen
-OL,20,G13 Weng Tiril Udnes
-OL,21,G14 Groetting Karoli
+OL,6,Bkilpailu 1: Nashville - Florida
+OL,7,Bkilpailu 2: Chicago - Boston
+OL,8,Bkilpailu 3: San Jose - Philadelphia
+OL,9,K
+OL,10,G 1 0-1 maalia
+OL,11,G 2 2 maalia
+OL,12,G 3 3 maalia
+OL,13,G 4 4 maalia
+OL,14,G 5 5 maalia
+OL,15,G 6 6 maalia
+OL,16,G 7 7 maalia
+OL,17,G 8 8 maalia
+OL,18,G 9 9 maalia
+OL,19,G10 10 maalia
+OL,20,G11 11 maalia
+OL,21,G12 12 maalia tai yli
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 11.00.
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 21.00.
 PN,47707
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G 7/7
+OL,1,D]G         P[IV[N TRIO 2         G 7/13
 OL,2,K
-OL,3,BM  Sprintti miehet (p) - Les Rousses
+OL,3,BM         Puoliaika/lopputulos
 OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Klaebo Johannes  15 Schumacher Gus
-OL,9,G 2 Vike Oskar Opsta 16 Muu voittaja
-OL,10,G 3 Heggen Lars
-OL,11,G 4 Valnes Erik
-OL,12,G 5 Chappaz Jules
-OL,13,G 6 Mocellini Simone
-OL,14,G 7 Ogden Ben
-OL,15,G 8 Ersson George
-OL,16,G 9 Grahn Anton
-OL,17,G10 Anger Edvin
-OL,18,G11 Amundsen Harald
-OL,19,G12 Grond Valerio
-OL,20,G13 Graz Davide
-OL,21,G14 Liekari Emil
+OL,6,Bkilpailu 1: Birmingham - Portsmouth
+OL,7,Bkilpailu 2: Wrexham - Bolton
+OL,8,Bkilpailu 3: Derby - Blackburn
+OL,9,K
+OL,10,G 1 1/1
+OL,11,G 2 1/X
+OL,12,G 3 1/2
+OL,13,G 4 X/1
+OL,14,G 5 X/X
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
-OL,23,BPelaaminen p{{ttyy pe 1.1. klo 09.30.
+OL,23,BPelaaminen p{{ttyy pe 1.1. klo 17.00.
+PN,47708
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G 8/13
+OL,2,K
+OL,3,BM   Naiset sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 1: Ryhm{n paras
+OL,7,K
+OL,8,G 1 \berg Elvira
+OL,9,G 2 Jeanmonnot Lou
+OL,10,G 3 Vittozzi Lisa
+OL,11,G 4 Simon Julia
+OL,12,G 5 Kirkeeide Maren
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
+PN,47709
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G 9/13
+OL,2,K
+OL,3,BM   Naiset sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 2: Ryhm{n paras
+OL,7,K
+OL,8,G 1 Michelon Oceane
+OL,9,G 2 Tandrevold Ingrid
+OL,10,G 3 Knotten Karoline
+OL,11,G 4 Braisaz-Bouchet Justine
+OL,12,G 5 Minkkinen Suvi
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
+PN,47710
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G10/13
+OL,2,K
+OL,3,BM   Naiset sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 3: Ryhm{n paras
+OL,7,K
+OL,8,G 1 Tannheimer Julia
+OL,9,G 2 Leinamo Sonja
+OL,10,G 3 Gandler Anna
+OL,11,G 4 Kink Julia
+OL,12,G 5 Heijdenberg Anna-Karin
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
+PN,47711
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 4         G11/13
+OL,2,K
+OL,3,BM   Miehet sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 1: Ryhm{n paras
+OL,7,K
+OL,8,G 1 Hedegart Einar
+OL,9,G 2 Perrot Eric
+OL,10,G 3 Botn Johan-Olav
+OL,11,G 4 Samuelsson Sebastian
+OL,12,G 5 Giacomel Tommaso
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.
+PN,47712
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 4         G12/13
+OL,2,K
+OL,3,BM   Miehet sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 2: Ryhm{n paras
+OL,7,K
+OL,8,G 1 Uldal Martin
+OL,9,G 2 Ponsiluoma Martin
+OL,10,G 3 Horn Philipp
+OL,11,G 4 Christiansen Vetle Sjaastad
+OL,12,G 5 Nawrath Philipp
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.
+PN,47713
+SC,0013
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 4         G13/13
+OL,2,K
+OL,3,BM   Miehet sprintti 10km - Pokljuka
+OL,5,K
+OL,6,Bkilpailu 3: Ryhm{n paras
+OL,7,K
+OL,8,G 1 Sepp{l{ Tero
+OL,9,G 2 Invenius Otto
+OL,10,G 3 Hiidensalo Olli
+OL,11,G 4 Harjula Tuomas
+OL,12,G 5 Heikkinen Arttu
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.

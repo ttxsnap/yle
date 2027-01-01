@@ -1,11 +1,39 @@
 DE,Yle TV1 HD
-PN,63700
-SC,0000
+PN,63701
+SC,0001
 PS,8140
-OL,1,D]GU20 MM-J[[KIEKKO      B]D        1/1
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO Lhk AB]D      D 1/4
+OL,2,K
+OL,3,B26.12.
+OL,4, Ruotsi    - Suomi           B   2-5
+OL,5,K
+OL,6,B27.12.
+OL,7, USA       - Saksa           B   6-3
+OL,8, Slovakia  - Ruotsi          B   2-5
+OL,9,K
+OL,10,B28.12.
+OL,11, Saksa     - Suomi           B   2-5
+OL,12, Slovakia  - USA             B   3-4
+OL,13,K
+OL,14,B29.12.
+OL,15, Suomi     - USA             Bja 1-2
+OL,16,K
+OL,17,B30.12.
+OL,18, Ruotsi    - Saksa           B   2-1
+OL,19,K
+OL,20,B31.12.
+OL,21, Saksa     - Slovakia        Bja 2-3
+OL,22, Suomi     - Slovakia        B   6-2
+OL,23,K
+PN,63702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO Lhk AB]D      D 2/4
 OL,2,K
 OL,3,B01.01.
-OL,4, USA       - Ruotsi            F03.30
+OL,4, USA       - Ruotsi          B   6-2
 OL,5,K
 OL,6,K
 OL,7,K
@@ -25,6 +53,57 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,63703
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO Lhk BB]D      D 3/4
+OL,2,K
+OL,3,B26.12.
+OL,4, Tshekki   - Norja           B   8-3
+OL,5,K
+OL,6,B27.12.
+OL,7, Kanada    - Sveitsi         B   7-3
+OL,8, Latvia    - Tshekki         B   1-4
+OL,9,K
+OL,10,B28.12.
+OL,11, Sveitsi   - Norja           Bja 3-2
+OL,12,K
+OL,13,B29.12.
+OL,14, Kanada    - Latvia          B   8-1
+OL,15, Sveitsi   - Tshekki         B   1-4
+OL,16,K
+OL,17,B30.12.
+OL,18, Norja     - Kanada          B   1-7
+OL,19, Norja     - Latvia          B   2-3
+OL,20,K
+OL,21,B31.12.
+OL,22, Latvia    - Sveitsi         B   3-7
+OL,23,K
+PN,63704
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO Lhk BB]D      D 4/4
+OL,2,K
+OL,3,B01.01.
+OL,4, Tshekki   - Kanada          B   1-5
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

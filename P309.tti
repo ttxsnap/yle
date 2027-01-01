@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30901
-SC,0001
+PN,30900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 1/2
+OL,1,B]D        G]                   D   1/1
 OL,2,B]DJIM     G]D    Perjantai 1.1.
 OL,3,R#########^W############################
-OL,4,G09.00GSuomen huutokauppakeisari
-OL,5,G09.50GIS esitt{{: Sain sen videolle
-OL,6,G09.55GIS esitt{{: Sain sen videolle
-OL,7,G10.05GAlaskan j{{lentokentt{
-OL,8,G11.00GBurgerimiehet V{limerell{
-OL,9,G11.55GTulossa: Pient{ pintaremonttia
-OL,10,G12.00GSavotta
-OL,11,G12.55GAustralian rajalla
-OL,12,G13.20GAustralian rajalla
-OL,13,G13.50GAustralian rajalla
-OL,14,G14.20GAustralian rajalla
-OL,15,G14.50GAustralian rajalla
-OL,16,G15.15GFarmi Suomi
-OL,17,G16.35GFarmi Suomi
-OL,18,G18.00GSami Kieksi - Digihuijaukset
-OL,19,G19.00GSami Kieksi - Digihuijaukset
-OL,20,G20.00GHobitti - Odottamaton matka (12)
-OL,21,G23.00GErikoisjoukot
-OL,22,G23.55GErikoisjoukot
+OL,4,G10.05GAlaskan j{{lentokentt{
+OL,5,G11.00GBurgerimiehet V{limerell{
+OL,6,G11.55GTulossa: Pient{ pintaremonttia
+OL,7,G12.00GSavotta
+OL,8,G12.55GAustralian rajalla
+OL,9,G13.20GAustralian rajalla
+OL,10,G13.50GAustralian rajalla
+OL,11,G14.20GAustralian rajalla
+OL,12,G14.50GAustralian rajalla
+OL,13,G15.15GFarmi Suomi
+OL,14,G16.35GFarmi Suomi
+OL,15,G18.00GSami Kieksi - Digihuijaukset
+OL,16,G19.00GSami Kieksi - Digihuijaukset
+OL,17,G20.00GHobitti - Odottamaton matka (12)
+OL,18,G23.00GErikoisjoukot
+OL,19,G23.55GErikoisjoukot
+OL,20,G00.50GBurgerimiehet kes{lomalla
+OL,21,G01.45GSuomen tulli (S)
+OL,22,G02.15GSuomen tulli (S)
 OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D        G]                   D D 2/2
-OL,2,B]DJIM     G]D    Perjantai 1.1.
-OL,3,R#########^W############################
-OL,4,G16.35GFarmi Suomi
-OL,5,G18.00GSami Kieksi - Digihuijaukset
-OL,6,G19.00GSami Kieksi - Digihuijaukset
-OL,7,G20.00GHobitti - Odottamaton matka (12)
-OL,8,G23.00GErikoisjoukot
-OL,9,G23.55GErikoisjoukot
-OL,10,G00.50GBurgerimiehet kes{lomalla
-OL,11,G01.45GSuomen tulli (S)
-OL,12,G02.15GSuomen tulli (S)
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,G]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

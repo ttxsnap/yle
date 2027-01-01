@@ -17,12 +17,12 @@ OL,11,FJack Eichel        VGK 42 14+34=48  - 5
 OL,12,FMatthew Tkachuk    FLA 38 11+37=48  + 6
 OL,13,FMitchell Marner    VGK 40 10+38=48  - 4
 OL,14,GCutter Gauthier    ANA 40 32+15=47    0
-OL,15,FTage Thompson      BUF 40 24+22=46  +13
-OL,16,FMatthew Boldy      MIN 41 19+27=46  +22
-OL,17,FArtemi Panarin     LAK 34 15+31=46  - 5
-OL,18,GTim Stutzle        OTT 41 21+24=45  + 9
-OL,19,GJason Robertson    DAL 36 19+26=45  +15
-OL,20,FWyatt Johnston     DAL 36 21+23=44  +15
+OL,15,GWyatt Johnston     DAL 37 23+24=47  +14
+OL,16,FTage Thompson      BUF 40 24+22=46  +13
+OL,17,FMatthew Boldy      MIN 41 19+27=46  +22
+OL,18,FArtemi Panarin     LAK 34 15+31=46  - 5
+OL,19,GTim Stutzle        OTT 41 21+24=45  + 9
+OL,20,GJason Robertson    DAL 36 19+26=45  +15
 OL,21,FFilip Forsberg     NSH 40 15+29=44  +16
 OL,22,FMark Scheifele     WPG 42 14+30=44  + 4
 OL,23,FQuinn Hughes       MIN 35 10+34=44  +12
@@ -36,9 +36,9 @@ OL,3,GSebastian Aho      CAR 40 21+32=53  +20
 OL,4,FMikko Rantanen     DAL 34 17+25=42  +12
 OL,5,GMikael Granlund    ANA 40 11+28=39  - 2
 OL,6,FArtturi Lehkonen   COL 39 21+14=35  +25
-OL,7,GRoope Hintz        DAL 38 10+19=29  + 3
+OL,7,GRoope Hintz        DAL 39 11+19=30  + 2
 OL,8,FKaapo Kakko        SEA 38  8+18=26  + 3
-OL,9,GMiro Heiskanen     DAL 33  7+15=22  + 3
+OL,9,GMiro Heiskanen     DAL 34  7+17=24  + 2
 OL,10,FAnton Lundell      FLA 39 11+ 8=19  - 7
 OL,11,FKasperi Kapanen    EDM 42  8+11=19  - 1
 OL,12,GErik Haula         LAK 38  6+11=17  - 2
@@ -65,8 +65,8 @@ OL,5,FNikolas Matinpalo  OTT 38  1+ 7=8   +10
 OL,6,GEeli Tolvanen      NYR 30  4+ 3=7   + 2
 OL,7,GRasmus Ristolainen PHI 25  3+ 4=7   + 5
 OL,8,FOlli M{{tt{        MIN 25  1+ 5=6   +11
-OL,9,GJoel Kiviranta     DAL 30  4+ 1=5     0
-OL,10,GEsa Lindell        DAL 33  1+ 4=5   +10
+OL,9,GJoel Kiviranta     DAL 31  4+ 1=5   - 1
+OL,10,GEsa Lindell        DAL 34  1+ 4=5   + 9
 OL,11,FJuuso V{lim{ki     CAR 10  3+ 1=4   + 7
 OL,12,GMikael Pyyhti{     CBJ 18  1+ 2=3   - 2
 OL,13,FVille Ottavainen   SEA 12  1+ 1=2   + 2
@@ -100,7 +100,7 @@ OL,13,GDevon Levi         EDM 25  90,9  2,39
 OL,14,GAnthony Stolarz    TOR 21  90,8  2,70
 OL,15,B--------------------------------------
 OL,16,FJuuse Saros        NSH 30  90,9  2,58
-OL,17,FJoonas Korpisalo   NYR 13  89,3  3,15
+OL,17,FJoonas Korpisalo   NYR 14  89,2  3,21
 OL,18,FUkko-Pekka Luukkon BUF 22  89,0  3,06
 OL,19,FNiklas Kokko       SEA  4  88,7  3,75
 OL,20,FLeevi Meril{inen   VAN 29  88,6  3,44
