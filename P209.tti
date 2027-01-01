@@ -1,22 +1,21 @@
 DE,Yle TV1 HD
-PN,20901
-SC,0001
+PN,20900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 1/2
+OL,1,B]D  HIIHTO         D]GMAAILMANCUP
 OL,2,K
-OL,3,    BTDS Les Rousses, Ranska
+OL,3,G   BTDS Les Rousses, Ranska
 OL,4,K
-OL,5,    BMiehet, sprintti (p) / Finaali
+OL,5,G   BMiehet, sprintti (p) / Finaali
 OL,6,K
-OL,7,  1. Johannes H. Kl{bo    NOR 3.39,48
-OL,8,  2. Erik Valnes          NOR +  1,83
-OL,9,  3. Jules Chappaz        FRA +  2,44
-OL,10,  4. Lars Heggen          NOR +  4,31
-OL,11,  5. Elia Barp            ITA +  4,36
-OL,12,  6. Ben Ogden            USA + 12,23
+OL,7,G 1. Johannes H. Kl{bo    NOR 3.39,48
+OL,8,G 2. Erik Valnes          NOR +  1,83
+OL,9,G 3. Jules Chappaz        FRA +  2,44
+OL,10,G 4. Lars Heggen          NOR +  4,31
+OL,11,G 5. Elia Barp            ITA +  4,36
+OL,12,G 6. Ben Ogden            USA + 12,23
 OL,13,K
-OL,14,K
+OL,14,K13.FVille Ahonen         FIN
 OL,15,K
 OL,16,K
 OL,17,K
@@ -26,30 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,20902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/2
-OL,2,K
-OL,3,    BTDS Les Rousses, Ranska
-OL,4,K
-OL,5,    BMiehet, sprintti (p) / V{lier{
-OL,6,K
-OL,7,  1. Johannes H. Kl{bo    NOR 3.30,97BQ
-OL,8,  2. Jules Chappaz        FRA +  0,40BQ
-OL,9,  3. Anton Grahn          SWE +  1,02
-OL,10,  4. Mattis Stenshagen    NOR +  1,74
-OL,11,  5. Valerio Grond        SUI +  5,67
-OL,12,  6. Harald \. Amundsen   NOR +  6,99
-OL,13,K
-OL,14,    B / V{lier{
-OL,15,K
-OL,16,  1. Ben Ogden            USA 3.28,99BQ
-OL,17,  2. Erik Valnes          NOR +  0,10BQ
-OL,18,  3. Lars Heggen          NOR +  0,13BLL
-OL,19,  4. Elia Barp            ITA +  2,19BLL
-OL,20,  5. Davide Graz          ITA +  3,22
-OL,21,  6. Simone Mocellini     ITA + 20,67
-OL,22,K
-OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

@@ -4,16 +4,16 @@ SC,0000
 PS,8140
 OL,1,D]  GKESKI-EUROOPAN M[KIVIIKKO
 OL,2,K
-OL,3,G   BMiesten tilanne (1/4)
+OL,3,G   BMiesten tilanne (2/4)
 OL,4,K
-OL,5,G 1.GMarius Lindvik       NOR   308,4
-OL,6,G 2.GDomen Prevc          SLO   294,5
-OL,7,G 3.GStephan Embacher     AUT   280,0
-OL,8,G 4.GGregor Deschwanden   SUI   277,9
-OL,9,G 5.GRyoyu Kobayashi      JPN   277,5
+OL,5,G 1.GMarius Lindvik       NOR   455,5
+OL,6,G 2.GGregor Deschwanden   SUI   429,4
+OL,7,G 3.GStephan Embacher     AUT   426,7
+OL,8,G 4.GDomen Prevc          SLO   425,9
+OL,9,G 5.GKacper Tomasiak      POL   419,9
 OL,10,B------------------------------------
-OL,11,G28.FAntti Aalto          FIN   224,1
-OL,12,G45.FKasperi Valto        FIN    86,9
+OL,11,G29.FAntti Aalto          FIN   354,8
+OL,12,G43.FKasperi Valto        FIN   193,8
 OL,13,K
 OL,14,G   BNaisten tilanne (2/4)
 OL,15,K
@@ -23,8 +23,8 @@ OL,18,G 3.GFrida Westman        SWE   543,1
 OL,19,B------------------------------------
 OL,20,G10.FSofia Mattila        FIN   503,7
 OL,21,K
-OL,22,K
-OL,23,K
+OL,22,K   B2.1.-3.1. Innsbruck, It{valta
+OL,23,K   B5.1.-6.1. Bischofshofen, It{valta
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

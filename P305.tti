@@ -1,77 +1,20 @@
 DE,Yle TV1 HD
-PN,30501
+PN,30500
 SC,0000
 PS,8140
-CT,8,T
 OL,1,C]AYle TeemaA]                    C 1/1
 OL,2,C]A    Fem  A]C   Perjantai 1.1.
 OL,3,S##########^Q###########################
-OL,4, 16.55GPikku KakkonenETBA
-OL,5, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,6, 18.00GBUU-tornetG(S)BA
-OL,7, 18.15GSata p{iv{{ kotonaG(7)BAC>360
-OL,8, 18.23GAikamatka: NoitajahtiG(7)C>360
-OL,9, 18.51GRuotsi tutkiiBAC>360
-OL,10, 19.00GEi myyt{v{n{C>360
-OL,11, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,12, 19.40GS{landerG(7)BAC>360
-OL,13, 20.00GLa Favorita - unelmien ravintola
-OL,14,      G(7)BAC>360
-OL,15, 20.47GAavetuntohetkiG(S)BAC>360
-OL,16, 21.00GKino: NiagaraG(12)C>360 &358
-OL,17, 22.25GKeskenG(S)ETBAC>360
-OL,18, 22.55GEi pilata juhlia puhumalla
-OL,19,      GkuolemastaG(12)ETBAC>360
-OL,20, 23.36GKino Klassikko: RebekkaG(7)BA
-OL,21,      C>360 &358
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30502
-SC,0001
-PS,8140
-CT,8,T
-OL,1,C]AYle TeemaA]                    G 1/2
-OL,2,C]A    Fem  A]C   Perjantai 1.1.
-OL,3,S##########^Q###########################
-OL,4, 15.20GT{hdet kertovat, komisario Palmu
-OL,5,      G(7)ETBAC>358 &359
-OL,6, 16.55GPikku KakkonenETBA
-OL,7, 17.55GYle Nyheter TV-nytt 17.55FA
-OL,8, 18.00GBUU-tornetG(S)BA
-OL,9, 18.15GSata p{iv{{ kotonaG(7)BAC>360
-OL,10, 18.23GAikamatka: NoitajahtiG(7)C>360
-OL,11, 18.51GRuotsi tutkiiBAC>360
-OL,12, 19.00GEi myyt{v{n{C>360
-OL,13, 19.30GYle Nyheter TV-nytt 19.30FA
-OL,14, 19.40GS{landerG(7)BAC>360
-OL,15, 20.00GLa Favorita - unelmien ravintola
-OL,16,      G(7)BAC>360
-OL,17, 20.47GAavetuntohetkiG(S)BAC>360
-OL,18, 21.00GKino: NiagaraG(12)C>360 &358
-OL,19, 22.25GKeskenG(S)ETBAC>360
-OL,20, 22.55GEi pilata juhlia puhumalla
-OL,21,      GkuolemastaG(12)ETBAC>360
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30503
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
-OL,2,B]D    Fem  G]D   Perjantai 1.1.
-OL,3,R##########^W###########################
-OL,4, 19.40GS{landerG(7)BAC>360
-OL,5, 20.00GLa Favorita - unelmien ravintola
-OL,6,      G(7)BAC>360
-OL,7, 20.47GAavetuntohetkiG(S)BAC>360
-OL,8, 21.00GKino: NiagaraG(12)C>360 &358
-OL,9, 22.25GKeskenG(S)ETBAC>360
-OL,10, 22.55GEi pilata juhlia puhumalla
-OL,11,      GkuolemastaG(12)ETBAC>360
-OL,12, 23.36GKino Klassikko: RebekkaG(7)BA
-OL,13,      C>360 &358
+OL,4, 22.25GKeskenG(S)ETBAC>360
+OL,5, 22.55GEi pilata juhlia puhumalla
+OL,6,      GkuolemastaG(12)ETBAC>360
+OL,7, 23.36GKino Klassikko: RebekkaG(7)BA
+OL,8,      C>358 &360
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -80,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

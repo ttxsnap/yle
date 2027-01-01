@@ -6,25 +6,25 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 1/3
 OL,2,B]D    Fem  G]D   Fredag 1.1.
 OL,3,R##########^W###########################
-OL,4, 16.55GLilla Tv}anBA
-OL,5, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,6, 18.00GBUU-tornetG(S)ETBA
-OL,7, 18.15GHundra dagar hemmaG(7)ETBAC>776
-OL,8, 18.23GTidsresan: H{xjaktenG(7)ETC>776
-OL,9, 18.51GSverige forskarETBAC>776
-OL,10, 19.00GInte till saluETC>776
-OL,11, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,12, 19.40GS{landerG(7)ETBAC>776
-OL,13, 20.00GLa Favorita - dr|mmarnas
-OL,14,      GrestaurangG(7)BAC>776
-OL,15, 20.47GF|rnimmelser fr}n det f|rflutna
-OL,16,      G(S)BAC>776
-OL,17, 21.00GBio Klassiker: NiagaraG(12)C>776
-OL,18, 22.25GMellanrumG(S)BAC>776
-OL,19, 22.55GNy Film: F|rd{rva inte festen med
-OL,20,      Gprat om d|denG(12)BAC>776
-OL,21, 23.36GBio Klassiker: RebeccaG(7)BAC>776
-OL,22,K
+OL,4, 22.25GMellanrumG(S)BAC>776
+OL,5, 22.55GNy Film: F|rd{rva inte festen med
+OL,6,      Gprat om d|denG(12)BAC>776
+OL,7, 23.36GBio Klassiker: RebeccaG(7)BAC>776
+OL,8,K
+OL,9,     B  L|rdag 2.1.B
+OL,10, 07.40GMuminpappans bravader - En ung
+OL,11,      GMumins {ventyr (T)G(S)ETBA
+OL,12, 08.06GMuminpappans bravader - En ung
+OL,13,      GMumins {ventyr (T)G(S)ETBA
+OL,14, 08.38GMuminpappans bravader - En ung
+OL,15,      GMumins {ventyr (T)G(S)ETBA
+OL,16, 09.06G]ret med svenska kungafamiljen
+OL,17,      G2026ETBA
+OL,18, 10.05GP} sp}retETBA
+OL,19, 11.05GAurora Borealis - en stund med
+OL,20,      Gmusik till norrskenet
+OL,21, 12.00GLa Promesa - hemligheternas
+OL,22,      Gherrg}rdG(7)BA
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
@@ -33,26 +33,27 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   L|rdag 2.1.
 OL,3,R##########^W###########################
-OL,4, 07.40GMuminpappans bravader - En ung
-OL,5,      GMumins {ventyr (T)G(S)ETBA
-OL,6, 08.06GMuminpappans bravader - En ung
-OL,7,      GMumins {ventyr (T)G(S)ETBA
-OL,8, 08.38GMuminpappans bravader - En ung
-OL,9,      GMumins {ventyr (T)G(S)ETBA
-OL,10, 09.06G]ret med svenska kungafamiljen
-OL,11,      G2026ETBA
-OL,12, 10.05GP} sp}retETBA
-OL,13, 11.05GAurora Borealis - en stund med
-OL,14,      Gmusik till norrskenet
-OL,15, 12.00GLa Promesa - hemligheternas
-OL,16,      Gherrg}rdG(7)BA
-OL,17, 12.58GLa Promesa - hemligheternas
-OL,18,      Gherrg}rdG(7)BA
-OL,19, 13.56GLa Promesa - hemligheternas
-OL,20,      Gherrg}rdG(7)BA
-OL,21, 14.57GLa Promesa - hemligheternas
-OL,22,      Gherrg}rdG(7)BA
+OL,4, 12.58GLa Promesa - hemligheternas
+OL,5,      Gherrg}rdG(7)BA
+OL,6, 13.56GLa Promesa - hemligheternas
+OL,7,      Gherrg}rdG(7)BA
+OL,8, 14.57GLa Promesa - hemligheternas
+OL,9,      Gherrg}rdG(7)BA
+OL,10, 15.51GLa Favorita - dr|mmarnas
+OL,11,      GrestaurangG(12)BA
+OL,12, 16.40GChristmas in the distanceG(S)BA
+OL,13, 17.12GLevande arkiv: En droppe }t
+OL,14,      Gg}ngenBA
+OL,15, 17.25GFolkets AIETBA
+OL,16, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,17, 18.00GHundra dagar hemmaG(S)ETBA
+OL,18, 18.10GTidsresan: H{xjaktenG(12)ETBA
+OL,19, 18.37GMopoverkstadenETBA
+OL,20, 18.46GTr{dg}rdstips med S|ren VesterBA
+OL,21, 18.52GDiagnoserG(7)ETBA
+OL,22, 19.30GYle Nyheter TV-nytt 19.30ETFA
 OL,23,B]D    NyheterD700
+OL,26,@|DMZo|
 PN,77403
 SC,0003
 PS,8140
@@ -60,24 +61,23 @@ CT,8,T
 OL,1,B]DYle TeemaG]                    D 3/3
 OL,2,B]D    Fem  G]D   L|rdag 2.1.
 OL,3,R##########^W###########################
-OL,4, 15.51GLa Favorita - dr|mmarnas
-OL,5,      GrestaurangG(12)BA
-OL,6, 16.40GChristmas in the distanceG(S)BA
-OL,7, 17.12GLevande arkiv: En droppe }t
-OL,8,      Gg}ngenBA
-OL,9, 17.25GFolkets AIETBA
-OL,10, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,11, 18.00GHundra dagar hemmaG(S)ETBA
-OL,12, 18.10GTidsresan: H{xjaktenG(12)ETBA
-OL,13, 18.37GMopoverkstadenETBA
-OL,14, 18.46GTr{dg}rdstips med S|ren VesterBA
-OL,15, 18.52GDiagnoserG(7)ETBA
-OL,16, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,17, 19.39GSportnyttFA
-OL,18, 19.50GLivet - ber{ttelser fr}n
-OL,19,      GSvenskfinlandETBA
-OL,20, 20.00GSchjerfbeck i New YorkBA
-OL,21, 21.00GBio Klassiker: Hans vilda fruG(7)
-OL,22, 23.05GGiger - medvetandets k{rnaG(12)
+OL,4, 19.39GSportnyttFA
+OL,5, 19.50GLivet - ber{ttelser fr}n
+OL,6,      GSvenskfinlandETBA
+OL,7, 20.00GSchjerfbeck i New YorkBA
+OL,8, 21.00GBio Klassiker: Hans vilda fruG(7)
+OL,9, 23.05GGiger - medvetandets k{rnaG(12)
+OL,10, 23.35GTJ28G(12)BA
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,B]D    NyheterD700
-OL,26,@vDMZo|

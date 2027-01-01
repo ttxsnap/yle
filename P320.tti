@@ -3,27 +3,28 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B17.50 Kuinka nainen sai housut
-OL,3,G       18.00 Yle Uutiset 18.00
-OL,4,G       18.10 Tanssikielto
-OL,5,G       19.10 Taiderikosten tutkijat (12
-OL,6,G TV2  B16.10 M{kihypyn maailmancup, mie
-OL,7,G       18.15 Iso kiltti j{tti (7)
-OL,8,G       20.10 Reinikainen (S)
-OL,9,G       20.40 Lohi - luonnon ihme
-OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
-OL,11,G Fem   18.00 BUU-tornet (S)
-OL,12,G       18.15 Sata p{iv{{ kotona (7)
-OL,13,G       18.23 Aikamatka: Noitajahti (12)
-OL,14,G MTV3 B17.10 Stadi vs. Lande
-OL,15,G       18.05 Kauniit ja rohkeat
-OL,16,G 4    B16.40 Air (7)
-OL,17,G       18.45 Korisliiga 360
-OL,18,G SUB  B17.10 Suurmestari UK: Uuden vuod
-OL,19,G       18.00 Big Brother Suomi
-OL,20,G Jim  B16.35 Farmi Suomi
-OL,21,G       18.00 Sami Kieksi - Digihuijauks
-OL,22,G Ava  B17.20 Grand Designs Suomi
-OL,23,G       18.05 Bachelor Suomi
+OL,2,G TV1  B23.25 Taru Sormusten herrasta: M
+OL,3,G       07.00 Anne ja Anders Pohjolassa
+OL,4,G       08.00 Yle Uutiset 8.00
+OL,5,G       08.05 Lumileopardien j{ljill{
+OL,6,G TV2  B23.15 Groovymeisseli: Groovymeis
+OL,7,G       00.10 Belzebubs (12)
+OL,8,G       06.20 Meid{n maamme - V}rt land
+OL,9,G       06.50 Pikku Kakkonen
+OL,10,G TeemaB23.36 Kino Klassikko: Rebekka (7
+OL,11,G Fem   07.40 Muumipapan uroty|t - er{{n
+OL,12,G       08.06 Muumipapan uroty|t - er{{n
+OL,13,G       08.38 Muumipapan uroty|t - er{{n
+OL,14,G MTV3 B23.25 Elokuva: Maverick
+OL,15,G       01.45 Sullivan's Crossing
+OL,16,G 4    B22.15 Starsky & Hutch (12)
+OL,17,G       00.10 Poliisit 2017 (S)
+OL,18,G SUB  B23.10 Elokuva: Bruce - taivaanla
+OL,19,G       00.55 Pit{{k| olla huolissaan?
+OL,20,G Jim  B23.00 Erikoisjoukot
+OL,21,G       23.55 Erikoisjoukot
+OL,22,G Ava  B23.40 Big Brother Suomi
+OL,23,G       00.35 Daydreamer
+OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

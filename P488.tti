@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/9
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G12 Asto.Vill - Liverpool     2-5 115,89
@@ -30,34 +30,61 @@ PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/9
 OL,2,K
-OL,3,CMONIVETO
-OL,4,G10 Fulham - Arsenal          1-2
-OL,5,G   Manches.U - Sunderlan     2-0
-OL,6,G   Asto.Vill - Liverpool     2-5
-OL,7,G   Ipswich T - Chelsea       0-4
-OL,8,G   2. voittoluokka               983,72
-OL,9,K
-OL,10,G11 Florida - Buffalo         3-3
-OL,11,G   Boston - Edmonton         1-4
-OL,12,G   1. voittoluokka               361,39
-OL,13,K
-OL,14,G 1 Suomi U20 - Slova.U20     6-2
-OL,15,G   Tshek.U20 - Kanad.U20     1-5
-OL,16,G   USA U20 - Ruotsi U20      6-2
-OL,17,G   1. voittoluokka            22 298,26
-OL,18,G   2. voittoluokka                65,53
+OL,3,CTULOSVETO
+OL,4,G10 Wrexham - Bolton          1-2  10,87
+OL,5,G13 Graz - Salzburg           2-6  61,73
+OL,6,G14 Burnley - Sheffield U     4-2  82,94
+OL,7,K
+OL,8,CMONIVETO
+OL,9,G10 Fulham - Arsenal          1-2
+OL,10,G   Manches.U - Sunderlan     2-0
+OL,11,G   Asto.Vill - Liverpool     2-5
+OL,12,G   Ipswich T - Chelsea       0-4
+OL,13,G   2. voittoluokka               983,72
+OL,14,K
+OL,15,G11 Florida - Buffalo         3-3
+OL,16,G   Boston - Edmonton         1-4
+OL,17,G   1. voittoluokka               361,39
+OL,18,K
 OL,19,K
-OL,20,G 2 OKC Thunde - MIA Heat 114-109
-OL,21,G   PHX Suns - NY Knicks  121-102
-OL,22,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/9
+OL,2,K
+OL,3,CMONIVETO
+OL,4,G 1 Suomi U20 - Slova.U20     6-2
+OL,5,G   Tshek.U20 - Kanad.U20     1-5
+OL,6,G   USA U20 - Ruotsi U20      6-2
+OL,7,G   1. voittoluokka            22 298,26
+OL,8,G   2. voittoluokka                65,53
+OL,9,K
+OL,10,G 2 OKC Thunde - MIA Heat 114-109
+OL,11,G   PHX Suns - NY Knicks  121-102
+OL,12,B Ei osumia, jakosumma jaetaan my|hemmin
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/9
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
@@ -80,65 +107,92 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
-OL,2,K
-OL,3,CP[IV[N TRIO
-OL,4,G 1 Otteluiden maalim{{r{t
-OL,5,G   A: Detroit - Carolina
-OL,6,G   B: Vegas - St.Louis
-OL,7,G   C: Suomi U20 - Slovakia U20
-OL,8,G   A: 8 8 maalia                 196.75
-OL,9,G   B: 6 6 maalia
-OL,10,G   C: 8 8 maalia
-OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 2 Otteluiden pistem{{r{t
-OL,14,G   A: IND Pacers - ORL Magic
-OL,15,G   B: ATL Hawks - MIL Bucks
-OL,16,G   C: CLE Cavaliers - LA Clippers
-OL,17,G   A: 12 241-245 pistett{
-OL,18,G   B: 11 236-240 pistett{
-OL,19,G   C: 15 256-260 pistett{
-OL,20,G   Poissa: -
-OL,21,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,22,K
-OL,23,K
 PN,48805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/9
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 3 Otteluiden maalim{{r{t
-OL,5,G   A: Tshekki U20 - Kanada U20
-OL,6,G   B: USA U20 - Ruotsi U20
-OL,7,G   C: Dallas - NY Rangers
-OL,8,G   A: 6 6 maalia                 923.81
-OL,9,G   B: 8 8 maalia
-OL,10,G   C: 9 9 maalia
+OL,4,G 2 Puoliaika/lopputulos
+OL,5,G   A: Birmingham - Portsmouth
+OL,6,G   B: Wrexham - Bolton
+OL,7,G   C: Derby - Blackburn
+OL,8,G   A: 7 2/1
+OL,9,G   B: 9 2/2
+OL,10,G   C: 8 2/X
 OL,11,G   Poissa: -
-OL,12,K
-OL,13,G 2 Otteluiden maalim{{r{t
-OL,14,G   A: Florida - Buffalo
-OL,15,G   B: Boston - Edmonton
-OL,16,G   C: Vancouver - Seattle
-OL,17,G   A: 6 6 maalia                 181.62
-OL,18,G   B: 5 5 maalia
-OL,19,G   C: 4 4 maalia
-OL,20,G   Poissa: -
-OL,21,K
+OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,13,K
+OL,14,G 1 Otteluiden maalim{{r{t
+OL,15,G   A: Detroit - Carolina
+OL,16,G   B: Vegas - St.Louis
+OL,17,G   C: Suomi U20 - Slovakia U20
+OL,18,G   A: 8 8 maalia                 196.75
+OL,19,G   B: 6 6 maalia
+OL,20,G   C: 8 8 maalia
+OL,21,G   Poissa: -
 OL,22,K
 OL,23,K
 PN,48806
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/9
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 2 Otteluiden pistem{{r{t
+OL,5,G   A: IND Pacers - ORL Magic
+OL,6,G   B: ATL Hawks - MIL Bucks
+OL,7,G   C: CLE Cavaliers - LA Clippers
+OL,8,G   A: 12 241-245 pistett{
+OL,9,G   B: 11 236-240 pistett{
+OL,10,G   C: 15 256-260 pistett{
+OL,11,G   Poissa: -
+OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
+OL,13,K
+OL,14,G 3 Otteluiden maalim{{r{t
+OL,15,G   A: Tshekki U20 - Kanada U20
+OL,16,G   B: USA U20 - Ruotsi U20
+OL,17,G   C: Dallas - NY Rangers
+OL,18,G   A: 6 6 maalia                 923.81
+OL,19,G   B: 8 8 maalia
+OL,20,G   C: 9 9 maalia
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/9
+OL,2,K
+OL,3,CP[IV[N TRIO
+OL,4,G 2 Otteluiden maalim{{r{t
+OL,5,G   A: Florida - Buffalo
+OL,6,G   B: Boston - Edmonton
+OL,7,G   C: Vancouver - Seattle
+OL,8,G   A: 6 6 maalia                 181.62
+OL,9,G   B: 5 5 maalia
+OL,10,G   C: 4 4 maalia
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,CSUPERTRIPLA
+OL,14,G 1 M{kihyppy miehet - Garmisch-Partenki
+OL,15,G   1: Voittaja
+OL,16,G   2: 2. sija
+OL,17,G   3: 3. sija
+OL,18,G   1: 14 Deschwanden Gregor    12009.50
+OL,19,G   2: 11 Hoerl Jan
+OL,20,G   3: 4 Lindvik Marius
+OL,21,G   Poissa: -
+OL,22,K
+OL,23,K
+PN,48808
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 8/9
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 3 Sprintti naiset (p) - Les Rousses
@@ -161,11 +215,11 @@ OL,20,G   Poissa: 2, 14, 15
 OL,21,K
 OL,22,K
 OL,23,K
-PN,48807
-SC,0007
+PN,48809
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 9/9
 OL,2,K
 OL,3,CSUPERTRIPLA
 OL,4,G 1 M{kihyppy, naiset - Garmisch-Partenk

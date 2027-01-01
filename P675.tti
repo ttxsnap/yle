@@ -9,22 +9,22 @@ OL,3, Millwall      - WolverhamptonB2-0 (2-0)
 OL,4,FServais      15
 OL,5,FServais    rp23
 OL,6,K
-OL,7,Bklo 17.00
-OL,8,K
-OL,9, Birmingham    - Portsmouth   F0-1 (0-1)
-OL,10,                FKavuma-McQ rp17
-OL,11,K
-OL,12, Bristol City  - West Ham     F0-1 (0-1)
-OL,13,                FCastellanos  03
+OL,7, Birmingham    - Portsmouth   B2-1 (0-1)
+OL,8,FPriske       57FKavuma-McQ rp17
+OL,9,FKlarer       80
+OL,10,K
+OL,11, Bristol City  - West Ham     B1-2 (0-1)
+OL,12,FMorrison     55FCastellanos  03
+OL,13,                FKant`        84
 OL,14,K
-OL,15, Derby         - Blackburn    F0-1 (0-1)
-OL,16,                FCantwell   rp18
+OL,15, Derby         - Blackburn    B1-1 (0-1)
+OL,16,FCashin       74FCantwell   rp18
 OL,17,K
-OL,18, Middlesbrough - Preston      F4-0 (4-0)
-OL,19,FMorris       16
-OL,20,FConway       18
-OL,21,FMorris       35
-OL,22,FCozier-Duber 38
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
 OL,23,K
 PN,67502
 SC,0002
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1,A]GENGLANNIN MESTARUUSSARJA 01.01.G 2/3
 OL,2,K
-OL,3, Norwich       - Lincoln City F1-0 (1-0)
-OL,4,FBrooks       28
-OL,5,K
-OL,6, Southampton   - Cardiff      F1-0 (1-0)
-OL,7,GScienza   erp19
-OL,8,FManning      40
-OL,9,K
-OL,10, Swansea       - Charlton     F3-1 (3-1)
-OL,11,FVipotnik     08FGrant        42
-OL,12,FIorpenda     25
-OL,13,FEom        45+4
-OL,14,K
-OL,15, Watford       - QPR          F0-1 (0-1)
-OL,16,                FChair        03
-OL,17,K
-OL,18, West Bromwich - Stoke        F0-0 (0-0)
-OL,19,K
-OL,20, Wrexham       - Bolton       F0-1 (0-1)
-OL,21,                FRodrigues    15
+OL,3, Middlesbrough - Preston      B7-1 (4-0)
+OL,4,FMorris       16FJones      om90
+OL,5,FConway       18
+OL,6,FMorris       35
+OL,7,FCozier-Duber 38
+OL,8,FByram        48
+OL,9,FCozier-Duber 54
+OL,10,FJoseph       77
+OL,11,K
+OL,12, Norwich       - Lincoln City B3-0 (1-0)
+OL,13,FBrooks       28
+OL,14,FMusaba       53
+OL,15,FStreet     om59
+OL,16,K
+OL,17, Southampton   - Cardiff      B2-1 (1-0)
+OL,18,GScienza   erp19FWillock      87
+OL,19,FManning      40
+OL,20,FManning      53
+OL,21,K
 OL,22,K
 OL,23,K
 PN,67503
@@ -59,24 +59,24 @@ PS,8140
 CT,8,T
 OL,1,A]GENGLANNIN MESTARUUSSARJA 01.01.G 3/3
 OL,2,K
-OL,3, Burnley       - Sheffield U  G19.30
-OL,4,K
-OL,5,K
-OL,6,K
+OL,3, Swansea       - Charlton     B3-1 (3-1)
+OL,4,FVipotnik     08FGrant        42
+OL,5,FIorpenda     25
+OL,6,FEom        45+4
 OL,7,K
-OL,8,K
-OL,9,K
+OL,8, Watford       - QPR          B0-1 (0-1)
+OL,9,                FChair        03
 OL,10,K
-OL,11,K
-OL,12,K
+OL,11, West Bromwich - Stoke        B1-0 (0-0)
+OL,12,FStyles       57
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,14, Wrexham       - Bolton       B1-2 (0-1)
+OL,15,FLongman      67FRodrigues    15
+OL,16,                FLarrazabal   56
 OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,18, Burnley       - Sheffield U  B4-2 (0-2)
+OL,19,FRaghouber    54FAyew         01
+OL,20,FBanel        56FDonovan      10
+OL,21,FLaurent      74
+OL,22,FRamazani     90
 OL,23,K

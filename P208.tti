@@ -5,33 +5,6 @@ PS,8140
 CT,8,T
 OL,1,D]     GHIIHTO * TOUR DE SKI      G 1/3
 OL,2,K
-OL,3,G      BLes Rousses, Ranska
-OL,4,K
-OL,5,B 1.1. GM Sprintti (p)  N Sprintti (p)
-OL,6,K
-OL,7,GB2.1. GM 20 km (p)     N 20 km (p)
-OL,8,K
-OL,9,GB3.1. GM 15 km (v)     N 15 km (v)
-OL,10,K
-OL,11,G      BOberstdorf, Saksa
-OL,12,K
-OL,13,GB5.1. GM 15 km (p)     N 15 km (p)
-OL,14,K
-OL,15,GB6.1. GM 5 km (v)      N 5 km (v)
-OL,16,K
-OL,17,G      BVal di Fiemme, Italia
-OL,18,K
-OL,19,GB8.1. GM 7,5+7,5 km    N 7,5+7,5 km
-OL,20,K
-OL,21,GB9.1. GM Sprintti (v)  N Sprintti (v)
-OL,22,K
-OL,23,B10.1. GM 10 km (v)     N 10 km (v)
-PN,20802
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]     GHIIHTO * TOUR DE SKI      G 2/3
-OL,2,K
 OL,3,K
 OL,4,G   B KOKONAISKILPAILU 1/8, MIEHET
 OL,5,K
@@ -53,11 +26,11 @@ OL,20,G 75.FAlexander St}hlberg FIN   + 1.15
 OL,21,G 87.FPetteri Koivisto    FIN   + 1.17
 OL,22,G101.FRemi Lindholm       FIN   + 1.24
 OL,23,K
-PN,20803
-SC,0003
+PN,20802
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]     GHIIHTO * TOUR DE SKI      G 3/3
+OL,1,D]     GHIIHTO * TOUR DE SKI      G 2/3
 OL,2,K
 OL,3,K
 OL,4,G   B KOKONAISKILPAILU 1/8, NAISET
@@ -80,3 +53,30 @@ OL,20,G 81.FVilma Ryytty          FIN + 1.22
 OL,21,K
 OL,22,K
 OL,23,K
+PN,20803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]     GHIIHTO * TOUR DE SKI      G 3/3
+OL,2,K
+OL,3,G      BLes Rousses, Ranska
+OL,4,K
+OL,5,B 1.1. GM Sprintti (p)  N Sprintti (p)
+OL,6,K
+OL,7,GB2.1. GM 20 km (p)     N 20 km (p)
+OL,8,K
+OL,9,GB3.1. GM 15 km (v)     N 15 km (v)
+OL,10,K
+OL,11,G      BOberstdorf, Saksa
+OL,12,K
+OL,13,GB5.1. GM 15 km (p)     N 15 km (p)
+OL,14,K
+OL,15,GB6.1. GM 5 km (v)      N 5 km (v)
+OL,16,K
+OL,17,G      BVal di Fiemme, Italia
+OL,18,K
+OL,19,GB8.1. GM 7,5+7,5 km    N 7,5+7,5 km
+OL,20,K
+OL,21,GB9.1. GM Sprintti (v)  N Sprintti (v)
+OL,22,K
+OL,23,B10.1. GM 10 km (v)     N 10 km (v)

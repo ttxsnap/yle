@@ -1,23 +1,22 @@
 DE,Yle TV1 HD
-PN,21001
-SC,0001
+PN,21000
+SC,0000
 PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 1/2
+OL,1,B]D  HIIHTO         D]GMAAILMANCUP
 OL,2,K
-OL,3,    BLes Rousses, Ranska
+OL,3,G   BLes Rousses, Ranska
 OL,4,K
-OL,5,    BNaiset, sprintti (p) / Finaali
+OL,5,G   BNaiset, sprintti (p) / Finaali
 OL,6,K
-OL,7,  1. Maja Dahlqvist       SWE 4.13,34
-OL,8,  2. Linn Svahn           SWE +  0,15
-OL,9,  3. Kristin Fosn{s       NOR +  0,76
-OL,10,  4. Laura Gimmler        GER +  0,78
-OL,11,  5. Iris Pinter          ITA +  4,51
-OL,12,  6. Victoria Carl        GER +  7,19
+OL,7,G 1. Maja Dahlqvist       SWE 4.13,34
+OL,8,G 2. Linn Svahn           SWE +  0,15
+OL,9,G 3. Kristin Fosn{s       NOR +  0,76
+OL,10,G 4. Laura Gimmler        GER +  0,78
+OL,11,G 5. Iris Pinter          ITA +  4,51
+OL,12,G 6. Victoria Carl        GER +  7,19
 OL,13,K
-OL,14,K
-OL,15,K
+OL,14,K10.FJasmi Joensuu        FIN
+OL,15,K11.FJohanna Matintalo    FIN
 OL,16,K
 OL,17,K
 OL,18,K
@@ -26,30 +25,6 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,21002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/2
-OL,2,K
-OL,3,    BLes Rousses, Ranska
-OL,4,K
-OL,5,    BNaiset, sprintti (p) / V{lier{
-OL,6,K
-OL,7,  1. Linn Svahn           SWE 4.06,59BQ
-OL,8,  2. Caterina Ganz        ITA +  0,38BQ
-OL,9,  2. Victoria Carl        GER +  0,38
-OL,10,  4. Federica Cassol      ITA +  0,42
-OL,11,  5.FJasmi Joensuu        FIN +  1,70
-OL,12,K
-OL,13,    B / V{lier{
-OL,14,K
-OL,15,  1. Laura Gimmler        GER 4.02,18BQ
-OL,16,  2. Iris Pinter          ITA +  0,12BQ
-OL,17,  3. Maja Dahlqvist       SWE +  0,42BLL
-OL,18,  4. Kristin Fosn{s       NOR +  0,50BLL
-OL,19,  5. Frida Karlsson       SWE +  3,37
-OL,20,  6.FJohanna Matintalo    FIN +  4,86
-OL,21,K
-OL,22,K
-OL,23,K
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

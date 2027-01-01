@@ -40,6 +40,33 @@ OL,7,GKaiserslauter 16  7  5  4  18-19   26
 OL,8,GVfL Bochum    16  7  2  7  22-21   23
 OL,9,GDyn. Dresden  16  6  4  6  26-26   22
 OL,10,GHeidenheim    16  6  4  6  29-32   22
+OL,11,GAlverca         16  5  4  7  22-22   19
+OL,12,GFamalicao       16  4  6  6  25-27   18
+OL,13,GNacional        16  5  2  9  16-28   17
+OL,14,GMoreirense      15  4  4  7  18-27   16
+OL,15,GVitoria         15  3  6  6  15-15   15
+OL,16,GEstr Amadora    16  3  6  7  22-31   15
+OL,17,GCasa Pia        16  2  6  8  12-27   12
+OL,18,BRio Ave         15  3  3  9  15-32   12
+OL,19,FMaritimo        15  2  3 10  14-31    9
+OL,20,FEstoril         15  1  4 10  10-27    7
+OL,21,K
+OL,22,K
+OL,23,K
+PN,68503
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]GSAKSAN 2. BUNDESLIIGA C]D      D 2/3
+OL,2,K
+OL,3,BHertha Berlin 16 13  3  0  41-14   42
+OL,4,BMagdeburg     16 10  3  3  36-19   33
+OL,5,FWolfsburg     16  7  6  3  33-21   27
+OL,6,GN~rnberg      16  7  5  4  32-24   26
+OL,7,GKaiserslauter 16  7  5  4  18-19   26
+OL,8,GVfL Bochum    16  7  2  7  22-21   23
+OL,9,GDyn. Dresden  16  6  4  6  26-26   22
+OL,10,GHeidenheim    16  6  4  6  29-32   22
 OL,11,GHannover 96   16  6  4  6  21-27   22
 OL,12,GA. Bielefeld  16  5  6  5  22-21   21
 OL,13,GSt. Pauli     16  4  7  5  19-23   19
@@ -53,7 +80,7 @@ OL,20,FKarlsruhe     16  3  3 10  20-37   12
 OL,21,K
 OL,22,K
 OL,23,K
-PN,68503
+PN,68504
 SC,0003
 PS,8140
 CT,8,T

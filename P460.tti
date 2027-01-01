@@ -5,10 +5,10 @@ PS,8140
 OL,1,D]MB      Ravit ja Toto-pelit     LG
 OL,2,
 OL,3,K
-OL,4, B461GJyv{skyl{n, Kalmarin,
-OL,5,     GGelsenkirchenin, Meydanin,
-OL,6,     GVincennesin, Vincennesin ja Paun
-OL,7,     Gravien tulokset
+OL,4, B461GJyv{skyl{n, Kalmarin, Vincennesin,
+OL,5,     GVincennesin, Paun, Meydanin,
+OL,6,     GGelsenkirchenin, Jarlsbergin ja
+OL,7,     GUSA:n ravien tulokset
 OL,8,K
 OL,9, B462GKalmarin Toto75-peli
 OL,10, B463GToto75-pelin l{ht|listat
@@ -25,5 +25,6 @@ OL,20,     GSein{joki: v{listartit
 OL,21,     GToto4-pelin l{ht|listat
 OL,22,K
 OL,23,K
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

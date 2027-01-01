@@ -1,76 +1,19 @@
 DE,Yle TV1 HD
-PN,30101
+PN,30100
 SC,0000
 PS,8140
-CT,8,T
 OL,1,A]         C]                   A   1/1
 OL,2,A]CTV1     C]A    Perjantai 1.1.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{BA
-OL,5, 17.00GYle Uutiset 17.00ETBA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,7, 17.50GKuinka nainen sai housutETC>351
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.10GTanssikieltoETBAC>352
-OL,10, 19.10GTaiderikosten tutkijatG(12)BA
-OL,11,      C>352
-OL,12, 20.00GToisinajattelijaETBAC>352
-OL,13, 20.29GYle Uutiset 20.30ETFA
-OL,14, 20.45GUrheiluruutuFA
-OL,15, 20.55GPer ja Marie - Roxetten tarina
-OL,16,      G(S)BAC>352
-OL,17, 21.47GPerjantai-dokkariETBAC>356
-OL,18, 22.00GSuuri vainoG(12)ETBAC>352
-OL,19, 22.55GSyvyyksien arvoitusBAC>352
-OL,20, 23.25GTaru Sormusten herrasta:
-OL,21,      GMahtisormuksetG(12)BAC>352
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30102
-SC,0001
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Perjantai 1.1.
-OL,3,Q#########^S############################
-OL,4, 16.50GYle NovostiBA
-OL,5, 16.55GYle Uutiset viittomakielell{BA
-OL,6, 17.00GYle Uutiset 17.00ETBA
-OL,7, 17.10GJoulukaupan mysteeritG(7)BAC>351
-OL,8, 17.50GKuinka nainen sai housutETC>351
-OL,9, 18.00GYle Uutiset 18.00ETFA
-OL,10, 18.10GTanssikieltoETBAC>352
-OL,11, 19.10GTaiderikosten tutkijatG(12)BA
-OL,12,      C>352
-OL,13, 20.00GToisinajattelijaETBAC>352
-OL,14, 20.29GYle Uutiset 20.30ETFA
-OL,15, 20.45GUrheiluruutuFA
-OL,16, 20.55GPer ja Marie - Roxetten tarina
-OL,17,      G(S)BAC>352
-OL,18, 21.47GPerjantai-dokkariETBAC>356
-OL,19, 22.00GSuuri vainoG(12)ETBAC>352
-OL,20, 22.55GSyvyyksien arvoitusBAC>352
-OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-PN,30103
-SC,0002
-PS,8140
-CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Perjantai 1.1.
-OL,3,Q#########^S############################
-OL,4, 20.29GYle Uutiset 20.30ETFA
-OL,5, 20.45GUrheiluruutuFA
-OL,6, 20.55GPer ja Marie - Roxetten tarina
-OL,7,      G(S)BAC>352
-OL,8, 21.47GPerjantai-dokkariETBAC>356
-OL,9, 22.00GSuuri vainoG(12)ETBAC>352
-OL,10, 22.55GSyvyyksien arvoitusBAC>352
-OL,11, 23.25GTaru Sormusten herrasta:
-OL,12,      GMahtisormuksetG(12)BAC>352
+OL,4, 22.00GSuuri vainoG(12)ETBAC>352
+OL,5, 22.55GSyvyyksien arvoitusBAC>352
+OL,6, 23.25GTaru Sormusten herrasta:
+OL,7,      GMahtisormuksetG(12)BAC>352
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
 OL,13,K
 OL,14,K
 OL,15,K
@@ -80,5 +23,8 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,K
-OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
