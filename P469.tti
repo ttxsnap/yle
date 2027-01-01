@@ -3,17 +3,17 @@ PN,46901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]MG       Tulevat tapahtumat     G 1/5
+OL,1,D]MG       Tulevat tapahtumat     G 1/4
 OL,3,    Fpvm    klo rata
 OL,4,  pe 1.1. 13:07 Jyv{skyl{ (08)B  Toto5
-OL,5,          14:45 Kalmar (54)F     Toto75
-OL,6,          13:13 Vincennes ( (79)
-OL,7,          13:13 Vincennes (47)
-OL,8,          12:55 Pau (76)
-OL,9,          16:43 Gelsenkirch (78)
-OL,10,          14:20 Meydan (77)
-OL,11,          19:40 Jarlsberg (64)F  Toto64
-OL,12,          19:20 USA (58)
+OL,5,          14:46 Kalmar (54)F     Toto75
+OL,6,          19:40 Jarlsberg (64)F  Toto64
+OL,7,          16:43 Gelsenkirch (78)
+OL,8,          14:20 Meydan (77)
+OL,9,          19:20 USA (58)
+OL,10,          13:13 Vincennes ( (79)
+OL,11,          13:13 Vincennes (47)
+OL,12,          12:55 Pau (76)
 OL,13,K
 OL,14,K
 OL,15,K
@@ -29,19 +29,19 @@ PN,46902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]MGV{listartit Jyv{skyl{(08) 1.01G 2/5
-OL,3,F2. l{ht|
-OL,4,  2 Caramel's Tige Ku29.12. 20,6   1 202
-OL,5,F3. l{ht|
-OL,6,  2 Top Class Kemp Ku29.12. 18,3   4 176
-OL,7,  3 Coktail Cake   Ku29.12. 17,0   2  90
-OL,8,F6. l{ht|
-OL,9,  6 Wichita Linema L 30.12. 18,1a  6 368
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
+OL,1,D]MGV{listartit Sein{joki(10) 2.01G 2/4
+OL,3,F3. l{ht|
+OL,4,   8 Hades         Ku29.12. 17,7   5 309
+OL,5,F5. l{ht|
+OL,6,  12 Walene        Ku29.12. 32,9   9 716
+OL,7,F7. l{ht|
+OL,8,  10 Birchwood Bea L 30.12. 16,6a  2  23
+OL,9,F8. l{ht|
+OL,10,  10 Vikken Eemeli Tk28.12. 31,0a  1  78
+OL,11,  12 Even Ekstaasi Ku29.12. 30,0   5  57
+OL,12,F9. l{ht|
+OL,13,   1 Wallander     Ku29.12. 30,3   1  21
+OL,14,  11 Kirassi       Ku29.12. 30,7   6 121
 OL,15,K
 OL,16,K
 OL,17,K
@@ -55,74 +55,48 @@ PN,46903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08) 1.01G 3/5
-OL,3,F4.l{ht| T5-1       F5.l{ht| T5-2
+OL,1,D]MGL{ht|listat Sein{joki(10) 2.01G 3/4
+OL,3,F7.l{ht| T4-1       F8.l{ht| T4-2
 OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2140 m     Ryhm{ajo 2140 m
-OL,6, G1 Who's Yer Daddy  G1 R.R. Bastian
-OL,7, G2 Rim Bay Lion     A2 Nauriskyd|n Orig
-OL,8, G3 Devushka         G3 Kiit{v{
-OL,9, G4 Floorstar        G4 Lemmen Sisu
-OL,10, G5 Tootsie Lane     G5 Rimpauttaja
-OL,11, G6 Ewe's Wileda     G6 Voimankoitos
-OL,12, G7 Valdemar Wind    G7 Riksun Ukaasi
-OL,13, G8 Markin Andre     G8 Luottomies
-OL,14, G9 Kentaurion Sisu  G9 Ville V{l{hys
-OL,15,G10 Trixie Cash P.C.
-OL,16,G11 Just Like Fire
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,5, Ryhm{ajo 2600 m     Tasoitusajo 2100 m
+OL,6, G1 Margarita Frido  G1 Fiileri
+OL,7, G2 T.Wall's Nitro   G2 Hissun Kalle
+OL,8, G3 Pure Titan       G3 Tatu
+OL,9, G4 Heartbreaker     G4 Stormi
+OL,10, G5 Ramiro Bo        G5 Lumi-Ukki
+OL,11, G6 Ludovie Sisu     G6 Comistus
+OL,12, G7 Little Tobin     G7 Helmi-Leena
+OL,13, G8 Miragtion        G8 Loukon Leijona
+OL,14, G9 Donna Arioso     G9 Uskotoivo
+OL,15,G10 Birchwood Beast G10 Vikken Eemeli
+OL,16,G11 Whirlwind       G11 Kojolan Costi
+OL,17,G12 Princess Of PanaG12 Even Ekstaasi
+OL,18,                    G13 Teijan RomeF2120
+OL,19,                    G14 Uhmapeli
+OL,20,                    G15 Lipassi
+OL,21,                    G16 Tatuari
 OL,22,K
 OL,23,D]G        460 RAVIEN OTSIKOT
 PN,46904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08) 1.01G 4/5
-OL,3,F6.l{ht| T5-3       F7.l{ht| T5-4
-OL,4, L{mminveriset       Kylm{veriset
-OL,5, Ryhm{ajo 2140 m     Tasoitusajo 2140 m
-OL,6, G1 Chicamaru        G1 Hetken Onni
-OL,7, G2 Zeno Wapid       G2 Tuikun Tikku
-OL,8, G3 Grace Ann        G3 Kallion Keikari
-OL,9, G4 High Hoof        G4 Boscon Jupiter
-OL,10, G5 Legendary Boogie G5 Vieno Unelma
-OL,11, A6 Wichita Lineman  G6 Leidin HelmF2160
-OL,12, G7 Paolo            G7 Tr| Sirius*
-OL,13, G8 L.R. Blue Moon   G8 Veleija
-OL,14, G9 Amiraal Last Man G9 Kiikun Leevi
-OL,15,G10 Level One       G10 Nyanssi
-OL,16,G11 Yasuhiro Kemp   G11 Varjelus
-OL,17,G12 Like A Diamond  G12 Lyytine    F2180
-OL,18,                    G13 Ivarsfenomen*
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,D]G        460 RAVIEN OTSIKOT
-PN,46905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]MGL{ht|listat Jyv{skyl{(08) 1.01G 5/5
-OL,3,F8.l{ht| T5-5
-OL,4, L{mminveriset
-OL,5, Ryhm{ajo 2140 m
-OL,6, G1 Mudcake Comery
-OL,7, G2 Hot Lane
-OL,8, G3 BWT Highway Star
-OL,9, G4 Lex Lord
-OL,10, G5 Light Up
-OL,11, G6 Anna K. Garden
-OL,12, G7 Oregon Boko
-OL,13, G8 Olympe De Veluwe
-OL,14, G9 Nyras Yoder
-OL,15,G10 Victory S
-OL,16,K
-OL,17,K
+OL,1,D]MGL{ht|listat Sein{joki(10) 2.01G 4/4
+OL,3,F9.l{ht| T4-3       F10.l{ht| T4-4
+OL,4, Kylm{veriset        L{mminveriset
+OL,5, Tasoitusajo 2100 m  Ryhm{ajo 2100 m
+OL,6, G1 Wallander        G1 Empere's Battle
+OL,7, G2 Tuhkalan Toivo   G2 Miking
+OL,8, G3 Tuulitimantti    G3 Premi{r Tooma
+OL,9, G4 Markin T{hti     G4 Ray Of Sunshine
+OL,10, G5 K|min Tuli       G5 Juliet Ray
+OL,11, G6 Viljakas         G6 One Lady Boko
+OL,12, G7 Rahtun Ruletti   G7 Callela Alfa
+OL,13, G8 LoikkarillaF2120 G8 Macho Match
+OL,14, G9 Muiston Aaroni   G9 Ever Loving
+OL,15,G10 Kaapo           G10 Time for Me to F
+OL,16,G11 Kirassi         G11 Supreme Tarantel
+OL,17,                    G12 BWT Johnny B Goo
 OL,18,K
 OL,19,K
 OL,20,K

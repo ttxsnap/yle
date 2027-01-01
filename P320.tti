@@ -3,25 +3,27 @@ PN,32000
 SC,0000
 PS,8140
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B11.30 Kuin kaikki muut
-OL,3,G       12.00 Tasavallan presidentin uud
-OL,4,G       12.30 Uudenvuoden konsertti Wien
-OL,5,G       15.00 Suomisen Ollin tempaus (S)
-OL,6,G TV2  B11.48 Reinikainen (S)
-OL,7,G       12.15 Miss Paradise Beach (7)
-OL,8,G       12.40 Seitsem{s taivas
-OL,9,G       13.30 Vintage-valtakunta
-OL,10,G TeemaB10.07 Gamb{mark: Gamb{mark - mus
-OL,11,G Fem   12.00 Komisario Palmun erehdys (
-OL,12,G       13.45 Kaasua, komisario Palmu (7
-OL,13,G       15.20 T{hdet kertovat, komisario
-OL,14,G MTV3 B11.30 Kauniit ja rohkeat
-OL,15,G       12.00 Big Brother Suomi
-OL,16,G 4    B10.55 Miraculous World: New York
-OL,17,G       12.00 IS esitt{{: Sain sen video
-OL,18,G SUB  B11.30 Madonna ja Graham
-OL,19,G       12.25 Julkkisten tietotoimisto
-OL,20,G Jim  B11.55 Tulossa: Pient{ pintaremon
-OL,21,G       12.00 Savotta
-OL,22,G Ava  B11.35 Grand Designs Australia
-OL,23,G       12.30 Supernanny Suomi
+OL,2,G TV1  B17.50 Kuinka nainen sai housut
+OL,3,G       18.00 Yle Uutiset 18.00
+OL,4,G       18.10 Tanssikielto
+OL,5,G       19.10 Taiderikosten tutkijat (12
+OL,6,G TV2  B16.10 M{kihypyn maailmancup, mie
+OL,7,G       18.15 Iso kiltti j{tti (7)
+OL,8,G       20.10 Reinikainen (S)
+OL,9,G       20.40 Lohi - luonnon ihme
+OL,10,G TeemaB17.55 Yle Nyheter TV-nytt 17.55
+OL,11,G Fem   18.00 BUU-tornet (S)
+OL,12,G       18.15 Sata p{iv{{ kotona (7)
+OL,13,G       18.23 Aikamatka: Noitajahti (12)
+OL,14,G MTV3 B17.10 Stadi vs. Lande
+OL,15,G       18.05 Kauniit ja rohkeat
+OL,16,G 4    B16.40 Air (7)
+OL,17,G       18.45 Korisliiga 360
+OL,18,G SUB  B17.10 Suurmestari UK: Uuden vuod
+OL,19,G       18.00 Big Brother Suomi
+OL,20,G Jim  B16.35 Farmi Suomi
+OL,21,G       18.00 Sami Kieksi - Digihuijauks
+OL,22,G Ava  B17.20 Grand Designs Suomi
+OL,23,G       18.05 Bachelor Suomi
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

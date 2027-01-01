@@ -1,22 +1,23 @@
 DE,Yle TV1 HD
-PN,63100
-SC,0000
+PN,63101
+SC,0001
 PS,8140
-OL,1,D]GU20 MM-J[[KIEKKO      B]D31.12.  1/1
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO      B]D29.12.D 1/2
 OL,2,K
 OL,3,BLOHKO A, RED DEER
 OL,4,K
-OL,5, Suomi     - Slovakia B6-2 (3-0,2-2,1-0)
-OL,6,K
-OL,7, USA       - Ruotsi   B6-2 (1-2,4-0,1-0)
-OL,8,K
+OL,5,                      Bja
+OL,6, Suomi     - USA      B1-2 (1-1,0-0,0-0)
+OL,7,K
+OL,8, Ruotsi    - Saksa    B2-1 (1-0,1-1,0-0)
 OL,9,K
 OL,10,K
-OL,11,BLOHKO B, EDMONTON
+OL,11,K
 OL,12,K
-OL,13, Latvia    - Sveitsi  B3-7 (1-1,1-4,1-2)
+OL,13,K
 OL,14,K
-OL,15, Tshekki   - Kanada   B1-5 (1-3,0-1,0-1)
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K
@@ -25,6 +26,30 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,63102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GU20 MM-J[[KIEKKO      B]D31.12.D 2/2
+OL,2,K
+OL,3,BLOHKO A, RED DEER
+OL,4,K
+OL,5,                      Bja
+OL,6, Saksa     - Slovakia B2-3 (0-0,0-1,2-1)
+OL,7,K
+OL,8, Suomi     - Slovakia B6-2 (3-0,2-2,1-0)
+OL,9,K
+OL,10, USA       - Ruotsi   B6-2 (1-2,4-0,1-0)
+OL,11,BLOHKO B, EDMONTON
+OL,12,K
+OL,13, Kanada    - Latvia   B8-1 (1-0,4-1,3-0)
+OL,14,K
+OL,15, Sveitsi   - Tshekki  B1-4 (0-1,0-1,1-2)
+OL,16,K
+OL,17, Norja     - Kanada   B1-7 (0-2,1-3,0-2)
+OL,18,K
+OL,19, Norja     - Latvia   B2-3 (0-1,1-1,1-1)
+OL,20,K
+OL,21, Latvia    - Sveitsi  B3-7 (1-1,1-4,1-2)
+OL,22,K
+OL,23,K

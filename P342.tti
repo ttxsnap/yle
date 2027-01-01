@@ -6,25 +6,25 @@ CT,8,T
 OL,1,D]D                              GG 1/5
 OL,2,D]GYle Radio Suomi   Perjantai 1.1.
 OL,3,T#######################################
-OL,4, 10.03GUusivuosi Radio SuomessaC>348
-OL,5, 11.00GYle Uutiset
-OL,6, 11.02GUusivuosi Radio SuomessaC>348
-OL,7, 12.00GTasavallan presidentin
-OL,8,      Guudenvuodenpuhe
-OL,9, 12.15GUusivuosi Radio SuomessaC>348
-OL,10, 12.45GMeris{{
-OL,11, 12.55GUusivuosi Radio Suomessa
-OL,12, 13.00GYle Uutiset
-OL,13, 13.02GPaikka auringossa - Jyrki Hakanen
-OL,14,      C>348
-OL,15, 14.00GYle Uutiset
-OL,16, 14.02GUusivuosi Radio SuomessaC>348
-OL,17, 15.00GYle Uutiset
-OL,18, 15.02GUusivuosi Radio SuomessaC>348
-OL,19, 16.00GYle Uutiset ja s{{
-OL,20, 16.07GUrheiluradio
-OL,21, 16.09GRadio Suomen suuri
-OL,22,      GviihdekonserttiC>348
+OL,4, 16.09GRadio Suomen suuri
+OL,5,      GviihdekonserttiC>348
+OL,6, 17.00GYle Uutiset ja s{{
+OL,7, 17.05GUrheiluradio
+OL,8, 17.07GRadio Suomen suuri
+OL,9,      GviihdekonserttiC>348
+OL,10, 18.00GYle Uutiset
+OL,11, 18.02GPuhelinlangat laulaaC>348
+OL,12, 18.50GMeris{{
+OL,13, 18.55GPuhelinlangat laulaaC>348
+OL,14, 19.00GYle Uutiset ja s{{
+OL,15, 19.02GPuhelinlangat laulaaC>348
+OL,16, 20.00GYle Uutiset
+OL,17, 20.02GS{{
+OL,18, 20.03GPuhelinlangat laulaaC>348
+OL,19, 21.00GYle Uutiset
+OL,20, 21.02GUrheiluradio
+OL,21, 21.07GPuhelinlangat laulaa jatkotC>348
+OL,22, 21.50GMeris{{
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34202
 SC,0002
@@ -33,52 +33,52 @@ CT,8,T
 OL,1,D]D                              GG 2/5
 OL,2,D]GYle Radio Suomi   Perjantai 1.1.
 OL,3,T#######################################
-OL,4, 17.00GYle Uutiset ja s{{
-OL,5, 17.05GUrheiluradio
-OL,6, 17.07GRadio Suomen suuri
-OL,7,      GviihdekonserttiC>348
-OL,8, 18.00GYle Uutiset
-OL,9, 18.02GPuhelinlangat laulaaC>348
-OL,10, 18.50GMeris{{
-OL,11, 18.55GPuhelinlangat laulaaC>348
-OL,12, 19.00GYle Uutiset ja s{{
-OL,13, 19.02GPuhelinlangat laulaaC>348
-OL,14, 20.00GYle Uutiset
-OL,15, 20.02GS{{
-OL,16, 20.03GPuhelinlangat laulaaC>348
-OL,17, 21.00GYle Uutiset
-OL,18, 21.02GUrheiluradio
-OL,19, 21.07GPuhelinlangat laulaa jatkotC>348
-OL,20, 21.50GMeris{{
-OL,21, 21.55GRadio Suomen Ilta
-OL,22, 22.00GYle Uutiset ja s{{
+OL,4, 21.55GRadio Suomen Ilta
+OL,5, 22.00GYle Uutiset ja s{{
+OL,6, 22.03GUrheiluradio
+OL,7, 22.05GClub MillenniumC>348
+OL,8, 23.00GYle Uutiset
+OL,9, 23.02GClub MillenniumC>348
+OL,10,K
+OL,11,     B  Lauantai 2.1.B
+OL,12, 00.00GYle Uutiset
+OL,13, 00.02GY|radio - toiveiden y| - Laura
+OL,14,      GHaikala
+OL,15, 01.00GYle Uutiset ja s{{
+OL,16, 01.02GY|radio - toiveiden y| - Laura
+OL,17,      GHaikala
+OL,18, 02.00GYle Uutiset
+OL,19, 02.02GY|radio
+OL,20, 02.15GKansanradio: Vessapaperihuijaus!
+OL,21, 02.48GY|radio
+OL,22, 03.00GYle Uutiset
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34203
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]D                              GG 3/5
-OL,2,D]GYle Radio Suomi   Perjantai 1.1.
+OL,2,D]GYle Radio Suomi   Lauantai 2.1.
 OL,3,T#######################################
-OL,4, 22.03GUrheiluradio
-OL,5, 22.05GClub MillenniumC>348
-OL,6, 23.00GYle Uutiset
-OL,7, 23.02GClub MillenniumC>348
-OL,8,K
-OL,9,     B  Lauantai 2.1.B
-OL,10, 00.00GYle Uutiset
-OL,11, 00.02GY|radio - toiveiden y| - Laura
-OL,12,      GHaikala
-OL,13, 01.00GYle Uutiset ja s{{
-OL,14, 01.02GY|radio - toiveiden y| - Laura
-OL,15,      GHaikala
-OL,16, 02.00GYle Uutiset
-OL,17, 02.02GY|radio
-OL,18, 02.15GKansanradio: Vessapaperihuijaus!
-OL,19, 02.48GY|radio
-OL,20, 03.00GYle Uutiset
-OL,21, 03.02GPekka Laineen Ihmemaa
-OL,22, 04.00GYle Uutiset ja s{{
+OL,4, 03.02GPekka Laineen Ihmemaa
+OL,5, 04.00GYle Uutiset ja s{{
+OL,6, 04.02GRadio Suomen Varhaisaamu - Mia
+OL,7,      GSivula
+OL,8, 05.00GYle Uutiset ja s{{
+OL,9, 05.02GRadio Suomen Varhaisaamu - Mia
+OL,10,      GSivula
+OL,11, 05.50GMeris{{
+OL,12, 05.53GRadio Suomen Varhaisaamu - Mia
+OL,13,      GSivula
+OL,14, 06.00GYle Uutiset
+OL,15, 06.02GS{{
+OL,16, 06.03GValoon p{in
+OL,17, 07.00GYle Uutiset
+OL,18, 07.02GS{{
+OL,19, 07.03GOnnen s{vel
+OL,20, 07.50GMeris{{
+OL,21, 07.53GOnnen s{vel
+OL,22, 08.00GYle Uutiset ja s{{
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34204
 SC,0004
@@ -87,25 +87,25 @@ CT,8,T
 OL,1,D]D                              GG 4/5
 OL,2,D]GYle Radio Suomi   Lauantai 2.1.
 OL,3,T#######################################
-OL,4, 04.02GRadio Suomen Varhaisaamu - Mia
-OL,5,      GSivula
-OL,6, 05.00GYle Uutiset ja s{{
-OL,7, 05.02GRadio Suomen Varhaisaamu - Mia
-OL,8,      GSivula
-OL,9, 05.50GMeris{{
-OL,10, 05.53GRadio Suomen Varhaisaamu - Mia
-OL,11,      GSivula
-OL,12, 06.00GYle Uutiset
-OL,13, 06.02GS{{
-OL,14, 06.03GValoon p{in
-OL,15, 07.00GYle Uutiset
-OL,16, 07.02GS{{
-OL,17, 07.03GOnnen s{vel
-OL,18, 07.50GMeris{{
-OL,19, 07.53GOnnen s{vel
-OL,20, 08.00GYle Uutiset ja s{{
-OL,21, 08.05GOnnen s{vel
-OL,22, 09.00GYle Uutiset ja s{{
+OL,4, 08.05GOnnen s{vel
+OL,5, 09.00GYle Uutiset ja s{{
+OL,6, 09.03GUrheiluradio
+OL,7, 09.08GLauantaina - Reetta Arvila
+OL,8, 10.00GYle Uutiset
+OL,9, 10.03GLauantaina
+OL,10, 11.00GYle Uutiset
+OL,11, 11.02GLauantaina
+OL,12, 12.00GYle Uutiset ja s{{
+OL,13, 12.05GUrheiluradio
+OL,14, 12.07GRadio Suomen Viikonloppu - Aki
+OL,15,      GLaine
+OL,16, 12.45GMeris{{
+OL,17, 12.55GRadio Suomen Viikonloppu
+OL,18, 13.00GYle Uutiset
+OL,19, 13.02GLevylautakunta
+OL,20, 14.00GYle Uutiset
+OL,21, 14.02GRadio Suomen Viikonloppu
+OL,22, 15.00GYle Uutiset
 OL,23,G]  GGDLis{tietoja sivuilla 344-348
 PN,34205
 SC,0005
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]D                              GG 5/5
 OL,2,D]GYle Radio Suomi   Lauantai 2.1.
 OL,3,T#######################################
-OL,4, 09.03GUrheiluradio
-OL,5, 09.08GLauantaina - Reetta Arvila
-OL,6, 10.00GYle Uutiset
-OL,7, 10.03GLauantaina
-OL,8, 11.00GYle Uutiset
-OL,9, 11.02GLauantaina
-OL,10, 12.00GYle Uutiset ja s{{
-OL,11, 12.05GUrheiluradio
-OL,12, 12.07GRadio Suomen Viikonloppu - Aki
-OL,13,      GLaine
-OL,14, 12.45GMeris{{
-OL,15, 12.55GRadio Suomen Viikonloppu
-OL,16, 13.00GYle Uutiset
-OL,17, 13.02GLevylautakunta
-OL,18, 14.00GYle Uutiset
-OL,19, 14.02GRadio Suomen Viikonloppu
-OL,20, 15.00GYle Uutiset
-OL,21, 15.02GEntisten nuorten s{vellahja
+OL,4, 15.02GEntisten nuorten s{vellahja
+OL,5, 12.55GRadio Suomen Viikonloppu
+OL,6, 13.00GYle UutisetFA
+OL,7, 13.02GLevylautakuntaFA
+OL,8, 14.00GYle UutisetFA
+OL,9, 14.02GRadio Suomen Viikonloppu
+OL,10, 15.00GYle UutisetFA
+OL,11, 15.02GEntisten nuorten s{vellahjaFA
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,G]  GGDLis{tietoja sivuilla 344-348

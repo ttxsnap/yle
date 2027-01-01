@@ -3,73 +3,18 @@ PN,21001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 1/3
+OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 1/2
 OL,2,K
 OL,3,    BLes Rousses, Ranska
 OL,4,K
-OL,5,    BNaiset, sprintti (p) / Puoliv{lier{
+OL,5,    BNaiset, sprintti (p) / Finaali
 OL,6,K
-OL,7,  1. Federica Cassol      ITA 3.58,58BQ
-OL,8,  2.FJasmi Joensuu        FIN +  0,20BQ
-OL,9,  3. Natalia Terenteva    AIN +  0,33
-OL,10,  4. Anja Weber           SUI +  1,98
-OL,11,  5. Gina Del Rio         AND +  2,77
-OL,12,  6. Karoline Gr|tting    NOR +  3,19
-OL,13,K
-OL,14,    B / Puoliv{lier{
-OL,15,K
-OL,16,  1. Linn Svahn           SWE 3.54,35BQ
-OL,17,  2. Caterina Ganz        ITA +  0,13BQ
-OL,18,  3. Heidi Weng           NOR +  2,50
-OL,19,  4. Tiril Udnes Weng     NOR +  2,88
-OL,20,  5. Dariya Nepryaeva     AIN +  5,09
-OL,21,  6. Helene Ekrheim Hauge NOR +  5,63
-OL,22,K
-OL,23,K
-OL,26,@tDHPo|
-PN,21002
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/3
-OL,2,K
-OL,3,    B / Puoliv{lier{
-OL,4,K
-OL,5,  1. Milla Andreassen     NOR 3.57,78BQ
-OL,6,  2.FJohanna Matintalo    FIN +  2,18BQ
-OL,7,  3. Lisa Eriksson        SWE +  3,73
-OL,8,  4. Moa Ilar             SWE +  4,13
-OL,9,  5. Nadine Laurent       ITA +  5,15
-OL,10,  6. Julie Pierrel        FRA +  8,16
-OL,11,K
-OL,12,    B / Puoliv{lier{
-OL,13,K
-OL,14,  1. Iris Pinter          ITA 3.53,56BQ
-OL,15,  2. Frida Karlsson       SWE +  0,09BQ
-OL,16,  3. Victoria Carl        GER +  0,88BLL
-OL,17,  4. Nicole Monsorno      ITA +  5,64
-OL,18,  5. Emma Ribom           SWE +  7,41
-OL,19,  6. Daphne Patois        FRA +  7,67
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,21003
-SC,0003
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 3/3
-OL,2,K
-OL,3,    B / Puoliv{lier{
-OL,4,K
-OL,5,  1. Laura Gimmler        GER 3.52,41BQ
-OL,6,  2. Maja Dahlqvist       SWE +  0,25BQ
-OL,7,  3. Kristin Fosn{s       NOR +  0,44BLL
-OL,8,  4. Verena Veit          GER +  2,43
-OL,9,  5. M{rta Rosenberg      SWE +  3,72
-OL,10,  6. Magdalena Scherz     AUT + 20,18
-OL,11,K
-OL,12,K
+OL,7,  1. Maja Dahlqvist       SWE 4.13,34
+OL,8,  2. Linn Svahn           SWE +  0,15
+OL,9,  3. Kristin Fosn{s       NOR +  0,76
+OL,10,  4. Laura Gimmler        GER +  0,78
+OL,11,  5. Iris Pinter          ITA +  4,51
+OL,12,  6. Victoria Carl        GER +  7,19
 OL,13,K
 OL,14,K
 OL,15,K
@@ -78,6 +23,33 @@ OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K
+PN,21002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/2
+OL,2,K
+OL,3,    BLes Rousses, Ranska
+OL,4,K
+OL,5,    BNaiset, sprintti (p) / V{lier{
+OL,6,K
+OL,7,  1. Linn Svahn           SWE 4.06,59BQ
+OL,8,  2. Caterina Ganz        ITA +  0,38BQ
+OL,9,  2. Victoria Carl        GER +  0,38
+OL,10,  4. Federica Cassol      ITA +  0,42
+OL,11,  5.FJasmi Joensuu        FIN +  1,70
+OL,12,K
+OL,13,    B / V{lier{
+OL,14,K
+OL,15,  1. Laura Gimmler        GER 4.02,18BQ
+OL,16,  2. Iris Pinter          ITA +  0,12BQ
+OL,17,  3. Maja Dahlqvist       SWE +  0,42BLL
+OL,18,  4. Kristin Fosn{s       NOR +  0,50BLL
+OL,19,  5. Frida Karlsson       SWE +  3,37
+OL,20,  6.FJohanna Matintalo    FIN +  4,86
 OL,21,K
 OL,22,K
 OL,23,K

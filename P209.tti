@@ -1,34 +1,5 @@
 DE,Yle TV1 HD
 PN,20901
-SC,0000
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUP  1/1
-OL,2,K
-OL,3,    BTDS Les Rousses, Ranska
-OL,4,K
-OL,5,    BMiehet, sprintti (p) / Puoliv{lier{
-OL,6,K
-OL,7,  1. Johannes H. Kl{bo    NOR 3.29,64BQ
-OL,8,  2. Jules Chappaz        FRA +  0,49BQ
-OL,9,  3. Zak Ketterson        USA +  1,77
-OL,10,  4. Jan St|lben          GER +  3,01
-OL,11,  5. Jaume Pueyo          ESP +  3,93
-OL,12,  6. Kamil Bury           POL + 15,08
-OL,13,K
-OL,14,    B / Puoliv{lier{
-OL,15,K
-OL,16,  1. Valerio Grond        SUI 3.26,44BQ
-OL,17,  2. Harald \. Amundsen   NOR +  0,44BQ
-OL,18,  3. Martino Carollo      ITA +  0,89
-OL,19,  4. Emil Danielsson      SWE +  0,90
-OL,20,  5. Andreas Ree          NOR +  2,13
-OL,21,  6. Benjamin Moser       AUT +  5,54
-OL,22,K
-OL,23,K
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20902
 SC,0001
 PS,8140
 CT,8,T
@@ -36,41 +7,14 @@ OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 1/2
 OL,2,K
 OL,3,    BTDS Les Rousses, Ranska
 OL,4,K
-OL,5,    BMiehet, sprintti (p) / Puoliv{lier{
+OL,5,    BMiehet, sprintti (p) / Finaali
 OL,6,K
-OL,7,  1. Johannes H. Kl{bo    NOR 3.29,64BQ
-OL,8,  2. Jules Chappaz        FRA +  0,49BQ
-OL,9,  3. Zak Ketterson        USA +  1,77
-OL,10,  4. Jan St|lben          GER +  3,01
-OL,11,  5. Jaume Pueyo          ESP +  3,93
-OL,12,  6. Kamil Bury           POL + 15,08
-OL,13,K
-OL,14,    B / Puoliv{lier{
-OL,15,K
-OL,16,  1. Valerio Grond        SUI 3.26,44BQ
-OL,17,  2. Harald \. Amundsen   NOR +  0,44BQ
-OL,18,  3. Martino Carollo      ITA +  0,89
-OL,19,  4. Emil Danielsson      SWE +  0,90
-OL,20,  5. Andreas Ree          NOR +  2,13
-OL,21,  6. Benjamin Moser       AUT +  5,54
-OL,22,K
-OL,23,K
-PN,20903
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/2
-OL,2,K
-OL,3,    B / Puoliv{lier{
-OL,4,K
-OL,5,  1. Davide Graz          ITA
-OL,6,  1. Mattis Stenshagen    NOR 3.24,99
-OL,7,  3. Anton Grahn          SWE +  0,13
-OL,8,  4. Vladislav Osipov     AIN +  0,32
-OL,9,  5. James Schoonmaker    USA +  1,02
-OL,10,  6. Lars Agnar Hjelmeset NOR +  3,64
-OL,11,K
-OL,12,K
+OL,7,  1. Johannes H. Kl{bo    NOR 3.39,48
+OL,8,  2. Erik Valnes          NOR +  1,83
+OL,9,  3. Jules Chappaz        FRA +  2,44
+OL,10,  4. Lars Heggen          NOR +  4,31
+OL,11,  5. Elia Barp            ITA +  4,36
+OL,12,  6. Ben Ogden            USA + 12,23
 OL,13,K
 OL,14,K
 OL,15,K
@@ -80,5 +24,32 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
+OL,22,K
+OL,23,K
+PN,20902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]D  HIIHTO         D]GMAAILMANCUPG 2/2
+OL,2,K
+OL,3,    BTDS Les Rousses, Ranska
+OL,4,K
+OL,5,    BMiehet, sprintti (p) / V{lier{
+OL,6,K
+OL,7,  1. Johannes H. Kl{bo    NOR 3.30,97BQ
+OL,8,  2. Jules Chappaz        FRA +  0,40BQ
+OL,9,  3. Anton Grahn          SWE +  1,02
+OL,10,  4. Mattis Stenshagen    NOR +  1,74
+OL,11,  5. Valerio Grond        SUI +  5,67
+OL,12,  6. Harald \. Amundsen   NOR +  6,99
+OL,13,K
+OL,14,    B / V{lier{
+OL,15,K
+OL,16,  1. Ben Ogden            USA 3.28,99BQ
+OL,17,  2. Erik Valnes          NOR +  0,10BQ
+OL,18,  3. Lars Heggen          NOR +  0,13BLL
+OL,19,  4. Elia Barp            ITA +  2,19BLL
+OL,20,  5. Davide Graz          ITA +  3,22
+OL,21,  6. Simone Mocellini     ITA + 20,67
 OL,22,K
 OL,23,K

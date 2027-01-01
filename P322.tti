@@ -43,14 +43,14 @@ OL,10, 13.10GIslannin pojat Isossa-
 OL,11,      GBritanniassa
 OL,12, 13.35GPaluumuuttajatET
 OL,13, 14.05GOmavaraiset: Kirveelle t|it{ETBA
-OL,14, 14.25GSyk{hdytt{vin urheiluhetkiETFA
+OL,14, 14.25GSyk{hdytt{vin urheiluhetkiETBA
 OL,15, 14.30GTanskalainen maajussiBA
 OL,16, 15.00GAntiikkimakasiini
 OL,17, 15.30GAntiikkikaksintaistelu
 OL,18, 16.00GUnelmakoti
 OL,19, 17.00GPikku KakkonenETFA
 OL,20, 18.00GStanley Tucci ItaliassaBA
-OL,21, 18.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,21, 18.39GSyk{hdytt{vin urheiluhetkiETBA
 OL,22, 18.45GReinikainenG(S)ETBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32203
@@ -105,7 +105,7 @@ OL,18, 08.45GBelfort & LupinG(S)ETBA
 OL,19, 09.08GKarhunmets{st{j{tG(S)ET
 OL,20, 09.33GLinnunpel{ttien h{{tG(7)ET
 OL,21, 10.00GStanley Tucci ItaliassaBA
-OL,22, 10.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,22, 10.39GSyk{hdytt{vin urheiluhetkiETBA
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,32205
 SC,0005
@@ -208,7 +208,7 @@ OL,13, 18.45GReinikainenG(S)ETBA
 OL,14, 19.15GReinikainenG(S)ETBA
 OL,15, 19.50GKansallismaisemat: TapiolaETBA
 OL,16, 20.00GRipariG(S)ETFA
-OL,17, 20.23GSyk{hdytt{vin urheiluhetkiETFA
+OL,17, 20.23GSyk{hdytt{vin urheiluhetkiETBA
 OL,18, 20.30GEr{tulillaETFA
 OL,19, 21.00GKylm{ kausiG(12)ETBA
 OL,20, 21.51GKolariG(16)ETBA
@@ -283,7 +283,7 @@ OL,7, 16.35GLapin luontoG(S)ETBA
 OL,8, 17.00GPikku KakkonenETFA
 OL,9, 18.00GStanley Tucci ItaliassaBA
 OL,10, 18.45GKyll{ is{ osaaG(S)ETBA
-OL,11, 19.14GSyk{hdytt{vin urheiluhetkiETFA
+OL,11, 19.14GSyk{hdytt{vin urheiluhetkiETBA
 OL,12, 19.20GEr{tulillaETFA
 OL,13, 19.50GKansallismaisemat: Pohjan ruukit
 OL,14,      ETBA
@@ -338,7 +338,7 @@ OL,8, 08.50GJumppahetkiETBA
 OL,9, 09.00GKirjollaETBA
 OL,10, 09.28GKirjollaETBA
 OL,11, 10.00GStanley Tucci ItaliassaBA
-OL,12, 10.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,12, 10.39GSyk{hdytt{vin urheiluhetkiETBA
 OL,13, 10.45GKyll{ is{ osaaG(S)ETBA
 OL,14, 11.15GPlaceholderG(S)ETBA
 OL,15, 11.35GAinoa huoneessaG(S)ETBA
@@ -363,7 +363,7 @@ OL,6,      Gnaisten pikamatkaFA
 OL,7, 16.35GLapin luontoG(S)ETBA
 OL,8, 17.00GPikku KakkonenETFA
 OL,9, 18.00GStanley Tucci ItaliassaBA
-OL,10, 18.39GSyk{hdytt{vin urheiluhetkiETFA
+OL,10, 18.39GSyk{hdytt{vin urheiluhetkiETBA
 OL,11, 18.45GKyll{ is{ osaaG(S)ETBA
 OL,12, 19.14GPikku Kakkosen syntt{rilaulu:
 OL,13,      GMeill{ juhlat onETBA

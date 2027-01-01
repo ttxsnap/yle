@@ -3,7 +3,61 @@ PN,50201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TORSTAI    G 1/5
+OL,1,D]GEtel{-Savo          PERJANTAI  G 1/5
+OL,2,K
+OL,3,BEtel{-Savon pelastuslaitoksen uusivuosi
+OL,4,Bsujui rauhallisesti, mutta poliisilla
+OL,5,Boli y|n aikana sata teht{v{{
+OL,6,GPoliisia ty|llistiv{t vuodenvaihteessa
+OL,7,GEtel{-Savossa muun muassa ilotulitteet
+OL,8,Gja kotih{lytykset.
+OL,9,FUutiset eri puolilta Suomea ovat
+OL,10,Fkertoneet holtittomasta ilotulitteiden
+OL,11,Fk{yt|st{ vuodenvaihteessa.
+OL,12,GEtel{-Savossa poliisilla oli
+OL,13,Guudenvuodeny|n{ sata teht{v{{, ja
+OL,14,Gniist{ viidennes liittyi ilotulitteiden
+OL,15,Gv{{rink{yt|ksiin.
+OL,16,FIt{-Suomen poliisin mukaan raketteja
+OL,17,Fammuttiin esimerkiksi ihmisi{ ja
+OL,18,Fomaisuutta kohti, mik{ aiheutti
+OL,19,Fvaaratilanteita. Useissa tapauksissa
+OL,20,Filotulitteita k{sitteliv{t alaik{iset.
+OL,21,K
+OL,22,K
+OL,23,K
+PN,50202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          PERJANTAI  G 2/5
+OL,2,K
+OL,3,BMikkeliss{ asukkaat ja m|kkeilij{t
+OL,4,Bvoivat pian tuoda j{tteit{ maksutta
+OL,5,Blajitteluasemille
+OL,6,GMets{sairila toivoo, ett{
+OL,7,Gpienj{tekuormien maksuttomuus v{hent{{
+OL,8,Gmetsiin j{tettyj{ j{tteit{ ja
+OL,9,Galueker{yspisteille tuotuja v{{ri{
+OL,10,Gj{telajeja.
+OL,11,FMikkelin Mets{sairilan lajittelu- ja
+OL,12,Fkierr{tyskeskuksen j{tteiden
+OL,13,Fvastaanotto uudistuu vuoden alussa.
+OL,14,GYksityishenkil|iden pienkuormat otetaan
+OL,15,Gjatkossa vastaan maksutta j{telajista
+OL,16,Griippumatta lajitteluasemilla
+OL,17,GMets{sairilassa Kiepiss{ sek{
+OL,18,GHaukivuorella ja Ristiinassa.
+OL,19,FMaksuttomuus koskee vain Mikkeliss{
+OL,20,Fsijaitsevien vakituisten ja vapaa-ajan
+OL,21,Fasuntojen j{tteit{, jotka tuodaan
+OL,22,Fper{k{rryll{ tai pakettiautolla
+OL,23,K
+PN,50203
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Savo          TORSTAI    G 3/5
 OL,2,K
 OL,3,BPoliisi sakottaa ennenaikaisesta
 OL,4,Bilotulitteiden paukuttelusta
@@ -27,11 +81,11 @@ OL,21,Gilmoitetaan, Salo kertoo.
 OL,22,K
 OL,23,K
 OL,26,@|d@AOh
-PN,50202
-SC,0002
+PN,50204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          TORSTAI    G 2/5
+OL,1,D]GEtel{-Savo          TORSTAI    G 4/5
 OL,2,K
 OL,3,BJoululoman kurakeli t{ytt{{ Etel{-Savon
 OL,4,Buimahalleja - lapsiperheit{ ja
@@ -55,11 +109,11 @@ OL,21,Gherpaantumaan.
 OL,22,K
 OL,23,K
 OL,26,@ldFMOh|d@AOh
-PN,50203
-SC,0003
+PN,50205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 3/5
+OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKes{ll{ Saimaa k{rsi kuivuudesta - nyt
 OL,4,Bvesi uhkaa l{ikky{ yli
@@ -83,58 +137,3 @@ OL,21,Gmenossa normaalivy|hykkeen alarajalta
 OL,22,Gsen yl{rajalle.
 OL,23,K
 OL,26,@kDQbOh
-PN,50204
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 4/5
-OL,2,K
-OL,3,BInfluenssaa ja koronaa sairastavat
-OL,4,Bpotilaat ruuhkauttavat sairaanhoitoa
-OL,5,BEtel{-Savossa
-OL,6,GKoronaan sairastuneiden oireet eiv{t
-OL,7,Gole en{{ erityisen vakavia. My|s
-OL,8,GEloisan henkil|kuntaa on sairastunut
-OL,9,Gkausi-influenssaan.
-OL,10,FInfluenssan ja koronan sairastavuus on
-OL,11,Fhuipussaan Etel{-Savossa.
-OL,12,GYlil{{k{ri Hans G{rdstr|m Etel{-Savon
-OL,13,Ghyvinvointialue Eloisasta kertoo, ett{
-OL,14,Gviime p{ivin{ influenssaan ja koronaan
-OL,15,Gsairastuneiden potilaiden m{{r{ on
-OL,16,Gollut huomattavassa kasvussa.
-OL,17,F- Potilaita on paljon p{ivystyksess{,
-OL,18,Fja kuormitus n{kyy my|s sairaalan
-OL,19,Fosastoilla. Osa potilaista saa
-OL,20,Fkeuhkokuumeen influenssan rinnalle,
-OL,21,FG{rdstr|m sanoo.
-OL,22,K
-OL,23,K
-OL,26,@yd@AOh
-PN,50205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Savo          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTy|ryhm{ selvitt{{ ensi vuonna Saimaan
-OL,4,Bpelastus- ja |ljyntorjuntavalmiutta
-OL,5,GTaustalla on Saimaan liikenteen muutos.
-OL,6,FPohjois-Savon hyvinvointialue on
-OL,7,Fperustanut Saimaan pelastus- ja
-OL,8,F|ljyntorjuntavalmiutta selvitt{v{n
-OL,9,Fty|ryhm{n, joka aloittaa toimintansa
-OL,10,Fvuoden 2027 alussa.
-OL,11,GTy|ryhm{ laatii suunnitelman siit{,
-OL,12,Gmiten pelastus- ja |ljyntorjuntavalmius
-OL,13,Gpidet{{n Saimaalla yll{.
-OL,14,FTaustalla on Saimaan liikenteen muutos.
-OL,15,FPuunkuljetus j{rvell{ kasvaa, ja sodan
-OL,16,Fp{{tytty{ Saimaalle voi palata vanhoja
-OL,17,FSaimax-kokoluokan aluksia.
-OL,18,GNiiden tekniseen kuntoon liittyy
-OL,19,Gaiempaa enemm{n riskej{, sill{ alukset
-OL,20,Gik{{ntyv{t.
-OL,21,K
-OL,22,K
-OL,23,K

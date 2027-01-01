@@ -3,52 +3,52 @@ PN,40301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 1/6
+OL,1,FSH ` IG                          G 1/5
 OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
 OL,6,GVaroitukset merialueilla
 OL,7,K
 OL,8,FKovan tuulen varoitus:GSuomenlahden
 OL,9,Gl{nsiosa ja Pohjois-It{meren it{osa:
-OL,10,GEtel{n ja lounaan v{list{ tuulta y|ll{
-OL,11,C15 m/s.
+OL,10,GEtel{n ja lounaan v{list{ tuulta
+OL,11,Gillalla ja y|ll{C14 m/s.
 OL,12,K
 OL,13,GS{{ennuste seuraavalle 24 tunnille
 OL,14,K
 OL,15,GLaaja matalapaineen alue Skandinavian
-OL,16,Gl{nsipuolella, jonka osakeskus
-OL,17,GPohjanmerell{ pysyy l{hes paikoillaan.
-OL,18,GToinen, Pohjanlahdella oleva v{h{inen
-OL,19,Gosakeskus, liikkuu hitaasti pohjoiseen.
-OL,20,K
-OL,21,FSuomenlahden it{osa:GEtel{tuulta 8-13
-OL,22,Gm/s. Aluksi paikoin vesisadetta, muuten
-OL,23,Ghyv{ n{kyvyys.
+OL,16,Gl{nsipuolella liikkuu kohti It{merta.
+OL,17,GToinen, Pohjanlahdella oleva v{h{inen
+OL,18,Gosakeskus, liikkuu hitaasti pohjoiseen.
+OL,19,K
+OL,20,FSuomenlahden it{osa:GHeikkenev{{
+OL,21,Getel{tuulta, aluksi 8-12 m/s, huomenna
+OL,22,Giltap{iv{ll{ 5-9 m/s. Aluksi paikoin
+OL,23,Gvesisadetta, muuten hyv{ n{kyvyys.
 PN,40302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 2/6
+OL,1,FSH ` IG                          G 2/5
 OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSuomenlahden l{nsiosa:GEtel{tuulta 6-10
-OL,7,Gm/s. Illasta alkaen v{hitellen
-OL,8,Gvoimistuvaa tuulta, aamuy|ll{C10-15
-OL,9,Cm/s.GPaikoin tihkusadetta, joka muuttuu
-OL,10,Gvesisateeksi, muuten hyv{ n{kyvyys.
-OL,11,K
-OL,12,FPohjois-It{meren it{osa:GV{hitellen
-OL,13,Gvoimistuvaa etel{n ja lounaan v{list{
-OL,14,Gtuulta, aluksi 4-6 m/s, aamuy|ll{C11-16
-OL,15,Cm/s.GAamuy|ll{ heikkenev{{ tuulta 8-13
-OL,16,Gm/s. Paikoin vesisadetta, mahdollisesti
-OL,17,Gukkosta, enimm{kseen hyv{ n{kyvyys.
-OL,18,K
-OL,19,K
+OL,6,FSuomenlahden l{nsiosa:GVoimistuvaa
+OL,7,Getel{tuulta, aluksi 5-8 m/s, iltay|ll{
+OL,8,G8-13 m/s, ylimmill{{nC15 m/s.GAamuy|st{
+OL,9,Galkaen v{hitellen heikkenev{{ tuulta,
+OL,10,Giltap{iv{ll{ 6-9 m/s. Aluksi paikoin
+OL,11,Gvesisadetta, muuten hyv{ n{kyvyys.
+OL,12,K
+OL,13,FPohjois-It{meren it{osa:GVoimistuvaa
+OL,14,Getel{tuulta, aluksi 8-11 m/s, y|ll{ 8-
+OL,15,G13 m/s, ylimmill{{nC15 m/s.GAamuy|st{
+OL,16,Galkaen v{hitellen heikkenev{{ tuulta,
+OL,17,Gaamulla 7-12 m/s. Paikoin vesikuuroja,
+OL,18,Gmahdollisesti ukkosta, muuten hyv{
+OL,19,Gn{kyvyys.
 OL,20,K
 OL,21,K
 OL,22,K
@@ -57,107 +57,80 @@ PN,40303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 3/6
+OL,1,FSH ` IG                          G 3/5
 OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FPohjois-It{meren l{nsiosa:GNopeasti
-OL,7,Gvoimistuvaa kaakonpuoleista tuulta,
-OL,8,Galuksi 2-5 m/s, aamup{iv{ll{ etel{n ja
-OL,9,Glounaan v{lille k{{ntyv{{ tuultaC10-14
-OL,10,Cm/s.GIltap{iv{st{ alkaen v{hitellen
-OL,11,Gheikkenev{{ tuulta, illalla 7-12 m/s.
-OL,12,GAluksi paikoin vesisadetta.
-OL,13,GIltap{iv{st{ alkaen paikoin
-OL,14,Gvesikuuroja, mahdollisesti ukkosta,
-OL,15,Gmuuten hyv{ n{kyvyys.
-OL,16,K
-OL,17,FAhvenanmeri:GVoimistuvaa id{n ja kaakon
-OL,18,Gv{list{ tuulta, aluksi 1-3 m/s,
-OL,19,Giltap{iv{st{ alkaen etel{n ja lounaan
-OL,20,Gv{lille k{{ntyv{{ tuulta 8-13 m/s.
-OL,21,GIllalla heikkenev{{ tuulta, aamuy|ll{
-OL,22,G4-8 m/s. Aamusta alkaen paikoin
-OL,23,Gvesisadetta, enimm{kseen hyv{ n{kyvyys.
+OL,6,FPohjois-It{meren l{nsiosa:GHeikkenev{{
+OL,7,Getel{n ja lounaan v{list{ tuulta,
+OL,8,Galuksi 8-12 m/s, illasta alkaen 5-9
+OL,9,Gm/s. Iltap{iv{ll{ id{n puolelle
+OL,10,Gk{{ntyv{{ tuulta. Paikoin vesikuuroja,
+OL,11,Gmuuten hyv{ n{kyvyys.
+OL,12,K
+OL,13,FAhvenanmeri:GV{hitellen heikkenev{{
+OL,14,Getel{n ja lounaan v{list{ tuulta,
+OL,15,GaluksiC9-14 m/s,Ghuomenna iltap{iv{ll{
+OL,16,Gsuunnaltaan vaihtelevaa tuulta 1-5 m/s.
+OL,17,GLauantaina iltap{iv{ll{ paikoin sumua.
+OL,18,K
+OL,19,FSaaristomeri:GEtel{tuulta 6-11 m/s.
+OL,20,GIllasta alkaen heikkenev{{ tuulta,
+OL,21,Gaamulla 5-9 m/s. Iltap{iv{st{ alkaen
+OL,22,Gpaikoin vesikuuroja, mahdollisesti
+OL,23,Gukkosta, muuten hyv{ n{kyvyys.
 PN,40304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 4/6
+OL,1,FSH ` IG                          G 4/5
 OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSaaristomeri:GV{hitellen voimistuvaa
-OL,7,Gkaakonpuoleista tuulta, aluksi 1-4 m/s,
-OL,8,Giltap{iv{st{ alkaen etel{n ja lounaan
-OL,9,Gv{lille k{{ntyv{{ tuulta, aamuy|ll{ 6-
-OL,10,G11 m/s, ylimmill{{nC14 m/s.GAamuy|ll{
-OL,11,Gheikkenev{{ tuulta 5-9 m/s. Paikoin
-OL,12,Gvesisadetta, mahdollisesti ukkosta,
-OL,13,Gmuuten hyv{ n{kyvyys.
-OL,14,K
-OL,15,FSelk{meren etel{osa:GEtel{n ja kaakon
-OL,16,Gv{list{ tuulta 2-5 m/s, joka alkaa
-OL,17,Gvoimistua, iltap{iv{ll{ 8-13 m/s.
-OL,18,GIllasta alkaen v{hitellen heikkenev{{
-OL,19,Gtuulta, aamuy|ll{ 5-10 m/s. Paikoin
-OL,20,Gvesisadetta, muuten hyv{ n{kyvyys.
-OL,21,K
-OL,22,K
+OL,6,FSelk{meren etel{osa:GV{hitellen
+OL,7,Gheikkenev{{ etel{tuulta, aluksiC9-14
+OL,8,Cm/s,Gaamuy|st{ alkaen 5-10 m/s. Paikoin
+OL,9,Gvesikuuroja, muuten hyv{ n{kyvyys.
+OL,10,K
+OL,11,FSelk{meren pohjoisosa:GVoimistuvaa id{n
+OL,12,Gja kaakon v{list{ tuulta, aluksi 4-7
+OL,13,Gm/s, iltay|st{ alkaen etel{{n k{{ntyv{{
+OL,14,Gtuulta 7-12 m/s. Paikoin vesisadetta,
+OL,15,Gmuuten hyv{ n{kyvyys.
+OL,16,K
+OL,17,FMerenkurkku:GId{n ja kaakon v{list{
+OL,18,Gtuulta 3-7 m/s. Iltay|st{ alkaen
+OL,19,Gv{hitellen voimistuvaa tuulta,
+OL,20,Gaamuy|st{ alkaen etel{n ja kaakon
+OL,21,Gv{lille k{{ntyv{{ tuulta, iltap{iv{ll{
+OL,22,G5-9 m/s. Paikoin vesi- tai lumisadetta.
 OL,23,K
 PN,40305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,FSH ` IG                          G 5/6
+OL,1,FSH ` IG                          G 5/5
 OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
+OL,3,D] W5 G Meris{{ennuste klo 15.00
 OL,4,Q  "##
 OL,5,K
-OL,6,FSelk{meren pohjoisosa:GIt{tuulta 4-8
-OL,7,Gm/s. Iltap{iv{ll{ voimistuvaa tuulta,
-OL,8,Gillasta alkaen etel{n ja kaakon v{lille
-OL,9,Gk{{ntyv{{ tuulta 6-11 m/s. Paikoin
-OL,10,Gvesi- tai r{nt{sadetta, muuten hyv{
-OL,11,Gn{kyvyys.
+OL,6,FPer{meren etel{osa:GId{n ja kaakon
+OL,7,Gv{list{ tuulta 2-6 m/s. Iltay|st{
+OL,8,Galkaen voimistuvaa etel{n puolelle
+OL,9,Gk{{ntyv{{ tuulta, iltap{iv{ll{ 6-9 m/s.
+OL,10,GIltap{iv{st{ alkaen paikoin r{nt{- tai
+OL,11,Gvesisadetta, muuten hyv{ n{kyvyys.
 OL,12,K
-OL,13,FMerenkurkku:GId{n ja koillisen v{list{
-OL,14,Gtuulta 4-8 m/s. Iltay|st{ alkaen kaakon
-OL,15,Gpuolelle k{{ntyv{{ tuulta. Paikoin
-OL,16,Glumi- tai vesisadetta.
-OL,17,K
-OL,18,FPer{meren etel{osa:GV{hitellen
-OL,19,Gheikkenev{{ it{tuulta, aluksi 7-9 m/s,
-OL,20,Giltap{iv{ll{ 2-6 m/s. Illasta alkaen
-OL,21,Gvoimistuvaa tuulta, aamuy|ll{ etel{n
-OL,22,Gpuolelle k{{ntyv{{ tuulta 4-8 m/s.
-OL,23,GPaikoin lumi- tai vesisadetta.
-PN,40306
-SC,0006
-PS,8140
-CT,8,T
-OL,1,FSH ` IG                          G 6/6
-OL,2,F] Q~4 D Ilmatieteen laitos 1.1.
-OL,3,D] W5 G Meris{{ennuste klo 7.00
-OL,4,Q  "##
-OL,5,K
-OL,6,FPer{meren pohjoisosa:GV{hitellen
-OL,7,Gheikkenev{{ it{tuulta, aluksi 8-11 m/s,
-OL,8,Gillasta alkaen 5-9 m/s. Aamuy|ll{
-OL,9,Getel{n puolelle k{{ntyv{{ tuulta.
-OL,10,GPaikoin lumi- tai r{nt{sadetta. Huono
-OL,11,Gn{kyvyys.
-OL,12,K
-OL,13,FSaimaa:GEtel{n ja kaakon v{list{ tuulta
-OL,14,G4-8 m/s. Aluksi paikoin vesi- tai
-OL,15,Gr{nt{sadetta. Huono n{kyvyys.
-OL,16,K
-OL,17,K
+OL,13,FPer{meren pohjoisosa:GId{npuoleista
+OL,14,Gtuulta 4-8 m/s. Aamuy|st{ alkaen
+OL,15,Gvoimistuvaa etel{n puolelle k{{ntyv{{
+OL,16,Gtuulta, aamup{iv{ll{ 6-9 m/s. Paikoin
+OL,17,Gheikkoa lumi- tai vesisadetta.
 OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,19,FSaimaa:GEtel{n ja kaakon v{list{ tuulta
+OL,20,G3-7 m/s. Aluksi paikoin vesi- tai
+OL,21,Gr{nt{sadetta, muuten hyv{ n{kyvyys.
 OL,22,K
 OL,23,K

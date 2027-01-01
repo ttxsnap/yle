@@ -1,8 +1,9 @@
 DE,Yle TV1 HD
-PN,20800
-SC,0000
+PN,20801
+SC,0001
 PS,8140
-OL,1,D]     GHIIHTO * TOUR DE SKI
+CT,8,T
+OL,1,D]     GHIIHTO * TOUR DE SKI      G 1/3
 OL,2,K
 OL,3,G      BLes Rousses, Ranska
 OL,4,K
@@ -25,6 +26,57 @@ OL,20,K
 OL,21,GB9.1. GM Sprintti (v)  N Sprintti (v)
 OL,22,K
 OL,23,B10.1. GM 10 km (v)     N 10 km (v)
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]     GHIIHTO * TOUR DE SKI      G 2/3
+OL,2,K
+OL,3,K
+OL,4,G   B KOKONAISKILPAILU 1/8, MIEHET
+OL,5,K
+OL,6,G G1. Johannes H. Kl{bo   NOR F   2.17
+OL,7,G G2. Erik Valnes         NORF  + 0.08
+OL,8,G G3. Jules Chappaz       FRAF  + 0.16
+OL,9,G G4. Elia Barp           ITA F + 0.17
+OL,10,G G5. Lars Heggen         NOR F + 0.18
+OL,11,G G6. Ben Ogden           USA F + 0.21
+OL,12,G G7. Mattis Stenshagen   NOR F + 0.33
+OL,13,G G8. Anton Grahn         SWEF  + 0.34
+OL,14,G G9. Davide Graz         ITA F + 0.34
+OL,15,G 10. Valerio Grond       SUIF  + 0.38
+OL,16,K
+OL,17,G 13.FVille Ahonen        FIN   + 0.55
+OL,18,G 35.FEmil Liekari        FIN   + 1.08
+OL,19,G 40.FNiko Anttola        FIN   + 1.09
+OL,20,G 75.FAlexander St}hlberg FIN   + 1.15
+OL,21,G 87.FPetteri Koivisto    FIN   + 1.17
+OL,22,G101.FRemi Lindholm       FIN   + 1.24
+OL,23,K
+PN,20803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]     GHIIHTO * TOUR DE SKI      G 3/3
+OL,2,K
+OL,3,K
+OL,4,G   B KOKONAISKILPAILU 1/8, NAISET
+OL,5,K
+OL,6,G  1. Maja Dahlqvist        SWEF  2.52
+OL,7,G  2. Linn Svahn            SWEF+ 0.01
+OL,8,G  3. Kristin A. Fosn{s     NORF+ 0.10
+OL,9,G  4. Laura Gimmler         GERF+ 0.10
+OL,10,G  5. Iris de Martin Pinter ITAF+ 0.12
+OL,11,G  6. Victoria Carl         GERF+ 0.17
+OL,12,G  7. Federica Cassol       ITAF+ 0.21
+OL,13,G  8. Caterina Ganz         ITAF+ 0.22
+OL,14,G  9. Frida Karlsson        SWEF+ 0.26
+OL,15,G 10.FJohanna Matintalo     FIN + 0.31
+OL,16,G 11.FJasmi Joensuu         FIN + 0.33
+OL,17,K
+OL,18,G 39.FHilla Niemel{         FIN + 1.06
+OL,19,G 64.FVilma Nissinen        FIN + 1.13
+OL,20,G 81.FVilma Ryytty          FIN + 1.22
+OL,21,K
+OL,22,K
+OL,23,K

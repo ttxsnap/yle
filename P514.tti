@@ -3,7 +3,35 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 1/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 1/5
+OL,2,K
+OL,3,BPoliisilla oli kiireinen vuodenvaihde
+OL,4,BPohjois-Savossa - y|n aikana 177
+OL,5,Bteht{v{{
+OL,6,GIlotulitteiden holtiton k{ytt| aiheutti
+OL,7,Gvaaratilanteita my|s Pohjois-Savossa.
+OL,8,GErityisesti alaik{iset ammuskelivat
+OL,9,Graketteja vastuuttomasti.
+OL,10,FIt{-Suomen poliisi kertoo, ett{ sill{
+OL,11,Foli Pohjois-Savossa 177 teht{v{{
+OL,12,Fuudenvuodeny|n{.
+OL,13,GIlotulitteista aiheutuvien
+OL,14,Gvaaratilanteiden lis{ksi It{-Suomen
+OL,15,Gpoliisia ty|llistiv{t kotih{lytykset ja
+OL,16,Gerilaiset pahoinpitelyt sek{
+OL,17,Grattijuopumukset. Alueella oli my|s
+OL,18,Gkolme seksuaalirikosep{ily{.
+OL,19,FPutkaan joutui y|n aikana p{ihtymyksen
+OL,20,Ftai h{iri|k{ytt{ytymisen takia
+OL,21,Fkaksitoista ihmist{. Lis{ksi poliisi
+OL,22,Fotti rikosperusteisesti kiinni yhdeks{n
+OL,23,Fihmist{.
+OL,26,@ldHQOh
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        TORSTAI    G 2/5
 OL,2,K
 OL,3,BAlkoholilaki muuttuu, ja varkautelaisen
 OL,4,Bkyl{n hybridi-Sale saa olla j{lleen
@@ -26,11 +54,11 @@ OL,20,Ftoimia itsepalveluna, jos samassa
 OL,21,Ftilassa voi ostaa alkoholia
 OL,22,Fhenkil|kunnan palveluaikana.
 OL,23,K
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 2/5
+OL,1,D]GPohjois-Savo        TORSTAI    G 3/5
 OL,2,K
 OL,3,BAlkoholivarkaat murtautuivat
 OL,4,Bkuopiolaiseen l{hi|ravintolaan kahdesti
@@ -54,11 +82,11 @@ OL,21,Fp{{siv{t pakoon. Valvontakamerat
 OL,22,Ftallensivat kuvat murtautujista.
 OL,23,K
 OL,26,@md@AOhwd@AOh
-PN,51403
-SC,0003
+PN,51404
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 3/5
+OL,1,D]GPohjois-Savo        TORSTAI    G 4/5
 OL,2,K
 OL,3,BPoliisi tutkii Iisalmessa tapahtunutta
 OL,4,Btapon yrityst{ - ep{illyll{
@@ -82,11 +110,11 @@ OL,21,Gvaiheessa.
 OL,22,FMies on aikaisemmin syyllistynyt
 OL,23,Fv{kivaltarikokseen.
 OL,26,@lDHPOh{d@AOh
-PN,51404
-SC,0004
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 4/5
+OL,1,D]GPohjois-Savo        TORSTAI    G 5/5
 OL,2,K
 OL,3,BKuopion Luolan v{est|nsuojassa on
 OL,4,Bk{ynyt kymmeni{ vierailuryhmi{, ja
@@ -109,31 +137,3 @@ OL,20,Fja Pohjoismaista. Ulkomaisesta mediasta
 OL,21,FLuolaan on tutustunut esimerkiksi
 OL,22,FBritannian yleisradioyhti| BBC.
 OL,23,K
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 5/5
-OL,2,K
-OL,3,BUutta vuotta vietet{{n Pohjois-Savossa
-OL,4,Bmonissa tapahtumissa - poliisi valvoo
-OL,5,Bjuhlintaa
-OL,6,GVarkauden kaupunki pit{{ katuvalot
-OL,7,Gp{{ll{ l{pi y|n kaikissa
-OL,8,Gkaupunginosissa, jotta liikkuminen
-OL,9,Golisi turvallisempaa.
-OL,10,FUusi vuosi otetaan vastaan monissa
-OL,11,Ftapahtumissa eri puolilla Pohjois-
-OL,12,FSavoa.
-OL,13,GSiilinj{rvell{ ilotulitus j{rjestet{{n
-OL,14,GKunnonpaikan ranta-alueella.
-OL,15,FKuopiossa ilotulituksia j{rjestet{{n
-OL,16,FTahkolla ja Bellanrannassa.
-OL,17,FMatkailukeskus Saanan rantaan
-OL,18,Fsytytet{{n j{tk{nkynttil{meri kello 22
-OL,19,Falkaen.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-OL,26,@lDKVOh

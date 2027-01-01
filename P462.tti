@@ -1,29 +1,55 @@
 DE,Yle TV1 HD
-PN,46200
-SC,0000
+PN,46201
+SC,0001
 PS,8140
-OL,1,D]GKALMAR (54)          TILANNE 11:51:14
+CT,8,T
+OL,1,D]G          KALMAR 01.01.        G 1/2
+OL,2,B]D      TOTO75-PELIN TULOKSET
+OL,3,K
+OL,4,   BL[HT\ NO NIMI              POISSA
+OL,5, L4/T75-1  9 Not for Sale*     -
+OL,6,K
+OL,7, L5/T75-2 11 Estelle S.H.*     1
+OL,8,K
+OL,9, L6/T75-3  5 Pintora de Cervez 8
+OL,10,K
+OL,11, L7/T75-4 10 Tactical*         12
+OL,12,K
+OL,13, L8/T75-5  5 Phineas T.Boko*   -
+OL,14,K
+OL,15, L9/T75-6  3 Autumn Shine L.A. 12
+OL,16,K
+OL,17,L10/T75-7                      -
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,BVOITTO-OSUUS
+OL,22, Tilanne 9-11-5-10-5-3: 883,60 e
+OL,23,K
+PN,46202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G          KALMAR 01.01.        G 2/2
 OL,2,B]D  TOTO75-PELIN PROSENTTIJAKAUMA
 OL,3,    B75-1B75-2B75-3B75-4B75-5B75-6B75-7
-OL,4, B1   G26   A1  G17   G1   G1   G8   G4
-OL,5, B2    G2   G1   G1   G2  G14   G2   G3
-OL,6, B3   G15  G19   G0   G1  G17  G26   G1
-OL,7, B4    G1   G2   G1   G0   G3   G1   G1
-OL,8, B5    G2  F43  F64  G15  G25  G13   G1
-OL,9, B6    G6   G2   G1   G2   G1   G1   G1
-OL,10, B7   F30  G15  G11   G1   G1   G4  G26
-OL,11, B8    G5   G0   A1   G3   G1   G2  G13
+OL,4, B1   G20   A0  G20   G1   G0   G4   G2
+OL,5, B2    G2   G1   G2   G2  G23   G3   G2
+OL,6, B3   F23  G17   G0   G0  G19  F33   G0
+OL,7, B4    G0   G3   G0   G0   G9   G1   G0
+OL,8, B5    G1  F27  F62  G12  F23  G13   G0
+OL,9, B6    G9   G6   G2   G1   G1   G5   G1
+OL,10, B7   G21  G23  G11   G0   G0  G10  G16
+OL,11, B8   G11   G0   A0   G5   G3   G8  G10
 OL,12,K
-OL,13, B9   G13   G7   G0   G1   G1   G1   G3
-OL,14,B10         G1   G2  F72  F32  F39   G3
-OL,15,B11         G0   G0   G3   G4   G2  F37
-OL,16,B12         G8        A0   G0   A0   G9
+OL,13, B9   G12  G14   G0   G0   G0   G1   G3
+OL,14,B10         G1   G2  F76  G19  G21   G1
+OL,15,B11         G2   G0   G2   G3   G1  F51
+OL,16,B12         G4        A0   G0   A0  G12
 OL,17,B13         G0
-OL,18,B14         G0
-OL,19,B15         G1
+OL,18,B14         G1
+OL,19,B15         G2
 OL,20,K
-OL,21,FPeli sulkeutuu pe 01.01. n. klo 16.00
+OL,21,FPeli sulkeutuu pe 01.01. n. klo 16.01
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G   148 432,13 e  F]D   486 616,21 e
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,23,D]G 1 458 202,33 e  F]D 1 337 966,84 e

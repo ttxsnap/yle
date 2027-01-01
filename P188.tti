@@ -3,25 +3,27 @@ PN,18800
 SC,0000
 PS,8140
 OL,1,D]CNord Pool
-OL,2,D]GP|rssis{hk|            1.1. klo 11.55
+OL,2,D]GP|rssis{hk|            1.1. klo 17.55
 OL,3,EVarttihinnat s. 189 GPrime-korot s. 172
 OL,4,BHinta nytF8,78 snt/kWhB(sis. ALV:n)
-OL,5,BKeskihinta nytF8,14 snt/kWh
+OL,5,BKeskihinta nytF9,85 snt/kWh
 OL,6,CT{n{{nGklo         CHuomennaGklo
-OL,7,G00F  5,30G12F  8,51G00F  6,34G12F   -
-OL,8,G01F  6,51G13F  8,34G01F   -  G13F   -
-OL,9,G02F  5,91G14F  8,13G02F   -  G14F   -
-OL,10,G03F  5,94G15F  9,77G03F   -  G15F   -
-OL,11,G04F  5,87G16F 10,25G04F   -  G16F   -
-OL,12,G05F  5,92G17F  9,85G05F   -  G17F   -
-OL,13,G06F  5,87G18F  9,75G06F   -  G18F   -
-OL,14,G07F  6,07G19F  9,83G07F   -  G19F   -
-OL,15,G08F  6,79G20F  8,78G08F   -  G20F   -
-OL,16,G09F  7,48G21F  8,14G09F   -  G21F   -
-OL,17,G10F  7,93G22F  7,53G10F   -  G22F   -
-OL,18,G11F  8,14G23F  7,18G11F   -  G23F   -
+OL,7,G00F  5,30G12F  8,51G00F  6,34G12F 11,87
+OL,8,G01F  6,51G13F  8,34G01F  9,39G13F 12,00
+OL,9,G02F  5,91G14F  8,13G02F  8,72G14F 11,89
+OL,10,G03F  5,94G15F  9,77G03F  8,49G15F 11,99
+OL,11,G04F  5,87G16F 10,25G04F  8,41G16F 11,87
+OL,12,G05F  5,92G17F  9,85G05F  8,20G17F 11,95
+OL,13,G06F  5,87G18F  9,75G06F  8,36G18F 11,96
+OL,14,G07F  6,07G19F  9,83G07F  8,40G19F 11,86
+OL,15,G08F  6,79G20F  8,78G08F  9,92G20F 11,76
+OL,16,G09F  7,48G21F  8,14G09F 10,18G21F 11,94
+OL,17,G10F  7,93G22F  7,53G10F 10,68G22F 12,02
+OL,18,G11F  8,14G23F  7,18G11F 11,24G23F 12,02
 OL,19,K
 OL,20,GKuluvan p{iv{n keskihintaF       7,66
-OL,21,GHuomisen keskihintaF                -
+OL,21,GHuomisen keskihintaF             10,48
 OL,22,G7  vrk:n keskihintaF             5,25
 OL,23,G28 vrk:n keskihintaF             8,48
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

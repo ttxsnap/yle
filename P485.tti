@@ -3,63 +3,8 @@ PN,48501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 1/6
-OL,2,FKertoimet 11.46, vaihto 899 E
-OL,3,BM{kihyppy miehet - Garmisch-Partenkirch
-OL,4,K
-OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 Prevc   4 Lindvi  3 Embach  19.45
-OL,7,G 2. 4 Lindvi  1 Prevc   3 Embach  23.47
-OL,8,G 3. 4 Lindvi  1 Prevc   5 Nikaid  27.26
-OL,9,F 4. 4 Lindvi  1 Prevc   2 Tschof  28.50
-OL,10,G 5. 1 Prevc   3 Embach  4 Lindvi  28.85
-OL,11,G 6. 1 Prevc   4 Lindvi  2 Tschof  32.06
-OL,12,G 7. 1 Prevc   4 Lindvi  5 Nikaid  32.21
-OL,13,F 8. 4 Lindvi  3 Embach  2 Tschof  33.45
-OL,14,G 9. 4 Lindvi  3 Embach  1 Prevc   36.25
-OL,15,G10. 1 Prevc   3 Embach  2 Tschof  40.26
-OL,16,G11. 4 Lindvi  3 Embach  5 Nikaid  45.56
-OL,17,F12. 1 Prevc   2 Tschof  3 Embach  46.79
-OL,18,G13. 1 Prevc   3 Embach  5 Nikaid  46.79
-OL,19,G14. 4 Lindvi  2 Tschof  3 Embach  56.76
-OL,20,G15. 1 Prevc   2 Tschof  4 Lindvi  57.23
-OL,21,F16. 1 Prevc   4 Lindvi  6 Tomasi  58.19
-OL,22,G17. 4 Lindvi  2 Tschof  1 Prevc   62.38
-OL,23,BPeliaika p{{ttyy pe 01.01. klo 17.30
-OL,26,@jdN]Ok
-PN,48502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 2/6
-OL,2,K
-OL,3,G18. 4 Lindvi  1 Prevc   7 Kobaya  64.12
-OL,4,G19. 4 Lindvi  1 Prevc   6 Tomasi  65.33
-OL,5,F20. 1 Prevc   4 Lindvi  7 Kobaya  67.23
-OL,6,G21. 1 Prevc   5 Nikaid  4 Lindvi  69.25
-OL,7,G22. 1 Prevc   2 Tschof  5 Nikaid  76.09
-OL,8,G23. 4 Lindvi  5 Nikaid  1 Prevc   80.52
-OL,9,F24. 1 Prevc   3 Embach  7 Kobaya  83.43
-OL,10,G25. 3 Embach  4 Lindvi  1 Prevc   84.45
-OL,11,G26. 4 Lindvi  2 Tschof  5 Nikaid  89.93
-OL,12,G27. 1 Prevc   3 Embach  6 Tomasi  91.11
-OL,13,F28. 1 Prevc   5 Nikaid  2 Tschof  93.58
-OL,14,G29. 1 Prevc   5 Nikaid  3 Embach  93.58
-OL,15,G30. 1 Prevc   6 Tomasi  4 Lindvi  96.18
-OL,16,G31. 3 Embach  1 Prevc   2 Tschof  96.18
-OL,17,F32. 4 Lindvi  3 Embach  6 Tomasi  98.92
-OL,18,G33. 1 Prevc   5 Nikaid  7 Kobaya 104.92
-OL,19,G34. 2 Tschof  1 Prevc   3 Embach 104.92
-OL,20,G35. 2 Tschof  3 Embach  1 Prevc  108.20
-OL,21,F36. 4 Lindvi  3 Embach  7 Kobaya 108.20
-OL,22,G37. 1 Prevc   2 Tschof 11 Hoerl  109.91
-OL,23,G38. 4 Lindvi  5 Nikaid  6 Tomasi 109.91
-PN,48503
-SC,0003
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 3/6
-OL,2,FKertoimet 11.46, vaihto 2911 E
+OL,1,D]G         SUPERTRIPLA 1         G 1/18
+OL,2,FKertoimet 17.46, vaihto 2911 E
 OL,3,BM{kihyppy, naiset - Garmisch-Partenkirc
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
@@ -82,11 +27,11 @@ OL,21,F16. 1 Kvanda  2 Prevc  16 Muu 3.  68.55
 OL,22,G17. 3 Maruya  2 Prevc   1 Kvanda  75.22
 OL,23,C            KOHDE SULJETTU
 OL,26,@jDO^Ok
-PN,48504
-SC,0004
+PN,48502
+SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 1         G 4/6
+OL,1,D]G         SUPERTRIPLA 1         G 2/18
 OL,2,K
 OL,3,G18. 2 Prevc   1 Kvanda  6 Hansen  89.30
 OL,4,G19. 2 Prevc   3 Maruya  7 Ito Yu  92.63
@@ -109,47 +54,377 @@ OL,20,G35. 2 Prevc   5 Freita  1 Kvanda 140.10
 OL,21,F36. 1 Kvanda  2 Prevc   6 Hansen 140.98
 OL,22,G37. 1 Kvanda  4 Westma  2 Prevc  152.49
 OL,23,G38. 2 Prevc   7 Ito Yu  3 Maruya 152.49
+PN,48503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 3/18
+OL,2,FKertoimet 17.46, vaihto 78 E
+OL,3,BAmpumahiihto, naiset sprintti 7.5km - P
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 \berg   3 Vittoz  8 Knotte   5.59
+OL,7,G 2. 1 \berg   2 Jeanmo 13 Leinam  23.22
+OL,8,G 3. 3 Vittoz  2 Jeanmo  7 Simon   23.22
+OL,9,F 4. 1 \berg   2 Jeanmo 11 Minkki  25.15
+OL,10,G 5. 1 \berg   2 Jeanmo  3 Vittoz  25.15
+OL,11,G 6. 2 Jeanmo  1 \berg   3 Vittoz  30.18
+OL,12,G 7. 2 Jeanmo  3 Vittoz  4 Kirkee  43.12
+OL,13,F 8. 1 \berg   3 Vittoz  5 Michel  60.37
+OL,14,G 9. 2 Jeanmo  5 Michel  3 Vittoz  60.37
+OL,15,G10. 3 Vittoz  5 Michel  1 \berg   60.37
+OL,16,G11. 1 \berg   2 Jeanmo  5 Michel  75.46
+OL,17,F12. 1 \berg   3 Vittoz  2 Jeanmo  75.46
+OL,18,G13. 1 \berg   3 Vittoz  6 Braisa  75.46
+OL,19,G14. 1 \berg   5 Michel  3 Vittoz  75.46
+OL,20,G15. 2 Jeanmo  1 \berg   5 Michel  75.46
+OL,21,F16. 2 Jeanmo  3 Vittoz  5 Michel  75.46
+OL,22,G17. 3 Vittoz  5 Michel  6 Braisa  75.46
+OL,23,BPeliaika p{{ttyy su 03.01. klo 15.15
+OL,26,@jDN\Ok
+PN,48504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 2         G 4/18
+OL,2,K
+OL,3,G18. 4 Kirkee  3 Vittoz  5 Michel  75.46
+OL,4,G19. 1 \berg   2 Jeanmo  4 Kirkee 100.61
+OL,5,F20. 1 \berg   2 Jeanmo  6 Braisa 100.61
+OL,6,G21. 1 \berg   2 Jeanmo  8 Knotte 100.61
+OL,7,G22. 1 \berg   3 Vittoz  4 Kirkee 100.61
+OL,8,G23. 1 \berg   5 Michel  4 Kirkee 100.61
+OL,9,F24. 1 \berg   5 Michel  6 Braisa 100.61
+OL,10,G25. 1 \berg   5 Michel  8 Knotte 100.61
+OL,11,G26. 2 Jeanmo  1 \berg   6 Braisa 100.61
+OL,12,G27. 2 Jeanmo  1 \berg   8 Knotte 100.61
+OL,13,F28. 2 Jeanmo  3 Vittoz  1 \berg  100.61
+OL,14,G29. 2 Jeanmo  3 Vittoz  6 Braisa 100.61
+OL,15,G30. 2 Jeanmo  3 Vittoz  8 Knotte 100.61
+OL,16,G31. 2 Jeanmo  5 Michel  1 \berg  100.61
+OL,17,F32. 2 Jeanmo  5 Michel  6 Braisa 100.61
+OL,18,G33. 2 Jeanmo  5 Michel  8 Knotte 100.61
+OL,19,G34. 3 Vittoz  1 \berg   5 Michel 100.61
+OL,20,G35. 3 Vittoz  1 \berg   8 Knotte 100.61
+OL,21,F36. 3 Vittoz  2 Jeanmo  1 \berg  100.61
+OL,22,G37. 3 Vittoz  2 Jeanmo  5 Michel 100.61
+OL,23,G38. 3 Vittoz  5 Michel  2 Jeanmo 100.61
 PN,48505
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 5/6
-OL,2,FKertoimet 11.46, vaihto 4,40 E
-OL,3,BNaiset sprintti 10km - Pokljuka Osal. 4
+OL,1,D]G         SUPERTRIPLA 3         G 5/18
+OL,2,FKertoimet 17.46, vaihto 130 E
+OL,3,BAmpumahiihto, miehet sprintti 10km - Po
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,G 1. 1 \berg   2 Jeanmo 11 Minkki   1.54
-OL,7,G 2. 1 \berg   2 Jeanmo 13 Leinam   1.54
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPeliaika p{{ttyy la 02.01. klo 15.10
-OL,26,@jDO^Ok
+OL,6,G 1. 2 Perrot  4 Laegre  3 Botn J  19.31
+OL,7,G 2. 2 Perrot  4 Laegre  7 Giacom  31.38
+OL,8,G 3. 2 Perrot  3 Botn J  1 Hedega  62.76
+OL,9,F 4. 1 Hedega  5 Wright  7 Giacom  66.94
+OL,10,G 5. 3 Botn J  2 Perrot  1 Hedega  83.67
+OL,11,G 6. 4 Laegre  1 Hedega  6 Samuel  83.67
+OL,12,G 7. 4 Laegre  3 Botn J  8 Ponsil  83.67
+OL,13,F 8. 4 Laegre  5 Wright  1 Hedega 100.41
+OL,14,G 9. 2 Perrot  3 Botn J  5 Wright 125.51
+OL,15,G10. 1 Hedega  7 Giacom  5 Wright 143.44
+OL,16,G11. 2 Perrot  4 Laegre  1 Hedega 167.35
+OL,17,F12. 4 Laegre  3 Botn J  2 Perrot 167.35
+OL,18,G13. 4 Laegre  3 Botn J  5 Wright 167.35
+OL,19,G14. 1 Hedega  5 Wright  6 Samuel 200.82
+OL,20,G15. 1 Hedega  5 Wright  9 Uldal  200.82
+OL,21,F16. 1 Hedega  6 Samuel  5 Wright 200.82
+OL,22,G17. 1 Hedega  6 Samuel  7 Giacom 200.82
+OL,23,BPeliaika p{{ttyy su 03.01. klo 12.35
+OL,26,@jdN]Ok
 PN,48506
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 6/6
-OL,2,FKertoimet 11.46, vaihto 0,20 E
-OL,3,BMiehet sprintti 10km - Pokljuka Osal. 4
+OL,1,D]G         SUPERTRIPLA 3         G 6/18
+OL,2,K
+OL,3,G18. 1 Hedega  7 Giacom  2 Perrot 200.82
+OL,4,G19. 1 Hedega  7 Giacom  6 Samuel 200.82
+OL,5,F20. 1 Hedega  9 Uldal   2 Perrot 200.82
+OL,6,G21. 1 Hedega  9 Uldal   5 Wright 200.82
+OL,7,G22. 3 Botn J  1 Hedega  2 Perrot 200.82
+OL,8,G23. 5 Wright  1 Hedega  6 Samuel 200.82
+OL,9,F24. 5 Wright  1 Hedega  7 Giacom 200.82
+OL,10,G25. 5 Wright  6 Samuel  1 Hedega 200.82
+OL,11,G26. 5 Wright  6 Samuel  3 Botn J 200.82
+OL,12,G27. 5 Wright  6 Samuel  7 Giacom 200.82
+OL,13,F28. 5 Wright  7 Giacom  1 Hedega 200.82
+OL,14,G29. 5 Wright  7 Giacom  6 Samuel 200.82
+OL,15,G30. 7 Giacom  1 Hedega 10 Christ 200.82
+OL,16,G31. 7 Giacom  1 Hedega  2 Perrot 200.82
+OL,17,F32. 7 Giacom  1 Hedega  3 Botn J 200.82
+OL,18,G33. 7 Giacom  1 Hedega  5 Wright 200.82
+OL,19,G34. 7 Giacom  1 Hedega  6 Samuel 200.82
+OL,20,G35. 7 Giacom  1 Hedega  8 Ponsil 200.82
+OL,21,F36. 7 Giacom  5 Wright  1 Hedega 200.82
+OL,22,G37. 7 Giacom  5 Wright  6 Samuel 200.82
+OL,23,G38. 7 Giacom  6 Samuel  1 Hedega 200.82
+PN,48507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 7/18
+OL,2,FKertoimet 17.46, vaihto 7613 E
+OL,3,BSprintti naiset (p) - Les Rousses Osal.
 OL,4,K
 OL,5,F    Voittaja    Toinen    Kolmas
-OL,6,K
-OL,7,K
-OL,8,K
-OL,9,K
+OL,6,G 1. 1 Svahn   2 Dahlqv  5 Gimmle  22.02
+OL,7,G 2. 1 Svahn  16 Muu 2. 16 Muu 3.  26.08
+OL,8,G 3. 1 Svahn   2 Dahlqv 16 Muu 3.  27.42
+OL,9,F 4. 1 Svahn   2 Dahlqv 12 Karlss  30.72
+OL,10,G 5. 1 Svahn   2 Dahlqv  7 Del Ri  39.61
+OL,11,G 6. 1 Svahn  16 Muu 2. 12 Karlss  41.08
+OL,12,G 7. 1 Svahn  12 Karlss 16 Muu 3.  41.11
+OL,13,F 8. 1 Svahn   5 Gimmle  2 Dahlqv  44.58
+OL,14,G 9. 1 Svahn   2 Dahlqv  6 Ribom   45.30
+OL,15,G10. 1 Svahn   2 Dahlqv  4 Joensu  47.20
+OL,16,G11. 1 Svahn   5 Gimmle 16 Muu 3.  48.25
+OL,17,F12. 1 Svahn  16 Muu 2.  2 Dahlqv  49.93
+OL,18,G13. 1 Svahn  16 Muu 2.  5 Gimmle  51.97
+OL,19,G14. 1 Svahn   2 Dahlqv 11 Carl V  56.04
+OL,20,G15. 1 Svahn  12 Karlss  2 Dahlqv  61.26
+OL,21,F16. 1 Svahn   2 Dahlqv  9 Matint  67.93
+OL,22,G17. 1 Svahn   5 Gimmle 12 Karlss  73.92
+OL,23,C            KOHDE SULJETTU
+OL,26,@jDO^Ok
+PN,48508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 3         G 8/18
+OL,2,K
+OL,3,G18. 1 Svahn  12 Karlss  5 Gimmle  77.34
+OL,4,G19. 1 Svahn   5 Gimmle  6 Ribom   78.06
+OL,5,F20. 1 Svahn  16 Muu 2.  9 Matint  87.24
+OL,6,G21. 1 Svahn   7 Del Ri  2 Dahlqv  98.69
+OL,7,G22. 1 Svahn  11 Carl V  2 Dahlqv 102.31
+OL,8,G23. 1 Svahn   6 Ribom   2 Dahlqv 106.20
+OL,9,F24. 1 Svahn  16 Muu 2.  7 Del Ri 106.78
+OL,10,G25. 1 Svahn   5 Gimmle  4 Joensu 108.76
+OL,11,G26. 1 Svahn  16 Muu 2.  6 Ribom  111.24
+OL,12,G27. 1 Svahn  12 Karlss  9 Matint 117.24
+OL,13,F28. 1 Svahn   9 Matint 12 Karlss 118.67
+OL,14,G29. 1 Svahn   7 Del Ri 16 Muu 3. 123.16
+OL,15,G30. 1 Svahn  12 Karlss 11 Carl V 126.07
+OL,16,G31. 1 Svahn  12 Karlss  6 Ribom  126.89
+OL,17,F32. 1 Svahn   9 Matint 16 Muu 3. 127.72
+OL,18,G33. 1 Svahn   7 Del Ri  5 Gimmle 128.00
+OL,19,G34.16 Muu vo  1 Svahn  16 Muu 3. 128.00
+OL,20,G35. 1 Svahn   4 Joensu  2 Dahlqv 128.84
+OL,21,F36. 1 Svahn  11 Carl V 16 Muu 3. 129.41
+OL,22,G37. 1 Svahn  11 Carl V 12 Karlss 130.85
+OL,23,G38. 1 Svahn   5 Gimmle  7 Del Ri 133.54
+PN,48509
+SC,0009
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G 9/18
+OL,2,FKertoimet 17.46, vaihto 89 E
+OL,3,BAmpumahiihto, miehet viesti - Pokljuka
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1.  1 Norja  3 Ranska  4 Ruotsi   8.04
+OL,7,G 2.  1 Norja   2 Saksa  4 Ruotsi   9.91
+OL,8,G 3.  1 Norja  4 Ruotsi   2 Saksa  12.66
+OL,9,F 4.  1 Norja  3 Ranska  5 Italia  13.68
+OL,10,G 5.  1 Norja  3 Ranska   2 Saksa  15.90
+OL,11,G 6.  1 Norja   2 Saksa  3 Ranska  17.09
+OL,12,G 7.  1 Norja  4 Ruotsi  3 Ranska  17.09
+OL,13,F 8. 3 Ranska   1 Norja  4 Ruotsi  19.54
+OL,14,G 9.  1 Norja   2 Saksa  5 Italia  22.79
+OL,15,G10. 3 Ranska   2 Saksa  4 Ruotsi  32.56
+OL,16,G11. 3 Ranska   1 Norja   2 Saksa  35.99
+OL,17,F12.  1 Norja  4 Ruotsi  5 Italia  42.74
+OL,18,G13. 3 Ranska  4 Ruotsi   2 Saksa  42.74
+OL,19,G14. 3 Ranska  4 Ruotsi   1 Norja  48.84
+OL,20,G15.  2 Saksa   1 Norja  3 Ranska  52.60
+OL,21,F16.  2 Saksa   1 Norja  4 Ruotsi  52.60
+OL,22,G17.  2 Saksa  3 Ranska  4 Ruotsi  56.98
+OL,23,BPeliaika p{{ttyy la 02.01. klo 12.25
+OL,26,@jDN\Ok
+PN,48510
+SC,0010
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 4         G10/18
+OL,2,K
+OL,3,G18.  2 Saksa  4 Ruotsi  3 Ranska  63.53
+OL,4,G19. 3 Ranska   2 Saksa   1 Norja  63.53
+OL,5,F20. 4 Ruotsi   2 Saksa  3 Ranska  76.23
+OL,6,G21.  2 Saksa   1 Norja  5 Italia  84.70
+OL,7,G22.  1 Norja  3 Ranska  6 Tshekk  95.29
+OL,8,G23.  2 Saksa  3 Ranska   1 Norja  95.29
+OL,9,F24.  2 Saksa  4 Ruotsi   1 Norja  95.29
+OL,10,G25. 3 Ranska   1 Norja  5 Italia  95.29
+OL,11,G26. 3 Ranska  4 Ruotsi  5 Italia  95.29
+OL,12,G27. 4 Ruotsi  3 Ranska   2 Saksa  95.29
+OL,13,F28. 5 Italia   1 Norja  3 Ranska 108.90
+OL,14,G29. 5 Italia   2 Saksa  3 Ranska 108.90
+OL,15,G30.  1 Norja   2 Saksa  6 Tshekk 127.05
+OL,16,G31.  1 Norja  3 Ranska   7 Suomi 127.05
+OL,17,F32.  1 Norja  4 Ruotsi  6 Tshekk 127.05
+OL,18,G33.  1 Norja  5 Italia  3 Ranska 127.05
+OL,19,G34.  1 Norja  5 Italia  4 Ruotsi 127.05
+OL,20,G35.  1 Norja  5 Italia     9 USA 127.05
+OL,21,F36.  1 Norja     9 USA  5 Italia 127.05
+OL,22,G37. 3 Ranska   2 Saksa  5 Italia 127.05
+OL,23,G38. 3 Ranska   2 Saksa  6 Tshekk 127.05
+PN,48511
+SC,0011
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G11/18
+OL,2,FKertoimet 17.56, vaihto 61 E
+OL,3,BAmpumahiihto, naiset viesti - Pokljuka
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Ranska   2 Norja  4 Saksa   10.68
+OL,7,G 2. 3 Ruotsi  1 Ranska   2 Norja  11.18
+OL,8,G 3. 1 Ranska   2 Norja  3 Ruotsi  12.69
+OL,9,F 4. 1 Ranska  3 Ruotsi  4 Saksa   14.68
+OL,10,G 5. 1 Ranska  4 Saksa   3 Ruotsi  15.66
+OL,11,G 6.  2 Norja  1 Ranska  4 Saksa   15.66
+OL,12,G 7. 3 Ruotsi  1 Ranska  4 Saksa   18.07
+OL,13,F 8.  2 Norja  1 Ranska  3 Ruotsi  18.79
+OL,14,G 9. 1 Ranska  3 Ruotsi   8 Suomi  19.57
+OL,15,G10. 1 Ranska  4 Saksa    2 Norja  21.35
+OL,16,G11. 1 Ranska  3 Ruotsi   2 Norja  22.37
+OL,17,F12. 1 Ranska   2 Norja   8 Suomi  29.36
+OL,18,G13. 3 Ruotsi  1 Ranska  6 Italia  29.36
+OL,19,G14.  2 Norja  3 Ruotsi  4 Saksa   39.14
+OL,20,G15. 3 Ruotsi   2 Norja  1 Ranska  46.97
+OL,21,F16.  2 Norja  4 Saksa   3 Ruotsi  52.19
+OL,22,G17. 1 Ranska   2 Norja  9 Tshekk  58.71
+OL,23,BPeliaika p{{ttyy la 02.01. klo 15.10
+OL,26,@jDN\Ok
+PN,48512
+SC,0012
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G12/18
+OL,2,K
+OL,3,G18.  2 Norja  3 Ruotsi  1 Ranska  58.71
+OL,4,G19. 3 Ruotsi   2 Norja  4 Saksa   58.71
+OL,5,F20.  2 Norja  4 Saksa   1 Ranska  67.10
+OL,6,G21. 1 Ranska   2 Norja 10 Sveits  78.28
+OL,7,G22. 1 Ranska   2 Norja  5 It{val  78.28
+OL,8,G23. 1 Ranska   2 Norja  6 Italia  78.28
+OL,9,F24. 1 Ranska   2 Norja   7 Puola  78.28
+OL,10,G25. 1 Ranska  3 Ruotsi 10 Sveits  78.28
+OL,11,G26. 1 Ranska  3 Ruotsi  5 It{val  78.28
+OL,12,G27. 1 Ranska  3 Ruotsi  6 Italia  78.28
+OL,13,F28.  2 Norja  1 Ranska  9 Tshekk  78.28
+OL,14,G29.  2 Norja  3 Ruotsi  6 Italia  78.28
+OL,15,G30. 3 Ruotsi   2 Norja  6 Italia  78.28
+OL,16,G31. 1 Ranska  9 Tshekk   2 Norja  93.94
+OL,17,F32. 1 Ranska  4 Saksa    8 Suomi 117.43
+OL,18,G33.  2 Norja  1 Ranska 10 Sveits 117.43
+OL,19,G34.  2 Norja  1 Ranska  5 It{val 117.43
+OL,20,G35.  2 Norja  1 Ranska  6 Italia 117.43
+OL,21,F36.  2 Norja  1 Ranska   7 Puola 117.43
+OL,22,G37.  2 Norja  3 Ruotsi 10 Sveits 117.43
+OL,23,G38.  2 Norja  3 Ruotsi  5 It{val 117.43
+PN,48513
+SC,0013
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G13/18
+OL,2,FKertoimet 17.56, vaihto 6168 E
+OL,3,BSprintti miehet (p) - Les Rousses Osal.
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Klaebo  3 Heggen  4 Valnes  10.02
+OL,7,G 2. 1 Klaebo  4 Valnes  3 Heggen  14.34
+OL,8,G 3. 1 Klaebo  4 Valnes 16 Muu 3.  27.84
+OL,9,F 4. 1 Klaebo  4 Valnes 11 Amunds  29.34
+OL,10,G 5. 1 Klaebo  3 Heggen  5 Chappa  29.95
+OL,11,G 6. 1 Klaebo  3 Heggen 16 Muu 3.  30.56
+OL,12,G 7. 1 Klaebo  3 Heggen 11 Amunds  34.27
+OL,13,F 8. 3 Heggen  1 Klaebo  4 Valnes  36.93
+OL,14,G 9. 1 Klaebo  4 Valnes  5 Chappa  37.37
+OL,15,G10. 1 Klaebo 16 Muu 2. 16 Muu 3.  38.96
+OL,16,G11. 1 Klaebo 11 Amunds  4 Valnes  46.34
+OL,17,F12. 1 Klaebo 16 Muu 2.  4 Valnes  46.93
+OL,18,G13. 1 Klaebo 16 Muu 2.  3 Heggen  56.07
+OL,19,G14. 1 Klaebo  5 Chappa  4 Valnes  56.14
+OL,20,G15. 1 Klaebo  5 Chappa 16 Muu 3.  57.78
+OL,21,F16. 1 Klaebo  5 Chappa  3 Heggen  58.64
+OL,22,G17. 1 Klaebo 11 Amunds 16 Muu 3.  63.33
+OL,23,C            KOHDE SULJETTU
+OL,26,@jDO^Ok
+PN,48514
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 5         G14/18
+OL,2,K
+OL,3,G18. 1 Klaebo 11 Amunds  3 Heggen  66.89
+OL,4,G19. 1 Klaebo 16 Muu 2.  5 Chappa  71.10
+OL,5,F20. 1 Klaebo  3 Heggen  6 Mocell  75.03
+OL,6,G21. 1 Klaebo  3 Heggen 13 Graz D  82.17
+OL,7,G22. 1 Klaebo  4 Valnes 13 Graz D  86.35
+OL,8,G23. 1 Klaebo  5 Chappa 11 Amunds  87.95
+OL,9,F24. 1 Klaebo 11 Amunds  5 Chappa  93.49
+OL,10,G25. 3 Heggen  1 Klaebo  5 Chappa  93.86
+OL,11,G26. 1 Klaebo  4 Valnes  7 Ogden   96.14
+OL,12,G27. 3 Heggen  1 Klaebo 16 Muu 3.  96.73
+OL,13,F28. 1 Klaebo  3 Heggen 10 Anger  103.02
+OL,14,G29. 1 Klaebo 16 Muu 2. 11 Amunds 103.25
+OL,15,G30. 1 Klaebo  4 Valnes  6 Mocell 103.47
+OL,16,G31. 3 Heggen  4 Valnes  1 Klaebo 111.75
+OL,17,F32. 1 Klaebo  3 Heggen  7 Ogden  125.98
+OL,18,G33. 1 Klaebo 16 Muu 2. 13 Graz D 136.09
+OL,19,G34. 1 Klaebo  3 Heggen  9 Grahn  136.48
+OL,20,G35. 3 Heggen  1 Klaebo 11 Amunds 139.69
+OL,21,F36. 1 Klaebo 11 Amunds 13 Graz D 144.36
+OL,22,G37. 4 Valnes  1 Klaebo  3 Heggen 150.78
+OL,23,G38. 3 Heggen  1 Klaebo  6 Mocell 158.31
+PN,48515
+SC,0015
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 6         G15/18
+OL,2,FKertoimet 17.46, vaihto 5,20 E
+OL,3,BHiihto, miehet 20km (p) yhteisl{ht| - L
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Klaebo  3 Valnes 15 Cyr An  10.01
+OL,7,G 2. 1 Klaebo  3 Valnes  5 Iverse  10.01
+OL,8,G 3. 1 Klaebo  3 Valnes 11 Korost  20.02
+OL,9,F 4. 1 Klaebo  3 Valnes 12 Poroma  20.02
+OL,10,G 5. 1 Klaebo  3 Valnes  2 Stensh  20.02
+OL,11,G 6. 1 Klaebo  3 Valnes  6 Amunds  20.02
+OL,12,G 7. 1 Klaebo  3 Valnes  9 Schely  20.02
+OL,13,F 8. 1 Klaebo  4 Ree An 11 Korost  20.02
+OL,14,G 9. 1 Klaebo  4 Ree An 15 Cyr An  20.02
+OL,15,G10. 1 Klaebo  4 Ree An  2 Stensh  20.02
+OL,16,G11. 1 Klaebo  4 Ree An  5 Iverse  20.02
+OL,17,F12. 1 Klaebo  4 Ree An  6 Amunds  20.02
+OL,18,G13. 1 Klaebo  6 Amunds  2 Stensh  20.02
+OL,19,G14. 3 Valnes  1 Klaebo 11 Korost  20.02
+OL,20,G15. 3 Valnes  1 Klaebo 15 Cyr An  20.02
+OL,21,F16. 3 Valnes  1 Klaebo  2 Stensh  20.02
+OL,22,G17. 3 Valnes  1 Klaebo  5 Iverse  20.02
+OL,23,BPeliaika p{{ttyy la 02.01. klo 15.15
+OL,26,@jDO^Ok
+PN,48516
+SC,0016
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 6         G16/18
+OL,2,K
+OL,3,G18. 3 Valnes  1 Klaebo  6 Amunds  20.02
+OL,4,G19. 3 Valnes  4 Ree An 11 Korost  20.02
+OL,5,F20. 3 Valnes  4 Ree An 15 Cyr An  20.02
+OL,6,G21. 3 Valnes  4 Ree An  2 Stensh  20.02
+OL,7,G22. 3 Valnes  4 Ree An  5 Iverse  20.02
+OL,8,G23. 3 Valnes  4 Ree An  6 Amunds  20.02
+OL,9,F24. 6 Amunds  2 Stensh  4 Ree An  20.02
 OL,10,K
 OL,11,K
 OL,12,K
@@ -163,5 +438,59 @@ OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
-OL,23,BPeliaika p{{ttyy la 02.01. klo 12.25
-OL,26,@jDO^Ok
+OL,23,K
+PN,48517
+SC,0017
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 7         G17/18
+OL,2,FKertoimet 17.46, vaihto 46 E
+OL,3,BHiihto, naiset 20km (p) yhteisl{ht| - L
+OL,4,K
+OL,5,F    Voittaja    Toinen    Kolmas
+OL,6,G 1. 1 Karlss  7 Weng H  2 Anders  11.48
+OL,7,G 2. 1 Karlss  2 Anders  7 Weng H  12.27
+OL,8,G 3. 1 Karlss  4 Svahn   2 Anders  29.65
+OL,9,F 4. 1 Karlss  4 Svahn   3 Carl V  29.65
+OL,10,G 5. 1 Karlss  3 Carl V  2 Anders  35.57
+OL,11,G 6. 1 Karlss  2 Anders  6 Fosnae  39.53
+OL,12,G 7. 1 Karlss  7 Weng H  6 Fosnae  39.53
+OL,13,F 8. 1 Karlss  7 Weng H  8 Ilar M  39.53
+OL,14,G 9. 1 Karlss  2 Anders  4 Svahn   44.47
+OL,15,G10. 1 Karlss  4 Svahn  13 Terent  44.47
+OL,16,G11. 1 Karlss  2 Anders  8 Ilar M  50.82
+OL,17,F12. 1 Karlss  7 Weng H 12 Hennig  50.82
+OL,18,G13. 2 Anders  1 Karlss  7 Weng H  50.82
+OL,19,G14. 1 Karlss  2 Anders  3 Carl V  59.29
+OL,20,G15. 1 Karlss  3 Carl V  4 Svahn   59.29
+OL,21,F16. 1 Karlss  3 Carl V  7 Weng H  59.29
+OL,22,G17. 1 Karlss  3 Carl V  8 Ilar M  59.29
+OL,23,BPeliaika p{{ttyy la 02.01. klo 11.25
+OL,26,@jDN\Ok
+PN,48518
+SC,0018
+PS,8140
+CT,8,T
+OL,1,D]G         SUPERTRIPLA 7         G18/18
+OL,2,K
+OL,3,G18. 1 Karlss  4 Svahn   7 Weng H  59.29
+OL,4,G19. 1 Karlss  4 Svahn   8 Ilar M  59.29
+OL,5,F20. 1 Karlss  7 Weng H  3 Carl V  59.29
+OL,6,G21. 1 Karlss  7 Weng H  4 Svahn   59.29
+OL,7,G22. 1 Karlss  2 Anders 12 Hennig  71.15
+OL,8,G23. 2 Anders  7 Weng H  1 Karlss  71.15
+OL,9,F24. 7 Weng H  1 Karlss  2 Anders  71.15
+OL,10,G25. 7 Weng H  2 Anders  1 Karlss  71.15
+OL,11,G26. 1 Karlss  2 Anders 13 Terent  88.94
+OL,12,G27. 1 Karlss  3 Carl V 13 Terent  88.94
+OL,13,F28. 1 Karlss  3 Carl V 14 Dahlqv  88.94
+OL,14,G29. 1 Karlss  3 Carl V  6 Fosnae  88.94
+OL,15,G30. 1 Karlss  4 Svahn  14 Dahlqv  88.94
+OL,16,G31. 1 Karlss  4 Svahn   6 Fosnae  88.94
+OL,17,F32. 1 Karlss  4 Svahn   9 Matint  88.94
+OL,18,G33. 1 Karlss  6 Fosnae 13 Terent  88.94
+OL,19,G34. 1 Karlss  6 Fosnae 14 Dahlqv  88.94
+OL,20,G35. 1 Karlss  6 Fosnae  2 Anders  88.94
+OL,21,F36. 1 Karlss  6 Fosnae  3 Carl V  88.94
+OL,22,G37. 1 Karlss  6 Fosnae  4 Svahn   88.94
+OL,23,G38. 1 Karlss  6 Fosnae  8 Ilar M  88.94

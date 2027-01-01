@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 1/2
+OL,1,G]         E]                   C   1/1
 OL,2,G]ELiv     E]C    Perjantai 1.1.
 OL,3,W#########^U############################
-OL,4,G10.05GHuvila & Huussi
-OL,5,G11.00G100 Places to Be
-OL,6,G11.05G100 Places to Be
-OL,7,G11.10GSelviytyj{t Suomi
-OL,8,G12.35GSelviytyj{t Suomi
-OL,9,G14.00GNeon 2 - Ne on ne kaks
-OL,10,G14.40GNeon 2 - Ne on ne kaks
-OL,11,G15.20GIS esitt{{: Sain sen videolle
-OL,12,G15.25GIS esitt{{: Sain sen videolle
-OL,13,G15.30GHuvila & Huussi
-OL,14,G16.30GJaksa paremmin
-OL,15,G17.00GKiinteist|veljekset: Kohti
-OL,16,G     Gunelmakotia
-OL,17,G18.00GKuppilat kuntoon, Kape Aihinen!
-OL,18,G19.00GKuppilat kuntoon, Kape Aihinen!
-OL,19,G19.50GTulossa: The Voice of Finland
-OL,20,G19.55GTulossa: Pient{ pintaremonttia
-OL,21,G20.00GYksin kotona 2 - eksynyt New
-OL,22,G     GYorkissa (7)
-OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-PN,30702
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]         E]                   C G 2/2
-OL,2,G]ELiv     E]C    Perjantai 1.1.
-OL,3,W#########^U############################
-OL,4,G19.50GTulossa: The Voice of Finland
-OL,5,G19.55GTulossa: Pient{ pintaremonttia
-OL,6,G20.00GYksin kotona 2 - eksynyt New
-OL,7,G     GYorkissa (7)
-OL,8,G22.15GTulossa: Pient{ pintaremonttia
-OL,9,G22.20GRemppa vai muutto Suomi
-OL,10,G23.15GPetolliset
-OL,11,G00.40GT{hdet, t{hdet
-OL,12,G02.30GUusi el{m{ Floridassa
-OL,13,G03.25GUusi el{m{ Floridassa
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
+OL,4,G16.30GJaksa paremmin
+OL,5,G17.00GKiinteist|veljekset: Kohti
+OL,6,G     Gunelmakotia
+OL,7,G18.00GKuppilat kuntoon, Kape Aihinen!
+OL,8,G19.00GKuppilat kuntoon, Kape Aihinen!
+OL,9,G19.50GTulossa: The Voice of Finland
+OL,10,G19.55GTulossa: Pient{ pintaremonttia
+OL,11,G20.00GYksin kotona 2 - eksynyt New
+OL,12,G     GYorkissa (7)
+OL,13,G22.15GTulossa: Pient{ pintaremonttia
+OL,14,G22.20GRemppa vai muutto Suomi
+OL,15,G23.15GPetolliset
+OL,16,G00.40GT{hdet, t{hdet
+OL,17,G02.30GUusi el{m{ Floridassa
+OL,18,G03.25GUusi el{m{ Floridassa
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

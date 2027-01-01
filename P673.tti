@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,67301
-SC,0001
+PN,67300
+SC,0000
 PS,8140
-CT,8,T
-OL,1,G]DENGLANTIA]GVALIOLIIGA  30.12.  G 1/2
+OL,1,G]DENGLANTIA]GVALIOLIIGA  01.01.    1/1
 OL,2,K
-OL,3, Coventry      - Brentford    B1-3 (1-2)
-OL,4,FRudoni       27FAnthony      05
-OL,5,AOnyeka     # 66FThiago     rp45
-OL,6,                FCarvalho     87
+OL,3, Leeds         - Everton      G22.00
+OL,4,K
+OL,5,K
+OL,6,K
 OL,7,K
-OL,8, Crystal P     - Bournemouth  B0-2 (0-0)
-OL,9,                FBrooks       72
-OL,10,                FKluivert   rp90+2
+OL,8,K
+OL,9,K
+OL,10,K
 OL,11,K
-OL,12, Fulham        - Arsenal      B1-2 (1-2)
-OL,13,FBassey       12FHincapi`     20
-OL,14,                FTzolis       41
-OL,15,K
-OL,16, Man Utd       - Sunderland   B2-0 (1-0)
-OL,17,FRashford     02
-OL,18,GFernandes erp25
-OL,19,FFernandes    67
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,67302
-SC,0002
-PS,8140
-CT,8,T
-OL,1,G]DENGLANTIA]GVALIOLIIGA  30.12.  G 2/2
-OL,2,K
-OL,3, Newcastle     - Nottingham   B2-2 (2-0)
-OL,4,FBarnes       10FDelap        49
-OL,5,FBarnes       20FGibbs-White  62
-OL,6,ABurn     # 90+3
-OL,7,K
-OL,8, Aston Villa   - Liverpool    B2-5 (2-1)
-OL,9,FTorres       21FNyoni        45+8
-OL,10,FMcGinn     rp26FMac Allister 62
-OL,11,AMings      # 40FChiesa       71
-OL,12,                FKoumas       87
-OL,13,                FWirtz        89
+OL,12,K
+OL,13,K
 OL,14,K
-OL,15, Ipswich       - Chelsea      B0-4 (0-1)
-OL,16,                FCaicedo      37
-OL,17,                FCaicedo      50
-OL,18,                FRogers       78
-OL,19,                FPedro        83
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
+OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

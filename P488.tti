@@ -3,7 +3,7 @@ PN,48801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 1/7
 OL,2,K
 OL,3,CTULOSVETO
 OL,4,G12 Asto.Vill - Liverpool     2-5 115,89
@@ -25,12 +25,12 @@ OL,19,G17 Utah - Colorado           2-1  54,03
 OL,20,G18 CIN Benga - BAL Raven   30-30 781,16
 OL,21,G12 USA U20 - Ruotsi U20      6-2  20,29
 OL,22,G19 Dallas - NY Rangers       4-5  93,27
-OL,23,K
+OL,23,G 9 Millwall - Wolverhamp     2-0  25,39
 PN,48802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 2/7
 OL,2,K
 OL,3,CMONIVETO
 OL,4,G10 Fulham - Arsenal          1-2
@@ -57,21 +57,21 @@ PN,48803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 3/7
 OL,2,K
 OL,3,CVeikkaus.fi:st{ voit hakea pelien
 OL,4,Ctulokset helposti ja nopeasti.
 OL,5,K
-OL,6,CP[IV[N TRIO
-OL,7,G 1 Otteluiden maalim{{r{t
-OL,8,G   A: Detroit - Carolina
-OL,9,G   B: Vegas - St.Louis
-OL,10,G   C: Suomi U20 - Slovakia U20
-OL,11,G   A: 8 8 maalia                 196.75
-OL,12,G   B: 6 6 maalia
-OL,13,G   C: 8 8 maalia
-OL,14,G   Poissa: -
-OL,15,K
+OL,6,CVOITTAJAVETO
+OL,7,G 1 Sprintti naiset (p) - Les Rousses
+OL,8,G   sprintti naiset (p) - Les
+OL,9,G   2 Dahlqvist Maja               13.09
+OL,10,G   Poissa: 3, 10, 14, 17
+OL,11,K
+OL,12,G 2 Sprintti miehet (p) - Les Rousses
+OL,13,G   Sprintti miehet (p) - Les
+OL,14,G   1 Klaebo Johannes               1.41
+OL,15,G   Poissa: 2, 14, 15
 OL,16,K
 OL,17,K
 OL,18,K
@@ -84,53 +84,107 @@ PN,48804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 4/7
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 2 Otteluiden pistem{{r{t
-OL,5,G   A: IND Pacers - ORL Magic
-OL,6,G   B: ATL Hawks - MIL Bucks
-OL,7,G   C: CLE Cavaliers - LA Clippers
-OL,8,G   A: 12 241-245 pistett{
-OL,9,G   B: 11 236-240 pistett{
-OL,10,G   C: 15 256-260 pistett{
+OL,4,G 1 Otteluiden maalim{{r{t
+OL,5,G   A: Detroit - Carolina
+OL,6,G   B: Vegas - St.Louis
+OL,7,G   C: Suomi U20 - Slovakia U20
+OL,8,G   A: 8 8 maalia                 196.75
+OL,9,G   B: 6 6 maalia
+OL,10,G   C: 8 8 maalia
 OL,11,G   Poissa: -
-OL,12,BOikeaa voittoyhdistelm{{ ei ole pelattu
-OL,13,K
-OL,14,G 3 Otteluiden maalim{{r{t
-OL,15,G   A: Tshekki U20 - Kanada U20
-OL,16,G   B: USA U20 - Ruotsi U20
-OL,17,G   C: Dallas - NY Rangers
-OL,18,G   A: 6 6 maalia                 923.81
-OL,19,G   B: 8 8 maalia
-OL,20,G   C: 9 9 maalia
-OL,21,G   Poissa: -
+OL,12,K
+OL,13,G 2 Otteluiden pistem{{r{t
+OL,14,G   A: IND Pacers - ORL Magic
+OL,15,G   B: ATL Hawks - MIL Bucks
+OL,16,G   C: CLE Cavaliers - LA Clippers
+OL,17,G   A: 12 241-245 pistett{
+OL,18,G   B: 11 236-240 pistett{
+OL,19,G   C: 15 256-260 pistett{
+OL,20,G   Poissa: -
+OL,21,BOikeaa voittoyhdistelm{{ ei ole pelattu
 OL,22,K
 OL,23,K
 PN,48805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/5
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 5/7
 OL,2,K
 OL,3,CP[IV[N TRIO
-OL,4,G 2 Otteluiden maalim{{r{t
-OL,5,G   A: Florida - Buffalo
-OL,6,G   B: Boston - Edmonton
-OL,7,G   C: Vancouver - Seattle
-OL,8,G   A: 6 6 maalia                 181.62
-OL,9,G   B: 5 5 maalia
-OL,10,G   C: 4 4 maalia
+OL,4,G 3 Otteluiden maalim{{r{t
+OL,5,G   A: Tshekki U20 - Kanada U20
+OL,6,G   B: USA U20 - Ruotsi U20
+OL,7,G   C: Dallas - NY Rangers
+OL,8,G   A: 6 6 maalia                 923.81
+OL,9,G   B: 8 8 maalia
+OL,10,G   C: 9 9 maalia
 OL,11,G   Poissa: -
 OL,12,K
-OL,13,CSUPERTRIPLA
-OL,14,G 1 M{kihyppy, naiset - Garmisch-Partenk
-OL,15,G   1: Voittaja
-OL,16,G   2: 2. sija
-OL,17,G   3: 3. sija
-OL,18,G   1: 12 Stroem Anna-Odine       457.46
-OL,19,G   2: 2 Prevc Nika
-OL,20,G   3: 16 Muu 3. sija
-OL,21,G   Poissa: -
+OL,13,G 2 Otteluiden maalim{{r{t
+OL,14,G   A: Florida - Buffalo
+OL,15,G   B: Boston - Edmonton
+OL,16,G   C: Vancouver - Seattle
+OL,17,G   A: 6 6 maalia                 181.62
+OL,18,G   B: 5 5 maalia
+OL,19,G   C: 4 4 maalia
+OL,20,G   Poissa: -
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 6/7
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 3 Sprintti naiset (p) - Les Rousses
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 2 Dahlqvist Maja           218.57
+OL,9,G   2: 1 Svahn Linn
+OL,10,G   3: 16 Muu 3. sija
+OL,11,G   Poissa: 3, 10, 14
+OL,12,K
+OL,13,G 5 Sprintti miehet (p) - Les Rousses
+OL,14,G   1: Voittaja
+OL,15,G   2: 2. sija
+OL,16,G   3: 3. sija
+OL,17,G   1: 1 Klaebo Johannes           33.74
+OL,18,G   2: 4 Valnes Erik
+OL,19,G   3: 5 Chappaz Jules
+OL,20,G   Poissa: 2, 14, 15
+OL,21,K
+OL,22,K
+OL,23,K
+PN,48807
+SC,0007
+PS,8140
+CT,8,T
+OL,1,D]G     VEDONLY\NNIN TULOKSIA     G 7/7
+OL,2,K
+OL,3,CSUPERTRIPLA
+OL,4,G 1 M{kihyppy, naiset - Garmisch-Partenk
+OL,5,G   1: Voittaja
+OL,6,G   2: 2. sija
+OL,7,G   3: 3. sija
+OL,8,G   1: 12 Stroem Anna-Odine       457.46
+OL,9,G   2: 2 Prevc Nika
+OL,10,G   3: 16 Muu 3. sija
+OL,11,G   Poissa: -
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
 OL,22,K
 OL,23,K

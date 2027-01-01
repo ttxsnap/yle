@@ -3,7 +3,35 @@ PN,50901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          TORSTAI    G 1/5
+OL,1,D]GMeri-Lappi          PERJANTAI  G 1/5
+OL,2,K
+OL,3,BOulussa synnytettyjen lappilaisvauvojen
+OL,4,Bm{{r{ kasvoi - Lapille iso lasku {itien
+OL,5,Bvalinnanvapaudesta
+OL,6,GMeri-Lapin viiden kunnan {ideist{ yli
+OL,7,Gpuolet suuntasi synnytt{m{{n Ouluun
+OL,8,GLapin keskussairaalan sijaan. Lapissa
+OL,9,Gsyntyi vauvoja viimevuotista enemm{n.
+OL,10,FSynnytyssairaalan sulkeminen on
+OL,11,Fk{ym{ss{ kalliiksi Lapissa, jossa
+OL,12,Fmerilappilaiset {idit ovat l{hteneet
+OL,13,Fjoukolla Ouluun synnytt{m{{n. Lasku
+OL,14,Fuhkaa nousta liki miljoonaan euroon.
+OL,15,GSynnytykset lopetettiin
+OL,16,Gmerilappilaisten omassa sairaalassa
+OL,17,GL{nsi-Pohjassa vuoden 2024 lopulla.
+OL,18,GT{m{n j{lkeen julkisessa keskustelussa
+OL,19,Gon ollut mielialaa, ett{ Rovaniemelle
+OL,20,GLapin keskussairaalaan ei alueelta
+OL,21,Gl{hdet{ synnytt{m{{n.
+OL,22,K
+OL,23,K
+OL,26,@lDGNOh
+PN,50902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GMeri-Lappi          TORSTAI    G 2/5
 OL,2,K
 OL,3,BJ{{nmurtajalla Kemiin, lentokoneella
 OL,4,Btakaisin - Meri-Lapin luksuslaivaan
@@ -27,11 +55,11 @@ OL,21,FHarmittavasti l{mp|tila on ollut viime
 OL,22,Faikoina plussan puolella eik{
 OL,23,Fkumpaakaan ollut paljoa tarjolla.
 OL,26,@lDEJOh
-PN,50902
-SC,0002
+PN,50903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          TORSTAI    G 2/5
+OL,1,D]GMeri-Lappi          TORSTAI    G 3/5
 OL,2,K
 OL,3,BAuto suistui kyljelleen radan viereen
 OL,4,BKemiss{ Lapintiell{
@@ -54,11 +82,11 @@ OL,20,Fkyljelleen rautatien viereen.
 OL,21,GPoliisi tutkii onnettomuuteen
 OL,22,Gjohtaneita syit{.
 OL,23,K
-PN,50903
-SC,0003
+PN,50904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          KESKIVIIKKOG 3/5
+OL,1,D]GMeri-Lappi          KESKIVIIKKOG 4/5
 OL,2,K
 OL,3,BAsiakkaat kertovat Wetterin ongelmista:
 OL,4,Bautot viipyv{t, loppuvelat j{{v{t
@@ -81,11 +109,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50904
-SC,0004
+PN,50905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GMeri-Lappi          KESKIVIIKKOG 4/5
+OL,1,D]GMeri-Lappi          KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BValtiovarainministeri| ei k{ynnist{
 OL,4,BKemin esitt{m{{ erityist{
@@ -108,31 +136,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,50905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GMeri-Lappi          KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BSVT: Poliisi tutkii tuhopolttoa
-OL,4,BHaaparannalla - pienkerrostalon
-OL,5,Btulipalossa kaksi vietiin sairaalaan
-OL,6,GTulipalo syttyi tiistain vastaisena
-OL,7,Gy|n{.
-OL,8,FRuotsin yleisradioyhti|n SVT:n mukaan
-OL,9,Fpoliisi tutkii Haaparannalla tiistain
-OL,10,Fvastaisena y|n{ sattunutta
-OL,11,Fpienkerrostalon tulipaloa tuhopolttona.
-OL,12,GEp{iltyj{ ei toistaiseksi ole.
-OL,13,F- On viitteit{ siit{, ett{ palo olisi
-OL,14,Fvoinut saada alkunsa ulkopuolelta,
-OL,15,Fkertoo tutkinnanjohtaja Kimmo Ritj{rvi
-OL,16,FSVT:lle.
-OL,17,GPelastuslaitos sai h{lytyksen tiistaina
-OL,18,Gaamuy|ll{ kello 2.30 Ruotsin aikaa.
-OL,19,FKolme asukasta pelastettiin
-OL,20,Fparvekkeilta tikkaiden avulla.
-OL,21,FPienkerrostalossa on yhteens{ kahdeksan
-OL,22,Fasuntoa.
-OL,23,K
-OL,26,@ldGOOhud@AOh
