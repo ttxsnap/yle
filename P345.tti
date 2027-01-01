@@ -1,30 +1,220 @@
 DE,Yle TV1 HD
-PN,34500
-SC,0000
+PN,34501
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 14.00 Musiikkiaitio
-OL,5,GJuontajana Joni Timonen. L{hde mukaan
+OL,4,BKlo 08.05 Aamusoitto
+OL,5,GTurina: Fandanguillo (Osmo Palmu,
+OL,6,Gkitara).
+OL,7,K
+OL,8,GPalmgren: Tammikuu "Uuden vuoden
+OL,9,Gkellot" sarj. Aurinkoa ja pilvi{ (Izumi
+OL,10,GTateno, piano).
+OL,11,K
+OL,12,GDubois: Jo vanha vuosi mennyt on (Kari
+OL,13,GKarjalainen, trumpetti, ja Kalevi
+OL,14,GKiviniemi, urut).
+OL,15,K
+OL,16,GDufay (sov. Savall): Ce jour de l'an
+OL,17,G(T{n{ uudenvuodenp{iv{n{) (Hesperion
+OL,18,GXXI/Jordi Savall).
+OL,19,K
+OL,20,GMendelssohn: Neujahrslied (Uudenvuoden
+OL,21,Glaulu) (Leipzigin radiokuoro/Horst
+OL,22,GNeumann).
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 09.04 Muistojen bulevardi
+OL,5,GDrake: It was a very good year (Frank
+OL,6,GSinatra).
+OL,7,GBerlin: This year's kisses (Nina
+OL,8,GSimone).
+OL,9,GBrandt/Morgan: Happy new year (Spike
+OL,10,GJones).
+OL,11,GR~no/Ahllrott: Ett gott nytt }r (Edvard
+OL,12,GPersson).
+OL,13,GK{rki: Toivematka (Eila Pienim{ki).
+OL,14,GBrel: La valse a mille temps (Jacques
+OL,15,GBrel).
+OL,16,GWhite: This will be our year (The
+OL,17,GZombies).
+OL,18,GLindqvist: Rai rii - oikea pakkasy|
+OL,19,G(Cumulus).
+OL,20,GKansans{v.: Auld lang syne (Duke
+OL,21,GEllington).
+OL,22,GParker/Catron/Frierson: New Year's
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@vDHPqp
+PN,34503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Jumalanpalvelus Turun
+OL,5,BMikaelinkirkosta
+OL,6,GLiturgina pastori Tanja Vainio.
+OL,7,GSaarnaajana kirkkoherra Jouni
+OL,8,GLehikoinen. Kanttorina Jouni
+OL,9,GKuorikoski. Urkurina Marko Hakanp{{.
+OL,10,GVirret: 38; 134; 42; 954; 229.
+OL,11,A---------------------------------------
+OL,12,BKlo 11.00 Narrin aamulaulu -
+OL,13,BJoululauluja ovelta ovelle
+OL,14,GPienoisromaanillaan A Christmas Carol
+OL,15,G(1843) (Joulukertomus) Charles Dickens
+OL,16,Gloi "oikean joulun" mallin.
+OL,17,GViktoriaaninen aika hurmaantui joulusta
+OL,18,Gja sen viettoon liitetyist{ uusista
+OL,19,Gtavoista, mutta todellisuudessa moni
+OL,20,Gk{yt{nne versoi vanhoista juurista.
+OL,21,GYksi t{llainen perinne oli Carol
+OL,22,GSingers, sill{ ainakin jo keskiaikana
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@xdBEO]SO]
+PN,34504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.15 Musiikkikamari: Uudelle
+OL,5,Bvuodelle
+OL,6,GJ. Strauss, vanh.: Neujahrs-Polka
+OL,7,G(Uudenvuoden polkka) (Tukholman
+OL,8,GStrauss-ork./Mika Eichenholz).
+OL,9,K
+OL,10,GNielsen: Juhla-alkusoitto (Mina Miller,
+OL,11,Gpiano).
+OL,12,K
+OL,13,GSupp`: Wiener Jubel (Wienin
+OL,14,Gfilharmonikot/Zubin Mehta).
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34505
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.30 Tiedeykk|nen: Aurinkovoiman
+OL,5,Bvallankumous etenee - ratkaisevatko
+OL,6,Buudenlaiset akut energian varastoinnin?
+OL,7,GAurinkopaneelit tuottavat maailmassa jo
+OL,8,Genemm{n s{hk|{ kuin kaikki
+OL,9,Gydinvoimalat. Miten aurinkovoimasta
+OL,10,Gtuli historian nopeimmin kasvava
+OL,11,Genergiamuoto?
+OL,12,K
+OL,13,G\ljyn hintakriisi vauhdittaa
+OL,14,Guusiutuvia. R{j{hdysm{inen kasvu
+OL,15,Gkuitenkin hidastuu, sill{ nykyiset
+OL,16,Gs{hk|verkot eiv{t taivu suuriin tehon
+OL,17,Gvaihteluihin. Akkuteknologian kehitys
+OL,18,Gvoi tarjota tulevina vuosina
+OL,19,Gratkaisuja.
+OL,20,K
+OL,21,GHaastateltavana teknillisen fysiikan
+OL,22,Gemeritusprofessori Peter Lund sek{
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+OL,26,@mdJUOh
+PN,34506
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.20 Yksi on hyv{{ seuraa
+OL,5,GGilberto/Jorge/Moura: Novas ideias
+OL,6,G(Bebel Gilberto & Seu Jorge).
+OL,7,K
+OL,8,GHarrison: Nouveau swing (Donald
+OL,9,GHarrison, alttosaksofoni, Anthony
+OL,10,GWonsey, Piano, Christian McBride,
+OL,11,Gkontrabasso, ja Carl Allen, rummut).
+OL,12,K
+OL,13,GGigi D'Alessio: Un nuovo bacio.
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34507
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 13.35 Kirjani tarina
+OL,5,GNatsi-Saksan miehitt{m{ss{ Pariisissa
+OL,6,Gnuori kirjailijan urasta haaveileva
+OL,7,GLucien varastaa antikvariaatista vanhan
+OL,8,Gkirjan ja huomaa, ett{ h{n voi kirjan
+OL,9,Gvoimalla muuttaa ihmiskohtaloita.
+OL,10,K
+OL,11,GSilm{t-romaani kertoo miehitetyn
+OL,12,GPariisiin kahviloiden, tunnettujen
+OL,13,Gfilosofien ja kirjailijoiden
+OL,14,Gkaupungista, joissa arvoitukset,
+OL,15,Gtuttujen ihmisten katoamiset ja
+OL,16,Gpetokset punoutuvat el{v{ksi
+OL,17,Gkuvaukseksi sodasta ja sen j{lkeisist{
+OL,18,Gkipeist{ vuosikymmenist{.
+OL,19,K
+OL,20,GKirjani tarinan vieraana kirjailija
+OL,21,GHeikki K{nn|.
+OL,22,K
+OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
+PN,34508
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/8
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Musiikkiaitio: Aika
+OL,5,GJuontajana Heikki Puskala. L{hde mukaan
 OL,6,Gmusiikin maailmankiertueelle.
 OL,7,GL{hetyksess{ mukana my|s
 OL,8,Gkulttuurikokemuksia ja kurkistuksia
-OL,9,Gkonsertin kulisseihin.
+OL,9,Gkonserttien kulisseihin.
 OL,10,K
 OL,11,K
-OL,12,K
-OL,13,K
-OL,14,GDjavan: O grande bem.
-OL,15,K
-OL,16,GSkoglund: Vart ska du (La La Lars).
-OL,17,K
-OL,18,GK{h{r{: Hopeinen laulu (Pirjo
-OL,19,GAittom{ki).
-OL,20,K
-OL,21,GHirvonen: Mets{n tytt| (P{ivi
-OL,22,GHirvonen).
+OL,12,GDrake: It was a very good year (Willie
+OL,13,GNelson).
+OL,14,K
+OL,15,GCosta: Ano novo (Hotel Bossa Nova).
+OL,16,K
+OL,17,GBrandqvist: Memories (Emil Brandqvist
+OL,18,GTrio ja Maija Kauhanen).
+OL,19,K
+OL,20,GJohanna Juhola: A brighter future.
+OL,21,K
+OL,22,GLaitinen: Aika (Freija).
 OL,23,A]CRadio 1:n ohjelmat klo 15 j{lkeen 346
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

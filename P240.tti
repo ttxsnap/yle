@@ -17,11 +17,11 @@ OL,11,GKampparit     11  3  1  7  51-62   7
 OL,12,GWP 35         11  1  1  9  29-77   3
 OL,13,GOLS           12  0  0 12  34-112  0
 OL,14,K
-OL,15,Bla 2.1.2027
+OL,15,Bla 2.1.
 OL,16,GNaruker{     - Botnia       Fklo 15.00
 OL,17,GOLS          - Kampparit    Fklo 15.00
 OL,18,GAkilles      - HIFK         Fklo 17.00
-OL,19,Bsu 3.1.2027
+OL,19,Bsu 3.1.
 OL,20,GNaruker{     - JPS          Fklo 13.00
 OL,21,GOLS          - WP 35        Fklo 15.00
 OL,22,GVeiter{      - Botnia       Fklo 16.00
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GMIESTEN BANDYLIIGA  G 2/4
 OL,2,K
-OL,3,BPISTEP\RSSI 27.12.
+OL,3,BPISTEP\RSSI 27.12.2026
 OL,4,K
 OL,5,GLiimatainen TeroFVeiter{  B 25+ 20= 45
 OL,6,GKivenjuuri LauriFHIFK     B 13+ 10= 23
@@ -65,11 +65,11 @@ OL,5,GAkilles        4  4  0  0  39-4   8
 OL,6,GKampparit/JPS  4  2  0  2  11-27  4
 OL,7,GSudet          4  0  0  4   9-28  0
 OL,8,K
-OL,9,Bla 16.1.2027
+OL,9,Bla 16.1.
 OL,10,GAkilles      - Sudet        Fklo 11.00
 OL,11,GSudet        - Kampparit/JPSFklo 14.00
 OL,12,GKampparit/JPS- Akilles      Fklo 17.00
-OL,13,Bla 13.2.2027
+OL,13,Bla 13.2.
 OL,14,GKampparit/JPS- Sudet        Fklo 11.00
 OL,15,GSudet        - Akilles      Fklo 14.00
 OL,16,GAkilles      - Kampparit/JPSFklo 17.00
@@ -86,7 +86,7 @@ PS,8140
 CT,8,T
 OL,1,B]DJ[[PALLO ]GNAISTEN BANDYLIIGA  G 4/4
 OL,2,K
-OL,3,BPISTEP\RSSI 19.12.
+OL,3,BPISTEP\RSSI 19.12.2026
 OL,4,K
 OL,5,GNiemi Martta    FAkilles  B 12+  5= 17
 OL,6,GLempinen Iina   FAkilles  B  6+  4= 10

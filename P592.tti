@@ -5,33 +5,6 @@ PS,8140
 CT,8,T
 OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 1/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
-OL,3,F31.12.2026 - 31.12.2026
-OL,4,F\r|, Saaristomeri
-OL,5,GPuolustusvoimat ampuu
-OL,6,Glaivatykist|aseilla \r|n ampuma-
-OL,7,Galueilla 31.12.2026 klo 10:00 - 20:00.
-OL,8,GVaarallisen alueen vasen raja ulottuu
-OL,9,G30km (16NM) et{isyydelle Sn}ld| -
-OL,10,GBengtsk{r linjaa ja vaarallisen alueen
-OL,11,Goikea raja ulottuu 40km (22NM)
-OL,12,Get{isyydelle V{n| - F{storna linjaa.
-OL,13,GAmpuva joukko-osasto on
-OL,14,GRannikkolaivasto.
-OL,15,GLis{tietoja p. 0299 316 100 ja Meri-VHF
-OL,16,Gkanavalla 16.
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/10
-OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F3.1.2027 - 4.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
 OL,5,GPuolustusvoimat ampuu
@@ -53,11 +26,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59203
-SC,0003
+PN,59202
+SC,0002
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 2/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F5.1.2027 - 9.1.2027
 OL,4,FPahkaj{rvi, Kouvola
@@ -80,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59204
-SC,0004
+PN,59203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 3/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -107,11 +80,11 @@ OL,20,Gj{{k{rirykmentti.
 OL,21,GLis{tietoja p. 0299 421 803.
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59205
-SC,0005
+PN,59204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 4/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 12.1.2027
 OL,4,FSantahamina, Helsinki
@@ -134,11 +107,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59206
-SC,0006
+PN,59205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 6/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 5/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F8.1.2027 - 9.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -161,11 +134,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59207
-SC,0007
+PN,59206
+SC,0006
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 7/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 6/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F11.1.2027 - 14.1.2027
 OL,4,FH{til{, H{meenlinna
@@ -188,11 +161,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59208
-SC,0008
+PN,59207
+SC,0007
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 8/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 7/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F12.1.2027 - 13.1.2027
 OL,4,F\r|, Saaristomeri
@@ -215,11 +188,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59209
-SC,0009
+PN,59208
+SC,0008
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 9/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 8/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F14.1.2027 - 14.1.2027
 OL,4,FIlveskallio, Hattula
@@ -242,11 +215,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,V]D         S{{ ja liikenne s. 400 >>>
-PN,59210
-SC,0010
+PN,59209
+SC,0009
 PS,8140
 CT,8,T
-OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G10/10
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G 9/10
 OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
 OL,3,F14.1.2027 - 15.1.2027
 OL,4,FKirkonmaa-Rankki, Suomenlahti
@@ -264,6 +237,33 @@ OL,15,GAmpuva joukko-osasto on
 OL,16,GRannikkolaivasto.
 OL,17,GLis{tietoja p. 0299 317 100 ja Meri-VHF
 OL,18,Gkanavalla 16.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,V]D         S{{ ja liikenne s. 400 >>>
+PN,59210
+SC,0010
+PS,8140
+CT,8,T
+OL,1,T]G     PUOLUSTUSVOIMIEN TIEDOTUS G10/10
+OL,2,V]D     AMPUMA- JA MELUTIEDOTTEET
+OL,3,F15.1.2027 - 28.1.2027
+OL,4,FVuosanka, Kuhmo
+OL,5,GPuolustusvoimat ampuu jalkav{en aseilla
+OL,6,Gja r{j{ytt{{ Vuosangan ampuma-alueella
+OL,7,G15.-28.1.2027 p{ivitt{in kello 09:00-
+OL,8,G23:00.
+OL,9,GK{yt|ss{ ovat vaaralliset alueet 1, 4
+OL,10,Gja 6. Vaarallinen alue on merkitty
+OL,11,Gmaastoon kieltotauluilla ja puihin
+OL,12,Gmaalatuilla keltaisilla merkeill{.
+OL,13,GAmpuva joukko-osasto on
+OL,14,GMaanpuolustuskorkeakoulu.
+OL,15,GLis{tietoja p. 0299 451 870 tai 0299
+OL,16,G745 1170.
+OL,17,K
+OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K

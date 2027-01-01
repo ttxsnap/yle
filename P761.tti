@@ -5,7 +5,7 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 1/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 1.1. kl. 6
 OL,4,WW +/o//!
 OL,5,K
 OL,6,GV{dret {r ostadigt. Det f|rekommer
@@ -13,15 +13,15 @@ OL,7,Gtidvis regn, sn|blandat regn eller
 OL,8,Gsn|fall n{stan i hela landet under de
 OL,9,Gn{rmaste dygnet.
 OL,10,K
-OL,11,FUtsikterna fram till i morgon kv{ll:G
+OL,11,FUtsikterna fram till i morgon bitti:G
 OL,12,K
-OL,13,FI landets s|dra del:G
-OL,14,GMulet och allm{nt regn eller duggregn.
-OL,15,GI morgon bitti tillf{lligt regn bara
-OL,16,Glokalt, men p} dagen }ter allm{nt regn
-OL,17,Geller sn|blandat regn. Senare p}
-OL,18,Geftermiddagen fr}n sydv{st mest
-OL,19,Guppeh}ll. Temperaturen {r +1...+4
+OL,13,FI landets s|dra och mellersta delar:G
+OL,14,GMulet och tidvis regn, i landets
+OL,15,Gmellersta del ocks} sn|fall. Senare p}
+OL,16,Geftermiddagen sn|ar det ocks} i sydost.
+OL,17,GP} kv{llen fr}n sydv{st {ndast lokalt
+OL,18,Gregnskurar eller sn|byar, annars
+OL,19,Guppeh}ll. Temperaturen {r 0...+4
 OL,20,Ggrader. Svag eller m}ttlig vind mellan
 OL,21,Gsyd och ost.
 OL,22,K
@@ -32,25 +32,25 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 2/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 1.1. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,FI landets mellersta del samt i v{stra
-OL,7,Fdelen av Norra \sterbotten och
-OL,8,FKajanaland:G
-OL,9,GMulet och p} monga h}ll regn eller
-OL,10,Gsn|fall. Temperaturen {r -2...+2
-OL,11,Ggrader. Svag eller m}ttlig ostlig till
-OL,12,Gsydostlig vind.
-OL,13,K
-OL,14,FI Nord|stra \sterbotten och Lappland:G
-OL,15,GMulet och mest uppeh}ll, i norra
-OL,16,GLappland spricker molnt{cket lokalt upp
-OL,17,Gfr}n natten. I morgon bitti s|derifr}n
-OL,18,Gsn|fall, i norra Lappland f|rst i
-OL,19,Gkv{ll. Temperaturen {r -2...-10 grader,
-OL,20,Gi norra Lappland mest -8...-15 grader.
-OL,21,GSvag till m}ttlig vind omkring ost.
+OL,6,FI landets norra del:G
+OL,7,GMulet och s|derifr}n sn|fall, i norra
+OL,8,GLappland f|rst fr}n i kv{ll.
+OL,9,GTemperaturen {r mest 0...-7 grader, i
+OL,10,Gnorra Lappland  -8...-15 grader. Svag
+OL,11,Gtill m}ttlig vind omkring ost.
+OL,12,K
+OL,13,CTrafikv{dret:G
+OL,14,GV{glaget {r d}ligt i landskapen
+OL,15,GBirkaland, Mellersta Finland, Norra
+OL,16,GSavolax, S|dra \sterbotten,
+OL,17,G\sterbotten, Mellersta \sterbotten,
+OL,18,GNorra \sterbotten och Kajanaland och i
+OL,19,Gs|dra Lappland p.g.a. sn|fall eller
+OL,20,Gsn|blandat regn.
+OL,21,K
 OL,22,K
 OL,23,K
 PN,76103
@@ -59,21 +59,21 @@ PS,8140
 CT,8,T
 OL,1, S `"rr(  G                       G 3/3
 OL,2,D]S$.-b  GMeteorologiska Institutet
-OL,3,D]Wx||}0 GV{derprognosen 31.12. kl. 22
+OL,3,D]Wx||}0 GV{derprognosen 1.1. kl. 6
 OL,4,WW +/o//!
 OL,5,K
-OL,6,CTrafikv{dret:G
-OL,7,GV{glaget {r d}ligt eller blir i natt
-OL,8,Gd}ligt i landets mellersta del och i
-OL,9,Glandskapen Norra \sterbotten och
-OL,10,GKajanaland p.g.a. sn|fall eller
-OL,11,Gsn|blandat regn.
-OL,12,K
-OL,13,GV{glaget blir d}ligt p} eftermiddagen i
-OL,14,Glandskapen P{ij{nne-Tavastland,
-OL,15,GKymmenedalen, S|dra Karelen och
-OL,16,GLappland p.g.a. sn|fall eller
-OL,17,Gsn|blandat regn.
+OL,6,GV{glaget blir d}ligt fr}n och med
+OL,7,Gmiddagen i mellersta Lappland p.g.a.
+OL,8,Gsn|fall eller sn|blandat regn.
+OL,9,K
+OL,10,GV{glaget blir d}ligt fr}n och med
+OL,11,Gkv{llen i landskapen Kymmenedalen,
+OL,12,GS|dra Karelen, S|dra Savolax och Norra
+OL,13,GKarelen och i norra Lappland p.g.a.
+OL,14,Gsn|fall.
+OL,15,K
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

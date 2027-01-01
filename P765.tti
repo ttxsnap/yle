@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,76501
-SC,0001
+PN,76500
+SC,0000
 PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 31.12 kl. 20
+OL,3,T*/%D]CF|rhandsvarningar 1.1 kl. 5
 OL,4,K
-OL,5,GI landets mellersta del och i
-OL,6,Glandskapen Norra \sterbotten och
-OL,7,GKajanaland {r p} fredag sannolikheten
-OL,8,G60 % f|r d}ligt v{glag p.g.a. sn|fall
-OL,9,Geller sn|blandat regn.
-OL,10,K
-OL,11,GI landskapen P{ij{nne-Tavastland,
-OL,12,GKymmenedalen, S|dra Karelen och
-OL,13,GLappland {r p} fredag sannolikheten
-OL,14,G60 % f|r d}ligt v{glag p.g.a. sn|fall
-OL,15,Geller sn|blandat regn.
-OL,16,K
-OL,17,GI landets norra del {r p} l|rdag
-OL,18,Gsannolikheten 40 % f|r d}ligt v{glag
-OL,19,Gp.g.a. sn|fall.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,76502
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,2,Tj5$F]DMeteorologiska institutet
-OL,3,T*/%D]CF|rhandsvarningar 31.12 kl. 20
-OL,4,K
-OL,5,GI landets |stra del och i landskapen
-OL,6,GEgentliga Finland, Satakunta, Nyland,
-OL,7,GEgentliga Tavastland, P{ij{nne-
-OL,8,GTavastland, Birkaland och Mellersta
-OL,9,GFinland {r p} s|ndag sannolikheten 20 %
-OL,10,Gf|r d}ligt v{glag p.g.a. sn|fall eller
-OL,11,Gsn|blandat regn.P} v{stra Finska viken
-OL,12,Goch norra \stersj|n |stra delen {r
-OL,13,Gsannolikheten p} fredag och l|rdag 30 %
-OL,14,Gf|r h}rd sydv{stlig vind.
-OL,15,K
-OL,16,GF|rhandsvarningarna g{ller tiden efter
-OL,17,Gdet n{rmaste dygnet.
-OL,18,K
-OL,19,K
+OL,5,GI landets norra del {r p} l|rdag
+OL,6,Gsannolikheten 40 % f|r d}ligt v{glag
+OL,7,Gp.g.a. sn|fall.
+OL,8,K
+OL,9,GI landets |stra del och i landskapen
+OL,10,GEgentliga Finland, Satakunta, Nyland,
+OL,11,GEgentliga Tavastland, P{ij{nne-
+OL,12,GTavastland, Birkaland, Mellersta
+OL,13,GFinland, S|dra \sterbotten och
+OL,14,GKajanaland {r p} s|ndag sannolikheten
+OL,15,G20 % f|r d}ligt v{glag p.g.a. sn|fall
+OL,16,Geller sn|blandat regn.
+OL,17,K
+OL,18,GF|rhandsvarningarna g{ller tiden efter
+OL,19,Gdet n{rmaste dygnet.
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G  Varningar just nu 761 och 762
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

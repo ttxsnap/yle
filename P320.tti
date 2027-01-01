@@ -1,58 +1,30 @@
 DE,Yle TV1 HD
-PN,32001
+PN,32000
 SC,0000
 PS,8140
-CT,8,T
 OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B22.35 Vuosi vaihtuu 2026
-OL,3,G       00.15 Keikalla Vesterinen Yhtyei
-OL,4,G       07.00 Yksityinen Koivisto
-OL,5,G       08.00 Avara luonto: El{inten per
-OL,6,G TV2  B23.25 Metsuri
-OL,7,G       06.20 Meid{n maamme - V}rt land
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 1.1.
-OL,10,G TeemaB23.00 Eppu Normaali: j{{hyv{iset
-OL,11,G Fem   07.44 Kysy l{{k{rilt{ terveydest
-OL,12,G       08.28 Lepplaxin hippi
-OL,13,G       09.13 Egenland
-OL,14,G MTV3 B23.20 Suurmestari: Comeback
-OL,15,G       00.10 Suurmestari UK: Uuden vuod
-OL,16,G 4    B23.40 Vilkku-Maa Nokia Arenalla
-OL,17,G       02.30 Poliisit 2022 (7)
-OL,18,G SUB  B22.50 Elokuva: Corrective Measur
-OL,19,G       00.40 Liikennepoliisit UK
-OL,20,G Jim  B23.35 Ketonen & Myllyrinne
-OL,21,G       00.10 Kuppilat kuntoon, Gordon R
-OL,22,G Ava  B23.40 Big Brother Suomi
-OL,23,G       00.35 Murha paratiisissa
+OL,2,G TV1  B07.00 Yksityinen Koivisto
+OL,3,G       08.00 Avara luonto: El{inten per
+OL,4,G       08.51 El{v{ arkisto: Sujutteli s
+OL,5,G       09.00 Hullu mies tuo Laukkanen
+OL,6,G TV2  B06.20 Meid{n maamme - V}rt land
+OL,7,G       06.50 Pikku Kakkonen
+OL,8,G       06.51 Nimip{iv{onnittelu: 1.1.
+OL,9,G       06.53 Humps (S)
+OL,10,G TeemaB07.44 Kysy l{{k{rilt{ terveydest
+OL,11,G Fem   08.28 Lepplaxin hippi
+OL,12,G       09.13 Egenland
+OL,13,G       09.43 Gamb{mark: Kulissien takan
+OL,14,G MTV3 B06.55 Fr|belin Palikat
+OL,15,G       07.45 Lucky Luken uudet seikkail
+OL,16,G 4    B06.00 Bing
+OL,17,G       06.05 Bing
+OL,18,G SUB  B06.00 MTV s{{kamera
+OL,19,G       07.30 Professori Balthazar
+OL,20,G Jim  B09.00 Suomen huutokauppakeisari
+OL,21,G       09.50 IS esitt{{: Sain sen video
+OL,22,G Ava  B03.30 MTV Uutiset Live
+OL,23,G       06.00 MTV Uutiset Live
 OL,24,
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,32002
-SC,0000
-PS,8140
-CT,8,T
-OL,1,G            CNyt ja seuraavaksi
-OL,2,G TV1  B22.35 Vuosi vaihtuu 2026
-OL,3,G       00.15 Keikalla Vesterinen Yhtyei
-OL,4,G       07.00 Yksityinen Koivisto
-OL,5,G       08.00 Avara luonto: El{inten per
-OL,6,G TV2  B23.25 Metsuri
-OL,7,G       06.20 Meid{n maamme - V}rt land
-OL,8,G       06.50 Pikku Kakkonen
-OL,9,G       06.51 Nimip{iv{onnittelu: 1.1.
-OL,10,G TeemaB23.00 Eppu Normaali: j{{hyv{iset
-OL,11,G Fem   07.44 Kysy l{{k{rilt{ terveydest
-OL,12,G       08.28 Lepplaxin hippi
-OL,13,G       09.13 Egenland
-OL,14,      G(16)BA
-OL,15,K
-OL,16,     B  Torstai 7.1.B
-OL,17, 06.25GYlen aamuETFA
-OL,18, 09.30GMark ja LutherETBA
-OL,19, 10.00GIlmaston muuttajatETBA
-OL,20, 11.00GSeitsem{ntoistaG(12)ET
-OL,21, 11.53GDigitreenitETBA
-OL,22, 12.30GKaunotar ja kroisosG(7)FA
-OL,23,A]C    TV-ohjelmien hakemisto s.C300

@@ -1,28 +1,56 @@
 DE,Yle TV1 HD
-PN,41400
+PN,41401
 SC,0000
 PS,8140
+CT,8,T
 OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CLiikennes{{ 31.12.2026 klo 20.07
+OL,3,T*/%D]CLiikennes{{ 01.01.2027 klo 05.23
 OL,4,K
 OL,5,CLiikennes{{ p{{teill{ l{hivuorokauden
 OL,6,Caikana:
 OL,7,K
-OL,8,GAjokeli on huono tai muuttuu y|ll{
-OL,9,Ghuonoksi maan keskiosassa sek{ Pohjois-
-OL,10,GPohjanmaan ja Kainuun maakunnissa lumi-
-OL,11,Gtai r{nt{sateen vuoksi.
-OL,12,K
-OL,13,GAjokeli muuttuu huonoksi huomenna
-OL,14,Giltap{iv{ll{ ja P{ij{t-H{meen,
-OL,15,GKymenlaakson, Etel{-Karjalan ja Lapin
-OL,16,Gmaakunnissa lumi- tai r{nt{sateen
-OL,17,Gvuoksi.
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
+OL,8,GAjokeli on huono Pirkanmaan, Keski-
+OL,9,K
+OL,10,GTy|koneita liikenteen seassa
+OL,11,GNopeusrajoitus: 50 km/h
+OL,12,GMatka, jolla nopeusrajoitus voimassa:
+OL,13,G1500 m
+OL,14,K
+OL,15,GAjankohta: 16.06.2026 - 30.06.2027.
+OL,16,GTy|aika: ma-pe 06:00-21:00
+OL,17,K
+OL,18,GFintraffic Tieliikennekeskus Tampere
+OL,19,GPuh: 02002100
+OL,20,GS{hk|posti:
+OL,21,Gtampere.liikennekeskus*fintraffic.fi
+OL,22,K
+OL,23,K
+PN,41402
+SC,0000
+PS,8140
+CT,8,T
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,2,Tj5$F]DIlmatieteen laitos
+OL,3,T*/%D]CLiikennes{{ 01.01.2027 klo 05.23
+OL,4,K
+OL,5,CLiikennes{{ p{{teill{ l{hivuorokauden
+OL,6,Caikana:
+OL,7,K
+OL,8,GAjokeli on huono Pirkanmaan, Keski-
+OL,9,GSuomen, Pohjois-Savon, Etel{-
+OL,10,GPohjanmaan, Pohjanmaan, Keski-
+OL,11,GPohjanmaan, Pohjois-Pohjanmaan ja
+OL,12,GKainuun maakunnissa sek{ Etel{-Lapissa
+OL,13,Glumisateen vuoksi.
+OL,14,K
+OL,15,GAjokeli muuttuu huonoksi keskip{iv{st{
+OL,16,Galkaen Keski-Lapissa lumisateen vuoksi.
+OL,17,K
+OL,18,GAjokeli muuttuu huonoksi illasta alkaen
+OL,19,GKymenlaakson, Etel{-Karjalan, Etel{-
+OL,20,GSavon ja Pohjois-Karjalan maakunnissa
+OL,21,Gsek{ Pohjois-Lapissa lumisateen vuoksi.
 OL,22,K
 OL,23,D]G    Fintrafficin ties{{ s. 410-413
 OL,24,

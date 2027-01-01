@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,40901
-SC,0001
+PN,40900
+SC,0000
 PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 31.12. klo 20
+OL,3,T*/%D]CEnnakkovaroitukset 1.1. klo 5
 OL,4,K
-OL,5,GMaan keskiosassa sek{ Pohjois-
-OL,6,GPohjanmaan ja Kainuun maakunnissa
-OL,7,Ghuonon ajokelin todenn{k|isyys on 60 %
-OL,8,Gperjantaina lumi- tai r{nt{sateen
-OL,9,Gvuoksi.
-OL,10,K
-OL,11,GP{ij{t-H{meen, Kymenlaakson, Etel{-
-OL,12,GKarjalan ja Lapin maakunnissa huonon
-OL,13,Gajokelin todenn{k|isyys on 60 %
-OL,14,Gperjantaina lumi- tai r{nt{sateen
-OL,15,Gvuoksi.
+OL,5,GMaan pohjoisosassa huonon ajokelin
+OL,6,Gtodenn{k|isyys on 40 % lauantaina
+OL,7,Glumisateen vuoksi.
+OL,8,K
+OL,9,GMaan it{osassa sek{ Varsinais-Suomen,
+OL,10,GSatakunnan, Uudenmaan, Kanta-H{meen,
+OL,11,GP{ij{t-H{meen, Pirkanmaan, Keski-
+OL,12,GSuomen, Etel{-Pohjanmaan ja Kainuun
+OL,13,Gmaakunnissa huonon ajokelin
+OL,14,Gtodenn{k|isyys on 20 % sunnuntaina
+OL,15,Glumi- tai r{nt{sateen vuoksi.
 OL,16,K
-OL,17,GMaan pohjoisosassa huonon ajokelin
-OL,18,Gtodenn{k|isyys on 40 % lauantaina
-OL,19,Glumisateen vuoksi.
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K
-PN,40902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,T~}4T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,2,Tj5$F]DIlmatieteen laitos
-OL,3,T*/%D]CEnnakkovaroitukset 31.12. klo 20
-OL,4,K
-OL,5,GMaan it{osassa sek{ Varsinais-Suomen,
-OL,6,GSatakunnan, Uudenmaan, Kanta-H{meen,
-OL,7,GP{ij{t-H{meen, Pirkanmaan ja Keski-
-OL,8,GSuomen maakunnissa huonon ajokelin
-OL,9,Gtodenn{k|isyys on 20 % sunnuntaina
-OL,10,Glumi- tai r{nt{sateen
-OL,11,Gvuoksi.Suomenlahden l{nsiosassa ja
-OL,12,GPohjois-It{meren it{osassa kovan
-OL,13,Glounaistuulen todenn{k|isyys on 30 %
-OL,14,Gperjantaina ja lauantaina.
-OL,15,K
-OL,16,GEnnakkovaroitukset koskevat seuraavan
-OL,17,G24 tunnin j{lkeist{ aikaa.
-OL,18,K
+OL,17,GEnnakkovaroitukset koskevat seuraavan
+OL,18,G24 tunnin j{lkeist{ aikaa.
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,D]G  Voimassaolevat varoitukset s. 401
+OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

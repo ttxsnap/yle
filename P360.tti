@@ -1,30 +1,137 @@
 DE,Yle TV1 HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]AYle Teema & Fem         To 31.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/5
+OL,2,Qj5$S]AYle Teema & Fem           Pe 1.1.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 21.00 Becoming Led ZeppelinA(12)
-OL,5,GDokumentti Led Zeppelinin noususta
-OL,6,Gmaailman kuumimmaksi rockb{ndiksi.
-OL,7,GB{ndin j{senet kertovat lapsuudestaan
-OL,8,Gsodanj{lkeisess{ Britanniassa ja
-OL,9,Gtapaamisestaan 1968. Mukana runsaasti
-OL,10,Gennen julkaisematonta
-OL,11,Gkeikkamateriaalia. (U)
+OL,4,BKlo 18.15 Sata p{iv{{ kotonaA(7)
+OL,5,GNike karkaa katoa, ja Staffan
+OL,6,Gosoittautuu hyv{ksi yst{v{ksi.
+OL,7,A---------------------------------------
+OL,8,BKlo 18.23 Aikamatka: NoitajahtiA(7)
+OL,9,G7/8. Paavi Peterin valtakunta.
+OL,10,GYst{vykset ovat vankeina nykyajan
+OL,11,GDrag|rin koulussa, jota johtavat
+OL,12,Gabbedissa ja apotti Frans. Piispa Peter
+OL,13,Gpuolestaan on keskiajalla haaveilemassa
+OL,14,Gikuisesta vallasta ja kunniasta.
+OL,15,A---------------------------------------
+OL,16,BKlo 18.51 Ruotsi tutkii
+OL,17,GPFAS-yhdisteit{ on kaikkialla
+OL,18,Gymp{rist|ss{ ja kehoissamme - ja ne
+OL,19,Gvoivat lis{t{ sy|p{riski{.
+OL,20,GToksikologian dosentti Mattias \berg
+OL,21,Gselitt{{ riskit ja testaa oman verens{
+OL,22,GPFAS-pitoisuudet.
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+OL,26,@sdBEo|
+PN,36002
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/5
+OL,2,Qj5$S]AYle Teema & Fem           Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.00 Ei myyt{v{n{
+OL,5,GOsa 2/2: Koti-ik{v{. Ruotsalaisen
+OL,6,Gdokumentin toisessa osassa tavataan
+OL,7,GTornionjokilaaksosta muualle
+OL,8,Gmuuttaneita ihmisi{, jotka omistavat
+OL,9,Gedelleen kiinteist|j{
+OL,10,Gsynnyinseudullaan, mutta eiv{t halua
+OL,11,Gmyyd{ niit{. T: SVT, 2021 (U)
 OL,12,A---------------------------------------
-OL,13,BKlo 23.00 Eppu Normaali: j{{hyv{iset
-OL,14,BRatinassaET
-OL,15,GSuomirockin kivijalka Eppu Normaali
-OL,16,Gesiintyi viimeist{ kertaa elokuussa
-OL,17,G2026 Tampereella, Ratinan stadionilla.
-OL,18,GKonsertissa kuultiin keskeiset Eppujen
-OL,19,Gbiisit kuten Kitara, taivas ja t{hdet
-OL,20,Gja Poliisi pamputtaa taas.
+OL,13,BKlo 19.40 S{landerA(7)
+OL,14,G5/7. Ylikomisario S{lander pit{{
+OL,15,Gtiedotustilaisuuden Kaskisten
+OL,16,Gpoliisiasemalla. H{n jututtaa my|s
+OL,17,Gterveyskeskuksen Eivoria. Voiko murhien
+OL,18,Gja Henrikin katoamisen v{lill{ olla
+OL,19,Gyhteys?
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/5
+OL,2,Qj5$S]AYle Teema & Fem           Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 20.00 La Favorita - unelmien
+OL,5,BravintolaA(7)
+OL,6,GKausi 1, 3/12. Juhlahumua. Elenan ja
+OL,7,GJulion uhkayritys saada ravintolalle
+OL,8,Gn{kyvyytt{ kysyy hyvi{ hermoja, sill{
+OL,9,Gpeliss{ on niin paljon. Kaikki on l{hes
+OL,10,Gt{ydellist{, mutta silti ilta tuottaa
+OL,11,Gpettymyksen toisensa per{{n.
+OL,12,A---------------------------------------
+OL,13,BKlo 20.47 AavetuntohetkiB(S)
+OL,14,GIntrospektiivinen dokumenttielokuva
+OL,15,Gyhdist{{ elokuvateatterin tilan,
+OL,16,Gvanhojen lippujen suurennokset sek{
+OL,17,Gkatsomisen rituaalin uniin ja
+OL,18,Gmuistoihin. O: Eero Tammi (Suomi 2025)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36004
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/5
+OL,2,Qj5$S]AYle Teema & Fem           Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.00 Kino: NiagaraA(12)
+OL,5,GKlassinen j{nn{ri Niagaran putouksilla
+OL,6,Glomailevista, murhajuonen toisiinsa
+OL,7,Gkietovista pariskunnista. P{{osissa:
+OL,8,GMarilyn Monroe, Joseph Cotten, Jean
+OL,9,GPeters. Ohjaus: Henry Hathaway. (USA
+OL,10,G1953)
+OL,11,A---------------------------------------
+OL,12,BKlo 22.25 KeskenB(S)ET
+OL,13,GLyhytelokuva p{iv{llisist{ keski-
+OL,14,Gik{isten yst{vien kesken. Yksi kysymys
+OL,15,Gmuuttaa tunnelman toiseksi. Onko
+OL,16,Gkaikilla jokin asia, josta haluaisi
+OL,17,Gvaieta? Ohjaus Pia Andell. T: Of Course
+OL,18,GMy Films. (Suomi 2024). (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358
+PN,36005
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/5
+OL,2,Qj5$S]AYle Teema & Fem           Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.55 Ei pilata juhlia puhumalla
+OL,5,BkuolemastaA(12)ET
+OL,6,GLyhytelokuva keve{st{ kes{p{iv{st{,
+OL,7,Gkeski-ik{isist{ ja kuoleman
+OL,8,Gl{hestymisest{. Jatkoa lyhytelokuvalle
+OL,9,GKesken. N. mm: Hannu-Pekka Bj|rkman,
+OL,10,GRia Kataja, Krista Kosonen, Tommi
+OL,11,GKorpela. O: Pia Andell (Suomi 2026)
+OL,12,A---------------------------------------
+OL,13,BKlo 23.36 Kino Klassikko: RebekkaA(7)
+OL,14,GAlfred Hitchcockin tyylik{s klassikko
+OL,15,Grikkaan leskimiehen uudesta
+OL,16,Gaviovaimosta, joka huomaa edelt{j{ns{
+OL,17,Gmuiston painostavan suuren kartanon
+OL,18,Gel{m{{. P{{osissa: Joan Fontaine ja
+OL,19,GLaurence Olivier. (Rebecca, USA 1940)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C  Elokuvat Ylen kanavilla s. 357-358

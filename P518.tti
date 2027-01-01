@@ -3,7 +3,35 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 1/5
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 1/5
+OL,2,K
+OL,3,BNainen putosi Aurajokeen, ohikulkijat
+OL,4,Bpitiv{t henkil|n pinnalla soutuveneell{
+OL,5,GNainen ehti olla veden varassa 5-10
+OL,6,Gminuuttia. Ensihoito kuljetti naisen
+OL,7,Gsairaalaan.
+OL,8,FTurussa nainen putosi varhain
+OL,9,Fperjantaina Aurajokeen, kerrotaan
+OL,10,FVarsinais-Suomen pelastuslaitokselta
+OL,11,FYlelle.
+OL,12,GPutoaminen tapahtui pelastuslaitoksen
+OL,13,Gmukaan Kirjastosillan kohdalla ennen
+OL,14,Gaamunelj{{.
+OL,15,FOhikulkijat huomasivat tapahtuneen ja
+OL,16,Fsoittivat h{t{numeroon. Ohikulkijat
+OL,17,Fottivat l{heisen soutuveneen k{ytt||n
+OL,18,Fja saivat pidetty{ naisen pinnalla,
+OL,19,Fkunnes pelastuslaitoksen
+OL,20,Fpintapelastajat nostivat h{net pois
+OL,21,Fvedest{.
+OL,22,K
+OL,23,K
+OL,26,@mdPaOh
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
 OL,2,K
 OL,3,BPoliisi: Lounais-Suomessa yli 50
 OL,4,Bilotulitteista johtuvaa teht{v{{
@@ -26,11 +54,11 @@ OL,20,Galaik{isi{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51802
-SC,0002
+PN,51803
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
 OL,2,K
 OL,3,BPoliisille jo 50 h{iri|ilmoitusta
 OL,4,Bilotulitteista Lounais-Suomessa
@@ -53,11 +81,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51803
-SC,0003
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 4/5
 OL,2,K
 OL,3,BKulttuuri siivitt{{ Turun matkailua -
 OL,4,BFuuga ja WAM vahvoja vetovoimatekij|it{
@@ -81,11 +109,11 @@ OL,21,Fylitti kuluvan vuoden kehityksen.
 OL,22,K
 OL,23,K
 OL,26,@kdReOh
-PN,51804
-SC,0004
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 4/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 5/5
 OL,2,K
 OL,3,BTurku pit{ytyy isoissa ilotulituksissa
 OL,4,B- hetken juhla jokirannassa on halvempi
@@ -109,30 +137,3 @@ OL,21,Filmaisuun t{m{ ei vaikuta, sill{
 OL,22,Filotulitustuotteet ovat kehittyneet,
 OL,23,Fkertoo Raita.
 OL,26,@ld@AOhxd@AOh
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BIL: Koronarajoituksia Turussa rikkoneen
-OL,4,Bravintoloitsijan sakkotuomiot kumottiin
-OL,5,BKKO:ssa
-OL,6,GRavintola Uljas rikkoi vuonna 2021
-OL,7,Gkahdesti ravintoloille asetettuja
-OL,8,Gkoronarajoituksia. Tapaus her{tti
-OL,9,Gaikoinaan laajaa huomiota.
-OL,10,FKoronarajoituksia rikkonut
-OL,11,Fturkulaisravintoloitsija ei
-OL,12,Fsyyllistynyt
-OL,13,Fterveydensuojelurikkomukseen, katsoo
-OL,14,Fkorkein oikeus ennakkop{{t|ksess{{n,
-OL,15,Fkertoo Iltalehti.
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,K

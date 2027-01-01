@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/9
-OL,2,A]CTV1     C]A    Sunnuntai 3.1.
+OL,2,A]CTV1     C]A    Maanantai 4.1.
 OL,3,Q#########^S############################
-OL,4, 07.00GSiell{ miss{ metsot laulavatETBA
-OL,5, 07.55GLumileopardien j{ljill{BA
-OL,6, 08.45GPerjantai-dokkari: 91-vuotiaina
-OL,7,      GvihilleETBA
-OL,8, 09.00GAnu Pentik - diletanttiETBA
-OL,9, 10.00GStudiokirkkoETFA
-OL,10, 10.40GTuhkimotarinoita: Kun sodan {{net
-OL,11,      Gei vaimeneETBA
-OL,12, 11.30GKahden maailman lapsi
-OL,13, 12.00GTabe Slioor, ei kuka tahansaETFA
-OL,14, 13.00GUnelmakotiBA
-OL,15, 14.00GKeisarinnan hovineitoETBA
-OL,16, 14.55GMurhatun miehen viimeinen tahtoET
-OL,17,      BA
-OL,18, 15.54GItse asiassa kuultuna: Pirkko
-OL,19,      GMannolaETBA
-OL,20, 16.50GYle NovostiFA
-OL,21, 16.55GYle Uutiset viittomakielell{FA
+OL,4, 06.25GYlen aamuETFA
+OL,5, 09.30GAgricolan jalanj{ljill{ETBA
+OL,6, 10.00GIlmaston muuttajatETBA
+OL,7, 11.00GStudiokirkkoETFA
+OL,8, 11.40GDigitreenitETBA
+OL,9, 11.45GEgenlandETBA
+OL,10, 12.15GJoulukaupan mysteeritG(7)BA
+OL,11, 12.55GJoulukaupan mysteeritG(12)BA
+OL,12, 13.36GMeilt{h{n t{m{ k{yG(12)ETBAC>357
+OL,13, 15.01GTulossa: Jossain on railoG(7)ET
+OL,14, 15.05GKadonneet perij{tBA
+OL,15, 16.05GAito, timanttimiesET
+OL,16, 16.35GPalanen: Joukko-opin tieETBA
+OL,17, 16.45GYle OddasatFA
+OL,18, 16.50GYle NovostiFA
+OL,19, 16.55GYle Uutiset viittomakielell{FA
+OL,20, 17.00GYle Uutiset 17.00ETFA
+OL,21, 17.10GJoulukaupan mysteeritG(12)BA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,32102
@@ -31,209 +31,209 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/9
-OL,2,A]CTV1     C]A    Sunnuntai 3.1.
+OL,2,A]CTV1     C]A    Maanantai 4.1.
 OL,3,Q#########^S############################
-OL,4, 17.00GYle Uutiset 17.00ETFA
-OL,5, 17.10GMurhalaaksoG(12)BA
-OL,6, 18.00GYle Uutiset 18.00ETFA
-OL,7, 18.10GUrheiluruutuFA
-OL,8, 18.15GEr{nk{vij{tETBA
-OL,9, 18.45GAarne Tarkas - suomalainen
-OL,10,      Gelokuva kiitt{{ETBA
-OL,11, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,12, 20.29GYle Uutiset 20.30ETFA
-OL,13, 20.45GUrheiluruutuFA
-OL,14, 21.00GKolariG(16)ETFA
-OL,15, 21.50GTammisunnuntai 1918ETBA
-OL,16, 22.40GJ{{k{ritG(12)ET
-OL,17, 23.40GLinnamurhatG(12)BA
-OL,18,K
-OL,19,     B  Maanantai 4.1.B
-OL,20, 06.25GYlen aamuETFA
-OL,21, 09.30GAgricolan jalanj{ljill{ETBA
-OL,22, 10.00GIlmaston muuttajatETBA
+OL,4, 17.51GTarinoita tuntureiltaG(S)ETBA
+OL,5, 18.00GYle Uutiset 18.00ETFA
+OL,6, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,7, 18.30GMatti Nyk{nenG(12)ETBA
+OL,8, 20.23GTarinoita tuntureiltaG(S)ETBA
+OL,9, 20.29GYle Uutiset 20.30ETFA
+OL,10, 20.55GUrheiluruutuFA
+OL,11, 21.00GItse asiassa kuultuna: Veikko
+OL,12,      GAhvenainenETFA
+OL,13, 21.55GOddasatFA
+OL,14, 22.05GViikinkiG(12)ETBA
+OL,15, 23.35GLe bureau, vakoojaverkostoG(7)
+OL,16,K
+OL,17,     B  Tiistai 5.1.B
+OL,18, 06.25GYlen aamuETFA
+OL,19, 09.30GAgricolan jalanj{ljill{ETBA
+OL,20, 10.00GIlmaston muuttajatETBA
+OL,21, 11.00GSiivousp{iv{ETBA
+OL,22, 12.00GTanskalainen maajussiBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32103
 SC,0003
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 3/9
-OL,2,A]CTV1     C]A    Maanantai 4.1.
+OL,2,A]CTV1     C]A    Tiistai 5.1.
 OL,3,Q#########^S############################
-OL,4, 11.00GStudiokirkkoETFA
-OL,5, 11.40GDigitreenitETBA
-OL,6, 11.45GEgenlandETBA
-OL,7, 12.15GJoulukaupan mysteeritG(7)BA
-OL,8, 12.55GJoulukaupan mysteeritG(12)BA
-OL,9, 13.36GMeilt{h{n t{m{ k{yG(12)ETBA
-OL,10, 15.01GTulossa: Jossain on railoG(7)ET
-OL,11, 15.05GKadonneet perij{tBA
-OL,12, 16.05GAito, timanttimiesET
-OL,13, 16.35GPalanen: Joukko-opin tieETBA
-OL,14, 16.45GYle OddasatFA
-OL,15, 16.50GYle NovostiFA
-OL,16, 16.55GYle Uutiset viittomakielell{FA
-OL,17, 17.00GYle Uutiset 17.00ETFA
-OL,18, 17.10GJoulukaupan mysteeritG(12)BA
-OL,19, 17.51GTarinoita tuntureiltaG(S)ETBA
-OL,20, 18.00GYle Uutiset 18.00ETFA
-OL,21, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,22, 18.30GMatti Nyk{nenG(12)ETBA
+OL,4, 12.30GJoulukaupan mysteeritG(12)BA
+OL,5, 13.10GJossain on railoG(7)ETC>357
+OL,6, 14.50GK{siETBA
+OL,7, 15.45GKehonrakennuksen historiaETBA
+OL,8, 16.37GYle 100 -kunniavierasET
+OL,9, 16.45GYle OddasatFA
+OL,10, 16.50GYle NovostiFA
+OL,11, 16.55GYle Uutiset viittomakielell{FA
+OL,12, 17.00GYle Uutiset 17.00ETFA
+OL,13, 17.10GJoulukaupan mysteeritG(12)BA
+OL,14, 17.51GLivet - suomenruotsalaisia
+OL,15,      GtarinoitaBA
+OL,16, 18.00GYle Uutiset 18.00ETFA
+OL,17, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,18, 18.30GPuoli seiskan musakasettiETFA
+OL,19, 19.00GEvoluutioBA
+OL,20, 20.00GHyvitysETBA
+OL,21, 20.29GYle Uutiset 20.30ETFA
+OL,22, 20.55GUrheiluruutuFA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32104
 SC,0004
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 4/9
-OL,2,A]CTV1     C]A    Maanantai 4.1.
+OL,2,A]CTV1     C]A    Tiistai 5.1.
 OL,3,Q#########^S############################
-OL,4, 20.23GTarinoita tuntureiltaG(S)ETBA
-OL,5, 20.29GYle Uutiset 20.30ETFA
-OL,6, 20.55GUrheiluruutuFA
-OL,7, 21.00GItse asiassa kuultuna: Veikko
-OL,8,      GAhvenainenETFA
-OL,9, 21.55GOddasatFA
-OL,10, 22.05GViikinkiG(12)ETBA
-OL,11, 23.35GLe bureau, vakoojaverkostoG(7)
-OL,12,K
-OL,13,     B  Tiistai 5.1.B
-OL,14, 06.25GYlen aamuETFA
+OL,4, 21.00GItse asiassa kuultuna: Mauri
+OL,5,      GPekkarinenETFA
+OL,6, 21.57GOddasatFA
+OL,7, 22.10GEl{m{ni tarinaG(7)BA
+OL,8, 22.57GEfter NioFA
+OL,9,K
+OL,10,     B  Keskiviikko 6.1.B
+OL,11, 06.30GPaavo ja min{ - viimeisten
+OL,12,      Gkiusausten tarinaET
+OL,13, 07.30GUrhoETBA
+OL,14, 08.30GYksityinen KoivistoETBA
 OL,15, 09.30GAgricolan jalanj{ljill{ETBA
-OL,16, 10.00GIlmaston muuttajatETBA
-OL,17, 11.00GSiivousp{iv{ETBA
-OL,18, 12.00GTanskalainen maajussiBA
-OL,19, 12.30GJoulukaupan mysteeritG(12)BA
-OL,20, 13.10GJossain on railoG(7)ET
-OL,21, 14.50GK{siETBA
-OL,22, 15.45GKehonrakennuksen historiaETBA
+OL,16, 10.00GKirkkovierasETFA
+OL,17, 11.00GKaksi miest{ KiinastaETBA
+OL,18, 12.00GJoulukaupan mysteeritG(12)BA
+OL,19, 12.41GSynnit|n lankeemusG(7)ETC>357
+OL,20, 14.03GSiuruan RubensET
+OL,21, 14.34GOperaatio AlaskaETBA
+OL,22, 15.41GBockin saagaG(12)ETBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32105
 SC,0005
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 5/9
-OL,2,A]CTV1     C]A    Tiistai 5.1.
+OL,2,A]CTV1     C]A    Keskiviikko 6.1.
 OL,3,Q#########^S############################
-OL,4, 16.37GYle 100 -kunniavierasET
-OL,5, 16.45GYle OddasatFA
-OL,6, 16.50GYle NovostiFA
-OL,7, 16.55GYle Uutiset viittomakielell{FA
-OL,8, 17.00GYle Uutiset 17.00ETFA
-OL,9, 17.10GJoulukaupan mysteeritG(12)BA
-OL,10, 17.51GLivet - suomenruotsalaisia
-OL,11,      GtarinoitaBA
-OL,12, 18.00GYle Uutiset 18.00ETFA
-OL,13, 18.21GYle Uutiset Uutis-SuomiETFA
-OL,14, 18.30GPuoli seiskan musakasettiETFA
-OL,15, 19.00GEvoluutioBA
-OL,16, 20.00GHyvitysETBA
-OL,17, 20.29GYle Uutiset 20.30ETFA
-OL,18, 20.55GUrheiluruutuFA
-OL,19, 21.00GItse asiassa kuultuna: Mauri
-OL,20,      GPekkarinenETFA
-OL,21, 21.57GOddasatFA
-OL,22, 22.10GEl{m{ni tarinaG(7)BA
+OL,4, 16.40GPalanen: KurttubluesETBA
+OL,5, 16.50GYle NovostiFA
+OL,6, 16.55GYle Uutiset viittomakielell{FA
+OL,7, 17.00GYle Uutiset 17.00ETFA
+OL,8, 17.10GKaunotar ja kroisosG(7)FA
+OL,9, 18.00GYle Uutiset 18.00ETFA
+OL,10, 18.15GPuoli seiskan musakasettiETFA
+OL,11, 18.45GLaula minulle ArjaETBA
+OL,12, 20.29GYle Uutiset 20.30ETFA
+OL,13, 20.45GUrheiluruutuFA
+OL,14, 20.55GItse asiassa kuultuna: Arja
+OL,15,      GSaijonmaaETFA
+OL,16, 21.54GMurha kulisseissaG(12)FAC>357
+OL,17, 23.28GBlue Lights - Belfastin poliisit
+OL,18,      G(16)BA
+OL,19,K
+OL,20,     B  Torstai 7.1.B
+OL,21, 06.25GYlen aamuETFA
+OL,22, 09.30GMark ja LutherETBA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32106
 SC,0006
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 6/9
-OL,2,A]CTV1     C]A    Tiistai 5.1.
+OL,2,A]CTV1     C]A    Torstai 7.1.
 OL,3,Q#########^S############################
-OL,4, 22.57GEfter NioFA
-OL,5,K
-OL,6,     B  Keskiviikko 6.1.B
-OL,7, 06.30GPaavo ja min{ - viimeisten
-OL,8,      Gkiusausten tarinaET
-OL,9, 07.30GUrhoETBA
-OL,10, 08.30GYksityinen KoivistoETBA
-OL,11, 09.30GAgricolan jalanj{ljill{ETBA
-OL,12, 10.00GKirkkovierasETFA
-OL,13, 11.00GKaksi miest{ KiinastaETBA
-OL,14, 12.00GJoulukaupan mysteeritG(12)BA
-OL,15, 12.41GSynnit|n lankeemusG(7)ET
-OL,16, 14.03GSiuruan RubensET
-OL,17, 14.34GOperaatio AlaskaETBA
-OL,18, 15.41GBockin saagaG(12)ETBA
-OL,19, 16.40GPalanen: KurttubluesETBA
-OL,20, 16.50GYle NovostiFA
-OL,21, 16.55GYle Uutiset viittomakielell{FA
-OL,22, 17.00GYle Uutiset 17.00ETFA
+OL,4, 10.00GIlmaston muuttajatETBA
+OL,5, 11.00GSeitsem{ntoistaG(12)ET
+OL,6, 11.53GDigitreenitETBA
+OL,7, 12.00GMuisti: Erikoisen kirurgin sirkus
+OL,8,      ET
+OL,9, 12.30GKaunotar ja kroisosG(7)FA
+OL,10, 13.20GKoskenlaskijan morsianG(12)ET
+OL,11,      C>357
+OL,12, 14.35GHaapalan pojat, USAETBA
+OL,13, 15.01GHyviss{ aikeissaETBA
+OL,14, 15.32GBockin saagaG(12)ETBA
+OL,15, 16.35GYle Uutiset selkosuomeksiFA
+OL,16, 16.40GYle OddasatFA
+OL,17, 16.45GYle NovostiFA
+OL,18, 16.50GYle Uutiset viittomakielell{FA
+OL,19, 16.55GYle Uutiset alueeltasi
+OL,20, 17.00GYle Uutiset 17.00ETFA
+OL,21, 17.10GKaunotar ja kroisosG(7)FA
+OL,22, 17.51GTuntemani talviBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32107
 SC,0007
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 7/9
-OL,2,A]CTV1     C]A    Keskiviikko 6.1.
+OL,2,A]CTV1     C]A    Torstai 7.1.
 OL,3,Q#########^S############################
-OL,4, 17.10GKaunotar ja kroisosG(7)FA
-OL,5, 18.00GYle Uutiset 18.00ETFA
-OL,6, 18.15GPuoli seiskan musakasettiETFA
-OL,7, 18.45GLaula minulle ArjaETBA
+OL,4, 18.00GYle Uutiset 18.00ETFA
+OL,5, 18.21GYle Uutiset alueeltasi
+OL,6, 18.30GTiedustelijatG(12)ETBA
+OL,7, 20.00GLinnaG(S)ETBA
 OL,8, 20.29GYle Uutiset 20.30ETFA
-OL,9, 20.45GUrheiluruutuFA
-OL,10, 20.55GItse asiassa kuultuna: Arja
-OL,11,      GSaijonmaaETFA
-OL,12, 21.54GMurha kulisseissaG(12)FA
-OL,13, 23.28GBlue Lights - Belfastin poliisit
-OL,14,      G(16)BA
+OL,9, 20.55GUrheiluruutuFA
+OL,10, 21.05GYle Uutiset Uutis-SuomiETFA
+OL,11, 21.15GVeskuG(S)ET
+OL,12, 23.00GOddasatFA
+OL,13, 23.10GSiuruan RubensET
+OL,14, 23.40GVapautettu vankilastaG(16)BA
 OL,15,K
-OL,16,     B  Torstai 7.1.B
+OL,16,     B  Perjantai 8.1.B
 OL,17, 06.25GYlen aamuETFA
 OL,18, 09.30GMark ja LutherETBA
 OL,19, 10.00GIlmaston muuttajatETBA
 OL,20, 11.00GSeitsem{ntoistaG(12)ET
-OL,21, 11.53GDigitreenitETBA
-OL,22, 12.30GKaunotar ja kroisosG(7)FA
+OL,21, 11.55GPalanen: KirppariprinsessaETFA
+OL,22, 12.05GKuin kaikki muutBA
 OL,23,A]C    TV-ohjelmien hakemisto s.C300
 PN,32108
 SC,0008
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 8/9
-OL,2,A]CTV1     C]A    Torstai 7.1.
+OL,2,A]CTV1     C]A    Perjantai 8.1.
 OL,3,Q#########^S############################
-OL,4, 13.20GKoskenlaskijan morsianG(12)ET
-OL,5, 14.35GHaapalan pojat, USAETBA
-OL,6, 15.01GHyviss{ aikeissaETBA
-OL,7, 15.32GBockin saagaG(12)ETBA
-OL,8, 16.35GYle Uutiset selkosuomeksiFA
-OL,9, 16.40GYle OddasatFA
-OL,10, 16.45GYle NovostiFA
-OL,11, 16.50GYle Uutiset viittomakielell{FA
-OL,12, 16.55GYle Uutiset alueeltasi
-OL,13, 17.00GYle Uutiset 17.00ETFA
-OL,14, 17.10GKaunotar ja kroisosG(7)FA
-OL,15, 17.51GTuntemani talviBA
-OL,16, 18.00GYle Uutiset 18.00ETFA
-OL,17, 18.21GYle Uutiset alueeltasi
-OL,18, 18.30GTiedustelijatG(12)ETBA
-OL,19, 20.00GLinnaG(S)ETBA
-OL,20, 20.29GYle Uutiset 20.30ETFA
-OL,21, 20.55GUrheiluruutuFA
-OL,22, 21.05GYle Uutiset Uutis-SuomiETFA
+OL,4, 12.35GKaunotar ja kroisosG(7)FA
+OL,5, 13.20GPinsi|n parooniG(S)ET
+OL,6, 14.49GTulossa: Senni ja Savon Sulttaani
+OL,7,      G(S)ET
+OL,8, 14.55GRuokamatka menneisyyteen: H{meen
+OL,9,      GlinnaETBA
+OL,10, 15.01GHyviss{ aikeissaETBA
+OL,11, 15.33GBockin saagaG(12)ETBA
+OL,12, 16.35GYle Uutiset selkosuomeksiFA
+OL,13, 16.40GYle OddasatFA
+OL,14, 16.45GYle NovostiFA
+OL,15, 16.50GYle Uutiset viittomakielell{FA
+OL,16, 16.55GYle Uutiset alueeltasi
+OL,17, 17.00GYle Uutiset 17.00ETFA
+OL,18, 17.10GKaunotar ja kroisosG(7)FA
+OL,19, 18.00GYle Uutiset 18.00ETFA
+OL,20, 18.21GYle Uutiset alueeltasi
+OL,21, 18.30GForsyten sukuG(S)FA
+OL,22, 19.16GPalanen: MuistotETBA
 OL,23,C]ATV1 t{n{{nA301  huomennaA310
 PN,32109
 SC,0009
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 9/9
-OL,2,A]CTV1     C]A    Torstai 7.1.
+OL,2,A]CTV1     C]A    Perjantai 8.1.
 OL,3,Q#########^S############################
-OL,4, 20.29GYle Uutiset 20.30ETFA
-OL,5, 20.55GUrheiluruutuFA
-OL,6, 21.05GYle Uutiset Uutis-SuomiETFA
-OL,7, 21.15GVeskuG(S)ET
-OL,8, 23.00GOddasatFA
-OL,9, 23.10GSiuruan RubensET
-OL,10, 23.40GVapautettu vankilastaG(16)BA
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
+OL,4, 19.30GMeren kutsuETBA
+OL,5, 20.29GYle Uutiset 20.30ETFA
+OL,6, 20.55GUrheiluruutuFA
+OL,7, 21.05GYle Uutiset Uutis-SuomiETFA
+OL,8, 21.15GPer ja Marie - Roxetten tarina
+OL,9,      G(S)BA
+OL,10, 22.05GPerjantai-dokkari: Sean ja
+OL,11,      GsalaliitotETBA
+OL,12, 22.22GPoliisin v{reiss{G(16)BA
+OL,13, 23.15GOddasatFA
+OL,14, 23.25GHandsome Devil - hurmaava tappaja
+OL,15,      G(16)BA
 OL,16,K
 OL,17,K
 OL,18,K

@@ -1,30 +1,55 @@
 DE,Yle TV1 HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8140
-OL,1,C]AYle TeemaA]                    C 1/1
-OL,2,C]A    Fem  A]C   Torstai 31.12.
+CT,8,T
+OL,1,C]AYle TeemaA]                    G 1/2
+OL,2,C]A    Fem  A]C   Perjantai 1.1.
 OL,3,S##########^Q###########################
-OL,4, 21.00GBecoming Led ZeppelinG(12)BAC>360
-OL,5, 23.00GEppu Normaali: j{{hyv{iset
-OL,6,      GRatinassaETBAC>360
-OL,7,K
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
+OL,4, 07.44GKysy l{{k{rilt{ terveydest{C>359
+OL,5, 08.28GLepplaxin hippiBAC>356
+OL,6, 09.13GEgenlandETBAC>359
+OL,7, 09.43GGamb{mark: Kulissien takana KAJBA
+OL,8,      C>359
+OL,9, 10.07GGamb{mark: Gamb{mark - musikaali
+OL,10,      GPohjanmaaltaC>359
+OL,11, 12.00GKomisario Palmun erehdysG(7)ET
+OL,12,      C>358 &359
+OL,13, 13.45GKaasua, komisario PalmuG(7)ETBA
+OL,14,      C>358 &359
+OL,15, 15.20GT{hdet kertovat, komisario Palmu
+OL,16,      G(7)ETBAC>358 &359
+OL,17, 16.55GPikku KakkonenETFA
+OL,18, 17.55GYle Nyheter TV-nytt 17.55FA
+OL,19, 18.00GBUU-tornetG(S)FA
+OL,20, 18.15GSata p{iv{{ kotonaG(7)BAC>360
+OL,21, 18.23GAikamatka: NoitajahtiG(7)C>360
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 2/2
+OL,2,B]D    Fem  G]D   Perjantai 1.1.
+OL,3,R##########^W###########################
+OL,4, 18.51GRuotsi tutkiiBAC>360
+OL,5, 19.00GEi myyt{v{n{C>360
+OL,6, 19.30GYle Nyheter TV-nytt 19.30FA
+OL,7, 19.40GS{landerG(7)BAC>360
+OL,8, 20.00GLa Favorita - unelmien ravintola
+OL,9,      G(7)BAC>360
+OL,10, 20.47GAavetuntohetkiG(S)BAC>360
+OL,11, 21.00GKino: NiagaraG(12)C>358 &360
+OL,12, 22.25GKeskenG(S)ETBAC>360
+OL,13, 22.55GEi pilata juhlia puhumalla
+OL,14,      GkuolemastaG(12)ETBAC>360
+OL,15, 23.36GKino Klassikko: RebekkaG(7)BA
+OL,16,      C>358 &360
 OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,B]DTeema&Fem huomennaD312 ylihuomenna317

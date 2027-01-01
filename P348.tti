@@ -1,30 +1,163 @@
 DE,Yle TV1 HD
-PN,34800
-SC,0000
+PN,34801
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio Suomi         To 31.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.03 Uusivuosi Radio Suomessa
-OL,5,GAnna Ker{nen
+OL,4,BKlo 07.03 Uusivuosi Radio Suomessa
+OL,5,GAki Laine ja Kata Salaspuro
 OL,6,A---------------------------------------
-OL,7,BKlo 23.02 Vuosi vaihtuu
-OL,8,GAnna Ker{nen
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
+OL,7,BKlo 08.05 Uusivuosi Radio Suomessa
+OL,8,GAki Laine ja Kata Salaspuro
+OL,9,A---------------------------------------
+OL,10,BKlo 08.10 Juha Laaksosen luontoretki
+OL,11,GVarislintujen salatut el{m{t
+OL,12,A---------------------------------------
+OL,13,BKlo 08.22 Uusivuosi Radio Suomessa
+OL,14,GAki Laine ja Kata Salaspuro
+OL,15,A---------------------------------------
+OL,16,BKlo 09.08 Uusivuosi Radio Suomessa
+OL,17,GAki Laine ja Kata Salaspuro
+OL,18,A---------------------------------------
+OL,19,BKlo 10.03 Uusivuosi Radio Suomessa
+OL,20,GAki Laine ja Kata Salaspuro
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.02 Uusivuosi Radio Suomessa
+OL,5,GAki Laine ja Kata Salaspuro
+OL,6,A---------------------------------------
+OL,7,BKlo 12.15 Uusivuosi Radio Suomessa
+OL,8,GJenny Lehtinen
+OL,9,A---------------------------------------
+OL,10,BKlo 13.02 Paikka auringossa - Jyrki
+OL,11,BHakanen
+OL,12,GJuontajana Jyrki Hakanen.
 OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,14,GMATTI KORKIALA - Uusi aamu maailman
+OL,15,GKAIJA K[RKINEN & ILE KALLIO - Aikaan
+OL,16,Goikeaan
+OL,17,GEERO JA JUSSI & THE BOYS - Ei aika
+OL,18,Gmennyt koskaan palaa
+OL,19,GANNE MATTILA - Milloin saapuu h{n
+OL,20,GTANELI M[KEL[ - Takaisinpaluu
+OL,21,GEILA PIENIM[KI - Kahden ladun tarina
+OL,22,GJEAN S. - Kuntoihmegimmakaveri
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.02 Uusivuosi Radio Suomessa
+OL,5,GJenny Lehtinen
+OL,6,A---------------------------------------
+OL,7,BKlo 15.02 Uusivuosi Radio Suomessa
+OL,8,GJenny Lehtinen
+OL,9,A---------------------------------------
+OL,10,BKlo 16.09 Radio Suomen suuri
+OL,11,Bviihdekonsertti
+OL,12,GJuhlakonsertti tarjoilee
+OL,13,Gl{pileikkauksen suomalaiseen
+OL,14,Giskelm{musiikkiin sadan vuoden ajalta.
+OL,15,GKonsertissa kuullaan rakastetuimpia
+OL,16,Giskelmi{ eturivin solistien
+OL,17,Gtulkintoina. Juontajina toimivat Jenna
+OL,18,GB}geberg ja Hanna Kataja-Rahko.
+OL,19,GKonsertti on katsottavissa Yle
+OL,20,GAreenassa. (uusinta)
+OL,21,K
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34804
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.07 Radio Suomen suuri
+OL,5,Bviihdekonsertti
+OL,6,GJuhlakonsertti tarjoilee
+OL,7,Gl{pileikkauksen suomalaiseen
+OL,8,Giskelm{musiikkiin sadan vuoden ajalta.
+OL,9,GKonsertissa kuullaan rakastetuimpia
+OL,10,Giskelmi{ eturivin solistien
+OL,11,Gtulkintoina. Juontajina toimivat Jenna
+OL,12,GB}geberg ja Hanna Kataja-Rahko.
+OL,13,GKonsertti on katsottavissa Yle
+OL,14,GAreenassa. (uusinta)
+OL,15,A---------------------------------------
+OL,16,BKlo 18.02 Puhelinlangat laulaa
+OL,17,GHanna Kataja-Rahko ja Anna Ker{nen.
+OL,18,GPuh. 0203-17600 (pvm/mpm).
+OL,19,GTekstiviestill{ RS (v{li) LANGAT
+OL,20,Gtoivelevyn nimi numeroon 16149 (0,40
+OL,21,Ge/viesti)Fyle.fi/puhelinlangatlaulaaG
+OL,22,K
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34805
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 18.55 Puhelinlangat laulaa
+OL,5,GPuh. 0203-17600 (pvm/mpm).
+OL,6,GTekstiviestill{ RS (v{li) LANGAT
+OL,7,Gtoivelevyn nimi numeroon 16149 (0,40
+OL,8,Ge/viesti)Fyle.fi/puhelinlangatlaulaaG
+OL,9,A---------------------------------------
+OL,10,BKlo 19.02 Puhelinlangat laulaa
+OL,11,GHanna Kataja-Rahko ja Anna Ker{nen.
+OL,12,GPuh. 0203-17600 (pvm/mpm).
+OL,13,GTekstiviestill{ RS (v{li) LANGAT
+OL,14,Gtoivelevyn nimi numeroon 16149 (0,40
+OL,15,Ge/viesti)Fyle.fi/puhelinlangatlaulaaG
+OL,16,A---------------------------------------
+OL,17,BKlo 20.03 Puhelinlangat laulaa
+OL,18,GHanna Kataja-Rahko ja Anna Ker{nen.
+OL,19,GPuh. 0203-17600 (pvm/mpm).
+OL,20,GTekstiviestill{ RS (v{li) LANGAT
+OL,21,Gtoivelevyn nimi numeroon 16149 (0,40
+OL,22,Ge/viesti)Fyle.fi/puhelinlangatlaulaaG
+OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
+PN,34806
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/6
+OL,2,Sj5$Q]CYle Radio Suomi           Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.07 Puhelinlangat laulaa jatkot
+OL,5,GHanna Kataja-Rahko
+OL,6,A---------------------------------------
+OL,7,BKlo 22.05 Club Millennium
+OL,8,GModernia nostalgiaa. Toimittajana on
+OL,9,GJuha Pulli. Diskoluuri on auki 24/7
+OL,10,Gnumerossa 044 421 6200 - biisitoiveet
+OL,11,G{{niviestill{ ja s{ken|ivill{
+OL,12,Gperusteluilla, kiitos!
+OL,13,A---------------------------------------
+OL,14,BKlo 23.02 Club Millennium
+OL,15,GModernia nostalgiaa. Toimittajana on
+OL,16,GJuha Pulli. Diskoluuri on auki 24/7
+OL,17,Gnumerossa 044 421 6200 - biisitoiveet
+OL,18,G{{niviestill{ ja s{ken|ivill{
+OL,19,Gperusteluilla, kiitos!
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]C  Radio Suomen p{iv{n ohjelmat s. 342
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,16 +1,262 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia          To 31.12.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.10 Suolahden m{kimiehetET
-OL,5,GHyppyrim{elt{ kuuluu valtaisa
-OL,6,Gvaroitushuuto. Veteraanit hypp{{v{t
-OL,7,Gm{ke{. Heikki on poikamies ja ty|t|n,
-OL,8,GLauri el{kel{inen. Aikaa on hyp{t{.
-OL,9,GOhjaaja: Hilkka Nevala. (2007) (U)
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land
+OL,5,G13/20. Pohjanlahti ja l{nsirannikko.
+OL,6,GPohjanlahti ja l{nsirannikko ilmasta
+OL,7,Gn{htyn{. Matkaamme linnuntiet{
+OL,8,GTorniosta alasp{in Kalajoen
+OL,9,Ghiekkas{rkille ja y|llisen Vaasan
+OL,10,Gvalojen ylle. Suomalainen slow-tv-
+OL,11,Gsarja. (U)
+OL,12,A---------------------------------------
+OL,13,BKlo 6.51 Nimip{iv{onnittelu: 1.1.
+OL,14,GOnnea kaikille, joilla ei ole
+OL,15,Gnimip{iv{{ kalenterissa!
+OL,16,A---------------------------------------
+OL,17,BKlo 6.53 HumpsB(S)ET
+OL,18,GHumpsin maalaus. Humps ja Valto
+OL,19,Gmaalaavat.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.00 KotilokouluB(S)ET
+OL,5,GPiilosilla. Leeaa ja Marttia harmittaa,
+OL,6,Gkun Veeti ei noudata s{{nt|j{.
+OL,7,K
+OL,8,A---------------------------------------
+OL,9,BKlo 7.12 Pipsa PossuB(S)ET
+OL,10,GKausi 1. Pukuleikki. Pipsa l|yt{{
+OL,11,Glaukullisen vanhoja vaatteita. Pipsa ja
+OL,12,GJyri p{{tt{v{t leikki{ {iti{ ja is{{.
+OL,13,A---------------------------------------
+OL,14,BKlo 7.17 Dalin leikkiseikkailutB(S)ET
+OL,15,GMuuttoty|ntekij{. Dali leikkii
+OL,16,Gmuuttoty|ntekij{{ ja auttaa Liilaa
+OL,17,Gmuuttamaan uuteen kotiin.
+OL,18,GMuuttokuormasta kuitenkin katoaa
+OL,19,GLiilalle t{rke{ esine, jota yst{vykset
+OL,20,Gl{htev{t etsim{{n.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.30 Malla MahtavaB(S)ET
+OL,5,GMaailman mahtavin koripallo-ottelu.
+OL,6,GNooa haluaa heitt{{ korin, mutta ei
+OL,7,Gmill{{n yll{ tarpeeksi korkealle. Malla
+OL,8,Gyst{vineen p{{tt{{ auttaa Nooaa.
+OL,9,A---------------------------------------
+OL,10,BKlo 7.42 Ella, Oskari ja HuuB(S)ET
+OL,11,GKamala painajainen. Oskari n{kee
+OL,12,Gpelottavan unen, eik{ h{n saa sit{
+OL,13,Gmielest{{n sitten mill{{n. Ellalla on
+OL,14,Gniksins{ painajaisten karkottamiseksi.
+OL,15,A---------------------------------------
+OL,16,BKlo 7.54 SafariB(S)ET
+OL,17,GTaikaviikuna. Sampo haluaa voittaa
+OL,18,Gsiivouskilpailun, mutta Tik ja Tak
+OL,19,Gyritt{v{t murtaa h{nen
+OL,20,Gitseluottamuksensa. Anton ja Pellervo
+OL,21,Gantavat Sampolle taikaviikunan, jotta
+OL,22,Gt{m{ alkaisi taas uskoa itseens{.
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.07 DinofarmiB(S)ET
+OL,5,GGoljatin pikku apuri. Apila ihailee
+OL,6,Gisois{{ns{ Goljatia ja haluaisi auttaa
+OL,7,Gsit{ kaikissa t|iss{. Goljat on
+OL,8,Gkuitenkin valtava brontosaurus, eik{
+OL,9,Gpieni Apila jaksa kantaa yht{ raskaita
+OL,10,Gtaakkoja kuin se.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.11 Nimip{iv{onnittelu: 1.1.
+OL,13,GOnnea kaikille, joilla ei ole
+OL,14,Gnimip{iv{{ kalenterissa!
+OL,15,A---------------------------------------
+OL,16,BKlo 9.26 NinjalinjaA(7)ET
+OL,17,GLippu. Ninjat taistelevat j{ttim{ist{
+OL,18,Gavaruusoliota vastaan toimittaessaan
+OL,19,Gavaruusmatkailija Leeville sopivan
+OL,20,Glipun lippuseremoniaa varten.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Fleak: Kekseli{s yst{v{niA(7)
+OL,5,ET
+OL,6,GSyd{nt{l{mmitt{v{ ja villin
+OL,7,Gmielikuvituksellinen seikkailu
+OL,8,Gselviytymisest{, perheest{ ja
+OL,9,Grohkeudesta kohdata jokaisen omat
+OL,10,Gpelot. O: Jens M|ller
+OL,11,G(Suomi/Puola/Malesia/Ranska 2025)
+OL,12,GKuvailutulkattu.
+OL,13,A---------------------------------------
+OL,14,BKlo 11.20 ReinikainenB(S)ET
+OL,15,G6/15. No onkos tullut kes{. Keskell{
+OL,16,Gkes{hellett{ kaupungille hirvijahtiin
+OL,17,Gh{lytetyt poliisit joutuvat jutun
+OL,18,Gvuoksi puhumaan saksaa sek{
+OL,19,Gvierailemaan teurastamossa ja
+OL,20,Gmielisairaalassa. (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,26,@rdHQo|
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.48 ReinikainenB(S)ET
+OL,5,G7/15. J{it{ hattuun. Konstaapeli
+OL,6,GReinikainen vie y|ll{ puistosta
+OL,7,Gl|yt{m{ns{ juopuneen varusmiehen
+OL,8,Gkotiinsa selvi{m{{n aavistamatta, ett{
+OL,9,Gjuttu on vied{ h{nelt{ sek{ y|unet ett{
+OL,10,Gmielenrauhan. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 12.15 Miss Paradise BeachA(7)ET
+OL,13,GLyhytelokuva raitiovaunutyt|ist{, jotka
+OL,14,Gosallistuvat kauneuskilpailuun.
+OL,15,GT{rkeint{ ei ole reilu kilpailu vaan
+OL,16,Gvoitto. O&KK: Virva Kunttu ja Vuokko
+OL,17,GKunttu. T: Silva Mysterium Oy, Suomi
+OL,18,G2024 (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.40 Seitsem{s taivasET
+OL,5,GHengen uhmavoimalla irti v{kivallasta.
+OL,6,GTimo Purjo tunnettiin yritysmaailmassa
+OL,7,Gkovaotteisena saneeraajana kunnes h{n
+OL,8,Gp{{tti ryhty{ sotaan v{kivaltaa vastaan
+OL,9,Gja taistella hyv{n puolesta. (2011)(U)
+OL,10,A---------------------------------------
+OL,11,BKlo 13.30 Vintage-valtakuntaET
+OL,12,GK3, 6/10 Alan mies alan hommissa.
+OL,13,GTomppa ottaa naukut uudestisyntyneen
+OL,14,GKalevi Keih{sen kanssa. Vintage-miehet
+OL,15,Ghakevat vauhtia veneprojekteihinsa
+OL,16,GSavon syd{mest{. (2020)(U)
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35308
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.00 Islannin pojat Isossa-
+OL,5,BBritanniassa
+OL,6,GIslantilaiset Andri Freyr Vidarsson ja
+OL,7,GAndri Freyr Hilmarsson ovat yst{vi{ ja
+OL,8,Gnimikaimoja. Nyt he l{htev{t Isoon-
+OL,9,GBritanniaan etsim{{n Hilmarssonin
+OL,10,Gsuurta idolia, n{yttelij{ Rowan
+OL,11,GAtkinsonia, joka tunnetaan parhaiten
+OL,12,Groolihenkil|st{{n Mr. Bean. Samalla he
+OL,13,Gtutustuvat maan eri osiin ja
+OL,14,Gerikoisuuksiin Mr. Beanin
+OL,15,Gjalanj{ljiss{.
+OL,16,A---------------------------------------
+OL,17,BKlo 14.25 Er{tulillaET
+OL,18,GHylkeenmets{stys on vaikea, harvinainen
+OL,19,Gja vaarallinen mets{stysmuoto.
+OL,20,GEr{tulilla l{htee jahtiin Per{merelle
+OL,21,Gja Ahvenanmerelle. (U)
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+OL,26,@ndN]oy
+PN,35309
+SC,0009
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.55 Tanskalainen maajussi
+OL,5,GOsa 7/11. Ruostetta ja h|lm| hevonen.
+OL,6,GVanhan Toyotan lava on korjattava.
+OL,7,GSolveig-hevonen on hangannut itse{{n
+OL,8,GFrankin k{sin veist{m{{ aitausta vasten
+OL,9,Gt{ysin voimin. Tolpat pit{{ taas
+OL,10,Goikaista. T: DR, 2021
+OL,11,A---------------------------------------
+OL,12,BKlo 15.25 Iso kiltti j{ttiA(7)
+OL,13,GKoko perheen seikkailuelokuvassa kiltti
+OL,14,Gj{tti vie orpotyt|n Sohvin
+OL,15,GJ{ttil{ismaan ihmeden, mutta my|s
+OL,16,Gvaarojen pariin. N: Mark Rylance, Ruby
+OL,17,GBarnhill. O: Steven Spielberg. (The
+OL,18,GBFG, The Big Friendly Giant, Britannia
+OL,19,G2016)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35310
+SC,0010
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.18 Tarinoita tuntureiltaB(S)ET
+OL,5,GMyyr{n el{m{{. Myyr{ on aktiivinen
+OL,6,Gkes{t talvet, kurkistamme myyr{n
+OL,7,Gel{m{{n pensaiden alle ja lumen sis{{n.
+OL,8,GKK: Maija Flinkman. O: Marko R|hr. T:
+OL,9,GMRP Matila R|hr Productions Oy. (U)
 OL,10,K
 OL,11,K
 OL,12,K
@@ -25,6 +271,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,30 +1,191 @@
 DE,Yle TV1 HD
-PN,34600
-SC,0000
+PN,34601
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CYle Radio 1             To 31.12.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 22.55 Musiikkia vuodenvaihtumista
-OL,5,Bodotellessa
-OL,6,GMelartin: Juhlamarssi n{yt. Prinsessa
-OL,7,GRuusunen (Turun FO/Jorma Panula).
-OL,8,K
-OL,9,GJosef Strauss: Winterlust (Talvi-iloa)
-OL,10,G(Wienin filharmonikot/Gustavo Dudamel).
-OL,11,K
-OL,12,GW.A. Mozart: Don Giovannin samppanja-
-OL,13,Gaaria "Finch' han dal vino" oopp. Don
-OL,14,GGiovanni (Tom Krause, baritoni, ja
-OL,15,GWienin valtionoopperan ork./Argeo
-OL,16,GQuadri).
-OL,17,K
-OL,18,GDavydov: Romance sans paroles (Jian
-OL,19,GWang, sello, ja G|ran S|llscher,
-OL,20,Gkitara).
-OL,21,K
-OL,22,GJ. Strauss (nuor.): Eisensteinin ja
+OL,4,BKlo 15.00 Ina Mikkola & portinvartijat:
+OL,5,B"Oon unelmien mahdollistaja tai est{j{"
+OL,6,GKoreografi Reija W{re on yksi Suomen
+OL,7,Gtanssikent{n kokeneimmista ja
+OL,8,Gvaikutusvaltaisimmista ihmisist{. Mill{
+OL,9,Gperustein h{n valitsee tanssijat
+OL,10,Gtelevisio-ohjelmiin, festareille,
+OL,11,GKansallisbaletin tai teatterien
+OL,12,Glavoille? Mit{ h{n vastaa, kun h{nelt{
+OL,13,Gkysyt{{n suoraan h{nen
+OL,14,Gvaikutusvallastaan?
+OL,15,GLegendaarinen Jorma Uotinen on koko
+OL,16,Gkansan tuntema tanssija, koreografi ja
+OL,17,Gmediapersoona. Sofia Ruija on
+OL,18,Gpuolestaan nuoremman sukupolven
+OL,19,Gmenestynyt tekij{. Miten he raivasivat
+OL,20,Gtiens{ estradeille? Ent{ miten rahan
+OL,21,Gpuute voi est{{ ammattitanssijaksi
+OL,22,Gtulemisen tai ammatin harjoittamisen?
 OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@md@AOUgO]
+PN,34602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.07 Faunin iltap{iv{n
+OL,5,Bkuuntelijoiden toiveita
+OL,6,GLumbye: Nyt}rshilsen (Uudenvuoden
+OL,7,Gtervehdys) (K||penhaminan tivolin
+OL,8,Gkonserttiork./Giordano Bellincampi).
+OL,9,K
+OL,10,GJ.S. Bach: Singet dem Herrn ein neues
+OL,11,GLied (Laulakaa Herralle uusi virsi)
+OL,12,Gkantaatista n:o 190 (Monteverdi-kuoro
+OL,13,Gja Englannin barokkisolistit/John Eliot
+OL,14,GGardiner).
+OL,15,K
+OL,16,GRaala: Jouluilta salomailla (Karoly
+OL,17,GGaram, laulu ja sello, sek{ Jukka
+OL,18,GJarvola, cembalo).
+OL,19,K
+OL,20,GCorelli: Osia teoks. Concerto grosso
+OL,21,Gn:o 8 (Joulukonsertto) g-molli (Michala
+OL,22,GPetri, nokkahuilu, ja Lontoon
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.05 N{ist{ levyist{ en luovu:
+OL,5,BAntti L.J. P{{kk|nen
+OL,6,GKiinnostavat ihmiset kertovat
+OL,7,Glempimusiikkiinsa liittyvi{ muistoja ja
+OL,8,Gtarinoita. Uusi jakso joka perjantai.
+OL,9,A---------------------------------------
+OL,10,BKlo 18.00 Musiikkiaition vuoden 2026
+OL,11,Bvalitut levyt
+OL,12,GJ{{/Kilpinen: Oliko meress{ vett{
+OL,13,G(Vilma J{{).
+OL,14,K
+OL,15,GKuisma: K{kilintu (Veera Kuisma, viulu,
+OL,16,Gharmoni, Minsku Tammela, laulu, sek{
+OL,17,Gyhtye).
+OL,18,K
+OL,19,GKansans{velm{: Elias (Lapua-Uusi-
+OL,20,GGuinea).
+OL,21,K
+OL,22,GAmidon/Rofe: Saro (Sam Amidon, Pekka
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34604
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 19.02 Liszt-Akatemian ja Unkarin
+OL,5,Bradion sinfoniaorkesterin
+OL,6,Buudenvuodenkonsertti
+OL,7,GUuden vuoden konsertti Budapestista.
+OL,8,GLiszt-Akatemian nuoret solistit ja
+OL,9,GUnkarin radion sinfoniaorkesteri
+OL,10,Gesitt{v{t uutta vuotta juhlistavaa
+OL,11,Gohjelmistoa. Kapellimestarina toimii
+OL,12,GDomonkos H`ja. - Budapestin Liszt-
+OL,13,GAkatemiassa 1.1.2025 {{nitetyn
+OL,14,Gkonsertin toimittaa Ahti Paunu.
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34605
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.00 Aitiovieras: Toimittaja,
+OL,5,Btuottaja Juho-Pekka Rantala - Itse
+OL,6,Basiassa kuultuna on kuin kansakunnan
+OL,7,Bmuisti
+OL,8,GItse asiassa kuultuna on Ylen
+OL,9,Gpitk{aikainen keskusteluohjelma, jossa
+OL,10,Gmerkitt{v{t suomalaiset kertovat
+OL,11,Gurastaan omin sanoin. Vuodenvaihteessa
+OL,12,Gn{hd{{n taas kuusi haastattelua, joissa
+OL,13,Gpolitiikasta ja kulttuuriel{m{st{
+OL,14,Gtunnetut kansalaiset kertovat
+OL,15,Gel{m{st{{n ja ajatuksistaan. Viime
+OL,16,Gvuodet tv-ohjelmaa on toimittanut
+OL,17,Gkokenut toimittaja ja tuottaja Juho-
+OL,18,GPekka Rantala, joka on nyt j{{m{ss{
+OL,19,Gel{kkeelle. Kati Turtola haastattelee.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34606
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 21.24 Sari Valto: Introvertti ei
+OL,5,Bole ep{sosiaalinen ihminen
+OL,6,GKirjailija Veera Salmea on joskus
+OL,7,Gep{ilty masentuneeksi, koska h{n on
+OL,8,Gkielt{ytynyt l{htem{st{ juhliin. Mutta
+OL,9,Gh{n on vain introvertti, joka
+OL,10,Gkuormittuu liiallisesta
+OL,11,Gsosiaalisuudesta. On kuitenkin my|s
+OL,12,Gtilanteita, joissa h{ness{ kuoriutuu
+OL,13,Gesille ekstrovertti, koska muutoin h{n
+OL,14,Gei saa mielipiteit{{n esille.
+OL,15,GKeskustelussa mukana
+OL,16,Gpersoonallisuustutkija Sointu Leikas.
+OL,17,K
+OL,18,GOhjelma on uusinta tammikuulta 2026.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340
+PN,34607
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/7
+OL,2,Sj5$Q]CYle Radio 1               Pe 1.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 22.18 Tuuli Saksalan keidas
+OL,5,GMusiikin avulla voi matkustaa Andien
+OL,6,Gyl{ng|ille, sumuisille saarille tai
+OL,7,GKalkutan ruuhkaisille kaduille. Silti
+OL,8,Gmielenkiintoisin matka laulun
+OL,9,Gsiivitt{m{n{ tehd{{n jokaisen omaan
+OL,10,Gmieleen. Tuuli Saksalan keidas avaa
+OL,11,Gmaailman ihmeit{ musiikin keinoin.
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]C    Radio 1:n p{iv{n ohjelmat s. 340

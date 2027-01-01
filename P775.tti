@@ -1,18 +1,100 @@
 DE,Yle TV1 HD
-PN,77500
-SC,0000
+PN,77501
+SC,0001
 PS,8140
-OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1G
-OL,2,Wj5$B]DYle Teema & Fem   Torsdag 31.12.
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/4
+OL,2,Wj5$B]DYle Teema & Fem      Fredag 1.1.
 OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKl. 16.47 Ungarna p} H|gholmen
-OL,5,GKanin. Kaninen har ett gott luktsinne
-OL,6,Goch en god h|rsel. Den har ocks} starka
-OL,7,Gbakben som hj{lper den att snabbt fly
-OL,8,Gundan faror. (2002)(R)
-OL,9,K
-OL,10,K
-OL,11,K
+OL,4,BKl. 7.44 Fr}ga doktornET
+OL,5,G5/18: Kognitiva sjukdomar. Om det d{r
+OL,6,Gsom kallas demens. Vad h{nder
+OL,7,Gegentligen vid en kognitiv sjukdom, och
+OL,8,Gvilken hj{lp finns att f}?
+OL,9,A---------------------------------------
+OL,10,BKl. 9.13 Egenland
+OL,11,GS{song 1, 6/10. Tittarnas tips tar oss
+OL,12,Gtill sk|na bad i en r|kbastu i byn
+OL,13,GKammi, till den idylliska sk{rg}rdsbyn
+OL,14,GS|dra Vallgrund och till det egenartade
+OL,15,Gh{xmuseet i Kristinestad. (R)
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/4
+OL,2,Wj5$B]DYle Teema & Fem      Fredag 1.1.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 9.43 Gamb{mark: Bakom KAJET
+OL,5,GHur s}g humorgruppen KAJ ut d} de var
+OL,6,Gbarn? Med genombrottet 2014 och YOLO
+OL,7,Gf|rvandlades det som b|rjat som en lek
+OL,8,Gtill ett jobb. F|lj KAJ bakom scenen
+OL,9,Goch h|r om deras tankar kring deras
+OL,10,Gf|rsta egna musikal, Gamb{mark. Olof
+OL,11,Gfilm, 2019. (R)
+OL,12,A---------------------------------------
+OL,13,BKl. 10.07 Gamb{markET
+OL,14,GGamb{mark {r en musikal av humorgruppen
+OL,15,GKAJ. I Gamb{mark tycker inv}narna att
+OL,16,Gdet var b{ttre f|rr. D{rf|r isolerar
+OL,17,Gman sej och bygger en mur kring byn och
+OL,18,Gutropar sig sj{lvst{ndiga. Men trivs
+OL,19,Galla verkligen s} bra? Olof Film, 2019.
+OL,20,G(R)
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77503
+SC,0003
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/4
+OL,2,Wj5$B]DYle Teema & Fem      Fredag 1.1.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 12.00 Mysteriet RygseckA(7)
+OL,5,GEn playboy p}tr{ffas livl|s i en
+OL,6,Gsimbass{ng, och det till synes
+OL,7,Goskyldiga d|dsfallet visar sig handla
+OL,8,Gom ett mord. R: Matti Kassila. S: Joel
+OL,9,GRinne, Matti Ranin, Leo Jokela, Elina
+OL,10,GSalo och Pentti Siimes. (1960) (R)
+OL,11,A---------------------------------------
+OL,12,BKl. 13.45 Vem m|rdade fru Skrof?A(7)
+OL,13,GDeckarfilm efter Mika Waltaris roman
+OL,14,GVem m|rdade fru Kroll?. R: Matti
+OL,15,GKassila. S: Joel Rinne, Matti Ranin,
+OL,16,GLeo Jokela, Pentti Siimes, Elina Salo
+OL,17,Goch Risto M{kel{. (1961) (SV) (R)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,B]D         Yle Fem programtabl} s. 774
+PN,77504
+SC,0004
+PS,8140
+CT,8,T
+OL,1,W~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/4
+OL,2,Wj5$B]DYle Teema & Fem      Fredag 1.1.
+OL,3,W*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKl. 15.20 Stj{rnorna, kommissarie
+OL,5,BPalmu, stj{rnorna ...A(7)
+OL,6,GKommissarie Palmu reder ut fallet med
+OL,7,Gden livl|sa kroppen p}
+OL,8,GObservatorieberget. R: Matti Kassila.
+OL,9,GS: Joel Rinne, Matti Ranin, Leo Jokela,
+OL,10,GAino Mantsas, M.-L. Soinne, Pentti
+OL,11,GSiimes och Pia Hattara. (1962) (Sv) (R)
 OL,12,K
 OL,13,K
 OL,14,K
@@ -25,6 +107,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,B]D         Yle Fem programtabl} s. 774
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 1/3
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
 OL,4, 06.20GMeid{n maamme - V}rt landBA
 OL,5, 06.50GPikku Kakkonen
-OL,6, 06.51GNimip{iv{onnittelu: 2.1.
-OL,7, 06.52GPikku Kakkonen pienimmilleET
-OL,8, 07.20GPipsa PossuG(S)ET
-OL,9, 07.26GNeponen laulaaBA
-OL,10, 07.27GArvaa kuinka paljon sinua
-OL,11,      GrakastanG(S)ET
-OL,12, 07.38GApina Apunen, asentaja-apinaG(S)
-OL,13,      ET
-OL,14, 07.45GSanttuG(S)ETBA
-OL,15, 07.52GPikku Kakkonen: SeikkailukoneET
-OL,16, 08.13GTuuriG(S)ET
-OL,17, 08.21GBarbapapaG(S)ET
-OL,18, 08.32GRollen remmiG(S)ET
-OL,19, 08.44GPelastajapartioG(S)ET
-OL,20, 08.56GNimip{iv{onnittelu: 2.1.
-OL,21, 08.58GPikku Kakkonen
+OL,6, 06.51GNimip{iv{onnittelu: 3.1.
+OL,7, 06.52GPikkil{n katrasG(S)ET
+OL,8, 07.05GKaapoG(S)ETBA
+OL,9, 07.16GLaululeikitETBA
+OL,10, 07.17GVegesauruksetG(S)ETBA
+OL,11, 07.22GTommi ja MummiG(S)ETBA
+OL,12, 07.33GOktonautitG(S)ET
+OL,13, 07.45GRyhm{ HauG(S)ETBA
+OL,14, 08.07GMadagascar: Pikkuvillil{G(S)ETBA
+OL,15, 08.29GSalasaaren seikkailijatET
+OL,16, 08.55GNimip{iv{onnittelu: 3.1.
+OL,17, 08.57GPikku Kakkonen
+OL,18, 08.59GN{in meill{G(7)ET
+OL,19, 09.11G3 muskettisoturiaG(7)ETBA
+OL,20, 09.23GN{{t{setG(S)ETBA
+OL,21, 09.30GSukellus veneess{G(7)ETBA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31602
@@ -31,47 +31,47 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 2/3
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
-OL,4, 09.00GLate lammasG(S)
-OL,5, 09.07GJ{nisakatemiaG(7)ETBA
-OL,6, 09.18GVoihan PoniG(S)ET
-OL,7, 09.30GTipu TouhukasG(S)BA
-OL,8, 09.31GLohik{{rmeet: Yhdeks{n
-OL,9,      GvaltakuntaaG(7)ETBA
-OL,10, 09.53GAntiikin aikaan keksitty{G(7)ETBA
-OL,11, 10.00GOptimistin opas planeetalleBA
-OL,12, 10.50GTavarataivasETBA
-OL,13, 12.11GSyk{hdytt{vin urheiluhetkiETFA
-OL,14, 12.20GAmpumahiihdon maailmancup,
-OL,15,      Gmiesten pikamatkaFA
-OL,16, 13.50GSportlivBA
-OL,17, 14.00GKun hockey Suomeen tuli...ETBA
-OL,18, 14.31GPaikan p{{ll{ Bubi WalleniusETBA
-OL,19, 15.05GAmpumahiihdon maailmancup,
-OL,20,      Gnaisten pikamatkaFA
-OL,21, 16.25GReinikainenG(S)ETBA
-OL,22, 16.56GReinikainenG(S)ETBA
+OL,4, 09.41GMit{ jos?G(S)ETBA
+OL,5, 09.44GMit{ jos?G(S)ETBA
+OL,6, 09.47GTutkapariG(S)ETBA
+OL,7, 10.00GIso kiltti j{ttiG(7)FAC>358
+OL,8, 11.57G[itee - Sisulla voittoonET
+OL,9, 12.30GAmpumahiihdon maailmancup,
+OL,10,      Gmiesten viestiFA
+OL,11, 14.00GLohi - luonnon ihmeBA
+OL,12, 14.55GSisujuoksu - 50 ultramaratonia 50
+OL,13,      Gp{iv{{ETBA
+OL,14, 15.10GAmpumahiihdon maailmancup,
+OL,15,      Gnaisten viestiFA
+OL,16, 16.30GReinikainenG(S)ETBA
+OL,17, 16.58GReinikainenG(S)ETBA
+OL,18, 17.22GReinikainenG(S)ETBA
+OL,19, 17.53GReinikainenG(S)ETBA
+OL,20, 18.25GLuottomies 2G(7)ETBA
+OL,21, 18.55GLuottomies-elokuva: All inG(7)ET
+OL,22,      BAC>358
 OL,23,G]DTV2 t{n{{nD302  huomennaD311
 PN,31603
 SC,0003
 PS,8140
 CT,8,T
 OL,1,D]         G]                    DD 3/3
-OL,2,D]GTV2     G]D    Lauantai 2.1.
+OL,2,D]GTV2     G]D    Sunnuntai 3.1.
 OL,3,T#########^W############################
-OL,4, 17.26GReinikainenG(S)ETBA
-OL,5, 17.58GReinikainenG(S)ETBA
-OL,6, 18.27GReinikainenG(S)ETBA
-OL,7, 18.55GPoliisiopiskelijatG(7)ETBA
-OL,8, 19.25GYhdysvaltojen mahtava etel{BA
-OL,9, 20.15GMoneylabETBA
-OL,10, 20.35GNo Plan BG(S)ETBA
-OL,11, 21.00GLakeuden kutsuG(S)ETC>358
-OL,12, 22.35GR{j{hdysherkk{G(16)ETBA
-OL,13, 22.55GHormonit!G(7)ETBA
-OL,14, 23.40GOlaus ja amerikkalainen unelma
-OL,15,      G(S)ETBA
+OL,4, 20.26GSyk{hdytt{vin urheiluhetkiETFA
+OL,5, 20.30GPohjolan sudetG(S)ET
+OL,6, 21.00GJared Leto: Hollywood vaikenee
+OL,7,      G(16)BA
+OL,8, 21.55GIhmeiden {{rell{G(12)BA
+OL,9, 22.40GKohtalon vuodet
+OL,10, 23.05G[l{ koske!G(7)ETBA
+OL,11, 23.35GSuoran toiminnan SuomiG(S)ETBA
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
 OL,16,K
 OL,17,K
 OL,18,K

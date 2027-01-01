@@ -1,20 +1,48 @@
 DE,Yle TV1 HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8140
-OL,1,G]         E]                   C   1/1
-OL,2,G]ELiv     E]C    Torstai 31.12.
+CT,8,T
+OL,1,G]         E]                   C G 1/2
+OL,2,G]ELiv     E]C    Perjantai 1.1.
 OL,3,W#########^U############################
-OL,4,G20.00GYksin kotona (7)
-OL,5,G22.00GEp{tyypillisesti
-OL,6,G23.00GKumman kaa (S)
-OL,7,G23.35GKumman kaa (S)
-OL,8,G00.05GKumman kaa (S)
-OL,9,G00.40GHuvila & Huussi
-OL,10,G01.35GBrittien |kyimm{t myyntikohteet
-OL,11,G02.35GKoti koiralle UK
-OL,12,G03.30GUusi el{m{ Floridassa
-OL,13,K
+OL,4,G09.00GBrittien |kyimm{t myyntikohteet
+OL,5,G10.05GHuvila & Huussi
+OL,6,G11.00G100 Places to Be
+OL,7,G11.05G100 Places to Be
+OL,8,G11.10GSelviytyj{t Suomi
+OL,9,G12.35GSelviytyj{t Suomi
+OL,10,G14.00GNeon 2 - Ne on ne kaks
+OL,11,G14.40GNeon 2 - Ne on ne kaks
+OL,12,G15.20GIS esitt{{: Sain sen videolle
+OL,13,G15.25GIS esitt{{: Sain sen videolle
+OL,14,G15.30GHuvila & Huussi
+OL,15,G16.30GJaksa paremmin
+OL,16,G17.00GKiinteist|veljekset: Kohti
+OL,17,G     Gunelmakotia
+OL,18,G18.00GKuppilat kuntoon, Kape Aihinen!
+OL,19,G19.00GKuppilat kuntoon, Kape Aihinen!
+OL,20,G19.50GTulossa: The Voice of Finland
+OL,21,G19.55GTulossa: Pient{ pintaremonttia
+OL,22,G20.00GYksin kotona 2 - eksynyt New
+OL,23,E]   CCTV-ohjelmien hakemisto s.C300
+PN,30702
+SC,0002
+PS,8140
+CT,8,T
+OL,1,G]         E]                   C G 2/2
+OL,2,G]ELiv     E]C    Perjantai 1.1.
+OL,3,W#########^U############################
+OL,4,G19.50GTulossa: The Voice of Finland
+OL,5,G19.55GTulossa: Pient{ pintaremonttia
+OL,6,G20.00GYksin kotona 2 - eksynyt New
+OL,7,G     GYorkissa (7)
+OL,8,G22.15GTulossa: Pient{ pintaremonttia
+OL,9,G22.20GRemppa vai muutto Suomi
+OL,10,G23.15GPetolliset
+OL,11,G00.40GT{hdet, t{hdet
+OL,12,G02.30GUusi el{m{ Floridassa
+OL,13,G03.25GUusi el{m{ Floridassa
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,E]   CCTV-ohjelmien hakemisto s.C300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,53 +3,80 @@ PN,31001
 SC,0001
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Perjantai 1.1.
+OL,1,A]         C]                   A D 1/3
+OL,2,A]CTV1     C]A    Lauantai 2.1.
 OL,3,Q#########^S############################
-OL,4, 07.00GYksityinen KoivistoETBA
-OL,5, 08.00GAvara luonto: El{inten perhe-
-OL,6,      Gel{m{{ETBA
-OL,7, 08.51GEl{v{ arkisto: Sujutteli
-OL,8,      GsuksillansaETBA
-OL,9, 09.00GHullu mies tuo LaukkanenETBA
-OL,10, 10.00GKirkkovierasETFA
-OL,11, 11.00GIllallinen yhdelleG(S)FA
-OL,12, 11.20GEgenlandin matkakohteetETBA
-OL,13, 11.30GKuin kaikki muutBA
-OL,14, 12.00GTasavallan presidentin
-OL,15,      Guudenvuodenpuhe 2027ETFA
-OL,16, 12.30GUudenvuoden konsertti Wienist{ET
-OL,17,      FA
-OL,18, 15.00GSuomisen Ollin tempausG(S)ETC>358
-OL,19, 16.29GTulossa: Meilt{h{n t{m{ k{yG(S)ET
-OL,20, 16.32GEgenlandin matkakohteetETBA
-OL,21, 16.50GYle NovostiFA
+OL,4, 07.00GAnne ja Anders PohjolassaBA
+OL,5, 08.00GYle Uutiset 8.00ETFA
+OL,6, 08.05GLumileopardien j{ljill{BA
+OL,7, 08.55GDigitreenitETBA
+OL,8, 09.00GYle Uutiset 9.00ETFA
+OL,9, 09.06GRakkaudella Liana KaarinaETBA
+OL,10, 10.00GYle Uutiset 10.00ETFA
+OL,11, 10.05GTarunhohtoinen Viena: KostamusET
+OL,12,      BA
+OL,13, 10.10GTarunhohtoinen Viena: Vuokkiniemi
+OL,14,      ETBA
+OL,15, 10.15GTarunhohtoinen Viena: Kiskis-
+OL,16,      GkukkulatETBA
+OL,17, 10.20GTarunhohtoinen Viena: KalevalaET
+OL,18,      BA
+OL,19, 10.26GTarunhohtoinen Viena: Jyskyj{rvi
+OL,20,      ETBA
+OL,21, 10.37GTarunhohtoinen Viena: KemiETBA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31002
 SC,0002
 PS,8140
 CT,8,T
-OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Perjantai 1.1.
+OL,1,A]         C]                   A D 2/3
+OL,2,A]CTV1     C]A    Lauantai 2.1.
 OL,3,Q#########^S############################
-OL,4, 16.55GYle Uutiset viittomakielell{FA
-OL,5, 17.00GYle Uutiset 17.00ETFA
-OL,6, 17.10GJoulukaupan mysteeritG(7)BA
-OL,7, 17.50GKuinka nainen sai housutET
-OL,8, 18.00GYle Uutiset 18.00ETFA
-OL,9, 18.10GTanssikieltoETBA
-OL,10, 19.10GTaiderikosten tutkijatG(12)BA
-OL,11, 20.00GToisinajattelijaETBA
-OL,12, 20.29GYle Uutiset 20.30ETFA
-OL,13, 20.45GUrheiluruutuFA
-OL,14, 20.55GPer ja Marie - Roxetten tarina
-OL,15,      G(S)BA
-OL,16, 21.47GPerjantai-dokkariETFA
-OL,17, 22.00GSuuri vainoG(12)ETBA
-OL,18, 22.55GSyvyyksien arvoitusBA
-OL,19, 23.25GTaru Sormusten herrasta:
-OL,20,      GMahtisormuksetG(12)BA
+OL,4, 10.43GTarunhohtoinen Viena: SolovetskET
+OL,5,      BA
+OL,6, 10.48GTarunhohtoinen Viena: BelomorskET
+OL,7,      BA
+OL,8, 10.53GTarunhohtoinen Viena: SumposadET
+OL,9,      BA
+OL,10, 11.00GIlmakuvien SuomiETBA
+OL,11, 12.00GRSO MusiikkitalossaG(S)FA
+OL,12, 12.50GSininen laulu: Suomen taiteiden
+OL,13,      GtarinaETFA
+OL,14, 13.50GPilvien huimap{{tETBA
+OL,15, 14.20GVillen keitti| 30 minuutissaETBA
+OL,16, 14.50GAnu Pentik - diletanttiETBA
+OL,17, 15.50GAarne Tarkas - suomalainen
+OL,18,      Gelokuva kiitt{{ETBA
+OL,19, 16.50GYle NovostiFA
+OL,20, 16.55GYle Uutiset viittomakielell{FA
+OL,21, 17.00GYle Uutiset 17.00ETFA
+OL,22, 17.10GJoulukaupan mysteeritG(12)BA
+OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315
+PN,31003
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 3/3
+OL,2,A]CTV1     C]A    Lauantai 2.1.
+OL,3,Q#########^S############################
+OL,4, 17.51GVaiheessa: TaiteilijasieluETBA
+OL,5, 18.00GYle Uutiset 18.00ETFA
+OL,6, 18.10GUrheiluruutuFA
+OL,7, 18.15GJuuret lumessaBA
+OL,8, 18.45GSiell{ miss{ metsot laulavatETBA
+OL,9, 19.42GAgatha Christie: Tommy & Tuppence
+OL,10,      G(12)BA
+OL,11, 20.29GYle Uutiset 20.30ETFA
+OL,12, 20.45GUrheiluruutuFA
+OL,13, 21.00GEl{m{ni BiisiETFA
+OL,14, 22.26GKaksi kaupunkiaG(12)FA
+OL,15, 23.25GVankivaunuETBA
+OL,16, 23.55GVapautettu vankilastaG(16)BA
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
 OL,21,K
 OL,22,K
-OL,23,C]ATV1 t{n{{nA301  ylihuomennaA315
+OL,23,A]C    TV-ohjelmien hakemisto s.C300

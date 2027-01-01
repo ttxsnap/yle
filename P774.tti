@@ -3,53 +3,80 @@ PN,77401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 1/2
-OL,2,B]D    Fem  G]D   Torsdag 31.12.
+OL,1,B]DYle TeemaG]                    D 1/3
+OL,2,B]D    Fem  G]D   Fredag 1.1.
 OL,3,R##########^W###########################
-OL,4, 21.00GBecoming Led ZeppelinG(12)BAC>776
-OL,5, 23.00GEppu Normaali: farv{l p} RatinaBA
-OL,6,      C>776
-OL,7,K
-OL,8,     B  Fredag 1.1.B
-OL,9, 07.44GFr}ga doktornET
-OL,10, 08.28GEn hippie i LepplaxETBA
-OL,11, 09.13GEgenlandBA
-OL,12, 09.43GGamb{mark: Bakom KAJETBA
-OL,13, 10.07GGamb{markET
-OL,14, 12.00GMysteriet RygseckG(7)BA
-OL,15, 13.45GVem m|rdade fru Skrof?G(7)BA
-OL,16, 15.20GStj{rnorna, kommissarie Palmu,
-OL,17,      Gstj{rnorna ...G(7)BA
-OL,18, 16.55GLilla Tv}anFA
-OL,19, 17.55GYle Nyheter TV-nytt 17.55ETFA
-OL,20, 18.00GBUU-tornetG(S)ETFA
-OL,21, 18.15GHundra dagar hemmaG(7)ETBA
-OL,22, 18.23GTidsresan: H{xjaktenG(7)ET
+OL,4, 07.44GFr}ga doktornETC>775
+OL,5, 08.28GEn hippie i LepplaxETBA
+OL,6, 09.13GEgenlandBAC>775
+OL,7, 09.43GGamb{mark: Bakom KAJETBAC>775
+OL,8, 10.07GGamb{markETC>775
+OL,9, 12.00GMysteriet RygseckG(7)C>775
+OL,10, 13.45GVem m|rdade fru Skrof?G(7)BAC>775
+OL,11, 15.20GStj{rnorna, kommissarie Palmu,
+OL,12,      Gstj{rnorna ...G(7)BAC>775
+OL,13, 16.55GLilla Tv}anFA
+OL,14, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,15, 18.00GBUU-tornetG(S)ETFA
+OL,16, 18.15GHundra dagar hemmaG(7)ETBAC>776
+OL,17, 18.23GTidsresan: H{xjaktenG(7)ETC>776
+OL,18, 18.51GSverige forskarETBAC>776
+OL,19, 19.00GInte till saluETC>776
+OL,20, 19.30GYle Nyheter TV-nytt 19.30ETFA
+OL,21, 19.40GS{landerG(7)ETBAC>776
+OL,22,K
 OL,23,B]D    A = Arenan    L{s mera s.775-776
 PN,77402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,B]DYle TeemaG]                    D 2/2
+OL,1,B]DYle TeemaG]                    D 2/3
 OL,2,B]D    Fem  G]D   Fredag 1.1.
 OL,3,R##########^W###########################
-OL,4, 18.51GSverige forskarETBA
-OL,5, 19.00GInte till saluET
-OL,6, 19.30GYle Nyheter TV-nytt 19.30ETFA
-OL,7, 19.40GS{landerG(7)ETBA
-OL,8, 20.00GLa Favorita - dr|mmarnas
-OL,9,      GrestaurangG(7)BA
-OL,10, 20.47GF|rnimmelser fr}n det f|rflutna
-OL,11,      G(S)BA
-OL,12, 21.00GBio Klassiker: NiagaraG(12)
-OL,13, 22.25GMellanrumG(S)BA
-OL,14, 22.55GNy Film: F|rd{rva inte festen med
-OL,15,      Gprat om d|denG(12)BA
-OL,16, 23.36GBio Klassiker: RebeccaG(7)BA
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4, 20.00GLa Favorita - dr|mmarnas
+OL,5,      GrestaurangG(7)BAC>776
+OL,6, 20.47GF|rnimmelser fr}n det f|rflutna
+OL,7,      G(S)BAC>776
+OL,8, 21.00GBio Klassiker: NiagaraG(12)C>776
+OL,9, 22.25GMellanrumG(S)BAC>776
+OL,10, 22.55GNy Film: F|rd{rva inte festen med
+OL,11,      Gprat om d|denG(12)BAC>776
+OL,12, 23.36GBio Klassiker: RebeccaG(7)BAC>776
+OL,13,K
+OL,14,     B  L|rdag 2.1.B
+OL,15, 07.40GMuminpappans bravader - En ung
+OL,16,      GMumins {ventyr (T)G(S)ETBA
+OL,17, 08.06GMuminpappans bravader - En ung
+OL,18,      GMumins {ventyr (T)G(S)ETBA
+OL,19, 08.38GMuminpappans bravader - En ung
+OL,20,      GMumins {ventyr (T)G(S)ETBA
+OL,21, 09.06G]ret med svenska kungafamiljen
+OL,22,      G2026ETBA
+OL,23,B]D    NyheterD700
+PN,77403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,B]DYle TeemaG]                    D 3/3
+OL,2,B]D    Fem  G]D   L|rdag 2.1.
+OL,3,R##########^W###########################
+OL,4, 10.05GP} sp}retETBA
+OL,5, 11.05GAurora Borealis - en stund med
+OL,6,      Gmusik till norrskenet
+OL,7, 12.00GLa Promesa - hemligheternas
+OL,8,      Gherrg}rdG(7)BA
+OL,9, 12.58GLa Promesa - hemligheternas
+OL,10,      Gherrg}rdG(7)BA
+OL,11, 13.56GLa Promesa - hemligheternas
+OL,12,      Gherrg}rdG(7)BA
+OL,13, 14.57GLa Promesa - hemligheternas
+OL,14,      Gherrg}rdG(7)BA
+OL,15, 15.51GLa Favorita - dr|mmarnas
+OL,16,      GrestaurangG(12)BA
+OL,17, 16.40GChristmas in the distanceG(S)BA
+OL,18, 17.12GLevande arkiv: En droppe }t
+OL,19,      Gg}ngenBA
+OL,20, 17.25GFolkets AIETBA
+OL,21, 17.55GYle Nyheter TV-nytt 17.55ETFA
+OL,22, 18.00GHundra dagar hemmaG(S)ETBA
 OL,23,B]D    NyheterD700
