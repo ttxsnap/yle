@@ -6,60 +6,6 @@ CT,8,T
 OL,1,C]C                              AD 1/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
-OL,4,B03.30GR. Strauss: Sarja bal.
-OL,5,GKuohukermaa (Detroitin SO/Neeme J{rvi)
-OL,6,B04.21GBauldeweyn: Missa Myn liefkens
-OL,7,Gbruyn ooghen (Beauty Farm)
-OL,8,B04.52Gvon Klenau: Sinfonia n:o 9
-OL,9,G(Cornelia Ptassek, sopraano, Susanne
-OL,10,GResmark, altto, Michael Weinius,
-OL,11,Gtenori, ja Steffen Bruun, basso, sek{
-OL,12,GTanskan radion konserttikuoro ja
-OL,13,GTanskan radion SO/Michael Sch|nwandt)
-OL,14,B06.24GH{ndel: Soitinmusiikkia oopp.
-OL,15,GAlcina (Collegium Musicum 90/Simon
-OL,16,GStandage)
-OL,17,B06.45GPonce: Teema, muunnelmia ja fuuga
-OL,18,Gs{v. La Folia (Diego Blanco, kitara)
-OL,19,B07.14GH{ndel: Sonaatti viululle ja
-OL,20,Gcontinuolle F-duuri op.1/12 (Hiro
-OL,21,GKurosaki, viulu, ja William Christie,
-OL,22,Gcembalo)
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33902
-SC,0002
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 2/6
-OL,2,C]AYle Klassinen     Lauantai 2.1.
-OL,3,S#######################################
-OL,4,B07.27GGuerrero: Nino dios d'amor herido
-OL,5,G(La Compania/Danny Lucin).
-OL,6,B07.30GChopin: Nokturnot n:ot 1-12
-OL,7,G(Garrick Ohlsson, piano)
-OL,8,B08.43GPaganini (sov. Williams):
-OL,9,GSonaatti viululle ja kitaralle A-duuri
-OL,10,G(John Williams, kitara)
-OL,11,B09.02GLalo: Pianotrio n:o 2 h-molli
-OL,12,G(Trio Salomon)
-OL,13,B09.29GJ{rnefelt: Orkesterisarja n{yt.
-OL,14,GLuvattu maa (RSO/Ilpo Mansnerus)
-OL,15,B09.43GRavel: Dafnis ja Chloe,
-OL,16,Gbalettisarja n:o 2 (RSO/Jukka-Pekka
-OL,17,GSaraste)
-OL,18,B10.00GDebussy: Soittoniekkoja (Timo
-OL,19,GMikkil{, piano)
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33903
-SC,0003
-PS,8140
-CT,8,T
-OL,1,C]C                              AD 3/6
-OL,2,C]AYle Klassinen     Lauantai 2.1.
-OL,3,S#######################################
 OL,4,B10.03G1600-luvun englantilaisia
 OL,5,Gballadeja ja tansseja. S{v. Byrd,
 OL,6,GMarchant, Baldwine, Stoning sek{
@@ -80,11 +26,11 @@ OL,20,B12.59GBrunetti: Sinfonia n:o 36 A-duuri
 OL,21,G(Concerto K|ln)
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33904
-SC,0004
+PN,33902
+SC,0002
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 4/6
+OL,1,C]C                              AD 2/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
 OL,4,B13.26GDanzi: Huilukonsertto n:o 2 d-
@@ -108,11 +54,11 @@ OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
 OL,26,@mDFLrpTrp
-PN,33905
-SC,0005
+PN,33903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 5/6
+OL,1,C]C                              AD 3/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
 OL,4,B19.22GWagner: Tristan ja Isolde,
@@ -135,11 +81,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,C]AY|klassinen s.344     Radio 1 s.340
-PN,33906
-SC,0006
+PN,33904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,C]C                              AD 6/6
+OL,1,C]C                              AD 4/6
 OL,2,C]AYle Klassinen     Lauantai 2.1.
 OL,3,S#######################################
 OL,4,B23.40GZelenka: Sub olea pacis et palma
@@ -163,3 +109,58 @@ OL,21,Gduuri (Jukka Rautasalo ja Jussi
 OL,22,GSepp{nen)
 OL,23,K
 OL,26,@nDEJrpqDCFrp
+PN,33905
+SC,0005
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 5/6
+OL,2,C]AYle Klassinen     Sunnuntai 3.1.
+OL,3,S#######################################
+OL,4,B03.08GJan}cek: Kadonneen p{iv{kirja
+OL,5,G(Pavol Breslik, tenori, Ester Pavlu,
+OL,6,Gmezzosopraano, Dominika Hanko,
+OL,7,Gsopraano, Zuzana Marczelov}, sopraano,
+OL,8,GM}ria Kov}cs, mezzosopraano, ja Robert
+OL,9,GPechanec, piano)
+OL,10,B03.41GBeethoven: Pianosonaatit n:o 14
+OL,11,Gcis-molli, 8 c-molli, 26 Es-duuri ja 23
+OL,12,Gf-molli (Van Cliburn)
+OL,13,B04.55GTshaikovski: Don Juanin serenadi
+OL,14,G(Sami Luttinen, basso, ja Ilmo Ranta,
+OL,15,Gpiano)
+OL,16,B05.01GHolst: Planeetat (Wienin
+OL,17,Gfilharmonikot ja Wienin valtionoopperan
+OL,18,Gkuoron nais{{net/Herbert von Karajan)
+OL,19,B05.50GLoewe: Die Gruft der Liebenden
+OL,20,G(Dietrich Fischer-Dieskau, baritoni, ja
+OL,21,GJ|rg Demus, piano)
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340
+OL,26,@lDEJrpodM[rppDABrpJrp
+PN,33906
+SC,0006
+PS,8140
+CT,8,T
+OL,1,C]C                              AD 6/6
+OL,2,C]AYle Klassinen     Sunnuntai 3.1.
+OL,3,S#######################################
+OL,4,B06.08GAguado: Johdanto ja rondo
+OL,5,Gkitaralle n:o 1 E-duuri (Lorenzo
+OL,6,GMicheli)
+OL,7,B06.19GJ.C. Bach: Meine Freundin, du
+OL,8,Gbist sch|n (Kaunis sin{ olet, armaani),
+OL,9,Gh{{kantaatti. (Gisela Burkhardt,
+OL,10,Gsopraano, Elisabeth Wilke, altto,
+OL,11,GEkkehard Wagner, tenori, ja Hermann
+OL,12,GChristian Polster, basso, sek{ Capella
+OL,13,GFidicinia/Hans Gr~ss)
+OL,14,B06.44GCarbonell: Sonaatti viululle ja
+OL,15,Gcontinuolle n:o 6 A-duuri (Bojan Cicic,
+OL,16,Gviulu, ja The Illyria Consort)
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,C]AY|klassinen s.344     Radio 1 s.340

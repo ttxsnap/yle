@@ -3,7 +3,34 @@ PN,51201
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 1/5
+OL,1,D]GPohjois-Karjala     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BL{{k{riksi opiskelevat hoitivat
+OL,4,Bpotilaita yksin, kunnes rikosilmoitus
+OL,5,Bpaljasti hyvinvointialueen laittoman
+OL,6,Btoiminnan
+OL,7,GValvontaviranomaiset l|ysiv{t vakavia
+OL,8,Gpuutteita l{{k{riopiskelijoiden
+OL,9,Gohjauksesta Joensuun ja Kuopion
+OL,10,Gp{ivystyksiss{.
+OL,11,FL{{k{riopiskelijoita on ty|skennellyt
+OL,12,Fkahden it{suomalaisen sairaalan
+OL,13,Fp{ivystyksiss{ ilman riitt{v{{
+OL,14,Fvalvontaa ja ohjausta. Viranomaisten
+OL,15,Fmukaan Pohjois-Karjalassa vaarantui
+OL,16,Fpotilasturvallisuus. Pohjois-Savossa
+OL,17,Fopiskelijan ty|skentelyst{ tehtiin
+OL,18,Frikosilmoitus.
+OL,19,GValvontaviranomaiset puuttuivat asiaan
+OL,20,GPohjois-Karjalan keskussairaalassa
+OL,21,GJoensuussa ja Kuopion yliopistollisessa
+OL,22,Gsairaalassa (KYS).
+OL,23,K
+PN,51202
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 2/5
 OL,2,K
 OL,3,BAjoneuvo ja autotalli tuhoutuivat
 OL,4,Btulipalossa Joensuussa
@@ -26,11 +53,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51202
-SC,0002
+PN,51203
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 2/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BIlotulitteet ty|llistiv{t poliisia
 OL,4,BPohjois-Karjalassa uutena vuonna
@@ -53,11 +80,11 @@ OL,20,GTapauksissa korostui alle 18-vuotiaiden
 OL,21,Gosuus. Poliisin mukaan raketteja
 OL,22,Gammuttiin usein vastuuttomasti ja
 OL,23,Gvaaraa aiheuttaen.
-PN,51203
-SC,0003
+PN,51204
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     PERJANTAI  G 3/5
+OL,1,D]GPohjois-Karjala     PERJANTAI  G 4/5
 OL,2,K
 OL,3,BUimarengas auttoi sotilaskarkurin
 OL,4,Bjokien yli - Aleksandr Korotetski
@@ -81,11 +108,11 @@ OL,21,Gmeille puhelimessa ja verkossa reitin,
 OL,22,Gjota pitkin kuljimme metsien kautta
 OL,23,GSuomeen, kertoo Korotetski.
 OL,26,@lDFLOhtdN]yzd@AOh
-PN,51204
-SC,0004
+PN,51205
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Karjala     TORSTAI    G 4/5
+OL,1,D]GPohjois-Karjala     TORSTAI    G 5/5
 OL,2,K
 OL,3,BEntinen vanki Lauri Helminen:
 OL,4,BVankiloissa palataan takaisin
@@ -109,31 +136,3 @@ OL,21,K
 OL,22,K
 OL,23,K
 OL,26,@sd@AOh
-PN,51205
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Karjala     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BKes{ll{ Saimaa k{rsi kuivuudesta - nyt
-OL,4,Bvesi uhkaa l{ikky{ yli
-OL,5,GSaimaan vedenkorkeus on heitellyt viime
-OL,6,Gvuodet. Veneilij{ Antti Kaipainen on
-OL,7,Gollut huolissaan vedenpinnan nopeasta
-OL,8,Gnoususta t{n{ vuonna.
-OL,9,FViime kes{n alussa Saimaan rantoja
-OL,10,Fkoristi erikoinen n{ky: laiturit j{iv{t
-OL,11,Fosin kuivalle maalle.
-OL,12,GVedenpinta oli matalalla jo toista
-OL,13,Gkes{{.
-OL,14,FNyt Saimaan vedenkorkeus on ajankohdan
-OL,15,Fkeskim{{r{isell{ tasolla tai jopa v{h{n
-OL,16,Fsen yl{puolella. N{in sanoo Kaakkois-
-OL,17,FSuomen elinvoimakeskuksen
-OL,18,Fvesitalousosaston p{{llikk| Visa
-OL,19,FNiittyniemi.
-OL,20,GVedenkorkeus on muutamassa kuukaudessa
-OL,21,Gmenossa normaalivy|hykkeen alarajalta
-OL,22,Gsen yl{rajalle.
-OL,23,K
-OL,26,@kDQbOh

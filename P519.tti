@@ -3,7 +3,35 @@ PN,51901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 1/5
+OL,1,D]GEtel{-Pohjanmaa     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BNuoriso ammuskeli holtittomasti
+OL,4,Bilotulitteita - Alavudella osui
+OL,5,Btankattavaan autoon, Lapualla ammuttiin
+OL,6,Bp{in koulua
+OL,7,GPohjanmaan poliisin alueella eli
+OL,8,Gkolmessa pohjalaismaakunnassa
+OL,9,Gnuorisojoukot ampuivat ilotulitteita
+OL,10,Gtoisiaan, sivullisia, ajoneuvoja ja
+OL,11,Grakennuksia kohti.
+OL,12,FPohjanmaan poliisilla oli
+OL,13,Filotulitteisiin liittyvi{ teht{vi{
+OL,14,Fuuden vuoden vaihtuessa selv{sti
+OL,15,Fenemm{n kuin aiemmin.
+OL,16,GPoliisi kertoo, ett{ sill{ oli t{n{
+OL,17,Gvuonna yhteens{ 52 ilotulitteisiin
+OL,18,Gliittyv{{ teht{v{{ Pohjanmaalla, Etel{-
+OL,19,GPohjanmaalla ja Keski-Pohjanmaalla.
+OL,20,GEdellisen{ vuodenvaihteena teht{vi{ oli
+OL,21,Galle 20.
+OL,22,K
+OL,23,K
+OL,26,@ldGOOh
+PN,51902
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GEtel{-Pohjanmaa     PERJANTAI  G 2/5
 OL,2,K
 OL,3,BLavastajasiskokset rakentavat H{yh{-
 OL,4,Belokuvaan maailman, jonka t{rkeimm{st{
@@ -27,11 +55,11 @@ OL,21,Gsaada viel{ loppuvuodesta 2027.
 OL,22,K
 OL,23,K
 OL,26,@zDCFOh
-PN,51902
-SC,0002
+PN,51903
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 2/5
+OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 3/5
 OL,2,K
 OL,3,BTuli tuhosi rivitaloasunnon Sein{joen
 OL,4,BJoupissa
@@ -54,11 +82,11 @@ OL,20,Gt{ysin. Pelastuslaitoksen saapuessa
 OL,21,Gpaikalle n{kyviss{ oli jo liekkej{,
 OL,22,Gkertoo p{ivyst{v{ p{{llikk| Juha
 OL,23,GTurkulainen.
-PN,51903
-SC,0003
+PN,51904
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 3/5
+OL,1,D]GEtel{-Pohjanmaa     TORSTAI    G 4/5
 OL,2,K
 OL,3,BTurha testauttaminen voi kuormittaa
 OL,4,Bp{ivystyst{ - infektioylil{{k{ri:
@@ -82,11 +110,11 @@ OL,21,Fpositiivisia ja koronatesteist{ 15
 OL,22,Fprosenttia.
 OL,23,K
 OL,26,@ldFMOhmd@AO]nDCFO]
-PN,51904
-SC,0004
+PN,51905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 4/5
+OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 5/5
 OL,2,K
 OL,3,BKorkein oikeus ei antanut valituslupaa
 OL,4,BH{rm{n h{jyn ammuskelijalle
@@ -109,31 +137,3 @@ OL,20,Fjoulukuun alkupuolella.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GEtel{-Pohjanmaa     KESKIVIIKKOG 5/5
-OL,2,K
-OL,3,BTopi Huhtala palasi Ukrainasta Suomeen
-OL,4,Bhenkseleit{ paukutellen, mutta sitten
-OL,5,Balkoivat ongelmat
-OL,6,GTopi Huhtala l{hti taistelijaksi
-OL,7,GUkrainaan kev{{ll{ 2022. Paluun j{lkeen
-OL,8,Gsopeutuminen siviiliin osoittautui
-OL,9,Gvaikeaksi. Ukrainassa on yh{ kymmeni{
-OL,10,Gsuomalaistaistelijoita.
-OL,11,FKauhavalta kotoisin oleva Topi Huhtala,
-OL,12,F31, l{hti vapaaehtoistaistelijaksi
-OL,13,FUkrainaan ensimm{isten suomalaisten
-OL,14,Fjoukossa kev{{ll{ 2022.
-OL,15,GH{n palasi noin vuoden kuluttua, koska
-OL,16,Gsodank{ynti muuttui ja h{n koki, ettei
-OL,17,Gtarjolla ollut h{nen osaamiselleen
-OL,18,Gsopivia teht{vi{.
-OL,19,FPaluu sodan py|rteist{ kotiseudulle ja
-OL,20,Farkeen ei sujunut ongelmitta.
-OL,21,G- Rankkaa on ollut ja typeryyksi{ on
-OL,22,Gtehty, mutta siit{ on kannettu vastuu
-OL,23,Gja otettu opiksi, Huhtala summaa.
-OL,26,@}d@AOh

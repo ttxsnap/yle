@@ -3,7 +3,7 @@ PN,47701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/28
+OL,1,D]G         VOITTAJAVETO 1        G 1/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset sprintti 7.5km -
 OL,5,K
@@ -29,7 +29,7 @@ PN,47702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 2        G 2/28
+OL,1,D]G         VOITTAJAVETO 2        G 2/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet sprintti 10km - P
 OL,5,K
@@ -55,7 +55,7 @@ PN,47703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 3        G 3/28
+OL,1,D]G         VOITTAJAVETO 3        G 3/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet viesti - Pokljuka
 OL,5,K
@@ -81,7 +81,7 @@ PN,47704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 4        G 4/28
+OL,1,D]G         VOITTAJAVETO 4        G 4/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset viesti - Pokljuka
 OL,5,K
@@ -107,7 +107,7 @@ PN,47705
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 5/28
+OL,1,D]G         VOITTAJAVETO 5        G 5/24
 OL,2,K
 OL,3,BMHiihto, miehet 20km (p) yhteisl{ht| -
 OL,5,K
@@ -133,33 +133,7 @@ PN,47706
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 6        G 6/28
-OL,2,K
-OL,3,BMHiihto, naiset 20km (p) yhteisl{ht| -
-OL,5,K
-OL,6,K
-OL,7,G 1 Karlsson Frida   16 Muu voittaja
-OL,8,G 2 Andersson Ebba
-OL,9,G 3 Carl Victoria
-OL,10,G 4 Svahn Linn
-OL,11,G 5 Ganz Caterina
-OL,12,G 6 Fosnaes Kristin
-OL,13,G 7 Weng Heidi
-OL,14,G 8 Ilar Moa
-OL,15,G 9 Matintalo Johann
-OL,16,G10 Weng Tiril Udnes
-OL,17,G11 Stadlober Teresa
-OL,18,G12 Hennig Dotzler K
-OL,19,G13 Terenteva Natali
-OL,20,G14 Dahlqvist Maja
-OL,21,G15 Eriksson Lisa
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 2.1. klo 11.25.
-PN,47707
-SC,0007
-PS,8140
-CT,8,T
-OL,1,D]G         SUPERTRIPLA 2         G 7/28
+OL,1,D]G         SUPERTRIPLA 2         G 6/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset sprintti 7.5km -
 OL,5,K
@@ -181,11 +155,11 @@ OL,20,G13 Leinamo Sonja
 OL,21,G14 Tannheimer Julia
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 15.15.
-PN,47708
-SC,0008
+PN,47707
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 3         G 8/28
+OL,1,D]G         SUPERTRIPLA 3         G 7/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet sprintti 10km - P
 OL,5,K
@@ -207,11 +181,11 @@ OL,20,G13 Lombardot Oscar
 OL,21,G14 Brandt Viktor
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 12.35.
-PN,47709
-SC,0009
+PN,47708
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 4         G 9/28
+OL,1,D]G         SUPERTRIPLA 4         G 8/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet viesti - Pokljuka
 OL,5,K
@@ -233,11 +207,11 @@ OL,20,G13 Viro
 OL,21,G14 Latvia
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 12.25.
-PN,47710
-SC,0010
+PN,47709
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 5         G10/28
+OL,1,D]G         SUPERTRIPLA 5         G 9/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset viesti - Pokljuka
 OL,5,K
@@ -259,11 +233,11 @@ OL,20,G13 USA
 OL,21,G14 Ukraina
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.10.
-PN,47711
-SC,0011
+PN,47710
+SC,0010
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 6         G11/28
+OL,1,D]G         SUPERTRIPLA 6         G10/24
 OL,2,K
 OL,3,BMHiihto, miehet 20km (p) yhteisl{ht| -
 OL,5,K
@@ -285,37 +259,11 @@ OL,20,G13 Schumacher Gus
 OL,21,G14 Anttola Niko
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.15.
-PN,47712
-SC,0012
+PN,47711
+SC,0011
 PS,8140
 CT,8,T
-OL,1,D]G         SUPERTRIPLA 7         G12/28
-OL,2,K
-OL,3,BMHiihto, naiset 20km (p) yhteisl{ht| -
-OL,5,K
-OL,6,BVoittaja
-OL,7,K
-OL,8,G 1 Karlsson Frida   15 Eriksson Lisa
-OL,9,G 2 Andersson Ebba   16 Muu voittaja
-OL,10,G 3 Carl Victoria
-OL,11,G 4 Svahn Linn
-OL,12,G 5 Ganz Caterina
-OL,13,G 6 Fosnaes Kristin
-OL,14,G 7 Weng Heidi
-OL,15,G 8 Ilar Moa
-OL,16,G 9 Matintalo Johann
-OL,17,G10 Weng Tiril Udnes
-OL,18,G11 Stadlober Teresa
-OL,19,G12 Hennig Dotzler K
-OL,20,G13 Terenteva Natali
-OL,21,G14 Dahlqvist Maja
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 2.1. klo 11.25.
-PN,47713
-SC,0013
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G13/28
+OL,1,D]G         P[IV[N PARI 1         G11/24
 OL,2,K
 OL,3,BM       Suomi U20 - Sveitsi U20
 OL,5,K
@@ -337,11 +285,11 @@ OL,20,G13 3-3
 OL,21,G14 1-2
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 20.00.
-PN,47714
-SC,0014
+PN,47712
+SC,0012
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N PARI 1         G14/28
+OL,1,D]G         P[IV[N PARI 1         G12/24
 OL,2,K
 OL,3,BM       Suomi U20 - Sveitsi U20
 OL,5,K
@@ -363,11 +311,37 @@ OL,20,G13 Lasse Boelius
 OL,21,G14 Veeti Ruotsalain
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 20.00.
-PN,47715
-SC,0015
+PN,47713
+SC,0013
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G15/28
+OL,1,D]G         P[IV[N TRIO 1         G13/24
+OL,2,K
+OL,3,BM         Puoliaika/lopputulos
+OL,5,K
+OL,6,Bkilpailu 1: Roma - Frosinone
+OL,7,Bkilpailu 2: Bournemouth - Aston Villa
+OL,8,Bkilpailu 3: Real Sociedad - Osasuna
+OL,9,K
+OL,10,G 1 1/1
+OL,11,G 2 1/X
+OL,12,G 3 1/2
+OL,13,G 4 X/1
+OL,14,G 5 X/X
+OL,15,G 6 X/2
+OL,16,G 7 2/1
+OL,17,G 8 2/X
+OL,18,G 9 2/2
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,BPelaaminen p{{ttyy la 2.1. klo 19.00.
+PN,47714
+SC,0014
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N TRIO 3         G14/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset sprintti 7.5km -
 OL,5,K
@@ -389,11 +363,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 15.15.
-PN,47716
-SC,0016
+PN,47715
+SC,0015
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G16/28
+OL,1,D]G         P[IV[N TRIO 3         G15/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset sprintti 7.5km -
 OL,5,K
@@ -415,11 +389,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 15.15.
-PN,47717
-SC,0017
+PN,47716
+SC,0016
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 3         G17/28
+OL,1,D]G         P[IV[N TRIO 3         G16/24
 OL,2,K
 OL,3,BMAmpumahiihto, naiset sprintti 7.5km -
 OL,5,K
@@ -441,11 +415,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 15.15.
-PN,47718
-SC,0018
+PN,47717
+SC,0017
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G18/28
+OL,1,D]G         P[IV[N TRIO 4         G17/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet sprintti 10km - P
 OL,5,K
@@ -467,11 +441,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 12.35.
-PN,47719
-SC,0019
+PN,47718
+SC,0018
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G19/28
+OL,1,D]G         P[IV[N TRIO 4         G18/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet sprintti 10km - P
 OL,5,K
@@ -493,11 +467,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 12.35.
-PN,47720
-SC,0020
+PN,47719
+SC,0019
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 4         G20/28
+OL,1,D]G         P[IV[N TRIO 4         G19/24
 OL,2,K
 OL,3,BMAmpumahiihto, miehet sprintti 10km - P
 OL,5,K
@@ -519,11 +493,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy su 3.1. klo 12.35.
-PN,47721
-SC,0021
+PN,47720
+SC,0020
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G21/28
+OL,1,D]G         P[IV[N TRIO 5         G20/24
 OL,2,K
 OL,3,BMHiihto, miehet 20km (p) yhteisl{ht| -
 OL,5,K
@@ -545,11 +519,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.15.
-PN,47722
-SC,0022
+PN,47721
+SC,0021
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G22/28
+OL,1,D]G         P[IV[N TRIO 5         G21/24
 OL,2,K
 OL,3,BMHiihto, miehet 20km (p) yhteisl{ht| -
 OL,5,K
@@ -571,11 +545,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.15.
-PN,47723
-SC,0023
+PN,47722
+SC,0022
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 5         G23/28
+OL,1,D]G         P[IV[N TRIO 5         G22/24
 OL,2,K
 OL,3,BMHiihto, miehet 20km (p) yhteisl{ht| -
 OL,5,K
@@ -597,89 +571,11 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 15.15.
-PN,47724
-SC,0024
+PN,47723
+SC,0023
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G24/28
-OL,2,K
-OL,3,BMHiihto, naiset 20km (p) yhteisl{ht| -
-OL,5,K
-OL,6,Bkilpailu 1: Ryhm{n paras
-OL,7,K
-OL,8,G 1 Andersson Ebba
-OL,9,G 2 Carl Victoria
-OL,10,G 3 Weng Heidi
-OL,11,G 4 Svahn Linn
-OL,12,G 5 Fosnaes Kristin
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 2.1. klo 11.25.
-PN,47725
-SC,0025
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G25/28
-OL,2,K
-OL,3,BMHiihto, naiset 20km (p) yhteisl{ht| -
-OL,5,K
-OL,6,Bkilpailu 2: Ryhm{n paras
-OL,7,K
-OL,8,G 1 Ilar Moa
-OL,9,G 2 Matintalo Johanna
-OL,10,G 3 Terenteva Natalia
-OL,11,G 4 Weng Tiril Udnes
-OL,12,G 5 Ganz Caterina
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 2.1. klo 11.25.
-PN,47726
-SC,0026
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 6         G26/28
-OL,2,K
-OL,3,BMHiihto, naiset 20km (p) yhteisl{ht| -
-OL,5,K
-OL,6,Bkilpailu 3: Ryhm{n paras
-OL,7,K
-OL,8,G 1 Joensuu Jasmi
-OL,9,G 2 Eriksson Lisa
-OL,10,G 3 Ribom Emma
-OL,11,G 4 Hennig-Dotzler Katharina
-OL,12,G 5 Stadlober Teresa
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPelaaminen p{{ttyy la 2.1. klo 11.25.
-PN,47727
-SC,0027
-PS,8140
-CT,8,T
-OL,1,D]G         P[IV[N TRIO 7         G27/28
+OL,1,D]G         P[IV[N TRIO 7         G23/24
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K
@@ -701,11 +597,11 @@ OL,20,G11 11 maalia
 OL,21,G12 12 maalia tai yli
 OL,22,K
 OL,23,BPelaaminen p{{ttyy la 2.1. klo 16.00.
-PN,47728
-SC,0028
+PN,47724
+SC,0024
 PS,8140
 CT,8,T
-OL,1,D]G         P[IV[N TRIO 8         G28/28
+OL,1,D]G         P[IV[N TRIO 8         G24/24
 OL,2,K
 OL,3,BM        Otteluiden maalim{{r{t
 OL,5,K

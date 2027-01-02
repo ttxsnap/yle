@@ -1,32 +1,62 @@
 DE,Yle TV1 HD
 PN,30801
+SC,0000
+PS,8140
+CT,8,T
+OL,1,F]G        B]                   D   1/1
+OL,2,F]DSUB     B]DD   Lauantai 2.1.
+OL,3,V#########^R############################
+OL,4,G10.45GT{m{ on t{m{
+OL,5,G11.30GT{m{ on t{m{
+OL,6,G12.25GHuutokaupan mets{st{j{t
+OL,7,G12.50GHuutokaupan mets{st{j{t
+OL,8,G13.15GPit{{k| olla huolissaan?
+OL,9,G14.05GLiikennepoliisit UK
+OL,10,G14.55GLiikennepoliisit UK
+OL,11,G15.50GScore: Game Tour
+OL,12,G16.15GLiikennepoliisit UK
+OL,13,G17.10GAlone Suomi
+OL,14,G18.00GBig Brother Suomi
+OL,15,G19.00GThe Floor USA
+OL,16,G20.05GSimpsonit
+OL,17,G20.35GSimpsonit
+OL,18,G21.00GElokuva: N{lk{peli
+OL,19,G23.20GElokuva: Wire Room
+OL,20,G01.00GSiskoni on noita
+OL,21,G01.45GPit{{k| olla huolissaan?
+OL,22,G02.30GPit{{k| olla huolissaan?
+OL,23,B]D    TV-ohjelmien hakemisto s.D300
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30802
 SC,0001
 PS,8140
 CT,8,T
 OL,1,F]G        B]                   D D 1/2
 OL,2,F]DSUB     B]DD   Lauantai 2.1.
 OL,3,V#########^R############################
-OL,4,G06.00GMTV s{{kamera
-OL,5,G07.00GAva, Riko ja Teo
-OL,6,G07.05GAva, Riko ja Teo
-OL,7,G07.15GMuumilaakson tarinoita
-OL,8,G07.40GMuumilaakson tarinoita
-OL,9,G08.05GCode Lyoko: Evolution
-OL,10,G08.30GStadi vs. Lande
-OL,11,G09.15GStadi vs. Lande
-OL,12,G10.05GT{m{ on t{m{
-OL,13,G10.45GT{m{ on t{m{
-OL,14,G11.30GT{m{ on t{m{
-OL,15,G12.25GHuutokaupan mets{st{j{t
-OL,16,G12.50GHuutokaupan mets{st{j{t
-OL,17,G13.15GPit{{k| olla huolissaan?
-OL,18,G14.05GLiikennepoliisit UK
-OL,19,G14.55GLiikennepoliisit UK
-OL,20,G15.50GScore: Game Tour
-OL,21,G16.15GLiikennepoliisit UK
-OL,22,G17.10GAlone Suomi
+OL,4,G10.05GT{m{ on t{m{
+OL,5,G10.45GT{m{ on t{m{
+OL,6,G11.30GT{m{ on t{m{
+OL,7,G12.25GHuutokaupan mets{st{j{t
+OL,8,G12.50GHuutokaupan mets{st{j{t
+OL,9,G13.15GPit{{k| olla huolissaan?
+OL,10,G14.05GLiikennepoliisit UK
+OL,11,G14.55GLiikennepoliisit UK
+OL,12,G15.50GScore: Game Tour
+OL,13,G16.15GLiikennepoliisit UK
+OL,14,G17.10GAlone Suomi
+OL,15,G18.00GBig Brother Suomi
+OL,16,G19.00GThe Floor USA
+OL,17,G20.05GSimpsonit
+OL,18,G20.35GSimpsonit
+OL,19,G21.00GElokuva: N{lk{peli
+OL,20,G23.20GElokuva: Wire Room
+OL,21,G01.00GSiskoni on noita
+OL,22,G01.45GPit{{k| olla huolissaan?
 OL,23,B]D    TV-ohjelmien hakemisto s.D300
-PN,30802
+PN,30803
 SC,0002
 PS,8140
 CT,8,T

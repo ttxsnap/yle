@@ -3,7 +3,34 @@ PN,51401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        PERJANTAI  G 1/5
+OL,1,D]GPohjois-Savo        LAUANTAI   G 1/5
+OL,2,K
+OL,3,BL{{k{riksi opiskelevat hoitivat
+OL,4,Bpotilaita yksin, kunnes rikosilmoitus
+OL,5,Bpaljasti hyvinvointialueen laittoman
+OL,6,Btoiminnan
+OL,7,GValvontaviranomaiset l|ysiv{t vakavia
+OL,8,Gpuutteita l{{k{riopiskelijoiden
+OL,9,Gohjauksesta Joensuun ja Kuopion
+OL,10,Gp{ivystyksiss{.
+OL,11,FL{{k{riopiskelijoita on ty|skennellyt
+OL,12,Fkahden it{suomalaisen sairaalan
+OL,13,Fp{ivystyksiss{ ilman riitt{v{{
+OL,14,Fvalvontaa ja ohjausta. Viranomaisten
+OL,15,Fmukaan Pohjois-Karjalassa vaarantui
+OL,16,Fpotilasturvallisuus. Pohjois-Savossa
+OL,17,Fopiskelijan ty|skentelyst{ tehtiin
+OL,18,Frikosilmoitus.
+OL,19,GValvontaviranomaiset puuttuivat asiaan
+OL,20,GPohjois-Karjalan keskussairaalassa
+OL,21,GJoensuussa ja Kuopion yliopistollisessa
+OL,22,Gsairaalassa (KYS).
+OL,23,K
+PN,51402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        PERJANTAI  G 2/5
 OL,2,K
 OL,3,BPoliisilla oli kiireinen vuodenvaihde
 OL,4,BPohjois-Savossa - y|n aikana 177
@@ -27,11 +54,38 @@ OL,21,Fkaksitoista ihmist{. Lis{ksi poliisi
 OL,22,Fotti rikosperusteisesti kiinni yhdeks{n
 OL,23,Fihmist{.
 OL,26,@ldHQOh
-PN,51402
-SC,0002
+PN,51403
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 2/5
+OL,1,D]GPohjois-Savo        PERJANTAI  G 3/5
+OL,2,K
+OL,3,BIlotulitteita ammuttiin levottomasti,
+OL,4,Bmutta Helsingiss{ ei sattunut
+OL,5,Bainuttakaan silm{vammaa
+OL,6,GYle kysyi HUSista sek{
+OL,7,Ghyvinvointialueilta eri puolilta
+OL,8,GSuomea, miten uusi vuosi on n{kynyt
+OL,9,Gsilm{vammojen osalta: niit{ sattui
+OL,10,Gainakin 12.
+OL,11,FUutena vuotena ammuttavat ilotulitteet
+OL,12,Fajavat vuosittain juhlijoille matkan
+OL,13,Fkohti l{{k{rin vastaanottoa.
+OL,14,GKysyimme uudenvuodenaaton j{lkeisen{
+OL,15,Gaamuna Helsingin ja Uudenmaan
+OL,16,Gsairaanhoitopiirist{ HUSista sek{
+OL,17,Ghyvinvointialueilta ymp{ri Suomea, mik{
+OL,18,Gtilanne on silm{vammojen osalta.
+OL,19,FHUSin silm{tautien ylil{{k{ri Tero
+OL,20,FKivel{ kertoo Ylelle kello 10 aikaan
+OL,21,Fperjantaina, ett{ sairaanhoitopiirin
+OL,22,Ftiedossa on kymmenen ilotulitevamman
+OL,23,Fsaanutta potilasta.
+PN,51404
+SC,0004
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Savo        TORSTAI    G 4/5
 OL,2,K
 OL,3,BAlkoholilaki muuttuu, ja varkautelaisen
 OL,4,Bkyl{n hybridi-Sale saa olla j{lleen
@@ -54,11 +108,11 @@ OL,20,Ftoimia itsepalveluna, jos samassa
 OL,21,Ftilassa voi ostaa alkoholia
 OL,22,Fhenkil|kunnan palveluaikana.
 OL,23,K
-PN,51403
-SC,0003
+PN,51405
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 3/5
+OL,1,D]GPohjois-Savo        TORSTAI    G 5/5
 OL,2,K
 OL,3,BAlkoholivarkaat murtautuivat
 OL,4,Bkuopiolaiseen l{hi|ravintolaan kahdesti
@@ -82,58 +136,3 @@ OL,21,Fp{{siv{t pakoon. Valvontakamerat
 OL,22,Ftallensivat kuvat murtautujista.
 OL,23,K
 OL,26,@md@AOhwd@AOh
-PN,51404
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 4/5
-OL,2,K
-OL,3,BPoliisi tutkii Iisalmessa tapahtunutta
-OL,4,Btapon yrityst{ - ep{illyll{
-OL,5,Bv{kivaltarikostausta
-OL,6,GEp{ilty tapon yritys tapahtui
-OL,7,GIisalmessa joulukuussa.
-OL,8,FIt{-Suomen poliisi tutkii Iisalmessa
-OL,9,Ftapon yrityst{. Ep{ilty rikos on
-OL,10,Ftapahtunut 12. joulukuuta.
-OL,11,GPohjois-Savon k{r{j{oikeus on vanginnut
-OL,12,G20-vuotiaan miehen, jolla on
-OL,13,Grikostaustaa. Miest{ ep{ill{{n tapon
-OL,14,Gyrityksen lis{ksi laittomasta
-OL,15,Guhkauksesta.
-OL,16,FTutkinnanjohtaja, rikoskomisario Tiina
-OL,17,FBorg kertoo, ett{ ep{ilty tapon yritys
-OL,18,Ftapahtui yksityisess{ asunnossa.
-OL,19,G- Esitutkinta on kesken, joten emme
-OL,20,Gkerro enemp{{ yksityiskohtia t{ss{
-OL,21,Gvaiheessa.
-OL,22,FMies on aikaisemmin syyllistynyt
-OL,23,Fv{kivaltarikokseen.
-OL,26,@lDHPOh{d@AOh
-PN,51405
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Savo        TORSTAI    G 5/5
-OL,2,K
-OL,3,BKuopion Luolan v{est|nsuojassa on
-OL,4,Bk{ynyt kymmeni{ vierailuryhmi{, ja
-OL,5,Bkiinnostus jatkuu edelleen
-OL,6,GModerni v{est|nsuojarakentaminen
-OL,7,Gkiinnostaa maailmalla.
-OL,8,FKuopiossa syksyll{ 2024 k{ytt||n otettu
-OL,9,FLuolan v{est|nsuoja kiinnostaa edelleen
-OL,10,Fsek{ kotimaassa ett{ maailmalla.
-OL,11,FLuolassa on k{ynyt t{m{n vuoden aikana
-OL,12,Fnoin 30 vierailuryhm{{.
-OL,13,GKuopion kaupungin turvallisuusp{{llik|n
-OL,14,GMikko Moilasen mukaan vierailijoita on
-OL,15,Gk{ynyt tutustumassa Luolaan tasaiseen
-OL,16,Gtahtiin.
-OL,17,FVierailijoita on k{ynyt paljon etenkin
-OL,18,FPuolasta sek{ my|s muun muassa
-OL,19,FTaiwanista, Alankomaista, Britanniasta
-OL,20,Fja Pohjoismaista. Ulkomaisesta mediasta
-OL,21,FLuolaan on tutustunut esimerkiksi
-OL,22,FBritannian yleisradioyhti| BBC.
-OL,23,K

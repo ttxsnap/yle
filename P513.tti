@@ -3,7 +3,34 @@ PN,51301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 1/5
+OL,1,D]GPohjois-Pohjanmaa   LAUANTAI   G 1/5
+OL,2,K
+OL,3,BPresidentin kanslia salaa Stubbin ja
+OL,4,BPutinin puhelun tekstimuistion
+OL,5,GTasavallan presidentin kanslia salaa
+OL,6,Gpresidentti Alexander Stubbin ja
+OL,7,GVen{j{n presidentti Vladimir Putinin
+OL,8,Gmaanantain puhelun tekstimuistion.
+OL,9,FPuhelun sis{lt| j{{ nyt vain
+OL,10,Fpresidenttien kertoman varaan, ja
+OL,11,Fkertomukset sis{lt{v{t mahdollisia
+OL,12,Fristiriitaisuuksia.
+OL,13,GPresidentti Stubb kertoi maanantain
+OL,14,Gtiedotustilaisuudessa, ett{ Putin pyysi
+OL,15,Gven{l{isohjuksen p{{tymist{
+OL,16,GPyh{j{rvelle Suomelta anteeksi.
+OL,17,FPutin taas luonnehti ven{l{ismedialle
+OL,18,Fjoulukuun 23. p{iv{n tapausta
+OL,19,Fvalitettavaksi ja tahattomaksi.
+OL,20,FTasavallan presidentin kanslia
+OL,21,Fkielt{ytyi luovuttamasta muistiota
+OL,22,FSTT:lle ja vetosi salassapitoon
+OL,23,Fjulkisuuslain nojalla.
+PN,51302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
 OL,2,K
 OL,3,BPinnan alla on toinen maailma
 OL,4,GUppopallon suosio on tilahaasteista
@@ -27,11 +54,11 @@ OL,21,Gmy|s yl{- ja alapuolella.
 OL,22,FJoukkueessa on yhteens{ 12 pelaajaa,
 OL,23,Fjoista puolet on vuorollaan altaassa.
 OL,26,@rd@AOh
-PN,51302
-SC,0002
+PN,51303
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 2/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
 OL,2,K
 OL,3,BHoitokodin asukkaan s{nky syttyi
 OL,4,Bpalamaan Oulussa
@@ -54,11 +81,11 @@ OL,20,Fpalo saatiin nopeasti sammumaan.
 OL,21,GPelastuslaitoksen mukaan palosta ei
 OL,22,Gseurannut henkil|vahinkoja.
 OL,23,K
-PN,51303
-SC,0003
+PN,51304
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 3/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
 OL,2,K
 OL,3,BIlotulitteita ammuttiin levottomasti,
 OL,4,Bmutta Helsingiss{ ei sattunut
@@ -81,11 +108,11 @@ OL,20,FKivel{ kertoo Ylelle kello 10 aikaan
 OL,21,Fperjantaina, ett{ sairaanhoitopiirin
 OL,22,Ftiedossa on kymmenen ilotulitevamman
 OL,23,Fsaanutta potilasta.
-PN,51304
-SC,0004
+PN,51305
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 4/5
+OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
 OL,2,K
 OL,3,BIlotulite r{j{hti auton sis{ll{ ja mies
 OL,4,Bammuskeli k{siaseella ilmaan - Oulun
@@ -109,31 +136,3 @@ OL,21,Fpoliisipartioita.
 OL,22,K
 OL,23,K
 OL,26,@lDO^Oh
-PN,51305
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GPohjois-Pohjanmaa   PERJANTAI  G 5/5
-OL,2,K
-OL,3,BKerrostaloasunto tuhoutui Oulussa -
-OL,4,Bpelastuslaitos: "Rappuk{yt{v{ss{ ei
-OL,5,Bolisi selvinnyt hengiss{"
-OL,6,GEnsihoito tarkasti tilannepaikalla 11
-OL,7,Gasukasta, mutta ket{{n ei tarvinnut
-OL,8,Gkuljettaa jatkotutkimuksiin. Rapussa
-OL,9,Goli yhteens{ 14 asuntoa.
-OL,10,FOulun Nahkatehtaankadulla paloi
-OL,11,Fuudenvuodeny|n{ kerrostaloasunto. Palo
-OL,12,Fsyttyi talon kolmannen kerroksen
-OL,13,Fasunnossa.
-OL,14,GAsunnossa oli palon aikaan paikalla
-OL,15,Gyksi henkil|.
-OL,16,FPalon havaitsi naapuri, joka havaitsi
-OL,17,Frapussa ja rakennuksen ulkopuolella
-OL,18,Fsavua. H{n meni tarkastamaan tilannetta
-OL,19,Fja havaitsi yhden asunnon oven reunasta
-OL,20,Ftulevan savua. Naapuri soitti ovikelloa
-OL,21,Fja sai asukkaan tulemaan ulos
-OL,22,Fasunnosta. Asunto paloi voimakkaasti ja
-OL,23,Fsavua levisi runsaasti rappuk{yt{v{{n.
-OL,26,@kdQcOhldHQO]mdLYO]

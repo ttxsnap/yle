@@ -3,35 +3,61 @@ PN,50601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         PERJANTAI  G 1/5
+OL,1,D]GKeski-Suomi         LAUANTAI   G 1/5
 OL,2,K
-OL,3,BKuhmoisissa valtatie 24:ll{ palanut
-OL,4,Bkuorma-auto on saatu sammumaan -
-OL,5,Bhaittaa liikenteelle
-OL,6,GPalon syttymissyyksi ep{ill{{n teknist{
-OL,7,Gvikaa.
-OL,8,FKuhmoisissa valtatie 24:ll{ syttynyt
-OL,9,Fkuorma-auton tulipalo on saatu
-OL,10,Fsammumaan.
-OL,11,GPirkanmaan pelastuslaitoksen mukaan
-OL,12,Gajoneuvossa oli kaksi henkil|{, joista
-OL,13,Gkumpikaan ei loukkaantunut.
-OL,14,FPalon syttymissyyksi ep{ill{{n teknist{
-OL,15,Fvikaa. Pelastuslaitos ep{ilee, ett{
-OL,16,Fpy|r{n laakerit olivat todenn{k|isesti
-OL,17,Fjumittuneet, mink{ seurauksena rengas
-OL,18,Foli kuumentunut ja r{j{ht{nyt tai
-OL,19,Fsyttynyt palamaan.
-OL,20,K
-OL,21,K
+OL,3,BHenkil|auto t|rm{si rekkaan
+OL,4,BH{meenkyr|ss{, vetoauto paloi
+OL,5,BKuhmoisissa
+OL,6,GPirkanmaan liikenteess{ sattui
+OL,7,Gperjantai-iltana useita onnettomuuksia.
+OL,8,FPerjantai-iltana Pirkanmaalla
+OL,9,Ftapahtuneissa onnettomuuksissa oli
+OL,10,Fosallisina sek{ henkil|autoja ett{
+OL,11,Fraskaita ajoneuvoja.
+OL,12,GKuhmoisissa Valtatiell{ 24 eli
+OL,13,Gentisell{ Nelostiell{
+OL,14,Gajoneuvoyhdistelm{n matka p{{ttyi
+OL,15,Gvetoauton tulipaloon hieman ennen
+OL,16,Giltakahdeksaa.
+OL,17,FPelastuslaitos arvioi tiedotteessaan,
+OL,18,Fett{ vetoauton py|r{n laakerit olivat
+OL,19,Ftodenn{k|isesti jumittuneet, mink{
+OL,20,Fseurauksena rengas oli kuumentunut ja
+OL,21,Fsyttynyt palamaan.
 OL,22,K
 OL,23,K
-OL,26,@lDP`Oh
 PN,50602
 SC,0002
 PS,8140
 CT,8,T
 OL,1,D]GKeski-Suomi         PERJANTAI  G 2/5
+OL,2,K
+OL,3,BKuhmoisissa valtatie 24:ll{ palanut
+OL,4,Bkuorma-auto on saatu sammumaan
+OL,5,GPalon syttymissyyksi ep{ill{{n teknist{
+OL,6,Gvikaa.
+OL,7,FKuhmoisissa valtatie 24:ll{ syttynyt
+OL,8,Fkuorma-auton tulipalo on saatu
+OL,9,Fsammumaan.
+OL,10,GPirkanmaan pelastuslaitoksen mukaan
+OL,11,Gajoneuvossa oli kaksi henkil|{, joista
+OL,12,Gkumpikaan ei loukkaantunut.
+OL,13,FPalon syttymissyyksi ep{ill{{n teknist{
+OL,14,Fvikaa. Pelastuslaitos ep{ilee, ett{
+OL,15,Fpy|r{n laakerit olivat todenn{k|isesti
+OL,16,Fjumittuneet, mink{ seurauksena rengas
+OL,17,Foli kuumentunut ja r{j{ht{nyt tai
+OL,18,Fsyttynyt palamaan.
+OL,19,GPelastuslaitoksen mukaan kuljettaja ja
+OL,20,Gapukuljettaja yrittiv{t alkusammutusta,
+OL,21,Gmutta se ei riitt{nyt sammuttamaan
+OL,22,Gpaloa kokonaan. Ajoneuvon
+OL,23,Gpolttoaines{ili| vaurioitui palossa.
+PN,50603
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Suomi         PERJANTAI  G 3/5
 OL,2,K
 OL,3,BHoltiton rakettien r{j{yttely aiheutti
 OL,4,Bvaaratilanteita Keski-Suomessa
@@ -54,11 +80,11 @@ OL,20,GSis{-Suomen poliisi kertoo, ett{ sill{
 OL,21,Goli aamukolmeen menness{ Keski-Suomessa
 OL,22,G84 ilotulitteiden vaaralliseen k{ytt||n
 OL,23,Gliittyv{{ teht{v{{.
-PN,50603
-SC,0003
+PN,50604
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         TORSTAI    G 3/5
+OL,1,D]GKeski-Suomi         TORSTAI    G 4/5
 OL,2,K
 OL,3,BOvaro myi Jyv{skyl{n Kukkulan
 OL,4,Bkauppakorttelihankkeen - ostajana
@@ -82,11 +108,11 @@ OL,21,Fmuassa [{nekosken Kiepin alueelle
 OL,22,Fvuonna 2024 valmistuneen liiketilan.
 OL,23,K
 OL,26,@lDLXOh
-PN,50604
-SC,0004
+PN,50605
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Suomi         TORSTAI    G 4/5
+OL,1,D]GKeski-Suomi         TORSTAI    G 5/5
 OL,2,K
 OL,3,BVanhemmat perustivat Kortepohjaan
 OL,4,Bnuorisotilan, koska Jyv{skyl{n
@@ -110,31 +136,3 @@ OL,21,Ftekev{t, h{n kertoo.
 OL,22,K
 OL,23,K
 OL,26,@{d@AOh
-PN,50605
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Suomi         TORSTAI    G 5/5
-OL,2,K
-OL,3,BV{ki rynni v{lip{ivin{ uimahalleihin -
-OL,4,Blauha ja ep{vakaa s{{ lis{si
-OL,5,Bsis{liikunnan suosiota
-OL,6,GEsimerkiksi [{nekosken molemmat
-OL,7,Guimahallit ovat uinninvalvojan mukaan
-OL,8,Golleet niin t{ynn{, ett{ kulkukortteja
-OL,9,Gon pit{nyt tehd{ lis{{.
-OL,10,FLoppuvuoden ep{vakaa s{{ on kasvattanut
-OL,11,Fsis{liikunnan suosiota. T{ll{ viikolla
-OL,12,Fmonissa maakunnan uimahalleissa on
-OL,13,Follut ajoittain ruuhkaa.
-OL,14,GUinninvalvoja ja uimaopettaja Maret
-OL,15,GMursunen kertoo, ett{ [{nekoskella
-OL,16,Gkulkukortteja on tehty lis{{, jotta
-OL,17,Gniit{ riitt{isi tulijoille.
-OL,18,F- Sek{ VesiVelho ett{ Suolahden
-OL,19,Fuimahalli ovat olleet tupaten t{ynn{.
-OL,20,G[{nekosken altaat ovat houkuttaneet
-OL,21,Gk{vij|it{ my|s naapurikunnista -
-OL,22,Gesimerkiksi Viitasaarelta, jonka oma
-OL,23,Guimahalli on remontissa.
-OL,26,@zd@AOh}DP`Oh

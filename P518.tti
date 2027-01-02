@@ -3,7 +3,61 @@ PN,51801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     PERJANTAI  G 1/5
+OL,1,D]GVarsinais-Suomi     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BKerrostalon pihalta l|ytyi kuollut mies
+OL,4,BTurussa
+OL,5,GKeski-ik{inen mies l|ytyi elottomana
+OL,6,Gkerrostalon takapihalta uuden vuoden
+OL,7,Gp{iv{n{. Poliisi ei ep{ile rikosta.
+OL,8,FKeski-ik{inen mies l|ytyi kuolleena
+OL,9,FTurun keskustan alueella kerrostalon
+OL,10,Fpihalta uuden vuoden p{iv{n{.
+OL,11,GPoliisi kertoo saaneensa ilmoituksen
+OL,12,Gaamulla puoli kymmenelt{
+OL,13,GEerikinkadulle, miss{ ilmoittaja oli
+OL,14,Gl|yt{nyt elottoman henkil|n kerrostalon
+OL,15,Gtakapihalta.
+OL,16,FEnsihoito oli paikalla pian ilmoituksen
+OL,17,Fj{lkeen ja l|ydetty mies todettiin
+OL,18,Fkuolleeksi paikan p{{ll{. Poliisi
+OL,19,Farvelee vainajan olevan kerrostalon
+OL,20,Fasukas.
+OL,21,GPoliisi ei ep{ile asiaan liittyv{n
+OL,22,Grikosta ja jatkaa asian selvitt{mist{
+OL,23,Gkuolemansyyn tutkintana.
+PN,51802
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 2/5
+OL,2,K
+OL,3,BIlotulitteita ammuttiin levottomasti,
+OL,4,Bmutta Helsingiss{ ei sattunut
+OL,5,Bainuttakaan silm{vammaa
+OL,6,GYle kysyi HUSista sek{
+OL,7,Ghyvinvointialueilta eri puolilta
+OL,8,GSuomea, miten uusi vuosi on n{kynyt
+OL,9,Gsilm{vammojen osalta: niit{ sattui
+OL,10,Gainakin 12.
+OL,11,FUutena vuotena ammuttavat ilotulitteet
+OL,12,Fajavat vuosittain juhlijoille matkan
+OL,13,Fkohti l{{k{rin vastaanottoa.
+OL,14,GKysyimme uudenvuodenaaton j{lkeisen{
+OL,15,Gaamuna Helsingin ja Uudenmaan
+OL,16,Gsairaanhoitopiirist{ HUSista sek{
+OL,17,Ghyvinvointialueilta ymp{ri Suomea, mik{
+OL,18,Gtilanne on silm{vammojen osalta.
+OL,19,FHUSin silm{tautien ylil{{k{ri Tero
+OL,20,FKivel{ kertoo Ylelle kello 10 aikaan
+OL,21,Fperjantaina, ett{ sairaanhoitopiirin
+OL,22,Ftiedossa on kymmenen ilotulitevamman
+OL,23,Fsaanutta potilasta.
+PN,51803
+SC,0003
+PS,8140
+CT,8,T
+OL,1,D]GVarsinais-Suomi     PERJANTAI  G 3/5
 OL,2,K
 OL,3,BNainen putosi Aurajokeen, ohikulkijat
 OL,4,Bpitiv{t henkil|n pinnalla soutuveneell{
@@ -27,11 +81,11 @@ OL,21,Fvedest{.
 OL,22,K
 OL,23,K
 OL,26,@mdPaOh
-PN,51802
-SC,0002
+PN,51804
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 2/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 4/5
 OL,2,K
 OL,3,BPoliisi: Lounais-Suomessa yli 50
 OL,4,Bilotulitteista johtuvaa teht{v{{
@@ -54,11 +108,11 @@ OL,20,Galaik{isi{.
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51803
-SC,0003
+PN,51805
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 3/5
+OL,1,D]GVarsinais-Suomi     TORSTAI    G 5/5
 OL,2,K
 OL,3,BPoliisille jo 50 h{iri|ilmoitusta
 OL,4,Bilotulitteista Lounais-Suomessa
@@ -81,59 +135,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-PN,51804
-SC,0004
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 4/5
-OL,2,K
-OL,3,BKulttuuri siivitt{{ Turun matkailua -
-OL,4,BFuuga ja WAM vahvoja vetovoimatekij|it{
-OL,5,GTurun hotelleissa sivutaan koronasulun
-OL,6,Gj{lkeist{ y|pymisenn{tyst{.
-OL,7,GLyhytvuokrauksen voimakas kasvu
-OL,8,Gkiritt{{ kokonaisluvut todenn{k|isesti
-OL,9,Gvuoden 2023 edelle.
-OL,10,FMatkailijoiden y|pymism{{riss{ sivutaan
-OL,11,FTurussa enn{tyksi{ kuluneena vuonna,
-OL,12,Fennakoi kaupungin strategiajohtaja Timo
-OL,13,FAro.
-OL,14,GLokakuun loppuun menness{ Turussa
-OL,15,Grekister|itiin Tilastokeskuksen mukaan
-OL,16,Gyli 761 000 hotelliy|pymist{.
-OL,17,FM{{r{ on vuonna 1995 alkaneen
-OL,18,Fmittaushistorian toiseksi suurin. Vain
-OL,19,Fmatkailun vapauduttua koronakriisin
-OL,20,Fj{lkeen vuonna 2023 y|pymisten m{{r{
-OL,21,Fylitti kuluvan vuoden kehityksen.
-OL,22,K
-OL,23,K
-OL,26,@kdReOh
-PN,51805
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GVarsinais-Suomi     TORSTAI    G 5/5
-OL,2,K
-OL,3,BTurku pit{ytyy isoissa ilotulituksissa
-OL,4,B- hetken juhla jokirannassa on halvempi
-OL,5,Bja helpompi j{rjest{{ kuin valoshow
-OL,6,GTurku saa toiveita ilotulitusten
-OL,7,Gpoistosta, mutta enemmist| palautteen
-OL,8,Gantajista pit{{ kunnon ilotulituksista.
-OL,9,FTurun kaupungin p{{ilotulitus on
-OL,10,Faiempaa maltillisempi.
-OL,11,GIlotulituksesta vastaava Timo Raita
-OL,12,GSuomen Ilotulitus Oy:st{ kertoo, ett{
-OL,13,Gkaikkein isoimmat, korkeimmalle
-OL,14,Gnousevat ja {{nekk{imm{t paukut
-OL,15,Gj{tet{{n pois.
-OL,16,F- Keskitymme enemm{n v{reihin ja
-OL,17,Frytmityksiin. Ilotulituksesta tulee
-OL,18,Faina {{nt{, mutta otamme kovimmat
-OL,19,Fhuiput {{nist{ pois. Saamme kaikua
-OL,20,Faiempaa pienemm{ksi. Taiteelliseen
-OL,21,Filmaisuun t{m{ ei vaikuta, sill{
-OL,22,Filotulitustuotteet ovat kehittyneet,
-OL,23,Fkertoo Raita.
-OL,26,@ld@AOhxd@AOh

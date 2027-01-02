@@ -3,7 +3,35 @@ PN,50501
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 1/5
+OL,1,D]GKeski-Pohjanmaa     LAUANTAI   G 1/5
+OL,2,K
+OL,3,BNuoriso ammuskeli holtittomasti
+OL,4,Bilotulitteita - Alavudella osui
+OL,5,Btankattavaan autoon, Lapualla ammuttiin
+OL,6,Bp{in koulua
+OL,7,GPohjanmaan poliisin alueella eli
+OL,8,Gkolmessa pohjalaismaakunnassa
+OL,9,Gnuorisojoukot ampuivat ilotulitteita
+OL,10,Gtoisiaan, sivullisia, ajoneuvoja ja
+OL,11,Grakennuksia kohti.
+OL,12,FPohjanmaan poliisilla oli
+OL,13,Filotulitteisiin liittyvi{ teht{vi{
+OL,14,Fuuden vuoden vaihtuessa selv{sti
+OL,15,Fenemm{n kuin aiemmin.
+OL,16,GPoliisi kertoo, ett{ sill{ oli t{n{
+OL,17,Gvuonna yhteens{ 52 ilotulitteisiin
+OL,18,Gliittyv{{ teht{v{{ Pohjanmaalla, Etel{-
+OL,19,GPohjanmaalla ja Keski-Pohjanmaalla.
+OL,20,GEdellisen{ vuodenvaihteena teht{vi{ oli
+OL,21,Galle 20.
+OL,22,K
+OL,23,K
+OL,26,@ldGOOh
+PN,50502
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 2/5
 OL,2,K
 OL,3,BKymmenet linnut ovat sairastuneet
 OL,4,Blintuinfluenssaan t{n{ vuonna -
@@ -27,11 +55,11 @@ OL,21,Gsyyt{.
 OL,22,K
 OL,23,K
 OL,26,@ldO_Oh
-PN,50502
-SC,0002
+PN,50503
+SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 2/5
+OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 3/5
 OL,2,K
 OL,3,BSnellman-konserni j{rjestelee
 OL,4,Blemmikkiruokaomistuksiaan
@@ -54,11 +82,11 @@ OL,20,GMagnus Pettersson kertoo tiedotteessa,
 OL,21,Gett{ j{rjestely on jatkoa yhti|ss{ t{n{
 OL,22,Gvuonna Suomessa tehdylle
 OL,23,Gorganisaatiomuutokselle.
-PN,50503
-SC,0003
+PN,50504
+SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 3/5
+OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 4/5
 OL,2,K
 OL,3,BKannus on satsannut viime vuosina
 OL,4,Bliikuntaan ja saanut siihen my|s
@@ -81,11 +109,11 @@ OL,20,FTukkimiehentorin ja Rantapuiston
 OL,21,Fuudistamiseen, sinne tuli muun muassa
 OL,22,Fulkokuntosali ja rantalentopallokentt{.
 OL,23,K
-PN,50504
-SC,0004
+PN,50505
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 4/5
+OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 5/5
 OL,2,K
 OL,3,BYksi kuoli Pohjanmaalla
 OL,4,BUudessakaarlepyyss{ sattuneessa
@@ -108,31 +136,3 @@ OL,20,Fkaistalle ja t|rm{si vastaan tulleeseen
 OL,21,Fkuorma-autoon.
 OL,22,K
 OL,23,K
-PN,50505
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]GKeski-Pohjanmaa     TORSTAI    G 5/5
-OL,2,K
-OL,3,BMies putosi j{ihin Pietarsaaressa -
-OL,4,Bpelastajat hakivat h{net vedest{
-OL,5,GMies pysyi pinnalla j{{naskaleiden
-OL,6,Gavulla. H{net vietiin ambulanssilla
-OL,7,Gjatkohoitoon.
-OL,8,FMies putosi j{{st{ l{pi Pietarsaaressa
-OL,9,Ftorstaina aamup{iv{ll{. Pietarsaaren
-OL,10,Fpaloasemalta h{tiin tulleet pelastajat
-OL,11,Fnostivat h{net vedest{.
-OL,12,GMies oli ollut matkalla potkukelkalla
-OL,13,GAligrundetista kohti Bertlotin saarta.
-OL,14,GH{nell{ oli mukana kaksi koiraa. Mies
-OL,15,Gputosi veteen noin 300 metrin p{{ss{
-OL,16,Gmantereelta.
-OL,17,FSivullinen n{ki j{{ll{ koiran, mutta ei
-OL,18,Fihmist{. Havainnon tehnyt henkil|
-OL,19,Fp{{tteli ihmisen pudonneen j{ihin ja
-OL,20,Fsoitti h{t{keskukseen. H{lytys tuli
-OL,21,Fkello 9.35.
-OL,22,K
-OL,23,K
-OL,26,@kdQcOh

@@ -5,17 +5,17 @@ PS,8140
 CT,8,T
 OL,1,D]MG       Tulevat tapahtumat     G 1/4
 OL,3,    Fpvm    klo rata
-OL,4,  pe 1.1. 13:07 Jyv{skyl{ (08)B  Toto5
-OL,5,          14:46 Kalmar (54)F     Toto75
-OL,6,          13:13 Vincennes ( (79)
-OL,7,          13:13 Vincennes (47)
-OL,8,          12:55 Pau (76)
-OL,9,          14:20 Meydan (77)
-OL,10,          16:43 Gelsenkirch (78)
-OL,11,          19:40 Jarlsberg (64)F  Toto64
-OL,12,          19:20 USA (58)
-OL,13,K
-OL,14,K
+OL,4,  la 2.1. 13:07 Sein{joki (10)F  Toto75
+OL,5,          14:30 Romme (50)F      Toto75
+OL,6,          14:23 Vincennes ( (79)
+OL,7,          14:23 Vincennes (47)
+OL,8,          11:55 Cordemais (76)
+OL,9,          14:30 Cagnes-Sur- (77)
+OL,10,          16:33 Deauville (78)
+OL,11,          11:39 Son Pardo (84)
+OL,12,          19:49 Mons (60)
+OL,13,          19:10 Charlottenl (62)FToto65
+OL,14,          19:20 USA (58)
 OL,15,K
 OL,16,K
 OL,17,K
@@ -43,10 +43,10 @@ OL,12,F9. l{ht|
 OL,13,   1 Wallander     Ku29.12. 30,3   1  21
 OL,14,  11 Kirassi       Ku29.12. 30,7   6 121
 OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
+OL,16,FOhjastajanvaihdokset:
+OL,17,  L{ht|  3 nro  8 ajaa Eelis Murtola
+OL,18,  L{ht|  5 nro 13 ajaa Ville Pohjola
+OL,19,  L{ht|  7 nro  9 ajaa Tapio Perttunen
 OL,20,K
 OL,21,K
 OL,22,K
@@ -70,7 +70,7 @@ OL,13, G8 Miragtion        G8 Loukon Leijona
 OL,14, G9 Donna Arioso     G9 Uskotoivo
 OL,15,G10 Birchwood Beast G10 Vikken Eemeli
 OL,16,G11 Whirlwind       G11 Kojolan Costi
-OL,17,A12 Princess Of PanaG12 Even Ekstaasi
+OL,17,A12 Princess Of PanaA12 Even Ekstaasi
 OL,18,                    G13 Teijan RomeF2120
 OL,19,                    G14 Uhmapeli
 OL,20,                    G15 Lipassi

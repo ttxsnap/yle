@@ -3,27 +3,27 @@ PN,48301
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 1/10
-OL,2,FKertoimet 05.46, vaihto 45 E
+OL,1,D]G         VOITTAJAVETO 1        G 1/9
+OL,2,FKertoimet 11.46, vaihto 73 E
 OL,3,BAmpumahiihto, naiset sprintti 7.5km - P
 OL,4,K
-OL,5,G 1. 5 Michelon Oceane            5.59
-OL,6,G 2. 1 \berg Elvira               7.83
-OL,7,G 3. 3 Vittozzi Lisa              7.83
-OL,8,F 4. 4 Kirkeeide Maren            7.83
-OL,9,G 5. 2 Jeanmonnot Lou             9.79
-OL,10,G 6. 7 Simon Julia                13.05
-OL,11,G 7. 8 Knotten Karoline           13.05
-OL,12,F 8.13 Leinamo Sonja              19.58
-OL,13,G 9. 6 Braisaz Bouchet Justine    19.58
-OL,14,G10. 9 Tandrevold Ingrid          19.58
-OL,15,G11.10 Arnekleiv Juni             39.15
-OL,16,F12.11 Minkkinen Suvi             39.15
-OL,17,G13.12 Magnusson Anna             39.15
-OL,18,G14.14 Tannheimer Julia           39.15
-OL,19,G15.15 Johansen Marthe            39.15
-OL,20,F16.16 Davidova Marketa           39.15
-OL,21,G17.17 Muu voittaja               39.15
+OL,5,G 1. 1 \berg Elvira               4.23
+OL,6,G 2. 2 Jeanmonnot Lou             5.77
+OL,7,G 3. 3 Vittozzi Lisa              5.77
+OL,8,F 4. 5 Michelon Oceane            9.07
+OL,9,G 5. 4 Kirkeeide Maren            12.70
+OL,10,G 6. 7 Simon Julia                12.70
+OL,11,G 7.17 Muu voittaja               15.88
+OL,12,F 8. 8 Knotten Karoline           21.17
+OL,13,G 9.13 Leinamo Sonja              31.76
+OL,14,G10. 6 Braisaz Bouchet Justine    31.76
+OL,15,G11. 9 Tandrevold Ingrid          31.76
+OL,16,F12.10 Arnekleiv Juni             63.51
+OL,17,G13.11 Minkkinen Suvi             63.51
+OL,18,G14.12 Magnusson Anna             63.51
+OL,19,G15.14 Tannheimer Julia           63.51
+OL,20,F16.15 Johansen Marthe            63.51
+OL,21,G17.16 Davidova Marketa           63.51
 OL,22,K
 OL,23,BPeliaika p{{ttyy su 03.01. klo 15.15
 OL,26,@jDN\Ok
@@ -31,7 +31,7 @@ PN,48302
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 2/10
+OL,1,D]G         VOITTAJAVETO 1        G 2/9
 OL,2,K
 OL,3,K
 OL,4,K
@@ -58,8 +58,8 @@ PN,48303
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 1        G 3/10
-OL,2,FKertoimet 05.46, vaihto 501 E
+OL,1,D]G         VOITTAJAVETO 1        G 3/9
+OL,2,FKertoimet 11.46, vaihto 501 E
 OL,3,BSprintti naiset (p) - Les Rousses Osal.
 OL,4,K
 OL,5,G 1. 1 Svahn Linn                 1.35
@@ -86,27 +86,27 @@ PN,48304
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 2        G 4/10
-OL,2,FKertoimet 05.46, vaihto 41 E
+OL,1,D]G         VOITTAJAVETO 2        G 4/9
+OL,2,FKertoimet 11.46, vaihto 87 E
 OL,3,BAmpumahiihto, miehet sprintti 10km - Po
 OL,4,K
-OL,5,G 1. 4 Laegreid Sturla Holm       5.10
-OL,6,G 2. 2 Perrot Eric                7.13
-OL,7,G 3. 3 Botn Johan-Olav            8.92
-OL,8,F 4. 1 Hedegart Einar             11.89
-OL,9,G 5.15 Sepp{l{ Tero               11.89
-OL,10,G 6. 5 Wright Campbell            11.89
-OL,11,G 7. 6 Samuelsson Sebastian       11.89
-OL,12,F 8.17 Muu voittaja               17.84
-OL,13,G 9. 8 Ponsiluoma Martin          17.84
-OL,14,G10. 9 Uldal Martin               17.84
-OL,15,G11.10 Christiansen Vetle Sjaasta 35.67
-OL,16,F12.11 Nawrath Philipp            35.67
-OL,17,G13.12 Horn Philipp               35.67
-OL,18,G14.13 Lombardot Oscar            35.67
-OL,19,G15.14 Brandt Viktor              35.67
-OL,20,F16.16 Strelow Justus             35.67
-OL,21,G17. 7 Giacomel Tommaso           35.67
+OL,5,G 1. 4 Laegreid Sturla Holm       5.05
+OL,6,G 2. 2 Perrot Eric                6.31
+OL,7,G 3. 7 Giacomel Tommaso           6.88
+OL,8,F 4. 6 Samuelsson Sebastian       7.57
+OL,9,G 5.12 Horn Philipp               12.62
+OL,10,G 6. 3 Botn Johan-Olav            12.62
+OL,11,G 7. 1 Hedegart Einar             15.14
+OL,12,F 8.17 Muu voittaja               18.92
+OL,13,G 9. 8 Ponsiluoma Martin          18.92
+OL,14,G10.15 Sepp{l{ Tero               25.23
+OL,15,G11. 5 Wright Campbell            25.23
+OL,16,F12.10 Christiansen Vetle Sjaasta 37.85
+OL,17,G13. 9 Uldal Martin               37.85
+OL,18,G14.11 Nawrath Philipp            75.69
+OL,19,G15.13 Lombardot Oscar            75.69
+OL,20,F16.14 Brandt Viktor              75.69
+OL,21,G17.16 Strelow Justus             75.69
 OL,22,K
 OL,23,BPeliaika p{{ttyy su 03.01. klo 12.35
 OL,26,@jDN\Ok
@@ -114,7 +114,7 @@ PN,48305
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 2        G 5/10
+OL,1,D]G         VOITTAJAVETO 2        G 5/9
 OL,2,K
 OL,3,K
 OL,4,K
@@ -141,8 +141,8 @@ PN,48306
 SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 2        G 6/10
-OL,2,FKertoimet 05.46, vaihto 359 E
+OL,1,D]G         VOITTAJAVETO 2        G 6/9
+OL,2,FKertoimet 11.46, vaihto 359 E
 OL,3,BSprintti miehet (p) - Les Rousses Osal.
 OL,4,K
 OL,5,G 1. 1 Klaebo Johannes            1.44
@@ -169,18 +169,18 @@ PN,48307
 SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 3        G 7/10
-OL,2,FKertoimet 05.46, vaihto 34 E
+OL,1,D]G         VOITTAJAVETO 3        G 7/9
+OL,2,FKertoimet 11.46, vaihto 195 E
 OL,3,BAmpumahiihto, miehet viesti - Pokljuka
 OL,4,K
-OL,5,G 1. 1 Norja                      2.28
-OL,6,G 2. 3 Ranska                     3.29
-OL,7,G 3. 4 Ruotsi                     4.93
-OL,8,F 4. 2 Saksa                      5.92
-OL,9,G 5. 9 USA                        29.58
-OL,10,K
-OL,11,K
-OL,12,K
+OL,5,G 1. 1 Norja                      1.77
+OL,6,G 2. 3 Ranska                     4.04
+OL,7,G 3. 4 Ruotsi                     6.53
+OL,8,F 4. 2 Saksa                      8.93
+OL,9,G 5. 7 Suomi                      28.28
+OL,10,G 6. 5 Italia                     56.55
+OL,11,G 7. 9 USA                        84.83
+OL,12,F 8. 6 Tshekki                    169.65
 OL,13,K
 OL,14,K
 OL,15,K
@@ -192,24 +192,24 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 02.01. klo 12.25
-OL,26,@jDN\Ok
+OL,26,@jdN]Ok
 PN,48308
 SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 4        G 8/10
-OL,2,FKertoimet 05.46, vaihto 18 E
+OL,1,D]G         VOITTAJAVETO 4        G 8/9
+OL,2,FKertoimet 11.46, vaihto 151 E
 OL,3,BAmpumahiihto, naiset viesti - Pokljuka
 OL,4,K
-OL,5,G 1. 1 Ranska                     2.61
-OL,6,G 2.10 Sveitsi                    3.13
-OL,7,G 3. 3 Ruotsi                     3.92
-OL,8,F 4. 2 Norja                      7.83
-OL,9,G 5. 4 Saksa                      15.66
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
+OL,5,G 1. 1 Ranska                     1.53
+OL,6,G 2. 3 Ruotsi                     5.71
+OL,7,G 3. 2 Norja                      6.26
+OL,8,F 4. 4 Saksa                      16.42
+OL,9,G 5.10 Sveitsi                    26.27
+OL,10,G 6. 6 Italia                     43.79
+OL,11,G 7. 8 Suomi                      43.79
+OL,12,F 8. 5 It{valta                   131.37
+OL,13,G 9. 9 Tshekki                    131.37
 OL,14,K
 OL,15,K
 OL,16,K
@@ -220,24 +220,24 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 02.01. klo 15.10
-OL,26,@jDN\Ok
+OL,26,@jdN]Ok
 PN,48309
 SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G         VOITTAJAVETO 5        G 9/10
-OL,2,FKertoimet 05.46, vaihto 30 E
+OL,1,D]G         VOITTAJAVETO 5        G 9/9
+OL,2,FKertoimet 11.46, vaihto 329 E
 OL,3,BHiihto, miehet 20km (p) yhteisl{ht| - L
 OL,4,K
-OL,5,G 1. 4 Ree Andreas                1.31
-OL,6,G 2. 1 Klaebo Johannes            2.90
-OL,7,G 3.17 Muu voittaja               26.10
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
+OL,5,G 1. 1 Klaebo Johannes            1.12
+OL,6,G 2. 4 Ree Andreas                11.45
+OL,7,G 3. 6 Amundsen Harald            19.08
+OL,8,F 4. 2 Stenshagen Mattis          23.85
+OL,9,G 5. 7 Heggen Lars                26.02
+OL,10,G 6. 3 Valnes Erik                57.25
+OL,11,G 7. 5 Iversen Emil               95.41
+OL,12,F 8.16 Anger Edvin                143.12
+OL,13,G 9.17 Muu voittaja               286.23
 OL,14,K
 OL,15,K
 OL,16,K
@@ -248,32 +248,4 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 02.01. klo 15.15
-OL,26,@jDN\Ok
-PN,48310
-SC,0010
-PS,8140
-CT,8,T
-OL,1,D]G         VOITTAJAVETO 6        G10/10
-OL,2,FKertoimet 05.46, vaihto 75 E
-OL,3,BHiihto, naiset 20km (p) yhteisl{ht| - L
-OL,4,K
-OL,5,G 1. 1 Karlsson Frida             1.94
-OL,6,G 2. 3 Carl Victoria              4.42
-OL,7,G 3. 7 Weng Heidi                 8.18
-OL,8,F 4. 2 Andersson Ebba             8.39
-OL,9,G 5. 4 Svahn Linn                 10.90
-OL,10,G 6. 9 Matintalo Johanna          23.37
-OL,11,G 7.13 Terenteva Natalia          65.42
-OL,12,F 8.16 Muu voittaja               65.42
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
-OL,23,BPeliaika p{{ttyy la 02.01. klo 11.25
-OL,26,@jDN\Ok
+OL,26,@jdN]Ok
