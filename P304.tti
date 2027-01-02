@@ -1,20 +1,75 @@
 DE,Yle TV1 HD
-PN,30400
-SC,0000
+PN,30401
+SC,0001
 PS,8140
-OL,1,E]         G]                   E   1/1
-OL,2,E]GNELONEN G]E    Perjantai 1.1.
+CT,8,T
+OL,1,E]         G]                   E D 1/3
+OL,2,E]GNELONEN G]E    Lauantai 2.1.
 OL,3,U#########^W############################
-OL,4,G20.00GMielens{pahoittaja (S)
-OL,5,G22.05GTulossa: Poliisit 24/7
-OL,6,G22.10GTulossa: Pelkokerroin - Kauhujen
+OL,4,G06.00GBing ja yst{v{t
+OL,5,G06.15GMuumilaakson tarinoita
+OL,6,G06.40GMuumilaakson tarinoita
+OL,7,G07.00GSunny Bunnies
+OL,8,G07.05GLEGO Friends: Uusi luku
+OL,9,G07.20GLEGO Ninjago: Lohik{{rmeiden
+OL,10,G     Gnousu
+OL,11,G07.40GSmurffit
+OL,12,G07.55GSmurffit
+OL,13,G08.05GHein{hattu, Vilttitossu ja
+OL,14,G     G{rh{kk{ koululainen
+OL,15,G08.35GMiraculous: Ladybugin ja Cat
+OL,16,G     GNoirin seikkailut
+OL,17,G09.00GMiraculous World: Shanghai, Lady
+OL,18,G     GDragonin legenda
+OL,19,G10.00G100 Places to Be
+OL,20,G10.05G100 Places to Be
+OL,21,G10.10GTulossa: The Voice of Finland
+OL,22,G10.15GKuppilat kuntoon, Gordon Ramsay!
+OL,23,G]   EETV-ohjelmien hakemisto s.E300
+PN,30402
+SC,0002
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 2/3
+OL,2,E]GNELONEN G]E    Lauantai 2.1.
+OL,3,U#########^W############################
+OL,4,G11.10GKuppilat kuntoon, Gordon Ramsay!
+OL,5,G12.05GTulossa: Pient{ pintaremonttia
+OL,6,G12.10GIS esitt{{: Sain sen videolle
+OL,7,G12.15GKuppilat kuntoon, Kape Aihinen!
+OL,8,G13.10GTulossa: The Voice of Finland
+OL,9,G13.15GTulossa: Pient{ pintaremonttia
+OL,10,G13.20GBlondin kosto (S)
+OL,11,G15.00GMaryn helpot kokkailut
+OL,12,G15.25GMaryn helpot kokkailut
+OL,13,G15.50GTulossa: The Voice of Finland
+OL,14,G15.55GIS esitt{{: Sain sen videolle
+OL,15,G16.00GEhtoolehto (7)
+OL,16,G16.30GEhtoolehto (S)
+OL,17,G17.00GEhtoolehto (12)
+OL,18,G17.30GEhtoolehto (S)
+OL,19,G18.00GTulossa: The Voice of Finland
+OL,20,G18.05GTulossa: Pient{ pintaremonttia
+OL,21,G18.10GForrest Gump (12)
+OL,22,G20.50GTulossa: Poliisit 24/7
+OL,23,E]   GGTV-ohjelmien hakemisto s.G300
+PN,30403
+SC,0003
+PS,8140
+CT,8,T
+OL,1,E]         G]                   E D 3/3
+OL,2,E]GNELONEN G]E    Lauantai 2.1.
+OL,3,U#########^W############################
+OL,4,G18.10GForrest Gump (12)
+OL,5,G20.50GTulossa: Poliisit 24/7
+OL,6,G20.55GTulossa: Pelkokerroin - Kauhujen
 OL,7,G     GKartano
-OL,8,G22.15GStarsky & Hutch (12)
-OL,9,G00.10GPoliisit 2017 (S)
-OL,10,G00.40GPoliisit 2017 (S)
-OL,11,G01.10GPoliisit 2017 (S)
-OL,12,G01.40GPoliisit 2017 (S)
-OL,13,G02.10GSuomen huutokauppakeisari
+OL,8,G21.00GEp{tyypillisesti
+OL,9,G22.00GJuice (7)
+OL,10,G00.00GValmentaja (7)
+OL,11,G02.10GPoliisit 2017 (7)
+OL,12,G02.40GPoliisit 2017 (7)
+OL,13,G03.10GPoliisit 2017 (S)
 OL,14,K
 OL,15,K
 OL,16,K
@@ -25,6 +80,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,G]   EETV-ohjelmien hakemisto s.E300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

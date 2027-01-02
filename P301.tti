@@ -1,18 +1,100 @@
 DE,Yle TV1 HD
-PN,30100
-SC,0000
+PN,30101
+SC,0001
 PS,8140
-OL,1,A]         C]                   A   1/1
-OL,2,A]CTV1     C]A    Perjantai 1.1.
+CT,8,T
+OL,1,A]         C]                   A D 1/4
+OL,2,A]CTV1     C]A    Lauantai 2.1.
 OL,3,Q#########^S############################
-OL,4, 22.00GSuuri vainoG(12)ETBAC>352
-OL,5, 22.55GSyvyyksien arvoitusBAC>352
-OL,6, 23.25GTaru Sormusten herrasta:
-OL,7,      GMahtisormuksetG(12)BAC>352
-OL,8,K
-OL,9,K
-OL,10,K
-OL,11,K
+OL,4, 07.00GAnne ja Anders PohjolassaBAC>351
+OL,5, 08.00GYle Uutiset 8.00ETFA
+OL,6, 08.05GLumileopardien j{ljill{BAC>351
+OL,7, 08.55GDigitreenitETBAC>351
+OL,8, 09.00GYle Uutiset 9.00ETFA
+OL,9, 09.06GRakkaudella Liana KaarinaETBA
+OL,10,      C>351
+OL,11, 10.00GYle Uutiset 10.00ETFA
+OL,12, 10.05GTarunhohtoinen Viena: KostamusET
+OL,13,      BAC>351
+OL,14, 10.10GTarunhohtoinen Viena: Vuokkiniemi
+OL,15,      ETBAC>351
+OL,16, 10.15GTarunhohtoinen Viena: Kiskis-
+OL,17,      GkukkulatETBAC>351
+OL,18, 10.20GTarunhohtoinen Viena: KalevalaET
+OL,19,      BAC>351
+OL,20, 10.26GTarunhohtoinen Viena: Jyskyj{rvi
+OL,21,      ETBAC>351
+OL,22,ET = Tekstitys
+OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
+PN,30102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 2/4
+OL,2,A]CTV1     C]A    Lauantai 2.1.
+OL,3,Q#########^S############################
+OL,4, 10.31GTarunhohtoinen Viena: Paanaj{rvi
+OL,5,      ETBAC>351
+OL,6, 10.37GTarunhohtoinen Viena: KemiETBA
+OL,7,      C>351
+OL,8, 10.43GTarunhohtoinen Viena: SolovetskET
+OL,9,      BAC>351
+OL,10, 10.48GTarunhohtoinen Viena: BelomorskET
+OL,11,      BAC>351
+OL,12, 10.53GTarunhohtoinen Viena: SumposadET
+OL,13,      BAC>351
+OL,14, 11.00GIlmakuvien SuomiETBAC>351
+OL,15, 12.00GRSO MusiikkitalossaG(S)BAC>351
+OL,16, 12.50GSininen laulu: Suomen taiteiden
+OL,17,      GtarinaETFAC>351
+OL,18, 13.50GPilvien huimap{{tETBAC>351
+OL,19, 14.20GVillen keitti| 30 minuutissaETBA
+OL,20,      C>351
+OL,21, 14.50GAnu Pentik - diletanttiETBAC>351
+OL,22,K
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315
+PN,30103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 3/4
+OL,2,A]CTV1     C]A    Lauantai 2.1.
+OL,3,Q#########^S############################
+OL,4, 15.50GAarne Tarkas - suomalainen
+OL,5,      Gelokuva kiitt{{ETBAC>351
+OL,6, 16.50GYle NovostiFA
+OL,7, 16.55GYle Uutiset viittomakielell{FA
+OL,8, 17.00GYle Uutiset 17.00ETFA
+OL,9, 17.10GJoulukaupan mysteeritG(12)BAC>351
+OL,10, 17.51GVaiheessa: TaiteilijasieluETBA
+OL,11,      C>351
+OL,12, 18.00GYle Uutiset 18.00ETFA
+OL,13, 18.10GUrheiluruutuFA
+OL,14, 18.15GJuuret lumessaBAC>352
+OL,15, 18.45GSiell{ miss{ metsot laulavatETBA
+OL,16,      C>352
+OL,17, 19.42GAgatha Christie: Tommy & Tuppence
+OL,18,      G(12)BAC>352
+OL,19, 20.29GYle Uutiset 20.30ETFA
+OL,20, 20.45GUrheiluruutuFA
+OL,21, 21.00GEl{m{ni BiisiETFAC>352
+OL,22, 22.26GKaksi kaupunkiaG(12)FAC>352
+OL,23,A]C    TV-ohjelmien hakemisto s.C300
+PN,30104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,A]         C]                   A D 4/4
+OL,2,A]CTV1     C]A    Lauantai 2.1.
+OL,3,Q#########^S############################
+OL,4, 19.42GAgatha Christie: Tommy & Tuppence
+OL,5,      G(12)BAC>352
+OL,6, 20.29GYle Uutiset 20.30ETFA
+OL,7, 20.45GUrheiluruutuFA
+OL,8, 21.00GEl{m{ni BiisiETFAC>352
+OL,9, 22.26GKaksi kaupunkiaG(12)FAC>352
+OL,10, 23.25GVankivaunuETBAC>352
+OL,11, 23.55GVapautettu vankilastaG(16)BAC>352
 OL,12,K
 OL,13,K
 OL,14,K
@@ -23,8 +105,5 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
-OL,22,ET = Tekstitys
-OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,22,K
+OL,23,C]ATV1 huomennaA310  ylihuomennaA315

@@ -1,19 +1,47 @@
 DE,Yle TV1 HD
-PN,30600
-SC,0000
+PN,30601
+SC,0001
 PS,8140
-OL,1,C]         D]                   F   1/1
-OL,2,C]DAva     D]F    Perjantai 1.1.
+CT,8,T
+OL,1,C]         D]                   F G 1/2
+OL,2,C]DAva     D]F    Lauantai 2.1.
 OL,3,S#########^T############################
-OL,4,G21.45GEscort Boys
-OL,5,G22.30GSiskoni on noita
-OL,6,G23.20GSunnuntailounas
-OL,7,G23.40GBig Brother Suomi
-OL,8,G00.35GDaydreamer
-OL,9,G01.20GIholla
-OL,10,G01.40GMaria Kallio
-OL,11,G02.25GMaria Kallio
-OL,12,G03.10GMTV Uutiset Live
+OL,4,G06.00GMTV Uutiset Live
+OL,5,G06.40GKotoisa
+OL,6,G07.25GKotoisa
+OL,7,G08.20GRakkaat Maajussit
+OL,8,G08.45GGrand Designs Suomi
+OL,9,G09.40GKartanoiden kunnostajat
+OL,10,G10.35GKartanoiden kunnostajat
+OL,11,G11.30GUnelma-asunto auringon alta
+OL,12,G12.25GUnelma-asunto auringon alta
+OL,13,G13.20GBig Brother Suomi Live
+OL,14,G15.10GBig Brother Suomi
+OL,15,G16.05GBig Brother Suomi
+OL,16,G17.00GKotikeitti|mestarit
+OL,17,G17.25GKotikeitti|mestarit
+OL,18,G18.00GMurhamysteeri merell{
+OL,19,G18.55GKuokkavieras Kataja
+OL,20,G19.50GMaxima
+OL,21,G21.00GElokuva: Beck: Perhe (28)
+OL,22,G22.45GSullivan's Crossing
+OL,23,C]    DTV-ohjelmien hakemisto s.D300
+PN,30602
+SC,0002
+PS,8140
+CT,8,T
+OL,1,C]         D]                   F G 2/2
+OL,2,C]DAva     D]F    Lauantai 2.1.
+OL,3,S#########^T############################
+OL,4,G18.55GKuokkavieras Kataja
+OL,5,G19.50GMaxima
+OL,6,G21.00GElokuva: Beck: Perhe (28)
+OL,7,G22.45GSullivan's Crossing
+OL,8,G23.35GSullivan's Crossing
+OL,9,G00.20GSullivan's Crossing
+OL,10,G01.05GBig Brother Suomi
+OL,11,G01.50GEscort Boys
+OL,12,G02.35GMTV Uutiset Live
 OL,13,K
 OL,14,K
 OL,15,K
@@ -25,6 +53,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,C]    DTV-ohjelmien hakemisto s.D300
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

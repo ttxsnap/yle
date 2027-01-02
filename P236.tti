@@ -3,53 +3,53 @@ PN,23601
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D01.01.D 1/2
+OL,1,D]GNHL-J[[KIEKKO         B]D02.01.D 1/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GDAL - NYRG4-5
+OL,5,GPIT - MING2-5
 OL,6,K
-OL,7,GHeiskanen   DAL F0+2  -1  4  -  22.36
-OL,8,GLindell     DAL F -   -1  1  -  19.48
-OL,9,GHintz       DAL F1+0  -1  1  2  15.40
-OL,10,GKiviranta   DAL F -   -1  1  -  13.21
-OL,11,GKorpisalo   NYR F28/32 torj.    60.00
-OL,12,K
-OL,13,GCGY - WPGG5-2
-OL,14,K
+OL,7,GKoivunen    PIT F -   -2  -  -  14.47
+OL,8,GM{{tt{      MIN F -   +1  1  -  18.20
+OL,9,K
+OL,10,GANA - NJDG3-1
+OL,11,K
+OL,12,GGranlund    ANA F0+2  +2  1  -  18.39
+OL,13,K
+OL,14,GSJS - PHIG1-2
 OL,15,K
-OL,16,GUTA - COLG2-1
+OL,16,GRistolainen PHI F -    0  -  -  21.28
 OL,17,K
-OL,18,GLehkonen    COL F -   -1  2  -  17.49
+OL,18,GCHI - BOSG3-2
 OL,19,K
-OL,20,GVGK - STLG2-4
-OL,21,K
-OL,22,GKaskim{ki   STL F1+0  +1  1  -  13.57
+OL,20,GTer{v{inen  CHI F0+1   0  1  -  14.22
+OL,21,GJokiharju   BOS F0+1  +1  1  -  17.22
+OL,22,K
 OL,23,K
 PN,23602
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GNHL-J[[KIEKKO         B]D31.12.D 2/2
+OL,1,D]GNHL-J[[KIEKKO         B]D01.01.D 2/2
 OL,2,K
 OL,3,BSUOMALAISET     FM+S +/-  L  R  Aika
 OL,4,K
-OL,5,GDET - CARG3-5
+OL,5,GNSH - FLAG4-3 vl
 OL,6,K
-OL,7,GAho         CAR F1+0  +1  3  -  17.36
-OL,8,K
-OL,9,GCBJ - WSHG3-8
-OL,10,K
-OL,11,GPyyhti{     CBJ F -   -1  1  -  11.34
+OL,7,GAnnunen     NSH F35/38 torj.    65.00
+OL,8,GBarkov      FLA F -   -1  5  -  21.53
+OL,9,GMikkola     FLA F0+1  +1  -  -  20.01
+OL,10,GLundell     FLA F1+0  +1  5  -  16.53
+OL,11,GLuostarinen FLA F -   +1  -  2  15.32
 OL,12,K
-OL,13,GOTT - PITG6-3
+OL,13,K
 OL,14,K
-OL,15,GMatinpalo   OTT F0+1   0  -  -  12.21
-OL,16,GKoivunen    PIT F0+1   0  1  2  15.16
+OL,15,K
+OL,16,K
 OL,17,K
-OL,18,GTBL - MTLG1-4
+OL,18,K
 OL,19,K
-OL,20,GKapanen     MTL F0+1   0  -  -  13.09
+OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K

@@ -3,10 +3,10 @@ PN,47901
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G     Lauantaivakio 1 KRS 53    G 1/10
+OL,1,D]G     Lauantaivakio 1 KRS 53    G 1/9
 OL,2,K
 OL,3,CTakuupotti 200 000 e ainoalle t{ysosuma
-OL,4,FPelijakauma 23.46, vaihto 148084 E
+OL,4,FPelijakauma 05.45, vaihto 152071 E
 OL,5,B                                1  X  2
 OL,6, 1. Arsenal     - Ipswich T  FME85G10G 5
 OL,7, 2. Liverpool   - Coventry C FME81G12G 7
@@ -23,7 +23,7 @@ OL,17,B---------------------------------------
 OL,18,10. Gillingh.FC - Exeter       E43G31G26
 OL,19,11. Northampt.T - Bristol R    E41G30G29
 OL,20,12. Levante     - Valencia     G31G30E39
-OL,21,13. Real Socied - Osasuna      E64G21G15
+OL,21,13. Real Socied - Osasuna      E65G21G15
 OL,22,BPelaaminen p{{ttyy la 02.01. klo 16.58
 OL,23,BPelinumero 1. Rivihinta 0,25 E
 OL,26,@lDQbOkDO^Ok
@@ -31,10 +31,10 @@ PN,47902
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 2/10
+OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 2/9
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 23.45, vaihto 15104 E
+OL,4,FPelijakauma 05.45, vaihto 15205 E
 OL,5,B                                1  X  2
 OL,6, 1. Chelsea     - Newcastle UFME55G25G20
 OL,7, 2. Mancheste.C - Tottenham  FME59G24G17
@@ -44,14 +44,14 @@ OL,10, 4. Udinese     - Atalanta   FMG21G27E52
 OL,11, 5. Parma       - Napoli     FMG11G21E69
 OL,12, 6. Bologna     - Juventus   FMG22G31E47
 OL,13,B---------------------------------------
-OL,14, 7. Real Madrid - Getafe     FME95G 4G 1
+OL,14, 7. Real Madrid - Getafe     FME94G 4G 1
 OL,15, 8. Racin.Sant. - Athletic     G17G23E60
 OL,16, 9. Malaga      - Elche        E36G30G34
 OL,17,B---------------------------------------
-OL,18,10. Celta       - Deportivo    E49G31G21
+OL,18,10. Celta       - Deportivo    E49G31G20
 OL,19,11. Le Mans     - Lyon         G22G27E51
 OL,20,12. Lille       - Strasbourg   E50G28G22
-OL,21,13. Paris FC    - Le Havre     E73G18G 9
+OL,21,13. Paris FC    - Le Havre     E74G18G 9
 OL,22,BPelaaminen p{{ttyy su 03.01. klo 15.58
 OL,23,BPelinumero 2. Rivihinta 0,10 E
 OL,26,@ldPaOkDO^Ok
@@ -59,10 +59,10 @@ PN,47903
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 3/10
+OL,1,D]G    Sunnuntaivakio 2 KRS 53    G 3/9
 OL,2,K
 OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 23.45, vaihto 15104 E
+OL,4,FPelijakauma 05.45, vaihto 15205 E
 OL,5,B                                1  X  2
 OL,6,14. Lens        - PSG          G15G20E64
 OL,7,K
@@ -87,35 +87,7 @@ PN,47904
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 7 KRS 53      G 4/10
-OL,2,K
-OL,3,CTakuupotti 50 000 e ainoalle t{ysosumal
-OL,4,FPelijakauma 21.28, vaihto 70581 E
-OL,5,B                                1  X  2
-OL,6, 1. Fulham      - Arsenal    FMG10G19E71
-OL,7, 2. Aston Villa - Liverpool  FME36G30G33
-OL,8, 3. Ipswich T   - Chelsea    FMG13G20E66
-OL,9,B---------------------------------------
-OL,10, 4. Mancheste.U - Sunderland FME64G22G14
-OL,11, 5. Coventry C  - Brentford  FMG19G27E54
-OL,12, 6. Crystal P   - BournemouthFMG33G29E37
-OL,13,B---------------------------------------
-OL,14, 7. Newcastle U - Nottingham FME56G26G18
-OL,15, 8. Dundee U    - Celtic       G14G20E66
-OL,16, 9. Rangers     - Dundee       E87G 9G 4
-OL,17,B---------------------------------------
-OL,18,10. St Johnston - Hearts       G15G23E62
-OL,19,11. Hibernian   - St Mirren    E49G30G22
-OL,20,12. Aberdeen    - Motherwell   E43G30G27
-OL,21,K
-OL,22,K
-OL,23,C            KOHDE SULJETTU
-OL,26,@ldPaOk
-PN,47905
-SC,0005
-PS,8140
-CT,8,T
-OL,1,D]G      L{tk{vakio 8 KRS 53      G 5/10
+OL,1,D]G      L{tk{vakio 8 KRS 53      G 4/9
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 19.58, vaihto 26582 E
@@ -139,11 +111,11 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@ldPaOk
-PN,47906
-SC,0006
+PN,47905
+SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G      Futisvakio 9 KRS 53      G 6/10
+OL,1,D]G      Futisvakio 9 KRS 53      G 5/9
 OL,2,K
 OL,3,CBonusrahaa - 15 000 e lis{t{{n t{ysosum
 OL,4,FPelijakauma 16.58, vaihto 86074 E
@@ -167,11 +139,11 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@ldPaOk
-PN,47907
-SC,0007
+PN,47906
+SC,0006
 PS,8140
 CT,8,T
-OL,1,D]G   Valioliiga-Vakio 10 KRS 53  G 7/10
+OL,1,D]G   Valioliiga-Vakio 10 KRS 53  G 6/9
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 21.58, vaihto 16402 E
@@ -195,25 +167,25 @@ OL,21,K
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@ldPaOk
-PN,47908
-SC,0008
+PN,47907
+SC,0007
 PS,8140
 CT,8,T
-OL,1,D]G     Liiga-Vakio 11 KRS 53     G 8/10
+OL,1,D]G     Liiga-Vakio 11 KRS 53     G 7/9
 OL,2,K
 OL,3,K
-OL,4,FPelijakauma 23.45, vaihto 2652 E
+OL,4,FPelijakauma 05.45, vaihto 2887 E
 OL,5,B                                1  X  2
 OL,6, 1. HIFK        - Tappara      E38G25G37
-OL,7, 2. Ilves       - TPS          E66G19G16
-OL,8, 3. Jokerit     - KalPa        E45G22G33
+OL,7, 2. Ilves       - TPS          E65G19G16
+OL,8, 3. Jokerit     - KalPa        E47G21G32
 OL,9,B---------------------------------------
-OL,10, 4. K{rp{t      - HPK          E53G25G21
-OL,11, 5. K-Espoo     - JYP          G25G22E53
-OL,12, 6. Pelicans    - Jukurit      E43G26G31
+OL,10, 4. K{rp{t      - HPK          E52G25G23
+OL,11, 5. K-Espoo     - JYP          G26G23E52
+OL,12, 6. Pelicans    - Jukurit      E44G25G31
 OL,13,B---------------------------------------
-OL,14, 7. [ss{t       - Sport        E64G19G17
-OL,15, 8. Lukko       - KooKoo       E79G11G10
+OL,14, 7. [ss{t       - Sport        E62G20G19
+OL,15, 8. Lukko       - KooKoo       E79G12G10
 OL,16,K
 OL,17,K
 OL,18,K
@@ -223,11 +195,11 @@ OL,21,K
 OL,22,BPelaaminen p{{ttyy la 02.01. klo 15.58
 OL,23,BPelinumero 11. Rivihinta 0,10 E
 OL,26,@lDP`OkdO_Ok
-PN,47909
-SC,0009
+PN,47908
+SC,0008
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 12 KRS 53      G 9/10
+OL,1,D]G      NFL-Vakio 12 KRS 53      G 8/9
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 03.13, vaihto 3246 E
@@ -251,11 +223,11 @@ OL,21,13. SF 49ers    - PHI Eagles   E93G 2G 5
 OL,22,K
 OL,23,C            KOHDE SULJETTU
 OL,26,@lDP`Ok
-PN,47910
-SC,0010
+PN,47909
+SC,0009
 PS,8140
 CT,8,T
-OL,1,D]G      NFL-Vakio 12 KRS 53      G10/10
+OL,1,D]G      NFL-Vakio 12 KRS 53      G 9/9
 OL,2,K
 OL,3,K
 OL,4,FPelijakauma 03.13, vaihto 3246 E

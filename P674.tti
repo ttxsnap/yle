@@ -8,8 +8,8 @@ OL,2,K
 OL,3,GArsenal         18 12  5  1  31-16   41
 OL,4,GMan City        18 10  5  3  34-22   35
 OL,5,GBrighton        18 10  4  4  37-12   34
-OL,6,GLiverpool       18  9  6  3  29-19   33
-OL,7,GLeeds           18  8  6  4  27-14   30
+OL,6,GLeeds           19  9  6  4  30-15   33
+OL,7,GLiverpool       18  9  6  3  29-19   33
 OL,8,GBrentford       18  7  8  3  32-18   29
 OL,9,GChelsea         18  9  2  7  37-30   29
 OL,10,GAston Villa     18  7  7  4  33-28   28
@@ -18,7 +18,7 @@ OL,12,GBournemouth     18  7  5  6  24-23   26
 OL,13,GHull            18  6  7  5  23-22   25
 OL,14,GTottenham       18  6  6  6  19-18   24
 OL,15,GNottingham      18  4  7  7  19-25   19
-OL,16,GEverton         18  4  7  7  18-25   19
+OL,16,GEverton         19  4  7  8  19-28   19
 OL,17,GMan Utd         18  4  5  9  25-35   17
 OL,18,GSunderland      18  4  5  9  16-27   17
 OL,19,GCoventry        18  5  1 12  19-40   16
@@ -59,10 +59,10 @@ PS,8140
 CT,8,T
 OL,1,G]DENGLANTI A]GVALIOLIIGA         G 3/3
 OL,2,K
-OL,3,BMAALIP\RSSI 30.12.
+OL,3,BMAALIP\RSSI 01.01.
 OL,4,K
 OL,5,GErling Haaland              MCI    16
-OL,6,FDominic Calvert-Lewin       LEE    11
+OL,6,FDominic Calvert-Lewin       LEE    12
 OL,7,GHarvey Barnes               NEW    10
 OL,8,GNicolas Jackson             AVL    10
 OL,9,FJoao Pedro                  CHE     9

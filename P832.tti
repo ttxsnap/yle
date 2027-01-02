@@ -1,55 +1,30 @@
 DE,Yle TV1 HD
-PN,83201
-SC,0001
+PN,83200
+SC,0000
 PS,8140
-CT,8,T
-OL,1,T             Qpx~}0T  QxtT      G 1/2
-OL,2,T"`" "`" "`" Qo|;  x}pT " "`" "`
-OL,3,T( ( ( ( ( ( Q"o7"5h/#cyT( ( ( (
-OL,4,T`"`"`"`"`"`"  Q/ *5j?!p|/T "`"`"`"
-OL,5,T(((((((((Q`p|~}t3/%~'prsppp0T(((((((
-OL,6,T""" """Qh?/##s1")|tpT`bb
-OL,7,G HAPPYQ`?'`p|?')d#l0#o?'"#+o5T((
-OL,8,GW`p|||t0Q{' Qn'Wx|0Q% otW||t `||||pp0
-OL,9,Wh4  h}pp8o0z}pp<o}*5
-OL,10,W~5 o  z!j55 j ##/o5
-OL,11,Wo} ~   j5#+/%`T89W~
-OL,12,W"##!`?   j5TfW`~%TfW`7
-OL,13,T999Wz!   ~T9W`'Ty9W!
-OL,14,TffWh7  h5   `'TffWh7T$
-OL,15,T;W ~?T;Wj5  h!T;yW`?Ty1
-OL,16,TnWj% ppj5`?h!T"""Wj!Tf$
-OL,17,GW`4o}~%j  T{;1
-OL,18,GW"///'! +/o?/! "#+//////  Tnn$
-OL,19,T{pppSpx<|Uw<|Spp|~Uo||S||||UtW"#Tz{{5
-OL,20,T~n~nS #/oUt~SU}xS1{~U?/# Tn~n4
-OL,21,T{{Q|p0U#/SwbUwS/#Q`p|T{1
-OL,22,T~~ Q#/o|pU#SoU{?S#Qp|?/# T~~5
-OL,23,T{{S|p0Q#/|p0S#/U/#Q`x|/#U`p|T{{5
-PN,83202
-SC,0002
-PS,8140
-CT,8,T
-OL,1,B1     .                     .    G 2/2
-OL,2,G                 G.
-OL,3,G                                    G.
-OL,4,GG.         G.W  ppp Z,tp
-OL,5,G      Vs5w1 W  6"o2aZ+! YRs5c%G.
-OL,6,G    G.Vu0-% W :S!W+}~}0G. Ru0*
-OL,7,G            W %S% ZS|YWk
-OL,8,W    ppp|||p|||wy|p|wy|pp|~||pp0
-OL,9,W|]                     `pp`0   `0 #w
-OL,10,W?}{?owoo{o~o{oo
-OL,11,Wg&g&g&g&g&g&g&g&g&g&g&g&g&g&g&g&g&g&g&9
-OL,12,W & " & " & " & "`" & " &`" & " & " &
-OL,13,W  "    Rx,tS, ,       W$    "
-OL,14,W     !Rj5"!z%z%z'k4x'k4  W(
-OL,15,W "   R ,'`?`?`? hw`?      S
-OL,16,G    R j5  *%z%z%j5~!c
-OL,17,G    Rd?  `?`? / / +,'
-OL,18,Q h4 x$  R"-.!   Q|    h4
-OL,19,Q  ~!x,t x,t`<lpz-  x, x,| x,| x,t |,t
-OL,20,Qju~!j%h7z%.a7 #`?  z%j5z5j5z%j5z%h7j5h7
-OL,21,Qz%}`?)'h7   #k4z% `? `? `? `?)'  ~!
-OL,22,Q o:ux%~! (wx' op<*uz5*uz5*uz5*ux%j5h7
-OL,23,Q# "m0 GBMN Bollentekst. Q mp? G(c)2026.
+OL,1,U  p|    p|                      Qhw4
+OL,2,Up|/#j5 |/#j5    Uhw4  W(S 4 W `  Q*%
+OL,3,U/#    #        U*%    S(`W!    W *0
+OL,4,U    pz5     j5   W *0 W(S`a"0W$   W  %
+OL,5,U `|/'!p         W  %W$ Sb 420 W0
+OL,6,U j5p|/#                 S(!h a      hw4
+OL,7,G U#GHBN       Thw4    W(Saa%!      *%
+OL,8,U               T*%   W   S 5      W *0
+OL,9,U    GWISHES    W *0   W `>ll%p0    W  %
+OL,10,G               W  %   W ?=}:g
+OL,11,G    GYOU               W"}-!(jk4Vhw4
+OL,12,G                 Rhw4  W }%   )5V*%
+OL,13,G    GHAPPY       R*%  W 5     5W *0
+OL,14,G                 W *0  W 5     5W  %
+OL,15,G    GHOLIDAYS    W  %  W 5  R"|}}p
+OL,16,G                  R 0 4W 5 R(~{}
+OL,17,G                  R "?5   ~?
+OL,18,G                  R h~5  n~~|6
+OL,19,T]                 R   'cw>l~o~o?o|$
+OL,20,T]                 R    `z~4/+//5
+OL,21,G                  R   j?o~?"+>%
+OL,22,G                  R    ?#!
+OL,23,B2                 R   "#!
+OL,24,
+OL,26,@
+FL,7FF,7FF,7FF,7FF,7FF,7FF

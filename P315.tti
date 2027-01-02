@@ -4,26 +4,26 @@ SC,0001
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 1/2
-OL,2,A]CTV1     C]A    Sunnuntai 3.1.
+OL,2,A]CTV1     C]A    Maanantai 4.1.
 OL,3,Q#########^S############################
-OL,4, 07.00GSiell{ miss{ metsot laulavatETBA
-OL,5, 07.55GLumileopardien j{ljill{BA
-OL,6, 08.45GPerjantai-dokkari: 91-vuotiaina
-OL,7,      GvihilleETBA
-OL,8, 09.00GAnu Pentik - diletanttiETBA
-OL,9, 10.00GStudiokirkkoETFA
-OL,10, 10.40GTuhkimotarinoita: Kun sodan {{net
-OL,11,      Gei vaimeneETBA
-OL,12, 11.30GKahden maailman lapsi
-OL,13, 12.00GTabe Slioor, ei kuka tahansaETFA
-OL,14, 13.00GUnelmakotiBA
-OL,15, 14.00GKeisarinnan hovineitoETBA
-OL,16, 14.55GMurhatun miehen viimeinen tahtoET
-OL,17,      BA
-OL,18, 15.54GItse asiassa kuultuna: Pirkko
-OL,19,      GMannolaETBA
-OL,20, 16.50GYle NovostiFA
-OL,21, 16.55GYle Uutiset viittomakielell{FA
+OL,4, 06.25GYlen aamuETFA
+OL,5, 09.30GAgricolan jalanj{ljill{ETBA
+OL,6, 10.00GIlmaston muuttajatETBA
+OL,7, 11.00GStudiokirkkoETFA
+OL,8, 11.40GDigitreenitETBA
+OL,9, 11.45GEgenlandETBA
+OL,10, 12.15GJoulukaupan mysteeritG(7)BA
+OL,11, 12.55GJoulukaupan mysteeritG(12)BA
+OL,12, 13.36GMeilt{h{n t{m{ k{yG(12)ETBAC>357
+OL,13, 15.01GTulossa: Jossain on railoG(7)ET
+OL,14, 15.05GKadonneet perij{tBA
+OL,15, 16.05GAito, timanttimiesET
+OL,16, 16.35GPalanen: Joukko-opin tieETBA
+OL,17, 16.45GYle OddasatFA
+OL,18, 16.50GYle NovostiFA
+OL,19, 16.55GYle Uutiset viittomakielell{FA
+OL,20, 17.00GYle Uutiset 17.00ETFA
+OL,21, 17.10GJoulukaupan mysteeritG(12)BA
 OL,22,ET = Tekstitys
 OL,23,BA = Jo Areenassa   FA = Tulee Areenaan
 PN,31502
@@ -31,22 +31,22 @@ SC,0002
 PS,8140
 CT,8,T
 OL,1,A]         C]                   A D 2/2
-OL,2,A]CTV1     C]A    Sunnuntai 3.1.
+OL,2,A]CTV1     C]A    Maanantai 4.1.
 OL,3,Q#########^S############################
-OL,4, 17.00GYle Uutiset 17.00ETFA
-OL,5, 17.10GMurhalaaksoG(12)BA
-OL,6, 18.00GYle Uutiset 18.00ETFA
-OL,7, 18.10GUrheiluruutuFA
-OL,8, 18.15GEr{nk{vij{tETBA
-OL,9, 18.45GAarne Tarkas - suomalainen
-OL,10,      Gelokuva kiitt{{ETBA
-OL,11, 19.45GErikoisryhm{ Kitzb~helG(12)BA
-OL,12, 20.29GYle Uutiset 20.30ETFA
-OL,13, 20.45GUrheiluruutuFA
-OL,14, 21.00GKolariG(16)ETBA
-OL,15, 21.50GTammisunnuntai 1918ETBA
-OL,16, 22.40GJ{{k{ritG(12)ET
-OL,17, 23.40GLinnamurhatG(12)BA
+OL,4, 17.51GTarinoita tuntureiltaG(S)ETBA
+OL,5, 18.00GYle Uutiset 18.00ETFA
+OL,6, 18.21GYle Uutiset Uutis-SuomiETFA
+OL,7, 18.30GMatti Nyk{nenG(12)ETBA
+OL,8, 20.23GTarinoita tuntureiltaG(S)ETBA
+OL,9, 20.29GYle Uutiset 20.30ETFA
+OL,10, 20.55GUrheiluruutuFA
+OL,11, 21.00GItse asiassa kuultuna: Veikko
+OL,12,      GAhvenainenETFA
+OL,13, 21.55GOddasatFA
+OL,14, 22.05GViikinkiG(12)ETBA
+OL,15, 23.35GLe bureau, vakoojaverkostoG(7)
+OL,16,K
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K

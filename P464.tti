@@ -3,19 +3,19 @@ PN,46401
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         JYV[SKYL[ 1.01.       G 1/2
-OL,2,B]D       TOTO5-PELIN TULOKSET
+OL,1,D]G          JOKIMAA 30.12.       G 1/2
+OL,2,B]D       TOTO4-PELIN TULOKSET
 OL,3,K
 OL,4,   BL[HT\ NO NIMI              POISSA
-OL,5,  L4/T5-1 11 Just Like Fire    3
+OL,5,  L6/T4-1  8 Smoked Gekko      2,4
 OL,6,K
-OL,7,  L5/T5-2  8 Luottomies        2
+OL,7,  L7/T4-2 11 Seaside Vice      5
 OL,8,K
-OL,9,  L6/T5-3  5 Legendary Boogie  6
+OL,9,  L8/T4-3  1 Fly By Me         8
 OL,10,K
-OL,11,  L7/T5-4 12 Lyytine           -
+OL,11,  L9/T4-4  6 Paavolan Hurmos   4,5
 OL,12,K
-OL,13,  L8/T5-5  1 Mudcake Comery    -
+OL,13,K
 OL,14,K
 OL,15,K
 OL,16,K
@@ -24,32 +24,32 @@ OL,18,K
 OL,19,K
 OL,20,K
 OL,21,BVOITTO-OSUUS
-OL,22, 11-8-5-12-1: 207,94 e
+OL,22, 8-11-1-6: 1 165,35 e
 OL,23,K
 PN,46402
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         JYV[SKYL[ 1.01.       G 2/2
-OL,2,B]D   TOTO5-PELIN PROSENTTIJAKAUMA
-OL,3,      BT5-1  BT5-2  BT5-3  BT5-4  BT5-5
-OL,4, B1      G4    G22     G0     G5    F69
-OL,5, B2      G0     A0     G1     G5     G1
-OL,6, B3      A0    G14     G1    G13     G0
-OL,7, B4     F30     G3    G22     G3     G1
-OL,8, B5      G8    G13    F52    F28     G0
-OL,9, B6      G0    F24     A0     G5     G1
-OL,10, B7      G1     G2     G2     G2     G7
-OL,11, B8      G1     G6     G0     G7     G3
+OL,1,D]G          JOKIMAA 30.12.       G 2/2
+OL,2,B]D   TOTO4-PELIN PROSENTTIJAKAUMA
+OL,3,    BL6/T4-1 BL7/T4-2 BL8/T4-3 BL9/T4-4
+OL,4, B1      G29      F23      G26      F45
+OL,5, B2       A0      G16       G2       G5
+OL,6, B3       G3       G1       G2       G7
+OL,7, B4       A0      G19       G3       A0
+OL,8, B5      F37       A0       G2       A0
+OL,9, B6       G3       G8       G7      G30
+OL,10, B7       G2       G7      F40      G13
+OL,11, B8      G26       G1       A0
 OL,12,K
-OL,13, B9      G6    G17     G5    G22    G16
-OL,14,B10     G21            G0     G4     G2
-OL,15,B11     G28           G13     G0
-OL,16,B12                    G3     G4
-OL,17,B13                           G0
+OL,13, B9       G1      G12      G18
+OL,14,B10                G2
+OL,15,B11                G1
+OL,16,B12               G10
+OL,17,K
 OL,18,K
 OL,19,K
 OL,20,K
-OL,21,FPeli sulkeutuu pe 01.01. n. klo 14.10
+OL,21,FPeli sulkeutuu ke 30.12. n. klo 20.03
 OL,22,D]G         VAIHTO  F]D      JAKOSUMMA
-OL,23,D]G    37 654,68 e  F]D    24 475,53 e
+OL,23,D]G    21 514,20 e  F]D    13 984,22 e

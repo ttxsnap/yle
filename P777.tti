@@ -3,107 +3,134 @@ PN,77701
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 1/4
-OL,2,D]GVega    G]D    Fredag 1.1.
+OL,1,D]GRadio   G]                     D 1/5
+OL,2,D]GVega    G]D    L|rdag 2.1.
 OL,3,T#########^W############################
-OL,4, 22.15GDansbandsfeber
-OL,5,K
-OL,6,     B  L|rdag 2.1.B
-OL,7, 00.00GNattklassiskt
-OL,8, 06.03GLite klokare
-OL,9, 07.00GV{der- och sj|rapport
-OL,10, 07.03GVega Guld
-OL,11, 08.00GYle Nyheter
-OL,12, 08.05GKulturpodden: Kan ber{ttelsen om
-OL,13,      GBaba ruska om hur vi g|r teater?
-OL,14, 08.31GVega Musik
-OL,15, 09.00GYle Nyheter
-OL,16, 09.03GVega L|rdag
-OL,17, 10.00GYle Nyheter
-OL,18, 10.03GVinn eller f|rsvinn
-OL,19, 11.00GYle Nyheter
-OL,20, 11.03GL|rdagsg{sten
-OL,21, 12.00GYle Nyheter
-OL,22, 12.03GVega L|rdag
+OL,4, 00.00GNattklassiskt
+OL,5, 06.03GLite klokare
+OL,6, 07.00GV{der- och sj|rapport
+OL,7, 07.03GVega Guld
+OL,8, 08.00GYle Nyheter
+OL,9, 08.05GKulturpodden: Kan ber{ttelsen om
+OL,10,      GBaba ruska om hur vi g|r teater?
+OL,11, 08.31GVega Musik
+OL,12, 09.00GYle Nyheter
+OL,13, 09.03GVega L|rdag
+OL,14, 10.00GYle Nyheter
+OL,15, 10.03GVinn eller f|rsvinn
+OL,16, 11.00GYle Nyheter
+OL,17, 11.03GL|rdagsg{sten
+OL,18, 12.00GYle Nyheter
+OL,19, 12.03GVega L|rdag
+OL,20, 12.45GV{der- och sj|rapport
+OL,21, 13.00GYle Nyheter
+OL,22, 13.03GVega L|rdag
 OL,23,G]D    Nyheter 700
 PN,77702
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 2/4
+OL,1,D]GRadio   G]                     D 2/5
 OL,2,D]GVega    G]D    L|rdag 2.1.
 OL,3,T#########^W############################
-OL,4, 12.45GV{der- och sj|rapport
-OL,5, 13.00GYle Nyheter
-OL,6, 13.03GVega L|rdag
-OL,7, 14.00GYle Nyheter
-OL,8, 14.03GFritt Fram
-OL,9, 15.00GYle Nyheter
-OL,10, 15.03GVegatoppen Best of
-OL,11, 16.00GYle Nyheter
-OL,12, 16.09GPolitiken
-OL,13, 16.45GVega Musik
-OL,14, 17.00GYle Nyheter
-OL,15, 17.05GNorrena & Frantz: Systrarna
-OL,16,      GNikkari om alkoholism och
-OL,17,      Gmedberoende
-OL,18, 17.58GEtt ord inf|r helgen
-OL,19, 18.00GYle Nyheter
-OL,20, 18.03GDansbandsfeber
-OL,21, 19.00GYle Nyheter, v{der- och
-OL,22,      Gsj|rapport
+OL,4, 14.00GYle Nyheter
+OL,5, 14.03GFritt Fram
+OL,6, 15.00GYle Nyheter
+OL,7, 15.03GVegatoppen Best of
+OL,8, 16.00GYle Nyheter
+OL,9, 16.09GPolitiken
+OL,10, 16.45GVega Musik
+OL,11, 17.00GYle Nyheter
+OL,12, 17.05GNorrena & Frantz: Systrarna
+OL,13,      GNikkari om alkoholism och
+OL,14,      Gmedberoende
+OL,15, 17.58GEtt ord inf|r helgen
+OL,16, 18.00GYle Nyheter
+OL,17, 18.03GDansbandsfeber
+OL,18, 19.00GYle Nyheter, v{der- och
+OL,19,      Gsj|rapport
+OL,20, 19.15GDansbandsfeber
+OL,21, 20.00GYle Nyheter
+OL,22, 20.03GVega Glitter
 OL,23,G]D    Nyheter 700
 PN,77703
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 3/4
+OL,1,D]GRadio   G]                     D 3/5
 OL,2,D]GVega    G]D    L|rdag 2.1.
 OL,3,T#########^W############################
-OL,4, 19.15GDansbandsfeber
-OL,5, 20.00GYle Nyheter
-OL,6, 20.03GVega Glitter
-OL,7, 21.00GYle Nyheter
-OL,8, 21.03GLux med DJ Bunuel: Igen tar }ret
-OL,9,      Gslut
-OL,10, 22.00GYle Nyheter, v{der- och
-OL,11,      Gsj|rapport
-OL,12, 22.15GLux med DJ Bunuel: Igen tar }ret
-OL,13,      Gslut
-OL,14,K
-OL,15,     B  S|ndag 3.1.B
-OL,16, 00.05GNattklassiskt
-OL,17, 06.00GVega Musik
-OL,18, 06.22GDok. Fiolen som r{ddade liv
-OL,19, 07.00GV{der- och sj|rapport
-OL,20, 07.03GVega Velvet
-OL,21, 08.00GYle Nyheter
-OL,22,K
+OL,4, 21.00GYle Nyheter
+OL,5, 21.03GLux med DJ Bunuel: Igen tar }ret
+OL,6,      Gslut
+OL,7, 22.00GYle Nyheter, v{der- och
+OL,8,      Gsj|rapport
+OL,9, 22.15GLux med DJ Bunuel: Igen tar }ret
+OL,10,      Gslut
+OL,11,K
+OL,12,     B  S|ndag 3.1.B
+OL,13, 00.05GNattklassiskt
+OL,14, 06.00GVega Musik
+OL,15, 06.22GDok. Fiolen som r{ddade liv
+OL,16, 07.00GV{der- och sj|rapport
+OL,17, 07.03GVega Velvet
+OL,18, 08.00GYle Nyheter
+OL,19, 08.05GKvanthopp - det du inte visste
+OL,20,      Gatt du ville veta
+OL,21, 08.39GVega Visor
+OL,22, 09.00GYle Nyheter
 OL,23,G]D    Nyheter 700
 PN,77704
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]GRadio   G]                     D 4/4
+OL,1,D]GRadio   G]                     D 4/5
 OL,2,D]GVega    G]D    S|ndag 3.1.
 OL,3,T#########^W############################
-OL,4, 06.00GVega Musik
-OL,5, 06.22GDok. Fiolen som r{ddade livBA
-OL,6, 07.00GV{der- och sj|rapport
-OL,7, 07.03GVega Velvet
-OL,8, 08.00GYle NyheterFA
-OL,9, 08.05GKvanthopp - det du inte visste
-OL,10,      Gatt du ville vetaBA
-OL,11, 08.39GVega Visor
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
-OL,18,K
-OL,19,K
-OL,20,K
-OL,21,K
-OL,22,K
+OL,4, 09.03GVega S|ndag
+OL,5, 10.00GYle Nyheter
+OL,6, 10.03GVega S|ndag
+OL,7, 11.00GYle Nyheter
+OL,8, 11.03GVega Kultur
+OL,9, 12.00GYle Nyheter
+OL,10, 12.03GVega Kultur
+OL,11, 12.45GV{der- och sj|rapport
+OL,12, 13.00GYle Nyheter
+OL,13, 13.03GJuloratoriem{ssa
+OL,14, 14.00GYle Nyheter
+OL,15, 14.03GKaffekvarnen
+OL,16, 15.00GYle Nyheter
+OL,17, 15.03GLux med DJ Bunuel
+OL,18, 16.00GYle Nyheter
+OL,19, 16.09GLux med DJ Bunuel
+OL,20, 17.00GYle Nyheter
+OL,21, 17.05GLux med DJ Bunuel
+OL,22, 18.00GYle Nyheter
+OL,23,G]D    Nyheter 700
+PN,77705
+SC,0005
+PS,8140
+CT,8,T
+OL,1,D]GRadio   G]                     D 5/5
+OL,2,D]GVega    G]D    S|ndag 3.1.
+OL,3,T#########^W############################
+OL,4, 18.03GM{ktiga m{n borde inte f} k****a
+OL,5, 19.00GYle Nyheter, v{der- och
+OL,6,      Gsj|rapport
+OL,7, 19.15GAftonandakt
+OL,8, 19.22GKulturpodden: Kan ber{ttelsen om
+OL,9,      GBaba ruska om hur vi g|r teater?
+OL,10, 19.48GVega Musik
+OL,11, 20.00GYle Nyheter
+OL,12, 20.03GFritt Fram
+OL,13, 21.00GYle Nyheter
+OL,14, 21.03GOrdet l{cker: Gemenskap
+OL,15, 22.00GYle Nyheter, v{der- och
+OL,16,      Gsj|rapport
+OL,17, 22.15GDen klassiska konserten:
+OL,18,      GKammarmusikkonsert fr}n Montr`al
+OL,19, 23.12GTack och lov
+OL,20, 23.50GNattklassiskt
+OL,21, 00.00GNattklassiskt
+OL,22, 06.00GYle Nyheter, v{der- och
 OL,23,G]D    Nyheter 700

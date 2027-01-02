@@ -6,20 +6,20 @@ CT,8,T
 OL,1,B]DNBA/IT[ (82 OTTELUA)  D]G      G 1/5
 OL,2,K
 OL,3,FBoston             33 25  8  75,8
-OL,4,FPhiladelphia       34 22 12  64,7
-OL,5,FAtlanta            33 20 13  60,6
-OL,6,FDetroit            33 20 13  60,6
+OL,4,FPhiladelphia       35 23 12  65,7
+OL,5,FDetroit            34 21 13  61,8
+OL,6,FAtlanta            33 20 13  60,6
 OL,7,FMiami              34 20 14  58,8
-OL,8,FOrlando            33 18 15  54,5
+OL,8,FOrlando            34 18 16  52,9
 OL,9,BNew York           34 17 17  50,0
 OL,10,BCleveland          34 16 18  47,1
-OL,11,BIndiana            34 15 19  44,1
-OL,12,BCharlotte          33 14 19  42,4
-OL,13,GToronto            33 14 19  42,4
+OL,11,BToronto            34 15 19  44,1
+OL,12,BIndiana            34 15 19  44,1
+OL,13,GCharlotte          33 14 19  42,4
 OL,14,GChicago            33 13 20  39,4
 OL,15,GBrooklyn           34 13 21  38,2
-OL,16,GWashington         34 12 22  35,3
-OL,17,GMilwaukee          35  5 30  14,3
+OL,16,GWashington         35 12 23  34,3
+OL,17,GMilwaukee          36  5 31  13,9
 OL,18,K
 OL,19,K
 OL,20,K
@@ -32,7 +32,7 @@ PS,8140
 CT,8,T
 OL,1,B]DNBA/L[NSI (82 OTTELUA)D]G      G 2/5
 OL,2,K
-OL,3,FSan Antonio        36 30  6  83,3
+OL,3,FSan Antonio        37 31  6  83,8
 OL,4,FLA Lakers          34 26  8  76,5
 OL,5,FHouston            33 22 11  66,7
 OL,6,FDallas             31 20 11  64,5
@@ -45,7 +45,7 @@ OL,12,BPhoenix            34 18 16  52,9
 OL,13,GGolden State       34 17 17  50,0
 OL,14,GUtah               34  9 25  26,5
 OL,15,GNew Orleans        36  8 28  22,2
-OL,16,GLA Clippers        33  6 27  18,2
+OL,16,GLA Clippers        34  6 28  17,6
 OL,17,GSacramento         32  4 28  12,5
 OL,18,K
 OL,19,K
@@ -60,26 +60,26 @@ CT,8,T
 OL,1,B]DNBA-KORIPALLO         D]G      G 3/5
 OL,2,K
 OL,3,B02.01.
-OL,4, Washington    - San Antonio   F00.00
-OL,5, Toronto       - LA Clippers   F02.30
-OL,6, Detroit       - Orlando       F02.30
-OL,7, Milwaukee     - Philadelphia  F03.00
-OL,8, Houston       - Dallas        F03.30
-OL,9, Utah          - Boston        F04.30
-OL,10, Charlotte     - Cleveland     F20.00
-OL,11,K
-OL,12,B03.01.
-OL,13, Denver        - New York      F00.00
-OL,14, Indiana       - Minnesota     F02.00
-OL,15, New Orleans   - Miami         F02.00
-OL,16, Atlanta       - Dallas        F02.30
-OL,17, Chicago       - LA Lakers     F03.00
-OL,18, Oklahoma      - Utah          F03.00
-OL,19, Golden State  - Brooklyn      F03.30
-OL,20, Phoenix       - Sacramento    F04.00
-OL,21, Portland      - Boston        F05.00
-OL,22,K
-OL,23,K
+OL,4, Charlotte     - Cleveland     F20.00
+OL,5,K
+OL,6,B03.01.
+OL,7, Denver        - New York      F00.00
+OL,8, Indiana       - Minnesota     F02.00
+OL,9, New Orleans   - Miami         F02.00
+OL,10, Atlanta       - Dallas        F02.30
+OL,11, Chicago       - LA Lakers     F03.00
+OL,12, Oklahoma      - Utah          F03.00
+OL,13, Golden State  - Brooklyn      F03.30
+OL,14, Phoenix       - Sacramento    F04.00
+OL,15, Portland      - Boston        F05.00
+OL,16,K
+OL,17,B04.01.
+OL,18, Denver        - Detroit       F00.00
+OL,19, Milwaukee     - Charlotte     F00.30
+OL,20, Orlando       - Memphis       F01.00
+OL,21, Washington    - LA Clippers   F02.00
+OL,22, Minnesota     - San Antonio   F02.00
+OL,23, Toronto       - LA Lakers     F02.00
 PN,27904
 SC,0004
 PS,8140
@@ -89,7 +89,7 @@ OL,2,K
 OL,3,BPISTEKESKIARVOT (min 8 ottelua)
 OL,4,K
 OL,5,GLuka Doncic               LAL    36,1
-OL,6,GVictor Wembanyama         SAS    31,7
+OL,6,GVictor Wembanyama         SAS    31,5
 OL,7,GShai Gilgeous-Alexander   OKC    31,3
 OL,8,GStephen Curry             GSW    28,4
 OL,9,GScottie Barnes            TOR    28,1
@@ -101,7 +101,7 @@ OL,14,GJamal Murray              DEN    26,5
 OL,15,GDonovan Mitchell          CLE    25,7
 OL,16,GAustin Reaves             LAL    25,7
 OL,17,GJalen Brunson             NYK    25,6
-OL,18,GTyrese Maxey              PHI    24,8
+OL,18,GTyrese Maxey              PHI    24,9
 OL,19,GFranz Wagner              ORL    24,7
 OL,20,K
 OL,21,FLauri Markkanen           UTA    18,8
@@ -116,8 +116,8 @@ OL,2,K
 OL,3,BLEVYPALLOT (min 8 ottelua)
 OL,4,K
 OL,5,GKarl-Anthony Towns        NYK    13,6
-OL,6,GVictor Wembanyama         SAS    12,6
-OL,7,GDomantas Sabonis          SAC    12,5
+OL,6,GDomantas Sabonis          SAC    12,5
+OL,7,GVictor Wembanyama         SAS    12,5
 OL,8,GGiannis Antetokounmpo     MIA    12,3
 OL,9,GWalker Kessler            LAL    11,4
 OL,10,GAnthony Davis             GSW    11,3
@@ -128,7 +128,7 @@ OL,14,GIvica Zubac               IND    10,3
 OL,15,GNikola Jokic              DEN     9,9
 OL,16,GMoussa Diabate            CHA     9,8
 OL,17,GAlperen Seng~n            HOU     9,2
-OL,18,GJoel Embiid               PHI     9,0
+OL,18,GJoel Embiid               PHI     8,9
 OL,19,GJalen Johnson             ATL     8,9
 OL,20,K
 OL,21,FLauri Markkanen           UTA     6,3

@@ -3,8 +3,8 @@ PN,46801
 SC,0001
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 1.1.      G 1/5
-OL,2,D]GJyv{skyl{ (08)        13:07 klo 23:53
+OL,1,D]G         POISJ[[NNIT 2.1.      G 1/5
+OL,2,D]GJyv{skyl{ (08)        13:07 klo 05:54
 OL,3,K
 OL,4,                G1. l{ht|A
 OL,5,                G2. l{ht|A
@@ -30,8 +30,8 @@ PN,46802
 SC,0002
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 1.1.      G 2/5
-OL,2,D]GKalmar (54)           14:46 klo 23:53
+OL,1,D]G         POISJ[[NNIT 2.1.      G 2/5
+OL,2,D]GKalmar (54)           14:46 klo 05:54
 OL,3,K
 OL,4, 1:A5,6,13           G6:A8
 OL,5, 2:A                 G7:A12
@@ -39,7 +39,7 @@ OL,6, 3:A                 G8:A
 OL,7, 4:A                 G9:A12
 OL,8, 5:A1               G10:A
 OL,9,K
-OL,10,D]GVincennes (FR) (79)   13:13 klo 23:53
+OL,10,D]GVincennes (FR) (79)   13:13 klo 05:54
 OL,11,K
 OL,12, 1:A                 G5:A11
 OL,13, 2:A11               G6:A
@@ -57,13 +57,13 @@ PN,46803
 SC,0003
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 1.1.      G 3/5
-OL,2,D]GVincennes (47)        13:13 klo 23:53
+OL,1,D]G         POISJ[[NNIT 2.1.      G 3/5
+OL,2,D]GVincennes (47)        13:13 klo 05:52
 OL,3,K
 OL,4, 1:A                 G3:A
 OL,5, 2:A11               G4:A
 OL,6,K
-OL,7,D]GPau (76)              12:55 klo 23:53
+OL,7,D]GPau (76)              12:55 klo 05:52
 OL,8,K
 OL,9, 1:A                 G5:A2
 OL,10, 2:A                 G6:A12
@@ -84,8 +84,8 @@ PN,46804
 SC,0004
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 1.1.      G 4/5
-OL,2,D]GMeydan (77)           14:20 klo 23:52
+OL,1,D]G         POISJ[[NNIT 2.1.      G 4/5
+OL,2,D]GMeydan (77)           14:20 klo 05:53
 OL,3,K
 OL,4, 1:A                 G6:A
 OL,5, 2:A                 G7:A
@@ -93,7 +93,7 @@ OL,6, 3:A                 G8:A17,18,19,20
 OL,7, 4:A                 G9:A
 OL,8, 5:A
 OL,9,K
-OL,10,D]GGelsenkirchen (78)    16:43 klo 23:52
+OL,10,D]GGelsenkirchen (78)    16:43 klo 05:53
 OL,11,K
 OL,12, 1:A                 G5:A7
 OL,13, 2:A                 G6:A
@@ -111,15 +111,15 @@ PN,46805
 SC,0005
 PS,8140
 CT,8,T
-OL,1,D]G         POISJ[[NNIT 1.1.      G 5/5
-OL,2,D]GJarlsberg (64)        19:40 klo 23:53
+OL,1,D]G         POISJ[[NNIT 2.1.      G 5/5
+OL,2,D]GJarlsberg (64)        19:40 klo 05:53
 OL,3,K
 OL,4, 1:A3                G5:A4
 OL,5, 2:A                 G6:A
 OL,6, 3:A                 G7:A
 OL,7, 4:A4,9              G8:A
 OL,8,K
-OL,9,D]GUSA (58)              19:20 klo 23:53
+OL,9,D]GUSA (58)              19:20 klo 05:53
 OL,10,K
 OL,11, 1:A                 G6:A2
 OL,12, 2:A5                G7:A3,6

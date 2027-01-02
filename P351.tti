@@ -1,17 +1,315 @@
 DE,Yle TV1 HD
-PN,35100
-SC,0000
+PN,35101
+SC,0001
 PS,8140
-OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Sj5$Q]CTV1:n ohjelmia            Pe 1.1.
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
 OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 17.50 Kuinka nainen sai housutET
-OL,5,GSorvin {{ress{. "Yhten{ p{iv{n{ me vaan
-OL,6,Gp{{tettiin laittaa housut, tuli mit{
-OL,7,Gtuli." Naisten ty|ss{k{ynti yleistyi
-OL,8,Gsodan j{lkeen, mutta hame oli hankala
-OL,9,Gja vaarallinenkin ty|asu. (2012)(U)
-OL,10,K
+OL,4,BKlo 7.00 Anne ja Anders Pohjolassa
+OL,5,GOsa 2/5. Islanti. Annen ja Andersin
+OL,6,Gmatka Pohjolassa jatkuu. Sarjan
+OL,7,Gtoisessa osassa ollaan Islannissa,
+OL,8,Gjossa luonnonvoimat ja naiset
+OL,9,Ghallitsevat. (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 8.05 Lumileopardien j{ljill{
+OL,12,GKausi 1, 1/2. Ensikohtaaminen.
+OL,13,GKirgisian vuoristossa yritet{{n
+OL,14,Gtallentaa villin lumileopardin el{m{{
+OL,15,Galueella, jossa ihmiskontaktit ovat
+OL,16,G{{rimm{isen harvinaisia. Matka jatkuu
+OL,17,GMongoliaan etsim{{n alueen suurinta
+OL,18,Glumileopardia, josta ei ole ollut
+OL,19,Ghavaintoja yli vuoteen. (U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35102
+SC,0002
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.55 DigitreenitET
+OL,5,GOpi turvalliset tavat tunnistautua
+OL,6,Gverkossa k{ytt{m{ll{ pankkitunnuksia ja
+OL,7,Gmobiilivarmennetta. Toimittaja Joni
+OL,8,GNieminen.
+OL,9,A---------------------------------------
+OL,10,BKlo 9.06 Rakkaudella Liana KaarinaET
+OL,11,GLiana Kaarina oli 1960-luvulla
+OL,12,Gvalkokankaan kuumin seksipommi, vamppi
+OL,13,Gja viettelij{t{r. Julkisuuden paineet
+OL,14,Golivat liian kovat ja alkoholi vei
+OL,15,Gmukanaan, mutta lopulta h{n voitti
+OL,16,Gtaistelun demoniensa kanssa. (2022)(U)
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35103
+SC,0003
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.05 Tarunhohtoinen Viena:
+OL,5,BKostamusET
+OL,6,GKostamuksen kaivoskaupunki oli
+OL,7,Gsuomalaisille loistobisnes, mutta
+OL,8,Gpaikalliselle v{est|lle huono, sill{
+OL,9,GVienan karjalaisia syrjittiin avoimesti
+OL,10,Gty|h|notossa. (2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 10.10 Tarunhohtoinen Viena:
+OL,13,BVuokkiniemiET
+OL,14,GVuokkiniemi ei ole kaunein
+OL,15,Gkarjalaiskyl{, mutta siell{ on aina
+OL,16,Gollut aktiivista v{ke{. Heist{ valtaosa
+OL,17,Gon karjalaisia, ja p{{osa Kalevalan
+OL,18,Grunoista on ker{tty sielt{. (2018)(U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35104
+SC,0004
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.15 Tarunhohtoinen Viena: Kiskis-
+OL,5,BkukkulatET
+OL,6,GKiskis-kukkuloista kerrotaan
+OL,7,GEldankaj{rven j{{-nimisess{ sota-ajan
+OL,8,Grallissa. T{ss{ jaksossa katsotaan mit{
+OL,9,Gtaistelupaikoista on j{ljell{.
+OL,10,G(2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 10.20 Tarunhohtoinen Viena:
+OL,13,BKalevalaET
+OL,14,GKalevala (Uhtua) on Vienan
+OL,15,Gitsen{istymispyrkimysten keskus. Siell{
+OL,16,Ghyv{ksyttiin Vienan Karjalan lippu 21.
+OL,17,Gkes{kuuta 1918.
+OL,18,GItsen{istymispyrkimykset p{{tyiv{t
+OL,19,Gkuitenkin veril|ylyyn. (2018)(U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35105
+SC,0005
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.26 Tarunhohtoinen Viena:
+OL,5,BJyskyj{rviET
+OL,6,GJyskyj{rvi on perinteenmukaisesti
+OL,7,Grakennettu komea karjalaiskyl{, jossa
+OL,8,Gtalot kulkevat nauhana pitkin
+OL,9,Gjoent|rm{{. Oman leimansa sille antavat
+OL,10,Gyksinkertaisen kauniit riippusillat.
+OL,11,G(2018)(U)
+OL,12,A---------------------------------------
+OL,13,BKlo 10.31 Tarunhohtoinen Viena:
+OL,14,BPaanaj{rviET
+OL,15,GPaanaj{rvi on Vienan parhaiten s{ilynyt
+OL,16,Gkarjalaiskyl{ ja melkoinen n{ht{vyys.
+OL,17,GSinne dramaattisesti Kemijoen ylitse
+OL,18,Gvaijerilossilla matkaava palaa kuin
+OL,19,Gaikakoneella menneeseen maailmaan.
+OL,20,G(2018)(U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35106
+SC,0006
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.37 Tarunhohtoinen Viena: KemiET
+OL,5,GVuonna1918 suomalaiset heimosoturit
+OL,6,Geteniv{t kohti Vienan Kemi{
+OL,7,Gtarkoituksenaan vallata t{rke{
+OL,8,Grautatie- ja satamakaupunki, mutta
+OL,9,Gkarjalaiset ajoivat heid{t takaisin
+OL,10,Grajan taakse. (2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 10.43 Tarunhohtoinen Viena:
+OL,13,BSolovetskET
+OL,14,GYksi Ven{j{n t{rkeimmist{ luostareista
+OL,15,Gon Vienanmerell{ sijaitseva Solovetskin
+OL,16,Gluostari. Ven{j{n Golgataksikin
+OL,17,Gkutsutun saaren historiassa hyvyys ja
+OL,18,Gpahuus vuorottelevat. (2018)(U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35107
+SC,0007
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.48 Tarunhohtoinen Viena:
+OL,5,BBelomorskET
+OL,6,GBelomorskin kalliopiirrokset ovat
+OL,7,Gviestej{ 7000 vuoden takaa. Tuolloin
+OL,8,Gihmiset j{ttiv{t itsest{{n muiston
+OL,9,Gtekem{ll{ kivikaiverruksia. Ne olivat
+OL,10,Gsen ajan Instagram. (2018)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 10.53 Tarunhohtoinen Viena:
+OL,13,BSumposadET
+OL,14,GSiin{ miss{ Vienan Karjalan l{ntinen on
+OL,15,Gollut karjalaisten asuttamaa aluetta,
+OL,16,Gniin Vienanmeren rannikkoa ovat
+OL,17,Gasustaneet leimallisesti pomorit.
+OL,18,GHeihin tutustumme Sumposadissa.
+OL,19,G(2018)(U)
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35108
+SC,0008
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 11.00 Ilmakuvien SuomiET
+OL,5,GL{hes jokaisen suomalaisen maatalon
+OL,6,Gtuvassa oli entisaikaan ilmakuva
+OL,7,Gtilasta ja sen rakennuksista.
+OL,8,GIlmakuvien Suomi -dokumentti kertoo
+OL,9,Gn{iden kuvien ja niiden kuvaajien
+OL,10,Gtarinan. (2022)(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 12.00 RSO MusiikkitalossaB(S)
+OL,13,GRadion sinfoniaorkesteri,
+OL,14,Gkapellimestarina Nicholas Collon,
+OL,15,Gviulusolistina Sueye Park.- Aina
+OL,16,GKorhonen: Huvin{ytelm{alkusoitto. Jean
+OL,17,GSibelius: Viulukonsertto d-molli.
+OL,18,GTaltioitu Musiikkitalossa 6.12.2026.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35109
+SC,0009
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 12.50 Sininen laulu: Suomen
+OL,5,Btaiteiden tarinaET
+OL,6,GOsa 2. Omakuva joka t{ytyi piirt{{ 1921
+OL,7,G- 1929. Kansalaissodasta toipuva Suomi
+OL,8,Gsaa kasvonpiirteens{ ja avaa ikkunoita
+OL,9,GEurooppaan. Ohjaus Peter von Bagh. (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 13.50 Pilvien huimap{{tET
+OL,12,GSuomalaista lentoharrastusta pidettiin
+OL,13,Gsotien j{lkeen hengiss{ maata
+OL,14,Gkiert{v{ll{ ilmasirkuksella. Dokumentti
+OL,15,Gkertoo henke{salpaavasta
+OL,16,Gviihdemuodosta, joka aika ajoin vaati
+OL,17,Gmy|s veronsa. (2010) (U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35110
+SC,0010
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 14.20 Villen keitti| 30 minuutissa
+OL,5,ET
+OL,6,GKausi 1, 6/8. Afganistanilaissyntyinen
+OL,7,GZarmina perheineen opettaa Villelle
+OL,8,Glammaspadan, kasvispiirakoiden ja
+OL,9,Gmausteisen riisin valmistusta.
+OL,10,GRuoanlaiton ohessa Ville saa kuulla
+OL,11,GZarminan perheen monivaiheisen tien
+OL,12,GSuomeen. (2016)(U)
+OL,13,A---------------------------------------
+OL,14,BKlo 14.50 Anu Pentik - diletanttiET
+OL,15,GDiletantti tarkoittaa itseoppinutta.
+OL,16,GSellainen menestynyt yritt{j{ ja
+OL,17,Gtaiteilija Anu Pentik kokee olevansa.
+OL,18,GDokumentissa h{n k{y l{pi
+OL,19,Gel{m{ntarinaansa. Ohjaaja: Mari
+OL,20,GMantela. (U)
+OL,21,K
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35111
+SC,0011
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G11/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 15.50 Aarne Tarkas - suomalainen
+OL,5,Belokuva kiitt{{ET
+OL,6,GAarne Tarkas oli suomalaisen elokuvan
+OL,7,Gihmelapsi ja kansan rakastama nero
+OL,8,G1950- ja 60-luvuilla. H{n ohjasi
+OL,9,Grunsaan vuosikymmenen aikana 33 pitk{{
+OL,10,Gelokuvaa ja teki per{ti toistasataa
+OL,11,Gtelevisio-ohjelmaa. (2023)(U)
+OL,12,K
+OL,13,A---------------------------------------
+OL,14,BKlo 17.10 Joulukaupan mysteeritA(12)
+OL,15,GKausi 2, 4/6. Joulukuun puoliv{liss{
+OL,16,G2/2. Murhan lis{ksi Emily ja Sam
+OL,17,Gtutkivat salaper{ist{ maalausta
+OL,18,Gymp{r|iv{{ petosta, ja tapaus tuntuu
+OL,19,Golevan monimutkaisempi kuin pari
+OL,20,Gajattelikaan. Ent{ l|yt{{k| Violet
+OL,21,Glahjan poikayst{v{lleen?
+OL,22,K
+OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
+PN,35112
+SC,0012
+PS,8140
+CT,8,T
+OL,1,S~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G12/12
+OL,2,Sj5$Q]CTV1:n ohjelmia            La 2.1.
+OL,3,S*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.51 Vaiheessa: TaiteilijasieluET
+OL,5,G"M{ olisin pystynyt mihin vaan, kun nyt
+OL,6,Gj{lkeenp{in ajattelee", tuumaa Harry
+OL,7,Gpianon {{ress{. W{in| Aaltosen mallina
+OL,8,Gollut mies haluaisi itsekin tehd{
+OL,9,Gt{ydellisen veistoksen. K{sikirjoitus
+OL,10,Gja ohjaus Erkki M{{tt{nen. (2014) (U)
 OL,11,K
 OL,12,K
 OL,13,K
@@ -25,6 +323,3 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV1:n ohjelmat klo 18 j{lkeen s. 352
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,28 +3,28 @@ PN,40700
 SC,0000
 PS,8140
 OL,1,T~}4F]DIlmatieteen laitos: 3 vrk ennuste
-OL,2,Tj5$D]G1.1. klo 23.45    selitteet s.419
+OL,2,Tj5$D]G2.1. klo 05.45    selitteet s.419
 OL,3,T*/%Cklo 15    SU        MA        TI
-OL,4,GHelsinki   +3vs  S6  +2se  W3  +1pi NE4
-OL,5,GHki-Vanta  +1vs  S3  +0pi SW2  +0pi NE3
-OL,6,BJoensuu    +1Ls SE5  +1pi SW5  -2pi  E2
-OL,7,BJyv{skyl{  +0Ls SE2  -1pi  W3  -3pi  E1
+OL,4,GHelsinki   +3pi  S6  +2pp  W3  +1pi NE4
+OL,5,GHki-Vanta  +2vs  S3  +0pi  W2  +0pi NE3
+OL,6,BJoensuu    +1rs SE5  +0pi SW5  -2pi  E2
+OL,7,BJyv{skyl{  +0Ls NE1  -1pi  W3  -3pi  E1
 OL,8,GKajaani    -2Ls  E3  -2Ls  W3  -4pi  S2
-OL,9,GKokkola    -1Ls NE3  -2pi  W4  -4pi  S4
-OL,10,BKuopio     +0Ls SE2  +0pi SW4  -2pi SE2
-OL,11,BKuusamo    -3vs  E3  -5pi NW2  -5pi SW3
-OL,12,GLahti      +1rs SE3  +0pi SW3  -1pi NE2
-OL,13,GLappeenra  +1vs  S4  +0pi SW4  +0pi NE3
-OL,14,BMikkeli    +0Ls SE3  +0pi SW3  -1pi  E2
-OL,15,BOulu       -1pi  E3  -3pi NW3  -4pi  S3
+OL,9,GKokkola    -1pi  N2  -2pi SW3  -4pi  S4
+OL,10,BKuopio     +0Ls SE2  +0pi SW3  -2pi SE2
+OL,11,BKuusamo    -3vs  E3  -6pi NW2  -5pi SW3
+OL,12,GLahti      +0Ls  S2  +0pi  W3  -1pi NE2
+OL,13,GLappeenra  +2vs  S5  +0pi SW4  +0pi NE3
+OL,14,BMikkeli    +0Ls  S3  +0pi SW3  -1pi  E2
+OL,15,BOulu       -1pi NE3  -3pi  W3  -4pi  S3
 OL,16,GPori       -1Ls  N1  +0pi SW2  -1pi  S1
-OL,17,GRovaniemi  -3pi NE2  -7pi NW2  -7pi SW3
-OL,18,BSein{joki  -1Ls NE2  -2pi SW2  -3pi SE2
-OL,19,BSodankyl{  -4pi  E2  -7pi NW2 -10pi  S3
-OL,20,GTampere    +0Ls  E2  +0pi SW3  -1pi  N1
-OL,21,GTurku      +0rs  N1  +1pi SW2  +0pi NE2
-OL,22,BUtsjoki   -12pi SW2  -6Ls SW1 -13se  S4
-OL,23,BVaasa      -1pi NE3  -2pi  W2  -2pi SE3
+OL,17,GRovaniemi  -3pi NE2  -7pi SW2  -7pi SW3
+OL,18,BSein{joki  -1Ls  N2  -2pi SW2  -3pi SE2
+OL,19,BSodankyl{  -4vs  E2  -7pi  W1 -10pi  S3
+OL,20,GTampere    +0Ls NE2  +0pi  W3  -1pi  N1
+OL,21,GTurku      +1pi  N1  +1pi SW2  +0pi NE2
+OL,22,BUtsjoki    -6pi  S1  -6Ls NW1 -13se  S4
+OL,23,BVaasa      -1pi  N3  -2pi  S2  -2pi SE3
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

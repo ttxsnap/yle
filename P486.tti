@@ -1,9 +1,10 @@
 DE,Yle TV1 HD
-PN,48600
+PN,48601
 SC,0000
 PS,8140
+CT,8,T
 OL,1,D]G         P[IV[N PARI 1          1/1
-OL,2,FKertoimet 23.46, vaihto 25 E
+OL,2,FKertoimet 05.26, vaihto 25 E
 OL,3,BSuomi U20 - Sveitsi U20       Osal. 477
 OL,4,B1.Lopputulos
 OL,5,B2.Suomen avausmaalin tekij{
@@ -25,5 +26,61 @@ OL,20,K
 OL,21,K
 OL,22,K
 OL,23,BPeliaika p{{ttyy la 02.01. klo 20.00
+OL,24,
 OL,26,@jDN\Ok
 FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,48602
+SC,0001
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N PARI 1         G 1/2
+OL,2,FKertoimet 05.46, vaihto 27 E
+OL,3,BSuomi U20 - Sveitsi U20       Osal. 477
+OL,4,B1.Lopputulos
+OL,5,B2.Suomen avausmaalin tekij{
+OL,6,K
+OL,7,F    1.kilpailu     2.kilpailu
+OL,8,G 1.         7 5-2  3 Matias Vanh   4.03
+OL,9,G 2.         6 4-2  3 Matias Vanh   4.43
+OL,10,G 3.         6 4-2  8 Jere Somerv   4.43
+OL,11,F 4.         7 5-2  8 Jere Somerv   4.43
+OL,12,G 5.        14 1-2  8 Jere Somerv  22.14
+OL,13,G 6.  18 Muu tulos  3 Matias Vanh  22.14
+OL,14,G 7.        17 2-4 15 Muu pelaaja  44.28
+OL,15,F 8.  18 Muu tulos  1 Oliver Suva  44.28
+OL,16,G 9.  18 Muu tulos  2 Oscar Hemmi  44.28
+OL,17,G10.         2 3-1  5 Jeremi Virt  44.28
+OL,18,G11.         3 4-1   10 Atte Joki  44.28
+OL,19,F12.         3 4-1 15 Muu pelaaja  44.28
+OL,20,G13.         3 4-1  2 Oscar Hemmi  44.28
+OL,21,G14.         3 4-1  5 Jeremi Virt  44.28
+OL,22,K
+OL,23,BPeliaika p{{ttyy la 02.01. klo 20.00
+OL,26,@jDN\Ok
+PN,48603
+SC,0002
+PS,8140
+CT,8,T
+OL,1,D]G         P[IV[N PARI 1         G 2/2
+OL,2,K
+OL,3,G15.         6 4-2  5 Jeremi Virt  44.28
+OL,4,K
+OL,5,K
+OL,6,K
+OL,7,K
+OL,8,K
+OL,9,K
+OL,10,K
+OL,11,K
+OL,12,K
+OL,13,K
+OL,14,K
+OL,15,K
+OL,16,K
+OL,17,K
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,K

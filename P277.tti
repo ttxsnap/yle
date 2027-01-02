@@ -4,27 +4,25 @@ SC,0000
 PS,8140
 OL,1,B]DNBA-KORIPALLO         D]G01.01.  1/1
 OL,2,K
-OL,3, Washington   - San Antonio     G00.00
-OL,4,K
-OL,5, Toronto      - LA Clippers     G02.30
-OL,6,K
-OL,7, Detroit      - Orlando         G02.30
+OL,3, Washington   - San Antonio B   101-120
+OL,4,B(31-38, 22-24, 20-37, 28-21)
+OL,5,K
+OL,6, Toronto      - LA Clippers B   130-95
+OL,7,B(33-29, 27-18, 28-25, 42-23)
 OL,8,K
-OL,9, Milwaukee    - Philadelphia    G03.00
-OL,10,K
-OL,11, Houston      - Dallas          G03.30
-OL,12,K
-OL,13, Utah         - Boston          G04.30
+OL,9, Detroit      - Orlando     B   119-104
+OL,10,B(34-23, 31-31, 32-32, 22-18)
+OL,11,K
+OL,12, Milwaukee    - PhiladelphiaB   101-113
+OL,13,B(19-29, 32-24, 29-30, 21-30)
 OL,14,K
-OL,15,K
-OL,16,K
+OL,15, Houston      - Dallas      B   104-114
+OL,16,B(20-26, 27-38, 31-26, 26-24)
 OL,17,K
-OL,18,K
-OL,19,K
+OL,18, Utah         - Boston      F    64-74
+OL,19,F(28-35, 36-39)
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,K
-OL,24,
-OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

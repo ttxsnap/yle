@@ -1,30 +1,271 @@
 DE,Yle TV1 HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8140
-OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/1
-OL,2,Qj5$S]ATV2:n ohjelmia            Pe 1.1.
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 1/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
 OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,4,BKlo 15.25 ReinikainenB(S)ET
-OL,5,G8/15. T{hdet kertovat. S{hk|katkos
-OL,6,Gaiheuttaa monenlaista sekaannusta
-OL,7,Gpoliisilaitoksella. Reinikainen juuttuu
-OL,8,Ghissiin tunnetun tv-t{hden kanssa. (U)
-OL,9,K
-OL,10,K
-OL,11,K
-OL,12,K
-OL,13,K
-OL,14,K
-OL,15,K
-OL,16,K
-OL,17,K
+OL,4,BKlo 6.20 Meid{n maamme - V}rt land
+OL,5,G14/20. Pohjanmaa ja H{me. Pohjanmaan
+OL,6,Glakeudet aukeavat ilmakuvattuna kun
+OL,7,Gylit{mme K|yli|nj{rven ja siirrymme
+OL,8,GRautaveden j{rvimaisemien kautta
+OL,9,GH{meeseen. Suomalainen slow-tv-sarja.
+OL,10,G(U)
+OL,11,A---------------------------------------
+OL,12,BKlo 6.51 Nimip{iv{onnittelu: 2.1.
+OL,13,GOnnea, Aapeli!
+OL,14,A---------------------------------------
+OL,15,BKlo 7.20 Pipsa PossuB(S)ET
+OL,16,GKausi 3. Herra Peruna tulee kaupunkiin.
+OL,17,GKoko kaupungin v{ki haluaa tavata herra
+OL,18,GPerunan, joka saapuu avaamaan kaupungin
+OL,19,Guuden liikuntakeskuksen.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35302
+SC,0002
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 2/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.27 Arvaa kuinka paljon sinua
+OL,5,BrakastanB(S)ET
+OL,6,GKausi 2. Isot jalanj{ljet. Iso Pupu
+OL,7,Gl{htee Saukon avuksi purolle. Sill{
+OL,8,Gaikaa Pikku Pupu ja Pikku Hiiri
+OL,9,Gl|yt{v{t lumesta kummalliset,
+OL,10,Gmonijalkaisen otuksen j{ljet.
+OL,11,A---------------------------------------
+OL,12,BKlo 7.38 Apina Apunen, asentaja-apina
+OL,13,B(S)ET
+OL,14,GProfessori Piikkisian py|rrytt{v{
+OL,15,Gpulma. T{hti on syttynyt!
+OL,16,GMusiikint{yteisess{ erikoisjaksossa
+OL,17,Gkaupungin teatteriopettaja saapuu
+OL,18,GApusen pakeille omalaatuisen ongelman
+OL,19,Gvuoksi: h{nen autonsa menee vain
+OL,20,Gympyr{{!
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35303
+SC,0003
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 3/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 7.45 SanttuB(S)ET
+OL,5,GSukupuu. Leikkikoulussa rakennetaan
+OL,6,Gsukupuut. Santtu ei tunne
+OL,7,Gsarvikuonosukulaisiaan, koska h{net on
+OL,8,Gadoptoitu yksisarvisten
+OL,9,Gkasvatettavaksi.
+OL,10,A---------------------------------------
+OL,11,BKlo 8.13 TuuriB(S)ET
+OL,12,GKeskosvauva. Rassen ja Inkan erilliset
+OL,13,Gleikit joutuvat t|rm{yskurssille ja
+OL,14,GKarita pyyt{{ lapsia kertomaan
+OL,15,Gleikkiens{ vaiheet toisilleen.
+OL,16,GKeskustelun j{lkeen Rasse ja Inka
+OL,17,Galoittavatkin yhteisen leikin.
 OL,18,K
 OL,19,K
 OL,20,K
 OL,21,K
 OL,22,K
 OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
-OL,24,
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35304
+SC,0004
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 4/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.21 BarbapapaB(S)ET
+OL,5,GKepposk{rh{m{. Nyt saa riitt{{!
+OL,6,GBarbapaavo, Barbalala ja Barbap|rr|
+OL,7,Govat kyll{styneet kepposteleviin
+OL,8,Gsisaruksiinsa ja p{{tt{v{t antaa heille
+OL,9,Goppitunnin toteuttamalla kaikkien
+OL,10,Gaikojen uskomattomimman kepposen.
+OL,11,A---------------------------------------
+OL,12,BKlo 8.32 Rollen remmiB(S)ET
+OL,13,GRemmi rakentaa tunnelin. Laren idoli
+OL,14,GSierra S{ihke on tulossa esiintym{{n
+OL,15,GRaksalaaksoon, mutta kiertuebussin
+OL,16,Gmatka katkeaa tielle vy|ryneeen
+OL,17,Glohkareen taa. Sierra soittaa is{lleen,
+OL,18,Gjoka h{lytt{{ Rollen remmin apuun.
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35305
+SC,0005
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 5/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 8.44 PelastajapartioB(S)ET
+OL,5,GNorsuperhe pulassa. Tauno Ansala on
+OL,6,Gkaapannut emonorsun. H{n haluaa saada
+OL,7,Gvangiksi my|s poikasen ja p{{tt{{
+OL,8,Ghy|dynt{{ Pelastajapartiota
+OL,9,Gnorsunpoikasen etsinn{ss{.
+OL,10,K
+OL,11,A---------------------------------------
+OL,12,BKlo 8.56 Nimip{iv{onnittelu: 2.1.
+OL,13,GOnnea, Aapeli!
+OL,14,A---------------------------------------
+OL,15,BKlo 9.00 Late lammasB(S)
+OL,16,GTipu pinteess{. Laten uusissa
+OL,17,Gseikkailuissa tavataan taas Vuhku,
+OL,18,GLampolan luup{{t, Porsastelevat
+OL,19,Gporsaat, Maajussi ja h{nen uusi
+OL,20,Gkissansa Katinkurpale.
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35306
+SC,0006
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 6/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.07 J{nisakatemiaA(7)ET
+OL,5,GTaikajuoman j{ljill{. Kolme citykania
+OL,6,Gpakenee ilke{{ Hurttajengi{ ja p{{tyy
+OL,7,Gkeskelle mets{{ legendaariseen
+OL,8,GJ{nisakatemiaan. Koirat pit{isi
+OL,9,Gkarkottaa kaupungista, mutta
+OL,10,Gmets{j{n|jen taianomainen maailma alkaa
+OL,11,Gkiinnostaa.
+OL,12,A---------------------------------------
+OL,13,BKlo 9.18 Voihan PoniB(S)ET
+OL,14,GLuonnoton retki. Annin ja Ponin
+OL,15,Ghartaasti odottama mets{retki
+OL,16,Gvaarantuu, kun Poniin iskee kasvikammo.
+OL,17,A---------------------------------------
+OL,18,BKlo 9.30 Tipu TouhukasB(S)
+OL,19,GKiipeilypuu. Tipu ja Tirppa
+OL,20,Gseikkailevat j{nn{ss{ rakennelmassa,
+OL,21,Gjossa on monta kerrosta.
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35307
+SC,0007
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 7/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 9.31 Lohik{{rmeet: Yhdeks{n
+OL,5,BvaltakuntaaA(7)ET
+OL,6,GKausi 1, 7/26. Yksisarvinen. Jun rikkoo
+OL,7,Gs{{nt|j{ ja tuo Kristallivaltakunnasta
+OL,8,Gkotiin pienen, suloisen lohik{{rmeen.
+OL,9,GIsoveli Eugene on tullut k{ym{{n ja
+OL,10,Gtarkkailee Junin jokaista liikett{.
+OL,11,A---------------------------------------
+OL,12,BKlo 9.53 Antiikin aikaan keksitty{A(7)
+OL,13,ET
+OL,14,GKiinalaiset pelit. Muinaisessa Kiinassa
+OL,15,Gkeksittiin mielikuvituksellisia pelej{
+OL,16,Gniin huviksi kuin sotilaiden
+OL,17,Gkoulutukseen. Tutustutaan Arkalan
+OL,18,Gkanssa leijoihin, hyrriin ja er{{seen
+OL,19,Gjalkapallon edelt{jist{.
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35308
+SC,0008
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 8/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 10.00 Optimistin opas planeetalle
+OL,5,GKausi 1, 1/6. Toivon l{hteill{.
+OL,6,GGr|nlannissa j{{tik|n mureneminen
+OL,7,Gk{{ntyy mahdollisuudeksi
+OL,8,Gmaanviljelylle. Australiassa kehitet{{n
+OL,9,Gpilvisuojaa koralleille, Kaliforniassa
+OL,10,Ghy|dynnet{{n hiilidioksidia uusiksi
+OL,11,Gtuotteiksi ja Japanissa kierr{tys
+OL,12,Gvied{{n huippuunsa. (U)
+OL,13,A---------------------------------------
+OL,14,BKlo 10.50 TavarataivasET
+OL,15,GTavarataivas kertoo ihmiskokeesta.
+OL,16,GPetri haluaa l|yt{{ onnen olemuksen ja
+OL,17,Gtyhjent{{ asuntonsa. Kaikki tavarat
+OL,18,Gvarastoon, yksi tavara p{iv{ss{
+OL,19,Gtakaisin, yksi vuosi, ei ostoja. O:
+OL,20,GPetri Luukkainen. T: Unifilm Oy (2013)
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35309
+SC,0009
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G 9/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 16.25 ReinikainenB(S)ET
+OL,5,G1/15. Kun toimeen tartutaan.
+OL,6,GKomediasarja konstaapeli Reinikaisesta,
+OL,7,Gjoka muuttaa H{meenper{lt{ kaupunkiin,
+OL,8,Goppii puhumaan k{sill{{n ja tutustuu
+OL,9,Gj{rjestyspoliisin ty|h|n. (U)
+OL,10,A---------------------------------------
+OL,11,BKlo 16.56 ReinikainenB(S)ET
+OL,12,G2/15. Toinen toisemme ja poliisi.
+OL,13,GKonstaapeli Reinikainen solmii
+OL,14,Gyst{vyys-, yhteisty|- ja
+OL,15,Gavunantosopimuksen sosiaalivirkailija
+OL,16,GAilin ja t{m{n 40 orvon kanan kanssa.
+OL,17,G(U)
+OL,18,K
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
+PN,35310
+SC,0010
+PS,8140
+CT,8,T
+OL,1,Q~}4 ,,,,,,,,,,,,,,,,,,,,$,,$,$,((G10/10
+OL,2,Qj5$S]ATV2:n ohjelmia            La 2.1.
+OL,3,Q*/% ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,4,BKlo 17.26 ReinikainenB(S)ET
+OL,5,G3/15. Hammasten kiristys.
+OL,6,GSelvitelless{{n sunnuntaiaamuista
+OL,7,Gkatutappelua joutuvat Reinikainen ja
+OL,8,Gkonstaapeli Ek ratkomaan er{{n
+OL,9,Gtoimitusjohtajan kadonneiden
+OL,10,Gtekohampaiden arvoitusta. (U)
+OL,11,A---------------------------------------
+OL,12,BKlo 17.58 ReinikainenB(S)ET
+OL,13,G4/15. Koiranel{m{{. Reinikainen
+OL,14,Ghajoittaa opiskelijoiden
+OL,15,Gmielenosoituksen, jonka
+OL,16,Gj{lkiseurauksena koirapartioon
+OL,17,Gsiirtynyt konstaapeli Ek saa
+OL,18,Gsielunvamman. (U)
+OL,19,K
+OL,20,K
+OL,21,K
+OL,22,K
+OL,23,A]CTV2:n ohjelmat klo 18 j{lkeen s. 354
